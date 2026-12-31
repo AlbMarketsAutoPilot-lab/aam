@@ -6,12 +6,56 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Fix a trial quotient",
-      "text": "Rounding the divisor gives a first try, and it may be off. For 170 divided by 19, try 9: 9 times 19 is 171, more than 170, so 9 is too big. Go down to 8: 152, and 18 is left, less than 19, so 8 is right. If what is left is as big as the divisor or bigger, the try is too small: go up. The best multiple of the divisor is the closest one that does not go over. With a remainder that is too big, take out more groups and add them to the quotient."
+      "heading": "A first try may be wrong",
+      "text": "When you divide by a two-digit number, you cannot know every digit at once. You round, you try, and you look. Sometimes the first try is one too great or one too small. That is not a mistake. It is part of the method! What counts is that you notice it and repair it."
     },
     {
-      "heading": "Example",
-      "text": "170 divided by 19 is 8 R 18, not 7 R 37."
+      "heading": "How do you find a first try?",
+      "text": "For 178 ÷ 19 round the divisor: 19 is close to 20. How many groups of 20 are in 178? 8 groups, because 20 × 8 = 160 fits and 20 × 9 = 180 does not. So try 8."
+    },
+    {
+      "heading": "Example 1: The try is too small",
+      "text": "8 × 19 = 152, and 178 − 152 = 26 is left. 26 is more than 19! One more group fits. So take 9: 9 × 19 = 171, and 178 − 171 = 7 is left. 178 ÷ 19 = **9 R 7**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: The try is too big",
+      "text": "What is 170 ÷ 22?\n1. 22 is close to 20, and 20 × 8 = 160 fits in 170. Try 8.\n2. 8 × 22 = 176. That is more than 170. 8 is too big.\n3. Go down to 7: 7 × 22 = 154, and 170 − 154 = 16. 16 is less than 22, so 170 ÷ 22 = **7 R 16**.",
+      "kind": "example"
+    },
+    {
+      "heading": "The two tests",
+      "text": "1. Is the product more than the dividend? Then the try is too big. Go down.\n2. Is what is left as great as the divisor or greater? Then the try is too small. Go up.\nIf both answers are no, the try is right."
+    },
+    {
+      "heading": "Example 3: Repair without starting again",
+      "text": "Someone writes 1,935 ÷ 18 = 105 R 45. 45 is too great for a remainder.\n1. How many groups of 18 are in 45? 2 groups are 36, and 45 − 36 = 9.\n2. Add these 2 groups to the quotient: **107 R 9**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Too much by how much?",
+      "text": "You divide by 21, and your product is 25 too much. What is the right remainder?\n1. Take one group away: you go down by 21. The product is still 25 − 21 = 4 too much.\n2. Take one more group away. Now you are 21 − 4 = 17 under the dividend. So 17 is left: that is the remainder.\nYou did not even need the dividend!",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The divisor is hidden",
+      "text": "You divide a number by a secret two-digit divisor. 9 groups of it leave 8, and 10 groups are 13 too much. What is the number?\n1. Picture a number line. 9 groups end 8 before the number, and 10 groups end 13 after it. From one end to the other is exactly one group: 8 + 13 = 21. The divisor is 21.\n2. 9 groups are 9 × 21 = 189. With the 8 that is left: 189 + 8 = **197**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- What is left over may be just as great as the divisor. Then one more group fits exactly.\n- Too much means down. A lot left means up. Say it to yourself.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "At the end, both tests must say no: the product is not more than the dividend, and the remainder is less than the divisor.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Round, try, multiply, compare.\n- Product too great: go down. Too much left: go up.\n- One group more or less changes what is left by one divisor.",
+      "kind": "sum"
     }
   ],
   "sets": [

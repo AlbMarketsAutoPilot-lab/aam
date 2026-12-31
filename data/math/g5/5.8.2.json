@@ -6,12 +6,70 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Times as many, step by step",
-      "text": "Draw one part for the smaller number. If the greater one is 11 times as many, it has 11 parts. If the greater number is 132, one part is 132 divided by 11, which is 12. Together they have 12 more than 132, and the difference is 12 less than 132. If you know only the total, it has 11 parts and 1 more, 12 parts in all, so divide by 12. If the greater one is shared, multiply first, then divide."
+      "heading": "Think in equal parts",
+      "text": "\"The oak tree is 11 times as old as the little tree.\" You do not know any age yet, but you can draw a picture. The little tree is one part. The oak tree is 11 parts of the same size. With this picture even long problems become easy."
     },
     {
-      "heading": "Example",
-      "text": "144 in all, one has 11 times as many: 144 divided by 12 is 12."
+      "heading": "What the picture tells you",
+      "text": "In the picture the greater number has 11 equal parts, and the smaller one has 1 part.\n- One part is the smaller number.\n- Both together are 11 + 1 = 12 parts.\n- The difference is 11 − 1 = 10 parts.\nNow you only need to find out what you know: the greater number, both together, or the difference.",
+      "pic": {
+        "kind": "cstrip",
+        "rows": [
+          {
+            "name": "greater",
+            "segs": [
+              {
+                "v": "",
+                "n": 11
+              }
+            ]
+          },
+          {
+            "name": "smaller",
+            "segs": [
+              {
+                "v": "",
+                "n": 1
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Example 1: You know the greater number",
+      "text": "A big hall has 1,221 seats. That is 11 times as many as a small hall has. How many seats do both halls have together?\n1. 11 parts are 1,221, so one part is 1,221 ÷ 11 = 111. That is the small hall.\n2. Together: 1,221 + 111 = **1,332** seats.\nFor \"how many more\" you would subtract at the end: 1,221 − 111 = **1,110** seats.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: You know the total",
+      "text": "Two shelves have 1,356 books together. The long shelf has 11 times as many as the short one. How many books are on the short shelf?\n1. The total is 11 parts and 1 part. That is 12 parts.\n2. One part is 1,356 ÷ 12 = **113** books.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: You know the difference",
+      "text": "A jar of rice has 11 times as many grains as a spoon. The jar has 1,120 more grains than the spoon. How many grains are on the spoon?\n1. The jar has 11 parts, the spoon has 1. The jar has 10 parts more.\n2. 10 parts are 1,120, so one part is 1,120 ÷ 10 = **112** grains.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Three amounts",
+      "text": "Three children pick 2,280 berries together. Nina picks 11 times as many as Paul. Rosa picks 8 times as many as Paul. How many more berries does Nina pick than Rosa?\n1. Paul has the fewest berries, so he is one part. Nina has 11 parts, and Rosa has 8 parts.\n2. All together: 11 + 8 + 1 = 20 parts. One part is 2,280 ÷ 20 = 114 berries.\n3. Nina has 11 − 8 = 3 parts more than Rosa: 3 × 114 = **342** berries.\nDo not forget Paul! He is one part, too.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- \"11 times as many\" is not \"11 more\". It means 11 equal parts.\n- Do not divide the total by 11. The smaller number belongs to the total, too.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Find all the amounts and put them into the story. In example 2: 11 × 113 = 1,243, and 1,243 + 113 = 1,356. That is the total. It fits.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Draw the smaller number as one part.\n- Total: one part more than the number of times. Difference: one part less.\n- Find one part first. Then everything else is easy.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -130,20 +188,20 @@
         {
           "level": "hard",
           "points": 6,
-          "question": "A zoo sells 710 tickets online and 1,338 tickets at the gate. A small museum sells 64 tickets in all. The zoo's total is how many times as many as the museum's total?",
+          "question": "A zoo sells 710 tickets online and 1,338 tickets at the gate. A small museum sells 64 tickets in all. How many times as many tickets does the zoo sell as the museum?",
           "answer": "32",
           "wrong": [
             {
-              "option": "11",
-              "text": "Add both numbers of the greater total first. 710 + 1,338 = 2,048, and 2,048 ÷ 64 = 32."
-            },
-            {
-              "option": "20",
-              "text": "Add both numbers of the greater total first. 710 + 1,338 = 2,048, and 2,048 ÷ 64 = 32."
-            },
-            {
               "option": "1,984",
               "text": "How many times as many means divide, not subtract. 710 + 1,338 = 2,048, and 2,048 ÷ 64 = 32."
+            },
+            {
+              "option": "320",
+              "text": "The digits are one place too far to the left. 710 + 1,338 = 2,048, and 2,048 ÷ 64 = 32."
+            },
+            {
+              "option": "42",
+              "text": "64 × 42 = 2,688, which is more than 2,048. 710 + 1,338 = 2,048, and 2,048 ÷ 64 = 32."
             }
           ],
           "right": "32. 710 + 1,338 = 2,048, and 2,048 ÷ 64 = 32.",

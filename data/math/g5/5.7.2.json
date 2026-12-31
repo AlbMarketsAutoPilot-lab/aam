@@ -6,12 +6,52 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Numbers for a quotient",
-      "text": "To find two numbers with a given quotient, multiply: the smaller number times the quotient must give the greater one. For a quotient of 12, 11 times 12 is 132, so 132 and 11 work. Use an estimate or the last digits to leave out pairs quickly. With a remainder, multiply and then add it. To see if a quotient is between two tens, multiply the divisor by both tens. A greater dividend does not always give a greater quotient: look at the divisor too."
+      "heading": "Now you choose the numbers",
+      "text": "Most of the time you get two numbers and look for the quotient. Here it is the other way around: you know the quotient and look for the numbers. There are many pairs for every quotient. For the quotient 11 you can take 220 and 20, or 330 and 30, or 1,012 and 92."
     },
     {
-      "heading": "Example",
-      "text": "137 divided by 11 is 12 R 5: 11 times 12, plus 5."
+      "heading": "Build a pair",
+      "text": "Take any divisor you like and multiply it by the quotient. That gives the dividend. For the quotient 11 and the divisor 92: 92 × 11 = 1,012. So 1,012 ÷ 92 = **11**."
+    },
+    {
+      "heading": "Example 1: Which pair is right?",
+      "text": "Which two numbers have a quotient of 11: 836 and 76, or 846 and 76?\n1. Do not divide. Multiply! 76 × 11 = 836.\n2. So 836 and 76 are right.\nThe last digit helps you to be quick: 6 × 1 = 6, so the dividend must end in 6. Here both numbers do, and you have to work it out. But a number that ends in another digit would be out at once.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: With a remainder",
+      "text": "Which number divided by 59 gives 11 R 8?\n1. 59 × 11 = 649.\n2. Add the remainder: 649 + 8 = **657**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Between two numbers",
+      "text": "Is the quotient 6,280 ÷ 56 between 110 and 120?\n1. 56 × 110 = 6,160. That is less than 6,280.\n2. 56 × 120 = 6,720. That is more than 6,280.\n3. So yes, the quotient is between them.\nYou did not have to find the exact quotient.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Which quotient is greater?",
+      "text": "4,800 ÷ 80 or 3,600 ÷ 30? The first dividend is greater. But look at the divisors, too. 4,800 ÷ 80 is 60, and 3,600 ÷ 30 is 120. The smaller dividend has the greater quotient, because it is shared among fewer groups.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The divisor must fit",
+      "text": "4,000 ÷ ___ is between 100 and 110. Which number can go in the blank: 32, 38 or 44?\n1. Try 32: 32 × 110 = 3,520. That is less than 4,000, so the quotient is more than 110. The divisor is too small.\n2. Try 44: 44 × 100 = 4,400. That is more than 4,000, so the quotient is less than 100. The divisor is too big.\n3. Try 38: 38 × 100 = 3,800 fits, and 38 × 110 = 4,180 is too much. So the quotient is between 100 and 110.\nRemember what happened: the smaller divisor made the quotient too great.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- A greater dividend does not always give a greater quotient. Look at both numbers.\n- Is the quotient too great? Then you need a greater divisor, not a smaller one.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Multiply the divisor by the quotient, and add the remainder if there is one. You must get the dividend.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Divisor × quotient = dividend. This finds and checks every pair.\n- Multiply the divisor by both ends to see if a quotient lies between them.\n- The last digit helps you to leave out wrong pairs.",
+      "kind": "sum"
     }
   ],
   "sets": [

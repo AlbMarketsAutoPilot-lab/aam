@@ -7,51 +7,17 @@
 // backward and with a remainder, partial quotients, sharing by place value, quotients with a 0 inside, trial quotients
 // that are too big or too small, missing numbers, numbers chosen for a quotient, and word problems: what the remainder
 // means, numbers not needed, two steps, times as many. Counts and money only: no measurement units, so no Metric and US
-// versions. Introductions write the operations in words; no whole number of 100 or more written in one is an answer.
+// versions. The introductions are in intro05.ts, the extra hard and the levels' own third questions in extra05.ts.
 import { type GkChapter, int, pick, type Rnd, shuffled } from "../gk";
-import type { IntroPart, Level, Question } from "../course";
-import type { CountPic } from "../../render/art-count";
-import { by, C, type Cand, cm, D, form, type Gen, I, nq, P as E, Q6, re, type TCand, vq, who, X } from "./shared";
-
-type Dv = { N: number; d: number; q: number; r: number };
-const R = (q: number, r: number) => (r ? `${cm(q)} R ${r}` : cm(q));
-const dv = (a: number | string, d: number | string) => `${typeof a === "number" ? cm(a) : a} ${D} ${typeof d === "number" ? cm(d) : d}`;
-const tm = (a: number, b: number) => `${cm(a)} ${X} ${cm(b)}`;
-const R10 = (n: number) => Math.round(n / 10) * 10;
-/** a two-digit divisor that does not end in 0 */
-const dd = (rnd: Rnd, lo = 12, hi = 98) => re(() => { const d = int(rnd, lo, hi); return d % 10 ? d : undefined; });
-/** a division: quotient from q0 to q1, dividend from n0 to n1, a remainder that is at least 4
- * and at least 4 less than the divisor (so no mistake is 0), or none */
-const mk = (rnd: Rnd, q0: number, q1: number, n0: number, n1: number, rem: boolean, d0 = 12, d1 = 98): Dv => re(() => {
-  const d = dd(rnd, d0, d1), q = int(rnd, q0, q1), r = rem ? int(rnd, 4, d - 4) : 0, N = d * q + r;
-  return N >= n0 && N <= n1 && q !== d && q !== r && r !== d - r ? { N, d, q, r } : undefined;
-});
-const two = (rnd: Rnd): [string, string] => re(() => { const a = who(rnd), b = who(rnd); return a !== b ? [a, b] : undefined; });
-/** the worked division */
-const how = ({ N, d, q, r }: Dv) => (r ? `${tm(d, q)} = ${cm(d * q)}, and ${cm(N)} − ${cm(d * q)} = ${r}, so ${dv(N, d)} = ${R(q, r)}.` : `${tm(d, q)} = ${cm(N)}, so ${dv(N, d)} = ${cm(q)}.`);
-/** the mistakes of a whole quotient: a group or ten groups too many or too few, a digit in the wrong place */
-const sQ = ({ N, d, q }: Dv): Cand[] => [
-  [q * 10, "The digits are one place too far to the left."],
-  [q - 10, `${tm(d, q - 10)} = ${cm(d * (q - 10))}: ten more groups of ${d} fit.`],
-  [q + 10, `${tm(d, q + 10)} = ${cm(d * (q + 10))}, which is more than ${cm(N)}.`],
-  [q - 1, `${tm(d, q - 1)} = ${cm(d * (q - 1))}: one more group of ${d} fits.`],
-  [q + 1, `${tm(d, q + 1)} = ${cm(d * (q + 1))}, which is more than ${cm(N)}.`],
-];
-/** a quotient with its remainder */
-const rq = (rnd: Rnd, level: Level, question: string, x: Dv, first: TCand[] = [], extra: Partial<Question> = {}) => {
-  const { N, d, q, r } = x, c: TCand[] = [
-    [R(q - 1, r + d), `The remainder ${r + d} is not less than ${d}: one more group fits.`],
-    [R(q + 1, d - r), `${tm(d, q + 1)} = ${cm(d * (q + 1))}, which is more than ${cm(N)}.`],
-    [R(r, q), "The quotient and the remainder are switched."],
-    [R(q * 10, r), "The digits of the quotient are one place too far to the left."],
-  ];
-  return vq(level, question, R(q, r), [...first, ...shuffled(rnd, c)], how(x), extra);
-};
-const money = (q: Question): Question => ({ ...q, answer: `$${q.answer}`, right: `$${q.right}`, wrong: q.wrong.map((w) => ({ ...w, option: `$${w.option}` })) });
+import type { IntroPart, Question } from "../course";
+import { ownOne, own } from "../intro";
+import type { Thirds } from "../gk/shared";
+import { am, dd, type Dv, dv, eHow, type Es, es, fact, how, mk, money, parts, R, R10, rq, sQ, tm, two } from "./div05";
+import { EXTRA5, THIRD5 } from "./extra05";
+import { INTRO5 } from "./intro05";
+import { by, C, type Cand, cm, D, form, type Gen, mute, nq, P as E, Q6, re, type TCand, vq, who, X } from "./shared";
 
 // ======================= 5.1.1 division patterns over increasing place values =======================
-/** a basic fact: a × f, both 3 to 9 */
-const fact = (rnd: Rnd) => ({ a: int(rnd, 3, 9), f: int(rnd, 3, 9) });
 const Z = (q: number): Cand[] => [[q * 10, "That is one zero too many."], [q / 10, "That is one zero too few."], [q * 100, "That is two zeros too many."], [q / 100, "That is two zeros too few."]];
 const zHow = (N: number, d: number) => `Take one zero from each number: ${dv(N, d)} is the same as ${dv(N / 10, d / 10)}, which is ${cm(N / d)}.`;
 const paFact: Gen = (rnd, level) => {
@@ -135,7 +101,7 @@ const zwEach: Gen = (rnd, level) => {
 };
 const zwTimes: Gen = (rnd, level) => {
   const { N, d, q } = zn(rnd, [1000]), n = cm(N);
-  return nq(level, form(rnd, `A city marathon has ${n} runners. That is ${d} times as many runners as a school race has. How many runners does the school race have?`, `A national park has ${n} trees. That is ${d} times as many trees as a city park has. How many trees does the city park have?`), q,
+  return nq(level, form(rnd, N <= 50000 ? `A city marathon has ${n} runners. That is ${d} times as many runners as a school race has. How many runners does the school race have?` : `A big city library has ${n} books. That is ${d} times as many books as a small school library has. How many books does the small library have?`, `A national park has ${n} trees. That is ${d} times as many trees as a city park has. How many trees does the city park have?`), q,
     [[N - d, `"Times as many" means divide here, not subtract.`], [q * 10, `The zero of ${d} was not used.`], ...Z(q).slice(1)], `The smaller number times ${d} is ${n}. ${zHow(N, d)}`, q / 10);
 };
 const zwMore: Gen = (rnd, level) => {
@@ -158,25 +124,17 @@ const zwRate: Gen = (rnd, level) => {
 };
 
 // ======================= 5.2.1 estimate quotients: 2-digit divisors =======================
-type Es = { N: number; d: number; N0: number; d0: number; e: number; f: number; k: number };
-/** a division near a basic fact: d rounds to d0 tens, N is close to N0 = d0 × e, e = f × 10^k */
-const es = (rnd: Rnd, ks = [1, 2], sg = 0): Es => re(() => {
-  const d0 = int(rnd, 2, 9) * 10, f = int(rnd, 3, 9), k = pick(rnd, ks), e = f * 10 ** k, N0 = d0 * e;
-  const s1 = sg || pick(rnd, [1, -1]), s2 = sg ? -sg : pick(rnd, [1, -1]), d = d0 + s2 * int(rnd, 1, d0 < 40 ? 2 : 3), N = N0 + s1 * int(rnd, 3, Math.max(4, Math.round(N0 * 0.03)));
-  return N0 >= 1000 && N0 <= 65000 && N % 10 && N % d ? { N, d, N0, d0, e, f, k } : undefined;
-});
 /** the estimate's mistakes: all far from it, so no other estimate is as good */
 const sE = ({ N, d0, e, f, k }: Es): Cand[] => {
   const u = 10 ** k, t = (x: number): Cand => [x, `${tm(d0, x)} = ${cm(d0 * x)}, far from ${cm(N)}.`];
   return [[e * 10, "That is one zero too many."], [e / 10, "That is one zero too few."], t(Math.round(f * 1.6) * u), t(Math.round(f * 0.5) * u), t(f * 2 * u), t(Math.max(1, Math.round(f * 0.3)) * u)];
 };
-const eHow = (x: Es) => `${x.d} is close to ${x.d0}, and ${cm(x.N)} is close to ${cm(x.N0)}: ${dv(x.N0, x.d0)} = ${cm(x.e)}.`;
 const esQ: Gen = (rnd, level) => { const x = es(rnd); return nq(level, form(rnd, `Use compatible numbers to estimate ${dv(x.N, x.d)}. What is the estimate?`, `About how much is ${dv(x.N, x.d)}?`), x.e, sE(x), eHow(x), x.e); };
 const esDig: Gen = (rnd, level) => {
   const n = int(rnd, 1, 3), d = dd(rnd, 21, 89), q = int(rnd, n === 1 ? 4 : 10 ** (n - 1) + 2, 10 ** n - 1), N = d * q + int(rnd, 1, d - 1), g = (k: number) => `${k} digit${k === 1 ? "" : "s"}`;
   const lo = 10 ** (n - 1), hi = 10 ** n;
   return vq(level, form(rnd, `How many digits are in the whole-number part of ${dv(N, d)}?`, `Estimate ${dv(N, d)}. How many digits does the quotient have before the remainder?`), g(n),
-    [1, 2, 3, 4].filter((k) => k !== n).map((k): TCand => [g(k), k < n ? `The quotient is at least ${lo}, because ${tm(d, lo)} = ${cm(d * lo)}.` : `The quotient is less than ${cm(hi)}, because ${tm(d, hi)} = ${cm(d * hi)}.`]),
+    [1, 2, 3, 4].filter((k) => k !== n).map((k): TCand => [g(k), k < n ? `That is too few digits: the quotient is at least ${lo}.` : `That is too many digits: the quotient is less than ${cm(hi)}.`]),
     `${n > 1 ? `${tm(d, lo)} = ${cm(d * lo)} fits in ${cm(N)}, but ` : ""}${tm(d, hi)} = ${cm(d * hi)} is too much, so the quotient has ${g(n)}.`);
 };
 const esBet: Gen = (rnd, level) => {
@@ -209,16 +167,16 @@ const ewEach: Gen = (rnd, level) => {
 };
 const ewPack: Gen = (rnd, level) => {
   const x = es(rnd), n = cm(x.N), d = x.d;
-  return nq(level, form(rnd, `A factory puts ${d} marbles in each bag. About how many bags does it need for ${n} marbles?`, `Each page of an album holds ${d} stamps. About how many pages are needed for ${n} stamps?`, `A train car carries ${d} passengers. About how many cars are needed for ${n} passengers?`), x.e, sE(x), eHow(x), x.e);
+  return nq(level, form(rnd, `A factory puts ${d} marbles in each bag. About how many bags does it need for ${n} marbles?`, x.e < 100 ? `Each page of an album holds ${d} stamps. About how many pages are needed for ${n} stamps?` : `A print shop puts ${d} posters in each box. About how many boxes are needed for ${n} posters?`, x.e < 100 ? `A bus carries ${d} passengers. About how many buses are needed for ${n} passengers?` : `A toy maker puts ${d} beads in each kit. About how many kits can be made from ${n} beads?`), x.e, sE(x), eHow(x), x.e);
 };
 const ewWhich: Gen = (rnd, level) => {
   const x = es(rnd), { N, d, N0, d0, f, k } = x, n = cm(N), u = d0 * 10 ** k;
-  return vq(level, form(rnd, `${n} fans sit in ${d} equal sections of a stadium. Which division gives the best estimate of the fans in each section?`, `A farm packs ${n} carrots equally in ${d} crates. Which division gives the best estimate of the carrots in each crate?`), dv(N0, d0),
+  return vq(level, form(rnd, `${n} fans sit in ${d} sections of a stadium, about the same number in each. Which division gives the best estimate of the fans in each section?`, `A farm packs ${n} carrots in ${d} crates, about the same number in each. Which division gives the best estimate of the carrots in each crate?`), dv(N0, d0),
     [[dv(N0, d > d0 ? d0 + 10 : d0 - 10 || 30), `${d} is closer to ${d0}.`], [dv(N0 + u, d0), `${cm(N0 + u)} is farther from ${n} than ${cm(N0)} is.`], [dv(N0 - (f > 3 ? 2 : 1) * u, d0), `${cm(N0 - (f > 3 ? 2 : 1) * u)} is far from ${n}.`]], eHow(x));
 };
 const ewSum: Gen = (rnd, level) => {
   const x = es(rnd), A = re(() => { const a = Math.round(x.N / int(rnd, 3, 6)) + int(rnd, 1, 9); return a % 10 && (x.N - a) % 10 ? a : undefined; }), B = x.N - A;
-  return nq(level, form(rnd, `A bakery makes ${cm(A)} rolls in the morning and ${cm(B)} in the afternoon. It packs them in bags of ${x.d}. About how many bags does it need in all?`, `${cm(A)} children and ${cm(B)} adults visit a cave in groups of ${x.d}. About how many groups are there in all?`), x.e, sE(x), `${cm(A)} + ${cm(B)} = ${cm(x.N)}. ${eHow(x)}`, x.e);
+  return nq(level, form(rnd, `A bread factory makes ${cm(A)} rolls in the morning and ${cm(B)} in the afternoon. It packs them in bags of ${x.d}. About how many bags does it need in all?`, `In one year, ${cm(A)} children and ${cm(B)} adults visit a cave in groups of ${x.d}. About how many groups are there in all?`), x.e, sE(x), `${cm(A)} + ${cm(B)} = ${cm(x.N)}. ${eHow(x)}`, x.e);
 };
 const ewEnough: Gen = (rnd, level) => {
   const x = es(rnd, [1]), yes = rnd() < 0.5, need = yes ? x.e - 20 : x.e + 20, a = `${yes ? "Yes" : "No"}: there are about ${x.e} for each`;
@@ -234,8 +192,6 @@ const ewMore: Gen = (rnd, level) => {
 };
 
 // ======================= 5.3.1 divide by 2-digit numbers using models =======================
-const parts = (n: number) => String(n).split("").map((c, i, s) => Number(c) * 10 ** (s.length - 1 - i)).filter((x) => x > 0);
-const am = (q: number, d: number, o: Partial<CountPic & { kind: "amodel" }> = {}): CountPic => ({ kind: "amodel", top: parts(q), side: d, show: parts(q).map((p) => p * d), wide: true, ...o });
 /** quotients whose digits are not 0, so the model has a part for each place */
 const mq = (rnd: Rnd, lo: number, hi: number, rem = false) => re(() => { const x = mk(rnd, lo, hi, 200, 9500, rem, 12, 79); return /0/.test(String(x.q)) ? undefined : x; });
 const mHow = ({ N, d, q }: Dv) => `${parts(q).map((p) => `${tm(d, p)} = ${cm(d * p)}`).join(", ")}: the parts make ${cm(N)}, and the tops make ${cm(q)}.`;
@@ -332,7 +288,7 @@ const d3Dvd: Gen = (rnd, level) => {
 // ======================= 5.5.2 divide 2-digit and 3-digit numbers by 2-digit numbers: word problems =======================
 const w3Each: Gen = (rnd, level) => {
   const x = mk(rnd, 12, 45, 200, 999, false, 12, 48), { N, d } = x;
-  return nq(level, form(rnd, `A marching band of ${N} musicians stands in ${d} equal rows. How many musicians are in each row?`, `A hotel shares ${N} towels equally among ${d} rooms. How many towels does each room get?`, `A game designer puts ${N} hidden stars in ${d} levels, the same number in each. How many stars are in each level?`), x.q, sQ(x), how(x));
+  return nq(level, form(rnd, `At a big show, ${N} dancers stand in ${d} equal rows. How many dancers are in each row?`, `A school shares ${N} pencils equally among ${d} classes. How many pencils does each class get?`, `A game designer puts ${N} hidden stars in ${d} levels, the same number in each. How many stars are in each level?`), x.q, sQ(x), how(x));
 };
 const w3Times: Gen = (rnd, level) => {
   const x = mk(rnd, 12, 48, 200, 999, false, 12, 36), { N, d } = x, [a, b] = two(rnd);
@@ -340,8 +296,8 @@ const w3Times: Gen = (rnd, level) => {
 };
 const w3Up: Gen = (rnd, level) => {
   const x = mk(rnd, 6, 24, 150, 990, true, 24, 58), { N, d, q, r } = x;
-  return nq(level, form(rnd, `${N} students go to a science fair by bus. Each bus holds ${d} students. How many buses are needed for all of them?`, `A museum hangs ${N} photos on boards that hold ${d} photos each. How many boards are needed for all the photos?`, `A choir of ${N} singers sleeps in cabins for ${d} people. How many cabins are needed for everyone?`), q + 1,
-    [[q, `${r} are still left, and they need one more.`], [r, "That is the remainder."], [q + 2, "One more is enough for the ones that are left."], [q - 1, `${tm(d, q - 1)} = ${d * (q - 1)}: many are left out.`], [q + 11, "Check the division: that is 10 too many."]], `${dv(N, d)} = ${R(q, r)}: ${q} full ones, and one more for the ${r} that are left, ${q + 1}.`);
+  return nq(level, form(rnd, `${N} students go to a science fair by bus. Each bus holds ${d} students. How many buses are needed for all of them?`, `A museum hangs ${N} photos on boards that hold ${d} photos each. How many boards are needed for all the photos?`, `A library packs ${N} old books in boxes that hold ${d} books each. How many boxes are needed for all the books?`), q + 1,
+    [[q, `${r} are still left, and they need one more.`], [r, "That is the remainder."], [q + 2, "One more is enough for the ones that are left."], [q - 1, `${tm(d, q - 1)} = ${d * (q - 1)}: many are left out.`], [q + 11, "Check the division: that is 10 too many."]], `${dv(N, d)} = ${R(q, r)}: ${q} full ones, and one more for the ${r} that are left: ${q + 1}.`);
 };
 const w3Left: Gen = (rnd, level) => {
   const x = mk(rnd, 8, 38, 200, 999, true, 14, 48), { N, d, q, r } = x;
@@ -355,7 +311,7 @@ const w3Fill: Gen = (rnd, level) => {
 };
 const w3Two: Gen = (rnd, level) => {
   const { N, d, q, k, n } = re(() => { const x = mk(rnd, 12, 36, 200, 990, false, 14, 45), k = int(rnd, 4, 9); return x.N % k === 0 && x.N / k !== x.d && x.N / k >= 25 ? { ...x, k, n: x.N / k } : undefined; });
-  return nq(level, form(rnd, `A store gets ${k} crates of ${n} oranges and packs them all in bags of ${d}. How many bags does it fill?`, `A teacher opens ${k} packs of ${n} cards and deals them all out in sets of ${d}. How many sets are there?`), q,
+  return nq(level, form(rnd, `A store gets ${k} crates of ${n} oranges and packs them all in bags of ${d}. How many bags does it fill?`, `A teacher opens ${k} boxes of ${n} craft sticks and puts them all in sets of ${d}. How many sets are there?`), q,
     [[N, `That is how many there are in all; divide by ${d} next.`], [k * d, `Multiply ${k} by ${n} first, then divide by ${d}.`], ...sQ({ N, d, q, r: 0 })], `${tm(k, n)} = ${N}, and ${dv(N, d)} = ${q}.`);
 };
 
@@ -364,7 +320,7 @@ const PLN = ["ones", "tens", "hundreds", "thousands"];
 const d4Place: Gen = (rnd, level) => {
   const h = rnd() < 0.5, { N, d } = h ? mk(rnd, 112, 680, 1500, 9900, true) : mk(rnd, 21, 98, 1200, 9000, true, 23), k = h ? 2 : 1, H = Math.floor(N / 100), T = Math.floor(N / 10);
   return vq(level, form(rnd, `In ${dv(N, d)}, where does the first digit of the quotient go?`, `Where do you write the first digit of the quotient in ${dv(N, d)}?`), `In the ${PLN[k]} place`,
-    PLN.map((p, i): TCand => [`In the ${p} place`, i < k ? `${d} already goes into ${h ? `${H} hundreds` : `${T} tens`}.` : i === 2 ? `${H} hundreds are fewer than ${d}, so no group gets a hundred.` : `The first ${h ? "digit" : "digits"} of ${cm(N)} cannot be shared among ${d} groups.`]).filter((_, i) => i !== k),
+    PLN.map((p, i): TCand => [`In the ${p} place`, i < k ? `${d} already goes into ${h ? `${H} hundreds` : `${T} tens`}.` : i === 2 ? `${H} hundreds are fewer than ${d}, so no group gets a hundred.` : `${Math.floor(N / 1000)} thousand${N < 2000 ? " is" : "s are"} fewer than ${d}, so no group gets a thousand.`]).filter((_, i) => i !== k),
     h ? `${H} hundreds can be shared among ${d} groups, so the quotient starts in the hundreds place.` : `${H} hundreds are fewer than ${d}, but ${T} tens are enough, so the quotient starts in the tens place.`);
 };
 const d4Ex: Gen = (rnd, level) => { const x = mk(rnd, 23, 98, 1100, 9500, false, 13); return nq(level, form(rnd, `What is ${dv(x.N, x.d)}?`, `Divide ${cm(x.N)} by ${x.d}. What is the quotient?`), x.q, sQ(x), how(x)); };
@@ -486,7 +442,7 @@ const w4Extra: Gen = (rnd, level) => {
 const w4Up: Gen = (rnd, level) => {
   const x = mk(rnd, 23, 95, 1200, 7000, true, 24, 78), { N, d, q, r } = x, n = cm(N);
   return nq(level, form(rnd, `${n} fans travel to a final by bus. Each bus holds ${d} fans. How many buses are needed for all of them?`, `A bakery has ${n} rolls to deliver in boxes of ${d}. How many boxes are needed for all the rolls?`, `A photographer stores ${n} photos in albums that hold ${d} photos each. How many albums are needed for all the photos?`), q + 1,
-    [[q, `${r} are still left, and they need one more.`], [q + 11, "Check the division: that is 10 too many."], [q - 9, "Check the division: that is 10 too few."], [q + 2, "One more is enough for the ones that are left."], [r, "That is the remainder."]], `${dv(N, d)} = ${R(q, r)}: ${q} full ones, and one more for the ${r} that are left, ${q + 1}.`);
+    [[q, `${r} are still left, and they need one more.`], [q + 11, "Check the division: that is 10 too many."], [q - 9, "Check the division: that is 10 too few."], [q + 2, "One more is enough for the ones that are left."], [r, "That is the remainder."]], `${dv(N, d)} = ${R(q, r)}: ${q} full ones, and one more for the ${r} that are left: ${q + 1}.`);
 };
 const w4Rest: Gen = (rnd, level) => {
   const x = mk(rnd, 23, 88, 1100, 5000, false, 14, 48), { N, d, q } = x, F = 25 * int(rnd, 9, 34), T = N + F;
@@ -502,7 +458,7 @@ const w4Left: Gen = (rnd, level) => {
 // ======================= 5.8.2 multi-step word problems: multiplicative comparison =======================
 const mcAll: Gen = (rnd, level) => {
   const x = mk(rnd, 14, 68, 250, 1900, false, 12, 36), { N, d, q } = x, [a, b] = two(rnd), A = N + q;
-  return nq(level, form(rnd, `${a} has ${cm(N)} points in a game. That is ${d} times as many as ${b} has. How many points do they have together?`, `A train carries ${cm(N)} people. That is ${d} times as many as a van fleet carries. How many people do they carry together?`), A,
+  return nq(level, form(rnd, `${a} has ${cm(N)} points in a game. That is ${d} times as many as ${b} has. How many points do they have together?`, `A train carries ${cm(N)} people. That is ${d} times as many as a bus carries. How many people do they carry together?`), A,
     [[q, "That is only the smaller number."], [N, "That is only the greater number."], [N - q, "That is the difference, not the total."], [N + d, `Divide by ${d} first: ${d} is not the smaller number.`], [N * d, `The ${cm(N)} is the greater number already.`]], `${dv(N, d)} = ${q}, and ${cm(N)} + ${q} = ${cm(A)}.`, 10);
 };
 const mcMore: Gen = (rnd, level) => {
@@ -527,7 +483,7 @@ const mcTog: Gen = (rnd, level) => {
 };
 const mcHow: Gen = (rnd, level) => {
   const { N, d, q, A, B } = re(() => { const x = mk(rnd, 12, 48, 500, 3000, false, 14, 78), A = Math.round(x.N / int(rnd, 2, 4)) + int(rnd, 1, 40); return A % x.d ? { ...x, A, B: x.N - A } : undefined; }), [a, b] = two(rnd);
-  return nq(level, form(rnd, `${a} scores ${cm(A)} points on Friday and ${cm(B)} points on Saturday. ${b} scores ${d} points in all. ${a}'s total is how many times as many as ${b}'s total?`, `A zoo sells ${cm(A)} tickets online and ${cm(B)} tickets at the gate. A small museum sells ${d} tickets in all. The zoo's total is how many times as many as the museum's total?`), q,
+  return nq(level, form(rnd, `${a} scores ${cm(A)} points on Friday and ${cm(B)} points on Saturday. ${b} scores ${d} points in all. How many times as many points does ${a} score as ${b}?`, `A zoo sells ${cm(A)} tickets online and ${cm(B)} tickets at the gate. A small museum sells ${d} tickets in all. How many times as many tickets does the zoo sell as the museum?`), q,
     [[N - d, "How many times as many means divide, not subtract."], [Math.floor(A / d), "Add both numbers of the greater total first."], [Math.floor(B / d), "Add both numbers of the greater total first."], ...sQ({ N, d, q, r: 0 })], `${cm(A)} + ${cm(B)} = ${cm(N)}, and ${dv(N, d)} = ${q}.`);
 };
 
@@ -548,31 +504,16 @@ const T5 = {
   w4: Q6(w4Each, w4Cost, w4Extra, w4Up, w4Rest, w4Left),
   mc: Q6(mcAll, mcMore, mcShare, mcRate, mcTog, mcHow),
 };
-const IM: Record<keyof typeof T5, IntroPart[]> = {
-  pa: I("Division patterns", "Start with a basic fact, such as 16 divided by 2 is 8. If only the dividend becomes 10 times as great, so does the quotient: 160 divided by 2 is 80. If only the divisor becomes 10 times as great, the quotient is divided by 10: 160 divided by 20 is 8. If both grow 10 times, the quotient stays the same. A smaller divisor makes a greater quotient. With a power of ten, find the number first: 16 times 10 to the third is 16,000. To find a missing dividend, multiply the quotient by the divisor.", "16,000 divided by 20 is the same as 1,600 divided by 2: 800."),
-  ze: I("Numbers ending in zeros", "Dividing both numbers by 10 does not change the quotient, so you can take one zero from each: 1,800 divided by 20 is the same as 180 divided by 2, which is 90. Take the same number of zeros from both. Be careful when the basic fact has its own zero: 10 divided by 2 is 5, so 1,000 divided by 20 is 50. With a divisor such as 11, use a fact you know: 11 times 6 is 66, so 6,600 divided by 11 is 600. To compare two quotients, find both, then subtract.", "Check with multiplication: 20 times 90 is 1,800."),
-  zw: I("Stories with zeros", "Equal groups mean division: the total divided by how many groups, or by how many in each group. 1,400 chairs in 20 equal rows: 140 divided by 2 is 70 in each row. If the greater number is 20 times as many as the smaller one, divide to find the smaller one. Some stories have two steps. Add first when two amounts are packed together. For several minutes, find one minute first, then multiply. For how many more, find both quotients, then subtract.", "1,800 pages in 20 minutes is 90 a minute, so 180 pages in 2 minutes."),
-  es: I("Estimate quotients", "Compatible numbers are easy to divide. For 1,257 divided by 41, 41 is close to 40 and 1,257 is close to 1,200, so the quotient is about 30. Choose the closest numbers that make a basic fact. To see how many digits the quotient has, multiply the divisor by 10 and by 100 and compare. If the dividend was rounded down and the divisor up, the exact quotient is more than the estimate; if it was the other way, it is less. An answer far from the estimate is not reasonable.", "1,257 is between 41 times 30, 1,230, and 41 times 40, 1,640."),
-  ew: I("About how many?", "The word about asks for an estimate. Find what is divided and how many groups there are, then use close numbers that make a basic fact. 2,075 cans on 51 shelves: 2,000 divided by 50 is about 40 on each shelf. If two amounts are packed together, add them first. To see if there is enough, compare the estimate for each one with what each one needs. For about how many more, estimate both quotients, then subtract the estimates.", "1,193 pens in boxes of 58: 1,200 divided by 60, about 20 boxes."),
-  md: I("Division on an area model", "In a division model the divisor is at the side, the parts of the dividend are inside and the quotient is on top. For 208 divided by 16, 10 groups of 16 are 160, and 3 more groups are 48. The parts 160 and 48 make 208, so the quotient is 10 and 3 together, 13. A number on top is the part below it divided by the side. Split the dividend, never the divisor. If the parts make less than the dividend, what is missing is the remainder.", "215 divided by 16: the parts use 208, and 7 is left: 13 R 7."),
-  pq: I("Partial quotients", "Take away easy groups of the divisor again and again, then add how many groups you took. For 299 divided by 23: 10 groups of 23 are 230, and 69 is left. 3 groups of 23 are 69, and nothing is left. The quotient is 10 and 3 together, 13. A good first partial quotient is the greatest multiple of 10 that still fits. Go on until what is left is less than the divisor: that is the remainder.", "310 divided by 23: 10 groups, then 3 groups, and 11 is left: 13 R 11."),
-  d3: I("Divide by a two-digit number", "Share the tens first, then the ones. For 187 divided by 17: 18 tens shared among 17 groups give 1 ten each, and 1 ten is left. Trade it: 17 ones give 1 one each. The quotient is 11. If something is left at the end, it is the remainder, and it must be less than the divisor: 190 divided by 17 is 11 R 3. To check, multiply the divisor by the quotient and add the remainder. That also finds a missing dividend.", "93 divided by 41: 2 groups are 82, and 11 is left: 2 R 11."),
-  w3: I("What does the remainder mean?", "Divide, then read the question again. 125 people in vans for 11: the quotient is 11 and 4 people are left. Everyone needs a seat, so 12 vans are needed. If the question asks what is left over, the answer is the remainder, 4. If it asks how many more fill the last van, take the remainder from 11: 7. If one number is 11 times as many as another, divide to find the smaller one. When there are packs first, multiply, then divide.", "3 packs of 44 cards in sets of 12: 132 cards, 11 sets."),
-  d4: I("Greater dividends", "Find where the quotient starts. For 1,342 divided by 11, 13 hundreds can be shared among 11 groups, so it starts in the hundreds place: 1 hundred each, and 2 hundreds are left. Trade them: 24 tens give 2 tens each, and 2 tens are left. 22 ones give 2 each: 122. If a place gets nothing, write a 0: 1,133 divided by 11 is 103. When the divisor is missing, divide the dividend by the quotient. The remainder is less than the divisor.", "1,140 divided by 11: 103 groups use 1,133, so 103 R 7."),
-  aj: I("Fix a trial quotient", "Rounding the divisor gives a first try, and it may be off. For 170 divided by 19, try 9: 9 times 19 is 171, more than 170, so 9 is too big. Go down to 8: 152, and 18 is left, less than 19, so 8 is right. If what is left is as big as the divisor or bigger, the try is too small: go up. The best multiple of the divisor is the closest one that does not go over. With a remainder that is too big, take out more groups and add them to the quotient.", "170 divided by 19 is 8 R 18, not 7 R 37."),
-  cs: I("Fill in the blank", "Multiplication and division undo each other. A missing dividend is the quotient times the divisor: what divided by 11 is 13? 11 times 13 is 143. A missing divisor is the dividend divided by the quotient. With a remainder, take it away first, then divide. A missing remainder is what is left after the full groups. If both sides have an operation, find the side you know, then make the other side equal to it.", "143 divided by 11 is 10 and 3 together, so 10 plus 3 fills it."),
-  cn: I("Numbers for a quotient", "To find two numbers with a given quotient, multiply: the smaller number times the quotient must give the greater one. For a quotient of 12, 11 times 12 is 132, so 132 and 11 work. Use an estimate or the last digits to leave out pairs quickly. With a remainder, multiply and then add it. To see if a quotient is between two tens, multiply the divisor by both tens. A greater dividend does not always give a greater quotient: look at the divisor too.", "137 divided by 11 is 12 R 5: 11 times 12, plus 5."),
-  w4: I("Make sense of the problem", "Ask what you know, what you need, and which numbers matter. A story can have a number you do not need, such as how many doors a hall has. 1,243 seats in 11 rows are 113 in each row, however many doors there are. If some money is spent first, subtract it, then divide the rest. If everyone needs a place and some are left over, one more bus or box is needed. When a plan does not work, try another one, and check with multiplication.", "$1,000, minus $120, is $880: 80 tickets at $11."),
-  mc: I("Times as many, step by step", "Draw one part for the smaller number. If the greater one is 11 times as many, it has 11 parts. If the greater number is 132, one part is 132 divided by 11, which is 12. Together they have 12 more than 132, and the difference is 12 less than 132. If you know only the total, it has 11 parts and 1 more, 12 parts in all, so divide by 12. If the greater one is shared, multiply first, then divide.", "144 in all, one has 11 times as many: 144 divided by 12 is 12."),
-};
-/** No whole number of 100 or more written in an introduction is one of the chapter's answers. */
-const ban = (ps: IntroPart[], quiz: GkChapter["quiz"]): GkChapter["quiz"] => {
-  const w = new Set(ps.flatMap((p) => [...p.text.replace(/(\d),(?=\d{3})/g, "$1").matchAll(/\d+/g)].map((x) => x[0]).filter((x) => Number(x) >= 100)));
-  const bad = (q: Question) => w.has(q.answer.replace(/[$,]/g, ""));
-  return (rnd) => re(() => { const qs = quiz(rnd); return qs.some(bad) ? undefined : qs; });
-};
 let J = 80;
-const CH = (id: string, k: keyof typeof T5): GkChapter => { J++; return C(id, IM[k], ban(IM[k], by(J, T5[k]))); };
+type Key = keyof typeof T5;
+/** Each of these makers reads the seed with a stride of its own (t03.ts says why). */
+const one = (intro: IntroPart[], n: number, f: (rnd: Rnd) => Question) => ownOne(intro, (rnd) => mute(f(() => { for (let i = 1; i < n; i++) rnd(); return rnd(); })));
+/** A chapter: its introduction, its questions without those the introduction works out, its extra ones. */
+const CH = (id: string, k: Key): GkChapter => {
+  J++;
+  const i = INTRO5[k], third: Thirds | undefined = THIRD5[k];
+  return { ...C(id, i, own(i, by(J, T5[k]))), extra: one(i, 2 + (J % 7), EXTRA5[k]), ...(third ? { third: Object.fromEntries(Object.entries(third).map(([l, f], n) => [l, one(i, 9 + 3 * n + (J % 3), f)])) } : {}) };
+};
 export const CHAPTERS: GkChapter[] = [
   CH("5.1.1", "pa"), CH("5.1.2", "ze"), CH("5.1.3", "zw"),
   CH("5.2.1", "es"), CH("5.2.2", "ew"),

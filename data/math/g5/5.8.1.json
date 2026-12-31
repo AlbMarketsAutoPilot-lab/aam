@@ -6,12 +6,43 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Make sense of the problem",
-      "text": "Ask what you know, what you need, and which numbers matter. A story can have a number you do not need, such as how many doors a hall has. 1,243 seats in 11 rows are 113 in each row, however many doors there are. If some money is spent first, subtract it, then divide the rest. If everyone needs a place and some are left over, one more bus or box is needed. When a plan does not work, try another one, and check with multiplication."
+      "heading": "Be a detective",
+      "text": "In a longer story there is more than one number, and not every number is important. A detective does not start to calculate at once. A detective asks questions.\n1. What do I want to know?\n2. What do I know already?\n3. What do I have to find out first?\n4. Which numbers do not matter?\nThen make a plan, calculate, and look back. If your plan does not work, that is no problem. Try another one!"
     },
     {
-      "heading": "Example",
-      "text": "$1,000, minus $120, is $880: 80 tickets at $11."
+      "heading": "Example 1: A number you do not need",
+      "text": "A stadium has 7,412 seats in 68 equal rows and 9 gates. How many seats are in each row?\n1. You want to know the seats in one row.\n2. You need the seats and the rows. The gates do not change anything.\n3. 7,412 ÷ 68 = **109** seats.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Everyone needs a place",
+      "text": "3,205 visitors take a boat trip. Each boat holds 31 visitors. How many boats are needed for all of them?\n1. 31 × 103 = 3,193, and 3,205 − 3,193 = 12. So 103 boats are full, and 12 visitors are left.\n2. They need a boat, too: **104** boats.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Something is paid first",
+      "text": "A museum has $4,000. It pays $340 for paint and spends the rest on frames at $30 each. How many frames does it buy?\n1. The paint is paid first: 4,000 − 340 = 3,660. That is the money for the frames.\n2. 3,660 ÷ 30 = **122** frames.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Two kinds of things",
+      "text": "A gym buys 15 mats at $64 each and some balls at $22 each. It pays $3,380 in all. How many balls does it buy?\n1. You want to know the number of balls. For that you need the money that was spent on balls.\n2. For that you need the money for the mats: 15 × 64 = 960.\n3. Now go forward again. For the balls: 3,380 − 960 = 2,420.\n4. 2,420 ÷ 22 = **110** balls.\nLook how the plan was made: from the question backward to what is known. Then you calculate forward.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- Do not divide the total at once when a part of it belongs to something else.\n- A result in the middle is not the answer. $2,420 is money, but the question asks for balls.\n- The remainder can be the answer, or it can mean one more. Read the question again.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Tell the story again with your answer in it. 110 balls at $22 are $2,420, and the mats are $960. Together that is $3,380. It fits!",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Ask what you want to know, and go back from there.\n- Leave out numbers that do not matter.\n- Check by telling the story with your answer.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -91,18 +122,18 @@
           "wrong": [
             {
               "option": "80",
-              "text": "11 are still left, and they need one more. 5,371 ÷ 67 = 80 R 11: 80 full ones, and one more for the 11 that are left, 81."
+              "text": "11 are still left, and they need one more. 5,371 ÷ 67 = 80 R 11: 80 full ones, and one more for the 11 that are left: 81."
             },
             {
               "option": "71",
-              "text": "Check the division: that is 10 too few. 5,371 ÷ 67 = 80 R 11: 80 full ones, and one more for the 11 that are left, 81."
+              "text": "Check the division: that is 10 too few. 5,371 ÷ 67 = 80 R 11: 80 full ones, and one more for the 11 that are left: 81."
             },
             {
               "option": "11",
-              "text": "That is the remainder. 5,371 ÷ 67 = 80 R 11: 80 full ones, and one more for the 11 that are left, 81."
+              "text": "That is the remainder. 5,371 ÷ 67 = 80 R 11: 80 full ones, and one more for the 11 that are left: 81."
             }
           ],
-          "right": "81. 5,371 ÷ 67 = 80 R 11: 80 full ones, and one more for the 11 that are left, 81.",
+          "right": "81. 5,371 ÷ 67 = 80 R 11: 80 full ones, and one more for the 11 that are left: 81.",
           "shuffle": true
         },
         {

@@ -6,12 +6,76 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Division on an area model",
-      "text": "In a division model the divisor is at the side, the parts of the dividend are inside and the quotient is on top. For 208 divided by 16, 10 groups of 16 are 160, and 3 more groups are 48. The parts 160 and 48 make 208, so the quotient is 10 and 3 together, 13. A number on top is the part below it divided by the side. Split the dividend, never the divisor. If the parts make less than the dividend, what is missing is the remainder."
+      "heading": "Division is a missing side",
+      "text": "You know the area model from multiplication: the sides are the factors, and the area is the product. In a division you know the area and one side. You are looking for the other side!\n- The divisor is at the side.\n- The dividend is the whole area inside.\n- The quotient is on top."
     },
     {
-      "heading": "Example",
-      "text": "215 divided by 16: the parts use 208, and 7 is left: 13 R 7."
+      "heading": "Build it in parts",
+      "text": "Let us find 228 ÷ 19. How long must the top be?\n1. Start with an easy part: 10 groups of 19 are 190. That fits in 228.\n2. What is left? 228 − 190 = 38.\n3. 38 is 2 groups of 19.\n4. The top is 10 and 2, so 228 ÷ 19 = **12**."
+    },
+    {
+      "heading": "Example 1: Read a finished model",
+      "text": "Look at the picture. Which division does it show?\n1. The side is 21, so the divisor is 21.\n2. The parts inside make the dividend: 2,100 + 210 + 63 = 2,373.\n3. The parts on top make the quotient: 100 + 10 + 3 = 113.\n4. The model shows 2,373 ÷ 21 = **113**.",
+      "kind": "example",
+      "pic": {
+        "kind": "amodel",
+        "top": [
+          100,
+          10,
+          3
+        ],
+        "side": 21,
+        "show": [
+          2100,
+          210,
+          63
+        ],
+        "wide": true
+      }
+    },
+    {
+      "heading": "Example 2: Find a missing number",
+      "text": "Every part inside is the number above it times the side.\n- Missing inside? Multiply. Above it is 10, at the side is 21: 10 × 21 = 210.\n- Missing on top? Divide. Inside is 63, at the side is 21: 63 ÷ 21 = 3.\n- Missing at the side? Divide, too. Inside is 210, on top is 10: 210 ÷ 10 = 21.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Two numbers are missing",
+      "text": "The top of a model has 20 and 5. The side is missing. Inside, the part under the 20 is 1,020, and the part under the 5 is missing, too. What is the dividend?\n1. Start where you know two numbers of one part: 20 on top and 1,020 inside. The side is 1,020 ÷ 20 = 51.\n2. Now the other part: 5 × 51 = 255.\n3. The dividend is everything inside: 1,020 + 255 = **1,275**.",
+      "kind": "example",
+      "pic": {
+        "kind": "amodel",
+        "top": [
+          20,
+          5
+        ],
+        "side": 51,
+        "show": [
+          1020,
+          null
+        ],
+        "wide": true,
+        "askSide": true
+      }
+    },
+    {
+      "heading": "Example 4: Something is left over",
+      "text": "235 is divided by 19. The model has 10 and 2 on top. Its parts are 190 and 38.\n1. The parts use 190 + 38 = 228.\n2. 235 − 228 = 7 is left. It is less than 19, so no more group fits.\n3. 235 ÷ 19 = **12 R 7**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- Split the dividend, never the divisor. 228 ÷ 19 is (190 ÷ 19) + (38 ÷ 19). It is not 228 ÷ 10 and 228 ÷ 9.\n- One number on top is not yet the quotient. Add all of them.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Add the parts inside. Together with what is left over, they must make the dividend.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Side: divisor. Inside: dividend. Top: quotient.\n- Inside = top × side, for every part.\n- Start with the part where you know two numbers.",
+      "kind": "sum"
     }
   ],
   "sets": [

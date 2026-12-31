@@ -6,12 +6,47 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Greater dividends",
-      "text": "Find where the quotient starts. For 1,342 divided by 11, 13 hundreds can be shared among 11 groups, so it starts in the hundreds place: 1 hundred each, and 2 hundreds are left. Trade them: 24 tens give 2 tens each, and 2 tens are left. 22 ones give 2 each: 122. If a place gets nothing, write a 0: 1,133 divided by 11 is 103. When the divisor is missing, divide the dividend by the quotient. The remainder is less than the divisor."
+      "heading": "Greater numbers, same steps",
+      "text": "A four-digit dividend needs no new method. You share place by place, as before. There is only one question more at the beginning: where does the quotient start?"
     },
     {
-      "heading": "Example",
-      "text": "1,140 divided by 11: 103 groups use 1,133, so 103 R 7."
+      "heading": "Where does the first digit go?",
+      "text": "Look at 9,744 ÷ 87.\n1. Can 9 thousands be shared among 87 groups? No, there are not enough.\n2. Can 97 hundreds be shared? Yes! So the first digit is in the hundreds place, and the quotient has three digits.\nNow look at 5,744 ÷ 87. 57 hundreds are not enough, but 574 tens are. The first digit is in the tens place, and the quotient has two digits."
+    },
+    {
+      "heading": "Example 1: Three digits",
+      "text": "What is 9,744 ÷ 87?\n1. 97 hundreds: 1 hundred for each group. 97 − 87 = 10 hundreds are left.\n2. 10 hundreds are 100 tens, and 4 more make 104 tens: 1 ten for each. 104 − 87 = 17 tens are left.\n3. 17 tens are 170 ones, and 4 more make 174 ones. 87 × 2 = 174, so 2 for each, and nothing is left.\n4. 9,744 ÷ 87 = **112**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A place gets nothing",
+      "text": "What is 9,270 ÷ 89?\n1. 92 hundreds: 1 hundred for each, and 3 hundreds are left.\n2. 3 hundreds and 7 tens are 37 tens. That is not enough for 89 groups. Write a 0 in the tens place!\n3. 37 tens are 370 ones. 89 × 4 = 356, and 370 − 356 = 14 is left.\n4. 9,270 ÷ 89 = **104 R 14**.\nWithout the 0 the quotient would be 14. That is far too small: 14 × 89 is only 1,246.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The divisor is missing",
+      "text": "9,215 divided by a two-digit number is 97. What is the divisor?\nDivisor × quotient is the dividend, so divide by the quotient: 9,215 ÷ 97 = **95**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: The same number, another divisor",
+      "text": "A number divided by 91 is 107 R 9. What is the same number divided by 86?\n1. You cannot divide a number that you do not know. So find it first: 91 × 107 = 9,737, and 9,737 + 9 = 9,746.\n2. Now divide it by 86. 86 × 113 = 9,718, and 9,746 − 9,718 = 28.\n3. The quotient is **113 R 28**.\nA smaller divisor gives a greater quotient, so 113 is sensible.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- As soon as the quotient has started, every place gets a digit. If a place gets nothing, write a 0.\n- Check after each step: is what is left less than the divisor?",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Estimate first: 9,744 ÷ 87 is close to 9,900 ÷ 90 = 110. Then multiply back: 87 × 112 = 9,744.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Find the first place that can be shared. There the quotient starts.\n- Share, multiply, subtract, trade. Then the next place.\n- No group gets anything? Write a 0.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -33,7 +68,7 @@
             },
             {
               "option": "In the thousands place",
-              "text": "The first digits of 7,914 cannot be shared among 84 groups. 79 hundreds are fewer than 84, but 791 tens are enough, so the quotient starts in the tens place."
+              "text": "7 thousands are fewer than 84, so no group gets a thousand. 79 hundreds are fewer than 84, but 791 tens are enough, so the quotient starts in the tens place."
             }
           ],
           "right": "In the tens place. 79 hundreds are fewer than 84, but 791 tens are enough, so the quotient starts in the tens place."

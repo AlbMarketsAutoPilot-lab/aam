@@ -6,12 +6,52 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Estimate quotients",
-      "text": "Compatible numbers are easy to divide. For 1,257 divided by 41, 41 is close to 40 and 1,257 is close to 1,200, so the quotient is about 30. Choose the closest numbers that make a basic fact. To see how many digits the quotient has, multiply the divisor by 10 and by 100 and compare. If the dividend was rounded down and the divisor up, the exact quotient is more than the estimate; if it was the other way, it is less. An answer far from the estimate is not reasonable."
+      "heading": "Close is good enough",
+      "text": "How much is 6,543 ÷ 62? Before you start to work with paper and pencil, it helps to know about how great the answer is. Then a mistake with a zero cannot fool you."
     },
     {
-      "heading": "Example",
-      "text": "1,257 is between 41 times 30, 1,230, and 41 times 40, 1,640."
+      "heading": "Compatible numbers",
+      "text": "Numbers that are easy to divide are called compatible numbers. They come from a basic fact. For 6,543 ÷ 62 they are 6,600 and 60, because 66 ÷ 6 = 11.\n1. Round the divisor to the nearest ten: 62 is close to 60.\n2. Find a number close to the dividend that you can easily divide by 60. 6,600 is very close to 6,543.\n3. Divide: 6,600 ÷ 60 = **110**. So 6,543 ÷ 62 is about 110.\nWhy not just round 6,543 to 6,500? Because 65 ÷ 6 is no basic fact. Compatible numbers do not have to be the nearest round numbers. They have to be close and easy."
+    },
+    {
+      "heading": "Example 1: How many digits?",
+      "text": "How many digits does the quotient 1,357 ÷ 24 have before the remainder?\n1. Try 10 groups: 24 × 10 = 240. That fits in 1,357.\n2. Try 100 groups: 24 × 100 = 2,400. That is too much.\n3. So the quotient is at least 10 and less than 100. It has two digits.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Between which tens?",
+      "text": "Go on with 1,357 ÷ 24.\n1. 24 × 50 = 1,200, which fits.\n2. 24 × 60 = 1,440, which is too much.\n3. The quotient is between 50 and 60.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Is the exact quotient more or less?",
+      "text": "Someone estimates 6,543 ÷ 62 with 6,600 ÷ 60 = 110. Is the exact quotient more or less than 110?\n1. The dividend was made greater: really there is less to share.\n2. The divisor was made smaller: really there are more groups.\n3. Less to share and more groups: both make the quotient smaller. So the exact quotient is less than 110.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Use an estimate to find a mistake",
+      "text": "A student writes 6,572 ÷ 62 = 16. Can that be right? The estimate is about 110, so 16 is far too small. The student lost a 0: the quotient is 106.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The dividend is missing",
+      "text": "Rounding the divisor and using a basic fact, the estimate for ___ ÷ 58 is 110. Which number can go in the blank: 5,430 or 6,570?\n1. 58 is close to 60.\n2. Go back with multiplication: 60 × 110 = 6,600. The dividend must be close to 6,600.\n3. 6,570 is close to it. 5,430 is not: it would give an estimate of about 90.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- One zero more or less makes the estimate 10 times too great or too small. Multiply back to be sure.\n- An estimate is not the exact answer. Write \"about\".",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Multiply your estimate by the rounded divisor. Is the product close to the dividend? 110 × 60 = 6,600 is close to 6,543. Good.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Round the divisor, then look for a basic fact close to the dividend.\n- Multiply the divisor by 10 and by 100 to find the number of digits.\n- An answer that is far from the estimate is wrong.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -47,15 +87,15 @@
           "wrong": [
             {
               "option": "2 digits",
-              "text": "The quotient is less than 10, because 37 × 10 = 370. 37 × 10 = 370 is too much, so the quotient has 1 digit."
+              "text": "That is too many digits: the quotient is less than 10. 37 × 10 = 370 is too much, so the quotient has 1 digit."
             },
             {
               "option": "3 digits",
-              "text": "The quotient is less than 10, because 37 × 10 = 370. 37 × 10 = 370 is too much, so the quotient has 1 digit."
+              "text": "That is too many digits: the quotient is less than 10. 37 × 10 = 370 is too much, so the quotient has 1 digit."
             },
             {
               "option": "4 digits",
-              "text": "The quotient is less than 10, because 37 × 10 = 370. 37 × 10 = 370 is too much, so the quotient has 1 digit."
+              "text": "That is too many digits: the quotient is less than 10. 37 × 10 = 370 is too much, so the quotient has 1 digit."
             }
           ],
           "right": "1 digit. 37 × 10 = 370 is too much, so the quotient has 1 digit."

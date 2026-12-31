@@ -13,7 +13,7 @@ type Maker = (rnd: Rnd) => Question;
 const clear = (rnd: Rnd, d: number, lo = 0, hi = Infinity) => re(() => { const n = nz(rnd, d); return n >= lo && n <= hi && !"456".includes(String(n)[1]) ? n : undefined; });
 /** Whole numbers as options. The answer is equally often the smallest, second, third or greatest: k slips are taken from below it,
  * the others from above; a plain "too much" or "too little" in steps of u fills in where a side has too few. */
-const wq = (rnd: Rnd, level: Level, question: string, ans: number, cands: Cand[], why: string, o: { f?: (v: number) => string; u?: number; pic?: CountPic } = {}): Question => {
+export const wq = (rnd: Rnd, level: Level, question: string, ans: number, cands: Cand[], why: string, o: { f?: (v: number) => string; u?: number; pic?: CountPic } = {}): Question => {
   const f = o.f ?? cm, u = o.u ?? 10 ** Math.max(0, dg(ans) - 2), ok = sh(rnd, cands.filter(([v], i) => v > 0 && v !== ans && Number.isInteger(v) && cands.findIndex(([w]) => w === v) === i));
   const lo = ok.filter(([v]) => v < ans), hi = ok.filter(([v]) => v > ans), has = (v: number) => ok.some(([w]) => w === v);
   for (const d of [...sh(rnd, [u, 2 * u]), 3 * u]) {
@@ -24,7 +24,7 @@ const wq = (rnd: Rnd, level: Level, question: string, ans: number, cands: Cand[]
   return vq(level, question, f(ans), [...lo.slice(0, k), ...hi.slice(0, 3 - k)].map(([v, x]): TCand => [f(v), x]), why, o.pic ? { pic: o.pic } : {});
 };
 /** Three of the slips for texts, in any order. */
-const tx = (rnd: Rnd, level: Level, question: string, answer: string, cands: TCand[], why: string) => tq(level, question, answer, sh(rnd, cands), why);
+export const tx = (rnd: Rnd, level: Level, question: string, answer: string, cands: TCand[], why: string) => tq(level, question, answer, sh(rnd, cands), why);
 /** which power of ten, 10 to 10,000 (and past it as options): the options are neighbors, k0 of them smaller than the answer */
 const tenQ = (level: Level, question: string, d: number, k0: number, say: (e: number) => string, why: string): Question => {
   const lo = d - k0;

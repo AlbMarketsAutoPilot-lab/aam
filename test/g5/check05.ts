@@ -145,7 +145,7 @@ export function checkT5(q: Question): boolean | null {
   if (/together\. /.test(Q)) return one(q, n[0] / (n[1] + 1));
   if (/together\?$/.test(Q)) return one(q, n[0] + n[0] / n[1]);
   if (/How many more (?:stamps|students)/.test(Q)) return one(q, n[0] - n[0] / n[1]);
-  if (/how many times as many/.test(Q)) return one(q, (n[0] + n[1]) / n[2]);
+  if (/how many times as many/i.test(Q)) return one(q, (n[0] + n[1]) / n[2]);
   if (/new machine make each|big oven bake each/.test(Q)) return one(q, (n[0] / n[1]) * n[2]);
   if (/city library has|big farm has/.test(Q)) return one(q, (n[0] * n[1]) / n[2]);
   if (/times as many/.test(Q)) return one(q, n[0] / n[1]);

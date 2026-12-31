@@ -6,12 +6,47 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Partial quotients",
-      "text": "Take away easy groups of the divisor again and again, then add how many groups you took. For 299 divided by 23: 10 groups of 23 are 230, and 69 is left. 3 groups of 23 are 69, and nothing is left. The quotient is 10 and 3 together, 13. A good first partial quotient is the greatest multiple of 10 that still fits. Go on until what is left is less than the divisor: that is the remainder."
+      "heading": "Take away what is easy",
+      "text": "A big division can feel like a mountain. Partial quotients let you climb it in steps that you choose yourself. You take away groups of the divisor, as many as you like at a time. You write down how many groups you took. At the end you add them.\n\"Partial\" means \"a part of\". Each step gives a part of the quotient."
     },
     {
-      "heading": "Example",
-      "text": "310 divided by 23: 10 groups, then 3 groups, and 11 is left: 13 R 11."
+      "heading": "Example 1: Step by step",
+      "text": "What is 1,824 ÷ 16?\n1. 100 groups of 16 are 1,600. 1,824 − 1,600 = 224 is left.\n2. 10 groups of 16 are 160. 224 − 160 = 64 is left.\n3. 4 groups of 16 are 64. 64 − 64 = 0. Nothing is left.\n4. Add the groups: 100 + 10 + 4 = **114**.\nSomeone else may take 50 groups, 50 groups, 14 groups. The quotient is the same, because it only counts how many groups there are in all. There is no single right way!",
+      "kind": "example"
+    },
+    {
+      "heading": "Make fewer steps",
+      "text": "The greater your first step, the faster you are done. Look for the greatest multiple of 10 that still fits. For 1,357 ÷ 24:\n- 24 × 50 = 1,200 fits.\n- 24 × 60 = 1,440 is too much.\nSo the best first partial quotient is 50."
+    },
+    {
+      "heading": "Example 2: With a remainder",
+      "text": "What is 1,357 ÷ 24?\n1. 50 groups are 1,200. 1,357 − 1,200 = 157 is left.\n2. 6 groups are 144. 157 − 144 = 13 is left.\n3. 13 is less than 24, so you stop. 1,357 ÷ 24 = **56 R 13**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Stopped too early",
+      "text": "A student divides 1,357 by 24, takes 50 groups and 4 groups and stops with 61 left.\n61 is not less than 24. More groups fit! 2 groups of 24 are 48, and 61 − 48 = 13. So the student must add 2 groups: 54 + 2 = 56, and 13 is left.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Go back to the dividend",
+      "text": "A number is divided by 31. The partial quotients are 100, 10 and 2, and 6 is left. What is the number?\n1. All the groups: 100 + 10 + 2 = 112.\n2. 112 groups of 31 are 112 × 31 = 3,472.\n3. The 6 that is left belongs to the number, too: 3,472 + 6 = **3,478**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- Subtract the product, not the number of groups. For 50 groups of 24, take away 1,200, not 50.\n- Do not forget any partial quotient when you add.\n- Stop only when less than one group is left.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Multiply the quotient by the divisor and add the remainder. 56 × 24 = 1,344, and 1,344 + 13 = 1,357. That is the dividend, so it is right.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Take away groups, write down how many, go on with what is left.\n- The quotient is the sum of all partial quotients.\n- The remainder is always less than the divisor.",
+      "kind": "sum"
     }
   ],
   "sets": [

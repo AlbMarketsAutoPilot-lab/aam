@@ -6,12 +6,47 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "About how many?",
-      "text": "The word about asks for an estimate. Find what is divided and how many groups there are, then use close numbers that make a basic fact. 2,075 cans on 51 shelves: 2,000 divided by 50 is about 40 on each shelf. If two amounts are packed together, add them first. To see if there is enough, compare the estimate for each one with what each one needs. For about how many more, estimate both quotients, then subtract the estimates."
+      "heading": "\"About\" is a signal",
+      "text": "When a question says \"about how many\", nobody wants the exact number. You may choose easy numbers that are close. You need less time, and you can do it in your head, at the store or on a trip."
     },
     {
-      "heading": "Example",
-      "text": "1,193 pens in boxes of 58: 1,200 divided by 60, about 20 boxes."
+      "heading": "Three questions before you start",
+      "text": "1. What is divided? This is the total.\n2. By what? By the number of groups, or by how many are in each group.\n3. Which compatible numbers are close to these two?"
+    },
+    {
+      "heading": "Example 1: One estimate",
+      "text": "A shelter gets 4,362 cans of cat food. It uses 39 cans each day. About how many days will the cans last?\n1. The total is 4,362. In each group there are 39.\n2. 39 is close to 40. 4,400 is close to 4,362, and 44 ÷ 4 = 11.\n3. 4,400 ÷ 40 = 110. The cans last about **110** days.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Do something first",
+      "text": "A farm has 5,130 eggs. It sells 1,527 of them and packs the rest in cartons of 32. About how many cartons does it need?\n1. First find out what is left: 5,130 − 1,527 = 3,603 eggs.\n2. 32 is close to 30, and 3,603 is close to 3,600. 3,600 ÷ 30 = **120** cartons.\nIn the same way, add first when two amounts are packed together.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Is it enough?",
+      "text": "A club has 2,376 stickers for 21 albums. Each album needs 90 stickers. Are there enough?\n1. 2,376 ÷ 21 is about 2,400 ÷ 20 = 120 stickers for each album.\n2. Each album needs only 90. 120 is more than 90, so there are enough.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Two estimates in a row",
+      "text": "A copy machine prints 5,512 pages in 48 minutes, about the same number each minute. About how many minutes does it need for 2,200 pages?\n1. What must you know first? How many pages it prints in one minute.\n2. 48 is close to 50, and 5,512 is close to 5,500. 5,500 ÷ 50 = 110 pages each minute.\n3. How many groups of 110 are in 2,200? 2,200 ÷ 110 = 20. It needs about 20 minutes.\nLook at what is asked: minutes, not pages. The first quotient is pages for each minute. The second one is minutes.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- \"About how many more\" asks for a difference. Estimate both quotients, then subtract the estimates.\n- Do not stop at the first result when the story goes on.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put your estimate into the story. 110 days with 40 cans each day are 4,400 cans. That is close to 4,362, so the estimate is sensible.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- \"About\" means: use close numbers that are easy to divide.\n- Find the total and the groups first.\n- To see if there is enough, compare what each one gets with what each one needs.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -42,7 +77,7 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "Each page of an album holds 39 stamps. About how many pages are needed for 32,883 stamps?",
+          "question": "A print shop puts 39 posters in each box. About how many boxes are needed for 32,883 posters?",
           "answer": "800",
           "wrong": [
             {
@@ -64,7 +99,7 @@
         {
           "level": "medium",
           "points": 3,
-          "question": "A farm packs 49,533 carrots equally in 68 crates. Which division gives the best estimate of the carrots in each crate?",
+          "question": "A farm packs 49,533 carrots in 68 crates, about the same number in each. Which division gives the best estimate of the carrots in each crate?",
           "answer": "49,000 ÷ 70",
           "wrong": [
             {
@@ -85,7 +120,7 @@
         {
           "level": "medium",
           "points": 3,
-          "question": "3,982 children and 19,899 adults visit a cave in groups of 82. About how many groups are there in all?",
+          "question": "In one year, 3,982 children and 19,899 adults visit a cave in groups of 82. About how many groups are there in all?",
           "answer": "300",
           "wrong": [
             {
@@ -97,8 +132,8 @@
               "text": "80 × 200 = 16,000, far from 23,881. 3,982 + 19,899 = 23,881. 82 is close to 80, and 23,881 is close to 24,000: 24,000 ÷ 80 = 300."
             },
             {
-              "option": "3,000",
-              "text": "That is one zero too many. 3,982 + 19,899 = 23,881. 82 is close to 80, and 23,881 is close to 24,000: 24,000 ÷ 80 = 300."
+              "option": "100",
+              "text": "80 × 100 = 8,000, far from 23,881. 3,982 + 19,899 = 23,881. 82 is close to 80, and 23,881 is close to 24,000: 24,000 ÷ 80 = 300."
             }
           ],
           "right": "300. 3,982 + 19,899 = 23,881. 82 is close to 80, and 23,881 is close to 24,000: 24,000 ÷ 80 = 300.",
