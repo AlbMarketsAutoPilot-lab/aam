@@ -23,6 +23,7 @@
 - The teaching rules imported from dgm count here. Before writing or changing any exercise, read them:
   `awk '/^## Pedagogical rules for every exercise/,/^## Step M9/' docs/prompts/MathMode.md` and
   `awk '/^### Working rules for every M9 session/,/^### Done in M9/' docs/prompts/MathMode.md`.
+  For step 6 the summary in `docs/STEP6.md` replaces both.
   Technical notes per grade: `docs/prompts/MathMode_M9_<grade>.md`; what each Topic holds: `grep` in `MathMode_done.md`.
 - Where dgm's documents and `docs/PLAN.md` differ, **`docs/PLAN.md` counts** (its section "What replaces dgm's rules").
 - Everything in the app must fit the Teacher Approved principle (design, appeal, enrichment, age appropriateness).

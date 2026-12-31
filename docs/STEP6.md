@@ -1,0 +1,107 @@
+# Step 6: the content, grade by grade
+
+Written 31 Dec 2026, at the end of step 5, so that a new session needs no research. Facts below were checked in the code that day.
+**What the owner decided** and **what Claude proposes** are kept apart: the proposal is not approved yet.
+
+## Where the project stands
+Steps 1 to 5 are done, approved and merged to `main`. The screens, 9 questions per chapter, saving, celebrations and sounds work. The
+words, questions and introductions are still dgm's, except one sample extra hard question (`g5-1.1.1`).
+
+## What the owner decided
+1. **Extra hard question** (10 points) for every chapter, written grade by grade. The owner saw the sample with step 4 and approved it.
+2. **New question types** where the 3rd question of a level only repeats the wording of another (mostly Kindergarten to Grade 4).
+3. **Every text rechecked** for clear logic and meaning. No limit on length.
+4. **Every introduction rewritten long:** a full explanation on a scrolling page, with examples and pedagogical methods. Test players'
+   main complaint about dgm was short, basic introductions. "Read introduction" stays on every question and correction.
+5. All of this **in one pass per chapter**, so that no chapter is opened twice.
+6. Algebra 2 and Geometry are step 7, not here.
+
+## How much it is
+2,322 chapters in 133 Topics; 284 chapters also have a US version (introduction and questions). "Repeats": levels (3 per chapter) whose
+3rd question had the wording of the 1st or 2nd in at least 4 of 6 lessons tried (numbers and names aside).
+
+| Grade | Topics | Chapters | With US | Introduction now, words (least, middle, most) | Repeats | Topics with most repeats |
+|---|---|---|---|---|---|---|
+| gk | 15 | 290 | 0 | 36, 95, 155 | 576 of 870 | 3, 9, 1, 8 |
+| g1 | 16 | 275 | 0 | 37, 87, 151 | 446 of 825 | 10, 2, 4, 1 |
+| g2 | 16 | 262 | 36 | 40, 91, 170 | 437 of 786 | 1, 6, 9, 4 |
+| g3 | 17 | 300 | 45 | 43, 89, 145 | 589 of 900 | 4, 13, 9, 3 |
+| g4 | 17 | 256 | 32 | 58, 99, 157 | 478 of 768 | 9, 5, 3, 8 |
+| g5 | 17 | 256 | 45 | 68, 105, 147 | 46 of 768 | 3, 4, 1, 2 |
+| g6 | 8 | 190 | 47 | 87, 110, 134 | 2 of 570 | 6 |
+| g7 | 8 | 154 | 32 | 75, 106, 137 | 4 of 462 | 2 |
+| g8 | 8 | 143 | 30 | 91, 111, 144 | 4 of 429 | 1 |
+| alg1 | 11 | 196 | 17 | 91, 115, 143 | 0 of 588 | none |
+
+So Kindergarten to Grade 4 need many new types; from Grade 5 on the work is the extra hard question, the introduction and the recheck.
+
+## Proposal (Claude's, waits for the owner's OK)
+- **Part A, once: the base and one sample Topic.** The technical points below, then **Grade 5, Topic 1** complete (22 chapters: it has the
+  approved extra hard sample). The owner judges the look and the depth of the introductions before anything else is written.
+- **Part B, one Topic per session:** 133 Topics, so many sessions. Order proposed: Grade 5 first, then 6, 7, 8, Algebra 1 (few new types),
+  then 4, 3, 2, 1, Kindergarten. Commit and push per Topic, a short report, the owner's OK. Merge only when the owner says so.
+- **An introduction, proposed shape:** what it is and why it is useful; the idea in small steps, one per paragraph; 2 or 3 worked examples from
+  simple to hard, each step explained; a common mistake and how to notice it; how to check an answer; a short summary. About 250 to 500 words
+  from Grade 3 on, fewer for the youngest (a parent reads Kindergarten's aloud). Length follows the idea, never padding.
+
+## Technical facts
+- **A chapter** is a `GkChapter` (`src/math/gk/shared.ts`, line ~175): `{ id, intro, quiz, us?, extra?, third? }`; `us` holds `intro`, `quiz`, `extra`,
+  `third` again. The files are `src/math/<grade>/tNN.ts`, one per Topic, 50 to 200 KB: find a chapter with `grep -n '"1.1.1"'`, then `sed -n`.
+- **`extra: (rnd) => Question`** with level `"extra"`: sample `evExtra` in `src/math/g5/t01.ts` (line ~77), used as `{ ...CH("1.1.1", "ev"), extra: evExtra }`.
+  `third: { easy?, medium?, hard? }`: samples in `src/math/gk/third.ts` and `src/math/g1/t03.ts`. `quizFor` in `src/math/course.ts` puts all together.
+- **`"extra": true` in `data/math/course.json`** is written by hand today. Better: let `tools/math/make-gk.mjs` set it when the chapter has `extra`,
+  and add it to the pattern there that keeps a chapter on one line (it only knows `file`).
+- **`g5-1.1.3`** is special: `src/math/gen-power-of-ten.ts` and its own `data/math/g5/1.1.3.json`, never written by the tool and not in `G5`, so its
+  introduction is changed in that file and its `extra` needs its own entry in `MORE` (`course.ts`).
+- **An introduction** is `IntroPart[]` = `{ heading, text }`, today two parts: the text and "Example" (Grade 5: `I(heading, text, example)`,
+  `g5/shared.ts`). Shown in `intro()` of `src/ui/quiz.ts`, one `<h3>` and one `<p>` per part; `rich()` in `math-text.ts` knows a new line, `**bold**`,
+  stacked fractions, roots and exponents. Not yet possible: real paragraphs, numbered steps, a framed worked example, a picture. Add these in Part A.
+- **Limit to remove:** `toBeLessThan(880)` on the introduction's letters in `test/math-{g1,g2,g3,g4,g5,g6,g7,g8,alg1}.test.ts`.
+- **An introduction never answers a question** (still a rule). The tests take every `a + b`, `a − b`, `a × b`, `a ÷ b` written in signs and every
+  **bold** result of the introduction, and no question may show them. So dgm wrote operations in words. With long introductions: use numbers past
+  the questions' range, or numbers the makers never give, and then signs are fine.
+- **Trap, `noBan` (`g5/shared.ts`; look for the like in other grades):** every decimal and fraction in an introduction is forbidden as an answer of
+  its chapter, and the maker draws again. Many examples can leave too few questions or none. Limit it to the worked results, or choose
+  examples outside the range.
+- Changing a maker or `noBan` changes the questions of a seed: run `node tools/math/make-gk.mjs` after every change, never edit the other json files.
+- **Extra hard questions are not seen by the checkers of each grade** (`test/<grade>/checkNN.ts`, they get `quiz` only). Today they go through
+  `test/math-sane.test.ts` (a calculator, but only for questions that are plain calculations), and the sample has its own test at the end of
+  `test/math-ten.test.ts`. Part A should give them the grade's checkers too, so that every answer is worked out twice.
+- **Kindergarten has a voice** for questions: a new question needs an existing clip (`src/assets/voice/`, 1,248 files; `say` names it). A question
+  without a fitting clip: list the missing clips for the owner, who decides. No audio from Grade 1 on. Introductions have no voice.
+
+## The teaching rules, in short
+They come from `docs/prompts/MathMode.md`; for step 6 this summary is enough, open the long text only in doubt.
+1. Numbers and thinking fit the grade (Common Core) and the chapter's title. One idea per question, the chapter's idea.
+2. Never the same exercise in two grades: the same kind of question only with numbers past the lower grade's range, or in a harder form.
+3. Easy, medium and hard really climb: larger numbers, the unknown in a harder place, fewer supports, one step more.
+   **Extra hard:** at least one step the question does not name, still only with what the grade and the chapter have taught; not just big numbers.
+4. Pictures are models of a strategy where the chapter asks for one, never decoration (Kindergarten counts things in pictures).
+5. The introduction is a worked example: the strategy step by step. It teaches what all the questions need, the extra hard one too.
+6. Wrong answers are real mistakes of children, alike in form and length, none absurd; exactly one answer is right. Each correction names the mistake
+   and shows the way. The right number is equally often the smallest, second, third or biggest of the four.
+7. A lesson mixes at least two kinds of question and never asks the same one twice.
+8. Word problems: situations of the chapter, each grade its own story sentences; only names, things and numbers change.
+9. Plain words, short sentences, the same words in question and correction. US English. Numbers past 999 with commas.
+10. Units: a Metric and a US version, each with its own whole numbers, never a conversion, never both in one question.
+11. Never the word "quiz" for the player: "lesson" or "test". Nothing unsuitable for a child (Teacher Approved).
+
+More on one Topic: `grep -n "Grade 5 Topic 4 " docs/prompts/MathMode_done.md`, then `sed -n` that part only.
+
+## Checks per Topic
+```
+npx tsc --noEmit
+node tools/math/make-gk.mjs
+G5_TOPIC=1 npx vitest run test/math-g5.test.ts        # the grade's long check on that Topic (G1_ to G8_, ALG1_TOPIC); Kindergarten: MATH_ALL=1 with test/math-gk.test.ts
+SANE_GRADE=g5 SANE_RUNS=60 npx vitest run test/math-sane.test.ts
+npx vitest run test/math-ten.test.ts test/math-chapters.test.ts test/math-grammar.test.ts test/math-place.test.ts test/math-distinct.test.ts
+```
+- Read one whole lesson of every chapter with your own eyes, its introduction and extra hard question too: no test judges the sense of a text.
+- `npm test` (about 13 to 18 minutes, in the background) once per Topic at the end; `MATH_ALL=1 npm test` (about 100 minutes) before a merge when makers changed.
+- Browser: start `npx vite --port 5199`, then `node tools/browser/check.cjs <folder>` (320 x 568, 360 x 700, 844 x 390, 1280 x 800); it must end with
+  `errors []`. Needed when the lesson page changes or a new kind of picture comes. Look at the introduction and extra hard question on 320 and 1280.
+
+## Progress
+| Topic | State |
+|---|---|
+| Part A (base and Grade 5, Topic 1) | not started |
