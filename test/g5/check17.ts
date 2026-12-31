@@ -284,7 +284,7 @@ export function checkT17(q0: Question): boolean | null {
   if ((m = /^Write (\d+%) as a fraction\. |^Which fraction is equal to (\d+%)\? /.exec(s))) return val(ev(m[1] ?? m[2]));
   if ((m = /^Which is NOT equal to (\d+%)\?$|^Three of these are equal to (\d+%)\. Which one is not\?$/.exec(s))) { const v = ev(m[1] ?? m[2]); return pred((o) => !near(ev(o), v)); }
   if ((m = /^Which number is the (greatest|least)\?$|^Write all four as percents\. Which one is the (greatest|least)\?$/.exec(s))) return best(ev, (m[1] ?? m[2]) === "greatest");
-  if ((m = /^(\d+) of the (\d+) seats on a bus are taken\. What percent of the seats is that\?$|^\w+ answers (\d+) of (\d+) quiz questions correctly\. What percent is that\?$/.exec(s))) return pct(Number(m[1] ?? m[3]) / Number(m[2] ?? m[4]));
+  if ((m = /^(\d+) of the (\d+) seats on a bus are taken\. What percent of the seats is that\?$|^\w+ answers (\d+) of (\d+) test questions correctly\. What percent is that\?$/.exec(s))) return pct(Number(m[1] ?? m[3]) / Number(m[2] ?? m[4]));
   if ((m = /^A box has (\d+) pencils, and (\d+) of them are red\. /.exec(s))) return pct(Number(m[2]) / Number(m[1]));
   if ((m = /^\w+ has read ([\d./]+) of a book\. What percent of the book is left\?$|^A water tank is ([\d./]+) full\. What percent of the tank is empty\?$|^\w+ has walked ([\d./]+) of a trail\. What percent of the trail is still ahead\?$/.exec(s))) return pct(1 - ev(m[1] ?? m[2] ?? m[3]));
   if ((m = /^The battery of \w+'s phone is at (\d+%)\. What fraction of the battery is used up\?|^(\d+%) of a class likes soccer best\. What fraction of the class likes something else best\?|^A farmer plants corn on (\d+%) of a field\. What fraction of the field is left\?/.exec(s))) return val(1 - ev(m[1] ?? m[2] ?? m[3]));

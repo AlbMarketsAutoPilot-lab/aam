@@ -182,7 +182,7 @@ export function checkT6(q0: Question, id: string): boolean | null {
     const rec = /recursive formula/.test(s) && L !== "6.4.4" ? true : L === "6.4.4" ? /[Ww]hich recursive|as a recursive/.test(s) : false, form = (ok: (l: number[]) => boolean) => pred((o) => { expect(o.startsWith("a₁"), o).toBe(rec); if (!rec) expect(o.includes("aₙ₋₁")).toBe(false); return ok(terms(o)); }), geo = (o: number[]) => all(quo(o));
     const giv = [...s.matchAll(/a([₁-₉]) = (−?\d+)(?!\/)/g)].map((m): P => [sub(m[1]), val(m[2])]);
     if (L === "6.4.5") {
-      if (/quiz contest|apply for/.test(s)) { const a = +get(/(\d+) p/)[0], k = +get(/(?:round|after) (\d+)/)[0], b = /half/.test(s) ? 2 : /a third/.test(s) ? 3 : 4; return num(a / b ** k); }
+      if (/math contest|apply for/.test(s)) { const a = +get(/(\d+) p/)[0], k = +get(/(?:round|after) (\d+)/)[0], b = /half/.test(s) ? 2 : /a third/.test(s) ? 3 : 4; return num(a / b ** k); }
       if (/new people/.test(s)) { const a = +(/(?:day 1, |^)(\d+) people/.exec(s)![1]), b = +get(/(\d+) new people/)[0], n = +get(/on day (\d+)\?/)[0]; return num(a * b ** (n - 1)); }
       if (/missing/.test(s)) { const [, a, e] = /(\d+), \?, \?, (\d+)/.exec(s)!; return pred((o) => { const [x, y] = nums(o); return geo([+a, x, y, +e]); }); }
       if (/first term is \d+, and each|has the first term/.test(s)) { const [a, b] = nums(s), n = /(\d+)th term/.exec(s)?.[1] ?? sub(/a([₁-₉])\?/.exec(s)![1]); return num(a * b ** (+n - 1)); }

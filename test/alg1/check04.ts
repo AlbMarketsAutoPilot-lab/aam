@@ -143,7 +143,7 @@ export function checkT4(q0: Question, id: string): boolean | null {
     if (/printer|[Rr]obot/.test(s)) { const x = s2(n[0], n[1], n[2], n[3], n[4], n[5]); return val(x[/does (?:printer|robot) A/.test(s) ? 0 : 1]); }
     if (/^Order A/.test(s)) { const [p, r, S, u, v, T, k] = n, [x, y] = s2(p, r, S, u, v, T); expect(k * p).toBe(u); const it = /and \d+ (.+?) for/.exec(s)![1]; return pred((o) => { const m = /^(\d+) (.+) costs? \$(\d+)$/.exec(o)!; return +m[1] === k * r - v && m[2] === it.replace(/^(.*[^s])$/, "$1s") && +m[3] === (k * r - v) * y && x > 0; }); }
     if (/calories/.test(s)) { const x = s2(n[0], n[1], n[2], n[3], n[4], n[5]), f = /^\d+ (\S+?)s? and/.exec(s)![1], w = /one (.+?)(?: have)?\?$/.exec(s)![1]; return val(x[w.startsWith(f) ? 0 : 1]); }
-    if (/^A (?:quiz|game) has/.test(s)) { const [N, p, r, S] = n; return val((S + r * N) / (p + r)); }
+    if (/^A (?:test|game) has/.test(s)) { const [N, p, r, S] = n; return val((S + r * N) / (p + r)); }
     if (/weigh/.test(s)) { const x = s2(n[0], n[1], n[2], n[3], n[4], n[5]); return val(n[6] * x[0] + n[7] * x[1]); }
     if (/^Pump A/.test(s)) { const x = s2(n[0], n[1], n[2], n[3], n[4], n[5]); return val(n[6] / (x[0] + x[1])); }
     return null;

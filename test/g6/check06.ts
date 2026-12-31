@@ -94,7 +94,7 @@ const RULES: Record<string, Rule[]> = {
     [X("^(?:Write #% as a mixed number in simplest form\\.|Which mixed number is equal to #%\\?)$"), (m) => frac(pc(m[1] ?? m[2]))],
     [X("^(?:Write #% as a fraction\\.|Which fraction is equal to #%\\?)$"), (m) => frac(pc(m[1] ?? m[2]))],
     [X("^A video had # views on Monday and # views on Tuesday\\. What percent of Monday's views did it have on Tuesday\\?$"), (m) => P(n(m[2]) / n(m[1]))],
-    [X("^A town had # people in 1950\\. Now it has # people\\. What percent of the number in 1950 is that\\?$"), (m) => P(n(m[2]) / n(m[1]))],
+    [X("^A town had # people 50 years ago\\. Now it has # people\\. What percent of the number 50 years ago is that\\?$"), (m) => P(n(m[2]) / n(m[1]))],
     [X("^A club wanted to sell # tickets\\. It sold # tickets\\. What percent of its goal did it reach\\?$"), (m) => P(n(m[2]) / n(m[1]))],
     [X("goes up by #%\\. (?:How many times the old (?:number|price) is the new one|By which number is the old (?:number|price) multiplied)\\?$"), (m) => dcm(1 + pc(m[1]))],
   ],
