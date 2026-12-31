@@ -1,0 +1,157 @@
+{
+  "id": "gk-7.5.3",
+  "number": "7.5.3",
+  "name": "\"Take from\" word problems - numbers up to 10",
+  "description": "Kindergarten, Topic 1 (docs/prompts/MathMode.md, Step M9; the owner asked on 30 Nov 2026 for the whole Topic to be written without a round of approval per chapter). A number chapter: its pictures are drawn from its numbers; set 1 is its generator (src/math/gk.ts) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/gk.ts, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Stories of taking away",
+      "text": "In a story, find how many there were at first and how many were taken away or given away. Take them away to find how many are left. When a group has two kinds, take away the kind you know."
+    },
+    {
+      "heading": "Taking away",
+      "text": "To subtract, start with all the things and take some away. Count back from the number you start with, once for each thing taken away: the last number you say is how many are left."
+    },
+    {
+      "heading": "Subtraction sentences",
+      "text": "A subtraction sentence shows taking away with numbers: the − means take away, and the = means leaves. A sentence that adds uses + instead."
+    },
+    {
+      "heading": "Example",
+      "text": "Twelve birds sit on a wire and 3 fly away: count back from twelve, eleven, ten, nine. 12 − 3 = **9**."
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "There are 5 stickers on the table. Ana takes 4. How many stickers are on the table now?",
+          "answer": "1",
+          "wrong": [
+            {
+              "option": "2",
+              "text": "2 is one too many: 5 was said as the first count. Start with the number before it: count back from 5, four, three, two, one."
+            },
+            {
+              "option": "3",
+              "text": "5 take away 4 leaves 1, not 3: that is 2 too many. Say one number for each of the 4: count back from 5, four, three, two, one."
+            },
+            {
+              "option": "4",
+              "text": "4 is how many Ana took. Find how many are left: count back from 5, four, three, two, one."
+            }
+          ],
+          "right": "1. 5 take away 4 leaves 1: count back from 5, four, three, two, one."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "There are 4 lanterns on the table. Tao takes 2. Which subtraction sentence matches the story?",
+          "answer": "4 − 2 = 2",
+          "wrong": [
+            {
+              "option": "3 − 1 = 2",
+              "text": "3 − 1 = 2 is true, but the story has 4 take away 2."
+            },
+            {
+              "option": "3 − 2 = 1",
+              "text": "3 − 2 = 1 is true, but the story has 4 take away 2."
+            },
+            {
+              "option": "5 − 2 = 2",
+              "text": "5 take away 2 leaves 3, not 2."
+            }
+          ],
+          "right": "4 − 2 = 2. The story has 4 take away 2, and that leaves 2."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Kai has 7 shells. Kai gives 3 to Sam. How many shells does Kai have now?",
+          "answer": "4",
+          "wrong": [
+            {
+              "option": "5",
+              "text": "5 is one too many: 7 was said as the first count. Start with the number before it: count back from 7, six, five, four."
+            },
+            {
+              "option": "6",
+              "text": "7 take away 3 leaves 4, not 6: that is 2 too many. Say one number for each of the 3: count back from 7, six, five, four."
+            },
+            {
+              "option": "7",
+              "text": "7 is how many Kai had. Take away 3: count back from 7, six, five, four."
+            }
+          ],
+          "right": "4. 7 take away 3 leaves 4: count back from 7, six, five, four."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Sam has 4 lanterns. Sam gives 3 to Lea. How many lanterns does Sam have now?",
+          "answer": "1",
+          "wrong": [
+            {
+              "option": "0",
+              "text": "0 is one too few: one number too many was said. Say one number for each of the 3: count back from 4, three, two, one."
+            },
+            {
+              "option": "2",
+              "text": "2 is one too many: 4 was said as the first count. Start with the number before it: count back from 4, three, two, one."
+            },
+            {
+              "option": "3",
+              "text": "3 is how many Sam gave away. Find how many are left: count back from 4, three, two, one."
+            }
+          ],
+          "right": "1. 4 take away 3 leaves 1: count back from 4, three, two, one."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "There are 9 lanterns on a string. 2 blow away in the wind. Which subtraction sentence matches the story?",
+          "answer": "9 − 2 = 7",
+          "wrong": [
+            {
+              "option": "9 − 2 = 6",
+              "text": "9 take away 2 leaves 7, not 6."
+            },
+            {
+              "option": "9 − 3 = 6",
+              "text": "9 − 3 = 6 is true, but the story has 9 take away 2."
+            },
+            {
+              "option": "10 − 2 = 8",
+              "text": "10 − 2 = 8 is true, but the story has 9 take away 2."
+            }
+          ],
+          "right": "9 − 2 = 7. The story has 9 take away 2, and that leaves 7."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "There are 10 lanterns on a string. 5 blow away in the wind. How many lanterns are on the string now?",
+          "answer": "5",
+          "wrong": [
+            {
+              "option": "2",
+              "text": "10 take away 5 leaves 5, not 2: that is 3 too few. Say one number for each of the 5: count back from 10, nine, eight, seven, six, five."
+            },
+            {
+              "option": "3",
+              "text": "10 take away 5 leaves 5, not 3: that is 2 too few. Say one number for each of the 5: count back from 10, nine, eight, seven, six, five."
+            },
+            {
+              "option": "4",
+              "text": "4 is one too few: one number too many was said. Say one number for each of the 5: count back from 10, nine, eight, seven, six, five."
+            }
+          ],
+          "right": "5. 10 take away 5 leaves 5: count back from 10, nine, eight, seven, six, five."
+        }
+      ]
+    }
+  ]
+}

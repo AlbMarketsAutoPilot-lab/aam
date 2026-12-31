@@ -1,0 +1,293 @@
+{
+  "id": "g3-14.4.1",
+  "number": "14.4.1",
+  "name": "Which unit of volume is appropriate?",
+  "description": "Grade 3 (docs/prompts/MathMode.md, Step M9; written without a round of approval per chapter, at the owner's request). A number chapter: its pictures are drawn from its numbers; word problems use generators, with fixed Grade 3 story sentences where only names, things and numbers change; no voice. Set 1 is its generator (src/math/g3/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/g3/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Liters and milliliters",
+      "text": "Liquid volume is how much a container holds. A liter (L) is about a water bottle; a milliliter (mL) is tiny, about what an eyedropper holds. 1 liter is 1,000 milliliters. Use liters for big containers and milliliters for small ones. Kilograms and grams measure mass, and meters measure length, not liquid volume. A good estimate compares with a thing you know."
+    },
+    {
+      "heading": "Example",
+      "text": "A large pot holds about 6 liters: six water bottles. A small cup of tea holds about 150 milliliters. A swimming pool holds thousands of liters."
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Which unit would you use to measure how much a bathtub holds?",
+          "answer": "Liters",
+          "wrong": [
+            {
+              "option": "Milliliters",
+              "text": "Milliliters are too small for a bathtub. A bathtub holds a lot: measure it in liters. A milliliter is only a few drops."
+            },
+            {
+              "option": "Kilograms",
+              "text": "That measures mass, not how much it holds. A bathtub holds a lot: measure it in liters. A milliliter is only a few drops."
+            },
+            {
+              "option": "Meters",
+              "text": "That measures length. A bathtub holds a lot: measure it in liters. A milliliter is only a few drops."
+            }
+          ],
+          "right": "Liters. A bathtub holds a lot: measure it in liters. A milliliter is only a few drops."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Which unit would you use to measure how much an eyedropper holds?",
+          "answer": "Milliliters",
+          "wrong": [
+            {
+              "option": "Liters",
+              "text": "Liters are too big for an eyedropper. An eyedropper holds only a little: measure it in milliliters. A liter is a whole bottle."
+            },
+            {
+              "option": "Kilograms",
+              "text": "That measures mass, not how much it holds. An eyedropper holds only a little: measure it in milliliters. A liter is a whole bottle."
+            },
+            {
+              "option": "Meters",
+              "text": "That measures length. An eyedropper holds only a little: measure it in milliliters. A liter is a whole bottle."
+            }
+          ],
+          "right": "Milliliters. An eyedropper holds only a little: measure it in milliliters. A liter is a whole bottle."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Which is the best estimate for how much a juice box holds?",
+          "answer": "200 milliliters",
+          "wrong": [
+            {
+              "option": "200 liters",
+              "text": "That is far too much: the unit is wrong. A juice box holds about 200 milliliters. A water bottle holds about 1 liter, and a teaspoon about 5 milliliters."
+            },
+            {
+              "option": "20,000 milliliters",
+              "text": "That is far too much. A juice box holds about 200 milliliters. A water bottle holds about 1 liter, and a teaspoon about 5 milliliters."
+            },
+            {
+              "option": "2 milliliters",
+              "text": "That is far too little. A juice box holds about 200 milliliters. A water bottle holds about 1 liter, and a teaspoon about 5 milliliters."
+            }
+          ],
+          "right": "200 milliliters. A juice box holds about 200 milliliters. A water bottle holds about 1 liter, and a teaspoon about 5 milliliters."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Which holds about 1 liter?",
+          "answer": "A water bottle",
+          "wrong": [
+            {
+              "option": "A kitchen sink",
+              "text": "A kitchen sink holds about 30 liters, much more. A water bottle holds about 1 liter."
+            },
+            {
+              "option": "A bathtub",
+              "text": "A bathtub holds about 200 liters, much more. A water bottle holds about 1 liter."
+            },
+            {
+              "option": "A teaspoon",
+              "text": "A teaspoon holds about 5 milliliters, much less. A water bottle holds about 1 liter."
+            }
+          ],
+          "right": "A water bottle. A water bottle holds about 1 liter."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Which holds about 1 milliliter?",
+          "answer": "An eyedropper",
+          "wrong": [
+            {
+              "option": "A kitchen sink",
+              "text": "A kitchen sink holds about 30 liters, much more. An eyedropper holds about 1 milliliter."
+            },
+            {
+              "option": "A bucket",
+              "text": "A bucket holds about 10 liters, much more. An eyedropper holds about 1 milliliter."
+            },
+            {
+              "option": "A water bottle",
+              "text": "A water bottle holds about 1 liter, much more. An eyedropper holds about 1 milliliter."
+            }
+          ],
+          "right": "An eyedropper. An eyedropper holds about 1 milliliter."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Which list goes from least to most liquid volume?",
+          "answer": "Eyedropper, teaspoon, juice box, bathtub",
+          "wrong": [
+            {
+              "option": "Teaspoon, eyedropper, juice box, bathtub",
+              "text": "The first two are the wrong way round. An eyedropper holds about 1 milliliter, a teaspoon about 5 milliliters, a juice box about 200 milliliters, a bathtub about 200 liters. 1 liter is 1,000 milliliters."
+            },
+            {
+              "option": "Eyedropper, teaspoon, bathtub, juice box",
+              "text": "The last two are the wrong way round. An eyedropper holds about 1 milliliter, a teaspoon about 5 milliliters, a juice box about 200 milliliters, a bathtub about 200 liters. 1 liter is 1,000 milliliters."
+            },
+            {
+              "option": "Bathtub, juice box, teaspoon, eyedropper",
+              "text": "That goes from most to least. An eyedropper holds about 1 milliliter, a teaspoon about 5 milliliters, a juice box about 200 milliliters, a bathtub about 200 liters. 1 liter is 1,000 milliliters."
+            }
+          ],
+          "right": "Eyedropper, teaspoon, juice box, bathtub. An eyedropper holds about 1 milliliter, a teaspoon about 5 milliliters, a juice box about 200 milliliters, a bathtub about 200 liters. 1 liter is 1,000 milliliters."
+        }
+      ]
+    }
+  ],
+  "us": {
+    "intro": [
+      {
+        "heading": "Cups and gallons",
+        "text": "Liquid volume is how much a container holds. A cup is about what a mug holds; a gallon is a big milk jug. 1 gallon is 16 cups, and 1 quart is 4 cups. Use gallons for big containers and cups for small ones. Pounds and ounces measure mass, and feet measure length, not liquid volume. A good estimate compares with a thing you know."
+      },
+      {
+        "heading": "Example",
+        "text": "A large pot holds about 12 cups. A kitchen sink holds about 15 gallons. A swimming pool holds thousands of gallons."
+      }
+    ],
+    "sets": [
+      {
+        "questions": [
+          {
+            "level": "easy",
+            "points": 1,
+            "question": "Which unit would you use to measure how much a bathtub holds?",
+            "answer": "Gallons",
+            "wrong": [
+              {
+                "option": "Cups",
+                "text": "Cups are too small for a bathtub. A bathtub holds a lot: measure it in gallons. A cup is only a mug."
+              },
+              {
+                "option": "Pounds",
+                "text": "That measures mass, not how much it holds. A bathtub holds a lot: measure it in gallons. A cup is only a mug."
+              },
+              {
+                "option": "Feet",
+                "text": "That measures length. A bathtub holds a lot: measure it in gallons. A cup is only a mug."
+              }
+            ],
+            "right": "Gallons. A bathtub holds a lot: measure it in gallons. A cup is only a mug."
+          },
+          {
+            "level": "easy",
+            "points": 1,
+            "question": "Which unit would you use to measure how much a mug holds?",
+            "answer": "Cups",
+            "wrong": [
+              {
+                "option": "Gallons",
+                "text": "Gallons are too big for a mug. A mug holds only a little: measure it in cups. A gallon is a whole milk jug."
+              },
+              {
+                "option": "Pounds",
+                "text": "That measures mass, not how much it holds. A mug holds only a little: measure it in cups. A gallon is a whole milk jug."
+              },
+              {
+                "option": "Feet",
+                "text": "That measures length. A mug holds only a little: measure it in cups. A gallon is a whole milk jug."
+              }
+            ],
+            "right": "Cups. A mug holds only a little: measure it in cups. A gallon is a whole milk jug."
+          },
+          {
+            "level": "medium",
+            "points": 3,
+            "question": "Which is the best estimate for how much a teapot holds?",
+            "answer": "4 cups",
+            "wrong": [
+              {
+                "option": "4 gallons",
+                "text": "That is far too much: the unit is wrong. A teapot holds about 4 cups. A milk jug holds about 1 gallon, and a mug about 1 cup."
+              },
+              {
+                "option": "400 cups",
+                "text": "That is far too much. A teapot holds about 4 cups. A milk jug holds about 1 gallon, and a mug about 1 cup."
+              },
+              {
+                "option": "4,000 cups",
+                "text": "That is far too much. A teapot holds about 4 cups. A milk jug holds about 1 gallon, and a mug about 1 cup."
+              }
+            ],
+            "right": "4 cups. A teapot holds about 4 cups. A milk jug holds about 1 gallon, and a mug about 1 cup."
+          },
+          {
+            "level": "medium",
+            "points": 3,
+            "question": "Which holds about 1 gallon?",
+            "answer": "A milk jug",
+            "wrong": [
+              {
+                "option": "A bathtub",
+                "text": "A bathtub holds about 50 gallons, much more. A milk jug holds about 1 gallon."
+              },
+              {
+                "option": "A mug",
+                "text": "A mug holds about 1 cup, much less. A milk jug holds about 1 gallon."
+              },
+              {
+                "option": "A fish tank",
+                "text": "A fish tank holds about 20 gallons, much more. A milk jug holds about 1 gallon."
+              }
+            ],
+            "right": "A milk jug. A milk jug holds about 1 gallon."
+          },
+          {
+            "level": "hard",
+            "points": 6,
+            "question": "Which holds about 1 cup?",
+            "answer": "A mug",
+            "wrong": [
+              {
+                "option": "A bathtub",
+                "text": "A bathtub holds about 50 gallons, much more. A mug holds about 1 cup."
+              },
+              {
+                "option": "A bucket",
+                "text": "A bucket holds about 5 gallons, much more. A mug holds about 1 cup."
+              },
+              {
+                "option": "A milk jug",
+                "text": "A milk jug holds about 1 gallon, much more. A mug holds about 1 cup."
+              }
+            ],
+            "right": "A mug. A mug holds about 1 cup."
+          },
+          {
+            "level": "hard",
+            "points": 6,
+            "question": "Which list goes from least to most liquid volume?",
+            "answer": "Mug, pitcher, watering can, fish tank",
+            "wrong": [
+              {
+                "option": "Pitcher, mug, watering can, fish tank",
+                "text": "The first two are the wrong way round. A mug holds about 1 cup, a pitcher about 8 cups, a watering can about 2 gallons, a fish tank about 20 gallons. 1 gallon is 16 cups."
+              },
+              {
+                "option": "Mug, pitcher, fish tank, watering can",
+                "text": "The last two are the wrong way round. A mug holds about 1 cup, a pitcher about 8 cups, a watering can about 2 gallons, a fish tank about 20 gallons. 1 gallon is 16 cups."
+              },
+              {
+                "option": "Fish tank, watering can, pitcher, mug",
+                "text": "That goes from most to least. A mug holds about 1 cup, a pitcher about 8 cups, a watering can about 2 gallons, a fish tank about 20 gallons. 1 gallon is 16 cups."
+              }
+            ],
+            "right": "Mug, pitcher, watering can, fish tank. A mug holds about 1 cup, a pitcher about 8 cups, a watering can about 2 gallons, a fish tank about 20 gallons. 1 gallon is 16 cups."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,297 @@
+{
+  "id": "g2-12.7.2",
+  "number": "12.7.2",
+  "name": "Write one length in two units",
+  "description": "Grade 2 (docs/prompts/MathMode.md, Step M9; written without a round of approval per chapter, at the owner's request). A number chapter: its pictures are drawn from its numbers; word problems use generators too, with fixed Grade 2 story sentences where only names, things and numbers change (owner, 3 Dec 2026); no voice. Set 1 is its generator (src/math/g2.ts) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/g2.ts, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "One length, two units",
+      "text": "1 meter is 100 centimeters. The same length can be told in both units: the small unit needs the bigger number. Add 100 for each meter. To compare, to cut off, or to find what is missing, first write both lengths in the small unit. Then subtract, or count on."
+    },
+    {
+      "heading": "Example",
+      "text": "A 7-meter rope is 700 centimeters. Cut off 650 centimeters, and **50 centimeters are left**."
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "A rug is 500 centimeters long. The same rug is 5 ___ long. Which unit fits?",
+          "answer": "meters",
+          "wrong": [
+            {
+              "option": "centimeters",
+              "text": "5 centimeters is not the same length. 1 meter is 100 centimeters. So 5 meters is 500 centimeters."
+            },
+            {
+              "option": "kilometers",
+              "text": "5 kilometers is not the same length. 1 meter is 100 centimeters. So 5 meters is 500 centimeters."
+            },
+            {
+              "option": "kilograms",
+              "text": "Kilograms tell how heavy a thing is. 1 meter is 100 centimeters. So 5 meters is 500 centimeters."
+            }
+          ],
+          "right": "meters. 1 meter is 100 centimeters. So 5 meters is 500 centimeters."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Which sum tells how many centimeters are in 3 meters?",
+          "answer": "100 + 100 + 100",
+          "wrong": [
+            {
+              "option": "3 + 100",
+              "text": "Do not add 3 and 100. 1 meter is 100 centimeters. Add 100 once for each meter: 100 + 100 + 100 = 300."
+            },
+            {
+              "option": "10 + 10 + 10",
+              "text": "It is 100, not 10. 1 meter is 100 centimeters. Add 100 once for each meter: 100 + 100 + 100 = 300."
+            },
+            {
+              "option": "100 + 100 + 100 + 100",
+              "text": "That is 4 meters. 1 meter is 100 centimeters. Add 100 once for each meter: 100 + 100 + 100 = 300."
+            }
+          ],
+          "right": "100 + 100 + 100. 1 meter is 100 centimeters. Add 100 once for each meter: 100 + 100 + 100 = 300."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "A scarf is 1 meter long. Sam cuts off 43 centimeters. How many centimeters are left?",
+          "answer": "57",
+          "wrong": [
+            {
+              "option": "33",
+              "text": "Change 1 meter to centimeters first. 1 meter is 100 centimeters: 100 − 43 = 57."
+            },
+            {
+              "option": "43",
+              "text": "That is the piece cut off. 1 meter is 100 centimeters: 100 − 43 = 57."
+            },
+            {
+              "option": "143",
+              "text": "Cutting off makes it shorter: subtract. 1 meter is 100 centimeters: 100 − 43 = 57."
+            }
+          ],
+          "right": "57. 1 meter is 100 centimeters: 100 − 43 = 57.",
+          "shuffle": true
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "A scarf is 59 centimeters long. How many more centimeters make it 1 meter long?",
+          "answer": "41",
+          "wrong": [
+            {
+              "option": "159",
+              "text": "Find what is missing: subtract. 1 meter is 100 centimeters. Count on from 59 to 100: 100 − 59 = 41."
+            },
+            {
+              "option": "100",
+              "text": "That is all of 1 meter. 1 meter is 100 centimeters. Count on from 59 to 100: 100 − 59 = 41."
+            },
+            {
+              "option": "51",
+              "text": "Check the tens. 1 meter is 100 centimeters. Count on from 59 to 100: 100 − 59 = 41."
+            }
+          ],
+          "right": "41. 1 meter is 100 centimeters. Count on from 59 to 100: 100 − 59 = 41.",
+          "shuffle": true
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Which list goes from the shortest to the longest?",
+          "answer": "79 centimeters, 1 meter, 107 centimeters",
+          "wrong": [
+            {
+              "option": "107 centimeters, 1 meter, 79 centimeters",
+              "text": "Change 1 meter to centimeters first. 1 meter is 100 centimeters, so it lies between 79 centimeters and 107 centimeters."
+            },
+            {
+              "option": "107 centimeters, 79 centimeters, 1 meter",
+              "text": "Change 1 meter to centimeters first. 1 meter is 100 centimeters, so it lies between 79 centimeters and 107 centimeters."
+            },
+            {
+              "option": "1 meter, 79 centimeters, 107 centimeters",
+              "text": "Change 1 meter to centimeters first. 1 meter is 100 centimeters, so it lies between 79 centimeters and 107 centimeters."
+            }
+          ],
+          "right": "79 centimeters, 1 meter, 107 centimeters. 1 meter is 100 centimeters, so it lies between 79 centimeters and 107 centimeters."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Which two are NOT the same length?",
+          "answer": "4 meters and 40 centimeters",
+          "wrong": [
+            {
+              "option": "3 meters and 300 centimeters",
+              "text": "These are the same: 100 + 100 + 100 = 300 centimeters. 1 meter is 100 centimeters. 4 meters is 400 centimeters, not 40."
+            },
+            {
+              "option": "1 meter and 100 centimeters",
+              "text": "These are the same: 100 centimeters. 1 meter is 100 centimeters. 4 meters is 400 centimeters, not 40."
+            },
+            {
+              "option": "2 meters and 200 centimeters",
+              "text": "These are the same: 100 + 100 = 200 centimeters. 1 meter is 100 centimeters. 4 meters is 400 centimeters, not 40."
+            }
+          ],
+          "right": "4 meters and 40 centimeters. 1 meter is 100 centimeters. 4 meters is 400 centimeters, not 40."
+        }
+      ]
+    }
+  ],
+  "us": {
+    "intro": [
+      {
+        "heading": "One length, two units",
+        "text": "1 foot is 12 inches. 1 yard is 3 feet, or 36 inches. The same length can be told in both units: the small unit needs the bigger number. Add 12 for each foot, or 3 for each yard. To compare, to cut off, or to find what is missing, first write both lengths in the small unit. Then subtract, or count on."
+      },
+      {
+        "heading": "Example",
+        "text": "A 5-foot board has 5 groups of 12 inches: 60 inches. Cut off 50 inches, and **10 inches are left**."
+      }
+    ],
+    "sets": [
+      {
+        "questions": [
+          {
+            "level": "easy",
+            "points": 1,
+            "question": "A rope is 6 feet long. The same rope is 2 ___ long. Which unit fits?",
+            "answer": "yards",
+            "wrong": [
+              {
+                "option": "inches",
+                "text": "2 inches is not the same length. 1 yard is 3 feet. So 2 yards is 6 feet."
+              },
+              {
+                "option": "feet",
+                "text": "2 feet is not the same length. 1 yard is 3 feet. So 2 yards is 6 feet."
+              },
+              {
+                "option": "miles",
+                "text": "2 miles is not the same length. 1 yard is 3 feet. So 2 yards is 6 feet."
+              }
+            ],
+            "right": "yards. 1 yard is 3 feet. So 2 yards is 6 feet."
+          },
+          {
+            "level": "easy",
+            "points": 1,
+            "question": "Which sum tells how many feet are in 5 yards?",
+            "answer": "3 + 3 + 3 + 3 + 3",
+            "wrong": [
+              {
+                "option": "5 + 3",
+                "text": "Do not add 5 and 3. 1 yard is 3 feet. Add 3 once for each yard: 3 + 3 + 3 + 3 + 3 = 15."
+              },
+              {
+                "option": "10 + 10 + 10 + 10 + 10",
+                "text": "It is 3, not 10. 1 yard is 3 feet. Add 3 once for each yard: 3 + 3 + 3 + 3 + 3 = 15."
+              },
+              {
+                "option": "3 + 3 + 3 + 3 + 3 + 3",
+                "text": "That is 6 yards. 1 yard is 3 feet. Add 3 once for each yard: 3 + 3 + 3 + 3 + 3 = 15."
+              }
+            ],
+            "right": "3 + 3 + 3 + 3 + 3. 1 yard is 3 feet. Add 3 once for each yard: 3 + 3 + 3 + 3 + 3 = 15."
+          },
+          {
+            "level": "medium",
+            "points": 3,
+            "question": "A scarf is 2 feet long. Ana cuts off 11 inches. How many inches are left?",
+            "answer": "13",
+            "wrong": [
+              {
+                "option": "9",
+                "text": "Change 2 feet to inches first. 2 feet is 24 inches: 24 − 11 = 13."
+              },
+              {
+                "option": "35",
+                "text": "Cutting off makes it shorter: subtract. 2 feet is 24 inches: 24 − 11 = 13."
+              },
+              {
+                "option": "23",
+                "text": "Check the tens. 2 feet is 24 inches: 24 − 11 = 13."
+              }
+            ],
+            "right": "13. 2 feet is 24 inches: 24 − 11 = 13.",
+            "shuffle": true
+          },
+          {
+            "level": "medium",
+            "points": 3,
+            "question": "A rope is 18 inches long. How many more inches make it 1 yard long?",
+            "answer": "18",
+            "wrong": [
+              {
+                "option": "54",
+                "text": "Find what is missing: subtract. 1 yard is 36 inches. Count on from 18 to 36: 36 − 18 = 18."
+              },
+              {
+                "option": "36",
+                "text": "That is all of 1 yard. 1 yard is 36 inches. Count on from 18 to 36: 36 − 18 = 18."
+              },
+              {
+                "option": "28",
+                "text": "Check the tens. 1 yard is 36 inches. Count on from 18 to 36: 36 − 18 = 18."
+              }
+            ],
+            "right": "18. 1 yard is 36 inches. Count on from 18 to 36: 36 − 18 = 18.",
+            "shuffle": true
+          },
+          {
+            "level": "hard",
+            "points": 6,
+            "question": "Which list goes from the shortest to the longest?",
+            "answer": "10 inches, 1 foot, 15 inches",
+            "wrong": [
+              {
+                "option": "15 inches, 1 foot, 10 inches",
+                "text": "Change 1 foot to inches first. 1 foot is 12 inches, so it lies between 10 inches and 15 inches."
+              },
+              {
+                "option": "15 inches, 10 inches, 1 foot",
+                "text": "Change 1 foot to inches first. 1 foot is 12 inches, so it lies between 10 inches and 15 inches."
+              },
+              {
+                "option": "10 inches, 15 inches, 1 foot",
+                "text": "Change 1 foot to inches first. 1 foot is 12 inches, so it lies between 10 inches and 15 inches."
+              }
+            ],
+            "right": "10 inches, 1 foot, 15 inches. 1 foot is 12 inches, so it lies between 10 inches and 15 inches."
+          },
+          {
+            "level": "hard",
+            "points": 6,
+            "question": "Which two are NOT the same length?",
+            "answer": "2 feet and 20 inches",
+            "wrong": [
+              {
+                "option": "3 feet and 36 inches",
+                "text": "These are the same: 12 + 12 + 12 = 36 inches. 1 foot is 12 inches. 2 feet is 24 inches, not 20."
+              },
+              {
+                "option": "4 feet and 48 inches",
+                "text": "These are the same: 12 + 12 + 12 + 12 = 48 inches. 1 foot is 12 inches. 2 feet is 24 inches, not 20."
+              },
+              {
+                "option": "1 foot and 12 inches",
+                "text": "These are the same: 12 inches. 1 foot is 12 inches. 2 feet is 24 inches, not 20."
+              }
+            ],
+            "right": "2 feet and 20 inches. 1 foot is 12 inches. 2 feet is 24 inches, not 20."
+          }
+        ]
+      }
+    ]
+  }
+}

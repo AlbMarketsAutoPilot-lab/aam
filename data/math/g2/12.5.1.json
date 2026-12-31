@@ -1,0 +1,415 @@
+{
+  "id": "g2-12.5.1",
+  "number": "12.5.1",
+  "name": "Read the marks of a ruler: start, end, and gaps",
+  "description": "Grade 2 (docs/prompts/MathMode.md, Step M9; written without a round of approval per chapter, at the owner's request). A number chapter: its pictures are drawn from its numbers; word problems use generators too, with fixed Grade 2 story sentences where only names, things and numbers change (owner, 3 Dec 2026); no voice. Set 1 is its generator (src/math/g2.ts) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/g2.ts, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Working with the marks",
+      "text": "The numbers on a ruler count the spaces from 0. A thing that starts at 0 ends at the mark of its length. A thing that starts at another mark ends that many spaces later: start and length together make the end. So the end minus the start is the length, and the end minus the length is the start. This works on a broken ruler too. The space between two things goes from the end of one to the start of the other. If a thing slides along the ruler, its length stays the same."
+    },
+    {
+      "heading": "Example",
+      "text": "A pen is 16 centimeters long and starts at the 20 mark: count on 16 from 20, so **it ends at the 36 mark**."
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Which thing is 7 centimeters long?",
+          "answer": "the feather",
+          "wrong": [
+            {
+              "option": "the key",
+              "text": "The key starts at 0 and ends at 2: 2 centimeters. The feather starts at 0 and ends at 7: 7 centimeters."
+            },
+            {
+              "option": "the spoon",
+              "text": "The spoon starts at 0 and ends at 3: 3 centimeters. The feather starts at 0 and ends at 7: 7 centimeters."
+            },
+            {
+              "option": "the comb",
+              "text": "The comb starts at 0 and ends at 5: 5 centimeters. The feather starts at 0 and ends at 7: 7 centimeters."
+            }
+          ],
+          "right": "the feather. The feather starts at 0 and ends at 7: 7 centimeters.",
+          "pic": {
+            "kind": "ruler",
+            "unit": "cm",
+            "to": 9,
+            "items": [
+              {
+                "t": "feather",
+                "from": 0,
+                "len": 7
+              },
+              {
+                "t": "key",
+                "from": 0,
+                "len": 2
+              },
+              {
+                "t": "spoon",
+                "from": 0,
+                "len": 3
+              },
+              {
+                "t": "comb",
+                "from": 0,
+                "len": 5
+              }
+            ]
+          }
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "A spoon is 4 centimeters long. It starts at the 5 mark of a ruler. At which mark does it end?",
+          "answer": "9",
+          "wrong": [
+            {
+              "option": "4",
+              "text": "4 is the length. It does not start at 0. Count on 4 spaces from 5: 5 + 4 = 9."
+            },
+            {
+              "option": "8",
+              "text": "Start counting after 5: the first space ends at 6. Count on 4 spaces from 5: 5 + 4 = 9."
+            },
+            {
+              "option": "10",
+              "text": "One space too many. Count on 4 spaces from 5: 5 + 4 = 9."
+            }
+          ],
+          "right": "9. Count on 4 spaces from 5: 5 + 4 = 9.",
+          "shuffle": true
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "How many centimeters is it from the end of the toothbrush to the start of the feather?",
+          "answer": "3",
+          "wrong": [
+            {
+              "option": "2",
+              "text": "2 is where the toothbrush ends. The toothbrush ends at 2 and the feather starts at 5: 5 − 2 = 3."
+            },
+            {
+              "option": "1",
+              "text": "Check each step again. The toothbrush ends at 2 and the feather starts at 5: 5 − 2 = 3."
+            },
+            {
+              "option": "0",
+              "text": "That is 3 too few. The toothbrush ends at 2 and the feather starts at 5: 5 − 2 = 3."
+            }
+          ],
+          "right": "3. The toothbrush ends at 2 and the feather starts at 5: 5 − 2 = 3.",
+          "shuffle": true,
+          "pic": {
+            "kind": "ruler",
+            "unit": "cm",
+            "to": 11,
+            "items": [
+              {
+                "t": "toothbrush",
+                "from": 0,
+                "len": 2
+              },
+              {
+                "t": "feather",
+                "from": 5,
+                "len": 3
+              }
+            ]
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "The first part of a ruler is broken off. A spoon lies from the 3 mark to the 14 mark. How many centimeters long is the spoon?",
+          "answer": "11",
+          "wrong": [
+            {
+              "option": "3",
+              "text": "3 is where it starts. From 3 to 14 there are 14 − 3 = 11 spaces."
+            },
+            {
+              "option": "10",
+              "text": "Check each step again. From 3 to 14 there are 14 − 3 = 11 spaces."
+            },
+            {
+              "option": "9",
+              "text": "Check each step again. From 3 to 14 there are 14 − 3 = 11 spaces."
+            }
+          ],
+          "right": "11. From 3 to 14 there are 14 − 3 = 11 spaces.",
+          "shuffle": true
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "The key slides along the ruler until it starts at 0. At which mark does it end then?",
+          "answer": "3",
+          "wrong": [
+            {
+              "option": "8",
+              "text": "It ends at 8 now. When it slides, both ends move. It is 8 − 5 = 3 centimeters long, so from 0 it ends at 3."
+            },
+            {
+              "option": "5",
+              "text": "5 is where it starts now. It is 8 − 5 = 3 centimeters long, so from 0 it ends at 3."
+            },
+            {
+              "option": "4",
+              "text": "Count the spaces, not the marks. It is 8 − 5 = 3 centimeters long, so from 0 it ends at 3."
+            }
+          ],
+          "right": "3. It is 8 − 5 = 3 centimeters long, so from 0 it ends at 3.",
+          "shuffle": true,
+          "pic": {
+            "kind": "ruler",
+            "unit": "cm",
+            "to": 11,
+            "items": [
+              {
+                "t": "key",
+                "from": 5,
+                "len": 3
+              }
+            ]
+          }
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Ana's toothbrush is 13 centimeters long. Ana lays it so that it ends at the 16 mark. At which mark does it start?",
+          "answer": "3",
+          "wrong": [
+            {
+              "option": "29",
+              "text": "The start comes before the end: go back. Go back 13 spaces from 16: 16 − 13 = 3."
+            },
+            {
+              "option": "13",
+              "text": "13 is the length. Go back 13 spaces from 16: 16 − 13 = 3."
+            },
+            {
+              "option": "4",
+              "text": "Count the spaces, not the marks. Go back 13 spaces from 16: 16 − 13 = 3."
+            }
+          ],
+          "right": "3. Go back 13 spaces from 16: 16 − 13 = 3.",
+          "shuffle": true
+        }
+      ]
+    }
+  ],
+  "us": {
+    "intro": [
+      {
+        "heading": "Working with the marks",
+        "text": "The numbers on a ruler count the spaces from 0. A thing that starts at 0 ends at the mark of its length. A thing that starts at another mark ends that many spaces later: start and length together make the end. So the end minus the start is the length, and the end minus the length is the start. This works on a broken ruler too. The space between two things goes from the end of one to the start of the other. If a thing slides along the ruler, its length stays the same."
+      },
+      {
+        "heading": "Example",
+        "text": "A pen is 8 inches long and starts at the 9 mark: count on 8 from 9, so **it ends at the 17 mark**."
+      }
+    ],
+    "sets": [
+      {
+        "questions": [
+          {
+            "level": "easy",
+            "points": 1,
+            "question": "Which thing is 6 inches long?",
+            "answer": "the key",
+            "wrong": [
+              {
+                "option": "the feather",
+                "text": "The feather starts at 0 and ends at 2: 2 inches. The key starts at 0 and ends at 6: 6 inches."
+              },
+              {
+                "option": "the spoon",
+                "text": "The spoon starts at 0 and ends at 7: 7 inches. The key starts at 0 and ends at 6: 6 inches."
+              },
+              {
+                "option": "the comb",
+                "text": "The comb starts at 0 and ends at 4: 4 inches. The key starts at 0 and ends at 6: 6 inches."
+              }
+            ],
+            "right": "the key. The key starts at 0 and ends at 6: 6 inches.",
+            "pic": {
+              "kind": "ruler",
+              "unit": "in",
+              "to": 9,
+              "items": [
+                {
+                  "t": "feather",
+                  "from": 0,
+                  "len": 2
+                },
+                {
+                  "t": "key",
+                  "from": 0,
+                  "len": 6
+                },
+                {
+                  "t": "spoon",
+                  "from": 0,
+                  "len": 7
+                },
+                {
+                  "t": "comb",
+                  "from": 0,
+                  "len": 4
+                }
+              ]
+            }
+          },
+          {
+            "level": "easy",
+            "points": 1,
+            "question": "A comb is 5 inches long. It starts at the 2 mark of a ruler. At which mark does it end?",
+            "answer": "7",
+            "wrong": [
+              {
+                "option": "5",
+                "text": "5 is the length. It does not start at 0. Count on 5 spaces from 2: 2 + 5 = 7."
+              },
+              {
+                "option": "6",
+                "text": "Start counting after 2: the first space ends at 3. Count on 5 spaces from 2: 2 + 5 = 7."
+              },
+              {
+                "option": "8",
+                "text": "One space too many. Count on 5 spaces from 2: 2 + 5 = 7."
+              }
+            ],
+            "right": "7. Count on 5 spaces from 2: 2 + 5 = 7.",
+            "shuffle": true
+          },
+          {
+            "level": "medium",
+            "points": 3,
+            "question": "How many inches is it from the end of the toothbrush to the start of the key?",
+            "answer": "4",
+            "wrong": [
+              {
+                "option": "3",
+                "text": "3 is how long the toothbrush is. The toothbrush ends at 4 and the key starts at 8: 8 − 4 = 4."
+              },
+              {
+                "option": "2",
+                "text": "Check each step again. The toothbrush ends at 4 and the key starts at 8: 8 − 4 = 4."
+              },
+              {
+                "option": "1",
+                "text": "That is 3 too few. The toothbrush ends at 4 and the key starts at 8: 8 − 4 = 4."
+              }
+            ],
+            "right": "4. The toothbrush ends at 4 and the key starts at 8: 8 − 4 = 4.",
+            "shuffle": true,
+            "pic": {
+              "kind": "ruler",
+              "unit": "in",
+              "to": 10,
+              "items": [
+                {
+                  "t": "toothbrush",
+                  "from": 1,
+                  "len": 3
+                },
+                {
+                  "t": "key",
+                  "from": 8,
+                  "len": 2
+                }
+              ]
+            }
+          },
+          {
+            "level": "medium",
+            "points": 3,
+            "question": "The first part of a ruler is broken off. A toothbrush lies from the 5 mark to the 11 mark. How many inches long is the toothbrush?",
+            "answer": "6",
+            "wrong": [
+              {
+                "option": "5",
+                "text": "5 is where it starts. From 5 to 11 there are 11 − 5 = 6 spaces."
+              },
+              {
+                "option": "4",
+                "text": "Check each step again. From 5 to 11 there are 11 − 5 = 6 spaces."
+              },
+              {
+                "option": "3",
+                "text": "That is 3 too few. From 5 to 11 there are 11 − 5 = 6 spaces."
+              }
+            ],
+            "right": "6. From 5 to 11 there are 11 − 5 = 6 spaces.",
+            "shuffle": true
+          },
+          {
+            "level": "hard",
+            "points": 6,
+            "question": "The comb slides along the ruler until it starts at 0. At which mark does it end then?",
+            "answer": "6",
+            "wrong": [
+              {
+                "option": "10",
+                "text": "It ends at 10 now. When it slides, both ends move. It is 10 − 4 = 6 inches long, so from 0 it ends at 6."
+              },
+              {
+                "option": "4",
+                "text": "4 is where it starts now. It is 10 − 4 = 6 inches long, so from 0 it ends at 6."
+              },
+              {
+                "option": "7",
+                "text": "Count the spaces, not the marks. It is 10 − 4 = 6 inches long, so from 0 it ends at 6."
+              }
+            ],
+            "right": "6. It is 10 − 4 = 6 inches long, so from 0 it ends at 6.",
+            "shuffle": true,
+            "pic": {
+              "kind": "ruler",
+              "unit": "in",
+              "to": 10,
+              "items": [
+                {
+                  "t": "comb",
+                  "from": 4,
+                  "len": 6
+                }
+              ]
+            }
+          },
+          {
+            "level": "hard",
+            "points": 6,
+            "question": "Tao's toothbrush is 3 inches long. Tao lays it so that it ends at the 7 mark. At which mark does it start?",
+            "answer": "4",
+            "wrong": [
+              {
+                "option": "10",
+                "text": "The start comes before the end: go back. Go back 3 spaces from 7: 7 − 3 = 4."
+              },
+              {
+                "option": "3",
+                "text": "3 is the length. Go back 3 spaces from 7: 7 − 3 = 4."
+              },
+              {
+                "option": "5",
+                "text": "Count the spaces, not the marks. Go back 3 spaces from 7: 7 − 3 = 4."
+              }
+            ],
+            "right": "4. Go back 3 spaces from 7: 7 − 3 = 4.",
+            "shuffle": true
+          }
+        ]
+      }
+    ]
+  }
+}

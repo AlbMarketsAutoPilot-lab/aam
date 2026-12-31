@@ -1,0 +1,149 @@
+{
+  "id": "g8-1.10.2",
+  "number": "1.10.2",
+  "name": "Multiply numbers written in scientific notation",
+  "description": "Grade 8 (docs/prompts/MathMode.md, Step M9; written without a round of approval per chapter, at the owner's request). A number chapter: its pictures are drawn from its numbers; numbers past 999 are written with commas; word problems use generators, with Grade 8 story sentences in two or three forms where only names, things and numbers change; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/g8/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/g8/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Factors with factors, powers with powers",
+      "text": "The order of factors does not matter. So multiply the first factors, and multiply the powers of 10 by adding their exponents. If the new first factor is 10 or more, move its point one place to the left, and the exponent goes up by 1. A power of a number in scientific notation: the first factor and the power of 10 both get the exponent. For a missing factor, divide the first factors and subtract the exponents."
+    },
+    {
+      "heading": "Example",
+      "text": "(8.25 × 10¹¹) × (4 × 10⁻³¹): the first factors make 33, the exponents −20. 33 × 10⁻²⁰ is **3.3 × 10⁻¹⁹**."
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "What is (2.4 × 10⁷) × (3 × 10⁸) in scientific notation?",
+          "answer": "7.2 × 10¹⁵",
+          "wrong": [
+            {
+              "option": "7.2 × 10⁵⁶",
+              "text": "Add the exponents, do not multiply them. 2.4 × 3 = 7.2 and 7 + 8 = 15."
+            },
+            {
+              "option": "7.2 × 10¹⁶",
+              "text": "7 + 8 is 15. 2.4 × 3 = 7.2 and 7 + 8 = 15."
+            },
+            {
+              "option": "7.2 × 10¹",
+              "text": "Add the exponents, do not subtract them. 2.4 × 3 = 7.2 and 7 + 8 = 15."
+            }
+          ],
+          "right": "7.2 × 10¹⁵. 2.4 × 3 = 7.2 and 7 + 8 = 15."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "What is (1.4 × 10⁻⁷) × (6 × 10⁹) in scientific notation?",
+          "answer": "8.4 × 10²",
+          "wrong": [
+            {
+              "option": "8.4 × 10⁻²",
+              "text": "Watch the sign of the exponent. 1.4 × 6 = 8.4 and −7 + 9 = 2."
+            },
+            {
+              "option": "8.4 × 10³",
+              "text": "−7 + 9 is 2. 1.4 × 6 = 8.4 and −7 + 9 = 2."
+            },
+            {
+              "option": "7.4 × 10²",
+              "text": "Multiply 1.4 and 6, do not add them. 1.4 × 6 = 8.4 and −7 + 9 = 2."
+            }
+          ],
+          "right": "8.4 × 10². 1.4 × 6 = 8.4 and −7 + 9 = 2."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "What is (8 × 10⁻⁶) × (9 × 10⁹) in scientific notation?",
+          "answer": "7.2 × 10⁴",
+          "wrong": [
+            {
+              "option": "7.2 × 10²",
+              "text": "When the first factor gets smaller, the exponent gets greater. 8 × 9 = 72 and −6 + 9 = 3. 72 × 10³ = 7.2 × 10⁴."
+            },
+            {
+              "option": "7.2 × 10⁵",
+              "text": "The exponent goes up by 1 only. 8 × 9 = 72 and −6 + 9 = 3. 72 × 10³ = 7.2 × 10⁴."
+            },
+            {
+              "option": "7.2 × 10³",
+              "text": "The product of the first factors is more than 10, so the exponent goes up by 1. 8 × 9 = 72 and −6 + 9 = 3. 72 × 10³ = 7.2 × 10⁴."
+            }
+          ],
+          "right": "7.2 × 10⁴. 8 × 9 = 72 and −6 + 9 = 3. 72 × 10³ = 7.2 × 10⁴."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "What is (1.2 × 10³) × (1.6 × 10⁵) in scientific notation?",
+          "answer": "1.92 × 10⁸",
+          "wrong": [
+            {
+              "option": "1.92 × 10⁻²",
+              "text": "Add the exponents, do not subtract them. 1.2 × 1.6 = 1.92 and 3 + 5 = 8."
+            },
+            {
+              "option": "1.92 × 10⁷",
+              "text": "3 + 5 is 8. 1.2 × 1.6 = 1.92 and 3 + 5 = 8."
+            },
+            {
+              "option": "1.92 × 10⁹",
+              "text": "The product of the first factors is less than 10, so the exponent does not change. 1.2 × 1.6 = 1.92 and 3 + 5 = 8."
+            }
+          ],
+          "right": "1.92 × 10⁸. 1.2 × 1.6 = 1.92 and 3 + 5 = 8."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Find (4 × 10⁷)³. Write the result in scientific notation.",
+          "answer": "6.4 × 10²²",
+          "wrong": [
+            {
+              "option": "1.2 × 10²²",
+              "text": "The exponent 3 means 3 equal factors: 4³ is 64. 4³ = 64 and 7 × 3 = 21. 64 × 10²¹ = 6.4 × 10²²."
+            },
+            {
+              "option": "6.4 × 10¹¹",
+              "text": "Multiply the exponents, do not add them. 4³ = 64 and 7 × 3 = 21. 64 × 10²¹ = 6.4 × 10²²."
+            },
+            {
+              "option": "6.4 × 10²¹",
+              "text": "64 is more than 10, so the exponent goes up. 4³ = 64 and 7 × 3 = 21. 64 × 10²¹ = 6.4 × 10²²."
+            }
+          ],
+          "right": "6.4 × 10²². 4³ = 64 and 7 × 3 = 21. 64 × 10²¹ = 6.4 × 10²²."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "(8 × 10⁸) × ? = 7.12 × 10¹⁶. Which factor is missing?",
+          "answer": "8.9 × 10⁷",
+          "wrong": [
+            {
+              "option": "8.9 × 10²³",
+              "text": "Subtract the known exponent, do not add it. 7.12 × 10¹⁶ = 71.2 × 10¹⁵. 71.2 ÷ 8 = 8.9 and 15 − 8 = 7."
+            },
+            {
+              "option": "5.696 × 10²⁵",
+              "text": "Divide the product by the known factor, do not multiply. 7.12 × 10¹⁶ = 71.2 × 10¹⁵. 71.2 ÷ 8 = 8.9 and 15 − 8 = 7."
+            },
+            {
+              "option": "8.9 × 10⁶",
+              "text": "Check: then the product would be 7.12 × 10¹⁵. 7.12 × 10¹⁶ = 71.2 × 10¹⁵. 71.2 ÷ 8 = 8.9 and 15 − 8 = 7."
+            }
+          ],
+          "right": "8.9 × 10⁷. 7.12 × 10¹⁶ = 71.2 × 10¹⁵. 71.2 ÷ 8 = 8.9 and 15 − 8 = 7."
+        }
+      ]
+    }
+  ]
+}

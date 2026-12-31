@@ -1,0 +1,152 @@
+{
+  "id": "g3-4.6.3",
+  "number": "4.6.3",
+  "name": "Multiplication and division with 0 or 1",
+  "description": "Grade 3 (docs/prompts/MathMode.md, Step M9; written without a round of approval per chapter, at the owner's request). A number chapter: its pictures are drawn from its numbers; word problems use generators, with fixed Grade 3 story sentences where only names, things and numbers change; no voice. Set 1 is its generator (src/math/g3/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/g3/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Dividing with 0 and 1",
+      "text": "A number divided by itself is 1: 13 things in 13 groups is 1 in each. A number divided by 1 is the same number. 0 divided by a number is 0: nothing to share. You cannot divide by 0: no number of groups of 0 makes 13. Times 0 makes 0 and times 1 keeps the number."
+    },
+    {
+      "heading": "Example",
+      "text": "135 ÷ 1 = 135, 135 ÷ 135 = 1, 0 ÷ 135 = 0 and 135 × 0 = 0. 135 ÷ 1 = 1 is false."
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "What is 66 ÷ 1?",
+          "answer": "66",
+          "wrong": [
+            {
+              "option": "1",
+              "text": "66 ÷ 66 is 1, but 66 ÷ 1 is not. Dividing by 1 keeps the number: 66 groups of 1 make 66."
+            },
+            {
+              "option": "67",
+              "text": "Do not add 1. Dividing by 1 keeps the number: 66 groups of 1 make 66."
+            },
+            {
+              "option": "68",
+              "text": "Too many by 2. Dividing by 1 keeps the number: 66 groups of 1 make 66."
+            }
+          ],
+          "right": "66. Dividing by 1 keeps the number: 66 groups of 1 make 66.",
+          "shuffle": true
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Which is equal to 1?",
+          "answer": "12 ÷ 12",
+          "wrong": [
+            {
+              "option": "0 ÷ 12",
+              "text": "0 ÷ 12 = 0. 12 ÷ 12 = 1, 12 × 0 = 0, 0 ÷ 12 = 0, 12 ÷ 1 = 12, 1 × 12 = 12, 12 × 2 = 24."
+            },
+            {
+              "option": "12 × 2",
+              "text": "12 × 2 = 24. 12 ÷ 12 = 1, 12 × 0 = 0, 0 ÷ 12 = 0, 12 ÷ 1 = 12, 1 × 12 = 12, 12 × 2 = 24."
+            },
+            {
+              "option": "1 × 12",
+              "text": "1 × 12 = 12. 12 ÷ 12 = 1, 12 × 0 = 0, 0 ÷ 12 = 0, 12 ÷ 1 = 12, 1 × 12 = 12, 12 × 2 = 24."
+            }
+          ],
+          "right": "12 ÷ 12. 12 ÷ 12 = 1, 12 × 0 = 0, 0 ÷ 12 = 0, 12 ÷ 1 = 12, 1 × 12 = 12, 12 × 2 = 24."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Which is equal to 0?",
+          "answer": "0 ÷ 65",
+          "wrong": [
+            {
+              "option": "65 × 2",
+              "text": "65 × 2 = 130. 65 ÷ 65 = 1, 65 × 0 = 0, 0 ÷ 65 = 0, 65 ÷ 1 = 65, 1 × 65 = 65, 65 × 2 = 130."
+            },
+            {
+              "option": "65 ÷ 65",
+              "text": "65 ÷ 65 = 1. 65 ÷ 65 = 1, 65 × 0 = 0, 0 ÷ 65 = 0, 65 ÷ 1 = 65, 1 × 65 = 65, 65 × 2 = 130."
+            },
+            {
+              "option": "1 × 65",
+              "text": "1 × 65 = 65. 65 ÷ 65 = 1, 65 × 0 = 0, 0 ÷ 65 = 0, 65 ÷ 1 = 65, 1 × 65 = 65, 65 × 2 = 130."
+            }
+          ],
+          "right": "0 ÷ 65. 65 ÷ 65 = 1, 65 × 0 = 0, 0 ÷ 65 = 0, 65 ÷ 1 = 65, 1 × 65 = 65, 65 × 2 = 130."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Find the missing number: ___ × 1 = 55 ÷ 1",
+          "answer": "55",
+          "wrong": [
+            {
+              "option": "56",
+              "text": "56 × 1 = 56. 55 ÷ 1 = 55, and 55 × 1 = 55 too."
+            },
+            {
+              "option": "57",
+              "text": "Too many by 2. 55 ÷ 1 = 55, and 55 × 1 = 55 too."
+            },
+            {
+              "option": "65",
+              "text": "That is 10 too many. 55 ÷ 1 = 55, and 55 × 1 = 55 too."
+            }
+          ],
+          "right": "55. 55 ÷ 1 = 55, and 55 × 1 = 55 too.",
+          "shuffle": true
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "What is 18 ÷ 18 + 18 × 0 + 18 ÷ 1?",
+          "answer": "19",
+          "wrong": [
+            {
+              "option": "18",
+              "text": "18 ÷ 18 is 1. 18 ÷ 18 = 1, 18 × 0 = 0 and 18 ÷ 1 = 18. 1 + 0 + 18 = 19."
+            },
+            {
+              "option": "37",
+              "text": "18 × 0 is 0, not 18. 18 ÷ 18 = 1, 18 × 0 = 0 and 18 ÷ 1 = 18. 1 + 0 + 18 = 19."
+            },
+            {
+              "option": "20",
+              "text": "Too many by 1. 18 ÷ 18 = 1, 18 × 0 = 0 and 18 ÷ 1 = 18. 1 + 0 + 18 = 19."
+            }
+          ],
+          "right": "19. 18 ÷ 18 = 1, 18 × 0 = 0 and 18 ÷ 1 = 18. 1 + 0 + 18 = 19.",
+          "shuffle": true
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Three of these facts are true. Which fact is false?",
+          "answer": "0 ÷ 46 = 46",
+          "wrong": [
+            {
+              "option": "46 ÷ 1 = 46",
+              "text": "46 ÷ 1 = 46 is true. 46 ÷ 46 = 1, 46 ÷ 1 = 46, 0 ÷ 46 = 0 and 46 × 0 = 0."
+            },
+            {
+              "option": "46 × 0 = 0",
+              "text": "46 × 0 = 0 is true. 46 ÷ 46 = 1, 46 ÷ 1 = 46, 0 ÷ 46 = 0 and 46 × 0 = 0."
+            },
+            {
+              "option": "1 × 46 = 46",
+              "text": "1 × 46 = 46 is true. 46 ÷ 46 = 1, 46 ÷ 1 = 46, 0 ÷ 46 = 0 and 46 × 0 = 0."
+            }
+          ],
+          "right": "0 ÷ 46 = 46. 46 ÷ 46 = 1, 46 ÷ 1 = 46, 0 ÷ 46 = 0 and 46 × 0 = 0."
+        }
+      ]
+    }
+  ]
+}

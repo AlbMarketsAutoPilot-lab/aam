@@ -1,0 +1,149 @@
+{
+  "id": "g5-8.3.2",
+  "number": "8.3.2",
+  "name": "Multiply fractions by whole numbers II",
+  "description": "Grade 5 (docs/prompts/MathMode.md, Step M9; written without a round of approval per chapter, at the owner's request). A number chapter: its pictures are drawn from its numbers; numbers past 999 are written with commas; word problems use generators, with Grade 5 story sentences in two or three forms where only names, things and numbers change; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/g5/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/g5/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "More than one operation",
+      "text": "Without parentheses, multiply first and then add or subtract. 5 times 4/11 plus 3/22 is 40/22 and 3/22: 1 21/22. With parentheses, do them first; the number in front multiplies everything inside. To compare products, work out each one, or ask how close the fraction is to 1. If both sides of an equals sign have a product, work out the side you know first. Then ask which part of the other whole number it is: 6 of 22 is 3/11."
+    },
+    {
+      "heading": "Example",
+      "text": "4/11 times 33 is 12, and 12 of 26 is 6/13."
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Work out: 7/12 × 40. Give the answer in simplest form.",
+          "answer": "23 1/3",
+          "wrong": [
+            {
+              "option": "7/480",
+              "text": "That multiplies the denominator by 40. 7/12 × 40 = 280/12 = 23 1/3."
+            },
+            {
+              "option": "40 7/12",
+              "text": "That adds instead of multiplying. 7/12 × 40 = 280/12 = 23 1/3."
+            },
+            {
+              "option": "16 2/3",
+              "text": "That is 5/12 of 40, the other part. 7/12 × 40 = 280/12 = 23 1/3."
+            }
+          ],
+          "right": "23 1/3. 7/12 × 40 = 280/12 = 23 1/3."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Only one of these products is more than 16. Which one?",
+          "answer": "3/4 × 25",
+          "wrong": [
+            {
+              "option": "5/6 × 18",
+              "text": "That is 15. 3/4 × 25 = 18 3/4."
+            },
+            {
+              "option": "3/5 × 17",
+              "text": "That is 10 1/5. 3/4 × 25 = 18 3/4."
+            },
+            {
+              "option": "7/10 × 14",
+              "text": "That is 9 4/5. 3/4 × 25 = 18 3/4."
+            }
+          ],
+          "right": "3/4 × 25. 3/4 × 25 = 18 3/4."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Work out: 6 × 11/12 − 1/8. Give the answer in simplest form.",
+          "answer": "5 3/8",
+          "wrong": [
+            {
+              "option": "4 3/4",
+              "text": "Multiply before you subtract. 6 × 11/12 = 5 1/2, and 5 1/2 − 1/8 = 5 3/8."
+            },
+            {
+              "option": "5 5/8",
+              "text": "That adds instead of subtracting. 6 × 11/12 = 5 1/2, and 5 1/2 − 1/8 = 5 3/8."
+            },
+            {
+              "option": "5 1/2",
+              "text": "That is only the product. Now subtract 1/8. 6 × 11/12 = 5 1/2, and 5 1/2 − 1/8 = 5 3/8."
+            }
+          ],
+          "right": "5 3/8. 6 × 11/12 = 5 1/2, and 5 1/2 − 1/8 = 5 3/8."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Work out: 9 × (1/2 + 8/9). Give the answer in simplest form.",
+          "answer": "12 1/2",
+          "wrong": [
+            {
+              "option": "1 7/18",
+              "text": "That is only the sum. Now multiply by 9. 1/2 + 8/9 = 1 7/18. 9 × 1 7/18 = 9 × 25/18 = 225/18 = 12 1/2."
+            },
+            {
+              "option": "7 4/11",
+              "text": "That adds the numerators and the denominators. 1/2 + 8/9 = 1 7/18. 9 × 1 7/18 = 9 × 25/18 = 225/18 = 12 1/2."
+            },
+            {
+              "option": "5 7/18",
+              "text": "8/9 was not multiplied by 9. 1/2 + 8/9 = 1 7/18. 9 × 1 7/18 = 9 × 25/18 = 225/18 = 12 1/2."
+            }
+          ],
+          "right": "12 1/2. 1/2 + 8/9 = 1 7/18. 9 × 1 7/18 = 9 × 25/18 = 225/18 = 12 1/2."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "3/5 × 60 = ___ × 54. Which fraction makes this true?",
+          "answer": "2/3",
+          "wrong": [
+            {
+              "option": "6/19",
+              "text": "That adds the two whole numbers. 3/5 × 60 = 36, and 36 is 36 of 54 equal parts: 36/54 = 2/3."
+            },
+            {
+              "option": "3/5",
+              "text": "3/5 × 54 is not 36. 3/5 × 60 = 36, and 36 is 36 of 54 equal parts: 36/54 = 2/3."
+            },
+            {
+              "option": "1/3",
+              "text": "That is only one of the 3 equal parts of 54. 3/5 × 60 = 36, and 36 is 36 of 54 equal parts: 36/54 = 2/3."
+            }
+          ],
+          "right": "2/3. 3/5 × 60 = 36, and 36 is 36 of 54 equal parts: 36/54 = 2/3."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Work out the four products. Which one is the least?",
+          "answer": "2/3 × 9",
+          "wrong": [
+            {
+              "option": "5/6 × 24",
+              "text": "That is 20. 2/3 × 9 = 6. The others are 10, 12, 20."
+            },
+            {
+              "option": "2/3 × 18",
+              "text": "That is 12. 2/3 × 9 = 6. The others are 10, 12, 20."
+            },
+            {
+              "option": "2/5 × 25",
+              "text": "That is 10. 2/3 × 9 = 6. The others are 10, 12, 20."
+            }
+          ],
+          "right": "2/3 × 9. 2/3 × 9 = 6. The others are 10, 12, 20."
+        }
+      ]
+    }
+  ]
+}

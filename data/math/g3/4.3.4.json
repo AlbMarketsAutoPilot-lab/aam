@@ -1,0 +1,150 @@
+{
+  "id": "g3-4.3.4",
+  "number": "4.3.4",
+  "name": "Division facts for 2, 3, 4, 5, and 10: sorting",
+  "description": "Grade 3 (docs/prompts/MathMode.md, Step M9; written without a round of approval per chapter, at the owner's request). A number chapter: its pictures are drawn from its numbers; word problems use generators, with fixed Grade 3 story sentences where only names, things and numbers change; no voice. Set 1 is its generator (src/math/g3/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/g3/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Sorting division facts",
+      "text": "To sort a division fact into a box, find its quotient first, then read the box: a quotient, less than, more than, or odd. A quotient is odd when it ends in 1, 3, 5, 7 or 9. To put facts in order, compare their quotients. To count the facts with one quotient, check each fact."
+    },
+    {
+      "heading": "Example",
+      "text": "65 ÷ 5 and 39 ÷ 3 belong in the box \"Quotient is 13\". 130 ÷ 10 = 13 is odd; 120 ÷ 10 = 12 is even."
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Which fact belongs in the box \"Quotient is 6\"?",
+          "answer": "12 ÷ 2",
+          "wrong": [
+            {
+              "option": "28 ÷ 4",
+              "text": "28 ÷ 4 = 7, not 6. 12 ÷ 2 = 6."
+            },
+            {
+              "option": "50 ÷ 10",
+              "text": "50 ÷ 10 = 5, not 6. 12 ÷ 2 = 6."
+            },
+            {
+              "option": "12 ÷ 3",
+              "text": "12 ÷ 3 = 4, not 6. 12 ÷ 2 = 6."
+            }
+          ],
+          "right": "12 ÷ 2. 12 ÷ 2 = 6."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Which fact belongs in the box \"Quotient less than 4\"?",
+          "answer": "15 ÷ 5",
+          "wrong": [
+            {
+              "option": "15 ÷ 3",
+              "text": "15 ÷ 3 = 5, not less than 4. 15 ÷ 5 = 3."
+            },
+            {
+              "option": "60 ÷ 10",
+              "text": "60 ÷ 10 = 6, not less than 4. 15 ÷ 5 = 3."
+            },
+            {
+              "option": "35 ÷ 5",
+              "text": "35 ÷ 5 = 7, not less than 4. 15 ÷ 5 = 3."
+            }
+          ],
+          "right": "15 ÷ 5. 15 ÷ 5 = 3, less than 4."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Three facts belong in the box \"Quotient more than 5\". Which fact does not?",
+          "answer": "12 ÷ 3",
+          "wrong": [
+            {
+              "option": "27 ÷ 3",
+              "text": "27 ÷ 3 = 9, more than 5: it belongs. 12 ÷ 3 = 4, less than 5."
+            },
+            {
+              "option": "30 ÷ 5",
+              "text": "30 ÷ 5 = 6, more than 5: it belongs. 12 ÷ 3 = 4, less than 5."
+            },
+            {
+              "option": "24 ÷ 3",
+              "text": "24 ÷ 3 = 8, more than 5: it belongs. 12 ÷ 3 = 4, less than 5."
+            }
+          ],
+          "right": "12 ÷ 3. 12 ÷ 3 = 4, less than 5."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Which fact belongs in the box \"Odd quotient\"?",
+          "answer": "6 ÷ 2",
+          "wrong": [
+            {
+              "option": "30 ÷ 3",
+              "text": "30 ÷ 3 = 10, an even number. 6 ÷ 2 = 3."
+            },
+            {
+              "option": "80 ÷ 10",
+              "text": "80 ÷ 10 = 8, an even number. 6 ÷ 2 = 3."
+            },
+            {
+              "option": "6 ÷ 3",
+              "text": "6 ÷ 3 = 2, an even number. 6 ÷ 2 = 3."
+            }
+          ],
+          "right": "6 ÷ 2. 6 ÷ 2 = 3, an odd number."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Put the facts in order from the least quotient to the greatest. Which fact comes first?",
+          "answer": "4 ÷ 2",
+          "wrong": [
+            {
+              "option": "9 ÷ 3",
+              "text": "9 ÷ 3 = 3, more than 2. Work out each quotient: 4 ÷ 2 = 2, 9 ÷ 3 = 3, 40 ÷ 10 = 4, 25 ÷ 5 = 5."
+            },
+            {
+              "option": "40 ÷ 10",
+              "text": "40 ÷ 10 = 4, more than 2. Work out each quotient: 4 ÷ 2 = 2, 9 ÷ 3 = 3, 40 ÷ 10 = 4, 25 ÷ 5 = 5."
+            },
+            {
+              "option": "25 ÷ 5",
+              "text": "25 ÷ 5 = 5, more than 2. Work out each quotient: 4 ÷ 2 = 2, 9 ÷ 3 = 3, 40 ÷ 10 = 4, 25 ÷ 5 = 5."
+            }
+          ],
+          "right": "4 ÷ 2. 4 ÷ 2 = 2, 9 ÷ 3 = 3, 40 ÷ 10 = 4, 25 ÷ 5 = 5."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "How many of these facts have a quotient of 6? 24 ÷ 4, 18 ÷ 3, 60 ÷ 10, 14 ÷ 2, 30 ÷ 10, 12 ÷ 2",
+          "answer": "4",
+          "wrong": [
+            {
+              "option": "2",
+              "text": "That counts the facts that do not. 24 ÷ 4, 18 ÷ 3, 60 ÷ 10, 12 ÷ 2: 4 facts have a quotient of 6."
+            },
+            {
+              "option": "3",
+              "text": "One fact was missed. 24 ÷ 4, 18 ÷ 3, 60 ÷ 10, 12 ÷ 2: 4 facts have a quotient of 6."
+            },
+            {
+              "option": "5",
+              "text": "One fact too many. 24 ÷ 4, 18 ÷ 3, 60 ÷ 10, 12 ÷ 2: 4 facts have a quotient of 6."
+            }
+          ],
+          "right": "4. 24 ÷ 4, 18 ÷ 3, 60 ÷ 10, 12 ÷ 2: 4 facts have a quotient of 6.",
+          "shuffle": true
+        }
+      ]
+    }
+  ]
+}

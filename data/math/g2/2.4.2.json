@@ -1,0 +1,149 @@
+{
+  "id": "g2-2.4.2",
+  "number": "2.4.2",
+  "name": "Solve word problems with arrays using repeated addition",
+  "description": "Grade 2 (docs/prompts/MathMode.md, Step M9; written without a round of approval per chapter, at the owner's request). A number chapter: its pictures are drawn from its numbers; word problems use generators too, with fixed Grade 2 story sentences where only names, things and numbers change (owner, 3 Dec 2026); no voice. Set 1 is its generator (src/math/g2.ts) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/g2.ts, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Arrays in stories",
+      "text": "Find how many rows and how many in each row; add that number once for each row. Then add what comes or take away what goes. To compare, find each total first: more rows is not always more."
+    },
+    {
+      "heading": "Example",
+      "text": "Mei puts 21 chairs in rows of 7: 7, 14, 21 is **3** rows. Then 2 more come: **23**."
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Sam puts apples in 3 rows. Each row has 3 apples. How many apples are there in all?",
+          "answer": "9",
+          "wrong": [
+            {
+              "option": "6",
+              "text": "That leaves out a row: 3 + 3 + 3 = 9."
+            },
+            {
+              "option": "8",
+              "text": "That is one too few. 3 + 3 + 3 = 9."
+            },
+            {
+              "option": "12",
+              "text": "That adds a row too many: 3 + 3 + 3 = 9."
+            }
+          ],
+          "right": "9. 3 + 3 + 3 = 9."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Kai puts 9 cupcakes in rows of 3. How many rows does Kai make?",
+          "answer": "3",
+          "wrong": [
+            {
+              "option": "2",
+              "text": "2 rows of 3 make 3 + 3 = 6, not 9."
+            },
+            {
+              "option": "1",
+              "text": "That is 2 too few. 3 + 3 + 3 = 9."
+            },
+            {
+              "option": "0",
+              "text": "That is 3 too few. 3 + 3 + 3 = 9."
+            }
+          ],
+          "right": "3. 3 + 3 + 3 = 9."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "There are 3 rows of 4 kites. Ana takes away 2 kites. How many kites are left?",
+          "answer": "10",
+          "wrong": [
+            {
+              "option": "11",
+              "text": "12 − 2 = 10, not 11."
+            },
+            {
+              "option": "12",
+              "text": "12 were in the rows. Then 2 were taken: 12 − 2 = 10."
+            },
+            {
+              "option": "14",
+              "text": "Some were taken: take away 2. 12 − 2 = 10."
+            }
+          ],
+          "right": "10. 4 + 4 + 4 = 12, and 12 − 2 = 10."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Ana has 5 rows of 2 buttons. Lea has 4 rows of 3 buttons. Who has more buttons, and how many more?",
+          "answer": "Lea, 2 more",
+          "wrong": [
+            {
+              "option": "Lea, 3 more",
+              "text": "Ana has 2 + 2 + 2 + 2 + 2 = 10, Lea has 3 + 3 + 3 + 3 = 12: 12 − 10 = 2."
+            },
+            {
+              "option": "Ana, 2 more",
+              "text": "Ana has 2 + 2 + 2 + 2 + 2 = 10, Lea has 3 + 3 + 3 + 3 = 12. More rows or longer rows is not always more."
+            },
+            {
+              "option": "Lea, 1 more",
+              "text": "Ana has 2 + 2 + 2 + 2 + 2 = 10, Lea has 3 + 3 + 3 + 3 = 12: 12 − 10 = 2."
+            }
+          ],
+          "right": "Lea, 2 more. Ana has 2 + 2 + 2 + 2 + 2 = 10, Lea has 3 + 3 + 3 + 3 = 12, and 12 − 10 = 2."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "There are 5 rows of 3 flower pots. Ana brings 3 more flower pots. How many flower pots are there now?",
+          "answer": "18",
+          "wrong": [
+            {
+              "option": "17",
+              "text": "15 + 3 = 18, not 17."
+            },
+            {
+              "option": "19",
+              "text": "15 + 3 = 18, not 19."
+            },
+            {
+              "option": "20",
+              "text": "That is 2 too many. 3 + 3 + 3 + 3 + 3 = 15, and 15 + 3 = 18."
+            }
+          ],
+          "right": "18. 3 + 3 + 3 + 3 + 3 = 15, and 15 + 3 = 18."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Tao has 2 rows of 3 cubes and 3 rows of 4 cubes. How many cubes does Tao have in all?",
+          "answer": "18",
+          "wrong": [
+            {
+              "option": "19",
+              "text": "6 + 12 = 18, not 19."
+            },
+            {
+              "option": "20",
+              "text": "That is 2 too many. 3 + 3 = 6, 4 + 4 + 4 = 12, and 6 + 12 = 18."
+            },
+            {
+              "option": "28",
+              "text": "That is 10 too many. 3 + 3 = 6, 4 + 4 + 4 = 12, and 6 + 12 = 18."
+            }
+          ],
+          "right": "18. 3 + 3 = 6, 4 + 4 + 4 = 12, and 6 + 12 = 18."
+        }
+      ]
+    }
+  ]
+}

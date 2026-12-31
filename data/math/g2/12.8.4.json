@@ -1,0 +1,569 @@
+{
+  "id": "g2-12.8.4",
+  "number": "12.8.4",
+  "name": "Measure many things on one ruler and compare",
+  "description": "Grade 2 (docs/prompts/MathMode.md, Step M9; written without a round of approval per chapter, at the owner's request). A number chapter: its pictures are drawn from its numbers; word problems use generators too, with fixed Grade 2 story sentences where only names, things and numbers change (owner, 3 Dec 2026); no voice. Set 1 is its generator (src/math/g2.ts) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/g2.ts, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Many things on one ruler",
+      "text": "Find the length of each thing first: the spaces from its start to its end. Then compare the lengths. To put things in order, start with the longest or the shortest, as asked. Two things can be the same length and end at different marks, because they start at different marks. For two things end to end, add their lengths, then compare. How much longer one must be to be as long as another: the difference of the two lengths."
+    },
+    {
+      "heading": "Example",
+      "text": "A pen of 20 centimeters, a stick of 9 and a straw of 8: together the last two are 17, so **the pen is 3 centimeters longer than both together**."
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "How much longer is the longest thing than the shortest?",
+          "answer": "6 centimeters",
+          "wrong": [
+            {
+              "option": "8 centimeters",
+              "text": "That is the longest alone. The feather is 8, the key is 2, the spoon is 5 long: 8 − 2 = 6."
+            },
+            {
+              "option": "3 centimeters",
+              "text": "Compare with the shortest, not the middle one. The feather is 8, the key is 2, the spoon is 5 long: 8 − 2 = 6."
+            },
+            {
+              "option": "7 centimeters",
+              "text": "Count the spaces, not the marks. The feather is 8, the key is 2, the spoon is 5 long: 8 − 2 = 6."
+            }
+          ],
+          "right": "6 centimeters. The feather is 8, the key is 2, the spoon is 5 long: 8 − 2 = 6.",
+          "pic": {
+            "kind": "ruler",
+            "unit": "cm",
+            "to": 10,
+            "items": [
+              {
+                "t": "feather",
+                "from": 0,
+                "len": 8
+              },
+              {
+                "t": "key",
+                "from": 0,
+                "len": 2
+              },
+              {
+                "t": "spoon",
+                "from": 0,
+                "len": 5
+              }
+            ]
+          }
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Which list goes from the shortest to the longest?",
+          "answer": "toothbrush, key, feather",
+          "wrong": [
+            {
+              "option": "key, toothbrush, feather",
+              "text": "Compare their ends. The key is 10, the toothbrush is 7, the feather is 11 long."
+            },
+            {
+              "option": "key, feather, toothbrush",
+              "text": "Compare their ends. The key is 10, the toothbrush is 7, the feather is 11 long."
+            },
+            {
+              "option": "toothbrush, feather, key",
+              "text": "Compare their ends. The key is 10, the toothbrush is 7, the feather is 11 long."
+            }
+          ],
+          "right": "toothbrush, key, feather. The key is 10, the toothbrush is 7, the feather is 11 long.",
+          "pic": {
+            "kind": "ruler",
+            "unit": "cm",
+            "to": 12,
+            "items": [
+              {
+                "t": "key",
+                "from": 0,
+                "len": 10
+              },
+              {
+                "t": "toothbrush",
+                "from": 0,
+                "len": 7
+              },
+              {
+                "t": "feather",
+                "from": 0,
+                "len": 11
+              }
+            ]
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Which thing is 2 centimeters longer than the comb?",
+          "answer": "the key",
+          "wrong": [
+            {
+              "option": "the feather",
+              "text": "The feather is 6. The comb is 5; 5 + 2 = 7, and the key is 7."
+            },
+            {
+              "option": "the spoon",
+              "text": "The spoon is 2. The comb is 5; 5 + 2 = 7, and the key is 7."
+            },
+            {
+              "option": "none of them",
+              "text": "One of them fits. The comb is 5; 5 + 2 = 7, and the key is 7."
+            }
+          ],
+          "right": "the key. The comb is 5; 5 + 2 = 7, and the key is 7.",
+          "pic": {
+            "kind": "ruler",
+            "unit": "cm",
+            "to": 10,
+            "items": [
+              {
+                "t": "comb",
+                "from": 0,
+                "len": 5
+              },
+              {
+                "t": "feather",
+                "from": 0,
+                "len": 6
+              },
+              {
+                "t": "key",
+                "from": 0,
+                "len": 7
+              },
+              {
+                "t": "spoon",
+                "from": 0,
+                "len": 2
+              }
+            ]
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Which two things are the same length?",
+          "answer": "the feather and the comb",
+          "wrong": [
+            {
+              "option": "the toothbrush and the comb",
+              "text": "Count the spaces, not where they end: the feather is 5, the comb is 5, the key is 6, the toothbrush is 3 long."
+            },
+            {
+              "option": "the key and the toothbrush",
+              "text": "Count the spaces, not where they end: the feather is 5, the comb is 5, the key is 6, the toothbrush is 3 long."
+            },
+            {
+              "option": "the key and the feather",
+              "text": "Count the spaces, not where they end: the feather is 5, the comb is 5, the key is 6, the toothbrush is 3 long."
+            }
+          ],
+          "right": "the feather and the comb. Count the spaces, not where they end: the feather is 5, the comb is 5, the key is 6, the toothbrush is 3 long.",
+          "pic": {
+            "kind": "ruler",
+            "unit": "cm",
+            "to": 8,
+            "items": [
+              {
+                "t": "key",
+                "from": 1,
+                "len": 6
+              },
+              {
+                "t": "toothbrush",
+                "from": 4,
+                "len": 3
+              },
+              {
+                "t": "feather",
+                "from": 1,
+                "len": 5
+              },
+              {
+                "t": "comb",
+                "from": 0,
+                "len": 5
+              }
+            ]
+          }
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "The toothbrush and the comb are laid end to end. How much longer is the feather than both together?",
+          "answer": "6 centimeters",
+          "wrong": [
+            {
+              "option": "8 centimeters",
+              "text": "Take away the comb too. Together the toothbrush and the comb are 4 + 2 = 6. The feather is 12: 12 − 6 = 6."
+            },
+            {
+              "option": "10 centimeters",
+              "text": "Take away the toothbrush too. Together the toothbrush and the comb are 4 + 2 = 6. The feather is 12: 12 − 6 = 6."
+            },
+            {
+              "option": "12 centimeters",
+              "text": "That is the feather alone. Together the toothbrush and the comb are 4 + 2 = 6. The feather is 12: 12 − 6 = 6."
+            }
+          ],
+          "right": "6 centimeters. Together the toothbrush and the comb are 4 + 2 = 6. The feather is 12: 12 − 6 = 6.",
+          "pic": {
+            "kind": "ruler",
+            "unit": "cm",
+            "to": 12,
+            "items": [
+              {
+                "t": "toothbrush",
+                "from": 0,
+                "len": 4
+              },
+              {
+                "t": "comb",
+                "from": 0,
+                "len": 2
+              },
+              {
+                "t": "feather",
+                "from": 0,
+                "len": 12
+              }
+            ]
+          }
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "How many centimeters longer must the spoon be to be as long as the toothbrush?",
+          "answer": "7",
+          "wrong": [
+            {
+              "option": "6",
+              "text": "That compares where they end, but they do not start at the same mark. The spoon is 4 long and the toothbrush is 11: 11 − 4 = 7."
+            },
+            {
+              "option": "5",
+              "text": "Check each step again. The spoon is 4 long and the toothbrush is 11: 11 − 4 = 7."
+            },
+            {
+              "option": "4",
+              "text": "That is 3 too few. The spoon is 4 long and the toothbrush is 11: 11 − 4 = 7."
+            }
+          ],
+          "right": "7. The spoon is 4 long and the toothbrush is 11: 11 − 4 = 7.",
+          "shuffle": true,
+          "pic": {
+            "kind": "ruler",
+            "unit": "cm",
+            "to": 12,
+            "items": [
+              {
+                "t": "spoon",
+                "from": 1,
+                "len": 4
+              },
+              {
+                "t": "toothbrush",
+                "from": 0,
+                "len": 11
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "us": {
+    "intro": [
+      {
+        "heading": "Many things on one ruler",
+        "text": "Find the length of each thing first: the spaces from its start to its end. Then compare the lengths. To put things in order, start with the longest or the shortest, as asked. Two things can be the same length and end at different marks, because they start at different marks. For two things end to end, add their lengths, then compare. How much longer one must be to be as long as another: the difference of the two lengths."
+      },
+      {
+        "heading": "Example",
+        "text": "A pen of 14 inches, a stick of 5 and a straw of 6: together the last two are 11, so **the pen is 3 inches longer than both together**."
+      }
+    ],
+    "sets": [
+      {
+        "questions": [
+          {
+            "level": "easy",
+            "points": 1,
+            "question": "How much longer is the longest thing than the shortest?",
+            "answer": "3 inches",
+            "wrong": [
+              {
+                "option": "9 inches",
+                "text": "That is the longest alone. The feather is 7, the key is 9, the spoon is 6 long: 9 − 6 = 3."
+              },
+              {
+                "option": "2 inches",
+                "text": "Compare with the shortest, not the middle one. The feather is 7, the key is 9, the spoon is 6 long: 9 − 6 = 3."
+              },
+              {
+                "option": "4 inches",
+                "text": "Count the spaces, not the marks. The feather is 7, the key is 9, the spoon is 6 long: 9 − 6 = 3."
+              }
+            ],
+            "right": "3 inches. The feather is 7, the key is 9, the spoon is 6 long: 9 − 6 = 3.",
+            "pic": {
+              "kind": "ruler",
+              "unit": "in",
+              "to": 10,
+              "items": [
+                {
+                  "t": "feather",
+                  "from": 0,
+                  "len": 7
+                },
+                {
+                  "t": "key",
+                  "from": 0,
+                  "len": 9
+                },
+                {
+                  "t": "spoon",
+                  "from": 0,
+                  "len": 6
+                }
+              ]
+            }
+          },
+          {
+            "level": "easy",
+            "points": 1,
+            "question": "Which list goes from the longest to the shortest?",
+            "answer": "feather, comb, key",
+            "wrong": [
+              {
+                "option": "feather, key, comb",
+                "text": "Compare their ends. The feather is 9, the key is 4, the comb is 7 long."
+              },
+              {
+                "option": "comb, key, feather",
+                "text": "Compare their ends. The feather is 9, the key is 4, the comb is 7 long."
+              },
+              {
+                "option": "key, comb, feather",
+                "text": "Compare their ends. The feather is 9, the key is 4, the comb is 7 long."
+              }
+            ],
+            "right": "feather, comb, key. The feather is 9, the key is 4, the comb is 7 long.",
+            "pic": {
+              "kind": "ruler",
+              "unit": "in",
+              "to": 10,
+              "items": [
+                {
+                  "t": "feather",
+                  "from": 0,
+                  "len": 9
+                },
+                {
+                  "t": "key",
+                  "from": 0,
+                  "len": 4
+                },
+                {
+                  "t": "comb",
+                  "from": 0,
+                  "len": 7
+                }
+              ]
+            }
+          },
+          {
+            "level": "medium",
+            "points": 3,
+            "question": "Which thing is 3 inches longer than the spoon?",
+            "answer": "the comb",
+            "wrong": [
+              {
+                "option": "the toothbrush",
+                "text": "The toothbrush is 6. The spoon is 5; 5 + 3 = 8, and the comb is 8."
+              },
+              {
+                "option": "the key",
+                "text": "The key is 7. The spoon is 5; 5 + 3 = 8, and the comb is 8."
+              },
+              {
+                "option": "none of them",
+                "text": "One of them fits. The spoon is 5; 5 + 3 = 8, and the comb is 8."
+              }
+            ],
+            "right": "the comb. The spoon is 5; 5 + 3 = 8, and the comb is 8.",
+            "pic": {
+              "kind": "ruler",
+              "unit": "in",
+              "to": 10,
+              "items": [
+                {
+                  "t": "spoon",
+                  "from": 0,
+                  "len": 5
+                },
+                {
+                  "t": "toothbrush",
+                  "from": 0,
+                  "len": 6
+                },
+                {
+                  "t": "key",
+                  "from": 0,
+                  "len": 7
+                },
+                {
+                  "t": "comb",
+                  "from": 0,
+                  "len": 8
+                }
+              ]
+            }
+          },
+          {
+            "level": "medium",
+            "points": 3,
+            "question": "Which two things are the same length?",
+            "answer": "the toothbrush and the comb",
+            "wrong": [
+              {
+                "option": "the toothbrush and the spoon",
+                "text": "Count the spaces, not where they end: the comb is 3, the toothbrush is 3, the feather is 5, the spoon is 6 long."
+              },
+              {
+                "option": "the feather and the spoon",
+                "text": "Count the spaces, not where they end: the comb is 3, the toothbrush is 3, the feather is 5, the spoon is 6 long."
+              },
+              {
+                "option": "the toothbrush and the feather",
+                "text": "Count the spaces, not where they end: the comb is 3, the toothbrush is 3, the feather is 5, the spoon is 6 long."
+              }
+            ],
+            "right": "the toothbrush and the comb. Count the spaces, not where they end: the comb is 3, the toothbrush is 3, the feather is 5, the spoon is 6 long.",
+            "pic": {
+              "kind": "ruler",
+              "unit": "in",
+              "to": 8,
+              "items": [
+                {
+                  "t": "toothbrush",
+                  "from": 2,
+                  "len": 3
+                },
+                {
+                  "t": "comb",
+                  "from": 3,
+                  "len": 3
+                },
+                {
+                  "t": "feather",
+                  "from": 2,
+                  "len": 5
+                },
+                {
+                  "t": "spoon",
+                  "from": 0,
+                  "len": 6
+                }
+              ]
+            }
+          },
+          {
+            "level": "hard",
+            "points": 6,
+            "question": "The spoon and the feather are laid end to end. How much longer is the comb than both together?",
+            "answer": "1 inch",
+            "wrong": [
+              {
+                "option": "7 inches",
+                "text": "That is both together. Together the spoon and the feather are 4 + 3 = 7. The comb is 8: 8 − 7 = 1."
+              },
+              {
+                "option": "4 inches",
+                "text": "Take away the feather too. Together the spoon and the feather are 4 + 3 = 7. The comb is 8: 8 − 7 = 1."
+              },
+              {
+                "option": "5 inches",
+                "text": "Take away the spoon too. Together the spoon and the feather are 4 + 3 = 7. The comb is 8: 8 − 7 = 1."
+              }
+            ],
+            "right": "1 inch. Together the spoon and the feather are 4 + 3 = 7. The comb is 8: 8 − 7 = 1.",
+            "pic": {
+              "kind": "ruler",
+              "unit": "in",
+              "to": 9,
+              "items": [
+                {
+                  "t": "spoon",
+                  "from": 0,
+                  "len": 4
+                },
+                {
+                  "t": "comb",
+                  "from": 0,
+                  "len": 8
+                },
+                {
+                  "t": "feather",
+                  "from": 0,
+                  "len": 3
+                }
+              ]
+            }
+          },
+          {
+            "level": "hard",
+            "points": 6,
+            "question": "How many inches longer must the comb be to be as long as the feather?",
+            "answer": "2",
+            "wrong": [
+              {
+                "option": "1",
+                "text": "That compares where they end, but they do not start at the same mark. The comb is 5 long and the feather is 7: 7 − 5 = 2."
+              },
+              {
+                "option": "7",
+                "text": "That is all of the feather. The comb is 5 long and the feather is 7: 7 − 5 = 2."
+              },
+              {
+                "option": "3",
+                "text": "Count the spaces, not the marks. The comb is 5 long and the feather is 7: 7 − 5 = 2."
+              }
+            ],
+            "right": "2. The comb is 5 long and the feather is 7: 7 − 5 = 2.",
+            "shuffle": true,
+            "pic": {
+              "kind": "ruler",
+              "unit": "in",
+              "to": 10,
+              "items": [
+                {
+                  "t": "comb",
+                  "from": 1,
+                  "len": 5
+                },
+                {
+                  "t": "feather",
+                  "from": 0,
+                  "len": 7
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,451 @@
+{
+  "id": "g3-12.7.2",
+  "number": "12.7.2",
+  "name": "Line plots with fourths: how far did it go?",
+  "description": "Grade 3 (docs/prompts/MathMode.md, Step M9; written without a round of approval per chapter, at the owner's request). A number chapter: its pictures are drawn from its numbers; word problems use generators, with fixed Grade 3 story sentences where only names, things and numbers change; no voice. Set 1 is its generator (src/math/g3/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/g3/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Line plots with fourths",
+      "text": "A line plot can be marked in fourths: 1, 1 1/4, 1 1/2, 1 3/4, 2… Every X is one thing, and its mark tells how far that thing went. Count all the X's to know how many things there are. The highest column shows the distance that came most often. Marks to the left are less, marks to the right are more. 4 fourths make 1 meter, so change fourths to wholes and fourths to find the mark. To check a plot, compare each column with the list."
+    },
+    {
+      "heading": "Example",
+      "text": "Distances of 7 1/4, 7 1/4 and 7 3/4 meters: two X's over 7 1/4. A distance of 31 fourths is 7 wholes and 3 fourths: **its X goes over 7 3/4**."
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Each X shows how far one toy car rolled. How many toy cars are there in all?",
+          "answer": "7",
+          "wrong": [
+            {
+              "option": "4",
+              "text": "Those are the distances with an X. Each X is one toy car. Count all the X's: 1 + 3 + 1 + 2 = 7."
+            },
+            {
+              "option": "8",
+              "text": "Too many by 1. Each X is one toy car. Count all the X's: 1 + 3 + 1 + 2 = 7."
+            },
+            {
+              "option": "9",
+              "text": "Too many by 2. Each X is one toy car. Count all the X's: 1 + 3 + 1 + 2 = 7."
+            }
+          ],
+          "right": "7. Each X is one toy car. Count all the X's: 1 + 3 + 1 + 2 = 7.",
+          "shuffle": true,
+          "pic": {
+            "kind": "flplot",
+            "q": 4,
+            "from": 4,
+            "to": 9,
+            "xs": [
+              1,
+              3,
+              1,
+              0,
+              0,
+              2
+            ],
+            "of": "how far toy cars went",
+            "w": "meters"
+          }
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Each X shows how far one toy car rolled. Which distance has the most X's?",
+          "answer": "1 1/4 meters",
+          "wrong": [
+            {
+              "option": "2 meters",
+              "text": "3 X's stand over it. The highest column, 4 X's, stands over 1 1/4."
+            },
+            {
+              "option": "1 3/4 meters",
+              "text": "0 X's stand over it. The highest column, 4 X's, stands over 1 1/4."
+            },
+            {
+              "option": "1 meter",
+              "text": "1 X stands over it. The highest column, 4 X's, stands over 1 1/4."
+            }
+          ],
+          "right": "1 1/4 meters. The highest column, 4 X's, stands over 1 1/4.",
+          "pic": {
+            "kind": "flplot",
+            "q": 4,
+            "from": 4,
+            "to": 8,
+            "xs": [
+              1,
+              4,
+              1,
+              0,
+              3
+            ],
+            "of": "how far toy cars went",
+            "w": "meters"
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Each X shows how far one paper plane flew. How many paper planes flew less than 2 1/4 meters?",
+          "answer": "8",
+          "wrong": [
+            {
+              "option": "4",
+              "text": "Count the X's, not the marks. Add the X's to the left of 2 1/4, not those over it: 8."
+            },
+            {
+              "option": "10",
+              "text": "2 1/4 is not less than 2 1/4. Add the X's to the left of 2 1/4, not those over it: 8."
+            },
+            {
+              "option": "9",
+              "text": "Too many by 1. Add the X's to the left of 2 1/4, not those over it: 8."
+            }
+          ],
+          "right": "8. Add the X's to the left of 2 1/4, not those over it: 8.",
+          "shuffle": true,
+          "pic": {
+            "kind": "flplot",
+            "q": 4,
+            "from": 5,
+            "to": 9,
+            "xs": [
+              3,
+              3,
+              0,
+              2,
+              2
+            ],
+            "of": "how far paper planes went",
+            "w": "meters"
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "A paper plane flew 15 fourths of a meter. Over which mark of the line plot does its X go?",
+          "answer": "3 3/4",
+          "wrong": [
+            {
+              "option": "4",
+              "text": "One fourth too many. 4 fourths make 1 meter. 15 fourths are 3 whole and 3 fourths more: 3 3/4."
+            },
+            {
+              "option": "15",
+              "text": "Those are fourths, not meters. 4 fourths make 1 meter. 15 fourths are 3 whole and 3 fourths more: 3 3/4."
+            },
+            {
+              "option": "2 3/4",
+              "text": "One whole is missing. 4 fourths make 1 meter. 15 fourths are 3 whole and 3 fourths more: 3 3/4."
+            }
+          ],
+          "right": "3 3/4. 4 fourths make 1 meter. 15 fourths are 3 whole and 3 fourths more: 3 3/4."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Each X is one ball. How many more balls rolled 1 1/2 meters than 1 3/4 meters?",
+          "answer": "1",
+          "wrong": [
+            {
+              "option": "3",
+              "text": "How many more: subtract. 2 X's over 1 1/2 and 1 over 1 3/4: 2 − 1 = 1."
+            },
+            {
+              "option": "2",
+              "text": "That is one column only. 2 X's over 1 1/2 and 1 over 1 3/4: 2 − 1 = 1."
+            },
+            {
+              "option": "4",
+              "text": "Too many by 3. 2 X's over 1 1/2 and 1 over 1 3/4: 2 − 1 = 1."
+            }
+          ],
+          "right": "1. 2 X's over 1 1/2 and 1 over 1 3/4: 2 − 1 = 1.",
+          "shuffle": true,
+          "pic": {
+            "kind": "flplot",
+            "q": 4,
+            "from": 6,
+            "to": 10,
+            "xs": [
+              2,
+              1,
+              4,
+              1,
+              4
+            ],
+            "of": "how far balls went",
+            "w": "meters"
+          }
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Mei's balls rolled these meters: 2 1/2, 1 3/4, 2 1/2, 2 1/2, 2 3/4, 2, 2 1/2. One X is still missing. Over which mark does it go?",
+          "answer": "2 1/2",
+          "wrong": [
+            {
+              "option": "2 3/4",
+              "text": "2 3/4 has all its X's. The list has 2 1/2 4 times, but the plot has 3 X's there."
+            },
+            {
+              "option": "2 1/4",
+              "text": "2 1/4 has all its X's. The list has 2 1/2 4 times, but the plot has 3 X's there."
+            },
+            {
+              "option": "2",
+              "text": "2 has all its X's. The list has 2 1/2 4 times, but the plot has 3 X's there."
+            }
+          ],
+          "right": "2 1/2. The list has 2 1/2 4 times, but the plot has 3 X's there.",
+          "pic": {
+            "kind": "flplot",
+            "q": 4,
+            "from": 7,
+            "to": 11,
+            "xs": [
+              1,
+              1,
+              0,
+              3,
+              1
+            ],
+            "of": "how far balls went",
+            "w": "meters"
+          }
+        }
+      ]
+    }
+  ],
+  "us": {
+    "intro": [
+      {
+        "heading": "Line plots with fourths",
+        "text": "A line plot can be marked in fourths: 1, 1 1/4, 1 1/2, 1 3/4, 2… Every X is one thing, and its mark tells how far that thing went. Count all the X's to know how many things there are. The highest column shows the distance that came most often. Marks to the left are less, marks to the right are more. 4 fourths make 1 inch, so change fourths to wholes and fourths to find the mark. To check a plot, compare each column with the list."
+      },
+      {
+        "heading": "Example",
+        "text": "Distances of 7 1/4, 7 1/4 and 7 3/4 inches: two X's over 7 1/4. A distance of 31 fourths is 7 wholes and 3 fourths: **its X goes over 7 3/4**."
+      }
+    ],
+    "sets": [
+      {
+        "questions": [
+          {
+            "level": "easy",
+            "points": 1,
+            "question": "Each X shows how far one paper frog jumped. How many paper frogs are there in all?",
+            "answer": "7",
+            "wrong": [
+              {
+                "option": "4",
+                "text": "Those are the distances with an X. Each X is one paper frog. Count all the X's: 1 + 3 + 1 + 2 = 7."
+              },
+              {
+                "option": "8",
+                "text": "Too many by 1. Each X is one paper frog. Count all the X's: 1 + 3 + 1 + 2 = 7."
+              },
+              {
+                "option": "9",
+                "text": "Too many by 2. Each X is one paper frog. Count all the X's: 1 + 3 + 1 + 2 = 7."
+              }
+            ],
+            "right": "7. Each X is one paper frog. Count all the X's: 1 + 3 + 1 + 2 = 7.",
+            "shuffle": true,
+            "pic": {
+              "kind": "flplot",
+              "q": 4,
+              "from": 4,
+              "to": 9,
+              "xs": [
+                1,
+                3,
+                1,
+                0,
+                0,
+                2
+              ],
+              "of": "how far paper frogs went",
+              "unit": "in"
+            }
+          },
+          {
+            "level": "easy",
+            "points": 1,
+            "question": "Each X shows how far one paper frog jumped. Which distance has the most X's?",
+            "answer": "1 1/4 inches",
+            "wrong": [
+              {
+                "option": "2 inches",
+                "text": "3 X's stand over it. The highest column, 4 X's, stands over 1 1/4."
+              },
+              {
+                "option": "1 3/4 inches",
+                "text": "0 X's stand over it. The highest column, 4 X's, stands over 1 1/4."
+              },
+              {
+                "option": "1 inch",
+                "text": "1 X stands over it. The highest column, 4 X's, stands over 1 1/4."
+              }
+            ],
+            "right": "1 1/4 inches. The highest column, 4 X's, stands over 1 1/4.",
+            "pic": {
+              "kind": "flplot",
+              "q": 4,
+              "from": 4,
+              "to": 8,
+              "xs": [
+                1,
+                4,
+                1,
+                0,
+                3
+              ],
+              "of": "how far paper frogs went",
+              "unit": "in"
+            }
+          },
+          {
+            "level": "medium",
+            "points": 3,
+            "question": "Each X shows how far one grasshopper jumped. How many grasshoppers jumped less than 2 1/4 inches?",
+            "answer": "8",
+            "wrong": [
+              {
+                "option": "4",
+                "text": "Count the X's, not the marks. Add the X's to the left of 2 1/4, not those over it: 8."
+              },
+              {
+                "option": "7",
+                "text": "Too few by 1. Add the X's to the left of 2 1/4, not those over it: 8."
+              },
+              {
+                "option": "6",
+                "text": "Too few by 2. Add the X's to the left of 2 1/4, not those over it: 8."
+              }
+            ],
+            "right": "8. Add the X's to the left of 2 1/4, not those over it: 8.",
+            "shuffle": true,
+            "pic": {
+              "kind": "flplot",
+              "q": 4,
+              "from": 5,
+              "to": 9,
+              "xs": [
+                3,
+                3,
+                0,
+                2,
+                2
+              ],
+              "of": "how far grasshoppers went",
+              "unit": "in"
+            }
+          },
+          {
+            "level": "medium",
+            "points": 3,
+            "question": "A grasshopper jumped 15 fourths of an inch. Over which mark of the line plot does its X go?",
+            "answer": "3 3/4",
+            "wrong": [
+              {
+                "option": "4",
+                "text": "One fourth too many. 4 fourths make 1 inch. 15 fourths are 3 whole and 3 fourths more: 3 3/4."
+              },
+              {
+                "option": "15",
+                "text": "Those are fourths, not inches. 4 fourths make 1 inch. 15 fourths are 3 whole and 3 fourths more: 3 3/4."
+              },
+              {
+                "option": "2 3/4",
+                "text": "One whole is missing. 4 fourths make 1 inch. 15 fourths are 3 whole and 3 fourths more: 3 3/4."
+              }
+            ],
+            "right": "3 3/4. 4 fourths make 1 inch. 15 fourths are 3 whole and 3 fourths more: 3 3/4."
+          },
+          {
+            "level": "hard",
+            "points": 6,
+            "question": "Each X is one wind-up toy. How many more wind-up toys rolled 1 1/2 inches than 1 3/4 inches?",
+            "answer": "1",
+            "wrong": [
+              {
+                "option": "3",
+                "text": "How many more: subtract. 2 X's over 1 1/2 and 1 over 1 3/4: 2 − 1 = 1."
+              },
+              {
+                "option": "2",
+                "text": "That is one column only. 2 X's over 1 1/2 and 1 over 1 3/4: 2 − 1 = 1."
+              },
+              {
+                "option": "4",
+                "text": "Too many by 3. 2 X's over 1 1/2 and 1 over 1 3/4: 2 − 1 = 1."
+              }
+            ],
+            "right": "1. 2 X's over 1 1/2 and 1 over 1 3/4: 2 − 1 = 1.",
+            "shuffle": true,
+            "pic": {
+              "kind": "flplot",
+              "q": 4,
+              "from": 6,
+              "to": 10,
+              "xs": [
+                2,
+                1,
+                4,
+                1,
+                4
+              ],
+              "of": "how far wind-up toys went",
+              "unit": "in"
+            }
+          },
+          {
+            "level": "hard",
+            "points": 6,
+            "question": "Mei's wind-up toys rolled these inches: 2 1/2, 1 3/4, 2 1/2, 2 1/2, 2 3/4, 2, 2 1/2. One X is still missing. Over which mark does it go?",
+            "answer": "2 1/2",
+            "wrong": [
+              {
+                "option": "2 3/4",
+                "text": "2 3/4 has all its X's. The list has 2 1/2 4 times, but the plot has 3 X's there."
+              },
+              {
+                "option": "2 1/4",
+                "text": "2 1/4 has all its X's. The list has 2 1/2 4 times, but the plot has 3 X's there."
+              },
+              {
+                "option": "2",
+                "text": "2 has all its X's. The list has 2 1/2 4 times, but the plot has 3 X's there."
+              }
+            ],
+            "right": "2 1/2. The list has 2 1/2 4 times, but the plot has 3 X's there.",
+            "pic": {
+              "kind": "flplot",
+              "q": 4,
+              "from": 7,
+              "to": 11,
+              "xs": [
+                1,
+                1,
+                0,
+                3,
+                1
+              ],
+              "of": "how far wind-up toys went",
+              "unit": "in"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

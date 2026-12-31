@@ -1,0 +1,221 @@
+{
+  "id": "g3-17.8.1",
+  "number": "17.8.1",
+  "name": "Points, lines, line segments, rays, and angles",
+  "description": "Grade 3 (docs/prompts/MathMode.md, Step M9; written without a round of approval per chapter, at the owner's request). A number chapter: its pictures are drawn from its numbers; word problems use generators, with fixed Grade 3 story sentences where only names, things and numbers change; no voice. Set 1 is its generator (src/math/g3/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/g3/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Points, lines, rays and angles",
+      "text": "A point is one exact place, named by a capital letter. A line goes on forever in both directions: arrows at both ends. A line segment is part of a line with two endpoints. A ray has one endpoint and goes on forever one way: name it by its endpoint first. An angle is two rays with the same endpoint, the vertex: name it with the vertex letter in the middle."
+    },
+    {
+      "heading": "Example",
+      "text": "Ray PQ starts at P and goes through Q. Line segment RS has endpoints R and S. Angle PSR has its vertex at S and is made of ray SP and ray SR."
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "What is this figure called?",
+          "answer": "a line segment",
+          "wrong": [
+            {
+              "option": "a ray",
+              "text": "A ray has one endpoint and goes on forever one way: one arrow. A line segment has two endpoints and no arrows."
+            },
+            {
+              "option": "an angle",
+              "text": "An angle is two rays with the same endpoint, its vertex. A line segment has two endpoints and no arrows."
+            },
+            {
+              "option": "a line",
+              "text": "A line goes on forever both ways: an arrow at each end, no endpoints. A line segment has two endpoints and no arrows."
+            }
+          ],
+          "right": "a line segment. A line segment has two endpoints and no arrows.",
+          "pic": {
+            "kind": "lines",
+            "figs": [
+              {
+                "t": "segment",
+                "p": [
+                  [
+                    72,
+                    92
+                  ],
+                  [
+                    223,
+                    48
+                  ]
+                ],
+                "names": [
+                  "B",
+                  "L"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Which figure goes on forever in both directions and has no endpoints?",
+          "answer": "a line",
+          "wrong": [
+            {
+              "option": "a line segment",
+              "text": "A line segment has two endpoints and no arrows. A line goes on forever both ways: an arrow at each end, no endpoints."
+            },
+            {
+              "option": "a ray",
+              "text": "A ray has one endpoint and goes on forever one way: one arrow. A line goes on forever both ways: an arrow at each end, no endpoints."
+            },
+            {
+              "option": "a point",
+              "text": "A point is one exact place, shown by a dot. A line goes on forever both ways: an arrow at each end, no endpoints."
+            }
+          ],
+          "right": "a line. A line goes on forever both ways: an arrow at each end, no endpoints."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Which name fits this figure?",
+          "answer": "line EX",
+          "wrong": [
+            {
+              "option": "ray XE",
+              "text": "Ray XE would start at X. A line goes on forever both ways: an arrow at each end, no endpoints. It is named by two of its points: line EX."
+            },
+            {
+              "option": "segment EX",
+              "text": "A line segment has no arrows. A line goes on forever both ways: an arrow at each end, no endpoints. It is named by two of its points: line EX."
+            },
+            {
+              "option": "ray EX",
+              "text": "A ray has one arrow only. A line goes on forever both ways: an arrow at each end, no endpoints. It is named by two of its points: line EX."
+            }
+          ],
+          "right": "line EX. A line goes on forever both ways: an arrow at each end, no endpoints. It is named by two of its points: line EX.",
+          "pic": {
+            "kind": "lines",
+            "figs": [
+              {
+                "t": "line",
+                "p": [
+                  [
+                    87,
+                    83
+                  ],
+                  [
+                    208,
+                    41
+                  ]
+                ],
+                "names": [
+                  "E",
+                  "X"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Which name fits this angle?",
+          "answer": "angle BCA",
+          "wrong": [
+            {
+              "option": "angle CBA",
+              "text": "B is not the vertex. The vertex C is where the two rays meet; it is the middle letter: angle BCA or angle ACB."
+            },
+            {
+              "option": "angle BAC",
+              "text": "A is not the vertex. The vertex C is where the two rays meet; it is the middle letter: angle BCA or angle ACB."
+            },
+            {
+              "option": "angle CAB",
+              "text": "The vertex must be in the middle. The vertex C is where the two rays meet; it is the middle letter: angle BCA or angle ACB."
+            }
+          ],
+          "right": "angle BCA. The vertex C is where the two rays meet; it is the middle letter: angle BCA or angle ACB.",
+          "pic": {
+            "kind": "lines",
+            "figs": [
+              {
+                "t": "angle",
+                "p": [
+                  [
+                    89.65732489315137,
+                    63.79118227906134
+                  ],
+                  [
+                    164,
+                    105
+                  ],
+                  [
+                    277.8808279052806,
+                    88.99509338959248
+                  ]
+                ],
+                "names": [
+                  "B",
+                  "C",
+                  "A"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "A drawing has 4 rays and 5 line segments. How many endpoints are there in all?",
+          "answer": "14",
+          "wrong": [
+            {
+              "option": "9",
+              "text": "A line segment has 2 endpoints, not 1. Each ray has 1 endpoint and each line segment has 2: 4 + 10 = 14."
+            },
+            {
+              "option": "13",
+              "text": "Rays have 1 endpoint and line segments 2, not the other way round. Each ray has 1 endpoint and each line segment has 2: 4 + 10 = 14."
+            },
+            {
+              "option": "18",
+              "text": "A ray has 1 endpoint, not 2. Each ray has 1 endpoint and each line segment has 2: 4 + 10 = 14."
+            }
+          ],
+          "right": "14. Each ray has 1 endpoint and each line segment has 2: 4 + 10 = 14.",
+          "shuffle": true
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Angle YKT is made of two rays. Which two?",
+          "answer": "ray KY and ray KT",
+          "wrong": [
+            {
+              "option": "ray YK and ray TK",
+              "text": "Those rays start at Y and T, not at the vertex. Both rays start at the vertex K, so each name starts with K: ray KY and ray KT."
+            },
+            {
+              "option": "ray KY and ray YT",
+              "text": "Ray YT does not start at the vertex K. Both rays start at the vertex K, so each name starts with K: ray KY and ray KT."
+            },
+            {
+              "option": "ray YK and ray KT",
+              "text": "Ray YK starts at Y, not at the vertex. Both rays start at the vertex K, so each name starts with K: ray KY and ray KT."
+            }
+          ],
+          "right": "ray KY and ray KT. Both rays start at the vertex K, so each name starts with K: ray KY and ray KT."
+        }
+      ]
+    }
+  ]
+}

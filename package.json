@@ -1,0 +1,19 @@
+{
+  "name": "aam",
+  "private": true,
+  "version": "0.1.0",
+  "description": "All Ages Math: a math test game from Kindergarten to Algebra 2 and Geometry (web, Android, Windows).",
+  "author": "Connect AL",
+  "license": "UNLICENSED",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.5",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.4",
+    "vitest": "^5.0.4"
+  }
+}

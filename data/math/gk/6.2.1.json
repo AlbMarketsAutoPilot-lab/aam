@@ -1,0 +1,199 @@
+{
+  "id": "gk-6.2.1",
+  "number": "6.2.1",
+  "name": "Build cube trains to add up to 10 - words",
+  "description": "Kindergarten, Topic 1 (docs/prompts/MathMode.md, Step M9; the owner asked on 30 Nov 2026 for the whole Topic to be written without a round of approval per chapter). A number chapter: its pictures are drawn from its numbers; set 1 is its generator (src/math/gk.ts) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/gk.ts, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Adding",
+      "text": "To add, put two groups together and count them all. Start from the first group and count on: the last number you say is the sum. The sums here go up to 10."
+    },
+    {
+      "heading": "Stories of adding",
+      "text": "In a story, find the two groups: what there was at first and what was added, or the two groups put together. Add them to find how many in all."
+    },
+    {
+      "heading": "Cube trains",
+      "text": "A cube train can show a story: the first cubes are what there was, the cubes added are the more. Count them all."
+    },
+    {
+      "heading": "Example",
+      "text": "Six apples and five more: count on from six, seven, eight, nine, ten, eleven. 6 + 5 = **11**."
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Sam has a train of 4 cubes. Sam adds 1 more. How many cubes are in the train now?",
+          "answer": "5",
+          "wrong": [
+            {
+              "option": "4",
+              "text": "4 is only the first cubes. Add the 1 more too: count on from 4, five."
+            },
+            {
+              "option": "6",
+              "text": "6 is one too many: one number too many was said. Say one number for each of the 1: count on from 4, five."
+            },
+            {
+              "option": "7",
+              "text": "7 is 2 too many: stop after 1 number. Count on from 4, five."
+            }
+          ],
+          "right": "5. 4 and 1 make 5: count on from 4, five.",
+          "pic": {
+            "kind": "cubes",
+            "towers": [
+              [
+                "blue",
+                "blue",
+                "blue",
+                "blue",
+                "red"
+              ]
+            ],
+            "across": true,
+            "slots": 10
+          }
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Kai has a train of 3 cubes. Kai adds 2 more. How many cubes are in the train now?",
+          "answer": "5",
+          "wrong": [
+            {
+              "option": "3",
+              "text": "3 is only the first cubes. Add the 2 more too: count on from 3, four, five."
+            },
+            {
+              "option": "4",
+              "text": "4 is one too few: 3 was said again as the first count. Start with the next number: count on from 3, four, five."
+            },
+            {
+              "option": "6",
+              "text": "6 is one too many: one number too many was said. Say one number for each of the 2: count on from 3, four, five."
+            }
+          ],
+          "right": "5. 3 and 2 make 5: count on from 3, four, five.",
+          "pic": {
+            "kind": "cubes",
+            "towers": [
+              [
+                "yellow",
+                "yellow",
+                "yellow",
+                "red",
+                "red"
+              ]
+            ],
+            "across": true,
+            "slots": 10
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Ana has a train of 4 cubes. Ana adds 1 more. How many cubes are in the train now?",
+          "answer": "5",
+          "wrong": [
+            {
+              "option": "3",
+              "text": "3 is what is left when you take away. Adding makes more: count on from 4, five."
+            },
+            {
+              "option": "4",
+              "text": "4 is only the first cubes. Add the 1 more too: count on from 4, five."
+            },
+            {
+              "option": "6",
+              "text": "6 is one too many: one number too many was said. Say one number for each of the 1: count on from 4, five."
+            }
+          ],
+          "right": "5. 4 and 1 make 5: count on from 4, five.",
+          "pic": {
+            "kind": "cubes",
+            "towers": [
+              [
+                "green",
+                "green",
+                "green",
+                "green",
+                "yellow"
+              ]
+            ],
+            "across": true,
+            "slots": 10
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Ana has a train of 3 cubes. Ana adds 1 more. How many cubes are in the train now?",
+          "answer": "4",
+          "wrong": [
+            {
+              "option": "3",
+              "text": "3 is only the first cubes. Add the 1 more too: count on from 3, four."
+            },
+            {
+              "option": "5",
+              "text": "5 is one too many: one number too many was said. Say one number for each of the 1: count on from 3, four."
+            },
+            {
+              "option": "6",
+              "text": "6 is 2 too many: stop after 1 number. Count on from 3, four."
+            }
+          ],
+          "right": "4. 3 and 1 make 4: count on from 3, four."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Tao has a train of 6 cubes. Tao adds 3 more. How many cubes are in the train now?",
+          "answer": "9",
+          "wrong": [
+            {
+              "option": "7",
+              "text": "7 is 2 too few: not all 3 were counted on. Count on from 6, seven, eight, nine."
+            },
+            {
+              "option": "8",
+              "text": "8 is one too few: 6 was said again as the first count. Start with the next number: count on from 6, seven, eight, nine."
+            },
+            {
+              "option": "10",
+              "text": "10 is one too many: one number too many was said. Say one number for each of the 3: count on from 6, seven, eight, nine."
+            }
+          ],
+          "right": "9. 6 and 3 make 9: count on from 6, seven, eight, nine."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Tao has a train of 6 cubes. Tao adds 2 more. How many cubes are in the train now?",
+          "answer": "8",
+          "wrong": [
+            {
+              "option": "7",
+              "text": "7 is one too few: 6 was said again as the first count. Start with the next number: count on from 6, seven, eight."
+            },
+            {
+              "option": "9",
+              "text": "9 is one too many: one number too many was said. Say one number for each of the 2: count on from 6, seven, eight."
+            },
+            {
+              "option": "10",
+              "text": "10 is 2 too many: stop after 2 numbers. Count on from 6, seven, eight."
+            }
+          ],
+          "right": "8. 6 and 2 make 8: count on from 6, seven, eight."
+        }
+      ]
+    }
+  ]
+}

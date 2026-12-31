@@ -1,0 +1,305 @@
+{
+  "id": "g3-6.4.3",
+  "number": "6.4.3",
+  "name": "Find the area of rectangles: word problems",
+  "description": "Grade 3 (docs/prompts/MathMode.md, Step M9; written without a round of approval per chapter, at the owner's request). A number chapter: its pictures are drawn from its numbers; word problems use generators, with fixed Grade 3 story sentences where only names, things and numbers change; no voice. Set 1 is its generator (src/math/g3/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/g3/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Area stories",
+      "text": "Find the length and the width, then multiply: the area is in square units. A square's sides are equal. A floor covered with tiles of 1 square meter takes as many tiles as its area. For boxes of tiles, divide the tiles by the number in a box. To compare two areas, find both and take the smaller away. For two places, find each area, then put them together. The length around is not the area."
+    },
+    {
+      "heading": "Example",
+      "text": "A hall 12 m by 11 m has an area of 132 sq m. A floor of 144 sq m takes 144 tiles: 12 boxes of 12."
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Kai's playground is a rectangle 3 meters long and 5 meters wide. What is its area in square meters?",
+          "answer": "15",
+          "wrong": [
+            {
+              "option": "8",
+              "text": "Adding the sides does not give the area. Area = length × width: 3 × 5 = 15 square meters."
+            },
+            {
+              "option": "16",
+              "text": "16 meters is the length around it. Area = length × width: 3 × 5 = 15 square meters."
+            },
+            {
+              "option": "18",
+              "text": "That is one row too many. Area = length × width: 3 × 5 = 15 square meters."
+            }
+          ],
+          "right": "15. Area = length × width: 3 × 5 = 15 square meters.",
+          "shuffle": true
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Sam's patio is a square with sides of 4 meters. What is its area in square meters?",
+          "answer": "16",
+          "wrong": [
+            {
+              "option": "8",
+              "text": "4 × 2 is not the area. A square's sides are equal: 4 × 4 = 16 square meters."
+            },
+            {
+              "option": "15",
+              "text": "Too few by 1. A square's sides are equal: 4 × 4 = 16 square meters."
+            },
+            {
+              "option": "20",
+              "text": "That is one row too many. A square's sides are equal: 4 × 4 = 16 square meters."
+            }
+          ],
+          "right": "16. A square's sides are equal: 4 × 4 = 16 square meters.",
+          "shuffle": true
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Kai covers a floor 9 meters by 7 meters with tiles of 1 square meter. How many tiles does Kai need?",
+          "answer": "63",
+          "wrong": [
+            {
+              "option": "32",
+              "text": "Tiles cover the whole floor, not only the edge around it. The tiles cover the whole floor: 9 × 7 = 63 tiles."
+            },
+            {
+              "option": "16",
+              "text": "Adding the sides does not give the area. The tiles cover the whole floor: 9 × 7 = 63 tiles."
+            },
+            {
+              "option": "64",
+              "text": "Too many by 1. The tiles cover the whole floor: 9 × 7 = 63 tiles."
+            }
+          ],
+          "right": "63. The tiles cover the whole floor: 9 × 7 = 63 tiles.",
+          "shuffle": true
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Lea's garden is 5 m by 7 m. Sam's garden is 9 m by 6 m. How much greater is the area of Sam's garden, in square meters?",
+          "answer": "19",
+          "wrong": [
+            {
+              "option": "3",
+              "text": "Compare the areas, not the sides added. Lea's garden is 5 × 7 = 35 and Sam's is 9 × 6 = 54: 54 − 35 = 19."
+            },
+            {
+              "option": "54",
+              "text": "54 is the area of Sam's garden. Lea's garden is 5 × 7 = 35 and Sam's is 9 × 6 = 54: 54 − 35 = 19."
+            },
+            {
+              "option": "35",
+              "text": "35 is the area of Lea's garden. Lea's garden is 5 × 7 = 35 and Sam's is 9 × 6 = 54: 54 − 35 = 19."
+            }
+          ],
+          "right": "19. Lea's garden is 5 × 7 = 35 and Sam's is 9 × 6 = 54: 54 − 35 = 19.",
+          "shuffle": true
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Lea covers a floor 6 m by 8 m with tiles of 1 square meter. The tiles come in boxes of 8. How many boxes does Lea need?",
+          "answer": "6",
+          "wrong": [
+            {
+              "option": "5",
+              "text": "Too few by 1. 6 × 8 = 48 tiles, and 48 ÷ 8 = 6 boxes."
+            },
+            {
+              "option": "4",
+              "text": "Too few by 2. 6 × 8 = 48 tiles, and 48 ÷ 8 = 6 boxes."
+            },
+            {
+              "option": "3",
+              "text": "That is 3 too few. 6 × 8 = 48 tiles, and 48 ÷ 8 = 6 boxes."
+            }
+          ],
+          "right": "6. 6 × 8 = 48 tiles, and 48 ÷ 8 = 6 boxes.",
+          "shuffle": true
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "A park has two lawns shaped like rectangles. One is 4 m by 8 m, the other 5 m by 7 m. What is their total area in square meters?",
+          "answer": "67",
+          "wrong": [
+            {
+              "option": "32",
+              "text": "32 is only the first lawn. 4 × 8 = 32 and 5 × 7 = 35: together 67 square meters."
+            },
+            {
+              "option": "35",
+              "text": "35 is only the second lawn. 4 × 8 = 32 and 5 × 7 = 35: together 67 square meters."
+            },
+            {
+              "option": "135",
+              "text": "Find each area, then put them together; do not add the sides first. 4 × 8 = 32 and 5 × 7 = 35: together 67 square meters."
+            }
+          ],
+          "right": "67. 4 × 8 = 32 and 5 × 7 = 35: together 67 square meters.",
+          "shuffle": true
+        }
+      ]
+    }
+  ],
+  "us": {
+    "intro": [
+      {
+        "heading": "Area stories",
+        "text": "Find the length and the width, then multiply: the area is in square units. A square's sides are equal. A floor covered with tiles of 1 square foot takes as many tiles as its area. For boxes of tiles, divide the tiles by the number in a box. To compare two areas, find both and take the smaller away. For two places, find each area, then put them together. The length around is not the area."
+      },
+      {
+        "heading": "Example",
+        "text": "A hall 12 ft by 11 ft has an area of 132 sq ft. A floor of 144 sq ft takes 144 tiles: 12 boxes of 12."
+      }
+    ],
+    "sets": [
+      {
+        "questions": [
+          {
+            "level": "easy",
+            "points": 1,
+            "question": "Kai's playground is a rectangle 3 feet long and 5 feet wide. What is its area in square feet?",
+            "answer": "15",
+            "wrong": [
+              {
+                "option": "16",
+                "text": "16 feet is the length around it. Area = length × width: 3 × 5 = 15 square feet."
+              },
+              {
+                "option": "18",
+                "text": "That is one row too many. Area = length × width: 3 × 5 = 15 square feet."
+              },
+              {
+                "option": "17",
+                "text": "Too many by 2. Area = length × width: 3 × 5 = 15 square feet."
+              }
+            ],
+            "right": "15. Area = length × width: 3 × 5 = 15 square feet.",
+            "shuffle": true
+          },
+          {
+            "level": "easy",
+            "points": 1,
+            "question": "Sam's patio is a square with sides of 4 feet. What is its area in square feet?",
+            "answer": "16",
+            "wrong": [
+              {
+                "option": "8",
+                "text": "4 × 2 is not the area. A square's sides are equal: 4 × 4 = 16 square feet."
+              },
+              {
+                "option": "15",
+                "text": "Too few by 1. A square's sides are equal: 4 × 4 = 16 square feet."
+              },
+              {
+                "option": "14",
+                "text": "Too few by 2. A square's sides are equal: 4 × 4 = 16 square feet."
+              }
+            ],
+            "right": "16. A square's sides are equal: 4 × 4 = 16 square feet.",
+            "shuffle": true
+          },
+          {
+            "level": "medium",
+            "points": 3,
+            "question": "Kai covers a floor 9 feet by 7 feet with tiles of 1 square foot. How many tiles does Kai need?",
+            "answer": "63",
+            "wrong": [
+              {
+                "option": "32",
+                "text": "Tiles cover the whole floor, not only the edge around it. The tiles cover the whole floor: 9 × 7 = 63 tiles."
+              },
+              {
+                "option": "16",
+                "text": "Adding the sides does not give the area. The tiles cover the whole floor: 9 × 7 = 63 tiles."
+              },
+              {
+                "option": "64",
+                "text": "Too many by 1. The tiles cover the whole floor: 9 × 7 = 63 tiles."
+              }
+            ],
+            "right": "63. The tiles cover the whole floor: 9 × 7 = 63 tiles.",
+            "shuffle": true
+          },
+          {
+            "level": "medium",
+            "points": 3,
+            "question": "Lea's garden is 5 ft by 7 ft. Sam's garden is 9 ft by 6 ft. How much greater is the area of Sam's garden, in square feet?",
+            "answer": "19",
+            "wrong": [
+              {
+                "option": "3",
+                "text": "Compare the areas, not the sides added. Lea's garden is 5 × 7 = 35 and Sam's is 9 × 6 = 54: 54 − 35 = 19."
+              },
+              {
+                "option": "54",
+                "text": "54 is the area of Sam's garden. Lea's garden is 5 × 7 = 35 and Sam's is 9 × 6 = 54: 54 − 35 = 19."
+              },
+              {
+                "option": "35",
+                "text": "35 is the area of Lea's garden. Lea's garden is 5 × 7 = 35 and Sam's is 9 × 6 = 54: 54 − 35 = 19."
+              }
+            ],
+            "right": "19. Lea's garden is 5 × 7 = 35 and Sam's is 9 × 6 = 54: 54 − 35 = 19.",
+            "shuffle": true
+          },
+          {
+            "level": "hard",
+            "points": 6,
+            "question": "Lea covers a floor 6 ft by 8 ft with tiles of 1 square foot. The tiles come in boxes of 8. How many boxes does Lea need?",
+            "answer": "6",
+            "wrong": [
+              {
+                "option": "5",
+                "text": "Too few by 1. 6 × 8 = 48 tiles, and 48 ÷ 8 = 6 boxes."
+              },
+              {
+                "option": "48",
+                "text": "48 is the number of tiles. 6 × 8 = 48 tiles, and 48 ÷ 8 = 6 boxes."
+              },
+              {
+                "option": "40",
+                "text": "Taking one box away does not count the boxes. 6 × 8 = 48 tiles, and 48 ÷ 8 = 6 boxes."
+              }
+            ],
+            "right": "6. 6 × 8 = 48 tiles, and 48 ÷ 8 = 6 boxes.",
+            "shuffle": true
+          },
+          {
+            "level": "hard",
+            "points": 6,
+            "question": "A park has two lawns shaped like rectangles. One is 4 ft by 8 ft, the other 5 ft by 7 ft. What is their total area in square feet?",
+            "answer": "67",
+            "wrong": [
+              {
+                "option": "32",
+                "text": "32 is only the first lawn. 4 × 8 = 32 and 5 × 7 = 35: together 67 square feet."
+              },
+              {
+                "option": "35",
+                "text": "35 is only the second lawn. 4 × 8 = 32 and 5 × 7 = 35: together 67 square feet."
+              },
+              {
+                "option": "135",
+                "text": "Find each area, then put them together; do not add the sides first. 4 × 8 = 32 and 5 × 7 = 35: together 67 square feet."
+              }
+            ],
+            "right": "67. 4 × 8 = 32 and 5 × 7 = 35: together 67 square feet.",
+            "shuffle": true
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "id": "g4-2.6.1",
+  "number": "2.6.1",
+  "name": "Subtract numbers up to six digits",
+  "description": "Grade 4 (docs/prompts/MathMode.md, Step M9; written without a round of approval per chapter, at the owner's request). A number chapter: its pictures are drawn from its numbers; numbers past 999 are written with commas; word problems use generators, with fixed Grade 4 story sentences where only names, things and numbers change; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/g4/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/g4/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Subtract greater numbers",
+      "text": "Line up the places from the ones and subtract place by place. When a top digit is smaller, regroup 1 from the next place to the left, which becomes 1 less. A number can need regrouping in many places. Write the commas in the difference. Check by adding the difference and the number you took away. To find a missing number taken away, subtract the answer from the first number."
+    },
+    {
+      "heading": "Example",
+      "text": "Eight hundred twenty-four thousand, three hundred fifteen minus three hundred eighty-six thousand, five hundred twenty-seven is 437,788. Check: 437,788 and 386,527 make 824,315."
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "What is 57,470 − 9,829?",
+          "answer": "47,641",
+          "wrong": [
+            {
+              "option": "47,541",
+              "text": "Nothing is regrouped from the hundreds: the tens digit on top is big enough. Line up the places and subtract from the ones; when a top digit is too small, regroup 1 from the next place: 57,470 − 9,829 = 47,641. Check: 47,641 + 9,829 = 57,470."
+            },
+            {
+              "option": "47,441",
+              "text": "That is 200 too little. Line up the places and subtract from the ones; when a top digit is too small, regroup 1 from the next place: 57,470 − 9,829 = 47,641. Check: 47,641 + 9,829 = 57,470."
+            },
+            {
+              "option": "52,459",
+              "text": "Where the top digit is smaller, regroup first; do not take the smaller digit from the bigger one. Line up the places and subtract from the ones; when a top digit is too small, regroup 1 from the next place: 57,470 − 9,829 = 47,641. Check: 47,641 + 9,829 = 57,470."
+            }
+          ],
+          "right": "47,641. Line up the places and subtract from the ones; when a top digit is too small, regroup 1 from the next place: 57,470 − 9,829 = 47,641. Check: 47,641 + 9,829 = 57,470.",
+          "shuffle": true
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Which subtraction has a difference of 61,855?",
+          "answer": "97,154 − 35,299",
+          "wrong": [
+            {
+              "option": "97,154 − 35,309",
+              "text": "97,154 − 35,309 = 61,845, not 61,855."
+            },
+            {
+              "option": "97,164 − 35,299",
+              "text": "97,164 − 35,299 = 61,865, not 61,855."
+            },
+            {
+              "option": "97,154 − 35,399",
+              "text": "97,154 − 35,399 = 61,755, not 61,855."
+            }
+          ],
+          "right": "97,154 − 35,299. Line up the places and subtract from the ones; when a top digit is too small, regroup 1 from the next place: 97,154 − 35,299 = 61,855. Check: 61,855 + 35,299 = 97,154.",
+          "shuffle": true
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "What is 651,554 − 74,866?",
+          "answer": "576,688",
+          "wrong": [
+            {
+              "option": "575,688",
+              "text": "That is 1,000 too little. Line up the places and subtract from the ones; when a top digit is too small, regroup 1 from the next place: 651,554 − 74,866 = 576,688. Check: 576,688 + 74,866 = 651,554."
+            },
+            {
+              "option": "574,688",
+              "text": "That is 2,000 too little. Line up the places and subtract from the ones; when a top digit is too small, regroup 1 from the next place: 651,554 − 74,866 = 576,688. Check: 576,688 + 74,866 = 651,554."
+            },
+            {
+              "option": "623,312",
+              "text": "Where the top digit is smaller, regroup first; do not take the smaller digit from the bigger one. Line up the places and subtract from the ones; when a top digit is too small, regroup 1 from the next place: 651,554 − 74,866 = 576,688. Check: 576,688 + 74,866 = 651,554."
+            }
+          ],
+          "right": "576,688. Line up the places and subtract from the ones; when a top digit is too small, regroup 1 from the next place: 651,554 − 74,866 = 576,688. Check: 576,688 + 74,866 = 651,554.",
+          "shuffle": true
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "322,771 − n = 239,043. What is n?",
+          "answer": "83,728",
+          "wrong": [
+            {
+              "option": "83,628",
+              "text": "Nothing is regrouped from the hundreds: the tens digit on top is big enough. n is the part taken away: 322,771 − 239,043 = 83,728. Check: 322,771 − 83,728 = 239,043."
+            },
+            {
+              "option": "561,814",
+              "text": "That adds; n is a part of 322,771, so subtract. n is the part taken away: 322,771 − 239,043 = 83,728. Check: 322,771 − 83,728 = 239,043."
+            },
+            {
+              "option": "117,732",
+              "text": "Where the top digit is smaller, regroup first; do not take the smaller digit from the bigger one. n is the part taken away: 322,771 − 239,043 = 83,728. Check: 322,771 − 83,728 = 239,043."
+            }
+          ],
+          "right": "83,728. n is the part taken away: 322,771 − 239,043 = 83,728. Check: 322,771 − 83,728 = 239,043.",
+          "shuffle": true
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "What is 540,229 − 160,632?",
+          "answer": "379,597",
+          "wrong": [
+            {
+              "option": "379,587",
+              "text": "Nothing is regrouped from the tens: the ones digit on top is big enough. Line up the places and subtract from the ones; when a top digit is too small, regroup 1 from the next place: 540,229 − 160,632 = 379,597. Check: 379,597 + 160,632 = 540,229."
+            },
+            {
+              "option": "378,597",
+              "text": "That is 1,000 too little. Line up the places and subtract from the ones; when a top digit is too small, regroup 1 from the next place: 540,229 − 160,632 = 379,597. Check: 379,597 + 160,632 = 540,229."
+            },
+            {
+              "option": "420,417",
+              "text": "Where the top digit is smaller, regroup first; do not take the smaller digit from the bigger one. Line up the places and subtract from the ones; when a top digit is too small, regroup 1 from the next place: 540,229 − 160,632 = 379,597. Check: 379,597 + 160,632 = 540,229."
+            }
+          ],
+          "right": "379,597. Line up the places and subtract from the ones; when a top digit is too small, regroup 1 from the next place: 540,229 − 160,632 = 379,597. Check: 379,597 + 160,632 = 540,229.",
+          "shuffle": true
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Mei subtracts 357,275 − 271,786 and gets 85,589. Mei regrouped, but did not make the hundreds digit 1 less. What is the right difference?",
+          "answer": "85,489",
+          "wrong": [
+            {
+              "option": "75,489",
+              "text": "Nothing is regrouped from the ten thousands: the thousands digit on top is big enough. Line up the places and subtract from the ones; when a top digit is too small, regroup 1 from the next place: 357,275 − 271,786 = 85,489. Check: 85,489 + 271,786 = 357,275."
+            },
+            {
+              "option": "85,589",
+              "text": "That is Mei's answer. Line up the places and subtract from the ones; when a top digit is too small, regroup 1 from the next place: 357,275 − 271,786 = 85,489. Check: 85,489 + 271,786 = 357,275."
+            },
+            {
+              "option": "126,511",
+              "text": "Where the top digit is smaller, regroup first; do not take the smaller digit from the bigger one. Line up the places and subtract from the ones; when a top digit is too small, regroup 1 from the next place: 357,275 − 271,786 = 85,489. Check: 85,489 + 271,786 = 357,275."
+            }
+          ],
+          "right": "85,489. Line up the places and subtract from the ones; when a top digit is too small, regroup 1 from the next place: 357,275 − 271,786 = 85,489. Check: 85,489 + 271,786 = 357,275.",
+          "shuffle": true
+        }
+      ]
+    }
+  ]
+}

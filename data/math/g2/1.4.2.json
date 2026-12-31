@@ -1,0 +1,154 @@
+{
+  "id": "g2-1.4.2",
+  "number": "1.4.2",
+  "name": "Ways to make a number with addition - sums to 20",
+  "description": "Grade 2 (docs/prompts/MathMode.md, Step M9; written without a round of approval per chapter, at the owner's request). A number chapter: its pictures are drawn from its numbers; word problems use generators too, with fixed Grade 2 story sentences where only names, things and numbers change (owner, 3 Dec 2026); no voice. Set 1 is its generator (src/math/g2.ts) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/g2.ts, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Ways to make a number",
+      "text": "List the ways in order: the first number goes up by 1 and the second down by 1, so the sum stays the same. From 0 + a number to the number + 0, there is one way more than the number."
+    },
+    {
+      "heading": "One-digit numbers",
+      "text": "With two one-digit numbers, the first number of a sum past 10 starts at the sum minus 9 and goes to 9. Ways can use three numbers or + and − too."
+    },
+    {
+      "heading": "Example",
+      "text": "Ways to make 24 with + and −: 21 + 3, 30 − 6, 20 + 2 + **2**."
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Which is a way to make 14 with three numbers?",
+          "answer": "8 + 4 + 2",
+          "wrong": [
+            {
+              "option": "3 + 4 + 9",
+              "text": "3 + 4 + 9 = 16, not 14."
+            },
+            {
+              "option": "7 + 6 + 2",
+              "text": "7 + 6 + 2 = 15, not 14."
+            },
+            {
+              "option": "6 + 5 + 2",
+              "text": "6 + 5 + 2 = 13, not 14."
+            }
+          ],
+          "right": "8 + 4 + 2. 8 + 4 + 2 = 14."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Which two sums both make 12?",
+          "answer": "7 + 5 and 8 + 4",
+          "wrong": [
+            {
+              "option": "9 + 3 and 5 + 8",
+              "text": "5 + 8 makes 13, not 12."
+            },
+            {
+              "option": "7 + 5 and 9 + 2",
+              "text": "9 + 2 makes 11, not 12."
+            },
+            {
+              "option": "8 + 4 and 5 + 8",
+              "text": "5 + 8 makes 13, not 12."
+            }
+          ],
+          "right": "7 + 5 and 8 + 4. 7 + 5 = 12 and 8 + 4 = 12."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Here are ways to make 13 with two one-digit numbers: 5 + 8, 6 + 7, 7 + 6, 8 + 5, 9 + 4. Which way is missing?",
+          "answer": "4 + 9",
+          "wrong": [
+            {
+              "option": "3 + 8",
+              "text": "It makes 11, not 13."
+            },
+            {
+              "option": "2 + 8",
+              "text": "It makes 10, not 13."
+            },
+            {
+              "option": "3 + 9",
+              "text": "It makes 12, not 13."
+            }
+          ],
+          "right": "4 + 9. The first number goes from 4 to 9; 4 is the one not in the list."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Two numbers make 15. One is 1 more than the other. Which are they?",
+          "answer": "8 and 7",
+          "wrong": [
+            {
+              "option": "10 and 5",
+              "text": "10 + 5 = 15, but 10 is 5 more than 5, not 1."
+            },
+            {
+              "option": "9 and 6",
+              "text": "9 + 6 = 15, but 9 is 3 more than 6, not 1."
+            },
+            {
+              "option": "9 and 8",
+              "text": "9 is 1 more than 8, but 9 + 8 = 17, not 15."
+            }
+          ],
+          "right": "8 and 7. 8 + 7 = 15, and 8 is 1 more than 7."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "How many ways can you make 14 by adding two one-digit numbers? 5 + 9 and 9 + 5 are two ways.",
+          "answer": "5",
+          "wrong": [
+            {
+              "option": "6",
+              "text": "The first number goes from 5 to 9: that is 5 numbers."
+            },
+            {
+              "option": "7",
+              "text": "That is 2 too many. The first number can be 5, 6, … up to 9: 5 ways."
+            },
+            {
+              "option": "15",
+              "text": "That is 10 too many. The first number can be 5, 6, … up to 9: 5 ways."
+            }
+          ],
+          "right": "5. The first number can be 5, 6, … up to 9: 5 ways.",
+          "shuffle": true
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Which is a way to make 15?",
+          "answer": "20 − 5",
+          "wrong": [
+            {
+              "option": "20 − 2",
+              "text": "20 − 2 = 18, not 15."
+            },
+            {
+              "option": "6 + 7",
+              "text": "6 + 7 = 13, not 15."
+            },
+            {
+              "option": "20 − 6",
+              "text": "20 − 6 = 14, not 15."
+            }
+          ],
+          "right": "20 − 5. 20 − 5 = 15."
+        }
+      ]
+    }
+  ]
+}

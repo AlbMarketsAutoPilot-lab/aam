@@ -1,0 +1,157 @@
+{
+  "id": "gk-6.5.3",
+  "number": "6.5.3",
+  "name": "\"Add to\" word problems - sums up to 10",
+  "description": "Kindergarten, Topic 1 (docs/prompts/MathMode.md, Step M9; the owner asked on 30 Nov 2026 for the whole Topic to be written without a round of approval per chapter). A number chapter: its pictures are drawn from its numbers; set 1 is its generator (src/math/gk.ts) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/gk.ts, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Adding",
+      "text": "To add, put two groups together and count them all. Start from the first group and count on: the last number you say is the sum. The sums here go up to 10."
+    },
+    {
+      "heading": "Stories of adding",
+      "text": "In a story, find the two groups: what there was at first and what was added, or the two groups put together. Add them to find how many in all."
+    },
+    {
+      "heading": "Addition sentences",
+      "text": "An addition sentence shows adding with numbers: 12 + 3 = 15 says that 12 and 3 make 15. The + means put together; the = means makes."
+    },
+    {
+      "heading": "Example",
+      "text": "Six apples and five more: count on from six, seven, eight, nine, ten, eleven. 6 + 5 = **11**."
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "There is 1 shell on the table. Sam puts 4 more on the table. How many shells are on the table now?",
+          "answer": "5",
+          "wrong": [
+            {
+              "option": "3",
+              "text": "3 is what is left when you take away. Adding makes more: count on from 1, two, three, four, five."
+            },
+            {
+              "option": "4",
+              "text": "4 is only the 4 more. Add what was on the table too: count on from 4, five."
+            },
+            {
+              "option": "6",
+              "text": "6 is one too many: one number too many was said. Say one number for each of the 4: count on from 1, two, three, four, five."
+            }
+          ],
+          "right": "5. 1 and 4 make 5: count on from 1, two, three, four, five."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Ana has 3 shells. Ana gets 2 more. Which addition sentence matches the story?",
+          "answer": "3 + 2 = 5",
+          "wrong": [
+            {
+              "option": "3 + 3 = 6",
+              "text": "3 + 3 = 6 is true, but the story has 3 and 2, not 3 and 3."
+            },
+            {
+              "option": "4 + 2 = 5",
+              "text": "4 + 2 makes 6, not 5."
+            },
+            {
+              "option": "3 + 1 = 4",
+              "text": "3 + 1 = 4 is true, but the story has 3 and 2, not 3 and 1."
+            }
+          ],
+          "right": "3 + 2 = 5. The story has 3 and 2, and 3 and 2 make 5."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Tao has 2 lanterns. Tao gets 5 more. How many lanterns does Tao have now?",
+          "answer": "7",
+          "wrong": [
+            {
+              "option": "6",
+              "text": "6 is one too few: 2 was said again as the first count. Start with the next number: count on from 2, three, four, five, six, seven."
+            },
+            {
+              "option": "8",
+              "text": "8 is one too many: one number too many was said. Say one number for each of the 5: count on from 2, three, four, five, six, seven."
+            },
+            {
+              "option": "9",
+              "text": "9 is 2 too many: stop after 5 numbers. Count on from 2, three, four, five, six, seven."
+            }
+          ],
+          "right": "7. 2 and 5 make 7: count on from 2, three, four, five, six, seven."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "There are 2 stickers on the table. Tao puts 5 more on the table. How many stickers are on the table now?",
+          "answer": "7",
+          "wrong": [
+            {
+              "option": "8",
+              "text": "8 is one too many: one number too many was said. Say one number for each of the 5: count on from 2, three, four, five, six, seven."
+            },
+            {
+              "option": "9",
+              "text": "9 is 2 too many: stop after 5 numbers. Count on from 2, three, four, five, six, seven."
+            },
+            {
+              "option": "10",
+              "text": "10 is 3 too many: stop after 5 numbers. Count on from 2, three, four, five, six, seven."
+            }
+          ],
+          "right": "7. 2 and 5 make 7: count on from 2, three, four, five, six, seven."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "There are 4 stickers on the table. Ana puts 2 more on the table. Which addition sentence matches the story?",
+          "answer": "4 + 2 = 6",
+          "wrong": [
+            {
+              "option": "3 + 2 = 5",
+              "text": "3 + 2 = 5 is true, but the story has 4 and 2, not 3 and 2."
+            },
+            {
+              "option": "4 + 1 = 5",
+              "text": "4 + 1 = 5 is true, but the story has 4 and 2, not 4 and 1."
+            },
+            {
+              "option": "4 + 3 = 7",
+              "text": "4 + 3 = 7 is true, but the story has 4 and 2, not 4 and 3."
+            }
+          ],
+          "right": "4 + 2 = 6. The story has 4 and 2, and 4 and 2 make 6."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "There is 1 lantern on the table. Tao puts 7 more on the table. How many lanterns are on the table now?",
+          "answer": "8",
+          "wrong": [
+            {
+              "option": "7",
+              "text": "7 is only the 7 more. Add what was on the table too: count on from 7, eight."
+            },
+            {
+              "option": "9",
+              "text": "9 is one too many: one number too many was said. Say one number for each of the 7: count on from 1, two, three, four, five, six, seven, eight."
+            },
+            {
+              "option": "10",
+              "text": "10 is 2 too many: stop after 7 numbers. Count on from 1, two, three, four, five, six, seven, eight."
+            }
+          ],
+          "right": "8. 1 and 7 make 8: count on from 1, two, three, four, five, six, seven, eight."
+        }
+      ]
+    }
+  ]
+}

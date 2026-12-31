@@ -1,0 +1,391 @@
+{
+  "id": "gk-6.8.3",
+  "number": "6.8.3",
+  "name": "Addition sentences up to 10 - which model matches?",
+  "description": "Kindergarten, Topic 1 (docs/prompts/MathMode.md, Step M9; the owner asked on 30 Nov 2026 for the whole Topic to be written without a round of approval per chapter). A number chapter: its pictures are drawn from its numbers; set 1 is its generator (src/math/gk.ts) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/gk.ts, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Adding",
+      "text": "To add, put two groups together and count them all. Start from the first group and count on: the last number you say is the sum. The sums here go up to 10."
+    },
+    {
+      "heading": "Stories of adding",
+      "text": "In a story, find the two groups: what there was at first and what was added, or the two groups put together. Add them to find how many in all."
+    },
+    {
+      "heading": "Addition sentences",
+      "text": "An addition sentence shows adding with numbers: 12 + 3 = 15 says that 12 and 3 make 15. The + means put together; the = means makes."
+    },
+    {
+      "heading": "Which model matches?",
+      "text": "A picture that shows 12 + 3 has 12 things in its first group and 3 in its second group."
+    },
+    {
+      "heading": "Example",
+      "text": "Six apples and five more: count on from six, seven, eight, nine, ten, eleven. 6 + 5 = **11**."
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Which picture shows 2 + 1?",
+          "answer": "2 stars and 1 star",
+          "wrong": [
+            {
+              "option": "4 stars and 1 star",
+              "text": "It shows 4 and 1: that is 4 + 1, not 2 + 1."
+            },
+            {
+              "option": "3 stars and 1 star",
+              "text": "It shows 3 and 1: that is 3 + 1, not 2 + 1."
+            },
+            {
+              "option": "1 star and 1 star",
+              "text": "It shows 1 and 1: that is 1 + 1, not 2 + 1."
+            }
+          ],
+          "right": "2 stars and 1 star. It shows 2 and 1: 2 + 1.",
+          "optionPics": {
+            "2 stars and 1 star": {
+              "kind": "sum",
+              "a": [
+                "star",
+                "star"
+              ],
+              "b": [
+                "star"
+              ]
+            },
+            "4 stars and 1 star": {
+              "kind": "sum",
+              "a": [
+                "star",
+                "star",
+                "star",
+                "star"
+              ],
+              "b": [
+                "star"
+              ]
+            },
+            "3 stars and 1 star": {
+              "kind": "sum",
+              "a": [
+                "star",
+                "star",
+                "star"
+              ],
+              "b": [
+                "star"
+              ]
+            },
+            "1 star and 1 star": {
+              "kind": "sum",
+              "a": [
+                "star"
+              ],
+              "b": [
+                "star"
+              ]
+            }
+          }
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "1 + 1 = ___",
+          "answer": "2",
+          "wrong": [
+            {
+              "option": "1",
+              "text": "1 is only the 1. Add the 1 too: count on from 1, two."
+            },
+            {
+              "option": "3",
+              "text": "3 is one too many: one number too many was said. Say one number for each of the 1: count on from 1, two."
+            },
+            {
+              "option": "4",
+              "text": "4 is 2 too many: stop after 1 number. Count on from 1, two."
+            }
+          ],
+          "right": "2. 1 and 1 make 2: count on from 1, two.",
+          "pic": {
+            "kind": "sum",
+            "a": [
+              "coin"
+            ],
+            "b": [
+              "coin"
+            ]
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Which picture shows 2 + 2?",
+          "answer": "2 hearts and 2 hearts",
+          "wrong": [
+            {
+              "option": "2 hearts and 4 hearts",
+              "text": "It shows 2 and 4: that is 2 + 4, not 2 + 2."
+            },
+            {
+              "option": "4 hearts and 2 hearts",
+              "text": "It shows 4 and 2: that is 4 + 2, not 2 + 2."
+            },
+            {
+              "option": "3 hearts and 1 heart",
+              "text": "It shows 3 and 1: that is 3 + 1, not 2 + 2."
+            }
+          ],
+          "right": "2 hearts and 2 hearts. It shows 2 and 2: 2 + 2.",
+          "optionPics": {
+            "2 hearts and 2 hearts": {
+              "kind": "sum",
+              "a": [
+                "heart",
+                "heart"
+              ],
+              "b": [
+                "heart",
+                "heart"
+              ]
+            },
+            "2 hearts and 4 hearts": {
+              "kind": "sum",
+              "a": [
+                "heart",
+                "heart"
+              ],
+              "b": [
+                "heart",
+                "heart",
+                "heart",
+                "heart"
+              ]
+            },
+            "4 hearts and 2 hearts": {
+              "kind": "sum",
+              "a": [
+                "heart",
+                "heart",
+                "heart",
+                "heart"
+              ],
+              "b": [
+                "heart",
+                "heart"
+              ]
+            },
+            "3 hearts and 1 heart": {
+              "kind": "sum",
+              "a": [
+                "heart",
+                "heart",
+                "heart"
+              ],
+              "b": [
+                "heart"
+              ]
+            }
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Which picture shows 3 + 2?",
+          "answer": "3 stars and 2 stars",
+          "wrong": [
+            {
+              "option": "4 stars and 3 stars",
+              "text": "It shows 4 and 3: that is 4 + 3, not 3 + 2."
+            },
+            {
+              "option": "4 stars and 2 stars",
+              "text": "It shows 4 and 2: that is 4 + 2, not 3 + 2."
+            },
+            {
+              "option": "2 stars and 2 stars",
+              "text": "It shows 2 and 2: that is 2 + 2, not 3 + 2."
+            }
+          ],
+          "right": "3 stars and 2 stars. It shows 3 and 2: 3 + 2.",
+          "optionPics": {
+            "3 stars and 2 stars": {
+              "kind": "sum",
+              "a": [
+                "star",
+                "star",
+                "star"
+              ],
+              "b": [
+                "star",
+                "star"
+              ]
+            },
+            "4 stars and 3 stars": {
+              "kind": "sum",
+              "a": [
+                "star",
+                "star",
+                "star",
+                "star"
+              ],
+              "b": [
+                "star",
+                "star",
+                "star"
+              ]
+            },
+            "4 stars and 2 stars": {
+              "kind": "sum",
+              "a": [
+                "star",
+                "star",
+                "star",
+                "star"
+              ],
+              "b": [
+                "star",
+                "star"
+              ]
+            },
+            "2 stars and 2 stars": {
+              "kind": "sum",
+              "a": [
+                "star",
+                "star"
+              ],
+              "b": [
+                "star",
+                "star"
+              ]
+            }
+          }
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "4 + 4 = ___",
+          "answer": "8",
+          "wrong": [
+            {
+              "option": "5",
+              "text": "5 is 3 too few: not all 4 were counted on. Count on from 4, five, six, seven, eight."
+            },
+            {
+              "option": "6",
+              "text": "6 is 2 too few: not all 4 were counted on. Count on from 4, five, six, seven, eight."
+            },
+            {
+              "option": "7",
+              "text": "7 is one too few: 4 was said again as the first count. Start with the next number: count on from 4, five, six, seven, eight."
+            }
+          ],
+          "right": "8. 4 and 4 make 8: count on from 4, five, six, seven, eight.",
+          "pic": {
+            "kind": "sum",
+            "a": [
+              "coin",
+              "coin",
+              "coin",
+              "coin"
+            ],
+            "b": [
+              "coin",
+              "coin",
+              "coin",
+              "coin"
+            ]
+          }
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Which picture shows 3 + 4?",
+          "answer": "3 hearts and 4 hearts",
+          "wrong": [
+            {
+              "option": "4 hearts and 4 hearts",
+              "text": "It shows 4 and 4: that is 4 + 4, not 3 + 4."
+            },
+            {
+              "option": "3 hearts and 3 hearts",
+              "text": "It shows 3 and 3: that is 3 + 3, not 3 + 4."
+            },
+            {
+              "option": "5 hearts and 4 hearts",
+              "text": "It shows 5 and 4: that is 5 + 4, not 3 + 4."
+            }
+          ],
+          "right": "3 hearts and 4 hearts. It shows 3 and 4: 3 + 4.",
+          "optionPics": {
+            "3 hearts and 4 hearts": {
+              "kind": "sum",
+              "a": [
+                "heart",
+                "heart",
+                "heart"
+              ],
+              "b": [
+                "heart",
+                "heart",
+                "heart",
+                "heart"
+              ]
+            },
+            "4 hearts and 4 hearts": {
+              "kind": "sum",
+              "a": [
+                "heart",
+                "heart",
+                "heart",
+                "heart"
+              ],
+              "b": [
+                "heart",
+                "heart",
+                "heart",
+                "heart"
+              ]
+            },
+            "3 hearts and 3 hearts": {
+              "kind": "sum",
+              "a": [
+                "heart",
+                "heart",
+                "heart"
+              ],
+              "b": [
+                "heart",
+                "heart",
+                "heart"
+              ]
+            },
+            "5 hearts and 4 hearts": {
+              "kind": "sum",
+              "a": [
+                "heart",
+                "heart",
+                "heart",
+                "heart",
+                "heart"
+              ],
+              "b": [
+                "heart",
+                "heart",
+                "heart",
+                "heart"
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

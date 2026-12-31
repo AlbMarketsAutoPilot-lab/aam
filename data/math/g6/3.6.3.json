@@ -1,0 +1,149 @@
+{
+  "id": "g6-3.6.3",
+  "number": "3.6.3",
+  "name": "Write equivalent expressions using properties",
+  "description": "Grade 6 (docs/prompts/MathMode.md, Step M9; written without a round of approval per chapter, at the owner's request). A number chapter: its pictures are drawn from its numbers; numbers past 999 are written with commas; word problems use generators, with Grade 6 story sentences in two or three forms where only names, things and numbers change; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/g6/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/g6/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Rules that never change a value",
+      "text": "Equivalent expressions have the same value for every number. The properties tell you what you may do. Commutative: terms of a sum, or factors of a product, may change places. Associative: the parentheses may move, if there is only adding or only multiplying. Distributive: a factor in front is multiplied by each term of the sum. Identity: adding 0 or multiplying by 1 changes nothing. Use them to bring numbers together and to make an expression shorter. Subtracting and dividing are not commutative, so be careful there. Name a property by what has moved."
+    },
+    {
+      "heading": "Example",
+      "text": "100 + (z + 200) = z + (100 + 200)"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Which property does 21(a + 5) = 21a + 105 show?",
+          "answer": "Distributive property",
+          "wrong": [
+            {
+              "option": "Identity property of addition",
+              "text": "That property would look like this: 20x + 0 = 20x. Each term in the parentheses is multiplied."
+            },
+            {
+              "option": "Associative property of multiplication",
+              "text": "That property would look like this: 13 × (14 × w) = (13 × 14) × w. Each term in the parentheses is multiplied."
+            },
+            {
+              "option": "Identity property of multiplication",
+              "text": "That property would look like this: 1 × 5w = 5w. Each term in the parentheses is multiplied."
+            }
+          ],
+          "right": "Distributive property. Each term in the parentheses is multiplied."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Which expression is equivalent to 14 + (p + 3)?",
+          "answer": "p + 17",
+          "wrong": [
+            {
+              "option": "14p + 3",
+              "text": "14 is added, not multiplied. Change the order and group the numbers: 14 + 3 = 17."
+            },
+            {
+              "option": "p + 42",
+              "text": "14 and 3 are added, not multiplied. Change the order and group the numbers: 14 + 3 = 17."
+            },
+            {
+              "option": "14p + 42",
+              "text": "There is a plus sign in front of the parentheses, so nothing is multiplied. Change the order and group the numbers: 14 + 3 = 17."
+            }
+          ],
+          "right": "p + 17. Change the order and group the numbers: 14 + 3 = 17."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Which equation shows the associative property of addition?",
+          "answer": "(a + 25) + 12 = a + (25 + 12)",
+          "wrong": [
+            {
+              "option": "30(a + 12) = 30a + 360",
+              "text": "This shows the distributive property. The parentheses move to other terms of the sum."
+            },
+            {
+              "option": "13 × (9 × p) = (13 × 9) × p",
+              "text": "This shows the associative property of multiplication. The parentheses move to other terms of the sum."
+            },
+            {
+              "option": "18 + 7n = 7n + 18",
+              "text": "This shows the commutative property of addition. The parentheses move to other terms of the sum."
+            }
+          ],
+          "right": "(a + 25) + 12 = a + (25 + 12). The parentheses move to other terms of the sum."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Which expression is equivalent to 10(x + 12)?",
+          "answer": "10x + 120",
+          "wrong": [
+            {
+              "option": "10(12x)",
+              "text": "Here the sum has become a product. Multiply both terms in the parentheses by 10: 10x + 120."
+            },
+            {
+              "option": "10x + 12",
+              "text": "12 is not multiplied by 10 here. Multiply both terms in the parentheses by 10: 10x + 120."
+            },
+            {
+              "option": "10 + (x + 12)",
+              "text": "Here 10 is added, not multiplied. Multiply both terms in the parentheses by 10: 10x + 120."
+            }
+          ],
+          "right": "10x + 120. Multiply both terms in the parentheses by 10: 10x + 120."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Ana writes 6 + 7(a + 8) = 6 + (7a + 56). Which property allows this step?",
+          "answer": "Distributive property",
+          "wrong": [
+            {
+              "option": "Associative property of addition",
+              "text": "That property would look like this: (w + 2) + 30 = w + (2 + 30). Each term in the parentheses is multiplied."
+            },
+            {
+              "option": "Associative property of multiplication",
+              "text": "That property would look like this: 21 × (26 × x) = (21 × 26) × x. Each term in the parentheses is multiplied."
+            },
+            {
+              "option": "Commutative property of addition",
+              "text": "That property would look like this: 11 + 20p = 20p + 11. Each term in the parentheses is multiplied."
+            }
+          ],
+          "right": "Distributive property. Each term in the parentheses is multiplied."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Use the properties to make 3 × (5a) + (9 + 20) as short as possible. Which is right?",
+          "answer": "15a + 29",
+          "wrong": [
+            {
+              "option": "15a + 87",
+              "text": "Only 5a is multiplied by 3. 3 × 5 = 15 and 9 + 20 = 29."
+            },
+            {
+              "option": "8a + 29",
+              "text": "3 and 5 are multiplied, not added. 3 × 5 = 15 and 9 + 20 = 29."
+            },
+            {
+              "option": "15a + 180",
+              "text": "9 and 20 are added, not multiplied. 3 × 5 = 15 and 9 + 20 = 29."
+            }
+          ],
+          "right": "15a + 29. 3 × 5 = 15 and 9 + 20 = 29."
+        }
+      ]
+    }
+  ]
+}

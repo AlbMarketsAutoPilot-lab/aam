@@ -1,0 +1,149 @@
+{
+  "id": "g4-9.2.2",
+  "number": "9.2.2",
+  "name": "Decompose fractions multiple ways",
+  "description": "Grade 4 (docs/prompts/MathMode.md, Step M9; written without a round of approval per chapter, at the owner's request). A number chapter: its pictures are drawn from its numbers; numbers past 999 are written with commas; word problems use generators, with fixed Grade 4 story sentences where only names, things and numbers change; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/g4/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/g4/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Decompose many ways",
+      "text": "A fraction can be broken apart in many ways. 8/9 = 1/9 + 7/9 = 2/9 + 6/9 = 3/9 + 5/9 = 2/9 + 3/9 + 3/9: each sum has 8 parts in all. A sum with 7 or 9 parts is not equal to 8/9. A missing part can be in the middle: 8/9 = 1/9 + ___ + 3/9, and 8 parts minus 4 parts leave 4 parts, 4/9. Mixed numbers break apart into wholes and parts: 3 5/9 = 9/9 + 9/9 + 9/9 + 5/9, or 1 2/9 + 2 3/9. Keep every whole: 1 2/9 + 3/9 is only 1 5/9."
+    },
+    {
+      "heading": "Example",
+      "text": "2 7/9 = 1 4/9 + 1 3/9: 2 wholes and 7 parts."
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Which sum is equal to 7/10?",
+          "answer": "1/10 + 6/10",
+          "wrong": [
+            {
+              "option": "1/10 + 7/10",
+              "text": "1/10 + 7/10 has 8 parts in all, not 7. 1/10 + 6/10 has 7 parts in all: 7/10."
+            },
+            {
+              "option": "3/10 + 3/10",
+              "text": "3/10 + 3/10 has 6 parts in all, not 7. 1/10 + 6/10 has 7 parts in all: 7/10."
+            },
+            {
+              "option": "1/10 + 4/10",
+              "text": "1/10 + 4/10 has 5 parts in all, not 7. 1/10 + 6/10 has 7 parts in all: 7/10."
+            }
+          ],
+          "right": "1/10 + 6/10. 1/10 + 6/10 has 7 parts in all: 7/10."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Which two sums are both equal to 11/12?",
+          "answer": "2/12 + 9/12 and 5/12 + 6/12",
+          "wrong": [
+            {
+              "option": "2/12 + 9/12 and 1/12 + 11/12",
+              "text": "1/12 + 11/12 is 12/12. 2/12 + 9/12 and 5/12 + 6/12 each have 11 parts: both are 11/12."
+            },
+            {
+              "option": "2/12 + 8/12 and 5/12 + 6/12",
+              "text": "2/12 + 8/12 is 10/12. 2/12 + 9/12 and 5/12 + 6/12 each have 11 parts: both are 11/12."
+            },
+            {
+              "option": "5/12 + 7/12 and 1/12 + 9/12",
+              "text": "Neither sum has the right number of parts. 2/12 + 9/12 and 5/12 + 6/12 each have 11 parts: both are 11/12."
+            }
+          ],
+          "right": "2/12 + 9/12 and 5/12 + 6/12. 2/12 + 9/12 and 5/12 + 6/12 each have 11 parts: both are 11/12."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "7/12 = 4/12 + ___ + 2/12. What is the missing fraction?",
+          "answer": "1/12",
+          "wrong": [
+            {
+              "option": "3/12",
+              "text": "That takes away only 4/12. 4/12 and 2/12 are 6 parts; 1 part more make 7 parts: 7/12 = 4/12 + 1/12 + 2/12."
+            },
+            {
+              "option": "5/12",
+              "text": "That takes away only 2/12. 4/12 and 2/12 are 6 parts; 1 part more make 7 parts: 7/12 = 4/12 + 1/12 + 2/12."
+            },
+            {
+              "option": "2/12",
+              "text": "That is one part too many. 4/12 and 2/12 are 6 parts; 1 part more make 7 parts: 7/12 = 4/12 + 1/12 + 2/12."
+            }
+          ],
+          "right": "1/12. 4/12 and 2/12 are 6 parts; 1 part more make 7 parts: 7/12 = 4/12 + 1/12 + 2/12."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Which sum is equal to 7/8?",
+          "answer": "4/8 + 1/8 + 2/8",
+          "wrong": [
+            {
+              "option": "4/8 + 1/8 + 1/8",
+              "text": "4/8 + 1/8 + 1/8 has 6 parts in all, not 7. 4/8 + 1/8 + 2/8 has 7 parts in all: 7/8."
+            },
+            {
+              "option": "2/8 + 5/8 + 1/8",
+              "text": "2/8 + 5/8 + 1/8 has 8 parts in all, not 7. 4/8 + 1/8 + 2/8 has 7 parts in all: 7/8."
+            },
+            {
+              "option": "2/8 + 1/8 + 2/8",
+              "text": "2/8 + 1/8 + 2/8 has 5 parts in all, not 7. 4/8 + 1/8 + 2/8 has 7 parts in all: 7/8."
+            }
+          ],
+          "right": "4/8 + 1/8 + 2/8. 4/8 + 1/8 + 2/8 has 7 parts in all: 7/8."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Which is equal to 2 8/10?",
+          "answer": "1 6/10 + 1 2/10",
+          "wrong": [
+            {
+              "option": "1 8/10 + 1 1/10",
+              "text": "That is one part too many. Two wholes and 8 parts are 2 8/10."
+            },
+            {
+              "option": "2/10 + 8/10",
+              "text": "2/10 is 2 parts, not 2 wholes. Two wholes and 8 parts are 2 8/10."
+            },
+            {
+              "option": "1 6/10 + 2/10",
+              "text": "That has only one whole. Two wholes and 8 parts are 2 8/10."
+            }
+          ],
+          "right": "1 6/10 + 1 2/10. Two wholes and 8 parts are 2 8/10."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "2 2/6 = 1 1/6 + ___. What is the missing mixed number?",
+          "answer": "1 1/6",
+          "wrong": [
+            {
+              "option": "3 3/6",
+              "text": "That adds; find the part that is missing. Take the whole numbers: 2 wholes minus 1 whole leave 1. Take the parts: 2 parts minus 1 part leave 1 part. So 2 2/6 = 1 1/6 + 1 1/6."
+            },
+            {
+              "option": "1/6",
+              "text": "That leaves out a whole. Take the whole numbers: 2 wholes minus 1 whole leave 1. Take the parts: 2 parts minus 1 part leave 1 part. So 2 2/6 = 1 1/6 + 1 1/6."
+            },
+            {
+              "option": "2 1/6",
+              "text": "That is one whole too many. Take the whole numbers: 2 wholes minus 1 whole leave 1. Take the parts: 2 parts minus 1 part leave 1 part. So 2 2/6 = 1 1/6 + 1 1/6."
+            }
+          ],
+          "right": "1 1/6. Take the whole numbers: 2 wholes minus 1 whole leave 1. Take the parts: 2 parts minus 1 part leave 1 part. So 2 2/6 = 1 1/6 + 1 1/6."
+        }
+      ]
+    }
+  ]
+}

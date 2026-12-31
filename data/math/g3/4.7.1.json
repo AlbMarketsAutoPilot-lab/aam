@@ -1,0 +1,154 @@
+{
+  "id": "g3-4.7.1",
+  "number": "4.7.1",
+  "name": "Division facts up to 10",
+  "description": "Grade 3 (docs/prompts/MathMode.md, Step M9; written without a round of approval per chapter, at the owner's request). A number chapter: its pictures are drawn from its numbers; word problems use generators, with fixed Grade 3 story sentences where only names, things and numbers change; no voice. Set 1 is its generator (src/math/g3/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/g3/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Division facts",
+      "text": "To divide, think of the multiplication: how many groups of the divisor make the dividend? A missing divisor or dividend comes from the same fact. To add or compare two divisions, find each quotient first."
+    },
+    {
+      "heading": "Example",
+      "text": "143 ÷ 11 = 13 because 11 × 13 = 143. 143 ÷ ___ = 13: the missing divisor is 11. ___ ÷ 11 = 13: the dividend is 143."
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Divide: 14 ÷ 7 = ___",
+          "answer": "2",
+          "wrong": [
+            {
+              "option": "1",
+              "text": "7 × 1 = 7. Think 7 × 2 = 14, so 14 ÷ 7 = 2."
+            },
+            {
+              "option": "0",
+              "text": "Too few by 2. Think 7 × 2 = 14, so 14 ÷ 7 = 2."
+            },
+            {
+              "option": "7",
+              "text": "Do not take 7 away from 14. Think 7 × 2 = 14, so 14 ÷ 7 = 2."
+            }
+          ],
+          "right": "2. Think 7 × 2 = 14, so 14 ÷ 7 = 2.",
+          "shuffle": true
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Find the missing number: 70 ÷ ___ = 10",
+          "answer": "7",
+          "wrong": [
+            {
+              "option": "6",
+              "text": "6 × 10 = 60. 7 × 10 = 70, so 70 ÷ 7 = 10."
+            },
+            {
+              "option": "5",
+              "text": "Too few by 2. 7 × 10 = 70, so 70 ÷ 7 = 10."
+            },
+            {
+              "option": "4",
+              "text": "That is 3 too few. 7 × 10 = 70, so 70 ÷ 7 = 10."
+            }
+          ],
+          "right": "7. 7 × 10 = 70, so 70 ÷ 7 = 10.",
+          "shuffle": true
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Find the missing number: ___ ÷ 10 = 5",
+          "answer": "50",
+          "wrong": [
+            {
+              "option": "15",
+              "text": "Multiply 5 by 10; do not add. The missing number is 5 groups of 10: 5 × 10 = 50, and 50 ÷ 10 = 5."
+            },
+            {
+              "option": "60",
+              "text": "60 ÷ 10 = 6. The missing number is 5 groups of 10: 5 × 10 = 50, and 50 ÷ 10 = 5."
+            },
+            {
+              "option": "51",
+              "text": "Too many by 1. The missing number is 5 groups of 10: 5 × 10 = 50, and 50 ÷ 10 = 5."
+            }
+          ],
+          "right": "50. The missing number is 5 groups of 10: 5 × 10 = 50, and 50 ÷ 10 = 5.",
+          "shuffle": true
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Which division has a quotient of 5?",
+          "answer": "50 ÷ 10",
+          "wrong": [
+            {
+              "option": "40 ÷ 10",
+              "text": "40 ÷ 10 is not 5. 10 × 5 = 50: take away the 0 of 50, and 50 ÷ 10 = 5."
+            },
+            {
+              "option": "60 ÷ 10",
+              "text": "60 ÷ 10 is not 5. 10 × 5 = 50: take away the 0 of 50, and 50 ÷ 10 = 5."
+            },
+            {
+              "option": "50 ÷ 5",
+              "text": "50 ÷ 5 is not 5. 10 × 5 = 50: take away the 0 of 50, and 50 ÷ 10 = 5."
+            }
+          ],
+          "right": "50 ÷ 10. 10 × 5 = 50: take away the 0 of 50, and 50 ÷ 10 = 5."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "What is 30 ÷ 6 + 15 ÷ 3?",
+          "answer": "10",
+          "wrong": [
+            {
+              "option": "5",
+              "text": "Add the second quotient too. 30 ÷ 6 = 5 and 15 ÷ 3 = 5. 5 + 5 = 10."
+            },
+            {
+              "option": "9",
+              "text": "30 ÷ 6 = 5 and 15 ÷ 3 = 5. 5 + 5 = 10."
+            },
+            {
+              "option": "11",
+              "text": "30 ÷ 6 = 5 and 15 ÷ 3 = 5. 5 + 5 = 10."
+            }
+          ],
+          "right": "10. 30 ÷ 6 = 5 and 15 ÷ 3 = 5. 5 + 5 = 10.",
+          "shuffle": true
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "How much greater is 20 ÷ 4 than 12 ÷ 6?",
+          "answer": "3",
+          "wrong": [
+            {
+              "option": "2",
+              "text": "Too few by 1. 20 ÷ 4 = 5 and 12 ÷ 6 = 2. 5 − 2 = 3."
+            },
+            {
+              "option": "1",
+              "text": "Too few by 2. 20 ÷ 4 = 5 and 12 ÷ 6 = 2. 5 − 2 = 3."
+            },
+            {
+              "option": "7",
+              "text": "Compare; do not add. 20 ÷ 4 = 5 and 12 ÷ 6 = 2. 5 − 2 = 3."
+            }
+          ],
+          "right": "3. 20 ÷ 4 = 5 and 12 ÷ 6 = 2. 5 − 2 = 3.",
+          "shuffle": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "id": "g3-8.7.3",
+  "number": "8.7.3",
+  "name": "Estimate differences using compatible numbers",
+  "description": "Grade 3 (docs/prompts/MathMode.md, Step M9; written without a round of approval per chapter, at the owner's request). A number chapter: its pictures are drawn from its numbers; word problems use generators, with fixed Grade 3 story sentences where only names, things and numbers change; no voice. Set 1 is its generator (src/math/g3/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/g3/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Compatible numbers for differences",
+      "text": "Change each number to the nearest number ending in 00, 25, 50 or 75, then subtract. The nearest compatible numbers give the closest estimate."
+    },
+    {
+      "heading": "Example",
+      "text": "4262 minus 2389: 4262 is nearest to 4250 and 2389 to 2400; 4250 minus 2400 is 1850."
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Estimate 733 − 42 with compatible numbers: change each number to the nearest numbers ending in 00, 25, 50 or 75. What is the estimate?",
+          "answer": "675",
+          "wrong": [
+            {
+              "option": "650",
+              "text": "25 too few. The nearest numbers ending in 00, 25, 50 or 75: 733 is nearest to 725, 42 to 50. 725 − 50 = 675."
+            },
+            {
+              "option": "625",
+              "text": "50 too few. The nearest numbers ending in 00, 25, 50 or 75: 733 is nearest to 725, 42 to 50. 725 − 50 = 675."
+            },
+            {
+              "option": "600",
+              "text": "That is 75 too few. The nearest numbers ending in 00, 25, 50 or 75: 733 is nearest to 725, 42 to 50. 725 − 50 = 675."
+            }
+          ],
+          "right": "675. The nearest numbers ending in 00, 25, 50 or 75: 733 is nearest to 725, 42 to 50. 725 − 50 = 675.",
+          "shuffle": true
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Which compatible numbers give the closest estimate of 797 − 341?",
+          "answer": "800 − 350",
+          "wrong": [
+            {
+              "option": "800 − 375",
+              "text": "341 is nearer to 350. The nearest numbers ending in 00, 25, 50 or 75: 797 is nearest to 800, 341 to 350. 800 − 350 = 450."
+            },
+            {
+              "option": "800 − 325",
+              "text": "341 is nearer to 350. The nearest numbers ending in 00, 25, 50 or 75: 797 is nearest to 800, 341 to 350. 800 − 350 = 450."
+            },
+            {
+              "option": "800 − 300",
+              "text": "The nearest hundreds are farther away. The nearest numbers ending in 00, 25, 50 or 75: 797 is nearest to 800, 341 to 350. 800 − 350 = 450."
+            }
+          ],
+          "right": "800 − 350. The nearest numbers ending in 00, 25, 50 or 75: 797 is nearest to 800, 341 to 350. 800 − 350 = 450."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "A boat carried 546 people on Saturday and 162 people on Sunday. About how many more people did it carry on Saturday? Use compatible numbers: the nearest numbers ending in 00, 25, 50 or 75.",
+          "answer": "400",
+          "wrong": [
+            {
+              "option": "384",
+              "text": "384 is the exact difference. The nearest numbers ending in 00, 25, 50 or 75: 546 is nearest to 550, 162 to 150. 550 − 150 = 400."
+            },
+            {
+              "option": "300",
+              "text": "That uses the nearest hundreds; the nearest numbers ending in 00, 25, 50 or 75 are closer. The nearest numbers ending in 00, 25, 50 or 75: 546 is nearest to 550, 162 to 150. 550 − 150 = 400."
+            },
+            {
+              "option": "425",
+              "text": "25 too many. The nearest numbers ending in 00, 25, 50 or 75: 546 is nearest to 550, 162 to 150. 550 − 150 = 400."
+            }
+          ],
+          "right": "400. The nearest numbers ending in 00, 25, 50 or 75: 546 is nearest to 550, 162 to 150. 550 − 150 = 400.",
+          "shuffle": true
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Which compatible numbers give the closest estimate of 748 − 577?",
+          "answer": "750 − 575",
+          "wrong": [
+            {
+              "option": "700 − 600",
+              "text": "The nearest hundreds are farther away. The nearest numbers ending in 00, 25, 50 or 75: 748 is nearest to 750, 577 to 575. 750 − 575 = 175."
+            },
+            {
+              "option": "750 − 600",
+              "text": "577 is nearer to 575. The nearest numbers ending in 00, 25, 50 or 75: 748 is nearest to 750, 577 to 575. 750 − 575 = 175."
+            },
+            {
+              "option": "750 − 550",
+              "text": "577 is nearer to 575. The nearest numbers ending in 00, 25, 50 or 75: 748 is nearest to 750, 577 to 575. 750 − 575 = 175."
+            }
+          ],
+          "right": "750 − 575. The nearest numbers ending in 00, 25, 50 or 75: 748 is nearest to 750, 577 to 575. 750 − 575 = 175."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "A farm picked 987 pears and 339 plums. About how many more pears than plums did it pick? Use compatible numbers: the nearest numbers ending in 00, 25, 50 or 75.",
+          "answer": "625",
+          "wrong": [
+            {
+              "option": "600",
+              "text": "25 too few. The nearest numbers ending in 00, 25, 50 or 75: 987 is nearest to 975, 339 to 350. 975 − 350 = 625."
+            },
+            {
+              "option": "575",
+              "text": "50 too few. The nearest numbers ending in 00, 25, 50 or 75: 987 is nearest to 975, 339 to 350. 975 − 350 = 625."
+            },
+            {
+              "option": "648",
+              "text": "648 is the exact difference. The nearest numbers ending in 00, 25, 50 or 75: 987 is nearest to 975, 339 to 350. 975 − 350 = 625."
+            }
+          ],
+          "right": "625. The nearest numbers ending in 00, 25, 50 or 75: 987 is nearest to 975, 339 to 350. 975 − 350 = 625.",
+          "shuffle": true
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Which compatible numbers give the closest estimate of 856 − 528?",
+          "answer": "850 − 525",
+          "wrong": [
+            {
+              "option": "850 − 550",
+              "text": "528 is nearer to 525. The nearest numbers ending in 00, 25, 50 or 75: 856 is nearest to 850, 528 to 525. 850 − 525 = 325."
+            },
+            {
+              "option": "850 − 500",
+              "text": "528 is nearer to 525. The nearest numbers ending in 00, 25, 50 or 75: 856 is nearest to 850, 528 to 525. 850 − 525 = 325."
+            },
+            {
+              "option": "900 − 500",
+              "text": "Both numbers moved too far. The nearest numbers ending in 00, 25, 50 or 75: 856 is nearest to 850, 528 to 525. 850 − 525 = 325."
+            }
+          ],
+          "right": "850 − 525. The nearest numbers ending in 00, 25, 50 or 75: 856 is nearest to 850, 528 to 525. 850 − 525 = 325."
+        }
+      ]
+    }
+  ]
+}

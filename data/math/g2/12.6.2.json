@@ -1,0 +1,357 @@
+{
+  "id": "g2-12.6.2",
+  "number": "12.6.2",
+  "name": "Estimate lengths by comparing with things you know",
+  "description": "Grade 2 (docs/prompts/MathMode.md, Step M9; written without a round of approval per chapter, at the owner's request). A number chapter: its pictures are drawn from its numbers; word problems use generators too, with fixed Grade 2 story sentences where only names, things and numbers change (owner, 3 Dec 2026); no voice. Set 1 is its generator (src/math/g2.ts) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/g2.ts, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Estimate by looking",
+      "text": "An estimate is a good guess. If you know how long one thing is, look how many times it fits along another thing, and add its length that many times. Is the other thing half as long? Then take half. After measuring, check the guess: how far off it is, is the difference between the guess and the length. The closest guess has the smallest difference. An estimate between two lengths must be more than one and less than the other."
+    },
+    {
+      "heading": "Example",
+      "text": "A pen is about 15 centimeters long and fits 3 times along a tray: 15 + 15 + 15, so **the tray is about 45 centimeters long**."
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "The crayon is about 8 centimeters long. About how long is the comb?",
+          "answer": "16 centimeters",
+          "wrong": [
+            {
+              "option": "8 centimeters",
+              "text": "That is the crayon. The comb is longer. The crayon fits 2 times along the comb: 8 + 8 = 16."
+            },
+            {
+              "option": "40 centimeters",
+              "text": "That is far too long. The crayon fits 2 times along the comb: 8 + 8 = 16."
+            },
+            {
+              "option": "16 meters",
+              "text": "Keep the unit. The crayon fits 2 times along the comb: 8 + 8 = 16."
+            }
+          ],
+          "right": "16 centimeters. The crayon fits 2 times along the comb: 8 + 8 = 16.",
+          "pic": {
+            "kind": "lengths",
+            "items": [
+              {
+                "t": "crayon",
+                "len": 4.5,
+                "off": 0
+              },
+              {
+                "t": "comb",
+                "len": 9,
+                "off": 0
+              }
+            ]
+          }
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "The feather is about 14 centimeters long. About how long is the crayon?",
+          "answer": "7 centimeters",
+          "wrong": [
+            {
+              "option": "14 centimeters",
+              "text": "That is the feather. The crayon is shorter. The crayon is half as long as the feather: half of 14 is 7."
+            },
+            {
+              "option": "28 centimeters",
+              "text": "That is far too long. The crayon is half as long as the feather: half of 14 is 7."
+            },
+            {
+              "option": "7 meters",
+              "text": "Keep the unit. The crayon is half as long as the feather: half of 14 is 7."
+            }
+          ],
+          "right": "7 centimeters. The crayon is half as long as the feather: half of 14 is 7.",
+          "pic": {
+            "kind": "lengths",
+            "items": [
+              {
+                "t": "feather",
+                "len": 9,
+                "off": 0
+              },
+              {
+                "t": "crayon",
+                "len": 4.5,
+                "off": 0
+              }
+            ]
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Sam guesses that a scarf is 39 centimeters long. It is 51 centimeters long. How many centimeters off is the guess?",
+          "answer": "12",
+          "wrong": [
+            {
+              "option": "11",
+              "text": "Check each step again. Compare the guess and the length: 51 − 39 = 12."
+            },
+            {
+              "option": "10",
+              "text": "Check each step again. Compare the guess and the length: 51 − 39 = 12."
+            },
+            {
+              "option": "90",
+              "text": "How far off is a difference: subtract. Compare the guess and the length: 51 − 39 = 12."
+            }
+          ],
+          "right": "12. Compare the guess and the length: 51 − 39 = 12.",
+          "shuffle": true
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "A rope is 55 meters long. Sam guesses 48, Kai 42, Lea 71, and Tao 57. Whose guess is closest?",
+          "answer": "Tao",
+          "wrong": [
+            {
+              "option": "Sam",
+              "text": "Sam's guess is 7 away from 55. Tao's guess is only 2 away from 55."
+            },
+            {
+              "option": "Kai",
+              "text": "Kai's guess is 13 away from 55. Tao's guess is only 2 away from 55."
+            },
+            {
+              "option": "Lea",
+              "text": "Lea's guess is 16 away from 55. Tao's guess is only 2 away from 55."
+            }
+          ],
+          "right": "Tao. Tao's guess is only 2 away from 55."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "One mat is about 4 meters long. 5 mats stand in a row with no space between them. About how many meters long is the row?",
+          "answer": "20",
+          "wrong": [
+            {
+              "option": "9",
+              "text": "Do not add 4 and 5. Add 4 once for each: 4 + 4 + 4 + 4 + 4 = 20."
+            },
+            {
+              "option": "16",
+              "text": "One mat was missed. Add 4 once for each: 4 + 4 + 4 + 4 + 4 = 20."
+            },
+            {
+              "option": "24",
+              "text": "One mat too many. Add 4 once for each: 4 + 4 + 4 + 4 + 4 = 20."
+            }
+          ],
+          "right": "20. Add 4 once for each: 4 + 4 + 4 + 4 + 4 = 20.",
+          "shuffle": true
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "A scarf is longer than 65 centimeters and shorter than 74 centimeters. Which is a good estimate of its length?",
+          "answer": "70 centimeters",
+          "wrong": [
+            {
+              "option": "57 centimeters",
+              "text": "That is less than 65. It must be more than 65 and less than 74: 70 fits."
+            },
+            {
+              "option": "78 centimeters",
+              "text": "That is more than 74. It must be more than 65 and less than 74: 70 fits."
+            },
+            {
+              "option": "139 centimeters",
+              "text": "Do not add the two lengths. It must be more than 65 and less than 74: 70 fits."
+            }
+          ],
+          "right": "70 centimeters. It must be more than 65 and less than 74: 70 fits."
+        }
+      ]
+    }
+  ],
+  "us": {
+    "intro": [
+      {
+        "heading": "Estimate by looking",
+        "text": "An estimate is a good guess. If you know how long one thing is, look how many times it fits along another thing, and add its length that many times. Is the other thing half as long? Then take half. After measuring, check the guess: how far off it is, is the difference between the guess and the length. The closest guess has the smallest difference. An estimate between two lengths must be more than one and less than the other."
+      },
+      {
+        "heading": "Example",
+        "text": "A pen is about 6 inches long and fits 4 times along a tray: 6 + 6 + 6 + 6, so **the tray is about 24 inches long**."
+      }
+    ],
+    "sets": [
+      {
+        "questions": [
+          {
+            "level": "easy",
+            "points": 1,
+            "question": "The crayon is about 4 inches long. About how long is the comb?",
+            "answer": "8 inches",
+            "wrong": [
+              {
+                "option": "4 inches",
+                "text": "That is the crayon. The comb is longer. The crayon fits 2 times along the comb: 4 + 4 = 8."
+              },
+              {
+                "option": "20 inches",
+                "text": "That is far too long. The crayon fits 2 times along the comb: 4 + 4 = 8."
+              },
+              {
+                "option": "8 feet",
+                "text": "Keep the unit. The crayon fits 2 times along the comb: 4 + 4 = 8."
+              }
+            ],
+            "right": "8 inches. The crayon fits 2 times along the comb: 4 + 4 = 8.",
+            "pic": {
+              "kind": "lengths",
+              "items": [
+                {
+                  "t": "crayon",
+                  "len": 4.5,
+                  "off": 0
+                },
+                {
+                  "t": "comb",
+                  "len": 9,
+                  "off": 0
+                }
+              ]
+            }
+          },
+          {
+            "level": "easy",
+            "points": 1,
+            "question": "The feather is about 6 inches long. About how long is the crayon?",
+            "answer": "3 inches",
+            "wrong": [
+              {
+                "option": "6 inches",
+                "text": "That is the feather. The crayon is shorter. The crayon is half as long as the feather: half of 6 is 3."
+              },
+              {
+                "option": "12 inches",
+                "text": "That is far too long. The crayon is half as long as the feather: half of 6 is 3."
+              },
+              {
+                "option": "3 feet",
+                "text": "Keep the unit. The crayon is half as long as the feather: half of 6 is 3."
+              }
+            ],
+            "right": "3 inches. The crayon is half as long as the feather: half of 6 is 3.",
+            "pic": {
+              "kind": "lengths",
+              "items": [
+                {
+                  "t": "feather",
+                  "len": 9,
+                  "off": 0
+                },
+                {
+                  "t": "crayon",
+                  "len": 4.5,
+                  "off": 0
+                }
+              ]
+            }
+          },
+          {
+            "level": "medium",
+            "points": 3,
+            "question": "Sam guesses that a scarf is 39 inches long. It is 51 inches long. How many inches off is the guess?",
+            "answer": "12",
+            "wrong": [
+              {
+                "option": "11",
+                "text": "Check each step again. Compare the guess and the length: 51 − 39 = 12."
+              },
+              {
+                "option": "10",
+                "text": "Check each step again. Compare the guess and the length: 51 − 39 = 12."
+              },
+              {
+                "option": "2",
+                "text": "That is 10 too few. Compare the guess and the length: 51 − 39 = 12."
+              }
+            ],
+            "right": "12. Compare the guess and the length: 51 − 39 = 12.",
+            "shuffle": true
+          },
+          {
+            "level": "medium",
+            "points": 3,
+            "question": "A rope is 55 feet long. Sam guesses 48, Kai 42, Lea 71, and Tao 57. Whose guess is closest?",
+            "answer": "Tao",
+            "wrong": [
+              {
+                "option": "Sam",
+                "text": "Sam's guess is 7 away from 55. Tao's guess is only 2 away from 55."
+              },
+              {
+                "option": "Kai",
+                "text": "Kai's guess is 13 away from 55. Tao's guess is only 2 away from 55."
+              },
+              {
+                "option": "Lea",
+                "text": "Lea's guess is 16 away from 55. Tao's guess is only 2 away from 55."
+              }
+            ],
+            "right": "Tao. Tao's guess is only 2 away from 55."
+          },
+          {
+            "level": "hard",
+            "points": 6,
+            "question": "One mat is about 4 feet long. 5 mats stand in a row with no space between them. About how many feet long is the row?",
+            "answer": "20",
+            "wrong": [
+              {
+                "option": "9",
+                "text": "Do not add 4 and 5. Add 4 once for each: 4 + 4 + 4 + 4 + 4 = 20."
+              },
+              {
+                "option": "24",
+                "text": "One mat too many. Add 4 once for each: 4 + 4 + 4 + 4 + 4 = 20."
+              },
+              {
+                "option": "21",
+                "text": "Check each step again. Add 4 once for each: 4 + 4 + 4 + 4 + 4 = 20."
+              }
+            ],
+            "right": "20. Add 4 once for each: 4 + 4 + 4 + 4 + 4 = 20.",
+            "shuffle": true
+          },
+          {
+            "level": "hard",
+            "points": 6,
+            "question": "A scarf is longer than 65 inches and shorter than 74 inches. Which is a good estimate of its length?",
+            "answer": "70 inches",
+            "wrong": [
+              {
+                "option": "57 inches",
+                "text": "That is less than 65. It must be more than 65 and less than 74: 70 fits."
+              },
+              {
+                "option": "78 inches",
+                "text": "That is more than 74. It must be more than 65 and less than 74: 70 fits."
+              },
+              {
+                "option": "139 inches",
+                "text": "Do not add the two lengths. It must be more than 65 and less than 74: 70 fits."
+              }
+            ],
+            "right": "70 inches. It must be more than 65 and less than 74: 70 fits."
+          }
+        ]
+      }
+    ]
+  }
+}

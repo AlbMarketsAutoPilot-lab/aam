@@ -1,0 +1,295 @@
+{
+  "id": "g3-14.7.2",
+  "number": "14.7.2",
+  "name": "Compare and convert units of mass or weight",
+  "description": "Grade 3 (docs/prompts/MathMode.md, Step M9; written without a round of approval per chapter, at the owner's request). A number chapter: its pictures are drawn from its numbers; word problems use generators, with fixed Grade 3 story sentences where only names, things and numbers change; no voice. Set 1 is its generator (src/math/g3/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/g3/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Kilograms and grams, liters and milliliters",
+      "text": "1 kilogram is 1,000 grams, and 1 liter is 1,000 milliliters. To change kilograms to grams, multiply by 1,000. To change grams to kilograms, see how many thousands there are. To compare, write both amounts in the same unit first. An amount like 3 kg and 200 g is 3,000 and 200 more grams."
+    },
+    {
+      "heading": "Example",
+      "text": "11 kg is 11,000 g. 10,000 mL is 10 L. 12,500 g is more than 12 kg, because 12 kg is 12,000 g."
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "How many grams are in 5 kilograms?",
+          "answer": "5,000 grams",
+          "wrong": [
+            {
+              "option": "500 grams",
+              "text": "One zero is missing: 1 kilogram is 1,000 grams, not 100. 1 kilogram is 1,000 grams, so 5 kilograms are 5 × 1,000 = 5,000 grams."
+            },
+            {
+              "option": "50,000 grams",
+              "text": "One zero too many. 1 kilogram is 1,000 grams, so 5 kilograms are 5 × 1,000 = 5,000 grams."
+            },
+            {
+              "option": "5 grams",
+              "text": "Grams are much smaller than kilograms: there are many more of them. 1 kilogram is 1,000 grams, so 5 kilograms are 5 × 1,000 = 5,000 grams."
+            }
+          ],
+          "right": "5,000 grams. 1 kilogram is 1,000 grams, so 5 kilograms are 5 × 1,000 = 5,000 grams."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "6,000 grams = ___ kilograms. What number goes in the blank?",
+          "answer": "6",
+          "wrong": [
+            {
+              "option": "60",
+              "text": "60 kilograms would be 60,000 grams. 1,000 grams make 1 kilogram, so 6,000 grams make 6 kilograms."
+            },
+            {
+              "option": "600",
+              "text": "600 kilograms would be 600,000 grams. 1,000 grams make 1 kilogram, so 6,000 grams make 6 kilograms."
+            },
+            {
+              "option": "7",
+              "text": "7 kilograms would be 7,000 grams. 1,000 grams make 1 kilogram, so 6,000 grams make 6 kilograms."
+            }
+          ],
+          "right": "6. 1,000 grams make 1 kilogram, so 6,000 grams make 6 kilograms.",
+          "shuffle": true
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Compare 4 kg and 2,200 g. Which is true?",
+          "answer": "4 kg > 2,200 g",
+          "wrong": [
+            {
+              "option": "4 kg < 2,200 g",
+              "text": "Change 4 kg to g first. 4 kg = 4,000 g, and 4,000 > 2,200."
+            },
+            {
+              "option": "4 kg = 2,200 g",
+              "text": "They are not the same amount. 4 kg = 4,000 g, and 4,000 > 2,200."
+            },
+            {
+              "option": "4 kg = 4 g",
+              "text": "1 kg is 1,000 g, so 4 kg is not 4 g. 4 kg = 4,000 g, and 4,000 > 2,200."
+            }
+          ],
+          "right": "4 kg > 2,200 g. 4 kg = 4,000 g, and 4,000 > 2,200."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Which amount is the greatest?",
+          "answer": "3,700 g",
+          "wrong": [
+            {
+              "option": "2 kg",
+              "text": "2 kg is 2,000 g, less than 3,700. Write all in grams: 2 kg = 2,000, 3 kg = 3,000, 3,700 g = 3,700, 1,700 g = 1,700. 3,700 is the greatest."
+            },
+            {
+              "option": "3 kg",
+              "text": "3 kg is 3,000 g, less than 3,700. Write all in grams: 2 kg = 2,000, 3 kg = 3,000, 3,700 g = 3,700, 1,700 g = 1,700. 3,700 is the greatest."
+            },
+            {
+              "option": "1,700 g",
+              "text": "1,700 g is 1,700 g, less than 3,700. Write all in grams: 2 kg = 2,000, 3 kg = 3,000, 3,700 g = 3,700, 1,700 g = 1,700. 3,700 is the greatest."
+            }
+          ],
+          "right": "3,700 g. Write all in grams: 2 kg = 2,000, 3 kg = 3,000, 3,700 g = 3,700, 1,700 g = 1,700. 3,700 is the greatest."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "6 kg and 570 g is how many grams?",
+          "answer": "6,570 g",
+          "wrong": [
+            {
+              "option": "576 g",
+              "text": "That adds 6 and 570; change 6 kg to g first. 6 kg is 6,000 g; 6,000 and 570 more is 6,570 g."
+            },
+            {
+              "option": "1,170 g",
+              "text": "1 kg is 1,000 g, not 100. 6 kg is 6,000 g; 6,000 and 570 more is 6,570 g."
+            },
+            {
+              "option": "60,570 g",
+              "text": "One zero too many. 6 kg is 6,000 g; 6,000 and 570 more is 6,570 g."
+            }
+          ],
+          "right": "6,570 g. 6 kg is 6,000 g; 6,000 and 570 more is 6,570 g."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Compare 3 kg and 4,600 g. Which is true?",
+          "answer": "3 kg < 4,600 g",
+          "wrong": [
+            {
+              "option": "3 kg > 4,600 g",
+              "text": "Change 3 kg to g first. 3 kg = 3,000 g, and 3,000 < 4,600."
+            },
+            {
+              "option": "3 kg = 4,600 g",
+              "text": "They are not the same amount. 3 kg = 3,000 g, and 3,000 < 4,600."
+            },
+            {
+              "option": "3 kg = 3 g",
+              "text": "1 kg is 1,000 g, so 3 kg is not 3 g. 3 kg = 3,000 g, and 3,000 < 4,600."
+            }
+          ],
+          "right": "3 kg < 4,600 g. 3 kg = 3,000 g, and 3,000 < 4,600."
+        }
+      ]
+    }
+  ],
+  "us": {
+    "intro": [
+      {
+        "heading": "Pounds and ounces, quarts and cups",
+        "text": "1 pound is 16 ounces, and 1 quart is 4 cups. To change pounds to ounces, multiply by 16. To change ounces to pounds, see how many sixteens there are. To compare, write both amounts in the same unit first. An amount like 3 pounds and 2 ounces is 48 and 2 more ounces."
+      },
+      {
+        "heading": "Example",
+        "text": "11 pounds is 176 ounces. 40 cups is 10 quarts. 180 ounces is more than 11 pounds, because 11 pounds is 176 ounces."
+      }
+    ],
+    "sets": [
+      {
+        "questions": [
+          {
+            "level": "easy",
+            "points": 1,
+            "question": "How many ounces are in 5 pounds?",
+            "answer": "80 ounces",
+            "wrong": [
+              {
+                "option": "50 ounces",
+                "text": "1 pound is 16 ounces, not 10. 1 pound is 16 ounces, so 5 pounds are 5 × 16 = 80 ounces."
+              },
+              {
+                "option": "21 ounces",
+                "text": "That adds 5 and 16; 5 groups of 16 multiply. 1 pound is 16 ounces, so 5 pounds are 5 × 16 = 80 ounces."
+              },
+              {
+                "option": "5 ounces",
+                "text": "Ounces are smaller than pounds: there are more of them. 1 pound is 16 ounces, so 5 pounds are 5 × 16 = 80 ounces."
+              }
+            ],
+            "right": "80 ounces. 1 pound is 16 ounces, so 5 pounds are 5 × 16 = 80 ounces."
+          },
+          {
+            "level": "easy",
+            "points": 1,
+            "question": "80 ounces = ___ pounds. What number goes in the blank?",
+            "answer": "5",
+            "wrong": [
+              {
+                "option": "4",
+                "text": "4 pounds would be 64 ounces. 16 ounces make 1 pound, so 80 ounces make 80 ÷ 16 = 5 pounds."
+              },
+              {
+                "option": "6",
+                "text": "6 pounds would be 96 ounces. 16 ounces make 1 pound, so 80 ounces make 80 ÷ 16 = 5 pounds."
+              },
+              {
+                "option": "10",
+                "text": "10 pounds would be 160 ounces. 16 ounces make 1 pound, so 80 ounces make 80 ÷ 16 = 5 pounds."
+              }
+            ],
+            "right": "5. 16 ounces make 1 pound, so 80 ounces make 80 ÷ 16 = 5 pounds.",
+            "shuffle": true
+          },
+          {
+            "level": "medium",
+            "points": 3,
+            "question": "Compare 4 pounds and 44 ounces. Which is true?",
+            "answer": "4 pounds > 44 ounces",
+            "wrong": [
+              {
+                "option": "4 pounds < 44 ounces",
+                "text": "Change 4 pounds to ounces first. 4 pounds = 64 ounces, and 64 > 44."
+              },
+              {
+                "option": "4 pounds = 44 ounces",
+                "text": "They are not the same amount. 4 pounds = 64 ounces, and 64 > 44."
+              },
+              {
+                "option": "4 pounds = 4 ounces",
+                "text": "Pound is 16 ounces, so 4 pounds is not 4 ounces. 4 pounds = 64 ounces, and 64 > 44."
+              }
+            ],
+            "right": "4 pounds > 44 ounces. 4 pounds = 64 ounces, and 64 > 44."
+          },
+          {
+            "level": "medium",
+            "points": 3,
+            "question": "Which amount is the greatest?",
+            "answer": "68 ounces",
+            "wrong": [
+              {
+                "option": "2 pounds",
+                "text": "2 pounds is 32 ounces, less than 68. Write all in ounces: 2 pounds = 32, 3 pounds = 48, 68 ounces = 68, 35 ounces = 35. 68 is the greatest."
+              },
+              {
+                "option": "3 pounds",
+                "text": "3 pounds is 48 ounces, less than 68. Write all in ounces: 2 pounds = 32, 3 pounds = 48, 68 ounces = 68, 35 ounces = 35. 68 is the greatest."
+              },
+              {
+                "option": "35 ounces",
+                "text": "35 ounces is 35 ounces, less than 68. Write all in ounces: 2 pounds = 32, 3 pounds = 48, 68 ounces = 68, 35 ounces = 35. 68 is the greatest."
+              }
+            ],
+            "right": "68 ounces. Write all in ounces: 2 pounds = 32, 3 pounds = 48, 68 ounces = 68, 35 ounces = 35. 68 is the greatest."
+          },
+          {
+            "level": "hard",
+            "points": 6,
+            "question": "6 pounds and 9 ounces is how many ounces?",
+            "answer": "105 ounces",
+            "wrong": [
+              {
+                "option": "15 ounces",
+                "text": "That adds 6 and 9; change 6 pounds to ounces first. 6 pounds is 96 ounces; 96 and 9 more is 105 ounces."
+              },
+              {
+                "option": "69 ounces",
+                "text": "1 pound is 16 ounces, not 10. 6 pounds is 96 ounces; 96 and 9 more is 105 ounces."
+              },
+              {
+                "option": "240 ounces",
+                "text": "Only the pounds change to ounces. 6 pounds is 96 ounces; 96 and 9 more is 105 ounces."
+              }
+            ],
+            "right": "105 ounces. 6 pounds is 96 ounces; 96 and 9 more is 105 ounces."
+          },
+          {
+            "level": "hard",
+            "points": 6,
+            "question": "Compare 3 pounds and 51 ounces. Which is true?",
+            "answer": "3 pounds < 51 ounces",
+            "wrong": [
+              {
+                "option": "3 pounds > 51 ounces",
+                "text": "Change 3 pounds to ounces first. 3 pounds = 48 ounces, and 48 < 51."
+              },
+              {
+                "option": "3 pounds = 51 ounces",
+                "text": "They are not the same amount. 3 pounds = 48 ounces, and 48 < 51."
+              },
+              {
+                "option": "3 pounds = 3 ounces",
+                "text": "Pound is 16 ounces, so 3 pounds is not 3 ounces. 3 pounds = 48 ounces, and 48 < 51."
+              }
+            ],
+            "right": "3 pounds < 51 ounces. 3 pounds = 48 ounces, and 48 < 51."
+          }
+        ]
+      }
+    ]
+  }
+}

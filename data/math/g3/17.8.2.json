@@ -1,0 +1,181 @@
+{
+  "id": "g3-17.8.2",
+  "number": "17.8.2",
+  "name": "Acute, right, and obtuse angles",
+  "description": "Grade 3 (docs/prompts/MathMode.md, Step M9; written without a round of approval per chapter, at the owner's request). A number chapter: its pictures are drawn from its numbers; word problems use generators, with fixed Grade 3 story sentences where only names, things and numbers change; no voice. Set 1 is its generator (src/math/g3/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/g3/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Acute, right, obtuse and straight angles",
+      "text": "Angles are measured in degrees (°). A right angle is a square corner: 90°. An acute angle is smaller than a right angle, and an obtuse angle is bigger than a right angle but smaller than a straight line. A straight angle is a straight line: 180°. On a clock, each hour space between the hands is 30°. When a ray splits an angle, the two parts add up to the whole."
+    },
+    {
+      "heading": "Example",
+      "text": "An 89° angle is acute, a 91° angle is obtuse. Two angles of 50° and 41° make 91°: obtuse."
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "What kind of angle is this?",
+          "answer": "right",
+          "wrong": [
+            {
+              "option": "acute",
+              "text": "The small square marks a square corner. A right angle is a square corner: exactly 90°."
+            },
+            {
+              "option": "obtuse",
+              "text": "The small square marks a square corner. A right angle is a square corner: exactly 90°."
+            },
+            {
+              "option": "straight",
+              "text": "The small square marks a square corner. A right angle is a square corner: exactly 90°."
+            }
+          ],
+          "right": "right. The small square marks a square corner. A right angle is a square corner: exactly 90°.",
+          "pic": {
+            "kind": "lines",
+            "figs": [
+              {
+                "t": "angle",
+                "p": [
+                  [
+                    175,
+                    32
+                  ],
+                  [
+                    175,
+                    120
+                  ],
+                  [
+                    285,
+                    120
+                  ]
+                ],
+                "names": [
+                  "B",
+                  "L",
+                  "H"
+                ]
+              }
+            ],
+            "rt": [
+              175,
+              120,
+              0
+            ]
+          }
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "An angle measures 40°. What kind of angle is it?",
+          "answer": "acute",
+          "wrong": [
+            {
+              "option": "right",
+              "text": "40° is less than 90°. An acute angle is less than a right angle: less than 90°."
+            },
+            {
+              "option": "obtuse",
+              "text": "40° is less than 90°. An acute angle is less than a right angle: less than 90°."
+            },
+            {
+              "option": "straight",
+              "text": "40° is less than 90°. An acute angle is less than a right angle: less than 90°."
+            }
+          ],
+          "right": "acute. 40° is less than 90°. An acute angle is less than a right angle: less than 90°."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Which angle is obtuse?",
+          "answer": "110°",
+          "wrong": [
+            {
+              "option": "30°",
+              "text": "30° is an acute angle. An obtuse angle is more than a right angle and less than a straight angle: between 90° and 180°."
+            },
+            {
+              "option": "90°",
+              "text": "90° is a right angle. An obtuse angle is more than a right angle and less than a straight angle: between 90° and 180°."
+            },
+            {
+              "option": "180°",
+              "text": "180° is a straight angle. An obtuse angle is more than a right angle and less than a straight angle: between 90° and 180°."
+            }
+          ],
+          "right": "110°. An obtuse angle is more than a right angle and less than a straight angle: between 90° and 180°."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "At 1 o'clock, what kind of angle do the hands of a clock make?",
+          "answer": "acute",
+          "wrong": [
+            {
+              "option": "right",
+              "text": "The hands are 1 hour space apart, and each space is 30°: 30°. An acute angle is less than a right angle: less than 90°."
+            },
+            {
+              "option": "obtuse",
+              "text": "The hands are 1 hour space apart, and each space is 30°: 30°. An acute angle is less than a right angle: less than 90°."
+            },
+            {
+              "option": "straight",
+              "text": "The hands are 1 hour space apart, and each space is 30°: 30°. An acute angle is less than a right angle: less than 90°."
+            }
+          ],
+          "right": "acute. The hands are 1 hour space apart, and each space is 30°: 30°. An acute angle is less than a right angle: less than 90°."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "A ray splits an angle into two angles of 50° and 40°. What kind of angle is the whole angle?",
+          "answer": "right",
+          "wrong": [
+            {
+              "option": "acute",
+              "text": "The whole angle is 50° + 40° = 90°. A right angle is a square corner: exactly 90°."
+            },
+            {
+              "option": "obtuse",
+              "text": "The whole angle is 50° + 40° = 90°. A right angle is a square corner: exactly 90°."
+            },
+            {
+              "option": "straight",
+              "text": "The whole angle is 50° + 40° = 90°. A right angle is a square corner: exactly 90°."
+            }
+          ],
+          "right": "right. The whole angle is 50° + 40° = 90°. A right angle is a square corner: exactly 90°."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "At which time do the hands of a clock make a right angle?",
+          "answer": "3 o'clock",
+          "wrong": [
+            {
+              "option": "1 o'clock",
+              "text": "At that time the hands make an acute angle. Each hour space is 30°. At 3 o'clock the hands make a right angle. A right angle is a square corner: exactly 90°."
+            },
+            {
+              "option": "7 o'clock",
+              "text": "At that time the hands make an obtuse angle. Each hour space is 30°. At 3 o'clock the hands make a right angle. A right angle is a square corner: exactly 90°."
+            },
+            {
+              "option": "6 o'clock",
+              "text": "At that time the hands make a straight angle. Each hour space is 30°. At 3 o'clock the hands make a right angle. A right angle is a square corner: exactly 90°."
+            }
+          ],
+          "right": "3 o'clock. Each hour space is 30°. At 3 o'clock the hands make a right angle. A right angle is a square corner: exactly 90°."
+        }
+      ]
+    }
+  ]
+}

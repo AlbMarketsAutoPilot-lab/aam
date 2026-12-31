@@ -1,0 +1,152 @@
+{
+  "id": "g5-7.2.1",
+  "number": "7.2.1",
+  "name": "Equivalent fractions",
+  "description": "Grade 5 (docs/prompts/MathMode.md, Step M9; written without a round of approval per chapter, at the owner's request). A number chapter: its pictures are drawn from its numbers; numbers past 999 are written with commas; word problems use generators, with Grade 5 story sentences in two or three forms where only names, things and numbers change; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/g5/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/g5/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Equal fractions",
+      "text": "Multiply the numerator and the denominator by the same number, and the fraction stays equal: 3/17 times 2 at the top and the bottom is 6/34. Dividing both by the same number works too. For the simplest form, divide both by their greatest common factor. Adding the same number to both does not work. If you cannot get from one denominator to the other by multiplying, go through the simplest form: 6/34 is 3/17, and 3/17 is 9/51."
+    },
+    {
+      "heading": "Example",
+      "text": "6/34 and 9/51 are both 3/17 in simplest form."
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "6/7 = ___/49. Find the missing number.",
+          "answer": "42",
+          "wrong": [
+            {
+              "option": "6",
+              "text": "The denominator changed, so the numerator must change too. 7 × 7 = 49, so 6 × 7 = 42."
+            },
+            {
+              "option": "7",
+              "text": "7 is the number to multiply by. 7 × 7 = 49, so 6 × 7 = 42."
+            },
+            {
+              "option": "35",
+              "text": "That is 7 too little. 7 × 7 = 49, so 6 × 7 = 42."
+            }
+          ],
+          "right": "42. 7 × 7 = 49, so 6 × 7 = 42.",
+          "shuffle": true
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "7/15 = 56/___. Which number goes in the blank?",
+          "answer": "120",
+          "wrong": [
+            {
+              "option": "64",
+              "text": "That adds the same number to the top and the bottom. 7 × 8 = 56, so 15 × 8 = 120."
+            },
+            {
+              "option": "15",
+              "text": "The numerator changed, so the denominator must change too. 7 × 8 = 56, so 15 × 8 = 120."
+            },
+            {
+              "option": "112",
+              "text": "That would make the fraction equal to 1/2. 7 × 8 = 56, so 15 × 8 = 120."
+            }
+          ],
+          "right": "120. 7 × 8 = 56, so 15 × 8 = 120.",
+          "shuffle": true
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "What is the simplest form of 32/40?",
+          "answer": "4/5",
+          "wrong": [
+            {
+              "option": "1/5",
+              "text": "That is the part that is missing from 1. Divide both numbers by 8, their greatest common factor: 4/5."
+            },
+            {
+              "option": "4/6",
+              "text": "The denominator is one too great. Divide both numbers by 8, their greatest common factor: 4/5."
+            },
+            {
+              "option": "4/7",
+              "text": "The denominator is two too great. Divide both numbers by 8, their greatest common factor: 4/5."
+            }
+          ],
+          "right": "4/5. Divide both numbers by 8, their greatest common factor: 4/5."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "40/48 = ___/36. Which number goes in the blank?",
+          "answer": "30",
+          "wrong": [
+            {
+              "option": "28",
+              "text": "That adds or subtracts the same number at the top and the bottom. In simplest form 40/48 is 5/6, and 5/6 = 30/36."
+            },
+            {
+              "option": "40",
+              "text": "The denominator changed, so the numerator must change too. In simplest form 40/48 is 5/6, and 5/6 = 30/36."
+            },
+            {
+              "option": "5",
+              "text": "5 is the numerator of the simplest form, 5/6. In simplest form 40/48 is 5/6, and 5/6 = 30/36."
+            }
+          ],
+          "right": "30. In simplest form 40/48 is 5/6, and 5/6 = 30/36.",
+          "shuffle": true
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Which of these fractions is equal to 27/30?",
+          "answer": "18/20",
+          "wrong": [
+            {
+              "option": "17/18",
+              "text": "Adding the same number to the top and the bottom changes the fraction. In simplest form both 27/30 and 18/20 are 9/10."
+            },
+            {
+              "option": "45/60",
+              "text": "The numerator is multiplied by 5, but the denominator by 6. In simplest form both 27/30 and 18/20 are 9/10."
+            },
+            {
+              "option": "72/70",
+              "text": "The numerator is multiplied by 8, but the denominator by 7. In simplest form both 27/30 and 18/20 are 9/10."
+            }
+          ],
+          "right": "18/20. In simplest form both 27/30 and 18/20 are 9/10."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Find both missing numbers, in this order: 2/5 = ___/30 = 6/___.",
+          "answer": "12 and 15",
+          "wrong": [
+            {
+              "option": "27 and 9",
+              "text": "That adds the same number to the top and the bottom. Multiply by 6: 12/30. Multiply by 3: 6/15."
+            },
+            {
+              "option": "15 and 12",
+              "text": "The two numbers are in the wrong order. Multiply by 6: 12/30. Multiply by 3: 6/15."
+            },
+            {
+              "option": "12 and 30",
+              "text": "The second denominator belongs to the numerator 6. Multiply by 6: 12/30. Multiply by 3: 6/15."
+            }
+          ],
+          "right": "12 and 15. Multiply by 6: 12/30. Multiply by 3: 6/15."
+        }
+      ]
+    }
+  ]
+}

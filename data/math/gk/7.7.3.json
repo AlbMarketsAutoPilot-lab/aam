@@ -1,0 +1,273 @@
+{
+  "id": "gk-7.7.3",
+  "number": "7.7.3",
+  "name": "Subtraction sentences up to 10 - which model matches?",
+  "description": "Kindergarten, Topic 1 (docs/prompts/MathMode.md, Step M9; the owner asked on 30 Nov 2026 for the whole Topic to be written without a round of approval per chapter). A number chapter: its pictures are drawn from its numbers; set 1 is its generator (src/math/gk.ts) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/gk.ts, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Taking away",
+      "text": "To subtract, start with all the things and take some away. Count back from the number you start with, once for each thing taken away: the last number you say is how many are left."
+    },
+    {
+      "heading": "In the pictures",
+      "text": "A thing crossed out with an X has been taken away. Cubes set apart after the arrow have been taken off the train."
+    },
+    {
+      "heading": "Which model matches?",
+      "text": "A picture that shows 12 − 3 has 12 things, and 3 of them are crossed out."
+    },
+    {
+      "heading": "Example",
+      "text": "Twelve birds sit on a wire and 3 fly away: count back from twelve, eleven, ten, nine. 12 − 3 = **9**."
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Which picture shows 5 − 4?",
+          "answer": "5 stars with 4 crossed out",
+          "wrong": [
+            {
+              "option": "6 stars with 5 crossed out",
+              "text": "It shows 6 with 5 crossed out: 6 − 5, not 5 − 4."
+            },
+            {
+              "option": "6 stars with 4 crossed out",
+              "text": "It shows 6 with 4 crossed out: 6 − 4, not 5 − 4."
+            },
+            {
+              "option": "5 stars with 1 crossed out",
+              "text": "It shows 5 with 1 crossed out: 5 − 1, not 5 − 4."
+            }
+          ],
+          "right": "5 stars with 4 crossed out. It shows 5 with 4 crossed out: 5 − 4.",
+          "optionPics": {
+            "5 stars with 4 crossed out": {
+              "kind": "away",
+              "t": "star",
+              "n": 5,
+              "k": 4
+            },
+            "6 stars with 5 crossed out": {
+              "kind": "away",
+              "t": "star",
+              "n": 6,
+              "k": 5
+            },
+            "6 stars with 4 crossed out": {
+              "kind": "away",
+              "t": "star",
+              "n": 6,
+              "k": 4
+            },
+            "5 stars with 1 crossed out": {
+              "kind": "away",
+              "t": "star",
+              "n": 5,
+              "k": 1
+            }
+          }
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "2 − 1 = ___",
+          "answer": "1",
+          "wrong": [
+            {
+              "option": "0",
+              "text": "0 is one too few: one number too many was said. Say one number for each of the 1: count back from 2, one."
+            },
+            {
+              "option": "2",
+              "text": "2 is the number you start with. Take away 1: count back from 2, one."
+            },
+            {
+              "option": "3",
+              "text": "You added. Taking away leaves fewer: count back from 2, one."
+            }
+          ],
+          "right": "1. 2 take away 1 leaves 1: count back from 2, one.",
+          "pic": {
+            "kind": "away",
+            "t": "coin",
+            "n": 2,
+            "k": 1
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Which picture shows 6 − 5?",
+          "answer": "6 mooncakes with 5 crossed out",
+          "wrong": [
+            {
+              "option": "8 mooncakes with 5 crossed out",
+              "text": "It shows 8 with 5 crossed out: 8 − 5, not 6 − 5."
+            },
+            {
+              "option": "6 mooncakes with 4 crossed out",
+              "text": "It shows 6 with 4 crossed out: 6 − 4, not 6 − 5."
+            },
+            {
+              "option": "6 mooncakes with 1 crossed out",
+              "text": "It shows 6 with 1 crossed out: 6 − 1, not 6 − 5."
+            }
+          ],
+          "right": "6 mooncakes with 5 crossed out. It shows 6 with 5 crossed out: 6 − 5.",
+          "optionPics": {
+            "6 mooncakes with 5 crossed out": {
+              "kind": "away",
+              "t": "mooncake",
+              "n": 6,
+              "k": 5
+            },
+            "8 mooncakes with 5 crossed out": {
+              "kind": "away",
+              "t": "mooncake",
+              "n": 8,
+              "k": 5
+            },
+            "6 mooncakes with 4 crossed out": {
+              "kind": "away",
+              "t": "mooncake",
+              "n": 6,
+              "k": 4
+            },
+            "6 mooncakes with 1 crossed out": {
+              "kind": "away",
+              "t": "mooncake",
+              "n": 6,
+              "k": 1
+            }
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Which picture shows 7 − 3?",
+          "answer": "7 hearts with 3 crossed out",
+          "wrong": [
+            {
+              "option": "9 hearts with 3 crossed out",
+              "text": "It shows 9 with 3 crossed out: 9 − 3, not 7 − 3."
+            },
+            {
+              "option": "8 hearts with 3 crossed out",
+              "text": "It shows 8 with 3 crossed out: 8 − 3, not 7 − 3."
+            },
+            {
+              "option": "6 hearts with 2 crossed out",
+              "text": "It shows 6 with 2 crossed out: 6 − 2, not 7 − 3."
+            }
+          ],
+          "right": "7 hearts with 3 crossed out. It shows 7 with 3 crossed out: 7 − 3.",
+          "optionPics": {
+            "7 hearts with 3 crossed out": {
+              "kind": "away",
+              "t": "heart",
+              "n": 7,
+              "k": 3
+            },
+            "9 hearts with 3 crossed out": {
+              "kind": "away",
+              "t": "heart",
+              "n": 9,
+              "k": 3
+            },
+            "8 hearts with 3 crossed out": {
+              "kind": "away",
+              "t": "heart",
+              "n": 8,
+              "k": 3
+            },
+            "6 hearts with 2 crossed out": {
+              "kind": "away",
+              "t": "heart",
+              "n": 6,
+              "k": 2
+            }
+          }
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "8 − 6 = ___",
+          "answer": "2",
+          "wrong": [
+            {
+              "option": "3",
+              "text": "3 is one too many: 8 was said as the first count. Start with the number before it: count back from 8, seven, six, five, four, three, two."
+            },
+            {
+              "option": "4",
+              "text": "8 take away 6 leaves 2, not 4: that is 2 too many. Say one number for each of the 6: count back from 8, seven, six, five, four, three, two."
+            },
+            {
+              "option": "5",
+              "text": "8 take away 6 leaves 2, not 5: that is 3 too many. Say one number for each of the 6: count back from 8, seven, six, five, four, three, two."
+            }
+          ],
+          "right": "2. 8 take away 6 leaves 2: count back from 8, seven, six, five, four, three, two.",
+          "pic": {
+            "kind": "away",
+            "t": "coin",
+            "n": 8,
+            "k": 6
+          }
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Which picture shows 8 − 7?",
+          "answer": "8 mooncakes with 7 crossed out",
+          "wrong": [
+            {
+              "option": "8 mooncakes with 6 crossed out",
+              "text": "It shows 8 with 6 crossed out: 8 − 6, not 8 − 7."
+            },
+            {
+              "option": "10 mooncakes with 7 crossed out",
+              "text": "It shows 10 with 7 crossed out: 10 − 7, not 8 − 7."
+            },
+            {
+              "option": "7 mooncakes with 6 crossed out",
+              "text": "It shows 7 with 6 crossed out: 7 − 6, not 8 − 7."
+            }
+          ],
+          "right": "8 mooncakes with 7 crossed out. It shows 8 with 7 crossed out: 8 − 7.",
+          "optionPics": {
+            "8 mooncakes with 7 crossed out": {
+              "kind": "away",
+              "t": "mooncake",
+              "n": 8,
+              "k": 7
+            },
+            "8 mooncakes with 6 crossed out": {
+              "kind": "away",
+              "t": "mooncake",
+              "n": 8,
+              "k": 6
+            },
+            "10 mooncakes with 7 crossed out": {
+              "kind": "away",
+              "t": "mooncake",
+              "n": 10,
+              "k": 7
+            },
+            "7 mooncakes with 6 crossed out": {
+              "kind": "away",
+              "t": "mooncake",
+              "n": 7,
+              "k": 6
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,309 @@
+{
+  "id": "gk-1.6.2",
+  "number": "1.6.2",
+  "name": "Choose the number that you hear - up to 5",
+  "description": "Kindergarten, Topic 1 (docs/prompts/MathMode.md, Step M9; the owner asked on 30 Nov 2026 for the whole Topic to be written without a round of approval per chapter). A number chapter: its pictures are drawn from its numbers; set 1 is its generator (src/math/gk.ts) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/gk.ts, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Listen",
+      "text": "Tap the speaker to hear the number, as many times as you like. Then find how that number is written."
+    },
+    {
+      "heading": "Numbers have names",
+      "text": "1 is one, 2 is two, 3 is three, 4 is four, 5 is five."
+    },
+    {
+      "heading": "Pictures",
+      "text": "When you choose a picture, count the things in each picture: choose the one whose count ends on the number you heard."
+    },
+    {
+      "heading": "Example",
+      "text": "The voice says \"six\". Six is written **6**. A picture with six birds shows that many."
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Listen, then choose the number that you hear.",
+          "answer": "2",
+          "wrong": [
+            {
+              "option": "3",
+              "text": "This is 3, three. The voice said two."
+            },
+            {
+              "option": "4",
+              "text": "This is 4, four. The voice said two."
+            },
+            {
+              "option": "5",
+              "text": "This is 5, five. The voice said two."
+            }
+          ],
+          "right": "2. The voice said two, and two is written 2.",
+          "say": "n-2",
+          "speak": "Two."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Listen, then choose the number that you hear.",
+          "answer": "1",
+          "wrong": [
+            {
+              "option": "2",
+              "text": "This is 2, two. The voice said one."
+            },
+            {
+              "option": "3",
+              "text": "This is 3, three. The voice said one."
+            },
+            {
+              "option": "4",
+              "text": "This is 4, four. The voice said one."
+            }
+          ],
+          "right": "1. The voice said one, and one is written 1.",
+          "say": "n-1",
+          "speak": "One."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Listen, then choose the number that you hear.",
+          "answer": "4",
+          "wrong": [
+            {
+              "option": "1",
+              "text": "This is 1, one. The voice said four."
+            },
+            {
+              "option": "2",
+              "text": "This is 2, two. The voice said four."
+            },
+            {
+              "option": "3",
+              "text": "This is 3, three. The voice said four."
+            }
+          ],
+          "right": "4. The voice said four, and four is written 4.",
+          "say": "n-4",
+          "speak": "Four."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Listen, then choose the picture with that many triangles.",
+          "answer": "5 triangles",
+          "wrong": [
+            {
+              "option": "2 triangles",
+              "text": "This picture has only 2 triangles. Maybe a number was skipped: say the numbers in order, one for each triangle. The voice said five."
+            },
+            {
+              "option": "3 triangles",
+              "text": "This picture has only 3 triangles. Maybe a number was skipped: say the numbers in order, one for each triangle. The voice said five."
+            },
+            {
+              "option": "4 triangles",
+              "text": "This picture has only 4 triangles. Maybe one triangle was counted twice: touch each triangle once. The voice said five."
+            }
+          ],
+          "right": "5 triangles. Point to each triangle and count: one, two, three, four, five.",
+          "say": "n-5",
+          "optionPics": {
+            "2 triangles": {
+              "kind": "group",
+              "rows": [
+                [
+                  "triangle",
+                  "triangle"
+                ]
+              ],
+              "bg": "card"
+            },
+            "3 triangles": {
+              "kind": "group",
+              "rows": [
+                [
+                  "triangle",
+                  "triangle",
+                  "triangle"
+                ]
+              ],
+              "bg": "card"
+            },
+            "4 triangles": {
+              "kind": "group",
+              "rows": [
+                [
+                  "triangle",
+                  "triangle",
+                  "triangle",
+                  "triangle"
+                ]
+              ],
+              "bg": "card"
+            },
+            "5 triangles": {
+              "kind": "group",
+              "rows": [
+                [
+                  "triangle",
+                  "triangle",
+                  "triangle",
+                  "triangle",
+                  "triangle"
+                ]
+              ],
+              "bg": "card"
+            }
+          },
+          "speak": "Five."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Listen, then choose the picture with that many hearts.",
+          "answer": "5 hearts",
+          "wrong": [
+            {
+              "option": "2 hearts",
+              "text": "This picture has only 2 hearts. Maybe a number was skipped: say the numbers in order, one for each heart. The voice said five."
+            },
+            {
+              "option": "3 hearts",
+              "text": "This picture has only 3 hearts. Maybe a number was skipped: say the numbers in order, one for each heart. The voice said five."
+            },
+            {
+              "option": "4 hearts",
+              "text": "This picture has only 4 hearts. Maybe one heart was counted twice: touch each heart once. The voice said five."
+            }
+          ],
+          "right": "5 hearts. Point to each heart and count: one, two, three, four, five.",
+          "say": "n-5",
+          "optionPics": {
+            "2 hearts": {
+              "kind": "group",
+              "rows": [
+                [
+                  "heart",
+                  "heart"
+                ]
+              ],
+              "bg": "card"
+            },
+            "3 hearts": {
+              "kind": "group",
+              "rows": [
+                [
+                  "heart",
+                  "heart",
+                  "heart"
+                ]
+              ],
+              "bg": "card"
+            },
+            "4 hearts": {
+              "kind": "group",
+              "rows": [
+                [
+                  "heart",
+                  "heart",
+                  "heart",
+                  "heart"
+                ]
+              ],
+              "bg": "card"
+            },
+            "5 hearts": {
+              "kind": "group",
+              "rows": [
+                [
+                  "heart",
+                  "heart",
+                  "heart",
+                  "heart",
+                  "heart"
+                ]
+              ],
+              "bg": "card"
+            }
+          },
+          "speak": "Five."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Listen, then choose the picture with that many mooncakes.",
+          "answer": "4 mooncakes",
+          "wrong": [
+            {
+              "option": "1 mooncake",
+              "text": "This picture has only 1 mooncake. Maybe a number was skipped: say the numbers in order, one for each mooncake. The voice said four."
+            },
+            {
+              "option": "2 mooncakes",
+              "text": "This picture has only 2 mooncakes. Maybe a number was skipped: say the numbers in order, one for each mooncake. The voice said four."
+            },
+            {
+              "option": "3 mooncakes",
+              "text": "This picture has only 3 mooncakes. Maybe one mooncake was counted twice: touch each mooncake once. The voice said four."
+            }
+          ],
+          "right": "4 mooncakes. Point to each mooncake and count: one, two, three, four.",
+          "say": "n-4",
+          "optionPics": {
+            "1 mooncake": {
+              "kind": "group",
+              "rows": [
+                [
+                  "mooncake"
+                ]
+              ],
+              "bg": "card"
+            },
+            "2 mooncakes": {
+              "kind": "group",
+              "rows": [
+                [
+                  "mooncake",
+                  "mooncake"
+                ]
+              ],
+              "bg": "card"
+            },
+            "3 mooncakes": {
+              "kind": "group",
+              "rows": [
+                [
+                  "mooncake",
+                  "mooncake",
+                  "mooncake"
+                ]
+              ],
+              "bg": "card"
+            },
+            "4 mooncakes": {
+              "kind": "group",
+              "rows": [
+                [
+                  "mooncake",
+                  "mooncake",
+                  "mooncake",
+                  "mooncake"
+                ]
+              ],
+              "bg": "card"
+            }
+          },
+          "speak": "Four."
+        }
+      ]
+    }
+  ]
+}

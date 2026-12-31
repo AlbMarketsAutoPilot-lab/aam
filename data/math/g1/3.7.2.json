@@ -1,0 +1,155 @@
+{
+  "id": "g1-3.7.2",
+  "number": "3.7.2",
+  "name": "Make a number using addition - sums up to 20",
+  "description": "Grade 1 (docs/prompts/MathMode.md, Step M9; written without a round of approval per chapter, at the owner's request). A number chapter: its pictures are drawn from its numbers; word problems use fixed story sentences where only names, things and numbers change (owner, 1 Dec 2026); no voice. Set 1 is its generator (src/math/g1.ts) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/g1.ts, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Ways to make a number",
+      "text": "A number can be made in many ways: different pairs of numbers add up to it. Add each pair to see what it makes."
+    },
+    {
+      "heading": "Which is a way?",
+      "text": "Work out each one. The one that makes the number is a way to make it; the others make different numbers."
+    },
+    {
+      "heading": "Example",
+      "text": "Twenty-two: 11 + 11, 12 + 10 and 20 + 2 all make **22**."
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Which is a way to make 12?",
+          "answer": "6 + 6",
+          "wrong": [
+            {
+              "option": "3 + 7",
+              "text": "3 + 7 makes 10, not 12."
+            },
+            {
+              "option": "8 + 5",
+              "text": "8 + 5 makes 13, not 12."
+            },
+            {
+              "option": "10 + 5",
+              "text": "10 + 5 makes 15, not 12."
+            }
+          ],
+          "right": "6 + 6. 6 + 6 = 12."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "10 + 2 makes 12. Which other sum makes 12?",
+          "answer": "6 + 6",
+          "wrong": [
+            {
+              "option": "5 + 6",
+              "text": "5 + 6 makes 11, not 12."
+            },
+            {
+              "option": "7 + 6",
+              "text": "7 + 6 makes 13, not 12."
+            },
+            {
+              "option": "10 + 4",
+              "text": "10 + 4 makes 14, not 12."
+            }
+          ],
+          "right": "6 + 6. 6 + 6 makes 12."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "9 + ___ = 16",
+          "answer": "7",
+          "wrong": [
+            {
+              "option": "6",
+              "text": "9 + 6 = 15, not 16."
+            },
+            {
+              "option": "8",
+              "text": "9 + 8 = 17, not 16."
+            },
+            {
+              "option": "9",
+              "text": "9 + 9 = 18, not 16."
+            }
+          ],
+          "right": "7. 9 + 7 = 16: count on from 9 to 16, ten, eleven, twelve, thirteen, fourteen, fifteen, sixteen: that is 7 numbers.",
+          "shuffle": true
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Which is a way to make 14?",
+          "answer": "7 + 7",
+          "wrong": [
+            {
+              "option": "10 + 7",
+              "text": "10 + 7 makes 17, not 14."
+            },
+            {
+              "option": "2 + 10",
+              "text": "2 + 10 makes 12, not 14."
+            },
+            {
+              "option": "9 + 6",
+              "text": "9 + 6 makes 15, not 14."
+            }
+          ],
+          "right": "7 + 7. 7 + 7 = 14."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "6 + 10 makes 16. Which other sum makes 16?",
+          "answer": "7 + 9",
+          "wrong": [
+            {
+              "option": "5 + 10",
+              "text": "5 + 10 makes 15, not 16."
+            },
+            {
+              "option": "7 + 10",
+              "text": "7 + 10 makes 17, not 16."
+            },
+            {
+              "option": "8 + 10",
+              "text": "8 + 10 makes 18, not 16."
+            }
+          ],
+          "right": "7 + 9. 7 + 9 makes 16."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "9 + ___ = 17",
+          "answer": "8",
+          "wrong": [
+            {
+              "option": "6",
+              "text": "9 + 6 = 15, not 17."
+            },
+            {
+              "option": "7",
+              "text": "9 + 7 = 16, not 17."
+            },
+            {
+              "option": "9",
+              "text": "9 + 9 = 18, not 17."
+            }
+          ],
+          "right": "8. 9 + 8 = 17: count on from 9 to 17, ten, eleven, twelve, thirteen, fourteen, fifteen, sixteen, seventeen: that is 8 numbers.",
+          "shuffle": true
+        }
+      ]
+    }
+  ]
+}

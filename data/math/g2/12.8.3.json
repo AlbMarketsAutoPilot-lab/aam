@@ -1,0 +1,403 @@
+{
+  "id": "g2-12.8.3",
+  "number": "12.8.3",
+  "name": "Compare lengths: tables and three or more things",
+  "description": "Grade 2 (docs/prompts/MathMode.md, Step M9; written without a round of approval per chapter, at the owner's request). A number chapter: its pictures are drawn from its numbers; word problems use generators too, with fixed Grade 2 story sentences where only names, things and numbers change (owner, 3 Dec 2026); no voice. Set 1 is its generator (src/math/g2.ts) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/g2.ts, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "More than two lengths",
+      "text": "Read each length and its unit first. In a table, every row is one thing. How much longer: the longer length minus the shorter one. Some centimeters shorter: subtract; longer: add. A length between two others is more than one and less than the other. If one thing is compared with a second, and the second with a third, start with the length you know and go step by step. To make two things equal, cut off the part that is too long."
+    },
+    {
+      "heading": "Example",
+      "text": "Ropes of 120, 105 and 98 centimeters: the longest is 120 − 98 = **22 centimeters longer than the shortest**."
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "The table shows the lengths of four strings. How many meters longer is the yellow string than the green one?",
+          "answer": "23",
+          "wrong": [
+            {
+              "option": "22",
+              "text": "Check each step again. Yellow: 75. Green: 52. 75 − 52 = 23."
+            },
+            {
+              "option": "21",
+              "text": "Check each step again. Yellow: 75. Green: 52. 75 − 52 = 23."
+            },
+            {
+              "option": "13",
+              "text": "That is 10 too few. Yellow: 75. Green: 52. 75 − 52 = 23."
+            }
+          ],
+          "right": "23. Yellow: 75. Green: 52. 75 − 52 = 23.",
+          "shuffle": true,
+          "pic": {
+            "kind": "table",
+            "head": [
+              "String",
+              "Meters"
+            ],
+            "rows": [
+              [
+                "yellow",
+                75
+              ],
+              [
+                "green",
+                52
+              ],
+              [
+                "blue",
+                34
+              ],
+              [
+                "red",
+                83
+              ]
+            ]
+          }
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "The blue scarf is 63 centimeters long. The green scarf is 42 centimeters shorter. How many centimeters long is the green scarf?",
+          "answer": "21",
+          "wrong": [
+            {
+              "option": "20",
+              "text": "Check the ones. Shorter means less: 63 − 42 = 21."
+            },
+            {
+              "option": "19",
+              "text": "Check each step again. Shorter means less: 63 − 42 = 21."
+            },
+            {
+              "option": "105",
+              "text": "Shorter is less, not more. Shorter means less: 63 − 42 = 21."
+            }
+          ],
+          "right": "21. Shorter means less: 63 − 42 = 21.",
+          "shuffle": true
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "The green string is longer than the yellow one and shorter than the blue one. The yellow one is 28 centimeters, and the blue one is 47 centimeters. How long can the green string be?",
+          "answer": "44 centimeters",
+          "wrong": [
+            {
+              "option": "24 centimeters",
+              "text": "That is shorter than the yellow one. It must be more than 28 and less than 47."
+            },
+            {
+              "option": "56 centimeters",
+              "text": "That is longer than the blue one. It must be more than 28 and less than 47."
+            },
+            {
+              "option": "75 centimeters",
+              "text": "Do not add them. It must be more than 28 and less than 47."
+            }
+          ],
+          "right": "44 centimeters. It must be more than 28 and less than 47."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "The table shows the lengths of four strings. How many centimeters longer is the longest string than the shortest?",
+          "answer": "28",
+          "wrong": [
+            {
+              "option": "24",
+              "text": "Read the right rows. Yellow: 71. Green: 43. 71 − 43 = 28."
+            },
+            {
+              "option": "27",
+              "text": "Check each step again. Yellow: 71. Green: 43. 71 − 43 = 28."
+            },
+            {
+              "option": "114",
+              "text": "How much longer: subtract. Yellow: 71. Green: 43. 71 − 43 = 28."
+            }
+          ],
+          "right": "28. Yellow: 71. Green: 43. 71 − 43 = 28.",
+          "shuffle": true,
+          "pic": {
+            "kind": "table",
+            "head": [
+              "String",
+              "Centimeters"
+            ],
+            "rows": [
+              [
+                "yellow",
+                71
+              ],
+              [
+                "red",
+                47
+              ],
+              [
+                "green",
+                43
+              ],
+              [
+                "blue",
+                64
+              ]
+            ]
+          }
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "The yellow cord is 17 meters longer than the blue one. The blue one is 19 meters longer than the green one. The green one is 38 meters long. How many meters long is the yellow cord?",
+          "answer": "74",
+          "wrong": [
+            {
+              "option": "75",
+              "text": "Check each step again. First the blue one: 38 + 19 = 57. Then the yellow one: 57 + 17 = 74."
+            },
+            {
+              "option": "76",
+              "text": "Check each step again. First the blue one: 38 + 19 = 57. Then the yellow one: 57 + 17 = 74."
+            },
+            {
+              "option": "77",
+              "text": "Check each step again. First the blue one: 38 + 19 = 57. Then the yellow one: 57 + 17 = 74."
+            }
+          ],
+          "right": "74. First the blue one: 38 + 19 = 57. Then the yellow one: 57 + 17 = 74.",
+          "shuffle": true
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "The green cord is 51 centimeters long, and the yellow cord is 23 centimeters long. How many centimeters must Ana cut off the green cord so that both are the same length?",
+          "answer": "28",
+          "wrong": [
+            {
+              "option": "23",
+              "text": "Then only 28 would be left. The part that is too long is 51 − 23 = 28."
+            },
+            {
+              "option": "27",
+              "text": "Check the ones. The part that is too long is 51 − 23 = 28."
+            },
+            {
+              "option": "74",
+              "text": "Cut off only the part that is too long. The part that is too long is 51 − 23 = 28."
+            }
+          ],
+          "right": "28. The part that is too long is 51 − 23 = 28.",
+          "shuffle": true
+        }
+      ]
+    }
+  ],
+  "us": {
+    "intro": [
+      {
+        "heading": "More than two lengths",
+        "text": "Read each length and its unit first. In a table, every row is one thing. How much longer: the longer length minus the shorter one. Some inches shorter: subtract; longer: add. A length between two others is more than one and less than the other. If one thing is compared with a second, and the second with a third, start with the length you know and go step by step. To make two things equal, cut off the part that is too long."
+      },
+      {
+        "heading": "Example",
+        "text": "Ropes of 120, 105 and 98 inches: the longest is 120 − 98 = **22 inches longer than the shortest**."
+      }
+    ],
+    "sets": [
+      {
+        "questions": [
+          {
+            "level": "easy",
+            "points": 1,
+            "question": "The table shows the lengths of four strings. How many feet longer is the yellow string than the green one?",
+            "answer": "23",
+            "wrong": [
+              {
+                "option": "22",
+                "text": "Check each step again. Yellow: 75. Green: 52. 75 − 52 = 23."
+              },
+              {
+                "option": "127",
+                "text": "How much longer: subtract. Yellow: 75. Green: 52. 75 − 52 = 23."
+              },
+              {
+                "option": "41",
+                "text": "Read the right rows. Yellow: 75. Green: 52. 75 − 52 = 23."
+              }
+            ],
+            "right": "23. Yellow: 75. Green: 52. 75 − 52 = 23.",
+            "shuffle": true,
+            "pic": {
+              "kind": "table",
+              "head": [
+                "String",
+                "Feet"
+              ],
+              "rows": [
+                [
+                  "yellow",
+                  75
+                ],
+                [
+                  "green",
+                  52
+                ],
+                [
+                  "blue",
+                  34
+                ],
+                [
+                  "red",
+                  83
+                ]
+              ]
+            }
+          },
+          {
+            "level": "easy",
+            "points": 1,
+            "question": "The blue scarf is 63 inches long. The green scarf is 42 inches shorter. How many inches long is the green scarf?",
+            "answer": "21",
+            "wrong": [
+              {
+                "option": "20",
+                "text": "Check the ones. Shorter means less: 63 − 42 = 21."
+              },
+              {
+                "option": "19",
+                "text": "Check each step again. Shorter means less: 63 − 42 = 21."
+              },
+              {
+                "option": "105",
+                "text": "Shorter is less, not more. Shorter means less: 63 − 42 = 21."
+              }
+            ],
+            "right": "21. Shorter means less: 63 − 42 = 21.",
+            "shuffle": true
+          },
+          {
+            "level": "medium",
+            "points": 3,
+            "question": "The green string is longer than the yellow one and shorter than the blue one. The yellow one is 28 inches, and the blue one is 47 inches. How long can the green string be?",
+            "answer": "44 inches",
+            "wrong": [
+              {
+                "option": "24 inches",
+                "text": "That is shorter than the yellow one. It must be more than 28 and less than 47."
+              },
+              {
+                "option": "56 inches",
+                "text": "That is longer than the blue one. It must be more than 28 and less than 47."
+              },
+              {
+                "option": "75 inches",
+                "text": "Do not add them. It must be more than 28 and less than 47."
+              }
+            ],
+            "right": "44 inches. It must be more than 28 and less than 47."
+          },
+          {
+            "level": "medium",
+            "points": 3,
+            "question": "The table shows the lengths of four strings. How many inches longer is the longest string than the shortest?",
+            "answer": "28",
+            "wrong": [
+              {
+                "option": "24",
+                "text": "Read the right rows. Yellow: 71. Green: 43. 71 − 43 = 28."
+              },
+              {
+                "option": "27",
+                "text": "Check each step again. Yellow: 71. Green: 43. 71 − 43 = 28."
+              },
+              {
+                "option": "114",
+                "text": "How much longer: subtract. Yellow: 71. Green: 43. 71 − 43 = 28."
+              }
+            ],
+            "right": "28. Yellow: 71. Green: 43. 71 − 43 = 28.",
+            "shuffle": true,
+            "pic": {
+              "kind": "table",
+              "head": [
+                "String",
+                "Inches"
+              ],
+              "rows": [
+                [
+                  "yellow",
+                  71
+                ],
+                [
+                  "red",
+                  47
+                ],
+                [
+                  "green",
+                  43
+                ],
+                [
+                  "blue",
+                  64
+                ]
+              ]
+            }
+          },
+          {
+            "level": "hard",
+            "points": 6,
+            "question": "The yellow cord is 17 feet longer than the blue one. The blue one is 19 feet longer than the green one. The green one is 38 feet long. How many feet long is the yellow cord?",
+            "answer": "74",
+            "wrong": [
+              {
+                "option": "75",
+                "text": "Check each step again. First the blue one: 38 + 19 = 57. Then the yellow one: 57 + 17 = 74."
+              },
+              {
+                "option": "76",
+                "text": "Check each step again. First the blue one: 38 + 19 = 57. Then the yellow one: 57 + 17 = 74."
+              },
+              {
+                "option": "77",
+                "text": "Check each step again. First the blue one: 38 + 19 = 57. Then the yellow one: 57 + 17 = 74."
+              }
+            ],
+            "right": "74. First the blue one: 38 + 19 = 57. Then the yellow one: 57 + 17 = 74.",
+            "shuffle": true
+          },
+          {
+            "level": "hard",
+            "points": 6,
+            "question": "The green cord is 51 inches long, and the yellow cord is 23 inches long. How many inches must Ana cut off the green cord so that both are the same length?",
+            "answer": "28",
+            "wrong": [
+              {
+                "option": "23",
+                "text": "Then only 28 would be left. The part that is too long is 51 − 23 = 28."
+              },
+              {
+                "option": "27",
+                "text": "Check the ones. The part that is too long is 51 − 23 = 28."
+              },
+              {
+                "option": "26",
+                "text": "Check each step again. The part that is too long is 51 − 23 = 28."
+              }
+            ],
+            "right": "28. The part that is too long is 51 − 23 = 28.",
+            "shuffle": true
+          }
+        ]
+      }
+    ]
+  }
+}

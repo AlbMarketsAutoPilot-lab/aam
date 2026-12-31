@@ -1,0 +1,153 @@
+{
+  "id": "g2-1.10.1",
+  "number": "1.10.1",
+  "name": "Ways to make a number using addition and subtraction - up to 20",
+  "description": "Grade 2 (docs/prompts/MathMode.md, Step M9; written without a round of approval per chapter, at the owner's request). A number chapter: its pictures are drawn from its numbers; word problems use generators too, with fixed Grade 2 story sentences where only names, things and numbers change (owner, 3 Dec 2026); no voice. Set 1 is its generator (src/math/g2.ts) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/g2.ts, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Ways to make a number",
+      "text": "List the ways in order: the first number goes up by 1 and the second down by 1, so the sum stays the same. From 0 + a number to the number + 0, there is one way more than the number."
+    },
+    {
+      "heading": "Is it right?",
+      "text": "To decide, work out each side or each way. Say why: give the numbers each one makes. An equation fits a picture when it is true and uses the picture's numbers."
+    },
+    {
+      "heading": "Example",
+      "text": "26 can be 21 + 5, 30 − 4 or 20 + 8 − 2: all make **26**."
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Which is a way to make 11?",
+          "answer": "20 − 9",
+          "wrong": [
+            {
+              "option": "7 + 7",
+              "text": "7 + 7 = 14, not 11."
+            },
+            {
+              "option": "6 + 6",
+              "text": "6 + 6 = 12, not 11."
+            },
+            {
+              "option": "8 + 5",
+              "text": "8 + 5 = 13, not 11."
+            }
+          ],
+          "right": "20 − 9. 20 − 9 = 11."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Which two make the same number?",
+          "answer": "20 − 8 and 6 + 6",
+          "wrong": [
+            {
+              "option": "13 − 4 and 12 − 6",
+              "text": "13 − 4 = 9, but 12 − 6 = 6."
+            },
+            {
+              "option": "20 − 12 and 7 + 5",
+              "text": "20 − 12 = 8, but 7 + 5 = 12."
+            },
+            {
+              "option": "2 + 6 and 20 − 8",
+              "text": "2 + 6 = 8, but 20 − 8 = 12."
+            }
+          ],
+          "right": "20 − 8 and 6 + 6. Both make 12."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Which is a way to make 13?",
+          "answer": "20 − 7",
+          "wrong": [
+            {
+              "option": "20 − 5",
+              "text": "20 − 5 = 15, not 13."
+            },
+            {
+              "option": "20 − 4",
+              "text": "20 − 4 = 16, not 13."
+            },
+            {
+              "option": "20 − 6",
+              "text": "20 − 6 = 14, not 13."
+            }
+          ],
+          "right": "20 − 7. 20 − 7 = 13."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Kai says 9 + 6 and 20 − 5 make the same number. Is Kai right?",
+          "answer": "Right: both make 15",
+          "wrong": [
+            {
+              "option": "Right: both make 16",
+              "text": "Both make 15, not 16."
+            },
+            {
+              "option": "Wrong: 15 and 16",
+              "text": "20 − 5 = 15, not 16."
+            },
+            {
+              "option": "Wrong: 14 and 15",
+              "text": "9 + 6 = 15, not 14."
+            }
+          ],
+          "right": "Right: both make 15. 9 + 6 = 15 and 20 − 5 = 15."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Mei says 15 + 5 − 7 and 20 − 7 make the same number. Is Mei right?",
+          "answer": "Right: both make 13",
+          "wrong": [
+            {
+              "option": "Right: both make 14",
+              "text": "Both make 13, not 14."
+            },
+            {
+              "option": "Wrong: 13 and 14",
+              "text": "20 − 7 = 13, not 14."
+            },
+            {
+              "option": "Wrong: 12 and 13",
+              "text": "15 + 5 − 7 = 13, not 12."
+            }
+          ],
+          "right": "Right: both make 13. 15 + 5 − 7 = 13 and 20 − 7 = 13."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Which is a way to make 16?",
+          "answer": "20 − 4",
+          "wrong": [
+            {
+              "option": "5 + 9",
+              "text": "5 + 9 = 14, not 16."
+            },
+            {
+              "option": "20 − 3",
+              "text": "20 − 3 = 17, not 16."
+            },
+            {
+              "option": "20 − 7",
+              "text": "20 − 7 = 13, not 16."
+            }
+          ],
+          "right": "20 − 4. 20 − 4 = 16."
+        }
+      ]
+    }
+  ]
+}

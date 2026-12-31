@@ -1,0 +1,153 @@
+{
+  "id": "g1-3.9.2",
+  "number": "3.9.2",
+  "name": "Who is right? Check sums and differences to 20",
+  "description": "Grade 1 (docs/prompts/MathMode.md, Step M9; written without a round of approval per chapter, at the owner's request). A number chapter: its pictures are drawn from its numbers; word problems use fixed story sentences where only names, things and numbers change (owner, 1 Dec 2026); no voice. Set 1 is its generator (src/math/g1.ts) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/g1.ts, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Is that right?",
+      "text": "When someone says a number sentence, check it yourself. Add or subtract the numbers before =, and see if you get the number after =. If not, the sentence is false: write the right number after =. Check every person's sentence: one, both or neither can be right."
+    },
+    {
+      "heading": "More or less?",
+      "text": "To check if one sum is more than another, work out both sums first. Then compare them."
+    },
+    {
+      "heading": "Example",
+      "text": "Zoe says 25 − 8 = 16. But 25 − 8 leaves 17, so Zoe is **not** right: write 17 for 16."
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Lea says 11 − 5 = 5. Tao says 9 + 3 = 12. Who is right?",
+          "answer": "Only Tao",
+          "wrong": [
+            {
+              "option": "Only Lea",
+              "text": "Check both. 11 − 5 = 6, so Lea is wrong. 9 + 3 = 12, so Tao is right."
+            },
+            {
+              "option": "Both",
+              "text": "Check both. 11 − 5 = 6, so Lea is wrong. 9 + 3 = 12, so Tao is right."
+            },
+            {
+              "option": "Neither",
+              "text": "Check both. 11 − 5 = 6, so Lea is wrong. 9 + 3 = 12, so Tao is right."
+            }
+          ],
+          "right": "Only Tao. 11 − 5 = 6, so Lea is wrong. 9 + 3 = 12, so Tao is right."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Ana says 3 + 8 = 10. What should Ana change?",
+          "answer": "Write 11 for 10",
+          "wrong": [
+            {
+              "option": "Write 9 for 10",
+              "text": "That is even farther off. 3 + 8 = 11, not 10."
+            },
+            {
+              "option": "Write 12 for 10",
+              "text": "Count again. 3 + 8 = 11, not 10."
+            },
+            {
+              "option": "Nothing: it is true",
+              "text": "Check it. 3 + 8 = 11, not 10."
+            }
+          ],
+          "right": "Write 11 for 10. 3 + 8 = 11, not 10."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Ana says 7 + 8 is more than 3 + 9. Is Ana right?",
+          "answer": "Yes: 15 is more than 12",
+          "wrong": [
+            {
+              "option": "No: 15 is less than 12",
+              "text": "Compare the two sums. 7 + 8 = 15 and 3 + 9 = 12, and 15 is more than 12."
+            },
+            {
+              "option": "No: they are the same",
+              "text": "Work out both sums. 7 + 8 = 15 and 3 + 9 = 12, and 15 is more than 12."
+            },
+            {
+              "option": "Yes: 9 is the biggest number",
+              "text": "Compare the sums, not single numbers. 7 + 8 = 15 and 3 + 9 = 12, and 15 is more than 12."
+            }
+          ],
+          "right": "Yes: 15 is more than 12. 7 + 8 = 15 and 3 + 9 = 12, and 15 is more than 12."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Tao says 15 − 7 = 9. Lea says 8 + 4 = 13. Who is right?",
+          "answer": "Neither",
+          "wrong": [
+            {
+              "option": "Only Tao",
+              "text": "Check both. 15 − 7 = 8, so Tao is wrong. 8 + 4 = 12, so Lea is wrong."
+            },
+            {
+              "option": "Only Lea",
+              "text": "Check both. 15 − 7 = 8, so Tao is wrong. 8 + 4 = 12, so Lea is wrong."
+            },
+            {
+              "option": "Both",
+              "text": "Check both. 15 − 7 = 8, so Tao is wrong. 8 + 4 = 12, so Lea is wrong."
+            }
+          ],
+          "right": "Neither. 15 − 7 = 8, so Tao is wrong. 8 + 4 = 12, so Lea is wrong."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Tao says 7 + 9 = 18. What should Tao change?",
+          "answer": "Write 16 for 18",
+          "wrong": [
+            {
+              "option": "Write 19 for 18",
+              "text": "That is even farther off. 7 + 9 = 16, not 18."
+            },
+            {
+              "option": "Write 15 for 18",
+              "text": "Count again. 7 + 9 = 16, not 18."
+            },
+            {
+              "option": "Nothing: it is true",
+              "text": "Check it. 7 + 9 = 16, not 18."
+            }
+          ],
+          "right": "Write 16 for 18. 7 + 9 = 16, not 18."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Mei says 6 + 9 is more than 9 + 8. Is Mei right?",
+          "answer": "No: 15 is less than 17",
+          "wrong": [
+            {
+              "option": "Yes: 15 is more than 17",
+              "text": "Compare the two sums. 6 + 9 = 15 and 9 + 8 = 17, and 17 is more than 15."
+            },
+            {
+              "option": "No: they are the same",
+              "text": "Work out both sums. 6 + 9 = 15 and 9 + 8 = 17, and 17 is more than 15."
+            },
+            {
+              "option": "Yes: 9 is the biggest number",
+              "text": "Compare the sums, not single numbers. 6 + 9 = 15 and 9 + 8 = 17, and 17 is more than 15."
+            }
+          ],
+          "right": "No: 15 is less than 17. 6 + 9 = 15 and 9 + 8 = 17, and 17 is more than 15."
+        }
+      ]
+    }
+  ]
+}

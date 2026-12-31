@@ -1,0 +1,31 @@
+# Rules for every Claude session in this repository (All Ages Math, "aam")
+
+**Read at the start, and nothing more:** this file, `docs/PLAN.md`, `git log --oneline -3`.
+
+## Tokens and quality
+- The owner is on a limited plan: spend as few tokens as possible, **but never sacrifice quality to save them**.
+- Read only what the step needs, by parts (`grep -n`, `sed -n`); the math files are very big. No subagents or web
+  research unless the step needs them. Print little (`| tail`). Never read again a file just edited.
+- Plan before writing code: most waste is repairing a fast first draft.
+
+## How to work with the owner
+- One step at a time, in the order of `docs/PLAN.md`; then a short, plain report, and wait for the OK.
+- Do only what was asked. Technical decisions are Claude's; never guess: verify, and when unsure, ask.
+- STOP means stop at once. A yes/no question is answered yes or no first.
+- "Memorize" means: save it to memory and write it into `docs/PLAN.md`.
+- No pull request and no merge unless the owner asks.
+- `dgm-game` (AlbMarketsAutoPilot-lab) is only a source to copy from: never change it.
+
+## Content
+- The teaching rules imported from dgm count here. Before writing or changing any exercise, read them:
+  `awk '/^## Pedagogical rules for every exercise/,/^## Step M9/' docs/prompts/MathMode.md` and
+  `awk '/^### Working rules for every M9 session/,/^### Done in M9/' docs/prompts/MathMode.md`.
+  Technical notes per grade: `docs/prompts/MathMode_M9_<grade>.md`; what each Topic holds: `grep` in `MathMode_done.md`.
+- Where dgm's documents and `docs/PLAN.md` differ, **`docs/PLAN.md` counts** (its section "What replaces dgm's rules").
+- Everything in the app must fit the Teacher Approved principle (design, appeal, enrichment, age appropriateness).
+- US English; Metric and US versions for every chapter with a measurement unit; no audio from Grade 1 on.
+- `data/math/<grade>/*.json` is written by `tools/math/make-gk.mjs` from `src/math/`: change the code, then run it again.
+
+## Checks
+- `npm run typecheck`, `npm test` (long check on the newest Topic of each grade only).
+- `MATH_ALL=1 npm test`: every chapter; before a merge, or when shared question makers change.
