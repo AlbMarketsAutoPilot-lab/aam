@@ -1,6 +1,7 @@
 # Rules for every Claude session in this repository (All Ages Math, "aam")
 
-**Read at the start, and nothing more:** this file, `docs/PLAN.md`, `git log --oneline -3`.
+**Read at the start, and nothing more:** this file, `docs/PLAN.md`, the file of the next step if the plan names one (now
+`docs/STEP3.md`), `git log --oneline -3`.
 
 ## Tokens and quality
 - The owner is on a limited plan: spend as few tokens as possible, **but never sacrifice quality to save them**.
@@ -14,7 +15,8 @@
 - STOP means stop at once. A yes/no question is answered yes or no first.
 - "Memorize" means: save it to memory and write it into `docs/PLAN.md`.
 - No pull request and no merge unless the owner asks.
-- `dgm-game` (AlbMarketsAutoPilot-lab) is only a source to copy from: never change it.
+- `dgm-game` (AlbMarketsAutoPilot-lab) is only a source to copy from: never change it. What the next
+  steps need from it is already in `docs/dgm/` (see its `README.md`).
 
 ## Content
 - The teaching rules imported from dgm count here. Before writing or changing any exercise, read them:
@@ -23,9 +25,12 @@
   Technical notes per grade: `docs/prompts/MathMode_M9_<grade>.md`; what each Topic holds: `grep` in `MathMode_done.md`.
 - Where dgm's documents and `docs/PLAN.md` differ, **`docs/PLAN.md` counts** (its section "What replaces dgm's rules").
 - Everything in the app must fit the Teacher Approved principle (design, appeal, enrichment, age appropriateness).
+- Texts: long introductions with examples (`docs/PLAN.md`), no limit on length; the quiz page scrolls.
 - US English; Metric and US versions for every chapter with a measurement unit; no audio from Grade 1 on.
 - `data/math/<grade>/*.json` is written by `tools/math/make-gk.mjs` from `src/math/`: change the code, then run it again.
 
 ## Checks
-- `npm run typecheck`, `npm test` (long check on the newest Topic of each grade only).
-- `MATH_ALL=1 npm test`: every chapter; before a merge, or when shared question makers change.
+- `npm run typecheck`, `npm test` (long check on the newest Topic of each grade only; about 18 minutes, so run it in the
+  background and only once, at the end; while working, run only the test files the change touches).
+- `MATH_ALL=1 npm test`: every chapter; about 100 minutes, in the background: when question makers or
+  chapters changed, before the merge.

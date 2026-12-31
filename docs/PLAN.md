@@ -49,8 +49,8 @@ A very full profile may need two codes. dgm's first design: `docs/prompts/MathMo
 | Step | What | State |
 |---|---|---|
 | 1 | Import the math part of dgm and run its tests | done |
-| 2 | New look: font, blues, stacked fractions, quiz screen | built, waits for the owner's OK |
-| 3 | Header, three tabs, profiles, everything open, latest lesson | |
+| 2 | New look: font, blues, stacked fractions, quiz screen | done, design approved by the owner (31 Dec 2026) |
+| 3 | Header, three tabs, profiles, everything open, latest lesson | next: `docs/STEP3.md` |
 | 4 | The 10-question system; unfinished quizzes are saved | |
 | 5 | Celebrations and encouragement | |
 | 6 | Content, grade by grade: 4 more questions per chapter, every text rechecked and every introduction rewritten long, in one pass | |
@@ -60,8 +60,8 @@ A very full profile may need two codes. dgm's first design: `docs/prompts/MathMo
 | 10 | Android and Windows apps, final Teacher Approved check | |
 
 ## Notes from step 1
-- Not imported, to be adapted from dgm when their step comes: the screens (`src/ui/quiz.ts`, `records-page.ts`, `math-mode.ts`,
-  `gifts-page.ts`, their CSS), `public/` pages, `android/`, `windows/`, `vite.config.ts`'s offline, security and size parts.
+- dgm's screens, legal pages and store documents are in `docs/dgm/` to read; its `README.md` says which file belongs to which
+  step, and what was not copied.
 - `src/render/art.ts` still brings dgm's board pictures (`art-places`, `art-travel`, `art-modern`, `art-lantern`), because the lantern
   rating uses it: take them out in step 3.
 - dgm's saved-data names (`dgm.math.*`, `dgm.units.v1`) are renamed in step 3.
@@ -75,3 +75,7 @@ A very full profile may need two codes. dgm's first design: `docs/prompts/MathMo
 - `src/ui/quiz.ts`: pages scroll, so a text can be as long as it needs; "Read introduction" is on the board, on every question
   and on every correction. The number of questions comes from the chapter (step 4 adds the extra hard level).
 - `src/main.ts` and `src/ui/start.css` are a plain list of all chapters, only until step 3. The app has no sounds yet (step 5).
+- Full check (`MATH_ALL=1`): about 100 minutes on 4 cores, run in the background. Last run 31 Dec 2026, before the pictures' colors changed:
+  no wrong question; 8 grades ran past the old 20-minute limit (now 2 hours). Not run again since.
+- Layout check of step 2: every question of every chapter opened at 4 screen sizes with Playwright on the dev server (`import()` of
+  `/src/ui/quiz.ts` in the page, about 2 minutes per size). Nothing cut; about 3% of the questions scroll at 360 x 700.
