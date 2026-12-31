@@ -45,7 +45,7 @@ const X5: Record<string, (q: Question, t: string, n: number[]) => boolean> = {
       return only(q, x.N0);
     }
     if (/is about \d/.test(t)) { const e = V(/about (\d+)/.exec(t)![1]); return pred(q, (o) => { const [N, d] = divs(o)[0]; expect(Math.abs(N / d - est(N, d).e) / est(N, d).e).toBeLessThan(0.16); return Math.abs(N / d - e) / e < 0.16; }); }
-    const [N, d] = divs(t)[0], w = V(/ is (?:a little more than )?(\d+)\./.exec(t)![1]), { e } = est(N, d), k = w / (N / d) > 5 ? "far too great" : w / (N / d) < 0.2 ? "far too small" : "a sensible answer";
+    const [N, d] = divs(t)[0], w = V(/ is (?:a little more than )?([\d,]+)\./.exec(t)![1]), { e } = est(N, d), k = w / (N / d) > 5 ? "far too great" : w / (N / d) < 0.2 ? "far too small" : "a sensible answer";
     return pred(q, (o) => o === `It is ${k}: the quotient is about ${e}`);
   },
   "5.2.2": (q, t, n) => {

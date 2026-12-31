@@ -101,7 +101,7 @@ const zwEach: Gen = (rnd, level) => {
 };
 const zwTimes: Gen = (rnd, level) => {
   const { N, d, q } = zn(rnd, [1000]), n = cm(N);
-  return nq(level, form(rnd, N <= 50000 ? `A city marathon has ${n} runners. That is ${d} times as many runners as a school race has. How many runners does the school race have?` : `A big city library has ${n} books. That is ${d} times as many books as a small school library has. How many books does the small library have?`, `A national park has ${n} trees. That is ${d} times as many trees as a city park has. How many trees does the city park have?`), q,
+  return nq(level, form(rnd, N <= 50000 ? `A city marathon has ${n} runners. That is ${d} times as many runners as a school race has. How many runners does the school race have?` : `A national library has ${n} books. That is ${d} times as many books as a small school library has. How many books does the small library have?`, `A national park has ${n} trees. That is ${d} times as many trees as a city park has. How many trees does the city park have?`), q,
     [[N - d, `"Times as many" means divide here, not subtract.`], [q * 10, `The zero of ${d} was not used.`], ...Z(q).slice(1)], `The smaller number times ${d} is ${n}. ${zHow(N, d)}`, q / 10);
 };
 const zwMore: Gen = (rnd, level) => {
