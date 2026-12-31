@@ -405,7 +405,7 @@ const cSub: Gen = (rnd, level) => {
 const cDiv: Gen = (rnd, level) => {
   const p = who(rnd), [b, s, gs] = US ? pick(rnd, [[GA, FO, [8, 16]], [QT, FO, [4, 8, 16]]] as [Un, Un, number[]][]) : [LI, ML, [100, 125, 200, 250, 500]] as [Un, Un, number[]], f = b.v / s.v, g = pick(rnd, gs), n = int(rnd, 2, 9), x = (n * f) / g;
   const why = `${A(n, b)} is ${cm(n * f)} ${s.p}, and ${cm(n * f)} ÷ ${g} = ${x}.`;
-  return nq(level, `${p} pours ${A(n, b)} of juice into glasses. Each glass holds ${A(g, s)}. How many glasses does ${p} fill?`, x, [[f / g, `That fills from 1 ${b.s} only; there are ${n}.`], [(n * WF[f]) / g, `There are ${cm(f)} ${s.p} in 1 ${b.s}, not ${cm(WF[f])}.`], [n * f, "That is the juice; divide it by the glass."]], why);
+  return nq(level, `${p} pours ${A(n, b)} of juice into glasses. Each glass holds ${A(g, s)}. How many glasses does ${p} fill?`, x, [[f / g, `That fills from 1 ${b.s} only; there are ${n}.`], ...(WF[f] ? [[(n * WF[f]) / g, `There are ${cm(f)} ${s.p} in 1 ${b.s}, not ${cm(WF[f])}.`]] as [number, string][] : []), [n * f, "That is the juice; divide it by the glass."]], why);
 };
 const cLeft: Gen = (rnd, level) => {
   const p = who(rnd), [b, s] = US ? [LB, OZ] : [KG, GR], f = b.v / s.v, n = US ? int(rnd, 3, 12) : int(rnd, 2, 9), k = int(rnd, 2, 6), g = re(() => { const g = US ? int(rnd, 3, 15) : int(rnd, 12, 80) * 10; return k * g < n * f && g % (US ? 4 : 100) ? g : undefined; }), x = n * f - k * g;

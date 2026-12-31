@@ -17,7 +17,11 @@ export const who = (rnd: Rnd) => pick(rnd, NAMES);
 export const form = (rnd: Rnd, ...forms: string[]) => pick(rnd, forms);
 
 /** Numbers past 999 with commas: 3456789 → "3,456,789". */
-export const cm = (n: number) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+// commas only before the decimal point, and never the tail of a computer's sum (4.6 × 380 = 1,748, not 1747.9999999999998)
+export const cm = (n: number) => {
+  const [w, d] = String(Number.isInteger(n) ? n : Number(n.toPrecision(12))).split(".");
+  return w.replace(/\B(?=(\d{3})+(?!\d))/g, ",") + (d ? `.${d}` : "");
+};
 const SUP = "⁰¹²³⁴⁵⁶⁷⁸⁹";
 /** An exponent: 12 → "¹²". */
 export const sup = (k: number) => String(k).split("").map((d) => SUP[Number(d)]).join("");

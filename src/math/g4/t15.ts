@@ -25,7 +25,8 @@ const gcd = (a: number, b: number): number => (b ? gcd(b, a % b) : a);
 const fr = (k: number, n: number) => `${k}/${n}`;
 /** k/n in simplest form */
 const fs = (k: number, n: number) => { const g = gcd(k, n); return fr(k / g, n / g); };
-const LET = "ABCDEFGHJKLMNPRSTUVWXYZ".split("");
+// no vowels: three letters name an angle, and "angle GUN" or worse must never come up (owner, 31 Dec 2026)
+const LET = "BCDFGHJKLMNPRSTVWXYZ".split("");
 const lets = (rnd: Rnd, k: number) => shuffled(rnd, LET).slice(0, k);
 /** "a 70° angle", "an 80° angle", "an 18° angle" */
 const aN = (n: number) => (/^(8|11|18)(\d\d)?$/.test(String(n)) || /^8/.test(String(n)) ? `an ${n}°` : `a ${n}°`);

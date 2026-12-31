@@ -399,7 +399,7 @@ function kThen15(rnd: Rnd, level: Level, K: K15): Question {
     if (c === top || now.filter((x) => x === best).length > 1 || c + k > top + 4) return undefined;
     const b = now.indexOf(best), why = `${cap(K.names[r])} now: ${c} + ${k} = ${c + k}. The most is ${best}, ${K.names[b]}.`;
     return textQ(level, `${K.lead} Then ${k} more children vote for ${K.names[r]}. Which ${K.what} has the most votes now?`, cap(K.names[b]),
-      K.names.filter((_, j) => j !== b).map((m) => [cap(m), `${cap(m)} ${m === K.names[r] ? "now has" : "has"} ${now[K.names.indexOf(m)]}. ${why}`]), `${cap(K.names[b])}. ${why}`, { pic: K.pic });
+      K.names.filter((_, j) => j !== b).map((m) => [cap(m), `Votes for ${m}${m === K.names[r] ? " now" : ""}: ${now[K.names.indexOf(m)]}. ${why}`]), `${cap(K.names[b])}. ${why}`, { pic: K.pic });
   });
 }
 /** "30 children voted in all. The running bar is not drawn. How many children voted for running?" */

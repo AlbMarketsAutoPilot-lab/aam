@@ -16,7 +16,7 @@ import { textQ } from "../g1";
 import { arr, C, D, gp, kn, lineBack, lineUp, M, nm, nq, PICT, re, rep, skip, subs, X } from "./shared";
 
 /** Story groups: [one container, many containers, one thing, many things]. */
-const BOX: [string, string, string, string][] = [["crate", "crates", "pear", "pears"], ["shelf", "shelves", "book", "books"], ["box", "boxes", "crayon", "crayons"],
+const BOX: [string, string, string, string][] = [["crate", "crates", "pear", "pears"], ["carton", "cartons", "book", "books"], ["box", "boxes", "crayon", "crayons"],
   ["plate", "plates", "dumpling", "dumplings"], ["page", "pages", "photo", "photos"], ["net", "nets", "ball", "balls"]];
 /** Things set out in rows. */
 const ROWS: [string, string][] = [["chair", "chairs"], ["desk", "desks"], ["tree", "trees"], ["tile", "tiles"], ["seat", "seats"], ["plant", "plants"]];

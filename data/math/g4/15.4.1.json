@@ -185,23 +185,23 @@
         {
           "level": "hard",
           "points": 6,
-          "question": "How many degrees is angle HPU?",
+          "question": "How many degrees is angle MTK?",
           "answer": "60",
           "wrong": [
             {
-              "option": "55",
-              "text": "That is 5 too little. Angle HPU is between rays PH and PU. On the inner scale they cross 65 and 125: 125° − 65° = 60°."
-            },
-            {
-              "option": "50",
-              "text": "That is 10 too little. Angle HPU is between rays PH and PU. On the inner scale they cross 65 and 125: 125° − 65° = 60°."
-            },
-            {
               "option": "120",
-              "text": "That is the other scale. Angle HPU is between rays PH and PU. On the inner scale they cross 65 and 125: 125° − 65° = 60°."
+              "text": "That is the other scale. Angle MTK is between rays TM and TK. On the inner scale they cross 125 and 65: 125° − 65° = 60°."
+            },
+            {
+              "option": "125",
+              "text": "That reading starts at 0, not at ray TK. Angle MTK is between rays TM and TK. On the inner scale they cross 125 and 65: 125° − 65° = 60°."
+            },
+            {
+              "option": "65",
+              "text": "That is another angle in the picture. Angle MTK is between rays TM and TK. On the inner scale they cross 125 and 65: 125° − 65° = 60°."
             }
           ],
-          "right": "60. Angle HPU is between rays PH and PU. On the inner scale they cross 65 and 125: 125° − 65° = 60°.",
+          "right": "60. Angle MTK is between rays TM and TK. On the inner scale they cross 125 and 65: 125° − 65° = 60°.",
           "shuffle": true,
           "pic": {
             "kind": "prot",
@@ -211,11 +211,11 @@
               125
             ],
             "names": [
-              "Y",
               "H",
-              "U"
+              "K",
+              "M"
             ],
-            "v": "P"
+            "v": "T"
           }
         }
       ]

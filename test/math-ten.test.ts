@@ -1,6 +1,6 @@
 // The whole quiz of every chapter (docs/PLAN.md, step 4): 3 easy, 3 medium, 3 hard, no question twice, the extra hard one
 // where the chapter has it; the same seed gives the same quiz; an unfinished quiz comes back with its answers.
-import { existsSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { COURSE, inUnits, loadChapter, quizFor, type Question } from "../src/math/course";
 import { G5 } from "../src/math/g5";
@@ -28,6 +28,20 @@ describe("the whole quiz", () => {
     }
     expect(bad).toEqual([]);
   }, 600_000);
+  it("no word \"quiz\" for the player (owner, 31 Dec 2026): screens, introductions, questions, answers, corrections", () => {
+    const at = (p: string) => new URL(`../${p}`, import.meta.url), bad: string[] = [];
+    if (/quiz/i.test(readFileSync(at("index.html"), "utf8"))) bad.push("index.html");
+    for (const f of readdirSync(at("src/ui")).filter((x) => x.endsWith(".ts"))) {
+      const code = readFileSync(at(`src/ui/${f}`), "utf8");
+      // the texts of a screen stand in its `T`; elsewhere, a text is more than one word
+      for (const t of [...(code.match(/^const T = \{[\s\S]*?^\};/m)?.[0].matchAll(/"[^"\n]*"|`[^`\n]*`/g) ?? []), ...code.matchAll(/"[A-Z][^"\n]* [^"\n]*"/g)]) if (/quiz/i.test(t[0].replace(/\$\{[^}]*\}/g, ""))) bad.push(`${f}: ${t[0]}`);
+    }
+    for (const e of COURSE) {
+      const raw = loadChapter(e)!, shown = [e.name, e.short, e.lesson.name, e.topic.name, raw.intro, raw.us?.intro, quizFor(raw, 3)];
+      if (/quiz/i.test(JSON.stringify(shown))) bad.push(e.id);
+    }
+    expect(bad).toEqual([]);
+  });
   it("the same seed gives the same quiz, another seed another one", () => {
     for (const id of ["gk-1.7.1", "g5-1.1.1", "alg1-1.1.2"]) {
       const a = seededQuiz(chapter(id), 5);

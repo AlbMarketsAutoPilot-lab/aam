@@ -21,22 +21,22 @@
           "level": "easy",
           "points": 1,
           "question": "Mei draws a 120° angle from the red ray. Which point does the second ray go through?",
-          "answer": "point J",
+          "answer": "point R",
           "wrong": [
             {
-              "option": "point H",
-              "text": "That point is at 120 on the other scale, which does not start at the first ray. The first ray is on 0 of the inner scale, so count on the inner scale: point J is at 120."
+              "option": "point Z",
+              "text": "That point is at 120 on the other scale, which does not start at the first ray. The first ray is on 0 of the inner scale, so count on the inner scale: point R is at 120."
             },
             {
-              "option": "point P",
-              "text": "That point is at 130 on the inner scale. The first ray is on 0 of the inner scale, so count on the inner scale: point J is at 120."
+              "option": "point S",
+              "text": "That point is at 130 on the inner scale. The first ray is on 0 of the inner scale, so count on the inner scale: point R is at 120."
             },
             {
-              "option": "point L",
-              "text": "That point is at 110 on the inner scale. The first ray is on 0 of the inner scale, so count on the inner scale: point J is at 120."
+              "option": "point Y",
+              "text": "That point is at 110 on the inner scale. The first ray is on 0 of the inner scale, so count on the inner scale: point R is at 120."
             }
           ],
-          "right": "point J. The first ray is on 0 of the inner scale, so count on the inner scale: point J is at 120.",
+          "right": "point R. The first ray is on 0 of the inner scale, so count on the inner scale: point R is at 120.",
           "pic": {
             "kind": "prot",
             "rays": [
@@ -45,19 +45,19 @@
             "pts": [
               [
                 60,
-                "H"
+                "Z"
               ],
               [
                 110,
-                "L"
+                "Y"
               ],
               [
                 120,
-                "J"
+                "R"
               ],
               [
                 130,
-                "P"
+                "S"
               ]
             ]
           }
@@ -65,23 +65,68 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "Mei draws a 20° angle from the red ray. Which point does the second ray go through?",
+          "question": "Mei draws a 110° angle from the red ray. Which point does the second ray go through?",
+          "answer": "point S",
+          "wrong": [
+            {
+              "option": "point R",
+              "text": "That point is at 110 on the other scale, which does not start at the first ray. The first ray is on 0 of the outer scale, so count on the outer scale: point S is at 110."
+            },
+            {
+              "option": "point F",
+              "text": "That point is at 120 on the outer scale. The first ray is on 0 of the outer scale, so count on the outer scale: point S is at 110."
+            },
+            {
+              "option": "point H",
+              "text": "That point is at 100 on the outer scale. The first ray is on 0 of the outer scale, so count on the outer scale: point S is at 110."
+            }
+          ],
+          "right": "point S. The first ray is on 0 of the outer scale, so count on the outer scale: point S is at 110.",
+          "pic": {
+            "kind": "prot",
+            "rays": [
+              180
+            ],
+            "pts": [
+              [
+                60,
+                "F"
+              ],
+              [
+                70,
+                "S"
+              ],
+              [
+                80,
+                "H"
+              ],
+              [
+                110,
+                "R"
+              ]
+            ]
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Mei draws a 45° angle from the red ray. Which point does the second ray go through?",
           "answer": "point M",
           "wrong": [
             {
-              "option": "point C",
-              "text": "That point is at 20 on the other scale, which does not start at the first ray. The first ray is on 0 of the outer scale, so count on the outer scale: point M is at 20."
+              "option": "point P",
+              "text": "That point is at 45 on the other scale, which does not start at the first ray. The first ray is on 0 of the outer scale, so count on the outer scale: point M is at 45."
             },
             {
-              "option": "point N",
-              "text": "That point is at 30 on the outer scale. The first ray is on 0 of the outer scale, so count on the outer scale: point M is at 20."
+              "option": "point R",
+              "text": "That point is at 55 on the outer scale. The first ray is on 0 of the outer scale, so count on the outer scale: point M is at 45."
             },
             {
-              "option": "point G",
-              "text": "That point is at 10 on the outer scale. The first ray is on 0 of the outer scale, so count on the outer scale: point M is at 20."
+              "option": "point F",
+              "text": "That point is at 35 on the outer scale. The first ray is on 0 of the outer scale, so count on the outer scale: point M is at 45."
             }
           ],
-          "right": "point M. The first ray is on 0 of the outer scale, so count on the outer scale: point M is at 20.",
+          "right": "point M. The first ray is on 0 of the outer scale, so count on the outer scale: point M is at 45.",
           "pic": {
             "kind": "prot",
             "rays": [
@@ -89,65 +134,20 @@
             ],
             "pts": [
               [
-                20,
-                "C"
+                45,
+                "P"
               ],
               [
-                150,
-                "N"
+                125,
+                "R"
               ],
               [
-                160,
+                135,
                 "M"
               ],
               [
-                170,
-                "G"
-              ]
-            ]
-          }
-        },
-        {
-          "level": "medium",
-          "points": 3,
-          "question": "Kai draws a 25° angle from the red ray. Which point does the second ray go through?",
-          "answer": "point U",
-          "wrong": [
-            {
-              "option": "point T",
-              "text": "That point is at 25 on the other scale, which does not start at the first ray. The first ray is on 0 of the outer scale, so count on the outer scale: point U is at 25."
-            },
-            {
-              "option": "point N",
-              "text": "That point is at 35 on the outer scale. The first ray is on 0 of the outer scale, so count on the outer scale: point U is at 25."
-            },
-            {
-              "option": "point Y",
-              "text": "That point is at 15 on the outer scale. The first ray is on 0 of the outer scale, so count on the outer scale: point U is at 25."
-            }
-          ],
-          "right": "point U. The first ray is on 0 of the outer scale, so count on the outer scale: point U is at 25.",
-          "pic": {
-            "kind": "prot",
-            "rays": [
-              180
-            ],
-            "pts": [
-              [
-                25,
-                "T"
-              ],
-              [
                 145,
-                "N"
-              ],
-              [
-                155,
-                "U"
-              ],
-              [
-                165,
-                "Y"
+                "F"
               ]
             ]
           }
@@ -155,98 +155,98 @@
         {
           "level": "medium",
           "points": 3,
-          "question": "Lea is drawing a 120° angle with a protractor. The step just done: \"Draw ray TG.\" What is the next step?",
-          "answer": "Put the center of the protractor on T and its 0 line on ray TG.",
+          "question": "Tao is drawing a 110° angle with a protractor. The step just done: \"Draw ray XB.\" What is the next step?",
+          "answer": "Put the center of the protractor on X and its 0 line on ray XB.",
           "wrong": [
             {
-              "option": "Mark a point at 120° on the scale that starts at 0 on ray TG.",
-              "text": "That is not the step right after. The steps: draw a ray, put the protractor's center on its endpoint with 0 on the ray, mark 120° on the scale that starts at 0 there, then draw the second ray."
+              "option": "Mark a point at 110° on the scale that starts at 0 on ray XB.",
+              "text": "That is not the step right after. The steps: draw a ray, put the protractor's center on its endpoint with 0 on the ray, mark 110° on the scale that starts at 0 there, then draw the second ray."
             },
             {
-              "option": "Draw a ray from T through the point at 120°.",
-              "text": "That is not the step right after. The steps: draw a ray, put the protractor's center on its endpoint with 0 on the ray, mark 120° on the scale that starts at 0 there, then draw the second ray."
+              "option": "Draw a ray from X through the point at 110°.",
+              "text": "That is not the step right after. The steps: draw a ray, put the protractor's center on its endpoint with 0 on the ray, mark 110° on the scale that starts at 0 there, then draw the second ray."
             },
             {
-              "option": "Put the center of the protractor on G and its 0 line on ray TG.",
-              "text": "The center goes on the endpoint T, where the angle's vertex will be. The steps: draw a ray, put the protractor's center on its endpoint with 0 on the ray, mark 120° on the scale that starts at 0 there, then draw the second ray."
+              "option": "Put the center of the protractor on B and its 0 line on ray XB.",
+              "text": "The center goes on the endpoint X, where the angle's vertex will be. The steps: draw a ray, put the protractor's center on its endpoint with 0 on the ray, mark 110° on the scale that starts at 0 there, then draw the second ray."
             }
           ],
-          "right": "Put the center of the protractor on T and its 0 line on ray TG. The steps: draw a ray, put the protractor's center on its endpoint with 0 on the ray, mark 120° on the scale that starts at 0 there, then draw the second ray."
+          "right": "Put the center of the protractor on X and its 0 line on ray XB. The steps: draw a ray, put the protractor's center on its endpoint with 0 on the ray, mark 110° on the scale that starts at 0 there, then draw the second ray."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "Mei wanted to draw an 80° angle but marked the wrong scale. How many degrees is the angle Mei drew?",
-          "answer": "100",
+          "question": "Lea wanted to draw a 25° angle but marked the wrong scale. How many degrees is the angle Lea drew?",
+          "answer": "155",
           "wrong": [
             {
-              "option": "80",
-              "text": "80° is the angle Mei wanted. The first ray is on 0 of the inner scale; on that scale the second ray crosses 100. Mei read 80 on the other scale."
+              "option": "25",
+              "text": "25° is the angle Lea wanted. The first ray is on 0 of the outer scale; on that scale the second ray crosses 155. Lea read 25 on the other scale."
             },
             {
-              "option": "95",
-              "text": "That is 5 too little. The first ray is on 0 of the inner scale; on that scale the second ray crosses 100. Mei read 80 on the other scale."
+              "option": "115",
+              "text": "That adds a right angle. The first ray is on 0 of the outer scale; on that scale the second ray crosses 155. Lea read 25 on the other scale."
             },
             {
-              "option": "170",
-              "text": "That adds a right angle. The first ray is on 0 of the inner scale; on that scale the second ray crosses 100. Mei read 80 on the other scale."
+              "option": "205",
+              "text": "That is all the way around the other way. The first ray is on 0 of the outer scale; on that scale the second ray crosses 155. Lea read 25 on the other scale."
             }
           ],
-          "right": "100. The first ray is on 0 of the inner scale; on that scale the second ray crosses 100. Mei read 80 on the other scale.",
+          "right": "155. The first ray is on 0 of the outer scale; on that scale the second ray crosses 155. Lea read 25 on the other scale.",
           "shuffle": true,
           "pic": {
             "kind": "prot",
             "rays": [
-              0,
-              100
+              180,
+              25
             ],
             "mark": [
-              0,
-              100
+              25,
+              180
             ]
           }
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "The red ray is on 40 of the inner scale. Which point makes a 75° angle with it?",
-          "answer": "point L",
+          "question": "The red ray is on 30 of the inner scale. Which point makes a 50° angle with it?",
+          "answer": "point X",
           "wrong": [
             {
-              "option": "point W",
-              "text": "That point is at 75, counted from 0 and not from the first ray. The first ray is not on 0: count 75° on from 40: 40 + 75 = 115, point L."
+              "option": "point V",
+              "text": "That point is at 50, counted from 0 and not from the first ray. The first ray is not on 0: count 50° on from 30: 30 + 50 = 80, point X."
             },
             {
-              "option": "point N",
-              "text": "That point is at 125. The first ray is not on 0: count 75° on from 40: 40 + 75 = 115, point L."
+              "option": "point T",
+              "text": "That point is at 90. The first ray is not on 0: count 50° on from 30: 30 + 50 = 80, point X."
             },
             {
-              "option": "point J",
-              "text": "That point is at 75 on the outer scale. The first ray is not on 0: count 75° on from 40: 40 + 75 = 115, point L."
+              "option": "point L",
+              "text": "That point is at 50 on the outer scale. The first ray is not on 0: count 50° on from 30: 30 + 50 = 80, point X."
             }
           ],
-          "right": "point L. The first ray is not on 0: count 75° on from 40: 40 + 75 = 115, point L.",
+          "right": "point X. The first ray is not on 0: count 50° on from 30: 30 + 50 = 80, point X.",
           "pic": {
             "kind": "prot",
             "rays": [
-              40
+              30
             ],
             "pts": [
               [
-                75,
-                "W"
+                50,
+                "V"
               ],
               [
-                105,
-                "J"
+                80,
+                "X"
               ],
               [
-                115,
+                90,
+                "T"
+              ],
+              [
+                130,
                 "L"
-              ],
-              [
-                125,
-                "N"
               ]
             ]
           }

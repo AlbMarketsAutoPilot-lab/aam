@@ -15,7 +15,11 @@ export const Q6 = (...f: Gen[]) => (rnd: Rnd): Question[] => six((i, level) => f
 export const who = (rnd: Rnd) => pick(rnd, NAMES);
 
 /** Grade 4 writes numbers past 999 with commas: 345678 → "345,678". */
-export const cm = (n: number) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+// commas only before the decimal point, and never the tail of a computer's sum (4.6 × 380 = 1,748, not 1747.9999999999998)
+export const cm = (n: number) => {
+  const [w, d] = String(Number.isInteger(n) ? n : Number(n.toPrecision(12))).split(".");
+  return w.replace(/\B(?=(\d{3})+(?!\d))/g, ",") + (d ? `.${d}` : "");
+};
 /** A number question with commas: the right number and the first usable mistakes, both sides (rule 11); near mistakes
  * are steps of `u`, never 0 or less. `how` is the worked answer without the number. */
 export function nqC(level: Level, question: string, n: number, cands: Cand[], how: string, u: number, extra: Partial<Question> = {}): Question {

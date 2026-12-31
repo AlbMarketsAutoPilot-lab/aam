@@ -454,7 +454,7 @@ const snCol: Gen = (rnd, level) => {
 const snPart: Gen = (rnd, level) => {
   const [a, b] = subAB(rnd, level, "none"), d = a - b, k = L3(level, 1, pick(rnd, [0, 2]), pick(rnd, [0, 1, 2])), v = dg(d).map((x, i) => x * [100, 10, 1][i]), n = v[k], [ah, at, ao] = dg(a), [bh, bt, bo] = dg(b);
   const why = `Hundreds: ${ah * 100} ${M} ${bh * 100} = ${v[0]}. Tens: ${at * 10} ${M} ${bt * 10} = ${v[1]}. Ones: ${ao} ${M} ${bo} = ${v[2]}.`, u = [100, 10, 1][k];
-  return nq(level, `Subtract place by place: ${a} ${M} ${b} = ${v.map((x, i) => (i === k ? "___" : String(x))).join(" + ")}. What number goes in the blank?`, n, [[n / u, k === 2 ? `One too few. ${why}` : `The part is ${n / u} ${PL[k]}, which is ${n}. ${why}`], [dg(a)[k] * u + dg(b)[k] * u, `Take away; do not add. ${why}`], [n + u, `One ${["hundred", "ten", ""][k] || "one"} too many. ${why}`], [dg(a)[k] * u, `That is the ${PL[k]} of ${a}. ${why}`]], `${n}. ${why}`);
+  return nq(level, `Subtract place by place: ${a} ${M} ${b} = ${v.map((x, i) => (i === k ? "___" : String(x))).join(" + ")}. What number goes in the blank?`, n, [[n / u, k === 2 ? `One too few. ${why}` : `The part is ${n / u} ${PL[k]}, which is ${n}. ${why}`], [dg(a)[k] * u + dg(b)[k] * u, `Take away; do not add. ${why}`], [n + u, `One ${["hundred ", "ten ", ""][k]}too many. ${why}`], [dg(a)[k] * u, `That is the ${PL[k]} of ${a}. ${why}`]], `${n}. ${why}`);
 };
 /** "Which addition is the check for 768 − 325 = 443?" */
 const snCheck: Gen = (rnd, level) => {

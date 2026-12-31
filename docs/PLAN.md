@@ -55,7 +55,7 @@ A very full profile may need two codes. dgm's first design: `docs/prompts/MathMo
 | 1 | Import the math part of dgm and run its tests | done |
 | 2 | New look: font, blues, stacked fractions, quiz screen | done, design approved by the owner (31 Dec 2026) |
 | 3 | Header, three tabs, profiles, everything open, latest lesson | done, approved by the owner (31 Dec 2026) |
-| 4 | The 10-question system (9 now, the extra hard one per grade in step 6); unfinished quizzes are saved | built (31 Dec 2026), waits for the owner's OK: `docs/STEP4.md` |
+| 4 | The 10-question system (9 now, the extra hard one per grade in step 6); unfinished quizzes are saved | done, approved 31 Dec 2026: `docs/STEP4.md` |
 | 5 | Celebrations and encouragement | |
 | 6 | Content, grade by grade: the extra hard question of each chapter, new types where the 3rd question repeats (mostly Kindergarten to Grade 4), every text rechecked and every introduction rewritten long, in one pass | |
 | 7 | Algebra 2 and Geometry (the owner sends the Topic lists) | |
@@ -91,6 +91,12 @@ A very full profile may need two codes. dgm's first design: `docs/prompts/MathMo
 - dgm's 55 gifts (`src/math/gifts.ts`, `src/render/gifts/`) are kept for the shop; the app does not use them yet.
 
 ## Notes from step 4
+- **Never the word "quiz" for the player** (owner, 31 Dec 2026): "lesson" or "test"; `test/math-ten.test.ts` checks every screen and chapter.
+- **`test/math-sane.test.ts`** (owner, 31 Dec 2026: "check all generators for repeated answers and other wrong or inappropriate behavior"):
+  with a calculator of its own, the answer is right and no other option is right too, no two options look the same, no unsuitable
+  word, no broken number or text. New question makers, also the extra hard ones of step 6, go through it by themselves;
+  `SANE_GRADE=g5 SANE_RUNS=60 npx vitest run test/math-sane.test.ts` looks harder at one grade.
+- Names of angles use no vowels (Grade 4, Topic 15): three random letters once gave "angle GUN".
 - `quizFor(ch, seed)` in `course.ts` makes the whole quiz from the maker's 6 (`questionsFor`, unchanged). The makers of Kindergarten
   sometimes repeat a question at another level: `quizFor` leaves it out and takes a new one. Checked in 435,030 quizzes: none twice.
 - **Step 6 writes its questions here:** `extra` (the extra hard one; the chapter also gets `"extra": true` in `data/math/course.json`)

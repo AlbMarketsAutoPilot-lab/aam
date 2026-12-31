@@ -1,7 +1,7 @@
 # Rules for every Claude session in this repository (All Ages Math, "aam")
 
-**Read at the start, and nothing more:** this file, `docs/PLAN.md`, the file of the next step if the plan names one (now
-`docs/STEP4.md`), `git log --oneline -3`.
+**Read at the start, and nothing more:** this file, `docs/PLAN.md`, the file of the next step if the plan names one,
+`git log --oneline -3`.
 
 ## Tokens and quality
 - The owner is on a limited plan: spend as few tokens as possible, **but never sacrifice quality to save them**.
@@ -27,6 +27,8 @@
 - Where dgm's documents and `docs/PLAN.md` differ, **`docs/PLAN.md` counts** (its section "What replaces dgm's rules").
 - Everything in the app must fit the Teacher Approved principle (design, appeal, enrichment, age appropriateness).
 - Texts: long introductions with examples (`docs/PLAN.md`), no limit on length; the quiz page scrolls.
+- **Never the word "quiz" in anything a player can see or hear** (owner, 31 Dec 2026): "lesson" or "test", by context. It stays only in
+  the names inside the code. `test/math-ten.test.ts` checks it.
 - US English; Metric and US versions for every chapter with a measurement unit; no audio from Grade 1 on.
 - `data/math/<grade>/*.json` is written by `tools/math/make-gk.mjs` from `src/math/`: change the code, then run it again.
 

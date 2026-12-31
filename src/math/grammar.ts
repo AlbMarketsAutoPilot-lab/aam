@@ -33,7 +33,7 @@ export function tidy(s: string): string {
     .replace(/\b(1 (?:person|student|child) left over) need\b/g, "$1 needs")
     .replace(THERE, (_, t: string, v: string) => `${t} ${v === "are" ? "is" : "was"} `)
     .replace(AN, "$1n ")
-    .replace(/\.\.\./g, "…").replace(/([^.])\.\.(?!\.)/g, "$1.")
+    .replace(/([a-z])\?\. /g, "$1? ").replace(/\.\.\./g, "…").replace(/([^.])\.\.(?!\.)/g, "$1.")
     .replace(/[“”]/g, '"');
 }
 

@@ -13,7 +13,7 @@ import { styleArt } from "./lantern-row";
 import { asked, math, rich } from "./math-text";
 
 const T = {
-  close: "Stop the quiz",
+  close: "Stop the lesson",
   start: "Start the questions",
   read: "Read introduction",
   back: "Back to the questions",
@@ -30,11 +30,11 @@ const T = {
   rightAnswer: "Right answer",
   understand: "I understand",
   see: "See my result",
-  stopTitle: "Stop the quiz?",
+  stopTitle: "Stop the lesson?",
   stopText: "Your answers are saved. You can continue later.",
   stop: "Stop",
   go: "Continue",
-  done: "Quiz complete!",
+  done: "Lesson complete!",
   result: (r: number, n: number, p: number, t: number) => `You answered ${r} of ${n} questions right and got ${p} of ${t} points.`,
   lessons: "Back to the lessons",
 };

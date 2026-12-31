@@ -103,7 +103,7 @@ const xy = (r: Rnd, lo = 1, hi = 8): XY => re(() => { const p: XY = [z(r, lo, hi
 const FT: { t: string; n: [string, string]; one: string; p: XY; q: XY; u: string }[] = [
   { t: "x adults and y children visit a museum.", n: ["adults", "children"], one: "Which group fits both equations?", p: [9, 16], q: [4, 8], u: "visitors" },
   { t: "A box holds x large and y small batteries.", n: ["large", "small"], one: "Which numbers fit both equations?", p: [6, 9], q: [2, 5], u: "batteries" },
-  { t: "A quiz has x hard and y easy questions.", n: ["hard", "easy"], one: "Which numbers fit both equations?", p: [5, 9], q: [2, 4], u: "questions" },
+  { t: "A test has x hard and y easy questions.", n: ["hard", "easy"], one: "Which numbers fit both equations?", p: [5, 9], q: [2, 4], u: "questions" },
 ];
 const iss: Gen[] = [
   retry((r, l) => {
@@ -467,7 +467,7 @@ const anw: Gen[] = [
     return nu(r, l, `${c[2]} ${c[0]} at $${p} and ${c[1]} at $${q} a ${u("kilogram", "pound")}. It gets ${n} ${U} worth $${m} a ${u("kilogram", "pound")}. ${form(r, `How many ${U} of ${c[i]} are in it?`, `How many ${U} of ${c[i]} does it need?`)}`, v, [[b ? y : x, `That is the weight of the ${c[1 - i]}.`], [n / 2, `Then a ${u("kilogram", "pound")} would be worth $${(p + q) % 2 ? ((p + q) / 2).toFixed(2) : (p + q) / 2}.`], [Math.round((n * q) / (p + q)), "Do not share the weight like the prices. Write one equation for the weight and one for the money."], [p - m, "That is only a difference of prices."], [v + 2, `Test it: then the mix is not worth $${m} a ${u("kilogram", "pound")}.`], [v - 2, `Test it: then the mix is not worth $${m} a ${u("kilogram", "pound")}.`]], `x + y = ${n} and ${p}x + ${q}y = ${m} ${X} ${n} = ${F(m * n)}. Put y = ${n} ${M} x into it: ${p - q}x = ${F(m * n - q * n)}, so x = ${x}${b ? "" : ` and y = ${y}`}.`);
   }),
   retry((r, l) => {
-    const U = u("liters", "gallons"), [p, q] = pick(r, [[50, 20], [60, 10], [80, 30], [40, 10], [70, 20], [90, 40], [100, 25], [60, 20], [30, 5]]), x = int(r, 2, u(40, 24)), y = int(r, 2, u(40, 24)), n = x + y, m = (p * x + q * y) / n, c = pick(r, [["juice", "drink"], ["alcohol", "cleaner"]]), b = half(r), v = b ? x : y; if (!isInt(m) || x === y) return undefined;
+    const U = u("liters", "gallons"), [p, q] = pick(r, [[50, 20], [60, 10], [80, 30], [40, 10], [70, 20], [90, 40], [100, 25], [60, 20], [30, 5]]), x = int(r, 2, u(40, 24)), y = int(r, 2, u(40, 24)), n = x + y, m = (p * x + q * y) / n, c = pick(r, [["juice", "drink"], ["vinegar", "cleaner"]]), b = half(r), v = b ? x : y; if (!isInt(m) || x === y) return undefined;
     return nu(r, l, `One ${c[1]} has ${p}% ${c[0]}, another one ${q}%. Mixed, they give ${n} ${U} with ${m}% ${c[0]}. ${form(r, `How many ${U} of the ${b ? "stronger" : "weaker"} one are in it?`, `How many ${U} have ${b ? p : q}% ${c[0]}?`)}`, v, [[b ? y : x, `That is the amount with ${b ? q : p}%.`], [n / 2, `Equal amounts would give ${F((p + q) / 2)}%.`], [(m * n) / 100, `That is the amount of pure ${c[0]} in the mix.`], [(n * m) / (p + q), "Write one equation for all the liquid and one for what is in it."], [v + 1, `Test it: then the mix does not have ${m}%.`], [v - 1, `Test it: then the mix does not have ${m}%.`]], `x + y = ${n} and ${p}x + ${q}y = ${m} ${X} ${n} = ${F(m * n)}. Put y = ${n} ${M} x into it: ${p - q}x = ${F(m * n - q * n)}, so x = ${x}${b ? "" : ` and y = ${y}`}.`);
   }),
   retry((r, l) => {

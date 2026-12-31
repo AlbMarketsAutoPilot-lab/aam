@@ -542,7 +542,7 @@ const pOpts = (p: number, c: ZC[]): TCand[] => [...c, [p + 10, "That is 10% too 
 const hPart: Gen = (rnd, level) => {
   const n = pick(rnd, [20, 25, 50]), k = int(rnd, 2, n - 2), p = (k * 100) / n, a = who(rnd);
   if (2 * k === n) return hPart(rnd, level);
-  return tq(level, form(rnd, `${k} of the ${n} seats on a bus are taken. What percent of the seats is that?`, `${a} answers ${k} of ${n} quiz questions correctly. What percent is that?`, `A box has ${n} pencils, and ${k} of them are red. What percent of the pencils are red?`), pc(p), pOpts(p, [[k, `That is ${k} out of 100, not out of ${n}.`], [100 - p, "That is the other part."], [n - k, "That is the number of the others."]]), `${k}/${n} = ${p}/100.`);
+  return tq(level, form(rnd, `${k} of the ${n} seats on a bus are taken. What percent of the seats is that?`, `${a} answers ${k} of ${n} test questions correctly. What percent is that?`, `A box has ${n} pencils, and ${k} of them are red. What percent of the pencils are red?`), pc(p), pOpts(p, [[k, `That is ${k} out of 100, not out of ${n}.`], [100 - p, "That is the other part."], [n - k, "That is the number of the others."]]), `${k}/${n} = ${p}/100.`);
 };
 const hLeft: Gen = (rnd, level) => {
   const [k, n] = F(rnd, [4, 5, 10, 20, 25], 1), p = (k * 100) / n, a = who(rnd), f = rnd() < 0.5 ? `${k}/${n}` : dc(p);

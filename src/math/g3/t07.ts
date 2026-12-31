@@ -238,7 +238,7 @@ function tPics(rnd: Rnd, level: Level): Question {
 /** "How many more marks does the Swans row need to match the Ducks and Geese rows together?" */
 function tNeed(rnd: Rnd, level: Level): Question {
   const S = re(() => { const s = tSrc(rnd, level); const [a, b, c] = s.vals; return b + c > a ? s : undefined; }), [a, b, c] = [0, 1, 2], n = S.vals[b] + S.vals[c] - S.vals[a];
-  const why = `${S.labels[b]} and ${S.labels[c]} together: ${S.vals[b]} + ${S.vals[c]} = ${S.vals[b] + S.vals[c]}. ${S.labels[a]} has ${S.vals[a]}: ${S.vals[b] + S.vals[c]} ${"−"} ${S.vals[a]} = ${n}.`;
+  const why = `${S.labels[b]} and ${S.labels[c]} together: ${S.vals[b]} + ${S.vals[c]} = ${S.vals[b] + S.vals[c]}. The ${S.labels[a]} row has ${S.vals[a]}: ${S.vals[b] + S.vals[c]} ${"−"} ${S.vals[a]} = ${n}.`;
   return nq(level, `${lead(S)} How many more tally marks does the ${S.labels[a]} row need to have as many as the ${S.labels[b]} and ${S.labels[c]} rows together?`, n, [[S.vals[b] + S.vals[c], `That is the two rows together; take the ${S.labels[a]} row away. ${why}`], [Math.abs(S.vals[b] - S.vals[a]), `That compares only one row. ${why}`], [Math.abs(S.vals[c] - S.vals[a]), `That compares only one row. ${why}`]], `${n}. ${why}`, { pic: S.pic });
 }
 
