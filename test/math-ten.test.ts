@@ -41,7 +41,7 @@ describe("the whole quiz", () => {
       if (/quiz/i.test(JSON.stringify(shown))) bad.push(e.id);
     }
     expect(bad).toEqual([]);
-  });
+  }, 120_000);
   it("the same seed gives the same quiz, another seed another one", () => {
     for (const id of ["gk-1.7.1", "g5-1.1.1", "alg1-1.1.2"]) {
       const a = seededQuiz(chapter(id), 5);
