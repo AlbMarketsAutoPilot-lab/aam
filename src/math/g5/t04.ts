@@ -12,92 +12,27 @@
 // (from a whole-number product, by an estimate, greater or less than a factor), money, and word problems: one and more
 // steps, times as many, how much more, change and money left. 4.4.3 has distance, weight and liquid volume in Metric
 // (kilometers, kilograms, liters) and US (miles, pounds, gallons), each with its own numbers; the rest is money, hours
-// and counts. Introductions write the operations in words; no decimal and no whole number of 100 or more written in an
-// introduction is an answer. Decimals are [n, p]: the whole number n with p places after the point (3.45 is [345, 2]).
+// and counts. The introductions are in intro04.ts, the extra hard questions and the new third ones in extra04.ts, and what all of them
+// share in dec04.ts. Decimals are [n, p]: the whole number n with p places after the point (3.45 is [345, 2]).
 import { type GkChapter, int, pick, type Rnd, shuffled } from "../gk";
 import type { IntroPart, Level, Question } from "../course";
 import type { CountPic } from "../../render/art-count";
-import { by, C, cm, form, type Gen, I, nq, P as E, Q6, re, type TCand, tq, vq, who, X } from "./shared";
+import { own, ownOne } from "../intro";
+import { type Dn, type DC, nm, F, pl, W, mul, add, sub, sh, fl, fr, R1, R10, dd, md, T, mx, cents, M, mm, two, thing, noCarry, carryFirst, dq as dq0, mq, money as money0, s, how, howM, sAdd, sNC, sCF, s2, sX, cat as cat0, goods, sP, s3 } from "./dec04";
+import { EXTRA4, EXTRA4_US, THIRD4 } from "./extra04";
+import { INTRO4, INTRO4_US } from "./intro04";
+import { by, C, cm, form, type Gen, mute, nq, P as E, Q6, re, type TCand, tq, who, X } from "./shared";
 
 let US = false;
-type Dn = [number, number];
-type DC = [Dn, string] | TCand;
-/** the shortest form: [3450, 3] → [345, 2]; places below 0 become zeros: [12, -2] → [1200, 0] */
-const nm = ([n, p]: Dn): Dn => { if (p < 0) return [n * 10 ** -p, 0]; while (p > 0 && n % 10 === 0) { n /= 10; p--; } return [n, p]; };
-/** a decimal as written: [345, 2] → "3.45", [12345, 1] → "1,234.5", [7, 3] → "0.007" */
-const F = (d: Dn) => { const [n, p] = nm(d); if (!p) return cm(n); const s = String(n).padStart(p + 1, "0"); return `${cm(Number(s.slice(0, -p)))}.${s.slice(-p)}`; };
-const pl = (d: Dn) => nm(d)[1];
-const W = (n: number): Dn => [n, 0];
-const mul = (a: Dn, b: Dn): Dn => nm([a[0] * b[0], a[1] + b[1]]);
-const add = (a: Dn, b: Dn): Dn => { const p = Math.max(a[1], b[1]); return nm([a[0] * 10 ** (p - a[1]) + b[0] * 10 ** (p - b[1]), p]); };
-const sub = (a: Dn, b: Dn): Dn => add(a, [-b[0], b[1]]);
-/** times 10^k (k < 0: divided) */
-const sh = (d: Dn, k: number): Dn => nm([d[0], d[1] - k]);
-const fl = (d: Dn) => Math.floor(d[0] / 10 ** d[1]);
-const fr = (d: Dn): Dn => sub(d, W(fl(d)));
-const R1 = (d: Dn) => Math.round(d[0] / 10 ** d[1]);
-const R10 = (n: number) => Math.round(n / 10) * 10;
-/** a decimal from lo to hi with exactly p places */
-const dd = (rnd: Rnd, lo: number, hi: number, p: number): Dn => re(() => { const n = int(rnd, Math.round(lo * 10 ** p), Math.round(hi * 10 ** p)); return n % 10 ? ([n, p] as Dn) : undefined; });
-/** a price from lo to hi dollars, a multiple of 5 cents, not whole dollars */
-const md = (rnd: Rnd, lo: number, hi: number): Dn => re(() => { const n = int(rnd, Math.round(lo * 20), Math.floor(hi * 20)) * 5; return n % 100 ? nm([n, 2]) : undefined; });
-const T = (k: number): Dn => nm([k, 1]);
-const mx = (a: Dn, b: Dn) => `${F(a)} ${X} ${F(b)}`;
-const cents = (d: Dn) => pl(d) <= 2;
-const M = (d: Dn) => { const [n, p] = nm(d); if (!p) return `$${cm(n)}`; const c = n * 10 ** (2 - p); return `$${cm(Math.floor(c / 100))}.${String(c % 100).padStart(2, "0")}`; };
-const mm = (a: Dn, b: Dn) => `${F(a)} ${X} ${M(b)}`;
-const two = (rnd: Rnd): [string, string] => re(() => { const a = who(rnd), b = who(rnd); return a !== b ? [a, b] : undefined; });
-const THING: [string, string][] = [["pencil", "pencils"], ["sticker", "stickers"], ["eraser", "erasers"], ["postcard", "postcards"], ["key chain", "key chains"], ["notebook", "notebooks"]];
-const GOODS: [string, string][] = [["book", "books"], ["puzzle", "puzzles"], ["T-shirt", "T-shirts"], ["plant", "plants"], ["board game", "board games"], ["movie ticket", "movie tickets"]];
-
-const digitsOf = (n: number) => String(n).split("").reverse().map(Number);
-/** one-digit multiplier, the regrouped digits not added */
-const noCarry = (a: number, m: number) => { const d = digitsOf(a); return d.reduce((t, x, i) => t + (i === d.length - 1 ? x * m : (x * m) % 10) * 10 ** i, 0); };
-/** one-digit multiplier, the regrouped digit added before multiplying */
-const carryFirst = (a: number, m: number) => { let c = 0, t = 0; digitsOf(a).forEach((x, i) => { const v = (x + c) * m; t += (v % 10) * 10 ** i; c = Math.floor(v / 10); }); return t + c * 10 ** String(a).length; };
-
-// ---- answers ----
-const opt = (c: DC, f: (d: Dn) => string): TCand => (typeof c[0] === "string" ? (c as TCand) : [f(c[0] as Dn), c[1]]);
-const val = (s: string) => Number(s.replace(/[$,]/g, ""));
-/** the right value and its mistakes on both sides, as `numQ` does for whole numbers (rule 11): the side counts come from
- * the question's text, the likeliest mistakes first on each side */
-function bal(question: string, ans: string, cands: TCand[]): TCand[] {
-  const a = val(ans), seen = new Set<number>([a]), ok: TCand[] = [];
-  for (const [o, t] of cands) { const v = val(o); if (!(v > 0) || /(^|[^\d])-\d/.test(o) || seen.has(v)) continue; seen.add(v); ok.push([o, t]); }
-  let h = 2166136261; for (const c of `${question}|${ans}`) h = Math.imul(h ^ c.charCodeAt(0), 16777619);
-  h = Math.imul(h ^ (h >>> 15), 2246822507) >>> 0;
-  const below = ok.filter(([o]) => val(o) < a), above = ok.filter(([o]) => !(val(o) < a)), want = h % 4;
-  const k = Math.min(3, below.length, Math.max(3 - above.length, want));
-  return [...below.slice(0, k), ...above.slice(0, 3 - k), ...below.slice(k), ...above.slice(3 - k)];
-}
-const nearD = (d: Dn): DC[] => { const p = pl(d); return [1, -1, 2, -2].map((k): DC => [add(d, [k, p]), `That is ${F([Math.abs(k), p])} too ${k > 0 ? "much" : "little"}.`]); };
-const nearM = (d: Dn): DC[] => [[1, 0], [-1, 0], [10, 2], [-10, 2], [2, 0]].map(([k, p]): DC => [add(d, [k, p]), `That is ${M([Math.abs(k), p])} too ${k > 0 ? "much" : "little"}.`]);
-/** a decimal answer */
-const dq = (level: Level, question: string, ans: Dn, cands: DC[], why: string, extra: Partial<Question> = {}, near = true) =>
-  vq(level, question, F(ans), bal(question, F(ans), [...cands, ...(near ? nearD(ans) : [])].filter((c) => typeof c[0] === "string" || (c[0] as Dn)[0] > 0).map((c) => opt(c, F))), why, extra);
-/** a money answer: every option in dollars and cents */
-const mq = (level: Level, question: string, ans: Dn, cands: DC[], why: string, extra: Partial<Question> = {}) =>
-  vq(level, question, M(ans), bal(question, M(ans), [...cands, ...nearM(ans)].filter((c) => (c[0] as Dn)[0] > 0 && cents(c[0] as Dn)).map((c) => opt(c, M))), why, extra);
-/** a whole-number answer in dollars */
-const money = (q: Question): Question => ({ ...q, answer: `$${q.answer}`, right: `$${q.right}`, wrong: q.wrong.map((w) => ({ ...w, option: `$${w.option}` })) });
-
-// ---- the reasons ----
-const s = (k: number) => (k === 1 ? "" : "s");
-/** how a product is found: whole numbers first, then the decimal places counted */
-const how = (a: Dn, b: Dn) => { const A = nm(a), B = nm(b), k = A[1] + B[1]; return k ? `${cm(A[0])} ${X} ${cm(B[0])} = ${cm(A[0] * B[0])}, and the factors have ${k} decimal place${s(k)} in all: ${mx(a, b)} = ${F(mul(a, b))}.` : `${mx(a, b)} = ${F(mul(a, b))}.`; };
-const howM = (a: Dn, b: Dn) => `${how(a, b)} In dollars, that is ${M(mul(a, b))}.`;
-const sP = (P: Dn): DC[] => [[sh(P, 1), "The decimal point is one place too far to the right."], [sh(P, -1), "The decimal point is one place too far to the left."]];
-const sAdd = (a: Dn, b: Dn): DC => [add(a, b), "That adds the factors instead of multiplying them."];
-const sNC = (a: Dn, m: number): DC => [nm([noCarry(nm(a)[0], m), nm(a)[1]]), "That forgets to add the regrouped digits."];
-const sCF = (a: Dn, m: number): DC => [nm([carryFirst(nm(a)[0], m), nm(a)[1]]), "That adds a regrouped digit before multiplying."];
-/** a two-digit whole number times a decimal: the rows of the algorithm */
-const s2 = (a: Dn, b: number): DC[] => { const [n, p] = nm(a), o = b % 10, t = (b - o) / 10; return [[nm([n * o + n * t, p]), "The tens row needs its zero."], [nm([n * o, p]), `That is only the ones row, ${F(a)} ${X} ${o}.`], [nm([n * t * 10, p]), `That is only the tens row, ${F(a)} ${X} ${t * 10}.`]]; };
-const s3 = (a: Dn, b: number): DC[] => { const [n, p] = nm(a), o = b % 10, t = Math.floor(b / 10) % 10, h = Math.floor(b / 100); return [[nm([n * (o + t + h * 100), p]), "The tens row needs its zero."], [nm([n * (o + t * 10 + h * 10), p]), "The hundreds row needs two zeros."], [nm([n * (b - o), p]), "That leaves out the ones row."]]; };
-/** the cross parts left out: wholes times wholes plus the parts after the point times each other */
-const sX = (a: Dn, b: Dn): DC => [add(W(fl(a) * fl(b)), mul(fr(a), fr(b))), "That multiplies the wholes and the decimal parts only: the cross parts are missing."];
-/** a category question: the options are fixed sentences, k the right one; `gives[i]` what mistake i would show */
-const cat = (level: Level, question: string, opts: string[], k: number, gives: string[], why: string) =>
-  tq(level, question, opts[k], opts.map((o, i): TCand => [o, i === 0 ? "It is not right." : `That mistake would give ${gives[i]}.`]).filter((_, i) => i !== k), why);
+/** A decimal answer. When it is a round whole number, a plain mistake is a round number, too: 340 or 360 for 350, not 351. */
+const dq = (level: Level, question: string, ans: Dn, cands: DC[], why: string, extra: Partial<Question> = {}, near = true) => {
+  const n = nm(ans)[0], u = 10 ** (String(n).length - String(n).replace(/0+$/, "").length), round = near && whole(ans) && u > 1;
+  return dq0(level, question, ans, round ? [...cands, ...[1, -1, 2, -2, 3].map((k): DC => [W(n + k * u), `That is ${cm(Math.abs(k) * u)} too ${k > 0 ? "much" : "little"}.`])] : cands, why, extra, near);
+};
+const whole = (d: Dn) => nm(d)[1] === 0;
+const cat = (level: Level, question: string, opts: string[], k: number, gives: string[], why: string) => cat0(level, question, opts, k, gives, why, "The result is wrong: work it out again.");
+/** whole dollars, also in "That is $3 too much" */
+const money = (q: Question): Question => { const m = money0(q); return { ...m, wrong: m.wrong.map((w) => ({ ...w, text: w.text.replace(/^That is (\d+) too/, "That is $$$1 too") })) }; };
 
 // ======================= 4.1.1 multiply a decimal by a power of ten: with exponents =======================
 const peStd: Gen = (rnd, level) => {
@@ -145,8 +80,8 @@ const ptOne: Gen = (rnd, level) => {
     `${cm(10 ** k)} has ${k} zero${s(k)}, so the point moves ${k} place${s(k)} to the right: ${F(A)}.`);
 };
 const ptMoney: Gen = (rnd, level) => {
-  const a = md(rnd, 0.25, 9.95), k = int(rnd, 1, 3), [o, m] = pick(rnd, THING), N = who(rnd), P = sh(a, k);
-  return mq(level, form(rnd, `One ${o} costs ${M(a)}. How much do ${cm(10 ** k)} ${m} cost?`, `${N} buys ${cm(10 ** k)} ${m} at ${M(a)} each. How much does ${N} pay?`), P,
+  const a = md(rnd, 0.25, 5.95), k = int(rnd, 1, 3), [o, m] = thing(rnd, a), P = sh(a, k);
+  return mq(level, form(rnd, `One ${o} costs ${M(a)}. How much do ${cm(10 ** k)} ${m} cost?`, `A store buys ${cm(10 ** k)} ${m} at ${M(a)} each. How much does the store pay?`), P,
     [[sh(a, k - 1), "The point moved one place too few."], [sh(a, k + 1), "The point moved one place too many."], [a, "That is the price of one."]],
     `${M(a)} ${X} ${cm(10 ** k)}: the point moves ${k} place${s(k)} to the right, ${M(P)}.`);
 };
@@ -229,7 +164,7 @@ const esTwo: Gen = (rnd, level) => {
     `${b} rounds to ${t} and ${F(a)} to ${r}: ${t} ${X} ${r} = ${cm(t * r)}.`, 10);
 };
 const esCost: Gen = (rnd, level) => {
-  const a = re(() => { const a = md(rnd, 1.05, 19.95); return (a[0] * 10 ** (2 - a[1])) % 100 !== 50 ? a : undefined; }), m = int(rnd, 3, 9), r = R1(a), [o, ms] = pick(rnd, GOODS), N = who(rnd);
+  const a = re(() => { const a = md(rnd, 3.05, 19.95); return (a[0] * 10 ** (2 - a[1])) % 100 !== 50 ? a : undefined; }), m = int(rnd, 3, 9), r = R1(a), [o, ms] = goods(rnd, a), N = who(rnd);
   return money(nq(level, form(rnd, `A ${o} costs ${M(a)}. About how much do ${m} ${ms} cost? Round the price to the nearest dollar.`, `${N} buys ${m} ${ms} at ${M(a)} each. Round the price to the nearest dollar: about how much does ${N} spend?`), m * r,
     [[m * other1(a), `That rounds ${M(a)} the wrong way: it rounds to $${r}.`], [m + r, "That adds instead of multiplying."], [m * (r + 1), `${M(a)} rounds to $${r}.`]],
     `${M(a)} rounds to $${r}, and ${m} ${X} $${r} = $${m * r}.`, m));
@@ -245,7 +180,7 @@ const esMore: Gen = (rnd, level) => {
   const up = rnd() < 0.5, N = who(rnd);
   const [a, b] = re((): [Dn, number] | undefined => { const a = dd(rnd, 2.1, 9.9, 1), b = int(rnd, 12, 89); return b % 10 && b % 10 !== 5 && (R1(a) > a[0] / 10) === up && (R10(b) > b) === up ? [a, b] : undefined; });
   return tq(level, `${N} estimates ${b} ${X} ${F(a)} as ${R10(b)} ${X} ${R1(a)}. Is the estimate more or less than the exact product?`, MORE[up ? 0 : 1],
-    MORE.filter((_, i) => i !== (up ? 0 : 1)).map((o): TCand => [o, o.startsWith("More") === up ? "The reason is wrong." : "Look at which way each factor was rounded."]),
+    MORE.filter((_, i) => i !== (up ? 0 : 1)).map((o): TCand => [o, o.startsWith("More") === up ? `The reason is wrong: look at how ${b} and ${F(a)} were rounded.` : "Look at which way each factor was rounded."]),
     `${b} was rounded ${up ? "up" : "down"} to ${R10(b)} and ${F(a)} ${up ? "up" : "down"} to ${R1(a)}, so the estimate ${cm(R10(b) * R1(a))} is ${up ? "more" : "less"} than the product.`);
 };
 const esReason: Gen = (rnd, level) => {
@@ -395,36 +330,36 @@ const mmErr: Gen = (rnd, level) => {
 const UN = () => (US ? { d: "miles", m: "pounds", m1: "pound", l: "gallons" } : { d: "kilometers", m: "kilograms", m1: "kilogram", l: "liters" });
 const wwOne: Gen = (rnd, level) => {
   const u = UN(), m = int(rnd, 3, 9), a = re(() => { const a = dd(rnd, 1.5, 9.9, 1); return regroups(a, m) ? a : undefined; }), N = who(rnd), P = mul(W(m), a);
-  return dq(level, form(rnd, `${N} runs ${F(a)} ${u.d} each day. How far does ${N} run in ${m} days?`, `Each bag of rice weighs ${F(a)} ${u.m}. How much do ${m} bags weigh?`, `A jug holds ${F(a)} ${u.l}. How much do ${m} jugs hold?`), P,
+  return dq(level, form(rnd, `${N} runs ${F(a)} ${u.d} each day. How many ${u.d} does ${N} run in ${m} days?`, `Each bag of rice weighs ${F(a)} ${u.m}. How many ${u.m} do ${m} bags weigh?`, `A fish tank holds ${F(a)} ${u.l} of water. How many ${u.l} do ${m} such tanks hold?`), P,
     [sNC(a, m), ...sP(P), sAdd(W(m), a)], how(W(m), a));
 };
 const wwCost: Gen = (rnd, level) => {
   const u = UN(), N = who(rnd), [p, q] = re((): [Dn, Dn] | undefined => { const p = md(rnd, 0.85, 5.95), q = dd(rnd, 1.5, 9.5, 1); return cents(mul(p, q)) ? [p, q] : undefined; }), P = mul(p, q);
-  return mq(level, form(rnd, `Apples cost ${M(p)} per ${u.m1}. How much do ${F(q)} ${u.m} of apples cost?`, `Cheese costs ${M(p)} per ${u.m1}. ${N} buys ${F(q)} ${u.m}. How much does ${N} pay?`), P,
+  return mq(level, form(rnd, `Apples cost ${M(p)} per ${u.m1}. How much do ${F(q)} ${u.m} of apples cost?`, `Carrots cost ${M(p)} per ${u.m1}. ${N} buys ${F(q)} ${u.m}. How much does ${N} pay?`), P,
     [...sP(P), [mul(p, W(fl(q))), `That pays for ${fl(q)} ${u.m} only.`], sAdd(p, q)], howM(q, p));
 };
 const wwTwo: Gen = (rnd, level) => {
-  const u = UN(), k = int(rnd, 6, 24), a = dd(rnd, 0.5, 2.5, 1), m = int(rnd, 3, 9), P = mul(W(k * m), a);
-  return dq(level, form(rnd, `A crate holds ${k} bottles of ${F(a)} ${u.l} each. How much do ${m} crates hold?`, `A truck carries ${m} boxes. Each box has ${k} bags of ${F(a)} ${u.m}. How much does the truck carry?`), P,
-    [[mul(W(k), a), "That is one crate or box only."], [W(k * m), `That counts the bottles or bags: multiply by ${F(a)} too.`], ...sP(P)],
+  const u = UN(), crate = rnd() < 0.5, k = int(rnd, 6, 16), a = dd(rnd, 0.5, 1.9, 1), m = int(rnd, 3, 9), P = mul(W(k * m), a);
+  return dq(level, crate ? `A crate holds ${k} bottles of ${F(a)} ${u.l} each. How many ${u.l} are in ${m} crates?` : `A truck carries ${m} boxes. Each box has ${k} bags of ${F(a)} ${u.m}. How many ${u.m} does the truck carry?`, P,
+    [[mul(W(k), a), `That is one ${crate ? "crate" : "box"} only.`], [W(k * m), `That counts the ${crate ? "bottles" : "bags"}: multiply by ${F(a)} too.`], ...sP(P)],
     `${k} ${X} ${m} = ${k * m}; ${how(W(k * m), a)}`);
 };
 const wwMore: Gen = (rnd, level) => {
   const u = UN(), [k1, a, k2, b] = re((): [number, Dn, number, Dn] | undefined => { const k1 = int(rnd, 12, 30), a = dd(rnd, 1.5, 9.5, 1), k2 = int(rnd, 6, k1 - 1), b = dd(rnd, 1.5, 9.5, 1); return mul(W(k1), a)[0] / 10 ** mul(W(k1), a)[1] > mul(W(k2), b)[0] / 10 ** mul(W(k2), b)[1] + 1 ? [k1, a, k2, b] : undefined; });
   const A = mul(W(k1), a), B = mul(W(k2), b), D = sub(A, B);
-  return dq(level, form(rnd, `A truck carries ${k1} bags of ${F(a)} ${u.m} each. A van carries ${k2} bags of ${F(b)} ${u.m} each. How much more does the truck carry?`, `A truck carries ${k1} bags of ${F(a)} ${u.m} each, and a van carries ${k2} bags of ${F(b)} ${u.m} each. How much more does the truck carry than the van?`), D,
+  return dq(level, form(rnd, `A truck carries ${k1} bags of ${F(a)} ${u.m} each. A van carries ${k2} bags of ${F(b)} ${u.m} each. How many more ${u.m} does the truck carry?`, `A truck carries ${k1} bags of ${F(a)} ${u.m} each, and a van carries ${k2} bags of ${F(b)} ${u.m} each. How many more ${u.m} does the truck carry than the van?`), D,
     [[add(A, B), "That adds; how much more is a difference."], [A, "That is the truck's load only."], ...sP(D)],
     `${mx(W(k1), a)} = ${F(A)} and ${mx(W(k2), b)} = ${F(B)}; ${F(A)} − ${F(B)} = ${F(D)}.`);
 };
 const wwLeft: Gen = (rnd, level) => {
-  const u = UN(), N = who(rnd), [t, m, a] = re((): [Dn, number, Dn] | undefined => { const t = dd(rnd, 40.1, 95.9, 1), m = int(rnd, 3, 9), a = dd(rnd, 1.5, 6.5, 1), r = sub(t, mul(W(m), a)); return r[0] > 0 ? [t, m, a] : undefined; }), U = mul(W(m), a), L = sub(t, U);
-  return dq(level, form(rnd, `A tank holds ${F(t)} ${u.l} of water. ${N} fills ${m} jugs of ${F(a)} ${u.l} from it. How much water is left in the tank?`, `A tank has ${F(t)} ${u.l} of water. ${N} fills ${m} jugs of ${F(a)} ${u.l} each from the tank. How much water is left?`), L,
-    [[sub(t, a), "That takes away one jug only."], [U, "That is the water used, not what is left."], [add(t, U), "That adds the water used."]],
+  const u = UN(), N = who(rnd), [t, m, a] = re((): [Dn, number, Dn] | undefined => { const t = dd(rnd, 40.1, 95.9, 1), m = int(rnd, 3, 9), a = dd(rnd, 1.5, 4.9, 1), r = sub(t, mul(W(m), a)); return r[0] > 0 ? [t, m, a] : undefined; }), U = mul(W(m), a), L = sub(t, U);
+  return dq(level, form(rnd, `A tank holds ${F(t)} ${u.l} of water. ${N} fills ${m} buckets with ${F(a)} ${u.l} each from it. How many ${u.l} are left in the tank?`, `A tank has ${F(t)} ${u.l} of water. ${N} fills ${m} buckets from the tank, ${F(a)} ${u.l} in each. How many ${u.l} are left?`), L,
+    [[sub(t, a), "That takes away one bucket only."], [U, "That is the water used, not what is left."], [add(t, U), "That adds the water used."]],
     `${mx(W(m), a)} = ${F(U)}, and ${F(t)} − ${F(U)} = ${F(L)}.`);
 };
 const wwTimes: Gen = (rnd, level) => {
   const u = UN(), a = dd(rnd, 1.5, 9.5, 1), b = int(rnd, 12, 25), B = mul(W(b), a), D = mul(W(b - 1), a);
-  return dq(level, form(rnd, `A small tank holds ${F(a)} ${u.l}. A big tank holds ${b} times as much. How much more does the big tank hold?`, `A puppy weighs ${F(a)} ${u.m}. A pony weighs ${b} times as much. How much more does the pony weigh?`), D,
+  return dq(level, form(rnd, `A small tank holds ${F(a)} ${u.l}. A big tank holds ${b} times as much. How many more ${u.l} does the big tank hold?`, `A small rock weighs ${F(a)} ${u.m}. A big rock weighs ${b} times as much. How many more ${u.m} does the big rock weigh?`), D,
     [[B, "That is the big one's amount; subtract the small one's."], [add(B, a), "That adds the small one's amount; subtract it."], ...sP(D)],
     `${mx(W(b), a)} = ${F(B)}, and ${F(B)} − ${F(a)} = ${F(D)}.`);
 };
@@ -526,7 +461,7 @@ const gdParts: Gen = (rnd, level) => {
   const [a, b] = g1(rnd), p: Dn = nm([(a - 10) * b, 2]);
   return dq(level, `In the grids for ${mx(T(a), T(b))}, the green part of the first square is ${F(T(b))}. How much is the green part of the second square?`, p,
     [[T(a - 10), "That is the blue part of the second square."], [nm([a * b, 2]), "That is both squares."], ...sP(p)],
-    `The second square has ${a - 10} blue columns and ${b} yellow rows: ${(a - 10) * b} hundredths, ${F(p)}.`, { pic: grid(a, b) });
+    `The second square has ${a - 10} blue column${s(a - 10)} and ${b} yellow rows: ${(a - 10) * b} hundredths, ${F(p)}.`, { pic: grid(a, b) });
 };
 const gdMiss: Gen = (rnd, level) => {
   const [a, b] = g1(rnd), P: Dn = nm([a * b, 2]);
@@ -678,18 +613,18 @@ const moCmp: Gen = (rnd, level) => {
 
 // ======================= 4.9.1 money word problems =======================
 const mwOne: Gen = (rnd, level) => {
-  const m = int(rnd, 4, 9), a = re(() => { const a = md(rnd, 2.05, 49.95); return ctOK(m, a) ? a : undefined; }), [o, ms] = pick(rnd, GOODS), N = who(rnd), P = mul(W(m), a);
+  const m = int(rnd, 4, 9), a = re(() => { const a = md(rnd, 3.05, 49.95); return ctOK(m, a) ? a : undefined; }), [o, ms] = goods(rnd, a), N = who(rnd), P = mul(W(m), a);
   return mq(level, form(rnd, `${N} buys ${m} ${ms} at ${M(a)} each. How much does ${N} spend?`, `One ${o} costs ${M(a)}. What is the cost of ${m} ${ms}?`), P, [sCt(m, a), sNC(a, m), sAdd(W(m), a)], howM(W(m), a));
 };
 const hoursPay = (rnd: Rnd, lo: number, hi: number) => re((): [Dn, Dn] | undefined => { const r = md(rnd, lo, hi), h = dd(rnd, 1.5, 8.5, 1); return cents(mul(r, h)) ? [r, h] : undefined; });
 const mwHour: Gen = (rnd, level) => {
-  const [r, h] = hoursPay(rnd, 2.05, 14.95), N = who(rnd), P = mul(r, h);
-  return mq(level, form(rnd, `A bike rents for ${M(r)} an hour. ${N} rents it for ${F(h)} hours. How much does ${N} pay?`, `${N} earns ${M(r)} an hour babysitting and works ${F(h)} hours. How much does ${N} earn?`, `Parking costs ${M(r)} an hour. How much does it cost to park for ${F(h)} hours?`), P,
+  const [r, h] = hoursPay(rnd, 2.05, 14.95), N = who(rnd), P = mul(r, h), work = r[0] / 10 ** r[1] > 7;
+  return mq(level, form(rnd, `A bike rents for ${M(r)} an hour. ${N} rents it for ${F(h)} hours. How much does ${N} pay?`, work ? `${N} earns ${M(r)} an hour babysitting and works ${F(h)} hours. How much does ${N} earn?` : `Parking costs ${M(r)} an hour. How much does it cost to park for ${F(h)} hours?`), P,
     [[mul(r, W(fl(h))), `That pays for ${fl(h)} hours only.`], ...sP(P), sAdd(r, h)], howM(h, r));
 };
 const mwTimes: Gen = (rnd, level) => {
-  const [a, t] = re((): [Dn, Dn] | undefined => { const a = md(rnd, 4.05, 39.95), t = dd(rnd, 1.5, 4.5, 1); return cents(mul(a, t)) ? [a, t] : undefined; }), P = mul(t, a);
-  return mq(level, form(rnd, `A cap costs ${M(a)}. A jacket costs ${F(t)} times as much. What does the jacket cost?`, `A small pizza costs ${M(a)}. A party tray costs ${F(t)} times as much. How much is the party tray?`), P,
+  const [a, t] = re((): [Dn, Dn] | undefined => { const a = md(rnd, 5.05, 24.95), t = dd(rnd, 1.5, 4.5, 1); return cents(mul(a, t)) ? [a, t] : undefined; }), P = mul(t, a), cap = a[0] / 10 ** a[1] > 12;
+  return mq(level, cap ? `A cap costs ${M(a)}. A jacket costs ${F(t)} times as much. What does the jacket cost?` : `A small pizza costs ${M(a)}. A party tray costs ${F(t)} times as much. How much is the party tray?`, P,
     [[mul(W(fl(t)), a), `That is only ${fl(t)} times as much.`], sAdd(t, a), ...sP(P)], howM(t, a));
 };
 const mwTwo: Gen = (rnd, level) => {
@@ -699,8 +634,8 @@ const mwTwo: Gen = (rnd, level) => {
     `${m1} ${X} ${M(a)} = ${M(A)} and ${m2} ${X} ${M(b)} = ${M(B)}; ${M(A)} + ${M(B)} = ${M(S)}.`);
 };
 const mwChange: Gen = (rnd, level) => {
-  const [B, m, a] = re((): [number, number, Dn] | undefined => { const B = pick(rnd, [20, 50, 100]), m = int(rnd, 2, 6), a = md(rnd, 2.05, 24.95), r = sub(W(B), mul(W(m), a)); return r[0] > 0 && ctOK(m, a) ? [B, m, a] : undefined; });
-  const [, ms] = pick(rnd, GOODS), N = who(rnd), U = mul(W(m), a), L = sub(W(B), U);
+  const [B, m, a] = re((): [number, number, Dn] | undefined => { const m = int(rnd, 2, 6), a = md(rnd, 3.05, 24.95), c = mul(W(m), a), v = c[0] / 10 ** c[1], B = v < 20 ? 20 : v < 50 ? 50 : 100; return v < 100 && ctOK(m, a) ? [B, m, a] : undefined; });
+  const [, ms] = goods(rnd, a), N = who(rnd), U = mul(W(m), a), L = sub(W(B), U);
   return mq(level, form(rnd, `${N} pays with $${B} for ${m} ${ms} at ${M(a)} each. How much change does ${N} get?`, `${N} buys ${m} ${ms} at ${M(a)} each and pays with $${B}. How much change does ${N} get?`), L,
     [[sub(W(B), a), "That subtracts the price of one only."], [U, "That is the cost, not the change."], [sub(W(B), sCt(m, a)[0] as Dn), `That forgets the dollars in the cents of ${m} ${X} ${M(a)}.`]],
     `${m} ${X} ${M(a)} = ${M(U)}, and $${B} − ${M(U)} = ${M(L)}.`);
@@ -727,7 +662,7 @@ const msDeliv: Gen = (rnd, level) => {
     `${m} ${X} ${M(a)} = ${M(S)}, and ${M(S)} + ${M(c)} = ${M(Tt)}.`);
 };
 const msPack: Gen = (rnd, level) => {
-  const [a, m, c] = re((): [Dn, number, Dn] | undefined => { const a = md(rnd, 0.85, 3.95), m = int(rnd, 6, 12), c = md(rnd, 2.05, 30), S = mul(W(m), a), d = sub(S, c); return d[0] > 0 && d[0] / 10 ** d[1] > 0.5 && c[0] / 10 ** c[1] > a[0] / 10 ** a[1] * 2 ? [a, m, c] : undefined; });
+  const [a, m, c] = re((): [Dn, number, Dn] | undefined => { const a = md(rnd, 0.85, 3.95), m = int(rnd, 6, 12), S = mul(W(m), a), v = S[0] / 10 ** S[1], c = md(rnd, v * 0.6, v * 0.9), d = sub(S, c); return d[0] / 10 ** d[1] > 0.5 ? [a, m, c] : undefined; });
   const S = mul(W(m), a), D = sub(S, c);
   return mq(level, `Single pens cost ${M(a)} each. A pack of ${m} pens costs ${M(c)}. How much is saved by buying the pack instead of ${m} single pens?`, D,
     [[S, "That is the cost of the single pens."], [sub(c, a), "That compares the pack with one pen only."], [add(S, c), "That adds; the saving is a difference."]],
@@ -736,7 +671,7 @@ const msPack: Gen = (rnd, level) => {
 const msHours: Gen = (rnd, level) => {
   const [r, h1, h2] = re((): [Dn, Dn, Dn] | undefined => { const r = md(rnd, 8.05, 15.95), h1 = dd(rnd, 1.5, 6.5, 1), h2 = dd(rnd, 1.5, 6.5, 1); return cents(mul(r, add(h1, h2))) && cents(mul(r, h1)) ? [r, h1, h2] : undefined; }), N = who(rnd), H = add(h1, h2), P = mul(r, H);
   return mq(level, `${N} works ${F(h1)} hours on Saturday and ${F(h2)} hours on Sunday and earns ${M(r)} an hour. How much does ${N} earn in all?`, P,
-    [[mul(r, h1), "That is Saturday only."], [add(H, r), "That adds the pay to the hours."], ...sP(P)],
+    [[mul(r, h1), "That is Saturday only."], [add(H, r), "Hours and dollars cannot be added: multiply."], ...sP(P)],
     `${F(h1)} + ${F(h2)} = ${F(H)} hours, and ${mm(H, r)} = ${M(P)}.`);
 };
 const msClub: Gen = (rnd, level) => {
@@ -775,27 +710,6 @@ const T4 = {
   mw: Q6(mwOne, mwHour, mwTimes, mwTwo, mwChange, mwMore),
   ms: Q6(msSave, msDeliv, msPack, msHours, msClub, msWeeks),
 };
-const IM: Record<keyof typeof T4, IntroPart[]> = {
-  pe: I("Powers of ten with exponents", "10 to the third power, written with the small 3, is 10 times 10 times 10, which is 1,000: the exponent says how many tens are multiplied, not a factor. Multiplying a decimal by 10 to a power moves its point that many places to the right. 6.207 times 10 squared is 620.7. When the digits run out, write zeros: 0.58 times 10 to the fifth is 58,000. Writing zeros after the digits does not move the point. To find the exponent, count the places the point moved. With two products, find each one, then add.", "8.316 times 10 to the fourth: the point moves 4 places, 83,160."),
-  pt: I("Multiply by 10, 100 and 1,000", "Multiplying by 10 moves each digit one place to the left, so the decimal point moves one place to the right. 100 moves it two places and 1,000 three places: count the zeros. 52.614 times 100 is 5,261.4. 0.0086 times 1,000 is 8.6. When the digits run out, write zeros. Writing zeros after the digits, as in 52.6140, does not change the number. Times 10, then times 100, is times 1,000 in all. To check a product, count how far the point moved.", "$0.85 times 1,000 is $850."),
-  pm: I("Find the missing number", "To find a missing factor, think about how far the point moved. 7.06 times what is 70,600? The point moved 4 places, so the factor is 10,000. What times 100 is 0.62? Going back, move the point 2 places to the left: 0.0062. When both sides have powers of ten, find the value of the side you know first: 5.6 times 10 cubed is 5,600, and 56 times 100 is 5,600 too. If part of the change is given, the blank is the rest.", "80.4 times 10 squared equals what times 10 to the fourth? 8,040 is 0.804 times 10,000."),
-  es: I("Estimate products", "To estimate a product of a whole number and a decimal, round the decimal to the nearest whole number, and round a two-digit number to the nearest ten. 9 times 6.7 is about 9 times 7, which is 63. 63 times 8.2 is about 60 times 8, 480. A product is between the products of the whole numbers around the decimal: 9 times 6.7 is between 54 and 63. If both factors are rounded up, the estimate is more than the exact product; if both are rounded down, it is less. An estimate also shows where the point goes.", "A $6.85 shirt, 4 of them: about 4 times $7, which is $28."),
-  bk: I("Multiply with blocks", "Blocks show decimals: a flat is one whole, a rod is one tenth and a small cube is one hundredth. 5 times 0.38 is 5 groups of 3 rods and 8 small cubes: 15 rods and 40 small cubes. Regroup: 40 hundredths are 4 tenths, so there are 19 tenths, which is 1 whole and 9 tenths, 1.9. On decimal squares, each square is one whole: shade the decimal on each of 5 squares and count. 15 tenths are 1.5, not 15. To find how many groups, count how many times the decimal fits.", "7 groups of 0.15 are 7 tenths and 35 hundredths, so 1.05."),
-  ar: I("Area models with decimals", "An area model splits the factors. For 56 times 3.4, put 50 and 6 at the side and 3 and 0.4 on top. The four parts are 50 times 3, 150; 50 times 0.4, 20; 6 times 3, 18; and 6 times 0.4, 2.4. Their sum is the product: 190.4. A tenths part times a whole number is tenths: 6 times 0.4 is 24 tenths, 2.4. A number missing on top is a part divided by the number at the side. To check a model, multiply each side number by each top number.", "58 times 0.67: 30, 3.5, 4.8 and 0.56 make 38.86."),
-  m1: I("A decimal times a one-digit number", "Multiply as if there were no point, then count decimal places. For 7 times 6.374, 7 times 6,374 is 44,618, and 6.374 has 3 decimal places, so the product is 44.618. Regroup as with whole numbers: add the regrouped digit after multiplying the next place. An estimate checks the point: 7 times 6.374 is about 7 times 6, 42. A missing digit is found by trying the digits that make the product true.", "8 times 72.65: 8 times 7,265 is 58,120; 2 places give 581.2."),
-  mm: I("A decimal times a multi-digit number", "Multiply the whole numbers with the standard algorithm, then place the point. For 86 times 5.07: 86 times 507 is 3,042 plus 40,560, which is 43,602. 5.07 has 2 decimal places, so the product is 436.02. The tens row ends in 0 because it multiplies by tens. A known product helps: 86 times 507 is 43,602, so 86 times 50.7 is 4,360.2. Check the point with an estimate: 90 times 5 is 450.", "604 times 3.8: 604 times 38 is 22,952; one place gives 2,295.2."),
-  ww: I("Word problems", "Equal groups are multiplied: the number of groups times the amount in each. 6 boxes of 2.75 each hold 16.5 in all. A price per unit times the amount gives the cost. With three numbers, multiply two of them first. To compare two loads, find each one, then subtract. For what is left, subtract what is used from what there was. Times as many means multiply; how much more is that product minus the smaller amount.", "A tank of 98.6, minus 4 jugs of 7.25: 4 times 7.25 is 29, and 69.6 is left."),
-  dp: I("The Distributive Property", "Split a decimal into a whole number and a decimal, multiply each part, then add: 6 times 4.7 is 6 times 4, 24, plus 6 times 0.7, 4.2, which is 28.2. Every part is multiplied by 6. A decimal close to a whole number can be found by subtracting: 6 times 4.99 is 6 times 5, 30, minus 6 times 0.01, 0.06, which is 29.94. A decimal with hundredths splits into three parts: 6 times 4.75 is 24 plus 4.2 plus 0.3.", "4 times 8.35: 32 plus 1.2 plus 0.2 is 33.4."),
-  gr: I("Multiply on a grid", "A grid of 100 small squares is one whole: each column is one tenth, each row is one tenth, and each small square is one hundredth. To show 0.3 times 0.8, shade 3 columns blue and 8 rows yellow. Where they overlap is green: 3 times 8 is 24 small squares, so the product is 0.24. A tenth of a tenth is a hundredth, so the product is less than both factors. To compare products, find each one.", "0.5 times 0.6: 30 green squares, 0.3."),
-  gd: I("Grids for decimals greater than 1", "For 1.3 times 0.6, use two grids, each one whole. Shade 13 blue columns: one whole square and 3 columns of the next. Shade 6 yellow rows on both. The green part of the first square is 1 times 0.6, which is 0.6; the second has 3 times 6, 18 small squares. In all, 78 hundredths: 0.78. So 1.3 times 0.6 is 0.6 and 0.18 more. Without grids, 13 times 6 is 78, and 2 places give 0.78.", "1.8 times 0.9: 0.9 and 0.72 more, 1.62."),
-  av: I("Area models for two decimals", "Split each decimal into wholes and tenths. For 3.7 times 2.4, put 3 and 0.7 at the side and 2 and 0.4 on top. The parts are 3 times 2, 6; 3 times 0.4, 1.2; 0.7 times 2, 1.4; and 0.7 times 0.4, 0.28, because tenths times tenths are hundredths. The sum is 8.88. A number missing on top is a part divided by the side number. Check each part to find a mistake.", "5.6 times 1.3: 5, 1.5, 0.6 and 0.18 make 7.28."),
-  dd: I("Two decimals", "Multiply as if there were no points, then give the product as many decimal places as the factors have in all. For 6.3 times 8.6, 63 times 86 is 5,418, and the factors have 2 places: 54.18. Every part counts: 6 times 8 and 0.3 times 0.6 are not enough, because 6 times 0.6 and 0.3 times 8 are missing. Estimate to check: 6 times 9 is 54. To compare products, find each one.", "0.7 times 5.4: 7 times 54 is 378, so 3.78."),
-  dt: I("Products to thousandths", "Tenths times hundredths are thousandths. For 0.4 times 0.69, 4 times 69 is 276, and the factors have 3 decimal places: 0.276. A product may need a zero after the point: 0.2 times 0.31 is 0.062. Properties make it easier: factors can be multiplied in any order and grouped in any way. 0.25 times 7.163 times 4 is 0.25 times 4, 1, times 7.163. Count the places to check a product.", "3.47 times 0.8: 347 times 8 is 2,776, so 2.776."),
-  np: I("Where does the point go?", "Use a whole-number product and count places: 67 times 13 is 871, so 6.7 times 1.3 is 8.71, and 0.67 times 1.3 is 0.871. Or estimate: 6.7 times 1.3 is about 7 times 1, so 8.71 makes sense, not 87.1. Multiplying by a number greater than 1 gives more than the other factor; by a number less than 1, less. 0.8 times 45.5 is less than 45.5.", "38 times 27 is 1,026, so 3.8 times 2.7 is 10.26."),
-  mo: I("Multiply money", "Multiply money like decimals with two places, then write dollars and cents. 7 times $3.65: 7 times 365 cents is 2,555 cents, $25.55. Regroup cents into dollars: 7 times 65 cents is 455 cents, which is $4.55. A decimal times money works the same way: 1.5 times $9.60 is $14.40. Half of an amount is 0.5 times it. Check with an estimate: 7 times $4 is $28.", "23 times $4.15: 23 times 415 is 9,545, so $95.45."),
-  mw: I("Money word problems", "Find what is multiplied: a price times how many, or a rate per hour times the hours. 8 tickets at $11.45 cost 8 times $11.45, which is $91.60. 3.5 hours at $7.80 an hour is $27.30. Times as much means multiply the price. For two purchases, find each cost and add. Change is the money paid minus the cost. How much more is a difference.", "A $50 bill for 4 games at $9.35: $37.40, so $12.60 change."),
-  ms: I("Money in more than one step", "Plan the steps. Saving $6.25 a week for 7 weeks is $43.75; spending $15.80 leaves $27.95. Add a fee after multiplying. To find a saving, find the cost of buying one at a time, then subtract the pack price. Add hours first, then multiply by the pay per hour. With a budget, subtract each cost. Check each step with an estimate.", "3 shirts at $12.65 and 2 caps at $8.40 from $60: $37.95 and $16.80, so $5.25 is left."),
-};
 /** No decimal and no whole number of 100 or more written in an introduction is one of the chapter's answers (money
  * and commas left out). */
 const ban = (parts: IntroPart[], quiz: GkChapter["quiz"]): GkChapter["quiz"] => {
@@ -803,11 +717,20 @@ const ban = (parts: IntroPart[], quiz: GkChapter["quiz"]): GkChapter["quiz"] => 
   const bad = (q: Question) => w.has(q.answer.replace(/[$,]/g, ""));
   return (rnd) => re(() => { const qs = quiz(rnd); return qs.some(bad) ? undefined : qs; });
 };
-const IU = I("Word problems", "Equal groups are multiplied: the number of groups times the amount in each. 6 boxes of 2.75 each hold 16.5 in all. A price per unit times the amount gives the cost. With three numbers, multiply two of them first. To compare two loads, find each one, then subtract. For what is left, subtract what is used from what there was. Times as many means multiply; how much more is that product minus the smaller amount.", "A tank of 98.6, minus 4 jugs of 7.25: 4 times 7.25 is 29, and 69.6 is left.");
 const usQuiz = (quiz: GkChapter["quiz"]): GkChapter["quiz"] => (rnd) => { US = true; try { return quiz(rnd); } finally { US = false; } };
 let J = 60;
-const CH = (id: string, k: keyof typeof T4): GkChapter => { J++; return C(id, IM[k], ban(IM[k], by(J, T4[k]))); };
-const CU = (id: string, k: keyof typeof T4): GkChapter => { J++; return { ...C(id, IM[k], ban(IM[k], by(J, T4[k]))), us: { intro: IU, quiz: C(id, IU, usQuiz(ban(IU, by(J + 3, T4[k])))).quiz } }; };
+type Key = keyof typeof T4;
+/** Each of these makers reads the seed with a stride of its own: with the same one, two questions of a lesson would get the same numbers. */
+const one = (intro: IntroPart[], n: number, f: (rnd: Rnd) => Question) => ownOne(intro, (rnd) => mute(f(() => { for (let i = 1; i < n; i++) rnd(); return rnd(); })));
+/** A chapter: its introduction (intro04.ts), its questions without those the introduction works out, its extra ones (extra04.ts). */
+const CH = (id: string, k: Key): GkChapter => {
+  J++;
+  const i = INTRO4[k], third = THIRD4[k];
+  return { ...C(id, i, own(i, by(J, T4[k]))), extra: one(i, 2 + (J % 7), EXTRA4[k]), ...(third ? { third: Object.fromEntries(Object.entries(third).map(([l, f], n) => [l, one(i, 9 + 3 * n + (J % 3), f)])) } : {}) };
+};
+/** The same with a US version. */
+const CU = (id: string, k: Key): GkChapter => { const m = CH(id, k), i = INTRO4_US; return { ...m, us: { intro: i, quiz: C(id, i, usQuiz(own(i, by(J + 3, T4[k])))).quiz, extra: one(i, 5 + (J % 7), EXTRA4_US) } }; };
+
 export const CHAPTERS: GkChapter[] = [
   CH("4.1.1", "pe"), CH("4.1.2", "pt"), CH("4.1.3", "pm"),
   CH("4.2.1", "es"),
@@ -820,4 +743,5 @@ export const CHAPTERS: GkChapter[] = [
   CH("4.9.1", "mw"), CH("4.9.2", "ms"),
 ];
 // what the next decimal Topics use too (Topic 6)
-export { add, ban, cat, type Dn, type DC, dd, dq, F, fl, GOODS, M, md, mq, mul, nm, pl, sh, sub, W };
+export { ban };
+export { add, cat, type Dn, type DC, dd, dq, F, fl, M, md, mq, mul, nm, pl, sh, sub, W } from "./dec04";

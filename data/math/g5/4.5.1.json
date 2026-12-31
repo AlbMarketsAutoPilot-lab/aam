@@ -6,12 +6,56 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Multiply on a grid",
-      "text": "A grid of 100 small squares is one whole: each column is one tenth, each row is one tenth, and each small square is one hundredth. To show 0.3 times 0.8, shade 3 columns blue and 8 rows yellow. Where they overlap is green: 3 times 8 is 24 small squares, so the product is 0.24. A tenth of a tenth is a hundredth, so the product is less than both factors. To compare products, find each one."
+      "heading": "A part of a part",
+      "text": "What is 0.3 × 0.8? It means 3 tenths of 8 tenths: a part of a part. So the product must be small, smaller than both factors. A grid shows how small."
     },
     {
-      "heading": "Example",
-      "text": "0.5 times 0.6: 30 green squares, 0.3."
+      "heading": "The grid",
+      "text": "The big square is one whole. It has 10 columns and 10 rows, so each column is one tenth, and each row is one tenth, too. The 100 small squares are hundredths.",
+      "pic": {
+        "kind": "mgrid",
+        "a": 3,
+        "b": 8
+      }
+    },
+    {
+      "heading": "Example 1: Color and count",
+      "text": "0.3 × 0.8\n1. Color 3 columns blue. That is 0.3.\n2. Color 8 rows yellow. That is 0.8.\n3. Where both colors meet, the squares are green: 3 × 8 = 24 small squares.\n4. Each small square is one hundredth, so 0.3 × 0.8 = **0.24**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: The zero at the end",
+      "text": "0.5 × 0.6 makes 30 green squares. 30 hundredths are 0.30, the same as **0.3**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Only a few squares",
+      "text": "0.2 × 0.4 makes 8 green squares. 8 hundredths are **0.08**, not 0.8. The zero after the point shows that there are no full tenths.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: What has no color?",
+      "text": "On the grid for 0.3 × 0.8, how much of the square has no color at all?\n1. 3 columns are blue, so 7 columns have no blue.\n2. 8 rows are yellow, so 2 rows have no yellow.\n3. A square without color must be in one of the 7 columns and in one of the 2 rows: 7 × 2 = 14 small squares.\n4. That is **0.14** of the whole square.\nIt is not 1 − 0.24. That would be everything that is not green, and it still has blue and yellow squares in it.",
+      "kind": "example"
+    },
+    {
+      "heading": "Blue, yellow, green or no color",
+      "text": "Look at the four kinds of squares in the picture: 24 are green, 6 are only blue, 56 are only yellow, and 14 have no color. Together they make 100. Can you find each kind?"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- The small squares are hundredths. 24 of them are 0.24, not 2.4.\n- Do not add the columns and the rows. 3 columns and 8 rows do not have 11 green squares.\n- \"Times\" does not always make a number greater. A part of a part is smaller.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Compare the product with both factors. 0.24 is less than 0.3 and less than 0.8. If your product is greater than one of them, look at the point again.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Tenths times tenths are hundredths.\n- The green squares show the product.\n- The product of two numbers less than 1 is less than each of them.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -20,144 +64,144 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "The blue columns show 0.8 and the yellow rows show 0.2. What is 0.8 × 0.2?",
-          "answer": "0.16",
+          "question": "The blue columns show 0.8 and the yellow rows show 0.7. What is 0.8 × 0.7?",
+          "answer": "0.56",
           "wrong": [
             {
-              "option": "1.6",
-              "text": "That counts the green squares as tenths: each small square is one hundredth. The green overlap has 8 × 2 = 16 small squares: 0.16."
+              "option": "5.6",
+              "text": "That counts the green squares as tenths: each small square is one hundredth. The green overlap has 8 × 7 = 56 small squares: 0.56."
             },
             {
-              "option": "1",
-              "text": "That adds the factors. The green overlap has 8 × 2 = 16 small squares: 0.16."
+              "option": "1.5",
+              "text": "That adds the factors. The green overlap has 8 × 7 = 56 small squares: 0.56."
             },
             {
-              "option": "0.17",
-              "text": "That is 0.01 too much. The green overlap has 8 × 2 = 16 small squares: 0.16."
+              "option": "0.57",
+              "text": "That is 0.01 too much. The green overlap has 8 × 7 = 56 small squares: 0.56."
             }
           ],
-          "right": "0.16. The green overlap has 8 × 2 = 16 small squares: 0.16.",
+          "right": "0.56. The green overlap has 8 × 7 = 56 small squares: 0.56.",
           "pic": {
             "kind": "mgrid",
             "a": 8,
-            "b": 2
+            "b": 7
           }
         },
         {
           "level": "easy",
           "points": 1,
           "question": "The grid shows which multiplication?",
-          "answer": "0.2 × 0.8",
+          "answer": "0.2 × 0.9",
           "wrong": [
             {
-              "option": "0.2 × 0.08",
-              "text": "Each yellow row is one tenth, so 8 rows are 0.8. 2 blue columns are 0.2, 8 yellow rows are 0.8: 0.2 × 0.8."
+              "option": "0.2 × 0.09",
+              "text": "Each yellow row is one tenth, so 9 rows are 0.9. 2 blue columns are 0.2, 9 yellow rows are 0.9: 0.2 × 0.9."
             },
             {
-              "option": "2 × 8",
-              "text": "The columns and rows are tenths of one whole: 0.2 and 0.8. 2 blue columns are 0.2, 8 yellow rows are 0.8: 0.2 × 0.8."
+              "option": "2 × 9",
+              "text": "The columns and rows are tenths of one whole: 0.2 and 0.9. 2 blue columns are 0.2, 9 yellow rows are 0.9: 0.2 × 0.9."
             },
             {
-              "option": "0.2 + 0.8",
-              "text": "The green overlap shows a product, not a sum. 2 blue columns are 0.2, 8 yellow rows are 0.8: 0.2 × 0.8."
+              "option": "0.2 + 0.9",
+              "text": "The green overlap shows a product, not a sum. 2 blue columns are 0.2, 9 yellow rows are 0.9: 0.2 × 0.9."
             }
           ],
-          "right": "0.2 × 0.8. 2 blue columns are 0.2, 8 yellow rows are 0.8: 0.2 × 0.8.",
+          "right": "0.2 × 0.9. 2 blue columns are 0.2, 9 yellow rows are 0.9: 0.2 × 0.9.",
           "pic": {
             "kind": "mgrid",
             "a": 2,
-            "b": 8
+            "b": 9
           }
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "A grid shows 0.2 × 0.3. How many small squares are in the green overlap?",
-          "answer": "6",
+          "question": "How many small squares are in the green overlap of a grid for 0.4 × 0.2?",
+          "answer": "8",
           "wrong": [
             {
+              "option": "6",
+              "text": "That adds the columns and the rows. 4 columns and 2 rows overlap in 4 × 2 = 8 small squares."
+            },
+            {
+              "option": "7",
+              "text": "That is 1 too little. 4 columns and 2 rows overlap in 4 × 2 = 8 small squares."
+            },
+            {
               "option": "5",
-              "text": "That adds the columns and the rows. 2 columns and 3 rows overlap in 2 × 3 = 6 small squares."
-            },
-            {
-              "option": "20",
-              "text": "That is all of the 2 blue columns. 2 columns and 3 rows overlap in 2 × 3 = 6 small squares."
-            },
-            {
-              "option": "30",
-              "text": "That is all of the 3 yellow rows. 2 columns and 3 rows overlap in 2 × 3 = 6 small squares."
+              "text": "That is 3 too little. 4 columns and 2 rows overlap in 4 × 2 = 8 small squares."
             }
           ],
-          "right": "6. 2 columns and 3 rows overlap in 2 × 3 = 6 small squares.",
+          "right": "8. 4 columns and 2 rows overlap in 4 × 2 = 8 small squares.",
           "shuffle": true
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "Use the grid. What number makes this true? 0.8 × ___ = 0.72",
-          "answer": "0.9",
+          "question": "Use the grid to find the missing factor: 0.3 × ___ = 0.18",
+          "answer": "0.6",
           "wrong": [
             {
-              "option": "0.09",
-              "text": "Each yellow row is one tenth, so 9 rows are 0.9. 0.8 × 0.9 = 0.72."
+              "option": "0.06",
+              "text": "Each yellow row is one tenth, so 6 rows are 0.6. 0.3 × 0.6 = 0.18."
             },
             {
-              "option": "9",
-              "text": "9 rows of the grid are 0.9, not 9. 0.8 × 0.9 = 0.72."
+              "option": "0.18",
+              "text": "That is the product, not the missing factor. 0.3 × 0.6 = 0.18."
             },
             {
-              "option": "1",
-              "text": "That is 0.1 too much. 0.8 × 0.9 = 0.72."
+              "option": "6",
+              "text": "6 rows of the grid are 0.6, not 6. 0.3 × 0.6 = 0.18."
             }
           ],
-          "right": "0.9. 0.8 × 0.9 = 0.72.",
+          "right": "0.6. 0.3 × 0.6 = 0.18.",
           "pic": {
             "kind": "mgrid",
-            "a": 8,
-            "b": 9
+            "a": 3,
+            "b": 6
           }
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "How much more is 0.6 × 0.9 than 0.8 × 0.2?",
-          "answer": "0.38",
+          "question": "How much greater is 0.7 × 0.4 than 0.3 × 0.2?",
+          "answer": "0.22",
           "wrong": [
             {
-              "option": "0.7",
-              "text": "That adds the products; find the difference. 0.6 × 0.9 = 0.54 and 0.8 × 0.2 = 0.16; the difference is 0.38."
+              "option": "0.022",
+              "text": "The decimal point is one place too far to the left. 0.7 × 0.4 = 0.28 and 0.3 × 0.2 = 0.06; the difference is 0.22."
             },
             {
-              "option": "0.54",
-              "text": "That is the first product only. 0.6 × 0.9 = 0.54 and 0.8 × 0.2 = 0.16; the difference is 0.38."
+              "option": "0.21",
+              "text": "That is 0.01 too little. 0.7 × 0.4 = 0.28 and 0.3 × 0.2 = 0.06; the difference is 0.22."
             },
             {
-              "option": "3.8",
-              "text": "The decimal point is one place too far to the right. 0.6 × 0.9 = 0.54 and 0.8 × 0.2 = 0.16; the difference is 0.38."
+              "option": "0.34",
+              "text": "That adds the products; find the difference. 0.7 × 0.4 = 0.28 and 0.3 × 0.2 = 0.06; the difference is 0.22."
             }
           ],
-          "right": "0.38. 0.6 × 0.9 = 0.54 and 0.8 × 0.2 = 0.16; the difference is 0.38."
+          "right": "0.22. 0.7 × 0.4 = 0.28 and 0.3 × 0.2 = 0.06; the difference is 0.22."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "Which product is the least?",
-          "answer": "0.2 × 0.8",
+          "question": "Which product is the greatest?",
+          "answer": "0.6 × 0.9",
           "wrong": [
             {
-              "option": "0.6 × 0.5",
-              "text": "0.6 × 0.5 = 0.3. 0.2 × 0.8 = 0.16, the least of the four."
+              "option": "0.6 × 0.7",
+              "text": "0.6 × 0.7 = 0.42. 0.6 × 0.9 = 0.54, the greatest of the four."
             },
             {
-              "option": "0.9 × 0.3",
-              "text": "0.9 × 0.3 = 0.27. 0.2 × 0.8 = 0.16, the least of the four."
+              "option": "0.8 × 0.4",
+              "text": "0.8 × 0.4 = 0.32. 0.6 × 0.9 = 0.54, the greatest of the four."
             },
             {
-              "option": "0.7 × 0.5",
-              "text": "0.7 × 0.5 = 0.35. 0.2 × 0.8 = 0.16, the least of the four."
+              "option": "0.7 × 0.2",
+              "text": "0.7 × 0.2 = 0.14. 0.6 × 0.9 = 0.54, the greatest of the four."
             }
           ],
-          "right": "0.2 × 0.8. 0.2 × 0.8 = 0.16, the least of the four."
+          "right": "0.6 × 0.9. 0.6 × 0.9 = 0.54, the greatest of the four."
         }
       ]
     }

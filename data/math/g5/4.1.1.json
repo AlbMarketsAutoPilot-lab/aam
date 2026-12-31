@@ -6,12 +6,52 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Powers of ten with exponents",
-      "text": "10 to the third power, written with the small 3, is 10 times 10 times 10, which is 1,000: the exponent says how many tens are multiplied, not a factor. Multiplying a decimal by 10 to a power moves its point that many places to the right. 6.207 times 10 squared is 620.7. When the digits run out, write zeros: 0.58 times 10 to the fifth is 58,000. Writing zeros after the digits does not move the point. To find the exponent, count the places the point moved. With two products, find each one, then add."
+      "heading": "A short way to write big powers",
+      "text": "You know 10 × 10 × 10 = 1,000. There is a shorter way to write it: 10³. The small raised number is the exponent. It tells how many tens are multiplied. Scientists use powers of ten every day, because very big and very small numbers get easy with them.\n- 10¹ = 10\n- 10² = 100\n- 10³ = 1,000\n- 10⁴ = 10,000\nLook at the zeros: the exponent is also the number of zeros."
     },
     {
-      "heading": "Example",
-      "text": "8.316 times 10 to the fourth: the point moves 4 places, 83,160."
+      "heading": "What happens to a decimal",
+      "text": "When you multiply by 10, every digit gets ten times its value, so it moves one place to the left. On paper it looks as if the decimal point moves one place to the right. A power of ten does this again and again: the exponent tells how many places the point moves."
+    },
+    {
+      "heading": "Example 1: Move the point",
+      "text": "6.207 × 10²\n1. The exponent is 2, so the point moves 2 places to the right.\n2. 6.207 becomes 62.07 and then 620.7.\n3. 6.207 × 10² = **620.7**",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: The digits run out",
+      "text": "0.58 × 10⁵\n1. The point must move 5 places, but only two digits stand after it.\n2. After 2 moves you have 58. Write a zero for each of the 3 other places.\n3. 0.58 × 10⁵ = **58,000**",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Find the power",
+      "text": "7.04 × ___ = 70,400\nCount the places from the old point to the new one: 70.4, 704, 7,040, 70,400. That is 4 places, so the power is 10⁴. Do not count the zeros of 70,400. There are only two at the end, because two of the moves went past the digits 0 and 4.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Use a power again",
+      "text": "A power of ten turns 2.9 into 290. What does the power with an exponent 1 greater do to 0.046?\n1. From 2.9 to 290 the point moves 2 places, so the first power is 10².\n2. An exponent 1 greater: 10³.\n3. 0.046 × 10³ = **46**",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Two powers in one line",
+      "text": "3.2 × 10³ + 1.5 × 10²\nFind each product first, then add: 3,200 + 150 = **3,350**. Each number keeps its own exponent.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- 10³ is not 10 × 3. It is 1,000, not 30.\n- Writing zeros after a decimal changes nothing: 6.20700 is still 6.207. The point has to move.\n- Multiplying by a power like 10² makes a number greater. If yours got smaller, the point went the wrong way.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Go back: move the point the same number of places to the left. You must get the number you started with.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- The exponent tells how many tens are multiplied.\n- The point moves that many places to the right.\n- When the digits run out, write zeros.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -49,12 +89,12 @@
               "text": "The point moved one place too many. 10³ moves the point 3 places to the right; write zeros where there are no digits: 5,600."
             },
             {
-              "option": "5,601",
-              "text": "That is 1 too much. 10³ moves the point 3 places to the right; write zeros where there are no digits: 5,600."
+              "option": "5,700",
+              "text": "That is 100 too much. 10³ moves the point 3 places to the right; write zeros where there are no digits: 5,600."
             },
             {
-              "option": "5,602",
-              "text": "That is 2 too much. 10³ moves the point 3 places to the right; write zeros where there are no digits: 5,600."
+              "option": "5,800",
+              "text": "That is 200 too much. 10³ moves the point 3 places to the right; write zeros where there are no digits: 5,600."
             }
           ],
           "right": "5,600. 10³ moves the point 3 places to the right; write zeros where there are no digits: 5,600."
@@ -112,12 +152,12 @@
               "text": "The point moved one place too many. 10⁵ moves the point 5 places to the right; write zeros where there are no digits: 65,900."
             },
             {
-              "option": "65,901",
-              "text": "That is 1 too much. 10⁵ moves the point 5 places to the right; write zeros where there are no digits: 65,900."
+              "option": "66,000",
+              "text": "That is 100 too much. 10⁵ moves the point 5 places to the right; write zeros where there are no digits: 65,900."
             },
             {
-              "option": "65,902",
-              "text": "That is 2 too much. 10⁵ moves the point 5 places to the right; write zeros where there are no digits: 65,900."
+              "option": "66,100",
+              "text": "That is 200 too much. 10⁵ moves the point 5 places to the right; write zeros where there are no digits: 65,900."
             }
           ],
           "right": "65,900. 10⁵ moves the point 5 places to the right; write zeros where there are no digits: 65,900."

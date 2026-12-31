@@ -6,12 +6,52 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "A decimal times a one-digit number",
-      "text": "Multiply as if there were no point, then count decimal places. For 7 times 6.374, 7 times 6,374 is 44,618, and 6.374 has 3 decimal places, so the product is 44.618. Regroup as with whole numbers: add the regrouped digit after multiplying the next place. An estimate checks the point: 7 times 6.374 is about 7 times 6, 42. A missing digit is found by trying the digits that make the product true."
+      "heading": "You already know how to do this",
+      "text": "You can multiply 7 × 6,374. Then you can also multiply 7 × 6.374. The digits are the same. Only the size is another one: 6.374 is 6,374 thousandths, so 7 groups of it are 7 times as many thousandths."
     },
     {
-      "heading": "Example",
-      "text": "8 times 72.65: 8 times 7,265 is 58,120; 2 places give 581.2."
+      "heading": "The steps",
+      "text": "1. Multiply as if there were no point.\n2. Count the places after the point in the decimal.\n3. Give the product the same number of places.\n4. Estimate to check the point."
+    },
+    {
+      "heading": "Example 1: Three places",
+      "text": "7 × 6.374\n1. Without the point: 7 × 6,374 = 44,618.\n2. 6.374 has 3 places after the point.\n3. The product gets 3 places, too: **44.618**.\n4. Estimate: 7 × 6 = 42. That is near 44.618.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: How to regroup",
+      "text": "4 × 2.86\n1. 4 × 6 = 24. Write 4 and regroup 2.\n2. 4 × 8 = 32, and the 2 makes 34. Write 4 and regroup 3.\n3. 4 × 2 = 8, and the 3 makes 11.\n4. That makes 1,144, and 2.86 has 2 places: **11.44**.\nFirst multiply, then add the regrouped digit. Adding it before multiplying gives a wrong product.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The same number again and again",
+      "text": "2.35 + 2.35 + 2.35 is 3 groups of 2.35, so it is 3 × 2.35 = **7.05**. That is much shorter than adding.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Back from a division",
+      "text": "A number divided by 6 is 13.27. What is the number?\nWhen you divide by 6, you make 6 equal parts, and each part is 13.27. Put the parts together again: 6 × 13.27 = **79.62**. Multiplication undoes division.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: One factor was wrong",
+      "text": "Somebody should multiply 3.45 by 2 but multiplies by 8. How much too great is the product?\n1. The long way: 8 × 3.45 = 27.6 and 2 × 3.45 = 6.9. The difference is 27.6 − 6.9 = 20.7.\n2. The short way: 8 groups are 6 groups too many. 6 × 3.45 = **20.7**.\nBoth ways give the same, so you can use one to check the other.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- Do not forget the regrouped digits.\n- A zero at the end can go: 8 × 72.65 is 581.20, the same as 581.2. Count the places first and leave out the zero after that.\n- Do not add 7 and 6.374. The 7 tells how many groups there are.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Round the decimal to a whole number and multiply. If your product is about ten times as great or ten times as small, the point is in the wrong place.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Multiply the digits as with whole numbers.\n- The product has as many places as the decimal.\n- Estimate at the end.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -109,7 +149,7 @@
           "wrong": [
             {
               "option": "It is right",
-              "text": "It is not right. 6 × 543 = 3,258, and the factors have 2 decimal places in all: 6 × 5.43 = 32.58."
+              "text": "The result is wrong: work it out again. 6 × 543 = 3,258, and the factors have 2 decimal places in all: 6 × 5.43 = 32.58."
             },
             {
               "option": "The regrouped digits were not added",

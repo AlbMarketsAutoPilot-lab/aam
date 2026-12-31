@@ -6,12 +6,70 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Area models with decimals",
-      "text": "An area model splits the factors. For 56 times 3.4, put 50 and 6 at the side and 3 and 0.4 on top. The four parts are 50 times 3, 150; 50 times 0.4, 20; 6 times 3, 18; and 6 times 0.4, 2.4. Their sum is the product: 190.4. A tenths part times a whole number is tenths: 6 times 0.4 is 24 tenths, 2.4. A number missing on top is a part divided by the number at the side. To check a model, multiply each side number by each top number."
+      "heading": "Cut a hard product into easy parts",
+      "text": "56 × 3.4 looks hard. But 50 × 3 is easy, and 6 × 3 is easy, too. An area model is a rectangle that is cut into four easy parts. You already used it for whole numbers. With decimals it works in the same way."
     },
     {
-      "heading": "Example",
-      "text": "58 times 0.67: 30, 3.5, 4.8 and 0.56 make 38.86."
+      "heading": "How to draw it",
+      "text": "1. Split the two-digit number into tens and ones, and write them at the side.\n2. Split the decimal into its places, and write them on top.\n3. In each part, multiply the number at the side by the number on top.\n4. Add the four parts."
+    },
+    {
+      "heading": "A finished model",
+      "text": "This model shows 56 × 3.4. The side is 50 + 6 and the top is 3 + 0.4.",
+      "pic": {
+        "kind": "amodel",
+        "top": [
+          3,
+          0.4
+        ],
+        "side": 56,
+        "show": [
+          150,
+          20,
+          18,
+          2.4
+        ],
+        "wide": true,
+        "left": [
+          50,
+          6
+        ]
+      }
+    },
+    {
+      "heading": "Example 1: The four parts",
+      "text": "1. 50 × 3 = 150\n2. 50 × 0.4 = 20, because 50 times 4 tenths is 200 tenths.\n3. 6 × 3 = 18\n4. 6 × 0.4 = 2.4, because 6 times 4 tenths is 24 tenths.\nThe sum is 150 + 20 + 18 + 2.4 = **190.4**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Only tenths and hundredths on top",
+      "text": "58 × 0.67\n1. Split 0.67 into 0.6 and 0.07.\n2. The parts are 50 × 0.6 = 30, 50 × 0.07 = 3.5, 8 × 0.6 = 4.8 and 8 × 0.07 = 0.56.\n3. Line up the points and add: 30 + 3.5 + 4.8 + 0.56 = **38.86**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A number is hidden",
+      "text": "At the side stands 50, and the part next to it is 35. What stands on top?\n50 times the hidden number is 35. 50 × 0.7 = 35, so the hidden number is **0.7**. A part is a product, and the number on top is one of its factors.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Compare the parts",
+      "text": "In the model for 56 × 3.4, how much greater is the greatest part than the smallest part?\n1. The greatest part comes from the two greatest numbers: 50 × 3 = 150.\n2. The smallest part comes from the two smallest numbers: 6 × 0.4 = 2.4.\n3. The difference: 150 − 2.4 = **147.6**.\nTo answer it you need only two of the four parts, but you must know which ones.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- 6 × 0.4 is 2.4, not 24. Tenths times ones are tenths.\n- There are four parts. If you add only the top row, the ones of the two-digit number are missing.\n- Line up the points when you add. 150 is 150.0.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Estimate: 56 × 3.4 is about 60 × 3 = 180. 190.4 is near it. If one part looks wrong, multiply its side and its top once more.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Split both numbers by place value.\n- Every number at the side is multiplied by every number on top.\n- The sum of the four parts is the product.",
+      "kind": "sum"
     }
   ],
   "sets": [

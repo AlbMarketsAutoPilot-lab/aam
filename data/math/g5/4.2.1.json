@@ -6,12 +6,52 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Estimate products",
-      "text": "To estimate a product of a whole number and a decimal, round the decimal to the nearest whole number, and round a two-digit number to the nearest ten. 9 times 6.7 is about 9 times 7, which is 63. 63 times 8.2 is about 60 times 8, 480. A product is between the products of the whole numbers around the decimal: 9 times 6.7 is between 54 and 63. If both factors are rounded up, the estimate is more than the exact product; if both are rounded down, it is less. An estimate also shows where the point goes."
+      "heading": "About how much?",
+      "text": "You stand in a store with some money and three things in your basket. You do not need the exact total. You want to know: is it enough? An estimate is a quick answer that is near the exact one. It also shows whether an exact answer can be right."
     },
     {
-      "heading": "Example",
-      "text": "A $6.85 shirt, 4 of them: about 4 times $7, which is $28."
+      "heading": "How to round",
+      "text": "- Round a decimal to the nearest whole number. Look at the tenths: with 5 or more the ones go up, with less than 5 they stay.\n- Round a two-digit number to the nearest ten.\n- Then multiply in your head."
+    },
+    {
+      "heading": "Example 1: One digit times a decimal",
+      "text": "9 × 6.7\n1. 6.7 is nearer to 7 than to 6.\n2. 9 × 7 = **63**, so the product is about 63.\nThe exact product must lie between 9 × 6 = 54 and 9 × 7 = 63, because 6.7 lies between 6 and 7.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Round both factors",
+      "text": "63 × 8.2 is about 60 × 8 = **480**. Both factors were rounded down, so the exact product is more than 480. When both factors are rounded up, the exact product is less than the estimate.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Back from an estimate",
+      "text": "Somebody rounds a decimal to the nearest whole number, multiplies it by 4 and gets 48. Which decimal can it be: 11.3, 11.8 or 12.6?\n1. Which whole number was used? 4 × 12 = 48, so it was 12.\n2. Which decimal rounds to 12? 11.3 rounds to 11, and 12.6 rounds to 13. Only **11.8** fits.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Is the money enough?",
+      "text": "You have $44 and want 4 puzzles at $10.85 each. Is that enough?\nEach puzzle costs less than $11, and 4 × 11 = 44. So all four cost less than $44: yes, it is enough. At $11.15 each the answer would be no, because each one would cost more than $11. You never needed the exact cost, but you did need to know if the price is above or below the rounded one.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A plan with several steps",
+      "text": "You have $90 and buy 3 books at $12.90 and 2 plants at $8.15. About how much is left?\n1. The books: $12.90 is about $13, and 3 × 13 = 39.\n2. The plants: $8.15 is about $8, and 2 × 8 = 16.\n3. Together: 39 + 16 = 55 dollars.\n4. What is left: 90 − 55 = 35, so about **$35**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- $12.90 rounds to $13, not to $12. Do not just cut off the cents.\n- \"About how much is left\" does not end with the cost. Subtract it from what you had.\n- An estimate can be 10 or 20 away from the exact answer. An answer ten times as great is not near.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Is your estimate between the product with the smaller whole number and the product with the greater one? Then it makes sense.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Round first, then multiply.\n- Rounding down gives too little, rounding up gives too much.\n- Use an estimate to check every exact product in this Topic.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -64,23 +104,23 @@
         {
           "level": "medium",
           "points": 3,
-          "question": "Mei buys 8 movie tickets at $5.75 each. Round the price to the nearest dollar: about how much does Mei spend?",
-          "answer": "$48",
+          "question": "Mei buys 8 movie tickets at $7.25 each. Round the price to the nearest dollar: about how much does Mei spend?",
+          "answer": "$56",
           "wrong": [
             {
-              "option": "$40",
-              "text": "That rounds $5.75 the wrong way: it rounds to $6. $5.75 rounds to $6, and 8 × $6 = $48."
+              "option": "$15",
+              "text": "That adds instead of multiplying. $7.25 rounds to $7, and 8 × $7 = $56."
             },
             {
-              "option": "$14",
-              "text": "That adds instead of multiplying. $5.75 rounds to $6, and 8 × $6 = $48."
+              "option": "$64",
+              "text": "That rounds $7.25 the wrong way: it rounds to $7. $7.25 rounds to $7, and 8 × $7 = $56."
             },
             {
-              "option": "$32",
-              "text": "That is 16 too little. $5.75 rounds to $6, and 8 × $6 = $48."
+              "option": "$72",
+              "text": "That is $16 too much. $7.25 rounds to $7, and 8 × $7 = $56."
             }
           ],
-          "right": "$48. $5.75 rounds to $6, and 8 × $6 = $48.",
+          "right": "$56. $7.25 rounds to $7, and 8 × $7 = $56.",
           "shuffle": true
         },
         {
@@ -116,7 +156,7 @@
             },
             {
               "option": "More: both factors were rounded down",
-              "text": "The reason is wrong. 17 was rounded up to 20 and 9.8 up to 10, so the estimate 200 is more than the product."
+              "text": "The reason is wrong: look at how 17 and 9.8 were rounded. 17 was rounded up to 20 and 9.8 up to 10, so the estimate 200 is more than the product."
             },
             {
               "option": "Less: both factors were rounded up",

@@ -6,12 +6,61 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Multiply with blocks",
-      "text": "Blocks show decimals: a flat is one whole, a rod is one tenth and a small cube is one hundredth. 5 times 0.38 is 5 groups of 3 rods and 8 small cubes: 15 rods and 40 small cubes. Regroup: 40 hundredths are 4 tenths, so there are 19 tenths, which is 1 whole and 9 tenths, 1.9. On decimal squares, each square is one whole: shade the decimal on each of 5 squares and count. 15 tenths are 1.5, not 15. To find how many groups, count how many times the decimal fits."
+      "heading": "See a decimal product",
+      "text": "Before you multiply decimals with digits only, look at what happens with blocks or squares. Then you will know why the point stands where it stands."
     },
     {
-      "heading": "Example",
-      "text": "7 groups of 0.15 are 7 tenths and 35 hundredths, so 1.05."
+      "heading": "The blocks",
+      "text": "- A flat is one whole.\n- A rod is one tenth, 0.1. Ten rods make one flat.\n- A small cube is one hundredth, 0.01. Ten small cubes make one rod.\nSo 0.38 is 3 rods and 8 small cubes."
+    },
+    {
+      "heading": "Equal groups",
+      "text": "4 × 0.38 means 4 groups of 0.38. Here each square is one whole, and 38 hundredths are shaded in each one.",
+      "pic": {
+        "kind": "dgrid",
+        "n": 100,
+        "ks": [
+          38,
+          38,
+          38,
+          38
+        ]
+      }
+    },
+    {
+      "heading": "Example 1: Put the groups together",
+      "text": "5 × 0.38\n1. Rods: 5 × 3 = 15 rods. Small cubes: 5 × 8 = 40 small cubes.\n2. Trade the small cubes: 40 small cubes are 4 rods. Now there are 19 rods.\n3. Trade the rods: 10 rods are 1 flat, and 9 rods are left.\n4. 1 flat and 9 rods are 1.9, so 5 × 0.38 = **1.9**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Fifteen tenths",
+      "text": "15 rods are 15 tenths. That is 1.5, not 15! Ten of the tenths make 1 whole, and 5 tenths are left. If you ever get 15 for a few small parts, look at the picture: 5 squares that are not even half full can never make 15 wholes.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: How many groups?",
+      "text": "How many groups of 0.15 make 1.05?\n1. Think in hundredths: 105 small cubes, always 15 in a group.\n2. 15, 30, 45, 60, 75, 90, 105: that is 7 groups.\n3. Check: 7 × 0.15 = 1.05.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: How many blocks in the end?",
+      "text": "3 groups of 6 rods and 7 small cubes are put together. After all possible trades, how many blocks are there?\n1. The number: 3 × 0.67 = 2.01.\n2. 2.01 is 2 flats, 0 rods and 1 small cube.\n3. That is 2 + 0 + 1 = 3 blocks.\nBefore the trades there were 3 × 13 = 39 blocks. They show the same number. The digits of a number tell how many blocks are left when nothing more can be traded.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- Trade the small cubes first. They can make new rods, and then you may have ten rods.\n- Do not forget the pieces that you traded. 40 small cubes become 4 rods, and these 4 rods are added to the others.\n- Every square is one whole. A square with 38 small parts shaded is 0.38, not 38.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Use a whole number near by. 0.38 is less than one half, so 5 groups are less than 5 halves, which is 2 and a half. 1.9 fits.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Multiply the rods and the small cubes, then trade.\n- 10 small cubes make 1 rod, and 10 rods make 1 flat.\n- A decimal times a whole number is just equal groups.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -86,18 +135,18 @@
           "wrong": [
             {
               "option": "1.6",
-              "text": "That forgets to add the regrouped digits. 4 groups of 0.45 make more than one whole: 4 × 45 = 180, and the factors have 2 decimal places in all: 4 × 0.45 = 1.8."
+              "text": "That forgets to add the regrouped digits. 4 groups of 0.45 make more than one whole: 4 × 45 = 180, and the factors have 2 decimal places in all: 4 × 0.45 = 1.80, the same as 1.8."
             },
             {
               "option": "0.18",
-              "text": "The decimal point is one place too far to the left. 4 groups of 0.45 make more than one whole: 4 × 45 = 180, and the factors have 2 decimal places in all: 4 × 0.45 = 1.8."
+              "text": "The decimal point is one place too far to the left. 4 groups of 0.45 make more than one whole: 4 × 45 = 180, and the factors have 2 decimal places in all: 4 × 0.45 = 1.80, the same as 1.8."
             },
             {
               "option": "1.7",
-              "text": "That is 0.1 too little. 4 groups of 0.45 make more than one whole: 4 × 45 = 180, and the factors have 2 decimal places in all: 4 × 0.45 = 1.8."
+              "text": "That is 0.1 too little. 4 groups of 0.45 make more than one whole: 4 × 45 = 180, and the factors have 2 decimal places in all: 4 × 0.45 = 1.80, the same as 1.8."
             }
           ],
-          "right": "1.8. 4 groups of 0.45 make more than one whole: 4 × 45 = 180, and the factors have 2 decimal places in all: 4 × 0.45 = 1.8.",
+          "right": "1.8. 4 groups of 0.45 make more than one whole: 4 × 45 = 180, and the factors have 2 decimal places in all: 4 × 0.45 = 1.80, the same as 1.8.",
           "pic": {
             "kind": "dgrid",
             "n": 100,

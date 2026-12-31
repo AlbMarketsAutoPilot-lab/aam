@@ -62,6 +62,8 @@ So Kindergarten to Grade 4 need many new types; from Grade 5 on the work is the 
 - **Whole numbers, from Topic 3 on:** `wq` in `extra03.ts` is `dq` for whole numbers. Give each extra and third maker its own stride (`one` in `t03.ts`):
   all of them start from the lesson's seed, and with the same stride two questions of a lesson get the same numbers, so one can answer the other.
 - **Stories fit their numbers:** `groups` and `costs` in `mul03.ts` choose a story by the size of the number (no jacket for $7,000).
+- **Decimals and money, from Topic 4 on:** `xq` in `extra04.ts` is `dq` for exact decimals `[n, p]`, money (`M`) and counts; the helpers are in `dec04.ts`, where
+  `thing` and `goods` choose what is sold by its price. Topic 6 uses `dec04.ts`, too (through `t04.ts`): a change there changes its questions.
 - **Options of equal value are never shown** (`distinct` in `src/math/safe.ts`): "which one is NOT equal" needs whole equations as options.
 - **Reading a lesson of each chapter with own eyes is worth it:** in Topic 1 it found old mistakes that no test saw (a bookmark dearer than its
   book, "1 ten thousands", "the whole numbers place", a correction that was not true).
@@ -129,4 +131,5 @@ npx vitest run test/math-ten.test.ts test/math-chapters.test.ts test/math-gramma
 | Part A (base and Grade 5, Topic 1) | done, approved and merged 31 Dec 2026 |
 | Grade 5, Topic 2 | done, approved and merged 31 Dec 2026 |
 | Grade 5, Topic 3 | done, approved and merged 31 Dec 2026 |
-| Grade 5, Topic 4 | next |
+| Grade 5, Topic 4 | done 31 Dec 2026, waits for the owner's OK (not merged) |
+| Grade 5, Topic 5 | next |

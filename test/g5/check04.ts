@@ -60,8 +60,8 @@ function story(Q: string): number {
   if (/saves/.test(Q)) return n[0] * n[1] - n[2];
   if (/fills/.test(Q)) return n[0] - n[1] * n[2];
   if (/It buys/.test(Q)) return n[0] - n[1] * n[2] - n[3] * n[4];
-  if (/times as much/.test(Q)) return /How much more/.test(Q) ? n[0] * (n[1] - 1) : n[0] * n[1];
-  if (/How much more does/.test(Q)) { expect(n.length, Q).toBe(4); return n[0] * n[1] - n[2] * n[3]; }
+  if (/times as much/.test(Q)) return /How (much|many) more/.test(Q) ? n[0] * (n[1] - 1) : n[0] * n[1];
+  if (/How (much more|many more \w+) does/.test(Q)) { expect(n.length, Q).toBe(4); return n[0] * n[1] - n[2] * n[3]; }
   if (/delivery|Delivery/.test(Q)) return n[0] * n[1] + n[2];
   if (/pack of/.test(Q)) { expect(n[1], Q).toBe(n[3]); return n[1] * n[0] - n[2]; }
   if (/on Saturday and .* on Sunday/.test(Q)) return (n[0] + n[1]) * n[2];
@@ -177,6 +177,6 @@ export function checkT4(q: Question): boolean | null {
   const w = [...Q.matchAll(/[Ww]hat is ([\d.,$×+−()\s⁰¹²³⁴⁵⁶⁷⁸⁹]+)\?/g)];
   if (w.length) return one(q, ev(w[w.length - 1][1]));
   // ---- stories ----
-  if (/How (much|far)|What is the (cost|total)|What does the/.test(Q)) return one(q, story(Q));
+  if (/How (much|many)|What is the (cost|total)|What does the/.test(Q)) return one(q, story(Q));
   return null;
 }

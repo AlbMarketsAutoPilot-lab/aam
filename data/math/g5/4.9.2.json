@@ -6,12 +6,57 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Money in more than one step",
-      "text": "Plan the steps. Saving $6.25 a week for 7 weeks is $43.75; spending $15.80 leaves $27.95. Add a fee after multiplying. To find a saving, find the cost of buying one at a time, then subtract the pack price. Add hours first, then multiply by the pay per hour. With a budget, subtract each cost. Check each step with an estimate."
+      "heading": "Plan your steps",
+      "text": "Real money questions seldom have only one step. You earn, you spend, you save, you compare. Each step is easy. The hard part is to put the steps in the right order. So write a plan, and give every result a name."
     },
     {
-      "heading": "Example",
-      "text": "3 shirts at $12.65 and 2 caps at $8.40 from $60: $37.95 and $16.80, so $5.25 is left."
+      "heading": "How to make a plan",
+      "text": "1. Start with the question. What do you want to know?\n2. Which numbers do you need for it? Which of them are given?\n3. What is not given must be found first. That is your first step."
+    },
+    {
+      "heading": "Example 1: Save, then spend",
+      "text": "You save $6.25 a week for 7 weeks and then spend $15.80.\n1. Saved: 7 × $6.25 = $43.75.\n2. Left: $43.75 − $15.80 = **$27.95**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Once or every time?",
+      "text": "4 pizzas cost $10.55 each, and a coupon takes $3.50 off the total.\n1. The pizzas: 4 × $10.55 = $42.20.\n2. The coupon counts once: $42.20 − $3.50 = **$38.70**.\nIn the same way, a delivery is paid once, not for every pizza.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Add the hours first",
+      "text": "You work 2.5 hours on Monday and 4.5 hours on Tuesday for $9.20 an hour. That is 7 hours in all, and 7 × $9.20 = **$64.40**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A price that is not told",
+      "text": "A museum ticket costs $14.30 for an adult and $5.80 less for a child. How much do 3 adults and 2 children pay?\n1. The child's price first: $14.30 − $5.80 = $8.50. The $5.80 is only the difference.\n2. Adults: 3 × $14.30 = $42.90. Children: 2 × $8.50 = $17.00.\n3. In all: $42.90 + $17.00 = **$59.90**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Which one is cheaper?",
+      "text": "Pool A costs $8.75 to enter and $1.50 for each slide. Pool B is free to enter, and each slide costs $2.95. You want to slide 6 times.\n1. Pool A: 6 × $1.50 = $9.00, and with the entrance $17.75.\n2. Pool B: 6 × $2.95 = $17.70.\n3. Pool B is cheaper, by only $17.75 − $17.70 = **$0.05**. With more slides, pool A would be cheaper!",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Week after week",
+      "text": "You want a tent for $180. Each week you work 3.5 hours for $8.40 an hour, spend $4.90 and save the rest. How much is missing after 5 weeks?\n1. One week's pay: 3.5 × $8.40 = $29.40.\n2. Saved in one week: $29.40 − $4.90 = $24.50.\n3. Saved in 5 weeks: 5 × $24.50 = $122.50.\n4. Still missing: $180 − $122.50 = **$57.50**.\nYou spend money every week, so subtract it before you multiply.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- Ask for each amount: is it paid once or every time?\n- \"$5.80 less\" is not a price. Subtract it from the other price first.\n- The result of a middle step is not the answer.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Go through your plan again with whole dollars. In example 6: about 30 − 5 = 25 a week, 5 weeks make 125, and 180 − 125 = 55. That is near $57.50.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Plan from the question back to the numbers.\n- What happens every time goes before the multiplication, what happens once comes after it.\n- To compare, find both costs and subtract.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -62,23 +107,23 @@
         {
           "level": "medium",
           "points": 3,
-          "question": "Single pens cost $2.95 each. A pack of 9 pens costs $11.90. How much is saved by buying the pack instead of 9 single pens?",
-          "answer": "$14.65",
+          "question": "Single pens cost $2.95 each. A pack of 9 pens costs $18.75. How much is saved by buying the pack instead of 9 single pens?",
+          "answer": "$7.80",
           "wrong": [
             {
+              "option": "$6.80",
+              "text": "That is $1 too little. 9 × $2.95 = $26.55, and $26.55 − $18.75 = $7.80."
+            },
+            {
+              "option": "$7.70",
+              "text": "That is $0.10 too little. 9 × $2.95 = $26.55, and $26.55 − $18.75 = $7.80."
+            },
+            {
               "option": "$26.55",
-              "text": "That is the cost of the single pens. 9 × $2.95 = $26.55, and $26.55 − $11.90 = $14.65."
-            },
-            {
-              "option": "$38.45",
-              "text": "That adds; the saving is a difference. 9 × $2.95 = $26.55, and $26.55 − $11.90 = $14.65."
-            },
-            {
-              "option": "$15.65",
-              "text": "That is $1 too much. 9 × $2.95 = $26.55, and $26.55 − $11.90 = $14.65."
+              "text": "That is the cost of the single pens. 9 × $2.95 = $26.55, and $26.55 − $18.75 = $7.80."
             }
           ],
-          "right": "$14.65. 9 × $2.95 = $26.55, and $26.55 − $11.90 = $14.65."
+          "right": "$7.80. 9 × $2.95 = $26.55, and $26.55 − $18.75 = $7.80."
         },
         {
           "level": "medium",
@@ -92,7 +137,7 @@
             },
             {
               "option": "$20.10",
-              "text": "That adds the pay to the hours. 2.2 + 5.2 = 7.4 hours, and 7.4 × $12.70 = $93.98."
+              "text": "Hours and dollars cannot be added: multiply. 2.2 + 5.2 = 7.4 hours, and 7.4 × $12.70 = $93.98."
             },
             {
               "option": "$92.98",

@@ -6,12 +6,52 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "A decimal times a multi-digit number",
-      "text": "Multiply the whole numbers with the standard algorithm, then place the point. For 86 times 5.07: 86 times 507 is 3,042 plus 40,560, which is 43,602. 5.07 has 2 decimal places, so the product is 436.02. The tens row ends in 0 because it multiplies by tens. A known product helps: 86 times 507 is 43,602, so 86 times 50.7 is 4,360.2. Check the point with an estimate: 90 times 5 is 450."
+      "heading": "Two rows, one point",
+      "text": "86 × 5.07 needs more than one row, because 86 has tens and ones. You multiply by the ones, then by the tens, and add the two rows. The point waits until the end."
     },
     {
-      "heading": "Example",
-      "text": "604 times 3.8: 604 times 38 is 22,952; one place gives 2,295.2."
+      "heading": "The steps",
+      "text": "1. Leave out the point and multiply the whole numbers.\n2. The ones row: multiply by the ones.\n3. The tens row: write a zero first, then multiply by the tens digit.\n4. Add the rows. Then count the places of the decimal and set the point."
+    },
+    {
+      "heading": "Example 1: Two places",
+      "text": "86 × 5.07\n1. Without the point it is 86 × 507.\n2. The ones row: 6 × 507 = 3,042.\n3. The tens row: 80 × 507 = 40,560. It ends in 0 because 80 is 8 tens.\n4. The sum: 3,042 + 40,560 = 43,602.\n5. 5.07 has 2 places: **436.02**. Estimate: 90 × 5 = 450. That is near.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Three rows",
+      "text": "604 × 3.8 has only two rows, because 604 has no tens. 604 × 38 = 22,952, and 3.8 has 1 place: **2,295.2**. A number like 614 has three rows, and its hundreds row begins with two zeros.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Use a product you know",
+      "text": "86 × 507 = 43,602. Then 86 × 50.7 = **4,360.2**, because 50.7 has only 1 place. The digits stay, and the point follows the places.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: What does the forgotten zero cost?",
+      "text": "Somebody finds 74 × 2.13 and forgets the zero in the tens row.\n1. The right tens row is 70 × 2.13 = 149.1.\n2. Without the zero it is 7 × 2.13 = 14.91.\n3. The ones row is right. So the product is 149.1 − 14.91 = **134.19** too small.\nThe mistake turns 70 groups into 7 groups. That is why it is so big.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A short way",
+      "text": "13 × 4.7 + 87 × 4.7\nBoth products have the same factor, 4.7. 13 groups and 87 groups are 100 groups: 100 × 4.7 = **470**. Look at the numbers before you begin. Sometimes the short way is much easier.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- The 8 in 86 means 80. Without the zero in the tens row the product is far too small.\n- Do not line up the points when you multiply. Line up the digits on the right, and set the point at the end.\n- In the short way, add the groups, not the decimals. 13 × 4.7 + 87 × 4.7 is not 100 × 9.4.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Round both factors: 74 × 2.13 is about 70 × 2 = 140. The right product is 157.62. With the forgotten zero it is only 23.43, and the estimate shows at once that this is wrong.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- One row for each digit of the whole number, with its zeros.\n- Add the rows, then set the point.\n- An estimate finds a wrong point and a forgotten zero.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -109,7 +149,7 @@
           "wrong": [
             {
               "option": "It is right",
-              "text": "It is not right. 72 × 51 = 3,672, and the factors have 1 decimal place in all: 72 × 5.1 = 367.2."
+              "text": "The result is wrong: work it out again. 72 × 51 = 3,672, and the factors have 1 decimal place in all: 72 × 5.1 = 367.2."
             },
             {
               "option": "The tens row is missing its zero",

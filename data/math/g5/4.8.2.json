@@ -6,12 +6,52 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Multiply money",
-      "text": "Multiply money like decimals with two places, then write dollars and cents. 7 times $3.65: 7 times 365 cents is 2,555 cents, $25.55. Regroup cents into dollars: 7 times 65 cents is 455 cents, which is $4.55. A decimal times money works the same way: 1.5 times $9.60 is $14.40. Half of an amount is 0.5 times it. Check with an estimate: 7 times $4 is $28."
+      "heading": "Dollars, cents and the point",
+      "text": "$3.65 is a decimal: 3 dollars and 65 hundredths of a dollar. So you can multiply money like every other decimal. At the end, write two places for the cents."
     },
     {
-      "heading": "Example",
-      "text": "23 times $4.15: 23 times 415 is 9,545, so $95.45."
+      "heading": "Two good ways",
+      "text": "- Think in cents: $3.65 is 365 cents.\n- Take dollars and cents apart, multiply both, and put them together again."
+    },
+    {
+      "heading": "Example 1: Think in cents",
+      "text": "7 × $3.65\n1. 7 × 365 = 2,555 cents.\n2. 100 cents are 1 dollar, so the point goes before the last two digits: **$25.55**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Dollars and cents apart",
+      "text": "7 × $3.65\n1. The dollars: 7 × $3 = $21.\n2. The cents: 7 × 65 cents = 455 cents. That is $4.55.\n3. Together: $21 + $4.55 = $25.55.\nThe 455 cents hold 4 whole dollars. Do not lose them!",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Half of it, or one and a half times",
+      "text": "1.5 × $9.60\n15 × 960 = 14,400. The factors have 1 place and 2 places, 3 in all: 14.400. That is **$14.40**. Here is a second way: once $9.60 and half of it, $4.80, make $14.40.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: How much is missing?",
+      "text": "4 × $8.35 + ___ = $50\n1. 4 × $8.35 = $33.40\n2. $50 − $33.40 = **$16.60**",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Coins in a jar",
+      "text": "A jar has 26 quarters and 41 dimes. How much more is needed to have $15?\n1. A quarter is 25 cents: 26 × $0.25 = $6.50.\n2. A dime is 10 cents: 41 × $0.10 = $4.10.\n3. The jar holds $6.50 + $4.10 = $10.60.\n4. $15 − $10.60 = **$4.40** is missing.\nA nickel is 5 cents. The question does not tell the value of the coins, so you must know it.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- Always write two places for the cents: $4.50, not only one digit after the point.\n- 0.5 times an amount is half of it, not 5 times it.\n- 7 × 65 cents is not 55 cents. It is $4.55.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Round to whole dollars. 7 × $3.65 is about 7 × $4 = $28. $25.55 is near, but $2.55 and $255.50 are not.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Multiply money like a decimal, and write two places.\n- 100 cents make a dollar: regroup the cents.\n- What is missing is the amount you want minus the amount you have.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -46,18 +86,18 @@
           "wrong": [
             {
               "option": "$153",
-              "text": "That multiplies by 15, not by 1.5. 15 × 102 = 1,530, and the factors have 2 decimal places in all: 1.5 × 10.2 = 15.3. In dollars, that is $15.30."
+              "text": "That multiplies by 15, not by 1.5. 15 × 102 = 1,530, and the factors have 2 decimal places in all: 1.5 × 10.2 = 15.30, the same as 15.3. In dollars, that is $15.30."
             },
             {
               "option": "$16.30",
-              "text": "That is $1 too much. 15 × 102 = 1,530, and the factors have 2 decimal places in all: 1.5 × 10.2 = 15.3. In dollars, that is $15.30."
+              "text": "That is $1 too much. 15 × 102 = 1,530, and the factors have 2 decimal places in all: 1.5 × 10.2 = 15.30, the same as 15.3. In dollars, that is $15.30."
             },
             {
               "option": "$15.40",
-              "text": "That is $0.10 too much. 15 × 102 = 1,530, and the factors have 2 decimal places in all: 1.5 × 10.2 = 15.3. In dollars, that is $15.30."
+              "text": "That is $0.10 too much. 15 × 102 = 1,530, and the factors have 2 decimal places in all: 1.5 × 10.2 = 15.30, the same as 15.3. In dollars, that is $15.30."
             }
           ],
-          "right": "$15.30. 15 × 102 = 1,530, and the factors have 2 decimal places in all: 1.5 × 10.2 = 15.3. In dollars, that is $15.30."
+          "right": "$15.30. 15 × 102 = 1,530, and the factors have 2 decimal places in all: 1.5 × 10.2 = 15.30, the same as 15.3. In dollars, that is $15.30."
         },
         {
           "level": "medium",
@@ -109,7 +149,7 @@
           "wrong": [
             {
               "option": "It is right",
-              "text": "It is not right. 4 × 189 = 756, and the factors have 1 decimal place in all: 4 × 18.9 = 75.6. In dollars, that is $75.60."
+              "text": "The result is wrong: work it out again. 4 × 189 = 756, and the factors have 1 decimal place in all: 4 × 18.9 = 75.6. In dollars, that is $75.60."
             },
             {
               "option": "The cents were not regrouped into dollars",

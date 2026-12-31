@@ -6,12 +6,52 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Multiply by 10, 100 and 1,000",
-      "text": "Multiplying by 10 moves each digit one place to the left, so the decimal point moves one place to the right. 100 moves it two places and 1,000 three places: count the zeros. 52.614 times 100 is 5,261.4. 0.0086 times 1,000 is 8.6. When the digits run out, write zeros. Writing zeros after the digits, as in 52.6140, does not change the number. Times 10, then times 100, is times 1,000 in all. To check a product, count how far the point moved."
+      "heading": "From one sticker to a thousand",
+      "text": "One sticker costs $0.35. How much do 1,000 stickers cost? You do not need a long calculation. Multiplying by 10, 100 or 1,000 only moves the digits to other places."
     },
     {
-      "heading": "Example",
-      "text": "$0.85 times 1,000 is $850."
+      "heading": "Why the point moves",
+      "text": "Ten tenths make 1 one, and ten ones make 1 ten. So when you multiply by 10, each digit moves one place to the left and is worth ten times as much. We see it as the decimal point moving one place to the right.\n- times 10: 1 place\n- times 100: 2 places\n- times 1,000: 3 places\nCount the zeros, and you know how far the point moves."
+    },
+    {
+      "heading": "Example 1: Digits enough",
+      "text": "52.614 × 100\n100 has two zeros, so the point moves 2 places: 52.614 × 100 = **5,261.4**",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Write zeros",
+      "text": "$0.35 × 1,000\n1. The point moves 3 places, but only two digits stand after it.\n2. After 2 places you have 35. Write a zero for the third place.\n3. 1,000 stickers cost **$350**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Two factors",
+      "text": "0.0086 × 10 × 100\nThe point moves 1 place and then 2 more, so 3 places in all. That is the same as × 1,000. The product is **8.6**. Do not add 10 and 100: times 110 is something else.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: How much more?",
+      "text": "One bead costs $0.15. How much more do 1,000 beads cost than 10 beads?\n1. 1,000 beads: $150.\n2. 10 beads: $1.50.\n3. How much more is a difference: $150 − $1.50 = **$148.50**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: How many times as great?",
+      "text": "How many times as great as 0.41 × 100 is 4.1 × 1,000?\n1. Find both products: 0.41 × 100 = 41 and 4.1 × 1,000 = 4,100.\n2. From 41 to 4,100 the point moves 2 places to the right.\n3. So the second product is 100 times as great.\nYou can also think without the products. 4.1 is 10 times 0.41, and 1,000 is 10 times 100. Together that is 10 times 10.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- 52.61400 is not 100 times 52.614. Zeros at the end of a decimal change nothing.\n- Going one place too far or not far enough is the most common mistake. Say it aloud: \"100, two zeros, two places\".\n- The point moves to the right, because the number gets greater.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Think of a whole number near yours. 52.614 is about 50, and 50 × 100 = 5,000. So 5,261.4 makes sense, but 526.14 does not.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Count the zeros of 10, 100 or 1,000.\n- Move the point that many places to the right.\n- No digits left? Write zeros.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -41,107 +81,107 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "One pencil costs $7.70. How much do 100 pencils cost?",
-          "answer": "$770",
+          "question": "A store buys 100 key chains at $4.65 each. How much does the store pay?",
+          "answer": "$465",
           "wrong": [
             {
-              "option": "$77",
-              "text": "The point moved one place too few. $7.70 × 100: the point moves 2 places to the right, $770."
+              "option": "$46.50",
+              "text": "The point moved one place too few. $4.65 × 100: the point moves 2 places to the right, $465."
             },
             {
-              "option": "$7.70",
-              "text": "That is the price of one. $7.70 × 100: the point moves 2 places to the right, $770."
+              "option": "$4,650",
+              "text": "The point moved one place too many. $4.65 × 100: the point moves 2 places to the right, $465."
             },
             {
-              "option": "$7,700",
-              "text": "The point moved one place too many. $7.70 × 100: the point moves 2 places to the right, $770."
+              "option": "$466",
+              "text": "That is $1 too much. $4.65 × 100: the point moves 2 places to the right, $465."
             }
           ],
-          "right": "$770. $7.70 × 100: the point moves 2 places to the right, $770."
+          "right": "$465. $4.65 × 100: the point moves 2 places to the right, $465."
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "What is 0.72 × 10 × 10?",
-          "answer": "72",
+          "question": "What is 3.29 × 10 × 10?",
+          "answer": "329",
           "wrong": [
             {
-              "option": "7.2",
-              "text": "That leaves out the factor 10. 0.72 × 10 = 7.2, and 7.2 × 10 = 72: the point moves 2 places in all."
+              "option": "32.9",
+              "text": "That leaves out the factor 10. 3.29 × 10 = 32.9, and 32.9 × 10 = 329: the point moves 2 places in all."
             },
             {
-              "option": "14.4",
-              "text": "That adds 10 and 10; multiply by both. 0.72 × 10 = 7.2, and 7.2 × 10 = 72: the point moves 2 places in all."
+              "option": "3,290",
+              "text": "The point moved one place too many. 3.29 × 10 = 32.9, and 32.9 × 10 = 329: the point moves 2 places in all."
             },
             {
-              "option": "71",
-              "text": "That is 1 too little. 0.72 × 10 = 7.2, and 7.2 × 10 = 72: the point moves 2 places in all."
+              "option": "330",
+              "text": "That is 1 too much. 3.29 × 10 = 32.9, and 32.9 × 10 = 329: the point moves 2 places in all."
             }
           ],
-          "right": "72. 0.72 × 10 = 7.2, and 7.2 × 10 = 72: the point moves 2 places in all."
+          "right": "329. 3.29 × 10 = 32.9, and 32.9 × 10 = 329: the point moves 2 places in all."
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "Which multiplication has a product of 67.3?",
-          "answer": "6.73 × 10",
+          "question": "Which multiplication has a product of 46.1?",
+          "answer": "4.61 × 10",
           "wrong": [
             {
-              "option": "67.3 × 10",
-              "text": "That is 673. 6.73 × 10: the point moves 1 place to the right, 67.3."
+              "option": "46.1 × 10",
+              "text": "That is 461. 4.61 × 10: the point moves 1 place to the right, 46.1."
             },
             {
-              "option": "6.73 × 1,000",
-              "text": "That is 6,730. 6.73 × 10: the point moves 1 place to the right, 67.3."
+              "option": "0.461 × 10",
+              "text": "That is 4.61. 4.61 × 10: the point moves 1 place to the right, 46.1."
             },
             {
-              "option": "0.673 × 10",
-              "text": "That is 6.73. 6.73 × 10: the point moves 1 place to the right, 67.3."
+              "option": "4.61 × 1,000",
+              "text": "That is 4,610. 4.61 × 10: the point moves 1 place to the right, 46.1."
             }
           ],
-          "right": "6.73 × 10. 6.73 × 10: the point moves 1 place to the right, 67.3."
+          "right": "4.61 × 10. 4.61 × 10: the point moves 1 place to the right, 46.1."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "0.062 × 10 = 0.62 and 0.062 × 100 = 6.2. What is 0.062 × 10,000?",
-          "answer": "620",
+          "question": "0.076 × 10 = 0.76 and 0.076 × 100 = 7.6. What is 0.076 × 100,000?",
+          "answer": "7,600",
           "wrong": [
             {
-              "option": "62",
-              "text": "That is 0.062 × 1,000. Each zero of 10,000 moves the point one more place: 620."
+              "option": "76,000",
+              "text": "The point moved one place too many. Each zero of 100,000 moves the point one more place: 7,600."
             },
             {
-              "option": "0.0620000",
-              "text": "Zeros were written after the digits, so the number did not change. Each zero of 10,000 moves the point one more place: 620."
+              "option": "7,700",
+              "text": "That is 100 too much. Each zero of 100,000 moves the point one more place: 7,600."
             },
             {
-              "option": "6,200",
-              "text": "The point moved one place too many. Each zero of 10,000 moves the point one more place: 620."
+              "option": "7,800",
+              "text": "That is 200 too much. Each zero of 100,000 moves the point one more place: 7,600."
             }
           ],
-          "right": "620. Each zero of 10,000 moves the point one more place: 620."
+          "right": "7,600. Each zero of 100,000 moves the point one more place: 7,600."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "Mei wrote 4.85 × 100 = 4,850. What mistake did Mei make?",
-          "answer": "The point moved one place too many",
+          "question": "Ana wrote 3.11 × 100 = 0.0311. What mistake did Ana make?",
+          "answer": "The point moved the wrong way",
           "wrong": [
-            {
-              "option": "The point moved the wrong way",
-              "text": "That mistake would give 0.0485. The product is 485: the point moves 2 places to the right."
-            },
             {
               "option": "The point moved one place too few",
-              "text": "That mistake would give 48.5. The product is 485: the point moves 2 places to the right."
+              "text": "That mistake would give 31.1. The product is 311: the point moves 2 places to the right."
             },
             {
               "option": "Zeros were written after the digits",
-              "text": "That mistake would give 4.8500. The product is 485: the point moves 2 places to the right."
+              "text": "That mistake would give 3.1100. The product is 311: the point moves 2 places to the right."
+            },
+            {
+              "option": "The point moved one place too many",
+              "text": "That mistake would give 3,110. The product is 311: the point moves 2 places to the right."
             }
           ],
-          "right": "The point moved one place too many. The product is 485: the point moves 2 places to the right."
+          "right": "The point moved the wrong way. The product is 311: the point moves 2 places to the right."
         }
       ]
     }

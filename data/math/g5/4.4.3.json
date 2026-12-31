@@ -6,12 +6,57 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Word problems",
-      "text": "Equal groups are multiplied: the number of groups times the amount in each. 6 boxes of 2.75 each hold 16.5 in all. A price per unit times the amount gives the cost. With three numbers, multiply two of them first. To compare two loads, find each one, then subtract. For what is left, subtract what is used from what there was. Times as many means multiply; how much more is that product minus the smaller amount."
+      "heading": "Groups of decimals in real life",
+      "text": "Bags of rice, water in buckets, a run every day: things often come in equal groups, and the amount in each group is a decimal. Equal groups mean multiplication. A story can hide more than one step, so make a plan before you calculate."
     },
     {
-      "heading": "Example",
-      "text": "A tank of 98.6, minus 4 jugs of 7.25: 4 times 7.25 is 29, and 69.6 is left."
+      "heading": "A plan in four steps",
+      "text": "1. Read the whole story. What is asked, and in which unit?\n2. Find the equal groups: how many groups, and how much in each?\n3. Write down each step and work it out.\n4. Estimate to check the point. Then read the question again: did you answer it?"
+    },
+    {
+      "heading": "Example 1: Equal groups",
+      "text": "A dog walks 3.85 kilometers every day. How many kilometers does it walk in 6 days?\nThere are 6 equal groups: 6 × 3.85 = **23.1** kilometers.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A price for each kilogram",
+      "text": "Pears cost $3.45 per kilogram. How much do 2.4 kilograms cost?\nThe price is paid 2.4 times: 2.4 × $3.45 = **$8.28**. A part of a kilogram costs a part of the price.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: What is left?",
+      "text": "A tank holds 98.6 liters of water. 4 watering cans with 7.25 liters each are filled from it.\n1. What is used: 4 × 7.25 = 29 liters.\n2. What is left: 98.6 − 29 = **69.6** liters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Times as much, and how much more",
+      "text": "A cat weighs 4.15 kilograms. A calf weighs 11 times as much. How many more kilograms does the calf weigh?\n1. The calf: 11 × 4.15 = 45.65 kilograms.\n2. How many more is a difference: 45.65 − 4.15 = **41.5** kilograms.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The box weighs something, too",
+      "text": "A box holds 14 jars. Each jar weighs 0.55 kilograms, and the empty box weighs 0.8 kilograms. How many kilograms do 6 full boxes weigh?\n1. The jars in one box: 14 × 0.55 = 7.7\n2. One full box: 7.7 + 0.8 = 8.5\n3. All the boxes: 6 × 8.5 = **51** kilograms\nEvery full box has its own empty box around the jars. So add the box first and multiply after that.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Two kinds of days",
+      "text": "On 4 days a boat sails 12.6 kilometers a day. On 3 more days it sails 3.7 kilometers more each day than before.\n1. The first 4 days: 4 × 12.6 = 50.4\n2. One of the other days: 12.6 + 3.7 = 16.3. The 3.7 is not the whole way of that day. It is only how much more.\n3. The other 3 days: 3 × 16.3 = 48.9\n4. In all: 50.4 + 48.9 = **99.3** kilometers",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- \"2 more than\" means add. \"2 times as much\" means multiply.\n- With boxes in a truck and bags in each box, there are three numbers to multiply. Do two of them first.\n- Do not stop too early. The answer to step 1 is often one of the wrong answers.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Round every number and go through the story again. The estimate must be near your answer. Then look at the unit: does the question ask for kilometers, kilograms, liters or dollars?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Equal groups: multiply the number of groups by the amount in each.\n- What is left and how much more: subtract.\n- If each group has something extra, add it to one group before you multiply.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -20,7 +65,7 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "Lea runs 3.2 kilometers each day. How far does Lea run in 9 days?",
+          "question": "Lea runs 3.2 kilometers each day. How many kilometers does Lea run in 9 days?",
           "answer": "28.8",
           "wrong": [
             {
@@ -28,12 +73,12 @@
               "text": "That forgets to add the regrouped digits. 9 × 32 = 288, and the factors have 1 decimal place in all: 9 × 3.2 = 28.8."
             },
             {
-              "option": "2.88",
-              "text": "The decimal point is one place too far to the left. 9 × 32 = 288, and the factors have 1 decimal place in all: 9 × 3.2 = 28.8."
+              "option": "288",
+              "text": "The decimal point is one place too far to the right. 9 × 32 = 288, and the factors have 1 decimal place in all: 9 × 3.2 = 28.8."
             },
             {
-              "option": "12.2",
-              "text": "That adds the factors instead of multiplying them. 9 × 32 = 288, and the factors have 1 decimal place in all: 9 × 3.2 = 28.8."
+              "option": "28.9",
+              "text": "That is 0.1 too much. 9 × 32 = 288, and the factors have 1 decimal place in all: 9 × 3.2 = 28.8."
             }
           ],
           "right": "28.8. 9 × 32 = 288, and the factors have 1 decimal place in all: 9 × 3.2 = 28.8."
@@ -41,49 +86,49 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "Cheese costs $1.35 per kilogram. Sam buys 9.2 kilograms. How much does Sam pay?",
+          "question": "Carrots cost $1.35 per kilogram. Sam buys 9.2 kilograms. How much does Sam pay?",
           "answer": "$12.42",
           "wrong": [
             {
               "option": "$12.15",
-              "text": "That pays for 9 kilograms only. 92 × 135 = 12,420, and the factors have 3 decimal places in all: 9.2 × 1.35 = 12.42. In dollars, that is $12.42."
+              "text": "That pays for 9 kilograms only. 92 × 135 = 12,420, and the factors have 3 decimal places in all: 9.2 × 1.35 = 12.420, the same as 12.42. In dollars, that is $12.42."
             },
             {
               "option": "$124.20",
-              "text": "The decimal point is one place too far to the right. 92 × 135 = 12,420, and the factors have 3 decimal places in all: 9.2 × 1.35 = 12.42. In dollars, that is $12.42."
+              "text": "The decimal point is one place too far to the right. 92 × 135 = 12,420, and the factors have 3 decimal places in all: 9.2 × 1.35 = 12.420, the same as 12.42. In dollars, that is $12.42."
             },
             {
               "option": "$13.42",
-              "text": "That is $1 too much. 92 × 135 = 12,420, and the factors have 3 decimal places in all: 9.2 × 1.35 = 12.42. In dollars, that is $12.42."
+              "text": "That is $1 too much. 92 × 135 = 12,420, and the factors have 3 decimal places in all: 9.2 × 1.35 = 12.420, the same as 12.42. In dollars, that is $12.42."
             }
           ],
-          "right": "$12.42. 92 × 135 = 12,420, and the factors have 3 decimal places in all: 9.2 × 1.35 = 12.42. In dollars, that is $12.42."
+          "right": "$12.42. 92 × 135 = 12,420, and the factors have 3 decimal places in all: 9.2 × 1.35 = 12.420, the same as 12.42. In dollars, that is $12.42."
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "A truck carries 5 boxes. Each box has 17 bags of 1.2 kilograms. How much does the truck carry?",
-          "answer": "102",
+          "question": "A truck carries 9 boxes. Each box has 10 bags of 0.9 kilograms. How many kilograms does the truck carry?",
+          "answer": "81",
           "wrong": [
             {
-              "option": "20.4",
-              "text": "That is one crate or box only. 17 × 5 = 85; 85 × 12 = 1,020, and the factors have 1 decimal place in all: 85 × 1.2 = 102."
+              "option": "9",
+              "text": "That is one box only. 10 × 9 = 90; 90 × 9 = 810, and the factors have 1 decimal place in all: 90 × 0.9 = 81.0, the same as 81."
             },
             {
-              "option": "1,020",
-              "text": "The decimal point is one place too far to the right. 17 × 5 = 85; 85 × 12 = 1,020, and the factors have 1 decimal place in all: 85 × 1.2 = 102."
+              "option": "90",
+              "text": "That counts the bags: multiply by 0.9 too. 10 × 9 = 90; 90 × 9 = 810, and the factors have 1 decimal place in all: 90 × 0.9 = 81.0, the same as 81."
             },
             {
-              "option": "103",
-              "text": "That is 1 too much. 17 × 5 = 85; 85 × 12 = 1,020, and the factors have 1 decimal place in all: 85 × 1.2 = 102."
+              "option": "810",
+              "text": "The decimal point is one place too far to the right. 10 × 9 = 90; 90 × 9 = 810, and the factors have 1 decimal place in all: 90 × 0.9 = 81.0, the same as 81."
             }
           ],
-          "right": "102. 17 × 5 = 85; 85 × 12 = 1,020, and the factors have 1 decimal place in all: 85 × 1.2 = 102."
+          "right": "81. 10 × 9 = 90; 90 × 9 = 810, and the factors have 1 decimal place in all: 90 × 0.9 = 81.0, the same as 81."
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "A truck carries 19 bags of 9.4 kilograms each, and a van carries 17 bags of 7.7 kilograms each. How much more does the truck carry than the van?",
+          "question": "A truck carries 19 bags of 9.4 kilograms each, and a van carries 17 bags of 7.7 kilograms each. How many more kilograms does the truck carry than the van?",
           "answer": "47.7",
           "wrong": [
             {
@@ -104,41 +149,41 @@
         {
           "level": "hard",
           "points": 6,
-          "question": "A tank holds 82.3 liters of water. Tao fills 3 jugs of 3.9 liters from it. How much water is left in the tank?",
-          "answer": "70.6",
+          "question": "A tank holds 82.3 liters of water. Tao fills 3 buckets with 3.1 liters each from it. How many liters are left in the tank?",
+          "answer": "73",
           "wrong": [
             {
-              "option": "11.7",
-              "text": "That is the water used, not what is left. 3 × 3.9 = 11.7, and 82.3 − 11.7 = 70.6."
+              "option": "79.2",
+              "text": "That takes away one bucket only. 3 × 3.1 = 9.3, and 82.3 − 9.3 = 73."
             },
             {
-              "option": "70.5",
-              "text": "That is 0.1 too little. 3 × 3.9 = 11.7, and 82.3 − 11.7 = 70.6."
+              "option": "91.6",
+              "text": "That adds the water used. 3 × 3.1 = 9.3, and 82.3 − 9.3 = 73."
             },
             {
-              "option": "70.4",
-              "text": "That is 0.2 too little. 3 × 3.9 = 11.7, and 82.3 − 11.7 = 70.6."
+              "option": "74",
+              "text": "That is 1 too much. 3 × 3.1 = 9.3, and 82.3 − 9.3 = 73."
             }
           ],
-          "right": "70.6. 3 × 3.9 = 11.7, and 82.3 − 11.7 = 70.6."
+          "right": "73. 3 × 3.1 = 9.3, and 82.3 − 9.3 = 73."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "A small tank holds 8.3 liters. A big tank holds 12 times as much. How much more does the big tank hold?",
+          "question": "A small tank holds 8.3 liters. A big tank holds 12 times as much. How many more liters does the big tank hold?",
           "answer": "91.3",
           "wrong": [
             {
+              "option": "9.13",
+              "text": "The decimal point is one place too far to the left. 12 × 8.3 = 99.6, and 99.6 − 8.3 = 91.3."
+            },
+            {
+              "option": "91.2",
+              "text": "That is 0.1 too little. 12 × 8.3 = 99.6, and 99.6 − 8.3 = 91.3."
+            },
+            {
               "option": "99.6",
               "text": "That is the big one's amount; subtract the small one's. 12 × 8.3 = 99.6, and 99.6 − 8.3 = 91.3."
-            },
-            {
-              "option": "107.9",
-              "text": "That adds the small one's amount; subtract it. 12 × 8.3 = 99.6, and 99.6 − 8.3 = 91.3."
-            },
-            {
-              "option": "913",
-              "text": "The decimal point is one place too far to the right. 12 × 8.3 = 99.6, and 99.6 − 8.3 = 91.3."
             }
           ],
           "right": "91.3. 12 × 8.3 = 99.6, and 99.6 − 8.3 = 91.3."
@@ -149,12 +194,57 @@
   "us": {
     "intro": [
       {
-        "heading": "Word problems",
-        "text": "Equal groups are multiplied: the number of groups times the amount in each. 6 boxes of 2.75 each hold 16.5 in all. A price per unit times the amount gives the cost. With three numbers, multiply two of them first. To compare two loads, find each one, then subtract. For what is left, subtract what is used from what there was. Times as many means multiply; how much more is that product minus the smaller amount."
+        "heading": "Groups of decimals in real life",
+        "text": "Bags of rice, water in buckets, a run every day: things often come in equal groups, and the amount in each group is a decimal. Equal groups mean multiplication. A story can hide more than one step, so make a plan before you calculate."
       },
       {
-        "heading": "Example",
-        "text": "A tank of 98.6, minus 4 jugs of 7.25: 4 times 7.25 is 29, and 69.6 is left."
+        "heading": "A plan in four steps",
+        "text": "1. Read the whole story. What is asked, and in which unit?\n2. Find the equal groups: how many groups, and how much in each?\n3. Write down each step and work it out.\n4. Estimate to check the point. Then read the question again: did you answer it?"
+      },
+      {
+        "heading": "Example 1: Equal groups",
+        "text": "A dog walks 2.35 miles every day. How many miles does it walk in 6 days?\nThere are 6 equal groups: 6 × 2.35 = **14.1** miles.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: A price for each pound",
+        "text": "Pears cost $1.65 per pound. How much do 3.8 pounds cost?\nThe price is paid 3.8 times: 3.8 × $1.65 = **$6.27**. A part of a pound costs a part of the price.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: What is left?",
+        "text": "A tank holds 75.4 gallons of water. 5 watering cans with 2.75 gallons each are filled from it.\n1. What is used: 5 × 2.75 = 13.75 gallons.\n2. What is left: 75.4 − 13.75 = **61.65** gallons.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: Times as much, and how much more",
+        "text": "A cat weighs 9.65 pounds. A calf weighs 13 times as much. How many more pounds does the calf weigh?\n1. The calf: 13 × 9.65 = 125.45 pounds.\n2. How many more is a difference: 125.45 − 9.65 = **115.8** pounds.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: The box weighs something, too",
+        "text": "A box holds 15 jars. Each jar weighs 1.25 pounds, and the empty box weighs 1.75 pounds. How many pounds do 4 full boxes weigh?\n1. The jars in one box: 15 × 1.25 = 18.75\n2. One full box: 18.75 + 1.75 = 20.5\n3. All the boxes: 4 × 20.5 = **82** pounds\nEvery full box has its own empty box around the jars. So add the box first and multiply after that.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 6: Two kinds of days",
+        "text": "On 4 days a boat sails 8.4 miles a day. On 3 more days it sails 2.9 miles more each day than before.\n1. The first 4 days: 4 × 8.4 = 33.6\n2. One of the other days: 8.4 + 2.9 = 11.3. The 2.9 is not the whole way of that day. It is only how much more.\n3. The other 3 days: 3 × 11.3 = 33.9\n4. In all: 33.6 + 33.9 = **67.5** miles",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "- \"2 more than\" means add. \"2 times as much\" means multiply.\n- With boxes in a truck and bags in each box, there are three numbers to multiply. Do two of them first.\n- Do not stop too early. The answer to step 1 is often one of the wrong answers.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Round every number and go through the story again. The estimate must be near your answer. Then look at the unit: does the question ask for miles, pounds, gallons or dollars?",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Equal groups: multiply the number of groups by the amount in each.\n- What is left and how much more: subtract.\n- If each group has something extra, add it to one group before you multiply.",
+        "kind": "sum"
       }
     ],
     "sets": [
@@ -163,7 +253,7 @@
           {
             "level": "easy",
             "points": 1,
-            "question": "Lea runs 3.5 miles each day. How far does Lea run in 7 days?",
+            "question": "Lea runs 3.5 miles each day. How many miles does Lea run in 7 days?",
             "answer": "24.5",
             "wrong": [
               {
@@ -171,12 +261,12 @@
                 "text": "That forgets to add the regrouped digits. 7 × 35 = 245, and the factors have 1 decimal place in all: 7 × 3.5 = 24.5."
               },
               {
-                "option": "245",
-                "text": "The decimal point is one place too far to the right. 7 × 35 = 245, and the factors have 1 decimal place in all: 7 × 3.5 = 24.5."
+                "option": "2.45",
+                "text": "The decimal point is one place too far to the left. 7 × 35 = 245, and the factors have 1 decimal place in all: 7 × 3.5 = 24.5."
               },
               {
-                "option": "24.6",
-                "text": "That is 0.1 too much. 7 × 35 = 245, and the factors have 1 decimal place in all: 7 × 3.5 = 24.5."
+                "option": "10.5",
+                "text": "That adds the factors instead of multiplying them. 7 × 35 = 245, and the factors have 1 decimal place in all: 7 × 3.5 = 24.5."
               }
             ],
             "right": "24.5. 7 × 35 = 245, and the factors have 1 decimal place in all: 7 × 3.5 = 24.5."
@@ -184,13 +274,9 @@
           {
             "level": "easy",
             "points": 1,
-            "question": "Cheese costs $5.20 per pound. Sam buys 8.2 pounds. How much does Sam pay?",
+            "question": "Carrots cost $5.20 per pound. Sam buys 8.2 pounds. How much does Sam pay?",
             "answer": "$42.64",
             "wrong": [
-              {
-                "option": "$41.60",
-                "text": "That pays for 8 pounds only. 82 × 52 = 4,264, and the factors have 2 decimal places in all: 8.2 × 5.2 = 42.64. In dollars, that is $42.64."
-              },
               {
                 "option": "$426.40",
                 "text": "The decimal point is one place too far to the right. 82 × 52 = 4,264, and the factors have 2 decimal places in all: 8.2 × 5.2 = 42.64. In dollars, that is $42.64."
@@ -198,6 +284,10 @@
               {
                 "option": "$43.64",
                 "text": "That is $1 too much. 82 × 52 = 4,264, and the factors have 2 decimal places in all: 8.2 × 5.2 = 42.64. In dollars, that is $42.64."
+              },
+              {
+                "option": "$42.74",
+                "text": "That is $0.10 too much. 82 × 52 = 4,264, and the factors have 2 decimal places in all: 8.2 × 5.2 = 42.64. In dollars, that is $42.64."
               }
             ],
             "right": "$42.64. 82 × 52 = 4,264, and the factors have 2 decimal places in all: 8.2 × 5.2 = 42.64. In dollars, that is $42.64."
@@ -205,41 +295,41 @@
           {
             "level": "medium",
             "points": 3,
-            "question": "A crate holds 18 bottles of 2.5 gallons each. How much do 4 crates hold?",
-            "answer": "180",
+            "question": "A truck carries 3 boxes. Each box has 16 bags of 0.9 pounds. How many pounds does the truck carry?",
+            "answer": "43.2",
             "wrong": [
               {
-                "option": "45",
-                "text": "That is one crate or box only. 18 × 4 = 72; 72 × 25 = 1,800, and the factors have 1 decimal place in all: 72 × 2.5 = 180."
+                "option": "14.4",
+                "text": "That is one box only. 16 × 3 = 48; 48 × 9 = 432, and the factors have 1 decimal place in all: 48 × 0.9 = 43.2."
               },
               {
-                "option": "72",
-                "text": "That counts the bottles or bags: multiply by 2.5 too. 18 × 4 = 72; 72 × 25 = 1,800, and the factors have 1 decimal place in all: 72 × 2.5 = 180."
+                "option": "4.32",
+                "text": "The decimal point is one place too far to the left. 16 × 3 = 48; 48 × 9 = 432, and the factors have 1 decimal place in all: 48 × 0.9 = 43.2."
               },
               {
-                "option": "18",
-                "text": "The decimal point is one place too far to the left. 18 × 4 = 72; 72 × 25 = 1,800, and the factors have 1 decimal place in all: 72 × 2.5 = 180."
+                "option": "48",
+                "text": "That counts the bags: multiply by 0.9 too. 16 × 3 = 48; 48 × 9 = 432, and the factors have 1 decimal place in all: 48 × 0.9 = 43.2."
               }
             ],
-            "right": "180. 18 × 4 = 72; 72 × 25 = 1,800, and the factors have 1 decimal place in all: 72 × 2.5 = 180."
+            "right": "43.2. 16 × 3 = 48; 48 × 9 = 432, and the factors have 1 decimal place in all: 48 × 0.9 = 43.2."
           },
           {
             "level": "medium",
             "points": 3,
-            "question": "A truck carries 16 bags of 7.7 pounds each. A van carries 7 bags of 8.3 pounds each. How much more does the truck carry?",
+            "question": "A truck carries 16 bags of 7.7 pounds each. A van carries 7 bags of 8.3 pounds each. How many more pounds does the truck carry?",
             "answer": "65.1",
             "wrong": [
               {
-                "option": "181.3",
-                "text": "That adds; how much more is a difference. 16 × 7.7 = 123.2 and 7 × 8.3 = 58.1; 123.2 − 58.1 = 65.1."
+                "option": "6.51",
+                "text": "The decimal point is one place too far to the left. 16 × 7.7 = 123.2 and 7 × 8.3 = 58.1; 123.2 − 58.1 = 65.1."
               },
               {
-                "option": "123.2",
-                "text": "That is the truck's load only. 16 × 7.7 = 123.2 and 7 × 8.3 = 58.1; 123.2 − 58.1 = 65.1."
+                "option": "65",
+                "text": "That is 0.1 too little. 16 × 7.7 = 123.2 and 7 × 8.3 = 58.1; 123.2 − 58.1 = 65.1."
               },
               {
-                "option": "651",
-                "text": "The decimal point is one place too far to the right. 16 × 7.7 = 123.2 and 7 × 8.3 = 58.1; 123.2 − 58.1 = 65.1."
+                "option": "64.9",
+                "text": "That is 0.2 too little. 16 × 7.7 = 123.2 and 7 × 8.3 = 58.1; 123.2 − 58.1 = 65.1."
               }
             ],
             "right": "65.1. 16 × 7.7 = 123.2 and 7 × 8.3 = 58.1; 123.2 − 58.1 = 65.1."
@@ -247,30 +337,34 @@
           {
             "level": "hard",
             "points": 6,
-            "question": "A tank holds 47.3 gallons of water. Kai fills 6 jugs of 5.5 gallons from it. How much water is left in the tank?",
-            "answer": "14.3",
+            "question": "A tank holds 47.3 gallons of water. Kai fills 6 buckets with 4.2 gallons each from it. How many gallons are left in the tank?",
+            "answer": "22.1",
             "wrong": [
               {
-                "option": "14.2",
-                "text": "That is 0.1 too little. 6 × 5.5 = 33, and 47.3 − 33 = 14.3."
+                "option": "22",
+                "text": "That is 0.1 too little. 6 × 4.2 = 25.2, and 47.3 − 25.2 = 22.1."
               },
               {
-                "option": "14.1",
-                "text": "That is 0.2 too little. 6 × 5.5 = 33, and 47.3 − 33 = 14.3."
+                "option": "21.9",
+                "text": "That is 0.2 too little. 6 × 4.2 = 25.2, and 47.3 − 25.2 = 22.1."
               },
               {
-                "option": "41.8",
-                "text": "That takes away one jug only. 6 × 5.5 = 33, and 47.3 − 33 = 14.3."
+                "option": "43.1",
+                "text": "That takes away one bucket only. 6 × 4.2 = 25.2, and 47.3 − 25.2 = 22.1."
               }
             ],
-            "right": "14.3. 6 × 5.5 = 33, and 47.3 − 33 = 14.3."
+            "right": "22.1. 6 × 4.2 = 25.2, and 47.3 − 25.2 = 22.1."
           },
           {
             "level": "hard",
             "points": 6,
-            "question": "A small tank holds 9.4 gallons. A big tank holds 15 times as much. How much more does the big tank hold?",
+            "question": "A small tank holds 9.4 gallons. A big tank holds 15 times as much. How many more gallons does the big tank hold?",
             "answer": "131.6",
             "wrong": [
+              {
+                "option": "13.16",
+                "text": "The decimal point is one place too far to the left. 15 × 9.4 = 141, and 141 − 9.4 = 131.6."
+              },
               {
                 "option": "141",
                 "text": "That is the big one's amount; subtract the small one's. 15 × 9.4 = 141, and 141 − 9.4 = 131.6."
@@ -278,10 +372,6 @@
               {
                 "option": "150.4",
                 "text": "That adds the small one's amount; subtract it. 15 × 9.4 = 141, and 141 − 9.4 = 131.6."
-              },
-              {
-                "option": "1,316",
-                "text": "The decimal point is one place too far to the right. 15 × 9.4 = 141, and 141 − 9.4 = 131.6."
               }
             ],
             "right": "131.6. 15 × 9.4 = 141, and 141 − 9.4 = 131.6."

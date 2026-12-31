@@ -6,12 +6,56 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Find the missing number",
-      "text": "To find a missing factor, think about how far the point moved. 7.06 times what is 70,600? The point moved 4 places, so the factor is 10,000. What times 100 is 0.62? Going back, move the point 2 places to the left: 0.0062. When both sides have powers of ten, find the value of the side you know first: 5.6 times 10 cubed is 5,600, and 56 times 100 is 5,600 too. If part of the change is given, the blank is the rest."
+      "heading": "Be a detective",
+      "text": "Somebody multiplied by a power of ten, and one number is missing. You can find it, because the point leaves a trail. Ask two questions: how far did the point move, and in which direction?"
     },
     {
-      "heading": "Example",
-      "text": "80.4 times 10 squared equals what times 10 to the fourth? 8,040 is 0.804 times 10,000."
+      "heading": "The factor is missing",
+      "text": "Compare the number at the start with the product and count the places."
+    },
+    {
+      "heading": "Example 1: Which power?",
+      "text": "7.06 × ___ = 70,600\nThe point goes from 7.06 to 70.6, 706, 7,060 and 70,600. That is 4 places, so the factor is 10,000, a 1 with four zeros.",
+      "kind": "example"
+    },
+    {
+      "heading": "The number at the start is missing",
+      "text": "Now go backward. Multiplying moved the point to the right, so going back moves it to the left."
+    },
+    {
+      "heading": "Example 2: Go back",
+      "text": "___ × 100 = 0.62\n1. Times 100 moved the point 2 places to the right.\n2. Go back 2 places to the left. There are not enough digits, so write zeros: 0.62, 0.062, 0.0062.\n3. The missing number is **0.0062**. Check: 0.0062 × 100 = 0.62.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Both sides have a power",
+      "text": "5.6 × 10³ = ___ × 10²\n1. Find the side you know: 5.6 × 10³ = 5,600.\n2. The other side must be 5,600, too. Go back 2 places: 56.\n3. The missing number is **56**. The right side has one ten less, so its number must be ten times as great.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Two steps back",
+      "text": "A number is multiplied by 100 and then by 10. The result is 38.5. Together the two steps moved the point 3 places, so go back 3 places: 38.5, 3.85, 0.385, **0.0385**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The same machine for two numbers",
+      "text": "A machine multiplies every number by the same power of ten. It turns 0.93 into 93. Which number does it turn into 4.8?\n1. Look at the pair you know. From 0.93 to 93 the point moves 2 places to the right, so the machine multiplies by 100.\n2. 4.8 is what comes out. Go back 2 places to the left: **0.048**.\nThe first pair tells you the rule. The second pair uses it backward.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- Is the missing number at the start or at the end? At the start: go to the left. At the end: go to the right.\n- When part of the change is done already, only the rest is missing. In 0.7 × 10 × ___ = 700 the 10 has moved the point 1 place. It moves 3 places in all, so 2 are missing: 100.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put your number into the blank and multiply. Both sides must be equal.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Count the places the point moves to find the power.\n- To find the number at the start, move the point back to the left.\n- When both sides have a power, work out the side you know first.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -20,130 +64,130 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "What number makes this true? ___ × 100 = 536",
-          "answer": "5.36",
+          "question": "What number makes this true? ___ × 10 = 11.1",
+          "answer": "1.11",
           "wrong": [
             {
-              "option": "53,600",
-              "text": "That multiplies again: the missing factor is less than the product. 5.36 × 100 = 536: going back, the point moves 2 places to the left."
+              "option": "0.111",
+              "text": "The point is one place too far to the left. 1.11 × 10 = 11.1: going back, the point moves 1 place to the left."
             },
             {
-              "option": "53.6",
-              "text": "The point is one place too far to the right. 5.36 × 100 = 536: going back, the point moves 2 places to the left."
+              "option": "1.1",
+              "text": "That is 0.01 too little. 1.11 × 10 = 11.1: going back, the point moves 1 place to the left."
             },
             {
-              "option": "5.37",
-              "text": "That is 0.01 too much. 5.36 × 100 = 536: going back, the point moves 2 places to the left."
+              "option": "111",
+              "text": "That multiplies again: the missing factor is less than the product. 1.11 × 10 = 11.1: going back, the point moves 1 place to the left."
             }
           ],
-          "right": "5.36. 5.36 × 100 = 536: going back, the point moves 2 places to the left."
+          "right": "1.11. 1.11 × 10 = 11.1: going back, the point moves 1 place to the left."
         },
         {
           "level": "easy",
           "points": 1,
-          "question": "Find the missing factor: 4,210 = 4.21 × ___",
-          "answer": "1,000",
+          "question": "What number makes this true? 1.33 × ___ = 133",
+          "answer": "100",
           "wrong": [
-            {
-              "option": "100",
-              "text": "That moves the point one place too few. The point moved 3 places to the right, from 4.21 to 4,210: 4.21 × 1,000 = 4,210."
-            },
             {
               "option": "10",
-              "text": "That moves the point two places too few. The point moved 3 places to the right, from 4.21 to 4,210: 4.21 × 1,000 = 4,210."
-            },
-            {
-              "option": "10,000",
-              "text": "That moves the point one place too many. The point moved 3 places to the right, from 4.21 to 4,210: 4.21 × 1,000 = 4,210."
-            }
-          ],
-          "right": "1,000. The point moved 3 places to the right, from 4.21 to 4,210: 4.21 × 1,000 = 4,210.",
-          "shuffle": true
-        },
-        {
-          "level": "medium",
-          "points": 3,
-          "question": "Find the missing number: 3.25 × 100 = ___ × 10",
-          "answer": "32.5",
-          "wrong": [
-            {
-              "option": "3.25",
-              "text": "The point is one place too far to the left. 3.25 × 100 = 325, and 32.5 × 10 = 325."
-            },
-            {
-              "option": "325",
-              "text": "That is 3.25 × 100 itself; the blank times 10 must make it. 3.25 × 100 = 325, and 32.5 × 10 = 325."
-            },
-            {
-              "option": "3,250",
-              "text": "That multiplies by 10 again. 3.25 × 100 = 325, and 32.5 × 10 = 325."
-            }
-          ],
-          "right": "32.5. 3.25 × 100 = 325, and 32.5 × 10 = 325."
-        },
-        {
-          "level": "medium",
-          "points": 3,
-          "question": "Find the missing number: ___ × 10¹ = 7.75 × 10⁴",
-          "answer": "7,750",
-          "wrong": [
-            {
-              "option": "775",
-              "text": "The point is one place too far to the left. 7.75 × 10⁴ = 77,500, and 7,750 × 10¹ = 77,500."
-            },
-            {
-              "option": "7,749",
-              "text": "That is 1 too little. 7.75 × 10⁴ = 77,500, and 7,750 × 10¹ = 77,500."
-            },
-            {
-              "option": "77,500",
-              "text": "That is 7.75 × 10⁴ itself; the blank times 10¹ must make it. 7.75 × 10⁴ = 77,500, and 7,750 × 10¹ = 77,500."
-            }
-          ],
-          "right": "7,750. 7.75 × 10⁴ = 77,500, and 7,750 × 10¹ = 77,500."
-        },
-        {
-          "level": "hard",
-          "points": 6,
-          "question": "What number makes this true? 2.027 × 10 × ___ = 202.7",
-          "answer": "10",
-          "wrong": [
-            {
-              "option": "1",
-              "text": "That moves the point one place too few. 2.027 × 10 = 20.27, and 20.27 × 10 = 202.7."
-            },
-            {
-              "option": "100",
-              "text": "That is the whole change; 10 already moved the point 1 place. 2.027 × 10 = 20.27, and 20.27 × 10 = 202.7."
+              "text": "That moves the point one place too few. The point moved 2 places to the right, from 1.33 to 133: 1.33 × 100 = 133."
             },
             {
               "option": "1,000",
-              "text": "That moves the point two places too many. 2.027 × 10 = 20.27, and 20.27 × 10 = 202.7."
+              "text": "That moves the point one place too many. The point moved 2 places to the right, from 1.33 to 133: 1.33 × 100 = 133."
+            },
+            {
+              "option": "10,000",
+              "text": "That moves the point two places too many. The point moved 2 places to the right, from 1.33 to 133: 1.33 × 100 = 133."
             }
           ],
-          "right": "10. 2.027 × 10 = 20.27, and 20.27 × 10 = 202.7.",
+          "right": "100. The point moved 2 places to the right, from 1.33 to 133: 1.33 × 100 = 133.",
+          "shuffle": true
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Find the missing number: 8.47 × 100 = ___ × 10",
+          "answer": "84.7",
+          "wrong": [
+            {
+              "option": "8.47",
+              "text": "The point is one place too far to the left. 8.47 × 100 = 847, and 84.7 × 10 = 847."
+            },
+            {
+              "option": "84.6",
+              "text": "That is 0.1 too little. 8.47 × 100 = 847, and 84.7 × 10 = 847."
+            },
+            {
+              "option": "84.5",
+              "text": "That is 0.2 too little. 8.47 × 100 = 847, and 84.7 × 10 = 847."
+            }
+          ],
+          "right": "84.7. 8.47 × 100 = 847, and 84.7 × 10 = 847."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "What number makes this true? 3.77 × 10⁴ = ___ × 10¹",
+          "answer": "3,770",
+          "wrong": [
+            {
+              "option": "37,700",
+              "text": "That is 3.77 × 10⁴ itself; the blank times 10¹ must make it. 3.77 × 10⁴ = 37,700, and 3,770 × 10¹ = 37,700."
+            },
+            {
+              "option": "377,000",
+              "text": "That adds the exponents. 3.77 × 10⁴ = 37,700, and 3,770 × 10¹ = 37,700."
+            },
+            {
+              "option": "3,780",
+              "text": "That is 10 too much. 3.77 × 10⁴ = 37,700, and 3,770 × 10¹ = 37,700."
+            }
+          ],
+          "right": "3,770. 3.77 × 10⁴ = 37,700, and 3,770 × 10¹ = 37,700."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "What number makes this true? 2.25 × 10 × ___ = 2,250",
+          "answer": "100",
+          "wrong": [
+            {
+              "option": "10",
+              "text": "That moves the point one place too few. 2.25 × 10 = 22.5, and 22.5 × 100 = 2,250."
+            },
+            {
+              "option": "99",
+              "text": "That is 1 too little. 2.25 × 10 = 22.5, and 22.5 × 100 = 2,250."
+            },
+            {
+              "option": "98",
+              "text": "That is 2 too little. 2.25 × 10 = 22.5, and 22.5 × 100 = 2,250."
+            }
+          ],
+          "right": "100. 2.25 × 10 = 22.5, and 22.5 × 100 = 2,250.",
           "shuffle": true
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "Find the missing number: ___ × 1,000 = 13 × 10¹",
-          "answer": "0.13",
+          "question": "What number makes this true? 3.1 × 10¹ = ___ × 100",
+          "answer": "0.31",
           "wrong": [
             {
-              "option": "0.013",
-              "text": "The point is one place too far to the left. 13 × 10¹ = 130, and 0.13 × 1,000 = 130."
+              "option": "31",
+              "text": "That is 3.1 × 10¹ itself; the blank times 100 must make it. 3.1 × 10¹ = 31, and 0.31 × 100 = 31."
             },
             {
-              "option": "0.12",
-              "text": "That is 0.01 too little. 13 × 10¹ = 130, and 0.13 × 1,000 = 130."
+              "option": "3.1",
+              "text": "The point is one place too far to the right. 3.1 × 10¹ = 31, and 0.31 × 100 = 31."
             },
             {
-              "option": "130",
-              "text": "That is 13 × 10¹ itself; the blank times 1,000 must make it. 13 × 10¹ = 130, and 0.13 × 1,000 = 130."
+              "option": "0.32",
+              "text": "That is 0.01 too much. 3.1 × 10¹ = 31, and 0.31 × 100 = 31."
             }
           ],
-          "right": "0.13. 13 × 10¹ = 130, and 0.13 × 1,000 = 130."
+          "right": "0.31. 3.1 × 10¹ = 31, and 0.31 × 100 = 31."
         }
       ]
     }
