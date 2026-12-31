@@ -40,7 +40,7 @@ const PAW = '<svg class="paw" viewBox="0 0 40 40" aria-hidden="true"><g fill="cu
 /** The pet's head for a circle, or a paw while there is none. */
 export const petFace = (pet: Pet | null): string => (pet && PICS[`${pet}-happy-face`] ? `<img src="${PICS[`${pet}-happy-face`]}" alt="" width="216" height="216">` : PAW);
 /** The whole pet (always happy until step 8). */
-export const petPicture = (pet: Pet): string => (PICS[`${pet}-happy`] ? `<img class="pet-pic" src="${PICS[`${pet}-happy`]}" alt="${PET_NAMES[pet]}, happy" width="411" height="640">` : "");
+export const petPicture = (pet: Pet): string => (PICS[`${pet}-happy`] ? `<img class="pet-pic" src="${PICS[`${pet}-happy`]}" alt="${PET_NAMES[pet]}, happy" width="538" height="640">` : "");
 
 /** One dialog; `wire` gives its buttons their work. Resolves with what they answer, or null. */
 function ask<V>(title: string, body: string, wire: (d: HTMLDialogElement, answer: (v: V | null) => void) => void): Promise<V | null> {

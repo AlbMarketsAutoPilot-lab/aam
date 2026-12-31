@@ -36,7 +36,7 @@ imported from commit `272ba37`. No sign-in, no server, no ads, no real-money pur
 
 ## Pet
 - 5 or 6 needs. Some need only time (petting), others things bought with points (food).
-- Pictures (photos made with AI, from the owner; dog first, then cat and panda) and the ring by happiness: 0-24% sad, red; 25-69% normal, blue;
+- Pictures (photos made with AI, from the owner) and the ring by happiness: 0-24% sad, red; 25-69% normal, blue;
   70-100% happy, green. Still pictures, no GIFs. Always happy and green until step 8.
 - It never dies and never blames the child; basic food is always free.
 - About 60 items (food, toys, decorations), unlocked as points grow. dgm's gift pictures (`src/render/gifts/`) are reused where they fit.
@@ -52,7 +52,7 @@ A very full profile may need two codes. dgm's first design: `docs/prompts/MathMo
 |---|---|---|
 | 1 | Import the math part of dgm and run its tests | done |
 | 2 | New look: font, blues, stacked fractions, quiz screen | done, design approved by the owner (31 Dec 2026) |
-| 3 | Header, three tabs, profiles, everything open, latest lesson | done (`docs/STEP3.md`), waiting for the owner's OK |
+| 3 | Header, three tabs, profiles, everything open, latest lesson | done (`docs/STEP3.md`), approved by the owner (31 Dec 2026) |
 | 4 | The 10-question system; unfinished quizzes are saved | |
 | 5 | Celebrations and encouragement | |
 | 6 | Content, grade by grade: 4 more questions per chapter, every text rechecked and every introduction rewritten long, in one pass | |
@@ -84,6 +84,6 @@ A very full profile may need two codes. dgm's first design: `docs/prompts/MathMo
   the dialogs (nickname, age, pet, delete) and the pets' pictures; `app.css`. Saved data: `aam.people.v1`, `aam.current.v1`, `aam.units.v1`.
 - `src/math/play.ts` `nextLesson`: "first", "continue" or "next". It follows the latest chapter, also one taken again from an older Topic.
 - 14 or older starts at Grade 8 (dgm: Grade 8 and Algebra 1 side by side); everything is open, so Algebra 1 is one tap away.
-- A new pet: put its 3 pictures (`cat-happy`, `cat-normal`, `cat-sad`, 1024 x 1024, transparent) in `tools/pets/originals/` and run
-  `python3 tools/pets/make-pets.py`; the app then offers it by itself. A pet without pictures is not offered.
+- Pets' pictures: 3 per pet (`cat-happy`, `cat-normal`, `cat-sad`, 1024 x 1024, transparent) in `tools/pets/originals/`; after a change run
+  `python3 tools/pets/make-pets.py`. A pet without pictures is not offered.
 - dgm's 55 gifts (`src/math/gifts.ts`, `src/render/gifts/`) are kept for the shop; the app does not use them yet.

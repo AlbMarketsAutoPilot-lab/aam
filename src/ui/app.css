@@ -65,7 +65,7 @@
 .ls-go { margin-top: auto; }
 
 /* tabs 2 and 3 */
-.app .pet-pic { width: auto; height: min(24rem, 55dvh); } .tb-paw { width: 6rem; height: 6rem; display: grid; place-items: center; color: var(--btn-1); } .tb-paw .paw { width: 100%; }
+.app .pet-pic { width: auto; max-width: 100%; height: min(24rem, 55dvh); object-fit: contain; } .tb-paw { width: 6rem; height: 6rem; display: grid; place-items: center; color: var(--btn-1); } .tb-paw .paw { width: 100%; }
 
 /* the dialogs */
 .dlg { width: min(27rem, calc(100vw - 1.5rem)); max-height: calc(100dvh - 1.5rem); padding: 1.2rem; overflow-y: auto; color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 1rem; box-shadow: 0 10px 40px #14304f66; }
@@ -77,7 +77,7 @@
 .dlg-btns { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: .9rem; } form .dlg-btns { margin-top: .3rem; } .dlg-btns button { flex: 1 1 8rem; }
 .dlg-ages { display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem; margin-top: .8rem; } .dlg-ages button { font-size: 1.15rem; } .dlg-ages .all { grid-column: 1 / -1; }
 .dlg [aria-pressed="true"] { border-color: var(--btn-2); background: #d9e9f8; }
-.dlg-pets { display: flex; flex-wrap: wrap; justify-content: center; gap: .7rem; margin-top: .9rem; } .dlg-pets button { display: grid; justify-items: center; gap: .3rem; padding: .7rem 1rem; } .dlg-pets .ring { width: 6rem; height: 6rem; }
+.dlg-pets { display: grid; grid-template-columns: repeat(3, minmax(0, 7.5rem)); justify-content: center; gap: .5rem; margin-top: .9rem; } .dlg-pets button { display: grid; justify-items: center; gap: .3rem; padding: .5rem .3rem; } .dlg-pets .ring { width: 100%; max-width: 6rem; height: auto; aspect-ratio: 1; }
 
 /* a phone on its side: the header in one row, the ages in one more column */
 @media (orientation: landscape) and (max-height: 500px) {

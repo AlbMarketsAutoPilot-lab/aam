@@ -7,7 +7,7 @@ from PIL import Image
 
 HERE = Path(__file__).parent
 OUT = HERE.parent.parent / "src/assets/pets"
-BODY, BODY_SIZE = (232, 82, 794, 958), (411, 640)  # what to cut out (left, top, right, bottom), its size in the app
+BODY, BODY_SIZE = (152, 82, 888, 958), (538, 640)  # what to cut out (left, top, right, bottom), its size in the app
 FACE, FACE_SIZE = (242, 70, 782, 610), (216, 216)
 
 OUT.mkdir(parents=True, exist_ok=True)
