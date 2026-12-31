@@ -1,0 +1,18 @@
+// Opens the app at the 4 screen sizes and walks through the lessons page and one quiz. It prints what is cut, lower than
+// 44 px, too wide, and every console error, and saves pictures. Start the app first: npx vite --port 5199
+// Run: node tools/browser/check.cjs <folder for the pictures>   (Playwright is on the machine; do not install it)
+const {chromium}=require('playwright');const S=process.argv[2];
+(async()=>{const b=await chromium.launch();const errs=[];await Promise.all([[320,568],[360,700],[844,390],[1280,800]].map(async([w,h])=>{const p=await(await b.newContext({viewport:{width:w,height:h},deviceScaleFactor:2})).newPage();p.on('console',m=>['error','warning'].includes(m.type())&&errs.push(m.text()));p.on('pageerror',e=>errs.push(w+' '+e));
+const log=(...a)=>console.log(w,...a),name=()=>p.locator('.ls-name span').allInnerTexts(),foc=()=>p.evaluate(()=>document.activeElement.getAttribute('aria-label')||document.activeElement.textContent);
+const shot=async k=>{const bad=await p.evaluate(()=>{const o=[];if(document.documentElement.scrollWidth>innerWidth)o.push('wide');const d=document.querySelector('dialog');if(d&&d.scrollHeight>d.clientHeight+1)o.push('dialog scrolls');for(const e of (d||document).querySelectorAll('button')){const r=e.getBoundingClientRect();if(r.height<43.5)o.push('low '+e.className);if(e.scrollWidth>e.clientWidth+2)o.push('cut '+e.textContent)}return o});if(bad.length)log(k,bad);await p.screenshot({path:`${S}/n${w}-${k}.png`})};
+await p.addInitScript(()=>{localStorage['aam.people.v1']??=JSON.stringify({v:1,people:[{nick:'Wonder Tiger',age:10,done:{'g5-1.1.1':'111111','g5-1.1.2':'111011','g5-1.1.3':'110101'},block:{},pet:'panda',last:{chapter:'g5-1.1.3',done:true}}]})});
+await p.goto('http://localhost:5199/');await p.click('.pf-lessons');await p.waitForTimeout(300);await shot('page');log(await name());
+await p.click('[data-nav=topic1]');log('right',await name(),await foc());await p.click('[data-nav=topic0]');log('left',await name(),await foc());
+await p.click('[data-list=topic]');await p.waitForTimeout(150);await shot('topics');log(await p.locator('.dlg-list button').first().innerText());await p.click('.dlg-list button >> nth=-1');log('last',await name(),await p.locator('.ls-ch').count(),await foc());
+await p.click('.ls-next');log('next',await name(),await foc(),await p.evaluate(()=>[Math.round(document.querySelector('.ls-nav-grade').getBoundingClientRect().top),Math.round(document.querySelector('.ap-tabs').getBoundingClientRect().bottom)]));await shot('next');
+await p.click('[data-list=grade]');await p.waitForTimeout(150);await shot('grades');await p.click('.dlg-list button >> nth=-1');await p.click('[data-list=topic]');await p.click('.dlg-list button >> nth=-1');log('end',await name(),'next buttons',await p.locator('.ls-next').count());
+await p.click('[data-list=grade]');await p.keyboard.press('Escape');log('esc',await foc(),await p.locator('.ls-nav').count());
+await p.click('[data-list=grade]');await p.click('.dlg-list button >> nth=5');log(await name());
+await p.click('.ls-go >> nth=3');await p.waitForSelector('.quiz');await p.click('.qz-go');for(let i=0;i<6;i++){await p.click('.qz-sq:not([aria-disabled])');await p.click('.qz-opt');await p.click('.qz-go')}await p.click('.qz-go');await p.waitForSelector('.quiz',{state:'detached'});log('quiz',await name(),await foc());
+await p.evaluate(()=>scrollTo(0,1e6));await p.waitForTimeout(100);await shot('end');await p.click('[data-list=topic]');log(await p.locator('.dlg-list button').first().innerText());await p.keyboard.press('Escape');await p.keyboard.press('Escape');log('back',await p.locator('.pf-card').count());
+}));console.log('errors',errs);await b.close()})().catch(e=>{console.error(e);process.exit(1)})

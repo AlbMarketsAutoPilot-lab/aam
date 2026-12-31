@@ -1,7 +1,7 @@
 # Rules for every Claude session in this repository (All Ages Math, "aam")
 
 **Read at the start, and nothing more:** this file, `docs/PLAN.md`, the file of the next step if the plan names one (now
-`docs/STEP3.md`), `git log --oneline -3`.
+`docs/STEP4.md`), `git log --oneline -3`.
 
 ## Tokens and quality
 - The owner is on a limited plan: spend as few tokens as possible, **but never sacrifice quality to save them**.
@@ -10,6 +10,7 @@
 - Plan before writing code: most waste is repairing a fast first draft.
 
 ## How to work with the owner
+- When the owner asks for an opinion or ideas: answer only, honestly, also when it means to disagree; then ask before any code.
 - One step at a time, in the order of `docs/PLAN.md`; then a short, plain report, and wait for the OK.
 - Do only what was asked. Technical decisions are Claude's; never guess: verify, and when unsure, ask.
 - STOP means stop at once. A yes/no question is answered yes or no first.
