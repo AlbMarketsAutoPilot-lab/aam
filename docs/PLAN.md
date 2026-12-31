@@ -29,8 +29,10 @@ imported from commit `272ba37`. No sign-in, no server, no ads, no real-money pur
 - **Header, row 1:** a circle on the left (choose a pet: dog, cat or panda; then the pet's picture, the ring from red to green
   for its happiness), the nickname on the right. **Row 2:** the age.
 - **Tab 1, profiles:** as dgm's Math Quizzes page. Per nickname: grade, rating, lanterns, points, "Math Lessons", "Pet", and the
-  latest lesson (the one left in the middle; if it was finished, the next one). "Math Lessons" opens the profile page: Back, grade with
-  left and right, rating box, the Topics, all open.
+  latest lesson (the one left in the middle; if it was finished, the next one). "Math Lessons" opens the profile page: Back, the rating
+  box, the grade and under it the Topic, each with left and right and a name that opens the list of all (a Topic says how many
+  chapters are done), the big chapter cards of that one Topic, "Next Topic". All open.
+- **The age is asked** (owner, 31 Dec 2026), not the grade: grades differ from country to country.
 - **Tab 2, pet:** its needs bars and the shop.
 - **Tab 3, settings:** transfer, sound, alerts, reduced motion, delete profile, copyright, privacy.
 

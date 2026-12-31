@@ -45,16 +45,16 @@
 
 /* "Math Lessons" */
 .ls-top { display: flex; align-items: center; justify-content: space-between; gap: .8rem; } .ls-top h2 { font-size: 1.5rem; overflow-wrap: anywhere; min-width: 0; }
-.ls-grade { display: flex; align-items: center; justify-content: center; gap: .6rem; margin: .5rem 0 .8rem; } .ls-grade h3 { min-width: 9.5rem; text-align: center; font-size: 1.35rem; }
-.ls-arrow { display: grid; place-items: center; width: 3.2rem; padding: 0; } .ls-arrow svg { width: 1.4rem; } .ls-arrow:disabled { opacity: .4; cursor: default; }
-.ls-sum { max-width: 25rem; margin: auto; text-align: center; }
+.ls-nav { display: flex; align-items: center; justify-content: center; gap: .5rem; max-width: 42rem; margin: 0 auto .6rem; }
+.ls-nav h3 { flex: 1; min-width: 0; } .ls-nav-grade { scroll-margin-top: 4rem; }
+.ls-name { display: flex; align-items: center; justify-content: center; gap: .5rem; width: 100%; min-height: 3rem; font-size: 1.12rem; font-weight: 700; overflow-wrap: anywhere; } .ls-nav-grade .ls-name { font-size: 1.3rem; }
+.ls-name span { min-width: 0; } .ls-name svg { flex: none; width: 1.1rem; color: var(--btn-1); }
+.ls-arrow { flex: none; display: grid; place-items: center; width: 3.2rem; min-height: 3rem; padding: 0; } .ls-arrow svg { width: 1.4rem; } .ls-arrow:disabled { opacity: .5; cursor: default; }
+.ls-next { display: grid; gap: .1rem; width: 100%; max-width: 34rem; margin: 1rem auto 0; padding: .6rem 1rem; font-weight: 400; } .ls-next b { font-size: 1.15rem; }
+.ls-sum { max-width: 25rem; margin: .5rem auto 0; text-align: center; }
 .ls-line { max-width: 42rem; margin: .8rem auto; padding: .6rem 1rem; text-align: center; } .ls-line .qz-mark { display: inline-block; width: 1.2rem; height: 1.2rem; vertical-align: -.25rem; }
-.ls-topic { margin-top: .7rem; padding: 0 1rem; } .ls-topic[open] { padding-bottom: 1rem; }
-.ls-topic summary { display: flex; align-items: center; gap: .6rem; min-height: 3rem; margin: 0 -1rem; padding: .4rem 1rem; border-radius: 1rem; font-size: 1.08rem; font-weight: 700; line-height: 1.25; cursor: pointer; list-style: none; }
-.ls-topic summary::-webkit-details-marker { display: none; }
-.ls-topic summary::before { content: ""; flex: none; width: .55rem; height: .55rem; border: solid var(--btn-1); border-width: 0 .16rem .16rem 0; transform: rotate(-45deg); } .ls-topic[open] summary::before { transform: translateY(-.15rem) rotate(45deg); }
-.ls-topic h4:first-child { margin-top: .3rem; }
 .ls-topic h4 { margin: .9rem 0 .5rem; font-size: 1.02rem; line-height: 1.3; color: var(--btn-2); }
+.ls-topic h4:first-child { margin-top: 0; }
 .ls-chapters { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); gap: .7rem; }
 .ls-ch { display: flex; flex-direction: column; gap: .4rem; padding: .7rem; text-align: center; background: var(--card-2); border: 1px solid var(--line); border-radius: .8rem; } .ls-ch.now { border: 2.5px solid var(--btn-1); }
 .ls-ch h5 { margin: 0; font-size: 1rem; font-weight: 500; line-height: 1.3; overflow-wrap: anywhere; }
@@ -77,6 +77,8 @@
 .dlg-btns { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: .9rem; } form .dlg-btns { margin-top: .3rem; } .dlg-btns button { flex: 1 1 8rem; }
 .dlg-ages { display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem; margin-top: .8rem; } .dlg-ages button { font-size: 1.15rem; } .dlg-ages .all { grid-column: 1 / -1; }
 .dlg [aria-pressed="true"] { border-color: var(--btn-2); background: #d9e9f8; }
+.dlg-list { display: grid; gap: .45rem; max-height: calc(100dvh - 11.5rem); margin: .6rem -.6rem 0; padding: .3rem .6rem; overflow-y: auto; overscroll-behavior: contain; }
+.dlg-list button { display: grid; align-content: center; gap: .05rem; padding: .45rem .9rem; text-align: left; overflow-wrap: anywhere; } .dlg-list small { font-size: .92rem; font-weight: 400; color: var(--ink-2); } .dlg-list [aria-current] { border-color: var(--btn-2); background: #d9e9f8; }
 .dlg-pets { display: grid; grid-template-columns: repeat(3, minmax(0, 7.5rem)); justify-content: center; gap: .5rem; margin-top: .9rem; } .dlg-pets button { display: grid; justify-items: center; gap: .3rem; padding: .5rem .3rem; } .dlg-pets .ring { width: 100%; max-width: 6rem; height: auto; aspect-ratio: 1; }
 
 /* a phone on its side: the header in one row, the ages in one more column */

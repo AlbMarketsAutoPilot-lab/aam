@@ -3,7 +3,7 @@ import "./app.css";
 import { currentPerson, deletePerson, loadPeople, nickProblem, renamePerson, setCurrent, updatePerson } from "../math/progress";
 import { gradeOf } from "../math/records";
 import { esc } from "../render/html";
-import { lessonsPage, openTopic, profilesTab, takeLesson, topicBody } from "./profiles";
+import { firstTopic, lessonsPage, pickGrade, pickTopic, profilesTab, takeLesson } from "./profiles";
 import { PET_NAMES, ageText, askAge, askNick, askPet, confirmDelete, newProfile, petFace, petPicture, type Ask } from "./who";
 
 const T = {
@@ -29,7 +29,7 @@ export function startApp(root: HTMLElement): void {
   let tab: Tab = "lessons";
   /** The grade shown on the page "Math Lessons"; null: the list of nicknames. */
   let grade: string | null = null;
-  let open = new Set<string>();
+  let topic = "";
   root.className = "app";
   root.innerHTML = `<header class="ap-head"></header><div class="ap-tabs" role="tablist" aria-label="All Ages Math">${TABS.map((t) => `<button role="tab" id="tab-${t}" data-tab="${t}" aria-controls="panel">${T.tabs[t]}</button>`).join("")}</div><div class="ap-panel" id="panel" role="tabpanel"></div>`;
   const head = root.querySelector<HTMLElement>(".ap-head")!, panel = root.querySelector<HTMLElement>(".ap-panel")!;
@@ -93,16 +93,15 @@ export function startApp(root: HTMLElement): void {
     on(".pf-new", () => void newProfile().then((p) => (p ? created() : focus(".pf-new"))));
     on(".pf-go", (b) => void takeLesson(root, now!.nick, b.dataset.ch!).then(() => { refresh(); focus(".pf-go"); }));
     on(".pf-choose", (b) => { pick(b); go("lessons"); focus(".pf-go"); });
-    on(".pf-lessons", (b) => { pick(b); show(gradeOf(currentPerson()!)); focus(".ls-top h2"); });
+    on(".pf-lessons", (b) => { pick(b); show(gradeOf(currentPerson()!)); scrollTo(0, 0); focus(".ls-top h2"); });
     on(".pf-pet", (b) => { pick(b); go("pet"); focus("#tab-pet"); });
   }
 
-  /** "Math Lessons" at a grade, from its top. */
-  function show(g: string): void {
+  /** "Math Lessons" at a grade and one of its Topics. */
+  function show(g: string, t = firstTopic(currentPerson()!, g)): void {
     grade = g;
-    open = new Set([openTopic(currentPerson()!, g)]);
+    topic = t;
     refresh();
-    scrollTo(0, 0);
   }
   function back(): void {
     const nick = currentPerson()?.nick;
@@ -112,27 +111,28 @@ export function startApp(root: HTMLElement): void {
   }
   function lessons(g: string): void {
     const p = currentPerson()!;
-    panel.innerHTML = lessonsPage(p, g);
-    panel.querySelectorAll<HTMLDetailsElement>(".ls-topic").forEach((d) => {
-      const t = d.dataset.t!, body = d.querySelector("div")!;
-      const fill = () => { if (!body.firstChild) body.innerHTML = topicBody(p, g, t); };
-      if (open.has(t)) { fill(); d.open = true; }
-      d.querySelector("summary")!.onclick = fill;
-      d.ontoggle = () => { if (d.open) { fill(); open.add(t); } else open.delete(t); };
-      body.onclick = (ev) => {
-        const b = (ev.target as Element).closest<HTMLElement>(".ls-go");
-        if (!b) return;
-        const top = scrollY;
-        void takeLesson(root, p.nick, b.dataset.ch!).then(() => { refresh(); scrollTo(0, top); focus(`.ls-go[data-ch="${b.dataset.ch}"]`); });
-      };
-    });
+    panel.innerHTML = lessonsPage(p, g, topic);
+    /** Another grade or Topic, with the page where it was. */
+    const turn = (to: string, t?: string) => { const top = scrollY; show(to, t); scrollTo(0, top); };
     on(".ls-back", back);
-    on(".ls-arrow[data-grade]", (b) => {
+    on(".ls-arrow[data-grade], .ls-arrow[data-topic]", (b) => {
+      turn(b.dataset.grade ?? g, b.dataset.topic);
+      const same = panel.querySelector<HTMLButtonElement>(`[data-nav="${b.dataset.nav}"]`)!;
+      if (same.disabled) focus(`[data-list="${b.dataset.grade ? "grade" : "topic"}"]`); else same.focus({ preventScroll: true });
+    });
+    on(".ls-name", (b) => void (async () => {
+      if (b.dataset.list === "grade") { const to = await pickGrade(g); if (to) turn(to); }
+      else { const to = await pickTopic(p, g, topic); if (to) turn(g, to); }
+      focus(`[data-list="${b.dataset.list}"]`);
+    })());
+    on(".ls-next", (b) => {
+      show(b.dataset.grade!, b.dataset.topic);
+      panel.querySelector(".ls-nav-grade")!.scrollIntoView();
+      focus('[data-list="topic"]');
+    });
+    on(".ls-go", (b) => {
       const top = scrollY;
-      show(b.dataset.grade!);
-      scrollTo(0, top);
-      const same = panel.querySelector<HTMLButtonElement>(`.ls-arrow[data-dir="${b.dataset.dir}"]`)!;
-      (same.disabled ? panel.querySelector<HTMLButtonElement>(".ls-arrow[data-grade]")! : same).focus({ preventScroll: true });
+      void takeLesson(root, p.nick, b.dataset.ch!).then(() => { refresh(); scrollTo(0, top); focus(`.ls-go[data-ch="${b.dataset.ch}"]`); });
     });
   }
 

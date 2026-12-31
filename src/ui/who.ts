@@ -61,6 +61,10 @@ const choose = (title: string, body: string) => ask<string>(title, body, (d, ans
   d.querySelectorAll<HTMLButtonElement>("button").forEach((b) => (b.onclick = () => answer(b.value || null))));
 const back = `<button type="button" value="">${T.back}</button>`;
 
+/** One choice from a long list, which scrolls inside the dialog; it opens at the present one. */
+export const askList = (title: string, items: { value: string; name: string; note?: string }[], now: string): Promise<string | null> => choose(title,
+  `<div class="dlg-list">${items.map((x) => `<button value="${esc(x.value)}"${x.value === now ? ' aria-current="true" autofocus' : ""}><span>${esc(x.name)}</span>${x.note ? `<small>${esc(x.note)}</small>` : ""}</button>`).join("")}</div><div class="dlg-btns">${back}</div>`);
+
 /** A nickname that passes `problem`, as written. */
 export function askNick(now: string, problem: (raw: string) => "empty" | "bad" | "taken" | null): Promise<string | null> {
   return ask<string>(T.nickTitle, `<p id="dlg-p">${T.nick}</p><form novalidate><label>${T.nickLabel}<input value="${esc(now)}" maxlength="${NICK_MAX}" autocomplete="off" autocapitalize="words" spellcheck="false" enterkeyhint="done" aria-describedby="dlg-p dlg-e" autofocus></label>

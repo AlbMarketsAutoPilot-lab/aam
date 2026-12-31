@@ -1,5 +1,5 @@
 // Tab 1: every nickname on this device with its points and lanterns, and the page "Math Lessons" of the current one, with
-// every Topic, Lesson and Chapter of a grade. Everything is open.
+// the Lessons and Chapters of one Topic at a time. Everything is open.
 import { COURSE, loadChapter, loadGrades, type ChapterEntry } from "../math/course";
 import { afterQuiz, nextLesson, startLesson } from "../math/play";
 import { GRADES, blockFor, findPerson, updatePerson, type MathPerson } from "../math/progress";
@@ -7,7 +7,7 @@ import { CHAPTER_TOTAL, GRADE_NAMES, LEVELS, POINTS, chapterPoints, chapterState
 import { esc } from "../render/html";
 import { lanternRow } from "./lantern-row";
 import { lantern, mark, showQuiz } from "./quiz";
-import { askLoadAgain } from "./who";
+import { askList, askLoadAgain } from "./who";
 
 const T = {
   title: "Math Lessons",
@@ -28,6 +28,11 @@ const T = {
   back: "Back",
   prev: "Previous grade",
   next: "Next grade",
+  prevTopic: "Previous Topic",
+  nextTopic: "Next Topic",
+  allGrades: "Choose a grade",
+  allTopics: "Choose a Topic",
+  done: (n: number, all: number) => `${n} of ${all} ${all === 1 ? "chapter" : "chapters"} done`,
   details: `Each chapter with its answers: ${mark(true)} right, ${mark(false)} not quite. A chapter taken again keeps its best result.`,
   practice: "Practice this chapter",
   again: "Try this chapter again",
@@ -58,29 +63,48 @@ function card(p: MathPerson, i: number, now: boolean): string {
     + `<div class="pf-btns"><button class="primary pf-lessons" data-i="${i}" aria-label="${T.lessons}, ${nick}">${T.lessons}</button><button class="pf-pet" data-i="${i}" aria-label="${T.pet}, ${nick}">${T.pet}</button></div></article>`;
 }
 
-/** "Math Lessons": the grade with left and right, the rating box, the Topics. A Topic is folded, and its Lessons are only
- * put on the page when it is opened (a grade has up to 300 chapters). */
-export function lessonsPage(p: MathPerson, grade: string): string {
-  const gi = GRADES.indexOf(grade);
-  const arrow = (dir: -1 | 1) => {
-    const to = GRADES[gi + dir];
-    return `<button class="ls-arrow" data-dir="${dir}" ${to ? `data-grade="${to}"` : "disabled"} aria-label="${dir < 0 ? T.prev : T.next}"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="${dir < 0 ? "M12.5 4L6.5 10l6 6" : "M7.5 4l6 6-6 6"}" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>`;
+type Topic = ChapterEntry["topic"];
+export const topicsOf = (grade: string): Topic[] => [...new Map(COURSE.filter((e) => e.grade.id === grade).map((e) => [e.topic.number, e.topic])).values()];
+const topicName = (t: Topic) => `Topic ${t.number} · ${t.short}`;
+
+/** "Math Lessons": the rating box, the grade and under it the Topic, each with left and right and a name that opens the
+ * list of them all, then the Lessons of that one Topic and the button to the next one. */
+export function lessonsPage(p: MathPerson, grade: string, topic: string): string {
+  const gi = GRADES.indexOf(grade), topics = topicsOf(grade), ti = topics.findIndex((t) => t.number === topic);
+  const nav = (what: "grade" | "topic", name: string, list: string, ids: (string | undefined)[], words: [string, string]) => {
+    const arrow = (i: 0 | 1) => `<button class="ls-arrow" data-nav="${what}${i}" ${ids[i] ? `data-${what}="${ids[i]}"` : "disabled"} aria-label="${words[i]}"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="${i ? "M7.5 4l6 6-6 6" : "M12.5 4L6.5 10l6 6"}" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>`;
+    return `<div class="ls-nav ls-nav-${what}">${arrow(0)}<h3><button class="ls-name" data-list="${what}" aria-haspopup="dialog" aria-label="${esc(name)}. ${list}"><span>${esc(name)}</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4.5 7.5l5.5 5.5 5.5-5.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button></h3>${arrow(1)}</div>`;
   };
-  const topics = [...new Map(COURSE.filter((e) => e.grade.id === grade).map((e) => [e.topic.number, e.topic])).values()];
+  const next = nextTopic(grade, topic);
   return `<div class="ls-top"><h2 tabindex="-1">${esc(p.nick)}</h2><button class="ls-back">${T.back}</button></div>
-    <div class="ls-grade">${arrow(-1)}<h3 aria-live="polite">${esc(GRADE_NAMES[grade])}</h3>${arrow(1)}</div>
     <div class="card ls-sum">${summary(p)}</div><p class="card ls-line">${T.details}</p>`
-    + topics.map((t) => `<details class="card ls-topic" data-t="${esc(t.number)}"><summary>Topic ${esc(t.number)} · ${esc(t.short)}</summary><div></div></details>`).join("");
+    + nav("grade", GRADE_NAMES[grade], T.allGrades, [GRADES[gi - 1], GRADES[gi + 1]], [T.prev, T.next])
+    + nav("topic", topicName(topics[ti]), T.allTopics, [topics[ti - 1]?.number, topics[ti + 1]?.number], [T.prevTopic, T.nextTopic])
+    + `<div class="card ls-topic">${topicBody(p, grade, topic)}</div>`
+    + (next ? `<button class="primary ls-next" data-grade="${next.grade}" data-topic="${esc(next.topic.number)}"><b>${T.nextTopic}</b><span>${next.grade === grade ? "" : `${esc(GRADE_NAMES[next.grade])} · `}${esc(topicName(next.topic))}</span></button>` : "");
 }
 
-/** The Topic to show open: the one of the latest lesson, else the grade's first. */
-export function openTopic(p: MathPerson, grade: string): string {
+/** The Topic after this one; after a grade's last, the first of the next grade; null after the last one of all. */
+export function nextTopic(grade: string, topic: string): { grade: string; topic: Topic } | null {
+  const l = topicsOf(grade), t = l[l.findIndex((x) => x.number === topic) + 1], g = GRADES[GRADES.indexOf(grade) + 1];
+  return t ? { grade, topic: t } : g ? { grade: g, topic: topicsOf(g)[0] } : null;
+}
+
+/** The lists behind the grade's and the Topic's name; a Topic says how many of its chapters are done. */
+export const pickGrade = (now: string): Promise<string | null> => askList(T.allGrades, GRADES.map((g) => ({ value: g, name: GRADE_NAMES[g] })), now);
+export const pickTopic = (p: MathPerson, grade: string, now: string): Promise<string | null> => askList(T.allTopics, topicsOf(grade).map((t) => {
+  const all = COURSE.filter((e) => e.grade.id === grade && e.topic.number === t.number);
+  return { value: t.number, name: topicName(t), note: T.done(all.filter((e) => chapterState(p, e) === "done").length, all.length) };
+}), now);
+
+/** The Topic to show first: the one of the latest lesson, else the grade's first. */
+export function firstTopic(p: MathPerson, grade: string): string {
   const e = nextLesson(p)?.entry;
-  return e?.grade.id === grade ? e.topic.number : COURSE.find((x) => x.grade.id === grade)!.topic.number;
+  return e?.grade.id === grade ? e.topic.number : topicsOf(grade)[0].number;
 }
 
 /** The Lessons and Chapters of one Topic. */
-export function topicBody(p: MathPerson, grade: string, topic: string): string {
+function topicBody(p: MathPerson, grade: string, topic: string): string {
   const go = nextLesson(p);
   let lesson = "", html = "";
   for (const e of COURSE.filter((x) => x.grade.id === grade && x.topic.number === topic)) {
