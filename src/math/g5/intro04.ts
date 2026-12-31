@@ -108,7 +108,7 @@ Ten tenths make 1 one, and ten ones make 1 ten. So when you multiply by 10, each
 - times 100: 2 places
 - times 1,000: 3 places
 Count the zeros, and you know how far the point moves.
-#example Example 1: Digits enough
+#example Example 1: Enough digits
 52.614 × 100
 100 has two zeros, so the point moves 2 places: 52.614 × 100 = **5,261.4**
 #example Example 2: Write zeros
@@ -212,7 +212,7 @@ You have $90 and buy 3 books at $12.90 and 2 plants at $8.15. About how much is 
 - "About how much is left" does not end with the cost. Subtract it from what you had.
 - An estimate can be 10 or 20 away from the exact answer. An answer ten times as great is not near.
 #check Check yourself
-Is your estimate between the product with the smaller whole number and the product with the greater one? Then it makes sense.
+Is one factor a one-digit number? Then round the decimal down, round it up, and multiply both times. The exact product lies between the two results, and your estimate is the nearer one.
 #sum Remember
 - Round first, then multiply.
 - Rounding down gives too little, rounding up gives too much.
@@ -286,8 +286,8 @@ At the side stands 50, and the part next to it is 35. What stands on top?
 50 times the hidden number is 35. 50 × 0.7 = 35, so the hidden number is **0.7**. A part is a product, and the number on top is one of its factors.
 #example Example 4: Compare the parts
 In the model for 56 × 3.4, how much greater is the greatest part than the smallest part?
-1. The greatest part comes from the two greatest numbers: 50 × 3 = 150.
-2. The smallest part comes from the two smallest numbers: 6 × 0.4 = 2.4.
+1. The greatest part comes from the greater number at the side and the greater number on top: 50 × 3 = 150.
+2. The smallest part comes from the smaller number at the side and the smaller number on top: 6 × 0.4 = 2.4.
 3. The difference: 150 − 2.4 = **147.6**.
 To answer it you need only two of the four parts, but you must know which ones.
 #watch Watch out
@@ -304,7 +304,7 @@ Estimate: 56 × 3.4 is about 60 × 3 = 180. 190.4 is near it. If one part looks 
   // ---- 4.4.1 ----
   m1: lesson(`
 # You already know how to do this
-You can multiply 7 × 6,374. Then you can also multiply 7 × 6.374. The digits are the same. Only the size is another one: 6.374 is 6,374 thousandths, so 7 groups of it are 7 times as many thousandths.
+You can multiply 7 × 6,374. Then you can also multiply 7 × 6.374. The digits are the same. Only their value is different: 6.374 is 6,374 thousandths, so 7 groups of it are 7 times as many thousandths.
 # The steps
 1. Multiply as if there were no point.
 2. Count the places after the point in the decimal.
@@ -360,8 +360,8 @@ Round the decimal to a whole number and multiply. If your product is about ten t
 3. The tens row: 80 × 507 = 40,560. It ends in 0 because 80 is 8 tens.
 4. The sum: 3,042 + 40,560 = 43,602.
 5. 5.07 has 2 places: **436.02**. Estimate: 90 × 5 = 450. That is near.
-#example Example 2: Three rows
-604 × 3.8 has only two rows, because 604 has no tens. 604 × 38 = 22,952, and 3.8 has 1 place: **2,295.2**. A number like 614 has three rows, and its hundreds row begins with two zeros.
+#example Example 2: A zero in the middle
+604 × 3.8 has only two rows, because 604 has no tens. 604 × 38 = 22,952, and 3.8 has 1 place: **2,295.2**. A number like 614 has three rows, and its hundreds row ends in two zeros.
 #example Example 3: Use a product you know
 86 × 507 = 43,602. Then 86 × 50.7 = **4,360.2**, because 50.7 has only 1 place. The digits stay, and the point follows the places.
 #example Example 4: What does the forgotten zero cost?
@@ -380,7 +380,7 @@ Both products have the same factor, 4.7. 13 groups and 87 groups are 100 groups:
 #check Check yourself
 Round both factors: 74 × 2.13 is about 70 × 2 = 140. The right product is 157.62. With the forgotten zero it is only 23.43, and the estimate shows at once that this is wrong.
 #sum Remember
-- One row for each digit of the whole number, with its zeros.
+- One row for each digit of the whole number that is not 0. The tens row ends in one zero, the hundreds row in two.
 - Add the rows, then set the point.
 - An estimate finds a wrong point and a forgotten zero.`),
 
@@ -397,7 +397,7 @@ You may split one factor into parts. Then you multiply every part and add the pr
 3. 24 + 4.2 = **28.2**
 #example Example 2: Three parts
 4 × 8.35 = 4 × 8 + 4 × 0.3 + 4 × 0.05
-32 + 1.2 + 0.2 = **33.4**. Each part is multiplied by 4, also the smallest one.
+32 + 1.2 + 0.2 = **33.4**. Each part is multiplied by 4, even the smallest one.
 #example Example 3: A little less than a whole number
 6 × 4.99
 4.99 is 5 − 0.01. So take 6 groups of 5 and give back 6 times 0.01: 30 − 0.06 = **29.94**. This is a wonderful trick for prices.
@@ -451,7 +451,7 @@ It is not 1 − 0.24. That would be everything that is not green, and it still h
 Look at the four kinds of squares in the picture: 24 are green, 6 are only blue, 56 are only yellow, and 14 have no color. Together they make 100. Can you find each kind?
 #watch Watch out
 - The small squares are hundredths. 24 of them are 0.24, not 2.4.
-- Do not add the columns and the rows. 3 columns and 8 rows do not have 11 green squares.
+- Do not add the columns and the rows. 3 columns and 8 rows do not make 11 green squares.
 - "Times" does not always make a number greater. A part of a part is smaller.
 #check Check yourself
 Compare the product with both factors. 0.24 is less than 0.3 and less than 0.8. If your product is greater than one of them, look at the point again.
@@ -530,7 +530,7 @@ Estimate: 3.7 × 2.4 is about 4 × 2 = 8. 8.88 is near it. Without the cross par
   // ---- 4.6.3 ----
   dd: lesson(`
 # Count the places
-The area model shows why a product of two decimals is right. Now you learn a faster way. Multiply as if there were no points, and count the places after the points at the end.
+The area model shows what happens when you multiply two decimals. Now you learn a faster way. Multiply as if there were no points, and count the places after the points at the end.
 # Why it works
 6.3 is 63 tenths, and 8.6 is 86 tenths. Tenths times tenths are hundredths. So 6.3 × 8.6 is 63 × 86 hundredths, and hundredths need 2 places after the point.
 #example Example 1: The fast way
@@ -556,7 +556,7 @@ Two numbers add up to 7.2, and one of them is 2.6. What is their product?
 2. 26 × 46 = 1,196, and 2 places give **11.96**.
 3. Check the pair: 2.6 + 4.6 = 7.2.
 #watch Watch out
-- 6 × 8 and 0.3 × 0.6 are only two of the four parts. The fast way gives all of them at once.
+- In 6.3 × 8.6, the products 6 × 8 and 0.3 × 0.6 are only two of the four parts. The fast way gives all of them at once.
 - One place is not enough: 6.3 × 8.6 is not 541.8.
 - Count the places before you leave out a zero at the end: 8.40 is 8.4.
 #check Check yourself
@@ -623,7 +623,7 @@ Add the places after the point in both factors. The product has just as many.
 1. 6.7 × 1.3: 1 place and 1 place, 2 in all. The product is **8.71**.
 2. 0.67 × 1.3: 2 places and 1 place, 3 in all. The product is **0.871**.
 # Way 2: Estimate
-Round the factors and look which place of the point makes sense.
+Round the factors and see which place for the point makes sense.
 #example Example 2: Estimate
 The digits of 3.8 × 2.7 are 1, 0, 2 and 6. Is it 1.026, 10.26 or 102.6?
 3.8 is about 4, and 2.7 is about 3. The product is about 12, so it is **10.26**.
@@ -645,7 +645,7 @@ From 1.3 to 13 the point moves 1 place to the right. The product must do the sam
 #watch Watch out
 - Count the places of both factors, not only of one.
 - When one factor gets ten times smaller and the other one ten times greater, the product stays the same.
-- "Multiplying always makes a number greater" is not true. Look if the factor is greater than 1.
+- "Multiplying always makes a number greater" is not true. Check whether the factor is greater than 1.
 #check Check yourself
 Use the other way. If you counted, estimate. If you estimated, count. Both must put the point in the same place.
 #sum Remember
