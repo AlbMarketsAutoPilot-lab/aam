@@ -56,7 +56,7 @@ A very full profile may need two codes. dgm's first design: `docs/prompts/MathMo
 | 2 | New look: font, blues, stacked fractions, quiz screen | done, design approved by the owner (31 Dec 2026) |
 | 3 | Header, three tabs, profiles, everything open, latest lesson | done, approved by the owner (31 Dec 2026) |
 | 4 | The 10-question system (9 now, the extra hard one per grade in step 6); unfinished quizzes are saved | done, approved 31 Dec 2026: `docs/STEP4.md` |
-| 5 | Celebrations and encouragement | |
+| 5 | Celebrations and encouragement | built 31 Dec 2026, waits for the owner's OK |
 | 6 | Content, grade by grade: the extra hard question of each chapter, new types where the 3rd question repeats (mostly Kindergarten to Grade 4), every text rechecked and every introduction rewritten long, in one pass | |
 | 7 | Algebra 2 and Geometry (the owner sends the Topic lists) | |
 | 8 | Pet | |
@@ -75,7 +75,6 @@ A very full profile may need two codes. dgm's first design: `docs/prompts/MathMo
   `(x + 1)/2`; words and units with a slash (km/h, input/output) stay on the line. An exponent's fraction stays on one line.
 - `src/ui/quiz.ts`: pages scroll, so a text can be as long as it needs; "Read introduction" is on the board, on every question
   and on every correction. The number of questions comes from the chapter (step 4 adds the extra hard level).
-- The app has no sounds yet (step 5).
 - Full check (`MATH_ALL=1`): about 100 minutes on 4 cores, run in the background. Last run 31 Dec 2026, before the pictures' colors changed:
   no wrong question; 8 grades ran past the old 20-minute limit (now 2 hours). Not run again since.
 - Layout check of step 2: every question of every chapter opened at 4 screen sizes with Playwright on the dev server (`import()` of
@@ -106,3 +105,13 @@ A very full profile may need two codes. dgm's first design: `docs/prompts/MathMo
 - Saved per nickname: `open[chapter] = { seed, units, picks, marks, key }`; saved when the first question is opened and after every
   answer. `marks` (right or wrong) lets the card show them without making the quiz. When `key` no longer fits, the quiz starts again.
 - The units can be changed on the introduction until the first answer.
+
+## Notes from step 5
+- Words: `src/math/praise.ts`, by age (up to 7, 8 to 12, 13 or older). Praise is for effort and must be true for the result;
+  `test/math-praise.test.ts` checks it for every possible result. A row of right answers counts from when the lesson was opened.
+- Drawing: `src/ui/celebrate.ts` (one canvas; sparks, fireworks, rising lanterns when all is right). No flashing: bursts at least
+  0.4 s apart, nothing fills the screen. A tap skips the end.
+- Sounds: `src/ui/sound.ts` (good, six, jump-up, tap, win; never `bad.mp3`, no music), silent while a question is read aloud.
+- Settings (`src/ui/settings.ts`, key `aam.settings.v1`): "Sounds" and "Celebrations: Full or Small". Small, or a device that asks
+  for less motion: no sparks, no fireworks, no counting; the words and sounds stay. Step 9 adds the rest.
+- Pet reactions are for step 8.

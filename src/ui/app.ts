@@ -3,6 +3,8 @@ import "./app.css";
 import { currentPerson, deletePerson, loadPeople, nickProblem, renamePerson, setCurrent, updatePerson } from "../math/progress";
 import { gradeOf } from "../math/records";
 import { esc } from "../render/html";
+import { setSetting, settings as chosen, still } from "./settings";
+import { play } from "./sound";
 import { firstTopic, lessonsPage, pickGrade, pickTopic, profilesTab, takeLesson } from "./profiles";
 import { PET_NAMES, ageText, askAge, askNick, askPet, confirmDelete, newProfile, petFace, petPicture, type Ask } from "./who";
 
@@ -17,6 +19,11 @@ const T = {
   petNone: "You have no pet yet.",
   petFirst: "Enter a nickname first, then choose a pet.",
   nickname: (nick: string) => `Nickname: ${nick}`,
+  sounds: "Sounds",
+  shows: "Celebrations",
+  full: "Full",
+  small: "Small",
+  still: "Your device asks for less motion, so nothing moves in the celebrations.",
   del: "Delete this nickname",
   setNone: "No nickname on this device yet.",
   newNick: "New nickname",
@@ -145,8 +152,12 @@ export function startApp(root: HTMLElement): void {
   }
   function settings(): void {
     const p = currentPerson();
-    panel.innerHTML = `<div class="card tb-card"><h2>${p ? esc(T.nickname(p.nick)) : T.setNone}</h2><button class="${p ? "tb-del" : "primary"}">${p ? T.del : T.newNick}</button></div>`;
+    panel.innerHTML = `<div class="card tb-set"><div><span id="set-s">${T.sounds}</span><button role="switch" class="tb-switch" aria-checked="${chosen.sounds}" aria-labelledby="set-s"><i></i></button></div>
+      <div role="group" aria-labelledby="set-c"><span id="set-c">${T.shows}</span><span class="tb-two">${([true, false]).map((f) => `<button class="tb-show" data-full="${f}" aria-pressed="${f === chosen.full}">${f ? T.full : T.small}</button>`).join("")}</span></div>${still() ? `<p>${T.still}</p>` : ""}</div>
+      <div class="card tb-card"><h2>${p ? esc(T.nickname(p.nick)) : T.setNone}</h2><button class="${p ? "tb-del" : "primary"}">${p ? T.del : T.newNick}</button></div>`;
     on(".primary", () => void change("nick"));
+    on(".tb-switch", (b) => { setSetting("sounds", !chosen.sounds); b.setAttribute("aria-checked", String(chosen.sounds)); play("good"); });
+    on(".tb-show", (b) => { setSetting("full", b.dataset.full === "true"); panel.querySelectorAll<HTMLElement>(".tb-show").forEach((x) => x.setAttribute("aria-pressed", String(x === b))); });
     on(".tb-del", () => void confirmDelete(p!.nick).then((yes) => {
       if (!yes) return focus(".tb-del");
       deletePerson(p!.nick);

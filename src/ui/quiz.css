@@ -63,6 +63,12 @@
 /* right, not quite, the end */
 .qz-title { display: flex; align-items: center; justify-content: center; gap: .6rem; margin-bottom: .9rem; font-size: 1.6rem; line-height: 1.2; font-weight: 700; text-align: center; }
 .qz-title .qz-mark { flex: none; }
+.qz-say-it { margin-bottom: .9rem; } .qz-say-it .qz-title { margin-bottom: 0; }
+.qz-praise { text-align: center; text-wrap: balance; font-size: 1.08rem; font-weight: 600; color: var(--btn-2); }
+/* a lantern lit by a right answer, with its check */
+.qz-get { white-space: nowrap; }
+.qz-lit { position: relative; flex: none; margin-right: .35rem; display: inline-block; line-height: 0; } .qz-lit .qz-mark { position: absolute; right: -.35rem; bottom: .1rem; width: 1.35rem; height: 1.35rem; }
+.qz-show { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 5; }
 .qz-again { color: var(--ink-2); }
 .qz-note { margin-top: .85rem; padding: .7rem .9rem; border-radius: .7rem; border-left: 5px solid; }
 .qz-note b:first-child { display: block; font-size: .92rem; }
@@ -71,11 +77,13 @@
 .qz-value { font-size: 1.15rem; font-weight: 600; }
 .qz-tally { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; margin-bottom: 1rem; }
 .qz-tile { display: grid; justify-items: center; gap: .15rem; min-width: 4.3rem; padding: .5rem .3rem; border-radius: .8rem; background: var(--c); border: 1.5px solid var(--e); font-size: .9rem; font-weight: 600; }
-.qz-end { text-align: center; }
+.qz-end { text-align: center; } .qz-end .qz-praise { margin-top: .3rem; }
+.qz-total { font-size: 1.5rem; font-weight: 700; line-height: 1.3; }
+.qz-tile { align-content: center; } .qz-tile > .qz-mark { margin-block: .2rem; } .qz-tile .qz-lit { margin: 0; } .qz-tile .qz-lantern { width: 2.1rem; height: 2.8rem; }
 /* on a phone the results stand like the board: a column per level, the extra hard one under them */
 @media (max-width: 599px) {
   .qz-tally { display: grid; grid-template: repeat(3, auto) / repeat(3, minmax(0, 1fr)); grid-auto-flow: column; }
-  .qz-tile { display: flex; align-items: center; justify-content: center; gap: .3rem; min-width: 0; padding: .55rem .15rem; } .qz-tile .qz-mark { flex: none; width: 1.6rem; height: 1.6rem; }
+  .qz-tile { display: flex; align-items: center; justify-content: center; gap: .3rem; min-width: 0; padding: .55rem .15rem; } .qz-tile > .qz-mark { flex: none; width: 1.6rem; height: 1.6rem; } .qz-tile .qz-lantern { width: 1.5rem; height: 2rem; } .qz-tile .qz-lit { margin-right: .3rem; } .qz-tile .qz-lit .qz-mark { width: 1rem; height: 1rem; }
   .qz-tile.extra { grid-area: 4 / 1 / 5 / -1; }
 }
 
@@ -84,6 +92,10 @@
 .qz-warn .qz-title { margin-bottom: .4rem; }
 .qz-warn div { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1.1rem; } .qz-warn button { flex: 1 1 9rem; }
 
+@media (prefers-reduced-motion: no-preference) {
+  .fresh .qz-lit { animation: qz-in .5s cubic-bezier(.3, 1.6, .6, 1) both; }
+  .one-by-one .qz-lit { animation: qz-in .4s calc(.25s + var(--n) * .17s) cubic-bezier(.3, 1.6, .6, 1) both; }
+}
 @media (prefers-reduced-motion: no-preference) { .qz-fresh { animation: qz-in .45s cubic-bezier(.3, 1.6, .6, 1) both; } }
 @keyframes qz-in { from { opacity: 0; transform: scale(.3); } }
 
@@ -92,6 +104,9 @@
   .qz-body:has(.qz-board) { padding-block: .4rem .6rem; } .qz-board, .qz-col { gap: .4rem; } .qz-lv { font-size: 1rem; }
   .qz-sq { min-height: 5.3rem; padding: .3rem .2rem; gap: .1rem; } .qz-sq .qz-lantern { width: 2.1rem; height: 2.8rem; } .qz-sq .qz-mark { width: 2rem; height: 2rem; }
   .extra-col .qz-sq { min-height: 3.3rem; }
+  .qz-body:has(.qz-end) { padding-block: .5rem; } .qz-body:has(.qz-end) .qz-title { margin-bottom: .4rem; font-size: 1.35rem; }
+  .qz-tally { gap: .35rem; margin-bottom: .5rem; } .qz-tile { padding-block: .2rem; } .qz-tile > .qz-mark { margin-block: 0; }
+  .qz-end { padding: .4rem .7rem; line-height: 1.3; } .qz-total { font-size: 1.25rem; } .qz-end .qz-praise { margin-top: .1rem; font-size: 1rem; }
 }
 
 /* a phone on its side: every question beside its answers, and low bars */
@@ -104,7 +119,11 @@
   .qz-ask .qz-pic { margin-top: .35rem; } .qz-ask .qz-opts { gap: .45rem; } .qz-ask .qz-opt { min-height: 2.6rem; font-size: 1.05rem; padding: .25rem .5rem; }
   .qz-sq { min-height: 0; flex-direction: row; gap: .6rem; } .qz-lantern { width: 1.75rem; height: 2.3rem; }
   .qz-board, .qz-col { gap: .4rem; } .qz-lv { font-size: 1rem; line-height: 1.2; } .qz-sq, .extra-col .qz-sq { min-height: 2.75rem; padding: .12rem .5rem; } .qz-sq .qz-mark { width: 1.9rem; height: 1.9rem; }
-  .qz-title { margin-bottom: .5rem; font-size: 1.35rem; }
+  .qz-title { margin-bottom: .5rem; font-size: 1.35rem; } .qz-say-it { margin-bottom: .5rem; }
+  .qz-body:has(.qz-end) > * { max-width: 56rem; } .qz-tally { flex-wrap: nowrap; gap: .35rem; margin-bottom: .5rem; } .qz-tile { flex: 1; min-width: 0; padding: .3rem .1rem; } .qz-tile b { display: none; }
+  .qz-end { padding: .4rem .8rem; } .qz-total { font-size: 1.25rem; } .qz-end .qz-praise { margin-top: 0; }
 }
 /* a picture answer with nothing in it (0 things): its empty frame shows, so the button does not look broken */
 .qz-optpic .qz-count:not(:has(> :not(.bgc, defs, title, style))) .bgc { display: inline; }
+/* the narrowest phones: the points of a question stay on one line */
+@media (max-width: 345px) { .qz-tile { gap: .1rem; font-size: .8rem; white-space: nowrap; } .qz-tile .qz-lit { margin-right: .2rem; } .qz-tile .qz-lantern { width: 1.3rem; height: 1.75rem; } }

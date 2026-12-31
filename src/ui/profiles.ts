@@ -146,7 +146,7 @@ export async function takeLesson(app: HTMLElement, nick: string, chapter: string
     const p = findPerson(nick), ch = loadChapter(e);
     if (!p || !ch) return;
     updatePerson(startLesson(p, e.id));
-    await showQuiz(document.body, e, { saved: p.open[e.id], block: blockFor(p, e.id), keep: (state, r) => {
+    await showQuiz(document.body, e, { saved: p.open[e.id], age: p.age, before: p.done[e.id], block: blockFor(p, e.id), keep: (state, r) => {
       const q = findPerson(nick); // read again: another window may have changed it
       if (q) updatePerson(r.done ? afterQuiz(q, r, ch.kind) : keepOpen(q, e.id, state));
     } });

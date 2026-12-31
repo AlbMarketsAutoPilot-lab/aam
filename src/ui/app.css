@@ -91,3 +91,12 @@
 }
 /* every picture stands still for whoever asks for less motion */
 @media (prefers-reduced-motion: reduce) { .art * { animation: none !important; } }
+
+/* settings: sounds, celebrations */
+.tb-set { display: grid; gap: .9rem; max-width: 30rem; margin: 1rem auto 0; }
+.tb-set > div { display: flex; align-items: center; justify-content: space-between; gap: 1rem; font-weight: 600; } .tb-set > p { font-size: .92rem; color: var(--ink-2); }
+.tb-switch { position: relative; flex: none; width: 4.4rem; padding: 0; border-radius: 2rem; background: #dbe5ef; border-color: #7d94ab; box-shadow: none; }
+.tb-switch i { position: absolute; inset: .25rem auto .25rem .25rem; aspect-ratio: 1; border-radius: 50%; background: #fff; border: 1.5px solid #7d94ab; }
+.tb-switch[aria-checked="true"] { background: var(--btn-2); border-color: var(--btn-edge); } .tb-switch[aria-checked="true"] i { inset: .25rem .25rem .25rem auto; border-color: #fff; }
+@media (prefers-reduced-motion: no-preference) { .tb-switch { transition: background-color .15s; } }
+.tb-two { display: flex; gap: .4rem; } .tb-two button { min-width: 4.4rem; } .tb-two button[aria-pressed="true"] { color: #fff; background: var(--btn-2); border-color: var(--btn-edge); }
