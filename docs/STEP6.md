@@ -1,7 +1,7 @@
 # Step 6: the content, grade by grade
 
 Written 31 Dec 2026, at the end of step 5, so that a new session needs no research. Facts below were checked in the code that day.
-The proposal was approved by the owner on 31 Dec 2026. Part A is written; how it was built: "How Part A works" below.
+The proposal was approved by the owner on 31 Dec 2026. Part A is done; how it was built: "How Part A works" below.
 
 ## Where the project stands
 Steps 1 to 5 are done, approved and merged to `main`. The screens, 9 questions per chapter, saving, celebrations and sounds work. The
@@ -120,5 +120,5 @@ npx vitest run test/math-ten.test.ts test/math-chapters.test.ts test/math-gramma
 ## Progress
 | Topic | State |
 |---|---|
-| Part A (base and Grade 5, Topic 1) | written and checked, waits for the owner's OK |
+| Part A (base and Grade 5, Topic 1) | done, approved and merged 31 Dec 2026 |
 | Grade 5, Topic 2 | next |
