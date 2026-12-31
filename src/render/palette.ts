@@ -1,7 +1,7 @@
 // Colors of the paper board (GCD §14, P6): off-white paper, purple ink, crayon-colored event squares.
 
-export const INK = "#4b2377"; // purple ink: tile borders, numbers, icons
-export const INK_SOFT = "rgba(75, 35, 119, 0.55)";
+export const INK = "#14304f"; // purple ink: tile borders, numbers, icons
+export const INK_SOFT = "rgba(20, 48, 79, 0.55)";
 export const PAPER = "#f7f1e3";
 export const PAPER_DARK = "#e9dfc8";
 export const REWARD = "#2e8b3e"; // marker of a good square (with an up shape, not color alone)

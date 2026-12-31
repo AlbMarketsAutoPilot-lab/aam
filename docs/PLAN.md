@@ -1,0 +1,77 @@
+# All Ages Math: the owner's decisions and the plan (30-31 Dec 2026)
+
+A math test game for all ages, on the web, the Microsoft Store and Google Play. Its engine is Math mode of `dgm-game`,
+imported from commit `272ba37`. No sign-in, no server, no ads, no real-money purchases, no music.
+
+## What replaces dgm's rules
+- **All open:** every grade, Topic and chapter can be taken at any time. Age only suggests a starting grade.
+- **10 questions per chapter:** 3 easy (1 point), 3 medium (3), 3 hard (6), 1 extra hard (10): 40 points.
+- **Two more courses:** Algebra 2 and Geometry, from the owner's Topic lists.
+- **Longer texts:** the limit on sentences and letters is lifted (new font). Every existing text is rechecked for clear logic
+  and meaning.
+- **Long introductions** (owner, 31 Dec 2026; test players' main complaint about dgm was its short, basic introductions): each
+  one is a full explanation on a scrolling page, with examples and pedagogical explanatory methods. The "Read introduction"
+  button stays in every exercise, as in dgm. Written in step 6; the tests' length limits on introductions go then.
+- **No Mr. Lin** or other instructor, no board game, robots, Bonus cards or areas.
+- **Pet instead of Gifts.**
+- **Kept:** the numbering (Topic 1, Lesson 1.1, Chapter 1.1.1), the lanterns (word and pictures), nickname and age, the
+  rating, best results.
+
+## Design
+- **Font:** a standard one with very clear numbers, as small as still reads well on small devices.
+- **Fractions:** stacked vertically; if one cannot be, the fraction of a mixed number stays smaller than its whole number.
+- **Colors:** neutral blue, a background gradient from lightest at the top to darkest at the bottom; bars and buttons in blues.
+- **Feedback:** very rewarding celebrations for right answers, encouraging and supportive for wrong ones, built on sound
+  psychology and pedagogy. Biggest at the end of a quiz, shorter per answer; effort is praised, too. Can be reduced.
+- **Sounds:** dgm's effects, no music.
+
+## Screens
+- **Header, row 1:** a circle on the left (choose a pet: dog, cat or panda; then the pet's picture, the ring from red to green
+  for its happiness), the nickname on the right. **Row 2:** the age.
+- **Tab 1, profiles:** as dgm's Math Quizzes page. Per nickname: grade, rating, lanterns, points, "Math Lessons", "Pet", and the
+  latest lesson (the one left in the middle; if it was finished, the next one). "Math Lessons" opens the profile page: Back, grade with
+  left and right, rating box, the Topics, all open.
+- **Tab 2, pet:** its needs bars and the shop.
+- **Tab 3, settings:** transfer, sound, alerts, reduced motion, delete profile, copyright, privacy.
+
+## Pet
+- 5 or 6 needs. Some need only time (petting), others things bought with points (food).
+- Pictures from happy to sad. It never dies and never blames the child; basic food is always free.
+- About 60 items (food, toys, decorations), unlocked as points grow. dgm's gift pictures (`src/render/gifts/`) are reused where they fit.
+- Total points only grow and unlock items; a separate balance is spent in the shop.
+- **Android alert** when a need falls under 25%: off until a grown-up turns it on, at most one a day, none at night, kind words.
+
+## Transfer to a new device
+A link and a QR code that opens the same link. The progress is in the part of the link after `#`, which is not sent to a server.
+A very full profile may need two codes. dgm's first design: `docs/prompts/MathMode.md` section 7.
+
+## Steps
+| Step | What | State |
+|---|---|---|
+| 1 | Import the math part of dgm and run its tests | done |
+| 2 | New look: font, blues, stacked fractions, quiz screen | built, waits for the owner's OK |
+| 3 | Header, three tabs, profiles, everything open, latest lesson | |
+| 4 | The 10-question system; unfinished quizzes are saved | |
+| 5 | Celebrations and encouragement | |
+| 6 | Content, grade by grade: 4 more questions per chapter, every text rechecked and every introduction rewritten long, in one pass | |
+| 7 | Algebra 2 and Geometry (the owner sends the Topic lists) | |
+| 8 | Pet | |
+| 9 | Settings and transfer | |
+| 10 | Android and Windows apps, final Teacher Approved check | |
+
+## Notes from step 1
+- Not imported, to be adapted from dgm when their step comes: the screens (`src/ui/quiz.ts`, `records-page.ts`, `math-mode.ts`,
+  `gifts-page.ts`, their CSS), `public/` pages, `android/`, `windows/`, `vite.config.ts`'s offline, security and size parts.
+- `src/render/art.ts` still brings dgm's board pictures (`art-places`, `art-travel`, `art-modern`, `art-lantern`), because the lantern
+  rating uses it: take them out in step 3.
+- dgm's saved-data names (`dgm.math.*`, `dgm.units.v1`) are renamed in step 3.
+- dgm's memory notes named in `docs/prompts/` are not in this repository.
+
+## Notes from step 2
+- Font: Source Sans 3 (free, OFL), packed with the app: narrow, clear digits, and it has every math sign the texts use.
+  Text is 17 px on phones, 18.5 px on tablets, 20 px on big screens. Colors and font: `src/ui/theme.css`.
+- `src/ui/math-text.ts` turns the texts into HTML (fractions, roots, exponents). In the texts a fraction stays `3/4`, a group
+  `(x + 1)/2`; words and units with a slash (km/h, input/output) stay on the line. An exponent's fraction stays on one line.
+- `src/ui/quiz.ts`: pages scroll, so a text can be as long as it needs; "Read introduction" is on the board, on every question
+  and on every correction. The number of questions comes from the chapter (step 4 adds the extra hard level).
+- `src/main.ts` and `src/ui/start.css` are a plain list of all chapters, only until step 3. The app has no sounds yet (step 5).

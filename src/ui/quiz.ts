@@ -1,0 +1,226 @@
+// The quiz screen: the introduction, the questions to choose from, one question, its answer, the end. The page scrolls, so
+// no text has to be short; the buttons stay in view. "Read introduction" is on every question.
+import "./quiz.css";
+import { artCss } from "../render/art";
+import { countPic } from "../render/art-count";
+import { A, C, INK } from "../render/art-kit";
+import { esc } from "../render/html";
+import { hasUnits, inUnits, loadChapter, loadGrades, questionsFor, type ChapterEntry, type Level, type Question } from "../math/course";
+import { Quiz } from "../math/quiz";
+import { loadUnits, saveUnits, type Units } from "../math/units";
+import { asked, math, rich } from "./math-text";
+
+const T = {
+  close: "Stop the quiz",
+  start: "Start the questions",
+  read: "Read introduction",
+  back: "Back to the questions",
+  units: "Units",
+  sys: { metric: "Metric", us: "US" } as Record<Units, string>,
+  level: { easy: "Easy", medium: "Medium", hard: "Hard" } as Record<Level, string>,
+  points: (p: number, t: number) => `${p} of ${t} points`,
+  listen: "Listen to the question",
+  right: (p: number) => `Right! You get ${pts(p)}.`,
+  answer: "Answer",
+  next: "Choose the next question",
+  notQuite: "Not quite",
+  yours: "Your answer",
+  rightAnswer: "Right answer",
+  understand: "I understand",
+  see: "See my result",
+  stopTitle: "Stop the quiz?",
+  stopText: "If you stop now, this quiz is not saved.",
+  stop: "Stop",
+  go: "Continue",
+  done: "Quiz complete!",
+  result: (r: number, n: number, p: number, t: number) => `You answered ${r} of ${n} questions right and got ${p} of ${t} points.`,
+  lessons: "Back to the lessons",
+};
+const pts = (n: number) => `${n} ${n === 1 ? "point" : "points"}`;
+const LEVELS: Level[] = ["easy", "medium", "hard"];
+
+export interface QuizResult {
+  chapter: string;
+  /** Every question answered: the quiz counts. */
+  done: boolean;
+  points: number;
+  total: number;
+  /** Right or wrong per question, in the chapter's order (null: not answered). */
+  right: (boolean | null)[];
+}
+
+/** The voice clips that read Kindergarten's questions aloud. */
+const VOICE: Record<string, string> = Object.fromEntries(
+  Object.entries(import.meta.glob<string>("../assets/voice/*.mp3", { eager: true, query: "?url", import: "default" }))
+    .map(([path, url]) => [path.slice(path.lastIndexOf("/") + 1, -4), url]),
+);
+let voice: HTMLAudioElement | null = null;
+const hush = () => { voice?.pause(); voice = null; };
+function say(name: string): void {
+  hush();
+  if (!VOICE[name]) return;
+  voice = new Audio(VOICE[name]);
+  void voice.play().catch(() => undefined);
+}
+
+const LANTERN: Record<Level, [string, string]> = { easy: ["#6fb352", "#4e8c38"], medium: [C.yellow, "#c99a1c"], hard: [C.red, "#a8322b"] };
+/** The level's paper lantern on each question still to answer; its column says the level, too. */
+const lantern = (l: Level) => {
+  const [fill, rib] = LANTERN[l], x = 15, y = 1, o = `stroke="${INK}" stroke-linejoin="round" stroke-linecap="round"`;
+  let ribs = "";
+  for (const k of [-0.62, -0.22, 0.22, 0.62]) ribs += `<path d="M${x + k * 10} ${y + 9.8}q${k * 5.5} 7.2 0 14.4" fill="none" stroke="${rib}" stroke-width=".9"/>`;
+  return `<svg class="art qz-lantern" viewBox="0 0 30 40" aria-hidden="true"><g${A("sway", { r: 7, d: 2.4, o: [x, y] })}>`
+    + `<path d="M${x} ${y}v6" ${o} stroke-width="1.3"/>`
+    + `<ellipse cx="${x}" cy="${y + 17}" rx="10.5" ry="8.6" fill="${fill}" ${o} stroke-width="1.5"/>${ribs}`
+    + `<path d="M${x - 7.4} ${y + 14.5}q1.4-3.6 4.6-4.8" fill="none" stroke="#ffffffaa" stroke-width="1.5" stroke-linecap="round"/>`
+    + `<rect x="${x - 4.5}" y="${y + 6.2}" width="9" height="3" rx="1" fill="${C.gold}" ${o} stroke-width="1.2"/>`
+    + `<rect x="${x - 4.5}" y="${y + 24.8}" width="9" height="3" rx="1" fill="${C.gold}" ${o} stroke-width="1.2"/>`
+    + [-2, -1, 0, 1, 2].map((k) => `<path d="M${x + k * 0.5} ${y + 28}l${k * 0.7} 6" stroke="#d9a520" stroke-width=".9" stroke-linecap="round"/>`).join("")
+    + `</g></svg>`;
+};
+/** Right: a green check. Not right yet: an amber circle with an arrow that goes round (try again), never a red cross. */
+const mark = (ok: boolean, fresh = false) => `<svg class="qz-mark${fresh ? " qz-fresh" : ""}" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="${ok ? "#2f8f52" : "#c8741c"}"/>`
+  + `<path d="${ok ? "M11.5 21l6 6 11.5-13" : "M28.6 22.5a9 9 0 1 1-2-8.6M27.4 8.6v6.2h-6.2"}" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+const SPEAKER = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" fill="currentColor"/><path d="M15 9a4 4 0 0 1 0 6M17.5 6.5a7.5 7.5 0 0 1 0 11" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>';
+const CROSS = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4l12 12M16 4L4 16" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></svg>';
+
+/** Picture answers that are wide and low (graphs, bars, number lines): one per row, so they stay readable. */
+const WIDE = new Set(["graph", "bar", "barCmp", "lplot", "bars", "sbars", "pgraph", "fbar", "fline", "ray", "ebar", "rtab", "tdia"]);
+const isWide = (q: Question) => Object.values(q.optionPics ?? {}).every((p) => WIDE.has(p.kind) || (p.kind === "blocks" && p.tens >= 6));
+
+let styled = false;
+/** The pictures' own motions and colors, once per page. */
+function styleArt(): void {
+  if (styled) return;
+  styled = true;
+  document.head.append(Object.assign(document.createElement("style"), { textContent: artCss() }));
+}
+
+/** Shows a quiz on `entry` over `host`; resolves when it is closed (`done` is false when it was stopped). */
+export async function showQuiz(host: HTMLElement, entry: ChapterEntry, rnd: () => number = Math.random): Promise<QuizResult | null> {
+  await loadGrades([entry]);
+  const raw = loadChapter(entry);
+  if (!raw) return null;
+  styleArt();
+  return new Promise((resolve) => {
+    const root = document.createElement("section");
+    root.className = "quiz";
+    root.setAttribute("aria-label", `${entry.number} ${entry.short}`);
+    host.append(root);
+    let quiz: Quiz;
+    /** A new quiz, in the units chosen on this device. */
+    const build = () => { const ch = inUnits(raw, loadUnits()); quiz = new Quiz(ch, questionsFor(ch, rnd), rnd); };
+    const close = (done: boolean) => {
+      hush();
+      removeEventListener("keydown", onKey);
+      root.remove();
+      resolve({ chapter: entry.id, done, points: quiz.points, total: quiz.total, right: quiz.slots.map((s) => s.right) });
+    };
+    const onKey = (e: KeyboardEvent) => { if (e.key === "Escape" && !root.querySelector("dialog")) { e.preventDefault(); stop(); } };
+    addEventListener("keydown", onKey);
+
+    const on = (sel: string, f: (b: HTMLButtonElement) => void) => root.querySelectorAll<HTMLButtonElement>(sel).forEach((b) => (b.onclick = () => f(b)));
+
+    function frame(body: string, buttons: string, cls = ""): void {
+      hush();
+      root.innerHTML = `<header class="qz-head"><div class="qz-row"><button class="qz-stop" aria-label="${T.close}">${CROSS}</button>
+        <div class="qz-where"><small>${esc(entry.grade.name)} · ${esc(entry.number)}</small>${esc(entry.short)}</div>
+        <div class="qz-points">${T.points(quiz.points, quiz.total)}</div></div>
+        <div class="qz-steps" role="img" aria-label="${quiz.answered} of ${quiz.slots.length} questions answered">${quiz.slots.map((_, i) => `<i${i < quiz.answered ? ' class="on"' : ""}></i>`).join("")}</div></header>
+        <div class="qz-body ${cls}">${body}</div><div class="qz-buttons">${buttons}</div>`;
+      on(".qz-stop", () => (quiz.done ? close(true) : stop()));
+      // the new page is read from its start, also by screen readers
+      const head = root.querySelector<HTMLElement>("[data-focus]");
+      if (head) { head.tabIndex = -1; head.focus({ preventScroll: true }); }
+    }
+
+    /** The introduction; `back`: the page it was opened from. */
+    function intro(first: boolean, back: () => void = board): void {
+      const u = loadUnits();
+      const units = first && hasUnits(raw!) ? `<div class="qz-units" role="group" aria-label="${T.units}"><span>${T.units}</span>${(["metric", "us"] as Units[])
+        .map((s) => `<button class="qz-sys" data-u="${s}" aria-pressed="${s === u}">${T.sys[s]}</button>`).join("")}</div>` : "";
+      frame(`<article class="qz-card qz-intro" data-focus>${quiz.chapter.intro.map((p) => `<h3>${rich(p.heading)}</h3><p>${rich(p.text)}</p>`).join("")}</article>`,
+        `${units}<button class="primary qz-go">${first ? T.start : T.back}</button>`);
+      on(".qz-go", back);
+      on(".qz-sys", (b) => { if (b.dataset.u !== u) { saveUnits(b.dataset.u as Units); build(); intro(true); } });
+    }
+
+    /** The questions, by level; `fresh`: the one just answered. */
+    function board(fresh = -1): void {
+      const cols = LEVELS.map((lv) => `<div class="qz-col"><h2 class="qz-lv">${T.level[lv]}</h2>${quiz.slots.map((s, i) => {
+        if (s.q.level !== lv) return "";
+        const used = s.right !== null;
+        return `<button class="qz-sq ${lv}" data-i="${i}"${used ? ` aria-disabled="true" aria-label="${pts(s.q.points)}, ${s.right ? "right" : "not right"}"` : ""}>${used ? mark(!!s.right, i === fresh) : lantern(lv)}<span>${pts(s.q.points)}</span></button>`;
+      }).join("")}</div>`).join("");
+      frame(`<div class="qz-board" data-focus>${cols}</div>`, `<button class="qz-read">${T.read}</button>`, "mid");
+      on(".qz-sq", (b) => { const i = Number(b.dataset.i); if (quiz.slots[i].right === null) question(i); });
+      on(".qz-read", () => intro(false));
+    }
+
+    function question(i: number): void {
+      const { q, options } = quiz.slots[i], pics = q.optionPics, wide = !!pics && isWide(q);
+      quiz.ask(i);
+      frame(`<div class="qz-card"><h2 class="qz-q" data-focus><span class="sr">${T.level[q.level]}, ${pts(q.points)}. </span>${q.say ? `<button class="qz-say" aria-label="${T.listen}">${SPEAKER}</button>` : ""}<span>${asked(q.question)}</span></h2>${q.pic ? `<div class="qz-pic">${countPic(q.pic)}</div>` : ""}</div>
+        <div class="qz-opts${wide ? " one" : ""}">${options.map((o, k) => pics?.[o]
+          ? `<button class="qz-opt qz-optpic" data-k="${k}" aria-label="${esc(o)}">${countPic(pics[o])}</button>`
+          : `<button class="qz-opt" data-k="${k}">${math(o)}</button>`).join("")}</div>`,
+        `<button class="qz-read">${T.read}</button>`, `mid qz-ask${q.pic || pics ? " side" : ""}${wide ? " wide" : ""}`);
+      // answers that need more than one line side by side stand one under the other
+      const opts = root.querySelector<HTMLElement>(".qz-opts")!;
+      if (!pics) opts.classList.toggle("one", [...opts.children].some((b) => { const r = document.createRange(); r.selectNodeContents(b); return b.scrollWidth > b.clientWidth + 1 || lines(r) > 1; }));
+      // pictures get smaller, down to a size still easy to count, when that keeps the answers in view
+      const body = root.querySelector<HTMLElement>(".qz-body")!;
+      if (q.pic || pics) for (const f of [1, 0.88, 0.76, 0.66, 0.58]) {
+        body.style.setProperty("--fit", String(f));
+        if (body.scrollHeight <= body.clientHeight + 1) break;
+      }
+      on(".qz-read", () => intro(false, () => question(i)));
+      on(".qz-say", () => say(q.say!));
+      on(".qz-opt", (b) => answered(i, quiz.answer(options[Number(b.dataset.k)]) === "right"));
+    }
+
+    function answered(i: number, ok: boolean): void {
+      const { q, picked = "" } = quiz.slots[i], pic = q.pic ?? (ok ? undefined : q.optionPics?.[picked]);
+      const why = q.wrong.find((w) => w.option === picked);
+      frame(`<h2 class="qz-title${ok ? "" : " qz-again"}" data-focus>${mark(ok, true)}${ok ? T.right(q.points) : T.notQuite}</h2>
+        <article class="qz-card"><p>${asked(q.question)}</p>${pic ? `<div class="qz-pic">${countPic(pic)}</div>` : ""}
+          ${why ? `<div class="qz-note qz-why"><b>${T.yours}</b><p class="qz-value">${math(picked)}</p><p>${rich(why.text)}</p></div>` : ""}
+          <div class="qz-note qz-good"><b>${ok ? T.answer : T.rightAnswer}</b>${ok ? `<p class="qz-value">${math(q.answer)}</p>` : `<p>${rich(q.right)}</p>`}</div></article>`,
+        `<button class="qz-read">${T.read}</button><button class="primary qz-go">${quiz.done ? T.see : ok ? T.next : T.understand}</button>`, "mid");
+      on(".qz-go", () => (quiz.done ? finish() : board(i)));
+      on(".qz-read", () => intro(false, () => answered(i, ok)));
+    }
+
+    function finish(): void {
+      frame(`<h2 class="qz-title" data-focus>${T.done}</h2><div class="qz-tally">${LEVELS.flatMap((l) => quiz.slots.filter((s) => s.q.level === l)
+        .map((s) => `<span class="qz-tile ${l}"><span class="sr">${T.level[l]}, ${s.right ? "right" : "not right"}</span>${mark(!!s.right)}${pts(s.right ? s.q.points : 0)}</span>`)).join("")}</div>
+        <p class="qz-card qz-end">${T.result(quiz.rightCount, quiz.slots.length, quiz.points, quiz.total)}</p>`, `<button class="primary qz-go">${T.lessons}</button>`, "mid");
+      on(".qz-go", () => close(true));
+    }
+
+    function stop(): void {
+      const w = document.createElement("dialog");
+      w.className = "qz-warn";
+      w.setAttribute("aria-labelledby", "qz-warn-t");
+      w.innerHTML = `<h2 id="qz-warn-t" class="qz-title">${T.stopTitle}</h2><p>${T.stopText}</p><div><button class="qz-yes">${T.stop}</button><button class="primary qz-no" autofocus>${T.go}</button></div>`;
+      w.onclose = () => w.remove();
+      root.append(w);
+      w.showModal();
+      w.querySelector<HTMLButtonElement>(".qz-no")!.onclick = () => w.close();
+      w.querySelector<HTMLButtonElement>(".qz-yes")!.onclick = () => close(false);
+    }
+
+    build();
+    intro(true);
+  });
+}
+
+/** How many lines of text a range takes (a stacked fraction is higher than a line, but still one). */
+function lines(r: Range): number {
+  let n = 0, bottom = -Infinity;
+  for (const b of [...r.getClientRects()].filter((x) => x.width > 1).sort((a, c) => a.top - c.top)) {
+    if (b.top >= bottom - 2) n++;
+    bottom = Math.max(bottom, b.bottom);
+  }
+  return n;
+}

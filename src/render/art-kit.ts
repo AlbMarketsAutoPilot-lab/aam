@@ -2,7 +2,7 @@
 // Motions are CSS animations on transform / opacity only (cheap on phones), tuned per element with CSS variables:
 //   --d duration (s), --dl delay (s), --a distance (px), --r angle (deg), --x / --y offset (px), --s scale.
 
-export const INK = "#4b2377";
+export const INK = "#14304f";
 /** Ink outline, normal and thin. */
 export const S = `stroke="${INK}" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"`;
 export const S2 = `stroke="${INK}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"`;
