@@ -103,10 +103,12 @@ export const tq = (level: Level, question: string, answer: string, cands: TCand[
 export const d3q = (level: Level, question: string, ans: number, cands: Cand[], why: string, extra: Partial<Question> = {}) =>
   vq(level, question, D3(ans), cands.filter(([v]) => v > 0 && Number.isInteger(v)).map(([v, t]): TCand => [D3(v), t]), why, extra);
 
-/** Grade 5 has no voice: `say` and `speak` are dropped in one place. A quiz never asks the same question twice. */
+/** Grade 5 has no voice: `say` and `speak` are dropped here. */
+export const mute = (q: Question): Question => { const c = { ...q }; delete c.say; delete c.speak; return c; };
+/** A quiz never asks the same question twice. */
 const silent = (quiz: GkChapter["quiz"]): GkChapter["quiz"] => (rnd) => {
   for (;;) {
-    const qs = quiz(rnd).map((q) => { const c = { ...q }; delete c.say; delete c.speak; return c; });
+    const qs = quiz(rnd).map(mute);
     if (new Set(qs.map((q) => JSON.stringify([q.question, q.answer]))).size === qs.length) return qs;
   }
 };

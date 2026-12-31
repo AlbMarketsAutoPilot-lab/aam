@@ -10,7 +10,11 @@ import { G3 } from "../src/math/g3";
 import { G4 } from "../src/math/g4";
 import { G5 } from "../src/math/g5";
 import { climbs, kindOf, kindsOfGrade, LEVELS, questionKind, repeatsBelow } from "./math-check";
+import { sumsOf } from "../src/math/intro";
 import { checkT1 } from "./g5/check01";
+import { checkExtra1 } from "./g5/extra01";
+import ch113 from "../data/math/g5/1.1.3.json";
+import { mtExtra, mtThird } from "../src/math/g5/extra01";
 import { checkT2 } from "./g5/check02";
 import { checkT3 } from "./g5/check03";
 import { checkT4 } from "./g5/check04";
@@ -30,9 +34,6 @@ import { checkT17 } from "./g5/check17";
 
 /** numbers compared without commas, no-break spaces as spaces */
 const dc = (t: string) => t.replace(/\u00a0/g, " ").replace(/(\d),(?=\d{3})/g, "$1");
-const esc = (e: string) => e.replace(/[+]/g, "\\+");
-const inText = (e: string, t: string) => new RegExp(`(?:^|[^\\d.])${esc(e)}(?![\\d.]\\d)`).test(t);
-const atStart = (e: string, t: string) => new RegExp(`^${esc(e)}(?![\\d.]\\d)`).test(t);
 const plain = (q: Question): Question => ({ ...q, question: dc(q.question), answer: dc(q.answer), right: dc(q.right), wrong: q.wrong.map((w) => ({ ...w, option: dc(w.option) })) });
 
 function checkG5(q: Question, id: string): boolean {
@@ -68,7 +69,7 @@ const US_U = /\b(\d+ (in\.|ft|yd|mi|oz|lb|qt|gal|cups?|yards?|miles?|ounces?|pou
 const RUNS = Number(process.env.G5_RUNS ?? 2000);
 
 describe("Grade 5 chapters", () => {
-  it("every chapter has its file, set 1 is its generator with seed 1, and introductions are short", () => {
+  it("every chapter has its file, set 1 is its generator with seed 1", () => {
     const g5 = COURSE.filter((e) => e.grade.id === "g5" && e.id !== "g5-1.1.3");
     expect(g5.map((e) => e.id)).toEqual(G5.map((c) => c.id));
     expect(G5.map((c) => c.id)).not.toContain("g5-1.1.3");
@@ -80,7 +81,6 @@ describe("Grade 5 chapters", () => {
       if (c.us) { expect(ch.us!.sets[0].questions, c.id).toEqual(c.us.quiz(seeded(1))); expect(ch.us!.intro).toEqual(c.us.intro); }
       if (c.us) { expect(US_U.exec(JSON.stringify(c.intro))?.[0], c.id).toBeUndefined(); expect(METRIC_U.exec(JSON.stringify(c.us.intro))?.[0], `${c.id}/us`).toBeUndefined(); }
       expect(questionsFor(ch, seeded(9))).toEqual(c.quiz(seeded(9)));
-      expect(c.intro.map((p) => p.heading + p.text).join("").length, c.id).toBeLessThan(880);
     }
   });
 
@@ -93,7 +93,8 @@ describe("Grade 5 chapters", () => {
       // the introduction never answers a question: no worked sum, difference, product or quotient written in it is in a
       // question or an answer, and no worked result in bold is an answer (numbers compared without commas)
       const text = dc(c.intro.map((p) => p.text).join(" "));
-      const exprs = [...text.matchAll(/(\d+(?:\.\d+)?) ([+−×÷]) (\d+(?:\.\d+)?)/g)].map((x) => x[0]);
+      // calculations are compared whole: "8 + 0.05" inside a longer sum gives nothing away
+      const exprs = new Set(sumsOf(text));
       const bolds = [...text.matchAll(/\*\*(.+?)\*\*/g)].map((x) => x[1]);
       for (let k = 0; k < RUNS; k++) {
         const qs = c.quiz(rnd), pq = qs.map(plain);
@@ -116,7 +117,7 @@ describe("Grade 5 chapters", () => {
             const all = JSON.stringify(q), other = c.id.endsWith("/us") ? METRIC_U : US_U;
             expect(other.exec(all)?.[0], `${c.id}: the other system's unit in ${q.question}`).toBeUndefined();
           }
-          for (const e of exprs) expect(inText(e, dc(q.question)) || atStart(e, dc(q.answer)), `${c.id}: the introduction's ${e} in ${q.question}`).toBe(false);
+          for (const e of [...sumsOf(q.question), ...sumsOf(q.answer)]) expect(exprs.has(e), `${c.id}: the introduction's ${e} in ${q.question}`).toBe(false);
           for (const b of bolds) expect(dc(q.answer), `${c.id}: the introduction's result ${b} is an answer`).not.toBe(b);
         }
       }
@@ -126,4 +127,34 @@ describe("Grade 5 chapters", () => {
     if (process.env.RULES_LOG && (rules.size || kinds.length)) appendFileSync(process.env.RULES_LOG, [...rules, ...kinds].join("\n") + "\n");
     expect([...rules, ...kinds].slice(0, 80), "pedagogical rules broken").toEqual([]);
   }, 7_200_000); // the full check (MATH_ALL=1) takes 25 to 45 minutes per grade
+
+  it("the extra hard question and the levels' own third ones: 4 different answers, one right (worked out again)", () => {
+    const EXTRA: Record<string, ((q: Question, id: string) => boolean) | undefined> = { "1": checkExtra1 };
+    // 1.1.3 has its own maker outside G5; its extra and third questions are checked here all the same
+    const own113 = { id: "g5-1.1.3", us: undefined, intro: ch113.intro, extra: mtExtra, third: mtThird };
+    for (const c of [...CHECKED, own113]) {
+      const check = EXTRA[c.id.slice(3).split(".")[0]], src = c.id.endsWith("/us") ? c.us! : c, made = [src.extra, ...Object.values(src.third ?? {})].filter((f) => !!f);
+      if (check) expect(src.extra, `${c.id}: no extra hard question`).toBeDefined();
+      const rank = [0, 0, 0, 0];
+      const text = dc(c.intro.map((p) => p.text).join(" ")), bolds = new Set([...text.matchAll(/\*\*(.+?)\*\*/g)].map((x) => x[1])), exprs = new Set(sumsOf(text));
+      for (const f of made) {
+        const rnd = seeded(2027), seen = new Set<string>();
+        for (let k = 0; k < RUNS; k++) {
+          const q = f!(rnd), opts = [q.answer, ...q.wrong.map((w) => w.option)];
+          if (seen.size < 60) seen.add(q.question + JSON.stringify(q.pic ?? ""));
+          expect([q.say, q.speak], q.question).toEqual([undefined, undefined]);
+          expect([opts.length, new Set(opts).size], `${q.question}: ${opts}`).toEqual([4, 4]);
+          expect(q.right.startsWith(q.answer), q.right).toBe(true);
+          for (const w of q.wrong) { expect(w.text.length, q.question).toBeGreaterThan(15); expect(w.text[0], w.text).toBe(w.text[0].toUpperCase()); }
+          for (const t of [q.question, q.right, ...q.wrong.flatMap((w) => [w.option, w.text])]) expect(/(^|[^\d.])\d{4}|undefined|NaN|(^|[^\d])-\d/.test(t), t).toBe(false);
+          expect(bolds.has(dc(q.answer)) || [...sumsOf(q.question), ...sumsOf(q.answer)].some((e) => exprs.has(e)), `${c.id}: the introduction answers ${q.question}`).toBe(false);
+          expect(check!(q, c.id), q.question).toBe(true);
+          const n = opts.map((o) => Number(dc(o)));
+          if (n.every((x) => !Number.isNaN(x))) rank[n.filter((x) => x < n[0]).length]++;
+        }
+        expect(seen.size, `${c.id}: too few different questions`).toBeGreaterThanOrEqual(30);
+      }
+      if (process.env.RANK_LOG) appendFileSync(process.env.RANK_LOG, `${c.id} ${rank.map((x) => Math.round((x * 100) / RUNS)).join(" ")}\n`);
+    }
+  }, 600_000);
 });

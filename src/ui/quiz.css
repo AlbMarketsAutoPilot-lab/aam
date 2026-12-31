@@ -22,6 +22,14 @@
 .qz-intro { line-height: 1.6; padding: 1.2rem 1.25rem 1.4rem; }
 .qz-intro h3 { margin: 1.3rem 0 .35rem; font-size: 1.2rem; line-height: 1.25; color: var(--btn-2); }
 .qz-intro h3:first-child { margin-top: 0; }
+.qz-intro p + p, .qz-intro li + li { margin-top: .55rem; }
+.qz-intro ol, .qz-intro ul { margin: .55rem 0; padding-left: 1.6rem; } .qz-intro li::marker { font-weight: 700; color: var(--btn-2); }
+.qz-intro .qz-pic { margin: .5rem 0 .8rem; }
+.qz-part { margin-top: 1.3rem; padding: .9rem 1rem 1rem; border: 1px solid var(--line); border-left: 5px solid var(--btn-1); border-radius: .8rem; background: var(--card-2); }
+.qz-part > :last-child { margin-bottom: 0; }
+.qz-part.watch { background: var(--retry-bg); border-color: #efd3ae; border-left-color: #d98a35; } .qz-part.watch h3 { color: var(--retry); }
+.qz-part.check { background: var(--good-bg); border-color: #bfe0ca; border-left-color: #4a9c67; } .qz-part.check h3 { color: var(--good); }
+.qz-part.sum { background: var(--card); border: 2px solid var(--btn-1); }
 .qz-units { display: flex; align-items: center; gap: .5rem; }
 .qz-units button { min-width: 4.4rem; }
 .qz-units button[aria-pressed="true"] { color: #fff; background: var(--btn-2); border-color: var(--btn-edge); }

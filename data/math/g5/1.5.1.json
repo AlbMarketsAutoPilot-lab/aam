@@ -6,12 +6,90 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Compare on a number line",
-      "text": "On a number line, numbers grow to the right: the point farther right is the greater number. Between two hundredths there are 10 steps of one thousandth. Read each point from the label before it. The number closest to another is the one with the smallest distance between them. The number halfway between two numbers is at the middle: find their distance, take half of it, and add it to the smaller one. For times on a number line, the least time is farthest to the left."
+      "heading": "A line that sorts numbers",
+      "text": "On a number line, every number has its own spot. The numbers grow to the right. So you never have to wonder which one is greater: the one farther right is greater, the one farther left is less."
     },
     {
-      "heading": "Example",
-      "text": "Halfway between 3.6 and 3.61 is 3.605."
+      "heading": "The small steps",
+      "text": "Zoom in between 3.6 and 3.61. There are 10 equal steps, and each is one thousandth. The labels are 3.600 and 3.610 when you write them with three places. That makes the numbers in between easy: 3.601, 3.602, 3.603 and so on."
+    },
+    {
+      "heading": "Example 1: Compare two points",
+      "text": "Which is greater, A or B?\n1. A is 2 steps after 3.6: 3.602.\n2. B is 7 steps after 3.6: 3.607.\n3. B is farther right, so it is greater: 3.602 < 3.607.\nThe sign < or > opens to the greater number.",
+      "kind": "example",
+      "pic": {
+        "kind": "dline",
+        "th": true,
+        "a": 3600,
+        "b": 3610,
+        "by": 1,
+        "pts": [
+          [
+            3602,
+            "A"
+          ],
+          [
+            3607,
+            "B"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: Which number is closest?",
+      "text": "Which is closest to 8: 8.02, 7.995 or 8.009?\n1. Closest means the smallest distance. It can be on either side.\n2. 8.02 is 20 thousandths away. 8.009 is 9 thousandths away. 7.995 is 5 thousandths before 8.\n3. The smallest distance is 5 thousandths, so **7.995** is closest.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Halfway",
+      "text": "Which number is halfway between 3.6 and 3.61?\n1. Find the distance: 10 thousandths.\n2. Take half of it: 5 thousandths.\n3. Go that far from the smaller number: **3.605**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Halfway, and halfway again",
+      "text": "Point P is halfway between 3.6 and 3.608. Point Q is halfway between P and 3.62. Where is Q?\n1. First P: the distance is 8 thousandths, half is 4, so P is 3.604.\n2. Now use P: from 3.604 to 3.620 there are 16 thousandths. Half is 8.\n3. Q is 3.604 and 8 thousandths: **3.612**.\nMark the points on the line as you find them. The second step needs the answer of the first one.",
+      "kind": "example",
+      "pic": {
+        "kind": "dline",
+        "th": true,
+        "a": 3600,
+        "b": 3620,
+        "by": 1,
+        "labs": [
+          3600,
+          3610,
+          3620
+        ],
+        "pts": [
+          [
+            3604,
+            "P"
+          ],
+          [
+            3612,
+            "Q"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Times on a line",
+      "text": "Runners' times can be put on a number line, too. The least time is farthest left. Write all the times with three places first: 24.5 is 24.500, so it is farther right than 24.056."
+    },
+    {
+      "heading": "Watch out",
+      "text": "- Each small step is a thousandth, not a hundredth: 2 steps after 3.6 is 3.602, not 3.62.\n- More digits do not mean farther right. 3.607 is left of 3.61.\n- For \"closest\", look on both sides.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "For halfway, count the steps to both ends. They must be equal.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Farther right is greater.\n- Give all the numbers three places before you compare.\n- Halfway: distance, half of it, add it to the smaller number.",
+      "kind": "sum"
     }
   ],
   "sets": [

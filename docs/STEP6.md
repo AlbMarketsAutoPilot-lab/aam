@@ -1,7 +1,7 @@
 # Step 6: the content, grade by grade
 
 Written 31 Dec 2026, at the end of step 5, so that a new session needs no research. Facts below were checked in the code that day.
-**What the owner decided** and **what Claude proposes** are kept apart: the proposal is not approved yet.
+The proposal was approved by the owner on 31 Dec 2026. Part A is written; how it was built: "How Part A works" below.
 
 ## Where the project stands
 Steps 1 to 5 are done, approved and merged to `main`. The screens, 9 questions per chapter, saving, celebrations and sounds work. The
@@ -15,6 +15,10 @@ words, questions and introductions are still dgm's, except one sample extra hard
    main complaint about dgm was short, basic introductions. "Read introduction" stays on every question and correction.
 5. All of this **in one pass per chapter**, so that no chapter is opened twice.
 6. Algebra 2 and Geometry are step 7, not here.
+7. **How to work (31 Dec 2026):** as in dgm: a whole Topic alone, then a short report. No introductions or questions shown in the chat.
+   Merge only whole Topics and only on the owner's word. The long tests (`npm test`, `MATH_ALL=1`) only after a full grade.
+8. **No limit on length** of introductions, questions and word problems: scrolling is fine. What counts: right for the age and strongly
+   based on pedagogy.
 
 ## How much it is
 2,322 chapters in 133 Topics; 284 chapters also have a US version (introduction and questions). "Repeats": levels (3 per chapter) whose
@@ -35,7 +39,7 @@ words, questions and introductions are still dgm's, except one sample extra hard
 
 So Kindergarten to Grade 4 need many new types; from Grade 5 on the work is the extra hard question, the introduction and the recheck.
 
-## Proposal (Claude's, waits for the owner's OK)
+## Plan (approved)
 - **Part A, once: the base and one sample Topic.** The technical points below, then **Grade 5, Topic 1** complete (22 chapters: it has the
   approved extra hard sample). The owner judges the look and the depth of the introductions before anything else is written.
 - **Part B, one Topic per session:** 133 Topics, so many sessions. Order proposed: Grade 5 first, then 6, 7, 8, Algebra 1 (few new types),
@@ -44,7 +48,19 @@ So Kindergarten to Grade 4 need many new types; from Grade 5 on the work is the 
   simple to hard, each step explained; a common mistake and how to notice it; how to check an answer; a short summary. About 250 to 500 words
   from Grade 3 on, fewer for the youngest (a parent reads Kindergarten's aloud). Length follows the idea, never padding.
 
-## Technical facts
+## How Part A works (use the same for every next Topic)
+- **Introduction:** `src/math/<grade>/introNN.ts`, written as plain text with `lesson(text, pics)` (`src/math/intro.ts`): `# heading`, `#example`,
+  `#watch`, `#check`, `#sum`; `1.` steps, `-` points, empty line = new paragraph; `pics` puts a picture under a heading. Shown by `src/ui/intro.ts`.
+- **Reserved numbers, instead of `noBan`:** what is **bold** in an introduction, and every calculation written whole, is never asked. `own(intro, quiz)`
+  draws the lesson again if it is, `ownOne` does so for one question. So bold only worked results, never a small number like 3.
+- **Extra hard and third questions:** `src/math/<grade>/extraNN.ts`; `make-gk.mjs` marks `"extra": true` by itself. 1.1.3 gets them through `EXTRA_CODE` in `course.ts`.
+- **Checker:** `test/<grade>/extraNN.ts` works every answer out again; add it to `EXTRA` in the grade's test (see `test/math-g5.test.ts`).
+  Quick run: `G5_TOPIC=1.3 G5_RUNS=400 npx vitest run test/math-g5.test.ts -t "extra hard"` (a Lesson is enough as `G5_TOPIC`; `RANK_LOG=<file>` logs the answer's rank).
+- The grade's long check takes about 4 minutes for a Topic, mostly to build the lists of Grades 3 and 4: run it in the background.
+- **Reading a lesson of each chapter with own eyes is worth it:** in Topic 1 it found old mistakes that no test saw (a bookmark dearer than its
+  book, "1 ten thousands", "the whole numbers place", a correction that was not true).
+
+## Technical facts (before Part A)
 - **A chapter** is a `GkChapter` (`src/math/gk/shared.ts`, line ~175): `{ id, intro, quiz, us?, extra?, third? }`; `us` holds `intro`, `quiz`, `extra`,
   `third` again. The files are `src/math/<grade>/tNN.ts`, one per Topic, 50 to 200 KB: find a chapter with `grep -n '"1.1.1"'`, then `sed -n`.
 - **`extra: (rnd) => Question`** with level `"extra"`: sample `evExtra` in `src/math/g5/t01.ts` (line ~77), used as `{ ...CH("1.1.1", "ev"), extra: evExtra }`.
@@ -97,11 +113,12 @@ SANE_GRADE=g5 SANE_RUNS=60 npx vitest run test/math-sane.test.ts
 npx vitest run test/math-ten.test.ts test/math-chapters.test.ts test/math-grammar.test.ts test/math-place.test.ts test/math-distinct.test.ts
 ```
 - Read one whole lesson of every chapter with your own eyes, its introduction and extra hard question too: no test judges the sense of a text.
-- `npm test` (about 13 to 18 minutes, in the background) once per Topic at the end; `MATH_ALL=1 npm test` (about 100 minutes) before a merge when makers changed.
+- `npm test` (about 13 to 18 minutes) and `MATH_ALL=1 npm test` (about 100 minutes), in the background: only after a full grade.
 - Browser: start `npx vite --port 5199`, then `node tools/browser/check.cjs <folder>` (320 x 568, 360 x 700, 844 x 390, 1280 x 800); it must end with
   `errors []`. Needed when the lesson page changes or a new kind of picture comes. Look at the introduction and extra hard question on 320 and 1280.
 
 ## Progress
 | Topic | State |
 |---|---|
-| Part A (base and Grade 5, Topic 1) | not started |
+| Part A (base and Grade 5, Topic 1) | written and checked, waits for the owner's OK |
+| Grade 5, Topic 2 | next |

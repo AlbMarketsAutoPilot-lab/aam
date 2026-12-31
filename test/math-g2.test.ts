@@ -2197,7 +2197,7 @@ const METRIC_U = /\b(\d+ (cm|m|km|mL|L|g|kg)|(square |sq )?(centimeters?|meters?
 const US_U = /\b(\d+ (in\.|ft|yd|mi|oz|lb|qt|gal|yards?|miles?|ounces?|pounds?|quarts?|gallons?)|(square |sq )?(inch|inches|foot|feet|yards|miles|ounces|pounds|quarts|gallons)|yardstick)\b/;
 
 describe("Grade 2 chapters", () => {
-  it("every chapter has its file, set 1 is its generator with seed 1, and introductions are short", () => {
+  it("every chapter has its file, set 1 is its generator with seed 1", () => {
     const g2 = COURSE.filter((e) => e.grade.id === "g2");
     expect(g2.map((e) => e.id)).toEqual(G2.map((c) => c.id));
     for (const c of G2) {
@@ -2205,7 +2205,6 @@ describe("Grade 2 chapters", () => {
       expect(ch.sets[0].questions, c.id).toEqual(c.quiz(seeded(1)));
       expect(ch.intro).toEqual(c.intro);
       expect(questionsFor(ch, seeded(9))).toEqual(c.quiz(seeded(9)));
-      expect(c.intro.map((p) => p.heading + p.text).join("").length, c.id).toBeLessThan(880);
       expect(!!ch.us, c.id).toBe(!!c.us);
       if (c.us) {
         expect(ch.us!.sets[0].questions, c.id).toEqual(c.us.quiz(seeded(1)));

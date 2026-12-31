@@ -6,12 +6,47 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Decimal patterns",
-      "text": "A number pattern follows a rule, such as \"add 0.008\". Find the rule by subtracting a number from the next one, and check it works for every step. Line up the points when you add or subtract: 9.98 plus 0.008 is 9.988. When 10 tenths come together, they make 1 whole. To find a missing number, add the rule to the number before it. The 8th number of a pattern is the start plus 7 steps, because the first number has no step."
+      "heading": "Numbers that follow a rule",
+      "text": "A pattern is a list of numbers where every step follows the same rule. When you find the rule, you can say what comes next, and even what comes much later."
     },
     {
-      "heading": "Example",
-      "text": "Starting at 0.001 and adding 0.008: 0.001, 0.009, 0.017."
+      "heading": "Example 1: Find the rule",
+      "text": "What is the rule? 0.001, 0.009, 0.017, 0.025\n1. Do the numbers grow or get smaller? They grow, so something is added.\n2. Subtract the first number from the second: 0.009 − 0.001 = 0.008.\n3. Test it on the other steps: 0.009 + 0.008 = 0.017, and 0.017 + 0.008 = 0.025. It works.\nThe rule is **Add 0.008**.\nAlways test more than one step. One step alone can trick you.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: What comes next?",
+      "text": "9.4, 9.7, 10, ___\n1. Each number is 0.3 more than the one before.\n2. 10 + 0.3 = **10.3**.\nLook at the step from 9.7 to 10. 7 tenths and 3 tenths are 10 tenths, and that is 1 whole. It is not 9.10!\nIf the numbers get smaller, find the step in the same way and subtract it.",
+      "kind": "example"
+    },
+    {
+      "heading": "Keep the points lined up",
+      "text": "Add tenths to tenths and hundredths to hundredths. 9.98 + 0.008 is 9.988. Write 9.980 to see it better."
+    },
+    {
+      "heading": "Example 3: Jump far ahead",
+      "text": "A pattern starts at 0.5 and adds 0.06 each time. What is the 9th number?\n1. The 1st number has no step yet. The 2nd has one step, the 3rd has two.\n2. So the 9th number has 8 steps, one less than 9.\n3. 8 steps of 0.06 are 0.48.\n4. 0.5 + 0.48 = **0.98**.\nIn stories, read closely. \"In 8 years\" means 8 raises. But \"in week 9\" means 8 steps, because week 1 is the start.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A gap of two steps",
+      "text": "In a pattern the same number is added each time. The 2nd number is 3.1 and the 4th number is 3.5. What is the 5th number?\n1. From the 2nd to the 4th number there are two steps, not one.\n2. Both steps together add 3.5 − 3.1 = 0.4.\n3. So one step adds half of it: 0.2.\n4. The 5th number is one step after the 4th: 3.5 + 0.2 = **3.7**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- The 9th number has 8 steps, not 9.\n- 0.06 is not 0.6. Look at the place before you add.\n- 10 tenths make a whole: after 9.7 and 0.3 more comes 10.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Write the whole pattern with your answer in it. Is every step the same?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Find the step by subtracting, then test it.\n- Count the steps, not the numbers.\n- Line up the points when you add or subtract.",
+      "kind": "sum"
     }
   ],
   "sets": [

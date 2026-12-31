@@ -1,4 +1,4 @@
-// Math mode M9: writes the Kindergarten and Grade 1 to Grade 8 and Algebra 1 chapter files (data/math/gk|g1|g2|g3|g4|g5|g6|g7|g8|alg1/<number>.json) from src/math/gk.ts, g1.ts, g2.ts, g3.ts, g4.ts, g5.ts, g6.ts, g7.ts, g8.ts and alg1.ts (never g5/1.1.3.json, the owner-approved sample): the introduction,
+// Math mode M9: writes the Kindergarten and Grade 1 to Grade 8 and Algebra 1 chapter files (data/math/gk|g1|g2|g3|g4|g5|g6|g7|g8|alg1/<number>.json) from src/math/gk.ts, g1.ts, g2.ts, g3.ts, g4.ts, g5.ts, g6.ts, g7.ts, g8.ts and alg1.ts (of g5/1.1.3.json, the owner-approved sample, only the introduction): the introduction,
 // and set 1 = the chapter's generator with seed 1; marks each chapter's file in data/math/course.json.
 //   node tools/math/make-gk.mjs
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
@@ -33,10 +33,16 @@ try {
     mkdirSync(new URL(`data/math/${grade}/`, root), { recursive: true });
     writeFileSync(new URL(`data/math/${grade}/${e.number}.json`, root), JSON.stringify(file, null, 2) + "\n");
     e.file = `${grade}/${e.number}.json`;
+    if (ch.extra) e.extra = true; else delete e.extra; // g5-1.1.3 keeps its own mark
   }
+  // the owner-approved sample keeps its questions; only its introduction is written here
+  const own = new URL("data/math/g5/1.1.3.json", root), sample = JSON.parse(readFileSync(own, "utf8"));
+  const { INTRO1 } = await server.ssrLoadModule("/src/math/g5/intro01.ts");
+  writeFileSync(own, JSON.stringify({ ...sample, intro: INTRO1.mt }, null, 2) + "\n");
+  entries.get("g5-1.1.3").extra = true;
   let s = JSON.stringify(course, null, 2);
-  s = s.replace(/\{\n\s+"id": "([^"]+)",\n\s+"number": "([^"]+)",\n\s+"name": "((?:[^"\\]|\\.)+)",\n\s+"short": "((?:[^"\\]|\\.)+)"(,\n\s+"file": "([^"]+)")?\n\s+\}/g,
-    (_, id, number, name, short, __, file) => `{ "id": "${id}", "number": "${number}", "name": "${name}", "short": "${short}"${file ? `, "file": "${file}"` : ""} }`)
+  s = s.replace(/\{\n\s+"id": "([^"]+)",\n\s+"number": "([^"]+)",\n\s+"name": "((?:[^"\\]|\\.)+)",\n\s+"short": "((?:[^"\\]|\\.)+)"(,\n\s+"file": "([^"]+)")?(,\n\s+"extra": true)?\n\s+\}/g,
+    (_, id, number, name, short, __, file, extra) => `{ "id": "${id}", "number": "${number}", "name": "${name}", "short": "${short}"${file ? `, "file": "${file}"` : ""}${extra ? ', "extra": true' : ""} }`)
     .replace(/"name": "((?:[^"\\]|\\.)+)",\n\s+"short": "((?:[^"\\]|\\.)+)"/g, '"name": "$1", "short": "$2"');
   writeFileSync(coursePath, s + "\n");
   console.log(`${GK.length + G1.length + G2.length + G3.length + G4.length + G5.length + G6.length + G7.length + G8.length + ALG1.length} chapters written`);

@@ -1342,7 +1342,7 @@ const RUNS = Number(process.env.G1_RUNS ?? 2000);
 const CHECKED = G1.filter((c) => c.id.startsWith(`g1-${TOPIC}${TOPIC ? "." : ""}`));
 
 describe("Grade 1 chapters", () => {
-  it("every chapter has its file, set 1 is its generator with seed 1, and introductions are short", () => {
+  it("every chapter has its file, set 1 is its generator with seed 1", () => {
     const g1 = COURSE.filter((e) => e.grade.id === "g1");
     expect(g1.map((e) => e.id)).toEqual(G1.map((c) => c.id));
     for (const c of G1) {
@@ -1350,7 +1350,6 @@ describe("Grade 1 chapters", () => {
       expect(ch.sets[0].questions, c.id).toEqual(c.quiz(seeded(1)));
       expect(ch.intro).toEqual(c.intro);
       expect(questionsFor(ch, seeded(9))).toEqual(c.quiz(seeded(9)));
-      expect(c.intro.map((p) => p.heading + p.text).join("").length, c.id).toBeLessThan(880);
     }
   });
 

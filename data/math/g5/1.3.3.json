@@ -6,12 +6,118 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Reading decimals",
-      "text": "A number line can show thousandths: between two hundredths, such as 4.51 and 4.52, there are 10 equal steps of 0.001. Tenths have the tallest ticks, hundredths the middle ones. To read a point, start at the label before it and count the small steps: 3 steps after 4.51 is 4.513. Count the other way for a point before a label. A square cut into 100 small squares is one whole; each small square is a hundredth, which is 10 thousandths. A place-value chart gives each digit its place: write the digits in order, put the point after the ones and keep every 0."
+      "heading": "See a decimal",
+      "text": "A decimal like 4.513 is easier to understand when you can see it. In this chapter you read decimals from number lines, from squares and from a place-value chart."
     },
     {
-      "heading": "Example",
-      "text": "Halfway between 4.51 and 4.52 is 4.515, five steps from each."
+      "heading": "The number line under a magnifying glass",
+      "text": "Between 4.51 and 4.52 there seems to be nothing. But look closer: there is room for 10 equal steps. Each step is one thousandth, 0.001."
+    },
+    {
+      "heading": "Example 1: Read a point",
+      "text": "Which decimal is at the red dot?\n1. Read the label before the dot: 4.51. With three places it is 4.510.\n2. Count the small steps from there to the dot: 3.\n3. Three steps are 3 thousandths: **4.513**.\nYou can also count back from 4.52. The dot is 7 steps before it, and 4.520 less 7 thousandths is 4.513 again.",
+      "kind": "example",
+      "pic": {
+        "kind": "dline",
+        "th": true,
+        "a": 4510,
+        "b": 4520,
+        "by": 1,
+        "dot": 4513
+      }
+    },
+    {
+      "heading": "Before a tall tick",
+      "text": "The tall ticks show tenths. If a point is 4 steps before 2.7, count back from 2.700: 2.699, 2.698, 2.697, 2.696."
+    },
+    {
+      "heading": "Example 2: Distance and middle",
+      "text": "Look at A and B. How far apart are they, and which number is halfway between them?\n1. A is at 0.632 and B is at 0.638.\n2. Count the steps between them: 6. They are 0.006 apart.\n3. Half of 6 is 3. Go 3 steps from A: the middle is **0.635**.",
+      "kind": "example",
+      "pic": {
+        "kind": "dline",
+        "th": true,
+        "a": 630,
+        "b": 640,
+        "by": 1,
+        "pts": [
+          [
+            632,
+            "A"
+          ],
+          [
+            638,
+            "B"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 3: One jump more",
+      "text": "Look at A and B in Example 2 again. B is halfway between A and a point C. Where is C?\n1. \"Halfway\" means that A to B is as far as B to C.\n2. A to B is 6 steps, so go 6 more steps from B.\n3. 0.638 and 6 thousandths are **0.644**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A square as one whole",
+      "text": "The square is one whole, cut into 100 small squares. Each small square is one hundredth. Now think of each small square cut into 10 thin strips: each strip is one thousandth.\n12 small squares are shaded. That is 12 hundredths, or **120** thousandths.",
+      "kind": "example",
+      "pic": {
+        "kind": "dgrid",
+        "n": 100,
+        "ks": [
+          12
+        ]
+      }
+    },
+    {
+      "heading": "Example 5: A place-value chart",
+      "text": "A chart gives every digit its place. Read it from the top and put the point after the ones: 3 tens, 0 ones, 8 tenths, 0 hundredths and 4 thousandths are **30.804**. Write every 0, or the other digits slide into the wrong places.",
+      "kind": "example",
+      "pic": {
+        "kind": "table",
+        "comma": true,
+        "head": [
+          "Place",
+          "Digit"
+        ],
+        "rows": [
+          [
+            "tens",
+            3
+          ],
+          [
+            "ones",
+            0
+          ],
+          [
+            "tenths",
+            8
+          ],
+          [
+            "hundredths",
+            0
+          ],
+          [
+            "thousandths",
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Watch out",
+      "text": "- One small step is a thousandth, not a hundredth. 3 steps after 4.51 is 4.513, not 4.54.\n- Start at the label next to the point, not at the far one.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Your number must lie between the two labels around the point. Write the labels with three places and compare.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Between two hundredths there are 10 steps of 0.001.\n- Label first, then count the steps.\n- One small square of the hundred is 10 thousandths.",
+      "kind": "sum"
     }
   ],
   "sets": [

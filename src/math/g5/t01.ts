@@ -10,15 +10,18 @@
 // order and regrouped, names of the same decimal in tenths, hundredths and thousandths, comparing and ordering with
 // lines, grids, fractions and words, rounding decimals (the 9s that regroup, the range that rounds to a number), word
 // problems (race times, scores, batting averages, prices) and decimal number patterns. No measurement units (seconds and
-// dollars only), so no chapter has a Metric and US version. Introductions write the operations in words; no decimal or
-// fraction of an introduction is an answer. The wrong answers are the slips: the exponent read as a factor, the digits
+// dollars only), so no chapter has a Metric and US version. The introductions are in intro01.ts, the extra hard questions
+// in extra01.ts. The wrong answers are the slips: the exponent read as a factor, the digits
 // counted instead of the zeros, exponents added or multiplied the wrong way, a digit one place off, hundreds read as
 // hundredths, a zero left out, the longer decimal taken as greater, "and" left out or added, ticks read as hundredths,
 // rounded the wrong way, the 9 that regroups, the points not lined up. ====
 import { type GkChapter, int, type Opt, pick, pickOne, type Rnd, shuffled } from "../gk";
-import type { IntroPart, Level, Question } from "../course";
+import type { Level, Question } from "../course";
 import type { CountPic } from "../../render/art-count";
-import { by, C, type Cand, cm, D, D3, D4, Dp, dWords, form, type Gen, I, noBan, nq, P, Q6, re, sup, type TCand, tq, valOf, vq, w3, who, words, X } from "./shared";
+import { own, ownOne } from "../intro";
+import { EXTRA1, THIRD1 } from "./extra01";
+import { INTRO1 } from "./intro01";
+import { by, C, type Cand, cm, D, D3, D4, Dp, dWords, form, type Gen, mute, nq, P, Q6, re, sup, type TCand, tq, valOf, vq, w3, who, words, X } from "./shared";
 
 const gcd = (a: number, b: number): number => (b ? gcd(b, a % b) : a);
 const tensX = (k: number) => Array(k).fill("10").join(` ${X} `);
@@ -74,22 +77,6 @@ const evStory: Gen = (rnd, level) => {
     [10 ** a - 10 ** (b + 1), `That reads ${P(b)} with one zero too many.`],
   ], `${P(a)} = ${cm(10 ** a)} and ${P(b)} = ${cm(10 ** b)}; ${cm(10 ** a)} − ${cm(10 ** b)} = ${cm(n)}.`, 10 ** b);
 };
-/** The extra hard question: multiply first (a step the question does not name), then subtract. */
-const evExtra = (rnd: Rnd): Question => {
-  const [a, b, c] = re(() => { const x = int(rnd, 3, 6), y = int(rnd, 2, 3), z = int(rnd, 2, x + y - 1); return z !== x ? [x, y, z] : undefined; }), s = a + b, n = 10 ** s - 10 ** c;
-  const q = form(rnd, `A machine makes ${P(a)} stickers each day. It works for ${P(b)} days. Then a store buys ${P(c)} of them. How many stickers are left?`,
-    `A factory fills ${P(b)} boxes with ${P(a)} beads each. Then it sells ${P(c)} of them. How many beads are left?`);
-  return nq("extra", q, n, sh(rnd, [
-    [10 ** (a * b) - 10 ** c, `That reads ${P(a)} ${X} ${P(b)} as ${P(a * b)}: the exponents were multiplied. Multiplying joins the zeros, so ${a} + ${b} zeros.`],
-    [10 ** s, `That is how many there were at first. Subtract the ${P(c)} that are gone.`],
-    [10 ** s + 10 ** c, `That adds ${P(c)}, but these are gone, so subtract.`],
-    [10 ** (s - 1) - 10 ** c, `That has one zero too few: ${P(a)} ${X} ${P(b)} has ${a} + ${b} zeros.`],
-    [10 ** (s - c), "That subtracts the exponents. Write each number first, then subtract."],
-    [10 ** a - 10 ** c, `That leaves out the ${P(b)}: it uses only one group of ${P(a)}.`],
-    [10 ** s - 10 ** (c - 1), `That reads ${P(c)} with one zero too few.`],
-  ] as Cand[]), `First multiply: ${P(a)} ${X} ${P(b)} = ${cm(10 ** a)} ${X} ${cm(10 ** b)} = ${cm(10 ** s)}. Then subtract ${P(c)} = ${cm(10 ** c)}: ${cm(10 ** s)} − ${cm(10 ** c)} = ${cm(n)}.`, 10 ** c);
-};
-
 // ======================= 1.1.2 write powers of ten with exponents =======================
 const wpNum: Gen = (rnd, level) => {
   const k = int(rnd, 2, 9);
@@ -202,8 +189,8 @@ const seToStd: Gen = (rnd, level) => {
   const n = mkN(rnd, int(rnd, 8, 9)), ps = placesOf(n), [j1, j2] = sh(rnd, ps.map((_, m) => m).filter((m) => ps[m][1] > 0));
   const joined = Number(ps.map(([d]) => d).join(""));
   return nq(level, form(rnd, `Write ${expW(n)} in standard form.`, `What number is ${expW(n)}?`), n, [
-    [offTerm(n, j1, -1, (d, i) => String(d * 10 ** i))[1], `That puts the ${ps[j1][0]} one place too far right: ${cm(ps[j1][0] * 10 ** ps[j1][1])} is ${ps[j1][0]} ${PL[ps[j1][1]]}.`],
-    [offTerm(n, j2 ?? j1, 1, (d, i) => String(d * 10 ** i))[1], `That puts the ${ps[j2 ?? j1][0]} one place too far left: ${cm(ps[j2 ?? j1][0] * 10 ** ps[j2 ?? j1][1])} is ${ps[j2 ?? j1][0]} ${PL[ps[j2 ?? j1][1]]}.`],
+    [offTerm(n, j1, -1, (d, i) => String(d * 10 ** i))[1], `That puts the ${ps[j1][0]} one place too far right: ${cm(ps[j1][0] * 10 ** ps[j1][1])} is ${ps[j1][0]} ${(ps[j1][0] === 1 ? ONE : PL)[ps[j1][1]]}.`],
+    [offTerm(n, j2 ?? j1, 1, (d, i) => String(d * 10 ** i))[1], `That puts the ${ps[j2 ?? j1][0]} one place too far left: ${cm(ps[j2 ?? j1][0] * 10 ** ps[j2 ?? j1][1])} is ${ps[j2 ?? j1][0]} ${(ps[j2 ?? j1][0] === 1 ? ONE : PL)[ps[j2 ?? j1][1]]}.`],
     [joined, "That leaves out the zeros that hold the empty places."],
   ], `Each digit goes in its place, with 0 in the empty places: ${cm(n)}.`, 10 ** ps[ps.length - 1][1]);
 };
@@ -265,8 +252,8 @@ const pvDigit: Gen = (rnd, level) => {
 const pvValue: Gen = (rnd, level) => {
   const L = int(rnd, 9, 10), i = int(rnd, 6, L - 1), d = int(rnd, 1, 9), n = mkWith(rnd, L, d, i), v = d * 10 ** i;
   return nq(level, form(rnd, `What is the value of the ${d} in ${cm(n)}?`, `In ${cm(n)}, what is the ${d} worth?`), v, [
-    [v / 10, "That is one place too low."], [v * 10, "That is one place too high."], [v / 1000, `That is the value in the ${PL[i - 3]} place: millions are not thousands.`], [d, "That is only the digit, not its value."], [v / 100, "That is two places too low."],
-  ], `The ${d} is in the ${PL[i]} place: ${d} ${X} ${cm(10 ** i)} = ${cm(v)}.`);
+    [v / 10, "That is one place too low."], [v * 10, "That is one place too high."], [v / 1000, `That is the value in the ${PL[i - 3]} place: ${["thousands", "millions"][Math.floor(i / 3) - 2]} are not ${["millions", "billions"][Math.floor(i / 3) - 2]}.`], [d, "That is only the digit, not its value."], [v / 100, "That is two places too low."],
+  ], `The ${d} is in the ${PL[i]} place: ${d} ${X} ${cm(10 ** i)} = ${cm(v)}.`, 10 ** (i - 1));
 };
 const pvPlace: Gen = (rnd, level) => {
   const L = int(rnd, 9, 10), i = int(rnd, 5, L - 1), d = int(rnd, 1, 9), n = mkWith(rnd, L, d, i);
@@ -337,7 +324,7 @@ const nwShort: Gen = (rnd, level) => {
 };
 const nwCompare: Gen = (rnd, level) => {
   const n = re(() => { const n = mkN(rnd, 9); return digs(n)[8] < 9 && digs(n)[8] > 1 ? n : undefined; }), more = rnd() < 0.5, ps = placesOf(n), j = pick(rnd, ps.slice(1))[1];
-  const short = Math.floor(n / 10) + 9 * 10 ** 7, long = n * 10 - 9 * 10 ** 9 > 0 ? 10 ** 9 + (n % 10 ** 6) : 10 ** 9;
+  const short = 9 * 10 ** 7 + (Math.floor(n / 10) % 10 ** 7), long = n * 10 - 9 * 10 ** 9 > 0 ? 10 ** 9 + (n % 10 ** 6) : 10 ** 9;
   const right = more ? n + 10 ** j : n - 10 ** j;
   return tq(level, `Which amount is ${more ? "greater" : "less"} than ${words(n)} dollars?`, `$${cm(right)}`, [
     [`$${cm(n)}`, "That is the same amount, not " + (more ? "greater." : "less.")],
@@ -457,16 +444,16 @@ const rpOf: Gen = (rnd, level) => {
 };
 const rpTrue: Gen = (rnd, level) => {
   const ds = sh(rnd, [1, 2, 3, 4, 5, 6, 7, 8, 9]), m = (k: number) => int(rnd, k, 2);
-  const st = (i: number, kind: number): [string, boolean] => {
+  const st = (i: number, kind: number): [string, string] => {
     const d = ds[i], e = m(0), x = d * 10 ** e;
-    if (kind === 0) return [`${D3(x * 10)} is 10 times ${D3(x)}`, true];
-    if (kind === 1) return [`${D3(x)} is 1/10 of ${D3(x * 10)}`, true];
-    if (kind === 2) return [`${D3(x * 100)} is 10 times ${D3(x)}`, false];
-    if (kind === 3) return [`${D3(x * 10)} is 1/10 of ${D3(x)}`, false];
-    return [`${D3(x)} is 10 times ${D3(x * 10)}`, false];
+    if (kind === 0) return [`${D3(x * 10)} is 10 times ${D3(x)}`, ""];
+    if (kind === 1) return [`${D3(x)} is 1/10 of ${D3(x * 10)}`, ""];
+    if (kind === 2) return [`${D3(x * 100)} is 10 times ${D3(x)}`, `These are two places apart: ${D3(x * 100)} is 100 times ${D3(x)}.`];
+    if (kind === 3) return [`${D3(x * 10)} is 1/10 of ${D3(x)}`, `${D3(x * 10)} is the greater number: it is 10 times ${D3(x)}.`];
+    return [`${D3(x)} is 10 times ${D3(x * 10)}`, `${D3(x)} is the smaller number: it is 1/10 of ${D3(x * 10)}.`];
   };
   const r = st(0, int(rnd, 0, 1)), w = sh(rnd, [2, 3, 4]).map((k, i) => st(i + 1, k));
-  return tq(level, form(rnd, "Which statement is true?", "Which sentence is true?"), r[0], w.map(([s]): TCand => [s, "That is not true: compare the places of the digits."]),
+  return tq(level, form(rnd, "Which statement is true?", "Which sentence is true?"), r[0], w,
     `Each place is 10 times the place to its right; ${r[0]}.`);
 };
 
@@ -841,9 +828,9 @@ const cdForms: Gen = (rnd, level) => {
   const t = int(rnd, 2, 8), h = int(rnd, 1, 8), x = t * 100 + h * 10, more = rnd() < 0.5;
   const G: TCand[] = [[`${t * 10 + h + 1}/100`, ""], [D3(x + 1), ""], [`${t + 1}/10`, ""]], L: TCand[] = [[`${t}/10`, ""], [`${x - 1}/1,000`, ""], [D3(t * 100 + h), ""]], E: TCand[] = [[`${t * 10 + h}/100`, ""], [`${x}/1,000`, ""], [Dp(x, 3), ""]];
   const [R, W] = more ? [G, L] : [L, G], r = pick(rnd, R)[0];
-  const say = (o: string) => `${o} is ${D3(thou(o))}, ${thou(o) > x ? "greater than" : thou(o) < x ? "less than" : "equal to"} ${D3(x)}.`;
+  const say = (o: string) => `${o}${o.includes("/") ? ` = ${D3(thou(o))}, which` : ""} is ${thou(o) > x ? "greater than" : thou(o) < x ? "less than" : "equal to"} ${D3(x)}.`;
   return tq(level, form(rnd, `Which is ${more ? "greater" : "less"} than ${D3(x)}?`, `Which number is ${more ? "greater" : "less"} than ${D3(x)}?`), r,
-    [...sh(rnd, W).slice(0, 2), pick(rnd, E)].map(([o]): TCand => [o, `That is not it: ${say(o)}`]), `Write each as a decimal and compare: ${say(r)}`);
+    [...sh(rnd, W).slice(0, 2), pick(rnd, E)].map(([o]): TCand => [o, `That is not it: ${say(o)}`]), `Write each as a decimal, then compare: ${say(r)}`);
 };
 const cdWords: Gen = (rnd, level) => {
   const w = int(rnd, 2, 9), r = re(() => { const r = int(rnd, 11, 99); return r % 10 ? r : undefined; }), x = w * 1000 + r, more = rnd() < 0.5;
@@ -932,7 +919,7 @@ const cgPick: Gen = (rnd, level) => {
 };
 const cgMore: Gen = (rnd, level) => {
   const [p, q] = re(() => { const p = int(rnd, 21, 98), q = int(rnd, 11, p - 3); return [p, q]; }), [m, n] = sh(rnd, ["Mei", "Tao", "Ana", "Sam", "Lea", "Kai"]);
-  const qs = form(rnd, `Model A shows the part of a wall that ${m} painted. Model B shows ${n}'s part. How many thousandths more did ${m} paint?`, `Model A shows how much of a garden ${m} planted, and model B how much ${n} planted. How many thousandths more did ${m} plant?`);
+  const qs = form(rnd, `${m} and ${n} each paint a wall of the same size. Model A shows the part that ${m} painted, and model B ${n}'s part. How many thousandths more did ${m} paint?`, `${m} and ${n} each have a garden of the same size. Model A shows how much of it ${m} planted, and model B how much ${n} planted. How many thousandths more did ${m} plant?`);
   return nq(level, qs, 10 * (p - q), [[p - q, "That counts hundredths, the small squares."], [10 * (p + q), "That adds the two parts."], [100 * (p - q), "That is ten times too many."]],
     `A has ${p} hundredths and B ${q}: ${p - q} hundredths more, which is ${10 * (p - q)} thousandths.`, 10, { pic: grids([p, q], ["A", "B"]) });
 };
@@ -964,7 +951,7 @@ const roundQ = (level: Level, q: string, v: number, p: number, extra: Partial<Qu
   return vq(level, q, Dp(r, p), [
     [Dp(other, p), r > v ? `That rounds down; the next digit is 5 or more, so round up.` : `That rounds up; the next digit is less than 5, so keep the place.`],
     ...[0, 1, 2].filter((x) => x !== p).map((x): TCand => [Dp(rnd3(v, x), x), `That rounds to the nearest ${NAME[x]}.`]), [Dp(Math.floor(v / u) * u + u * 10, p), "That changes the wrong place."], [Dp(Math.floor(v / u) * u - u * 10, p), "That changes the wrong place."], [Dp(r + u, p), `That is ${p ? `one ${NAME[p]}` : "1"} too much.`], [Dp(r - u, p), `That is ${p ? `one ${NAME[p]}` : "1"} too little.`],
-  ], `Look at the digit to the right of the ${NAME[p]}s place: ${D3(v)} rounds to ${Dp(r, p)}.`, extra);
+  ], `Look at the digit to the right of the ${["ones", "tenths", "hundredths"][p]} place: ${D3(v)} rounds to ${Dp(r, p)}.`, extra);
 };
 const rdTenth: Gen = (rnd, level) => {
   const v = re(() => { const v = int(rnd, 1, 39) * 1000 + int(rnd, 0, 9) * 100 + int(rnd, 1, 9) * 10 + pick(rnd, [0, 0, int(rnd, 1, 9)]); return Math.floor(v / 100) % 10 !== 9 ? v : undefined; });
@@ -1026,7 +1013,7 @@ const rwSecond: Gen = (rnd, level) => {
 const $ = (c: number) => `$${(c / 100).toFixed(2)}`;
 const rwMoney: Gen = (rnd, level) => {
   const a = int(rnd, 1, 9), c = int(rnd, 1, 9), p1 = a * 100 + int(rnd, 1, 4) * 10 + int(rnd, 5, 9), p2 = c * 100 + int(rnd, 5, 9) * 10 + int(rnd, 0, 9), e = a + c + 1;
-  const [t1, t2] = pick(rnd, [["notebook", "pen"], ["sandwich", "juice"], ["book", "bookmark"], ["ball", "cap"]]);
+  const pair = pick(rnd, [["notebook", "pen"], ["sandwich", "juice"], ["book", "bookmark"], ["ball", "cap"]]), [t1, t2] = p1 > p2 ? pair : [pair[1], pair[0]]; // the second thing is the cheaper one
   return vq(level, `A ${t1} costs ${$(p1)} and a ${t2} costs ${$(p2)}. Round each price to the nearest dollar. About how much do they cost together?`, `$${e}`, [
     [`$${e + 1}`, `That rounds ${$(p1)} up; its tenths digit is less than 5.`], [`$${e - 1}`, `That rounds ${$(p2)} down; its tenths digit is 5 or more.`], [$(p1 + p2), "That is the exact cost, not the estimate."], [`$${e + 2}`, "That rounds both prices up one dollar too many."],
   ], `${$(p1)} rounds to $${a} and ${$(p2)} to $${c + 1}: $${a} + $${c + 1} = $${e}.`);
@@ -1115,37 +1102,17 @@ const T1 = {
   sq: Q6(sqNext, sqRule, sqMiss, sqDown, sqTerm, sqStory),
 };
 
-// ---- the introductions: operations in words, their own numbers; none of their decimals or fractions is an answer ----
-const IM: Record<keyof typeof T1, IntroPart[]> = {
-  ev: I("Powers of ten", "A power of ten is 10 multiplied by itself. The small raised number is the exponent: it tells how many tens are multiplied. Each ten adds one zero, so 10 with the exponent k is a 1 followed by k zeros, and 10¹ is just 10. The exponent is not a factor: never multiply 10 by it. Names come from the zeros: three zeros is a thousand, six a million and nine a billion; ten and one hundred come before each name. To add or subtract powers of ten, write each one as a number first, then add or subtract: 10⁹ plus 10⁷ is 1,000,000,000 plus 10,000,000, which is 1,010,000,000. Multiplying powers of ten joins their zeros: 1,000,000 times 10,000 is 10,000,000,000.", "10¹⁰ is ten tens multiplied: 10,000,000,000, ten billion."),
-  wp: I("Exponents", "To write a number like 100,000,000,000 as a power of ten, count its zeros: the count is the exponent, so it is 10¹¹. Count only the zeros, not the 1. A product of tens works the same way: count the tens, not the times signs. Name the number first when it is given in words, then count its zeros. When powers of ten are multiplied, their zeros join: 1,000,000 times 100,000 has 6 plus 5 zeros, so it is 10¹¹. Add the exponents; never multiply them. Different products can name the same power: 10 times 10,000,000,000 is 10¹¹ too, but 10 plus 10,000,000,000 is not.", "One hundred billion has 11 zeros: 10¹¹."),
-  up: I("Understanding powers of ten", "Each power of ten is 10 times the one before it: 10¹² is 10 times 10¹¹. Multiplying by 10 adds one ten, so the exponent grows by 1; dividing by 10 takes one ten away. The base always stays 10. To compare two powers of ten, subtract the exponents: 10¹⁴ has 3 more tens than 10¹¹, so it is 10³, which is 1,000, times as great. The difference of the exponents is the number of zeros of the factor, not the factor. To find how many groups of one power fit in another, divide the same way. To find a missing factor in 10ᵃ times ___ = 10ᶜ, subtract a from c.", "10¹⁵ is 10,000 times as great as 10¹¹, because 15 minus 11 is 4."),
-  se: I("Standard and expanded form", "Standard form is the number written with digits, such as 40,500,600,000. Expanded form adds the value of each digit that is not 0: 40,000,000,000 plus 500,000,000 plus 600,000. It can also be written as digits times place values: 4 times 10,000,000,000, plus 5 times 100,000,000, plus 6 times 100,000. With exponents it is 4 times 10¹⁰, plus 5 times 10⁸, plus 6 times 10⁵: the exponent is the number of zeros of the place value. To go back to standard form, put each digit in its place and write 0 in every empty place; terms can be read in any order.", "70,030,000,800 is 7 times 10¹⁰, plus 3 times 10⁷, plus 8 times 10²."),
-  pv: I("Place value to billions", "Places go in groups of three: ones, tens, hundreds; thousands, ten thousands, hundred thousands; millions, ten millions, hundred millions; then billions, ten billions. The value of a digit is the digit times its place: in 63,000,000,000 the 3 is worth 3,000,000,000. Each place is worth 10 times the place to its right, so a digit two places farther left is worth 100 times as much. Ten of one place make one of the next: 14 hundred millions are 1 billion and 4 hundred millions. To find how many of a place are in a number, divide by the place value: take away its zeros.", "In 56,000,000,000 the 5 is in the ten billions place: it is worth 50,000,000,000."),
-  nw: I("Number names", "To write a large number in words, read each group of three digits and add its name: billion, million, thousand, then the last group with no name. 23,040,005,600 is twenty-three billion, forty million, five thousand, six hundred. A group of only zeros is not read, and whole numbers never use \"and\". Short word form mixes digits and names: 23 billion, 40 million, 5 thousand, 600. To write a name in digits, give each group after the first three digits, with zeros in front where needed. To compare a name with a number, write the name in digits first.", "Fifty-one billion, seven million, eighty is 51,007,000,080."),
-  fd: I("Fractions and decimals", "Thousandths have three places after the point. A fraction with 1,000 as the bottom number ends in the thousandths place: write zeros in front if needed, so 19/1,000 is 0.019. A mixed number keeps its whole number before the point. Back the other way, the number of places tells the bottom number: three places means 1,000. For other bottom numbers, rename first: multiply the top and the bottom by the same number to get 10, 100 or 1,000. 1/8 is 125/1,000, which is 0.125, and 1/4 is 25/100, which is 0.25. A batting average divides hits by times at bat and is written in thousandths.", "Seven hundred twenty thousandths is 720/1,000, or 0.72."),
-  rp: I("Place-value relationships", "Each place is worth 10 times the place to its right and 1/10 of the place to its left: 1 is 10 tenths, a tenth is 10 hundredths, a hundredth is 10 thousandths. So 10 times a number moves each digit one place to the left: 10 times 0.025 is 0.25. 1/10 of a number moves each digit one place to the right: 1/10 of 0.25 is 0.025. Two places apart is 100 times, three places 1,000 times. To count a decimal in thousandths, write it with three places and read the digits: 1.25 is 1,250 thousandths.", "The 8 in 8.15 is 1,000 times the value of the 8 in 2.018."),
-  di: I("Reading decimals", "A number line can show thousandths: between two hundredths, such as 4.51 and 4.52, there are 10 equal steps of 0.001. Tenths have the tallest ticks, hundredths the middle ones. To read a point, start at the label before it and count the small steps: 3 steps after 4.51 is 4.513. Count the other way for a point before a label. A square cut into 100 small squares is one whole; each small square is a hundredth, which is 10 thousandths. A place-value chart gives each digit its place: write the digits in order, put the point after the ones and keep every 0.", "Halfway between 4.51 and 4.52 is 4.515, five steps from each."),
-  md: I("Models and fractions", "A square cut into 100 small squares is one whole. Its shaded part is a decimal and a fraction: 6 small squares are 0.06, 6/100, and also 60/1,000, because each hundredth is 10 thousandths. A square cut into 10 strips shows tenths. To show a fraction on a model, rename it with 10 or 100 as the bottom number, then shade that many parts: multiply the top and the bottom by the same number. For simplest form, divide the top and the bottom by a number that divides both. A number is between two fractions when it is greater than one and less than the other: rename them in hundredths first.", "7/8 is 875/1,000, which is 0.875."),
-  dw: I("Decimals in words", "To read a decimal, read the whole number, say \"and\" for the point, then read the digits after the point as one number and name the last place: 506.072 is five hundred six and seventy-two thousandths. \"And\" is used only for the point. Without \"and\", every word is after the point: five hundred seventy-two thousandths is 0.572. To write words in digits, the last place named tells how many places come after the point: thousandths need three, so seventy-two thousandths is 072 after the point. A misread place changes the number: subtract to see how much.", "Eight and nine hundredths is 8.09, not 8.9."),
-  xd: I("Expanded form of decimals", "Expanded form writes the value of each digit that is not 0: 608.059 is 600 plus 8 plus 0.05 plus 0.009. With fractions, each place after the point is a fraction: tenths are 1/10, hundredths 1/100, thousandths 1/1,000. So 608.059 is 6 times 100, plus 8 times 1, plus 5 times 1/100, plus 9 times 1/1,000. A 0 has no term, but it keeps its place in standard form. Terms can come in any order: put each digit in its own place. When a place holds 10 or more, regroup: 23 tenths are 2 ones and 3 tenths.", "800 plus 0.7 plus 0.002 is 800.702."),
-  eq: I("Equivalent decimals", "Equivalent decimals name the same amount. Zeros at the end do not change a decimal: 12.4 = 12.40 = 12.400. A decimal can be named in any place: 12.4 is 124 tenths, 1,240 hundredths and 12,400 thousandths, and also 12 and 40 hundredths, or 12 4/10. A zero inside does change it: 12.04 is less than 12.4. To write a decimal in thousandths, give it three places after the point by adding zeros at the end. A fraction with 100 or 1,000 as the bottom number names the same decimal: 40/100 = 400/1,000.", "12.4 = 12.400 = 12,400 thousandths."),
-  pd: I("Places in decimals", "The places mirror around the ones: tens and tenths, hundreds and hundredths. Names ending in \"th\" are after the point. The value of a digit is the digit times its place: in 830.592 the 9 is in the hundredths place, worth 0.09, and the 8 in the hundreds place, worth 800. To find a number from its digits, put each in its place and write 0 in the empty places. To add 0.01, add 1 to the hundredths; when a place reaches 10, regroup it as 1 in the place to its left. To take away from a 0, regroup 1 from the place to its left.", "0.091 plus 0.01 is 0.101: 9 plus 1 hundredths regroups."),
-  cl: I("Compare on a number line", "On a number line, numbers grow to the right: the point farther right is the greater number. Between two hundredths there are 10 steps of one thousandth. Read each point from the label before it. The number closest to another is the one with the smallest distance between them. The number halfway between two numbers is at the middle: find their distance, take half of it, and add it to the smaller one. For times on a number line, the least time is farthest to the left.", "Halfway between 3.6 and 3.61 is 3.605."),
-  cd: I("Compare decimals", "Line up the points and compare place by place from the left: wholes, tenths, hundredths, thousandths. The first place that differs decides. A longer decimal is not always greater: 61.3 > 61.298, because 3 tenths beat 2 tenths. Write zeros at the end so both have the same places: 61.300 and 61.298. Fractions and number names are compared after writing them as decimals: 6/10 is 0.6. The least number with three places greater than 61.29 is 61.291.", "61.3 > 61.298 > 61.289."),
-  od: I("Order decimals", "To order decimals, write them with the same number of places, then compare them place by place from the left. Least to greatest starts with the least; greatest to least starts with the greatest. Fractions are written as decimals first: 3/40 is 75/1,000, which is 0.075. For race times the least time is the fastest. To fill a box in a list, try each digit and keep those that make a number between its neighbors.", "From least to greatest: 0.079, 0.097, 0.907, 0.97."),
-  cg: I("Compare with models", "Each square is one whole cut into 100 small squares: each small square is one hundredth, or 10 thousandths. Count the shaded squares of each model and write the decimals. The model with more shaded squares shows the greater number. A number with thousandths, such as 0.105, is between the models for 0.1 and 0.11. The difference of two models in thousandths is 10 times the difference of their small squares. To find the model closest to a number, find each distance.", "A model with 10 squares shaded is 0.1 = 100 thousandths."),
-  rd: I("Round decimals", "To round a decimal, find the place you round to and look at the digit just to its right. If it is 5 or more, add 1 to the place; if it is less than 5, keep the place. Then drop every digit after it. 70.351 rounded to the nearest tenth is 70.4; to the nearest hundredth, 70.35; to the nearest whole number, 70. When the place is 9 and you add 1, regroup: 70.96 rounded to the nearest tenth is 71.0. The numbers that round to 70.4 go from 70.35 up to, but not including, 70.45.", "70.449 rounds to 70.4; 70.45 rounds to 70.5."),
-  rw: I("Word problems", "In a race the least time is the fastest; in scores or batting averages the greatest wins. Write the numbers with the same places, then compare them place by place. To estimate a total, round each price to the nearest dollar first, then add. When a time is rounded, the exact time is within half a step of it: a time of 69.8 seconds to the nearest tenth was from 69.75 up to, but not including, 69.85 seconds.", "Scores of 9.9, 9.89 and 9.899: 9.9 is the highest."),
-  sq: I("Decimal patterns", "A number pattern follows a rule, such as \"add 0.008\". Find the rule by subtracting a number from the next one, and check it works for every step. Line up the points when you add or subtract: 9.98 plus 0.008 is 9.988. When 10 tenths come together, they make 1 whole. To find a missing number, add the rule to the number before it. The 8th number of a pattern is the start plus 7 steps, because the first number has no step.", "Starting at 0.001 and adding 0.008: 0.001, 0.009, 0.017."),
-};
-
 let J = 0;
-const CH = (id: string, k: keyof typeof T1): GkChapter => { J++; return C(id, IM[k], noBan(IM[k], by(J, T1[k]))); };
+/** A chapter: its introduction (intro01.ts), its questions without those the introduction works out, its extra ones (extra01.ts). */
+const CH = (id: string, k: keyof typeof T1): GkChapter => {
+  J++;
+  const intro = INTRO1[k], third = THIRD1[k], one = (f: (rnd: Rnd) => Question) => ownOne(intro, (rnd) => mute(f(rnd)));
+  return { ...C(id, intro, own(intro, by(J, T1[k]))), extra: one(EXTRA1[k]), ...(third ? { third: Object.fromEntries(Object.entries(third).map(([l, f]) => [l, one(f)])) } : {}) };
+};
 
 // 1.1.3 is the owner-approved sample chapter (src/math/gen-power-of-ten.ts, data/math/g5/1.1.3.json): not built here.
 export const CHAPTERS: GkChapter[] = [
-  { ...CH("1.1.1", "ev"), extra: evExtra }, CH("1.1.2", "wp"), CH("1.1.4", "up"),
+  CH("1.1.1", "ev"), CH("1.1.2", "wp"), CH("1.1.4", "up"),
   CH("1.2.1", "se"), CH("1.2.2", "pv"), CH("1.2.3", "nw"),
   CH("1.3.1", "fd"), CH("1.3.2", "rp"), CH("1.3.3", "di"), CH("1.3.4", "md"), CH("1.3.5", "dw"),
   CH("1.4.1", "xd"), CH("1.4.2", "eq"), CH("1.4.3", "pd"),

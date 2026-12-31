@@ -11,7 +11,10 @@ imported from commit `272ba37`. No sign-in, no server, no ads, no real-money pur
   and meaning.
 - **Long introductions** (owner, 31 Dec 2026; test players' main complaint about dgm was its short, basic introductions): each
   one is a full explanation on a scrolling page, with examples and pedagogical explanatory methods. The "Read introduction"
-  button stays in every exercise, as in dgm. Written in step 6; the tests' length limits on introductions go then.
+  button stays in every exercise, as in dgm. Written in step 6. **No limit on length** for
+  introductions, questions and word problems either; they must fit the age and be strongly based on pedagogy.
+- **Way of working in step 6** (owner, 31 Dec 2026): a whole Topic alone, then a short report, no texts shown in the chat; merge only
+  whole Topics on the owner's word; the long tests only after a full grade.
 - **No Mr. Lin** or other instructor, no board game, robots, Bonus cards or areas.
 - **Pet instead of Gifts.**
 - **Kept:** the numbering (Topic 1, Lesson 1.1, Chapter 1.1.1), the lanterns (word and pictures), nickname and age, the
@@ -57,7 +60,7 @@ A very full profile may need two codes. dgm's first design: `docs/prompts/MathMo
 | 3 | Header, three tabs, profiles, everything open, latest lesson | done, approved by the owner (31 Dec 2026) |
 | 4 | The 10-question system (9 now, the extra hard one per grade in step 6); unfinished quizzes are saved | done, approved 31 Dec 2026: `docs/STEP4.md` |
 | 5 | Celebrations and encouragement | done, approved 31 Dec 2026 |
-| 6 | Content, grade by grade: the extra hard question of each chapter, new types where the 3rd question repeats (mostly Kindergarten to Grade 4), every text rechecked and every introduction rewritten long, in one pass | next: `docs/STEP6.md` has all facts and a proposal that waits for the owner's OK |
+| 6 | Content, grade by grade: the extra hard question of each chapter, new types where the 3rd question repeats (mostly Kindergarten to Grade 4), every text rechecked and every introduction rewritten long, in one pass | in work: Grade 5 Topic 1 written, waits for the owner's OK; `docs/STEP6.md` |
 | 7 | Algebra 2 and Geometry (the owner sends the Topic lists) | |
 | 8 | Pet | |
 | 9 | Settings and transfer | |

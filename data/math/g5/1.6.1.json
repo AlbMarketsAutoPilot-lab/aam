@@ -6,12 +6,65 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Round decimals",
-      "text": "To round a decimal, find the place you round to and look at the digit just to its right. If it is 5 or more, add 1 to the place; if it is less than 5, keep the place. Then drop every digit after it. 70.351 rounded to the nearest tenth is 70.4; to the nearest hundredth, 70.35; to the nearest whole number, 70. When the place is 9 and you add 1, regroup: 70.96 rounded to the nearest tenth is 71.0. The numbers that round to 70.4 go from 70.35 up to, but not including, 70.45."
+      "heading": "What rounding is for",
+      "text": "A scale shows 70.351 pounds. Usually nobody needs it so exactly: \"about 70.4\" is easier to say and to remember. Rounding gives you a simple number close to the exact one.\nThe question is always: which one is nearest?"
     },
     {
-      "heading": "Example",
-      "text": "70.449 rounds to 70.4; 70.45 rounds to 70.5."
+      "heading": "Example 1: Think of the number line",
+      "text": "Round 70.351 to the nearest tenth.\n1. Which tenths are around it? 70.3 and 70.4.\n2. The middle between them is 70.35.\n3. 70.351 is a tiny bit past the middle, so it is nearer to 70.4.\n70.351 rounds to **70.4**.",
+      "kind": "example",
+      "pic": {
+        "kind": "dline",
+        "th": true,
+        "a": 70300,
+        "b": 70400,
+        "by": 10,
+        "labs": [
+          70300,
+          70350,
+          70400
+        ],
+        "dot": 70351
+      }
+    },
+    {
+      "heading": "The quick rule",
+      "text": "You do not need to draw a line every time:\n1. Find the place you round to.\n2. Look at the digit just to its right.\n3. If it is 5 or more, add 1 to the place. If it is less than 5, keep the place.\n4. Leave out all the digits after the place.\nOnly that one digit decides. The digits after it do not matter."
+    },
+    {
+      "heading": "Example 2: The same number, other places",
+      "text": "- 70.351 to the nearest whole number: the tenths digit is 3, less than 5. It rounds to 70.\n- 70.351 to the nearest hundredth: the thousandths digit is 1, less than 5. It rounds to **70.35**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: When there is a 9",
+      "text": "Round 70.96 to the nearest tenth.\n1. The tenths digit is 9. The digit to its right is 6, so add 1.\n2. 9 tenths and 1 more are 10 tenths, which is 1 whole.\n3. 70 becomes 71, and there are 0 tenths left: **71.0**.\nWrite the 0. It shows that you rounded to tenths.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Which numbers round to 70.4?",
+      "text": "Think of numbers with three decimal places.\n- The least is 70.350. Its hundredths digit is 5, so it still rounds up.\n- The greatest is **70.449**. One thousandth more is 70.450, and that rounds to 70.5.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Two clues",
+      "text": "A number with three decimal places rounds to 70.4 when rounded to the nearest tenth, and to 70.35 when rounded to the nearest hundredth. What is the least it can be?\n1. First clue: it is from 70.350 to 70.449.\n2. Second clue: it is from 70.345 to 70.354.\n3. It must fit both. Only 70.350 to 70.354 are in both groups.\n4. The least is **70.350**, and the greatest would be 70.354.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- Do not round in steps. 70.449 to tenths is 70.4. If you first make it 70.45 and then 70.5, you are wrong.\n- Rounding down does not make the digit smaller. It stays as it is.\n- Do not keep digits after the place: 70.351 to tenths is not 70.401.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "How far is your answer from the number? For tenths it can be at most 0.05 away.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Look one digit to the right: 5 or more goes up, less than 5 stays.\n- When a 9 goes up, regroup.\n- Use every clue the question gives.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -46,18 +99,18 @@
           "wrong": [
             {
               "option": "63",
-              "text": "That rounds down; the next digit is 5 or more, so round up. Look at the digit to the right of the whole numbers place: 63.9 rounds to 64."
+              "text": "That rounds down; the next digit is 5 or more, so round up. Look at the digit to the right of the ones place: 63.9 rounds to 64."
             },
             {
               "option": "63.9",
-              "text": "That rounds to the nearest tenth. Look at the digit to the right of the whole numbers place: 63.9 rounds to 64."
+              "text": "That rounds to the nearest tenth. Look at the digit to the right of the ones place: 63.9 rounds to 64."
             },
             {
               "option": "73",
-              "text": "That changes the wrong place. Look at the digit to the right of the whole numbers place: 63.9 rounds to 64."
+              "text": "That changes the wrong place. Look at the digit to the right of the ones place: 63.9 rounds to 64."
             }
           ],
-          "right": "64. Look at the digit to the right of the whole numbers place: 63.9 rounds to 64."
+          "right": "64. Look at the digit to the right of the ones place: 63.9 rounds to 64."
         },
         {
           "level": "medium",

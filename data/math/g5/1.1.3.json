@@ -5,76 +5,180 @@
   "description": "Sample chapter of step M2, texts approved word for word by the owner on 29 Nov 2026 (docs/prompts/MathMode.md, Step M2). Never change a text without the owner's approval. Each question: 4 options, exactly one right (shown in shuffled order); a wrong answer shows that option's 'wrong' line, then 'right' after the approved label 'Right answer:'. Mr. Lin's picture only is shown inside the introduction and the corrections (no quote, no voice). This is a number chapter: these 6 questions are set 1 and the approved question types of its generator (built in M3).",
   "kind": "number",
   "intro": [
-    { "heading": "Powers of ten", "text": "A power of ten is 10 multiplied by itself: 10, 100, 1,000, 10,000 and so on. We can write them with an exponent, the small number at the top: 10³ means 10 × 10 × 10 = 1,000. The exponent tells you how many zeros the power has: 10³ has 3 zeros." },
-    { "heading": "Multiplying by a power of ten", "text": "When you multiply a whole number by a power of ten, write the number and put as many zeros after it as the power of ten has. Each zero moves every digit one place to the left, so each digit becomes worth ten times more.\nIf the number already ends in zeros, keep them and add the new ones." },
-    { "heading": "Example", "text": "34 × 10³ = ?\n10³ = 1,000, which has 3 zeros.\nWrite 34, then add 3 zeros: **34,000**.\nAnother: 250 × 100 = 25,000 (250 keeps its own zero, and 100 adds two more)." }
+    {
+      "heading": "Why this is useful",
+      "text": "One pack has 34 stickers. How many stickers are in 1,000 packs? You could add 34 a thousand times, but there is a much faster way. You only need to know what a power of ten does to a number.\nA power of ten is made of tens multiplied together. The exponent, the small raised number, tells how many tens, and also how many zeros: 10³ = 10 × 10 × 10 = 1,000 has three zeros."
+    },
+    {
+      "heading": "What really happens to the digits",
+      "text": "Multiply 34 by 10. The 4 ones become 4 tens, and the 3 tens become 3 hundreds. Each digit moves one place to the left and is worth ten times as much. The ones place is now empty, so we write a 0 there: 340.\nMultiply by 10 again, and each digit moves once more: 3,400.\nThat is why we can \"write zeros\". Each zero shows that the digits moved one more place to the left."
+    },
+    {
+      "heading": "Example 1: 34 × 10³",
+      "text": "1. Read the exponent: 3. So there are three zeros.\n2. Write 34.\n3. Write three zeros after it: 34000.\n4. Put in the comma: **34,000**.\n34 × 10³ = 34 × 1,000 = 34,000.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A number that already ends in 0",
+      "text": "What is 340 × 100?\n1. 100 has two zeros.\n2. Keep the 0 that 340 already has. It is part of the number.\n3. Write two more zeros: **34,000**.\nDo you see it? 340 × 100 and 34 × 1,000 are equal. One zero only changed its place.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Find the missing number",
+      "text": "34 × ___ = 3,400,000. Which power of ten is missing?\n1. Find the 34 at the start: 34|00000.\n2. Count the zeros written after it: 5.\n3. The missing number is **10⁵**.\nAnd ___ × 10³ = 340,000? Take away three zeros, one for each ten: 340,000 becomes **340**. Its own zero stays.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Two steps in a story",
+      "text": "A shop has 10³ boxes with 34 pens in each. It sells 10¹ of the boxes, that is 10 boxes. How many pens are left?\n1. All the pens: 34 × 1,000 = 34,000.\n2. The pens it sold are in boxes, too: 34 × 10 = 340.\n3. Subtract: 34,000 − 340 = **33,660**.\nIn step 2, do not take away 10 pens. The shop sold 10 boxes.",
+      "kind": "example"
+    },
+    {
+      "heading": "Which product is greater?",
+      "text": "A bigger exponent does not always win, and neither does a bigger first number. 5 × 10³ is 5,000, but 340 × 10² is 34,000. Write out both numbers, then compare."
+    },
+    {
+      "heading": "Watch out",
+      "text": "- 10³ is not 10 × 3. It is 1,000, not 30.\n- Do not add the power of ten. 34 + 1,000 is only 1,034.\n- Do not count the zero that a number already has.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Count the zeros you wrote after the first number. There must be as many as the exponent says.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Each ten moves every digit one place to the left.\n- The exponent tells how many zeros to write.\n- Zeros that are already there stay.",
+      "kind": "sum"
+    }
   ],
   "sets": [
     {
       "questions": [
         {
-          "level": "easy", "points": 1,
+          "level": "easy",
+          "points": 1,
           "question": "What is 7 × 100?",
           "answer": "700",
           "wrong": [
-            { "option": "70", "text": "You added only one zero. 100 has two zeros." },
-            { "option": "7,000", "text": "You added three zeros. 100 has only two zeros." },
-            { "option": "107", "text": "You added 100 to 7. This question multiplies by 100." }
+            {
+              "option": "70",
+              "text": "You added only one zero. 100 has two zeros."
+            },
+            {
+              "option": "7,000",
+              "text": "You added three zeros. 100 has only two zeros."
+            },
+            {
+              "option": "107",
+              "text": "You added 100 to 7. This question multiplies by 100."
+            }
           ],
           "right": "700. 100 has two zeros, so write 7 and add two zeros: 700."
         },
         {
-          "level": "easy", "points": 1,
+          "level": "easy",
+          "points": 1,
           "question": "What is 6 × 10²?",
           "answer": "600",
           "wrong": [
-            { "option": "120", "text": "You read 10² as 10 × 2 = 20. But 10² means 10 × 10 = 100." },
-            { "option": "60", "text": "You added one zero. 10² has two zeros." },
-            { "option": "6,000", "text": "You added three zeros. 10² has only two zeros." }
+            {
+              "option": "120",
+              "text": "You read 10² as 10 × 2 = 20. But 10² means 10 × 10 = 100."
+            },
+            {
+              "option": "60",
+              "text": "You added one zero. 10² has two zeros."
+            },
+            {
+              "option": "6,000",
+              "text": "You added three zeros. 10² has only two zeros."
+            }
           ],
           "right": "600. 10² = 10 × 10 = 100, which has two zeros, so 6 × 10² = 600."
         },
         {
-          "level": "medium", "points": 3,
+          "level": "medium",
+          "points": 3,
           "question": "What is 250 × 1,000?",
           "answer": "250,000",
           "wrong": [
-            { "option": "25,000", "text": "You added only two zeros, or you dropped the zero that 250 already has. Keep the 0 of 250 and add three more." },
-            { "option": "2,500,000", "text": "You added four zeros. 1,000 has three zeros. The zero that 250 already has stays where it is and is not added again." },
-            { "option": "2,500", "text": "You added only one zero, as if you multiplied by 10." }
+            {
+              "option": "25,000",
+              "text": "You added only two zeros, or you dropped the zero that 250 already has. Keep the 0 of 250 and add three more."
+            },
+            {
+              "option": "2,500,000",
+              "text": "You added four zeros. 1,000 has three zeros. The zero that 250 already has stays where it is and is not added again."
+            },
+            {
+              "option": "2,500",
+              "text": "You added only one zero, as if you multiplied by 10."
+            }
           ],
           "right": "250,000. 1,000 has three zeros. Write 250 with its own zero, then add three zeros: 250,000."
         },
         {
-          "level": "medium", "points": 3,
+          "level": "medium",
+          "points": 3,
           "question": "Which power of ten is missing? 38 × ___ = 38,000",
           "answer": "10³",
           "wrong": [
-            { "option": "10⁴", "text": "You counted 4 digits after the 3, but the 8 belongs to 38. Count only the zeros that were added." },
-            { "option": "10⁵", "text": "You counted all 5 digits of 38,000. Count only the zeros that were added after 38." },
-            { "option": "10 × 3", "text": "10 × 3 = 30, and 38 × 30 = 1,140. 10³ is different: it means 10 × 10 × 10." }
+            {
+              "option": "10⁴",
+              "text": "You counted 4 digits after the 3, but the 8 belongs to 38. Count only the zeros that were added."
+            },
+            {
+              "option": "10⁵",
+              "text": "You counted all 5 digits of 38,000. Count only the zeros that were added after 38."
+            },
+            {
+              "option": "10 × 3",
+              "text": "10 × 3 = 30, and 38 × 30 = 1,140. 10³ is different: it means 10 × 10 × 10."
+            }
           ],
           "right": "10³. 38,000 is 38 with three zeros after it, and 10³ = 1,000 has three zeros."
         },
         {
-          "level": "hard", "points": 6,
+          "level": "hard",
+          "points": 6,
           "question": "Lantern makers pack 24 paper lanterns in each crate. The festival orders 10³ crates. How many lanterns is that?",
           "answer": "24,000",
           "wrong": [
-            { "option": "2,400", "text": "You added two zeros. 10³ has three zeros." },
-            { "option": "240,000", "text": "You added four zeros. 10³ has only three zeros." },
-            { "option": "72", "text": "You multiplied 24 by 3. The 3 in 10³ is the number of zeros, not a number to multiply by." }
+            {
+              "option": "2,400",
+              "text": "You added two zeros. 10³ has three zeros."
+            },
+            {
+              "option": "240,000",
+              "text": "You added four zeros. 10³ has only three zeros."
+            },
+            {
+              "option": "72",
+              "text": "You multiplied 24 by 3. The 3 in 10³ is the number of zeros, not a number to multiply by."
+            }
           ],
           "right": "24,000. 10³ = 1,000 crates, and 24 × 1,000 = 24,000 lanterns."
         },
         {
-          "level": "hard", "points": 6,
+          "level": "hard",
+          "points": 6,
           "question": "Which of these is the greatest?",
           "answer": "820 × 10²",
           "wrong": [
-            { "option": "8 × 10⁴", "text": "It has the biggest exponent, but 8 × 10⁴ = 80,000, and that is less than 82,000." },
-            { "option": "7,900 × 10", "text": "It starts with the biggest number, but 7,900 × 10 = 79,000, and that is less than 82,000." },
-            { "option": "75 × 10³", "text": "75 × 10³ = 75,000, and that is less than 82,000." }
+            {
+              "option": "8 × 10⁴",
+              "text": "It has the biggest exponent, but 8 × 10⁴ = 80,000, and that is less than 82,000."
+            },
+            {
+              "option": "7,900 × 10",
+              "text": "It starts with the biggest number, but 7,900 × 10 = 79,000, and that is less than 82,000."
+            },
+            {
+              "option": "75 × 10³",
+              "text": "75 × 10³ = 75,000, and that is less than 82,000."
+            }
           ],
           "right": "820 × 10² = 82,000. Work out each one: 80,000, 79,000, 75,000 and 82,000. The greatest is 82,000."
         }

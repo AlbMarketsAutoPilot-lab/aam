@@ -6,12 +6,59 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Compare with models",
-      "text": "Each square is one whole cut into 100 small squares: each small square is one hundredth, or 10 thousandths. Count the shaded squares of each model and write the decimals. The model with more shaded squares shows the greater number. A number with thousandths, such as 0.105, is between the models for 0.1 and 0.11. The difference of two models in thousandths is 10 times the difference of their small squares. To find the model closest to a number, find each distance."
+      "heading": "Compare what you see",
+      "text": "Two squares, both the same size, both cut into 100 small squares. The one with more shaded squares shows the greater number. With this picture in your head, decimals are easy to compare.\nEach big square is one whole. Each small square is one hundredth, 0.01. And because a hundredth is 10 thousandths, each small square is also 0.010."
     },
     {
-      "heading": "Example",
-      "text": "A model with 10 squares shaded is 0.1 = 100 thousandths."
+      "heading": "Example 1: Which is greater?",
+      "text": "1. A has 1 full column of 10. That is 10 hundredths: 0.10, or 0.1.\n2. B has 9 small squares: 0.09.\n3. A has more shaded, so 0.1 > 0.09.\nDo you see why 0.09 is less, although 9 is more than 1? Nine small squares do not fill one column.",
+      "kind": "example",
+      "pic": {
+        "kind": "dgrid",
+        "n": 100,
+        "ks": [
+          10,
+          9
+        ],
+        "labs": [
+          "A",
+          "B"
+        ]
+      }
+    },
+    {
+      "heading": "Numbers between two models",
+      "text": "Is there a number between 0.09 and 0.1? The models differ by just one small square. But cut that small square into 10 thin strips. Each strip is a thousandth. So 0.091, 0.092 and so on up to 0.099 lie between them."
+    },
+    {
+      "heading": "Example 2: How much more?",
+      "text": "How many thousandths more does a model with 10 shaded squares show than one with 7?\n1. Subtract the small squares: 10 − 7 = 3 hundredths.\n2. Each hundredth is 10 thousandths: 3 hundredths are **30** thousandths.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Closest model",
+      "text": "Which model is closest to 0.104: one with 9, 10 or 12 shaded squares?\n1. In thousandths the models show 90, 100 and 120.\n2. 104 is 14 away from 90, 4 away from 100 and 16 away from 120.\n3. The model with 10 shaded squares is closest.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Make them equal",
+      "text": "Model A has 10 shaded squares and model B has 4. Some shaded squares move from A to B until both show the same number. Which decimal does each model show then?\n1. Together there are 10 + 4 = 14 shaded squares. Moving them does not change this.\n2. Share them equally: 7 for each model.\n3. Each model shows 7 hundredths: **0.07**.\nOnly 3 squares moved, not all 6 that A had more. If A gave 6 away, B would have more than A.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- Count the shaded squares, not the white ones.\n- Hundredths or thousandths? 3 small squares are 3 hundredths, but 30 thousandths.\n- 0.104 is not 104 small squares. It is 10 small squares and a little bit more.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Count full columns by tens, then the single squares. Count once more from the other side.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- More shaded is greater.\n- One small square is 0.01, the same as 10 thousandths.\n- Between two hundredths there are still nine numbers with thousandths.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -137,20 +184,20 @@
         {
           "level": "medium",
           "points": 3,
-          "question": "Model A shows how much of a garden Ana planted, and model B how much Mei planted. How many thousandths more did Ana plant?",
+          "question": "Ana and Mei each have a garden of the same size. Model A shows how much of it Ana planted, and model B how much Mei planted. How many thousandths more did Ana plant?",
           "answer": "730",
           "wrong": [
             {
-              "option": "73",
-              "text": "That counts hundredths, the small squares. A has 95 hundredths and B 22: 73 hundredths more, which is 730 thousandths."
-            },
-            {
-              "option": "720",
-              "text": "That is 10 too little. A has 95 hundredths and B 22: 73 hundredths more, which is 730 thousandths."
-            },
-            {
               "option": "1,170",
               "text": "That adds the two parts. A has 95 hundredths and B 22: 73 hundredths more, which is 730 thousandths."
+            },
+            {
+              "option": "7,300",
+              "text": "That is ten times too many. A has 95 hundredths and B 22: 73 hundredths more, which is 730 thousandths."
+            },
+            {
+              "option": "740",
+              "text": "That is 10 too much. A has 95 hundredths and B 22: 73 hundredths more, which is 730 thousandths."
             }
           ],
           "right": "730. A has 95 hundredths and B 22: 73 hundredths more, which is 730 thousandths.",

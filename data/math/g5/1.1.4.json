@@ -6,12 +6,47 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Understanding powers of ten",
-      "text": "Each power of ten is 10 times the one before it: 10¹² is 10 times 10¹¹. Multiplying by 10 adds one ten, so the exponent grows by 1; dividing by 10 takes one ten away. The base always stays 10. To compare two powers of ten, subtract the exponents: 10¹⁴ has 3 more tens than 10¹¹, so it is 10³, which is 1,000, times as great. The difference of the exponents is the number of zeros of the factor, not the factor. To find how many groups of one power fit in another, divide the same way. To find a missing factor in 10ᵃ times ___ = 10ᶜ, subtract a from c."
+      "heading": "The power of ten family",
+      "text": "Write the powers of ten in a row: 10¹, 10², 10³, 10⁴ and so on. They are like the steps of a staircase. Each step up is 10 times as much as the step before. Each step down is the number divided by 10.\nWhen you know this, you can work with huge numbers without writing a single zero."
     },
     {
-      "heading": "Example",
-      "text": "10¹⁵ is 10,000 times as great as 10¹¹, because 15 minus 11 is 4."
+      "heading": "One step up, one step down",
+      "text": "The exponent counts the tens that are multiplied.\n- Multiplying by 10 puts one more ten in. The exponent grows by 1: 10 × 10¹¹ = 10¹².\n- Dividing by 10 takes one ten out. The exponent gets 1 smaller: 10¹² ÷ 10 = 10¹¹.\nThe base stays 10 all the time."
+    },
+    {
+      "heading": "Example 1: How many times as great?",
+      "text": "10¹⁴ is how many times as great as 10⁹?\n1. Count the steps from 9 up to 14: 14 − 9 = 5.\n2. Each step is times 10, so five steps are 10 × 10 × 10 × 10 × 10.\n3. That is 10⁵ = 100,000.\n10¹⁴ is **100,000 times** as great as 10⁹. It is not 5 times as great: 5 is only the number of steps.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: How many groups?",
+      "text": "A company prints 10¹² tickets in rolls of 10⁷. How many rolls is that?\n1. \"How many groups\" means divide: 10¹² ÷ 10⁷.\n2. Take seven tens away from twelve tens: 12 − 7 = 5 tens are left.\n3. 10⁵ = **100,000** rolls.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A missing power",
+      "text": "10⁶ × ___ = 10¹⁶\n1. There are 6 tens now, and 16 are needed.\n2. 16 − 6 = 10 more tens are missing.\n3. The missing power is **10¹⁰**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Think about the time",
+      "text": "A printer makes 10⁴ stickers in 10 minutes. How long does it need for 10⁹ stickers?\n1. How many times as many stickers? 9 − 4 = 5 steps, so 100,000 times as many.\n2. It needs 100,000 times as long, too.\n3. The first stickers took 10 minutes, not 1. So multiply: 100,000 × 10 = **1,000,000** minutes.\nThe number of times is not yet the answer. Always go back to the time at the start.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- \"Times as great\" and \"more than\" are different. 10³ is 10 times as great as 10², but it is 900 more.\n- To compare, subtract the exponents. Do not divide them.\n- Never change the base. 10 × 10¹¹ is not 100¹¹.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Try your idea with small numbers. 1,000 is 10 times 100, and the exponents 3 and 2 are one step apart. Does your rule work here, too?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- One step up is times 10, one step down is divided by 10.\n- The difference of the exponents counts the steps.\n- As many steps, as many zeros in \"how many times\".",
+      "kind": "sum"
     }
   ],
   "sets": [

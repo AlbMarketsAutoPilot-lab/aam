@@ -2,6 +2,7 @@
 // no text has to be short; the buttons stay in view. "Read introduction" is on every question.
 import "./quiz.css";
 import { countPic } from "../render/art-count";
+import { introHtml } from "./intro";
 import { A, C, INK } from "../render/art-kit";
 import { esc } from "../render/html";
 import { hasUnits, inUnits, loadChapter, loadGrades, type ChapterEntry, type Level, type Question } from "../math/course";
@@ -165,7 +166,7 @@ export async function showQuiz(host: HTMLElement, entry: ChapterEntry, { saved, 
     function intro(first: boolean, back: () => void = board): void {
       const choose = !quiz.answered && hasUnits(raw!) ? `<div class="qz-units" role="group" aria-label="${T.units}"><span>${T.units}</span>${(["metric", "us"] as Units[])
         .map((s) => `<button class="qz-sys" data-u="${s}" aria-pressed="${s === units}">${T.sys[s]}</button>`).join("")}</div>` : "";
-      frame(`<article class="qz-card qz-intro" data-focus>${quiz.chapter.intro.map((p) => `<h3>${rich(p.heading)}</h3><p>${rich(p.text)}</p>`).join("")}</article>`,
+      frame(`<article class="qz-card qz-intro" data-focus>${introHtml(quiz.chapter.intro)}</article>`,
         `${choose}<button class="primary qz-go">${first ? T.start : T.back}</button>`);
       on(".qz-go", back);
       on(".qz-sys", (b) => { if (b.dataset.u === units) return; units = b.dataset.u as Units; saveUnits(units); quiz = build(); if (begun) save(); intro(first, back); });

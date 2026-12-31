@@ -35,6 +35,6 @@
 
 ## Checks
 - `npm run typecheck`, `npm test` (long check on the newest Topic of each grade only; about 18 minutes, so run it in the
-  background and only once, at the end; while working, run only the test files the change touches).
+  background, in step 6 only after a full grade; while working, run only the test files the change touches).
 - `MATH_ALL=1 npm test`: every chapter; about 100 minutes, in the background: when question makers or
-  chapters changed, before the merge.
+  chapters changed, after a full grade.

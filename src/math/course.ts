@@ -41,8 +41,12 @@ export interface Question {
 
 export interface IntroPart {
   heading: string;
-  /** Plain text; a new line is a line break, **…** is bold. */
+  /** Plain text; every line is a paragraph, lines with "1. " and "- " are lists, **…** is bold (a worked result: never an answer). */
   text: string;
+  /** A framed part: a worked example, a common mistake, how to check, the summary. */
+  kind?: "example" | "watch" | "check" | "sum";
+  /** A picture that explains, between the heading and the text. */
+  pic?: CountPic;
 }
 
 export interface Chapter {
@@ -131,6 +135,10 @@ export function inUnits(ch: Chapter, u: Units): Chapter {
 
 /** The makers of the extra hard question and of a level's own 3rd one, by chapter; the US version under `<id>.us`. */
 const MORE: Record<string, { extra?: (rnd: () => number) => Question; third?: Thirds }> = {};
+/** g5-1.1.3 has its own maker (gen-power-of-ten.ts); its extra questions come with the grade. */
+const EXTRA_CODE: Record<string, () => Promise<{ extra: (rnd: () => number) => Question; third: Thirds }>> = {
+  g5: () => import("./g5/extra01").then((m) => ({ extra: m.mtExtra, third: m.mtThird })),
+};
 
 const loading = new Map<string, Promise<void>>();
 /** Loads the texts and question code of the grades of these chapters (once per grade). */
@@ -146,6 +154,7 @@ export function loadGrades(entries: ChapterEntry[]): Promise<void> {
           MORE[c.id] = c;
           if (c.us) { GENERATORS_US[c.id] = c.us.quiz; MORE[`${c.id}.us`] = c.us; }
         } }),
+        EXTRA_CODE[id]?.().then((m) => { MORE["g5-1.1.3"] = m; }),
       ]).then(() => undefined);
       p.catch(() => loading.delete(id)); // a failed load can be tried again
       loading.set(id, p);

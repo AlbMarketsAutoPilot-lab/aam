@@ -6,12 +6,47 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Compare decimals",
-      "text": "Line up the points and compare place by place from the left: wholes, tenths, hundredths, thousandths. The first place that differs decides. A longer decimal is not always greater: 61.3 > 61.298, because 3 tenths beat 2 tenths. Write zeros at the end so both have the same places: 61.300 and 61.298. Fractions and number names are compared after writing them as decimals: 6/10 is 0.6. The least number with three places greater than 61.29 is 61.291."
+      "heading": "The trap of the long decimal",
+      "text": "Which is greater, 61.3 or 61.298? Many people say 61.298, because 298 is more than 3. But that is wrong! The digits after the point are not a whole number. The 3 means 3 tenths, and 298 means 298 thousandths, which is a little less than 3 tenths."
     },
     {
-      "heading": "Example",
-      "text": "61.3 > 61.298 > 61.289."
+      "heading": "Compare place by place",
+      "text": "Write the numbers under each other with the points lined up. Start at the left, with the greatest place. The first place where the digits differ decides. After that, nothing else matters."
+    },
+    {
+      "heading": "Example 1: 61.3 and 61.298",
+      "text": "1. Tens and ones: 61 and 61 are equal. Go on.\n2. Tenths: 3 and 2. Here they differ, and 3 is more.\n3. So **61.3 > 61.298**.\nIf you like, fill up with zeros: 61.300 and 61.298. Now both are thousandths, and 300 is more than 298.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Other names",
+      "text": "Compare 0.63, 6/10 and sixty-one hundredths.\n1. Write all of them as decimals: 0.63, 0.6 and 0.61.\n2. Fill up with zeros: 0.63, 0.60, 0.61.\n3. The greatest is 0.63 and the least is 6/10.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The very next number",
+      "text": "What is the least number with three decimal places that is greater than 61.29?\n1. Write 61.29 with three places: 61.290.\n2. The smallest step is one thousandth.\n3. One step more is **61.291**.\nAnd the greatest one that is less than 61.29? One step back: **61.289**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Which digits fit?",
+      "text": "How many digits from 0 to 9 can go in the box so that 8.□5 is greater than 8.62 and less than 8.9?\n1. Try 6: 8.65 is greater than 8.62. It fits. But 5 gives 8.55, which is too small.\n2. Go on: 7 gives 8.75 and 8 gives 8.85. Both fit.\n3. 9 gives 8.95, greater than 8.9. Too big.\n4. The digits 6, 7 and 8 fit. That makes three digits.\nTest the digits at both ends with care. That is where mistakes hide.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- Longer is not greater. Look at the places, not at how many digits there are.\n- A 0 inside makes a difference: 8.05 is less than 8.5. A 0 at the end does not: 8.5 = 8.50.\n- When a question asks which one is NOT true, three of the four are true. Check each one.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Think of money. 61.30 dollars and 61.29 dollars: which would you rather have?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Line up the points and compare from the left.\n- The first different digit decides.\n- Write fractions and words as decimals first.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -67,18 +102,18 @@
           "wrong": [
             {
               "option": "749/1,000",
-              "text": "That is not it: 749/1,000 is 0.749, less than 0.75. Write each as a decimal and compare: 76/100 is 0.76, greater than 0.75."
+              "text": "That is not it: 749/1,000 = 0.749, which is less than 0.75. Write each as a decimal, then compare: 76/100 = 0.76, which is greater than 0.75."
             },
             {
               "option": "7/10",
-              "text": "That is not it: 7/10 is 0.7, less than 0.75. Write each as a decimal and compare: 76/100 is 0.76, greater than 0.75."
+              "text": "That is not it: 7/10 = 0.7, which is less than 0.75. Write each as a decimal, then compare: 76/100 = 0.76, which is greater than 0.75."
             },
             {
               "option": "75/100",
-              "text": "That is not it: 75/100 is 0.75, equal to 0.75. Write each as a decimal and compare: 76/100 is 0.76, greater than 0.75."
+              "text": "That is not it: 75/100 = 0.75, which is equal to 0.75. Write each as a decimal, then compare: 76/100 = 0.76, which is greater than 0.75."
             }
           ],
-          "right": "76/100. Write each as a decimal and compare: 76/100 is 0.76, greater than 0.75."
+          "right": "76/100. Write each as a decimal, then compare: 76/100 = 0.76, which is greater than 0.75."
         },
         {
           "level": "medium",

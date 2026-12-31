@@ -56,7 +56,7 @@ const RUNS = Number(process.env.G8_RUNS ?? 2000);
 const kinds = (g: typeof G7) => kindsOfGrade(g.map((c) => ({ quiz: (r: () => number) => c.quiz(r).map(plain) })), seeded);
 
 describe("Grade 8 chapters", () => {
-  it("every chapter has its file, set 1 is its generator with seed 1, and introductions are short", () => {
+  it("every chapter has its file, set 1 is its generator with seed 1", () => {
     const g8 = COURSE.filter((e) => e.grade.id === "g8");
     expect(g8.map((e) => e.id)).toEqual(G8.map((c) => c.id));
     for (const c of G8) {
@@ -67,7 +67,6 @@ describe("Grade 8 chapters", () => {
       if (c.us) { expect(ch.us!.sets[0].questions, c.id).toEqual(c.us.quiz(seeded(1))); expect(ch.us!.intro).toEqual(c.us.intro); }
       if (c.us) { expect(US_U.exec(JSON.stringify(c.intro))?.[0], c.id).toBeUndefined(); expect(METRIC_U.exec(JSON.stringify(c.us.intro))?.[0], `${c.id}/us`).toBeUndefined(); }
       expect(questionsFor(ch, seeded(9))).toEqual(c.quiz(seeded(9)));
-      expect(c.intro.map((p) => p.heading + p.text).join("").length, c.id).toBeLessThan(880);
     }
   });
 

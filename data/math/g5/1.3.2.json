@@ -6,12 +6,47 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Place-value relationships",
-      "text": "Each place is worth 10 times the place to its right and 1/10 of the place to its left: 1 is 10 tenths, a tenth is 10 hundredths, a hundredth is 10 thousandths. So 10 times a number moves each digit one place to the left: 10 times 0.025 is 0.25. 1/10 of a number moves each digit one place to the right: 1/10 of 0.25 is 0.025. Two places apart is 100 times, three places 1,000 times. To count a decimal in thousandths, write it with three places and read the digits: 1.25 is 1,250 thousandths."
+      "heading": "Neighbors in the place-value house",
+      "text": "Think of ten dimes. Together they are worth one dollar. And ten pennies are worth one dime. Our numbers work the same way: ten of one place make one of the next.\nThis also works after the decimal point:\n- 1 whole is 10 tenths.\n- 1 tenth is 10 hundredths.\n- 1 hundredth is 10 thousandths."
     },
     {
-      "heading": "Example",
-      "text": "The 8 in 8.15 is 1,000 times the value of the 8 in 2.018."
+      "heading": "Left is 10 times, right is 1/10",
+      "text": "Each place is worth 10 times as much as the place to its right. And it is worth 1/10 of the place to its left. One tenth of something is what you get when you divide it by 10.\nSo the digits move:\n- 10 times a number: each digit moves one place to the left.\n- 1/10 of a number: each digit moves one place to the right.\nThe point never moves. The digits do."
+    },
+    {
+      "heading": "Example 1: Move the digits",
+      "text": "What is 10 times 0.025? The 2 hundredths become 2 tenths, and the 5 thousandths become 5 hundredths: **0.25**.\nWhat is 1/10 of 0.25? Now everything moves back to the right: **0.025**.\nTwo places are 100 times or 1/100, and three places are 1,000 times or 1/1,000.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: The same digit in two numbers",
+      "text": "How many times the value of the 8 in 2.018 is the value of the 8 in 28.15?\n1. In 28.15 the 8 is worth 8 ones. In 2.018 it is worth 8 thousandths.\n2. From thousandths to ones there are three places.\n3. 10 × 10 × 10 = 1,000, so it is 1,000 times the value.\nThe other way around, the 8 in 2.018 is worth 1/1,000 of the 8 in 28.15.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Count the small parts",
+      "text": "How many thousandths are in 1.25?\n1. Write three places: 1.250.\n2. Read all the digits as one number: **1,250** thousandths.\nWhy does it work? 1 whole is 1,000 thousandths, 2 tenths are 200 and 5 hundredths are 50.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Work backward",
+      "text": "1/10 of a number is 0.012. What is 100 times the number?\n1. First find the number. It is 10 times as much as its tenth: 10 times 0.012 is 0.12.\n2. Now take 100 times the number: move each digit two places to the left. 0.12 becomes **12**.\nRead slowly. The number you see is not the number the question asks about.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- \"10 times\" is not \"10 more\". 10 more than 0.25 is 10.25.\n- 1/10 of a number makes it smaller, not 1 tenth less.\n- When you go to the right, you may need a new 0 after the point.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Go back. If 10 times your answer gives the first number again, then your 1/10 was right.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- One place to the left: 10 times as much.\n- One place to the right: 1/10 as much.\n- Count the places between two digits; each one is a \"times 10\".",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -131,15 +166,15 @@
           "wrong": [
             {
               "option": "0.3 is 1/10 of 0.03",
-              "text": "That is not true: compare the places of the digits. Each place is 10 times the place to its right; 0.01 is 10 times 0.001."
+              "text": "0.3 is the greater number: it is 10 times 0.03. Each place is 10 times the place to its right; 0.01 is 10 times 0.001."
             },
             {
               "option": "0.04 is 10 times 0.4",
-              "text": "That is not true: compare the places of the digits. Each place is 10 times the place to its right; 0.01 is 10 times 0.001."
+              "text": "0.04 is the smaller number: it is 1/10 of 0.4. Each place is 10 times the place to its right; 0.01 is 10 times 0.001."
             },
             {
               "option": "0.6 is 10 times 0.006",
-              "text": "That is not true: compare the places of the digits. Each place is 10 times the place to its right; 0.01 is 10 times 0.001."
+              "text": "These are two places apart: 0.6 is 100 times 0.006. Each place is 10 times the place to its right; 0.01 is 10 times 0.001."
             }
           ],
           "right": "0.01 is 10 times 0.001. Each place is 10 times the place to its right; 0.01 is 10 times 0.001."

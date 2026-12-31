@@ -6,12 +6,61 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Models and fractions",
-      "text": "A square cut into 100 small squares is one whole. Its shaded part is a decimal and a fraction: 6 small squares are 0.06, 6/100, and also 60/1,000, because each hundredth is 10 thousandths. A square cut into 10 strips shows tenths. To show a fraction on a model, rename it with 10 or 100 as the bottom number, then shade that many parts: multiply the top and the bottom by the same number. For simplest form, divide the top and the bottom by a number that divides both. A number is between two fractions when it is greater than one and less than the other: rename them in hundredths first."
+      "heading": "One picture, many names",
+      "text": "A picture can show a fraction and a decimal at the same time. The big square is always one whole. Its shaded part is the number."
     },
     {
-      "heading": "Example",
-      "text": "7/8 is 875/1,000, which is 0.875."
+      "heading": "Example 1: Name the shaded part",
+      "text": "How much of the square is shaded?\n1. The square is cut into 100 equal small squares, so each one is a hundredth.\n2. Count the full columns first. Each has 10 small squares: 10, 20. Then count the rest: 4 more. That is 24.\n3. 24 hundredths is **0.24** or **24/100**.\nThere is one more name. Each hundredth is 10 thousandths, so 24 hundredths are 240 thousandths: **240/1,000**.",
+      "kind": "example",
+      "pic": {
+        "kind": "dgrid",
+        "n": 100,
+        "ks": [
+          24
+        ]
+      }
+    },
+    {
+      "heading": "Simplest form",
+      "text": "A fraction is in simplest form when no number greater than 1 divides both the top and the bottom. Divide both by the same number until nothing more fits: 24/100 = 12/50 = **6/25**."
+    },
+    {
+      "heading": "Example 2: Show a fraction",
+      "text": "How do you shade 3/25 of the square?\n1. The square has 100 parts, so rename the fraction with 100 at the bottom.\n2. 25 × 4 = 100, so multiply the top by 4 as well: 3 × 4 = 12.\n3. Shade 12 small squares: 3/25 = 12/100.\nSome squares are cut into 10 strips. For them rename to tenths: 1/2 = 5/10, so shade 5 strips.",
+      "kind": "example",
+      "pic": {
+        "kind": "dgrid",
+        "n": 100,
+        "ks": [
+          12
+        ]
+      }
+    },
+    {
+      "heading": "Example 3: Between two fractions",
+      "text": "Is there a number between 1/20 and 1/10?\n1. Rename both to hundredths: 5/100 and 10/100.\n2. 6, 7, 8 or 9 small squares are more than 5 and fewer than 10. All of them fit.\n5 or 10 small squares do not fit: they are equal to one of the two fractions, not between them.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: How much is still missing?",
+      "text": "A square has 24 of its 100 small squares shaded. What fraction of the square must still be shaded to show 1/2? Write it in simplest form.\n1. Rename the goal: 1/2 = 50/100.\n2. 24 are shaded, so 50 − 24 = 26 are missing.\n3. 26/100 = **13/50**.\nThe missing part is not the whole white part. The white part has 76 small squares, but the goal is only 50.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- 24 small squares are not 24/1,000. A thousandth is only 1/10 of a hundredth.\n- 3/25 does not mean 3 small squares, and not 25, either. Rename first.\n- Read carefully: is the shaded part asked for, or the white part?",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "The shaded part and the white part together must make 100 small squares.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Small squares are hundredths; each is 10 thousandths.\n- To shade a fraction, rename it with 100 (or 10) at the bottom.\n- For simplest form, divide the top and the bottom by the same number.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -20,57 +69,64 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "The whole square is 1. Which fraction in thousandths names the shaded part?",
-          "answer": "990/1,000",
+          "question": "The square is one whole. Which fraction with 1,000 as the bottom number does the model show?",
+          "answer": "940/1,000",
           "wrong": [
             {
-              "option": "99/1,000",
-              "text": "99 is the number of hundredths; each hundredth is 10 thousandths. 99 small squares are 99 hundredths = 990 thousandths: 990/1,000."
+              "option": "94/1,000",
+              "text": "94 is the number of hundredths; each hundredth is 10 thousandths. 94 small squares are 94 hundredths = 940 thousandths: 940/1,000."
             },
             {
-              "option": "10/1,000",
-              "text": "That is the part not shaded. 99 small squares are 99 hundredths = 990 thousandths: 990/1,000."
+              "option": "60/1,000",
+              "text": "That is the part not shaded. 94 small squares are 94 hundredths = 940 thousandths: 940/1,000."
             },
             {
-              "option": "99/10",
-              "text": "That reads the 99 small squares as tenths. 99 small squares are 99 hundredths = 990 thousandths: 990/1,000."
+              "option": "94/10",
+              "text": "That reads the 94 small squares as tenths. 94 small squares are 94 hundredths = 940 thousandths: 940/1,000."
             }
           ],
-          "right": "990/1,000. 99 small squares are 99 hundredths = 990 thousandths: 990/1,000.",
+          "right": "940/1,000. 94 small squares are 94 hundredths = 940 thousandths: 940/1,000.",
           "pic": {
             "kind": "dgrid",
             "n": 100,
             "ks": [
-              99
+              94
             ]
           }
         },
         {
           "level": "easy",
           "points": 1,
-          "question": "Which model shows 3/50?",
-          "answer": "6 of 100 small squares shaded",
+          "question": "Which model shows 3/25?",
+          "answer": "12 of 100 small squares shaded",
           "wrong": [
             {
+              "option": "88 of 100 small squares shaded",
+              "text": "That shows the part not in 3/25. 3/25 = 12/100."
+            },
+            {
               "option": "3 of 100 small squares shaded",
-              "text": "That shades the top number, 3; first rename 3/50 with 100 as the bottom number. 3/50 = 6/100."
+              "text": "That shades the top number, 3; first rename 3/25 with 100 as the bottom number. 3/25 = 12/100."
             },
             {
-              "option": "50 of 100 small squares shaded",
-              "text": "That shades the bottom number, 50. 3/50 = 6/100."
-            },
-            {
-              "option": "94 of 100 small squares shaded",
-              "text": "That shows the part not in 3/50. 3/50 = 6/100."
+              "option": "25 of 100 small squares shaded",
+              "text": "That shades the bottom number, 25. 3/25 = 12/100."
             }
           ],
-          "right": "6 of 100 small squares shaded. 3/50 = 6/100: 6 small squares.",
+          "right": "12 of 100 small squares shaded. 3/25 = 12/100: 12 small squares.",
           "optionPics": {
-            "6 of 100 small squares shaded": {
+            "12 of 100 small squares shaded": {
               "kind": "dgrid",
               "n": 100,
               "ks": [
-                6
+                12
+              ]
+            },
+            "88 of 100 small squares shaded": {
+              "kind": "dgrid",
+              "n": 100,
+              "ks": [
+                88
               ]
             },
             "3 of 100 small squares shaded": {
@@ -80,153 +136,146 @@
                 3
               ]
             },
-            "50 of 100 small squares shaded": {
-              "kind": "dgrid",
-              "n": 100,
-              "ks": [
-                50
-              ]
-            },
-            "94 of 100 small squares shaded": {
-              "kind": "dgrid",
-              "n": 100,
-              "ks": [
-                94
-              ]
-            }
-          }
-        },
-        {
-          "level": "medium",
-          "points": 3,
-          "question": "Which fraction in simplest form names the shaded part?",
-          "answer": "13/50",
-          "wrong": [
-            {
-              "option": "37/50",
-              "text": "That is the part not shaded. 26 small squares: 26/100. Divide the top and the bottom by 2: 13/50."
-            },
-            {
-              "option": "2/10",
-              "text": "That counts only the full columns of tenths. 26 small squares: 26/100. Divide the top and the bottom by 2: 13/50."
-            },
-            {
-              "option": "26/1,000",
-              "text": "That reads the 26 hundredths as thousandths. 26 small squares: 26/100. Divide the top and the bottom by 2: 13/50."
-            }
-          ],
-          "right": "13/50. 26 small squares: 26/100. Divide the top and the bottom by 2: 13/50.",
-          "pic": {
-            "kind": "dgrid",
-            "n": 100,
-            "ks": [
-              26
-            ]
-          }
-        },
-        {
-          "level": "medium",
-          "points": 3,
-          "question": "The square is one whole. Which pair names the shaded part?",
-          "answer": "0.71 and 710/1,000",
-          "wrong": [
-            {
-              "option": "0.71 and 71/1,000",
-              "text": "71/1,000 is 0.071, not 0.71. 71 hundredths: 0.71, which is also 710 thousandths, 710/1,000."
-            },
-            {
-              "option": "0.071 and 71/1,000",
-              "text": "Both are thousandths: the model shows hundredths. 71 hundredths: 0.71, which is also 710 thousandths, 710/1,000."
-            },
-            {
-              "option": "7.1 and 71/10",
-              "text": "Both read the small squares as tenths. 71 hundredths: 0.71, which is also 710 thousandths, 710/1,000."
-            }
-          ],
-          "right": "0.71 and 710/1,000. 71 hundredths: 0.71, which is also 710 thousandths, 710/1,000.",
-          "pic": {
-            "kind": "dgrid",
-            "n": 100,
-            "ks": [
-              71
-            ]
-          }
-        },
-        {
-          "level": "hard",
-          "points": 6,
-          "question": "The square is one whole. Sam says the model shows 0.75. Ana says 3/40. Lea says 0.075. Who is right?",
-          "answer": "Only Sam",
-          "wrong": [
-            {
-              "option": "No one",
-              "text": "That leaves out Sam, who is right. Sam's 0.75 is right, Ana's 3/40 is wrong and Lea's 0.075 is wrong: the model shows 75 hundredths, 0.75 = 3/4."
-            },
-            {
-              "option": "Sam and Lea only",
-              "text": "That counts Lea, who is wrong. Sam's 0.75 is right, Ana's 3/40 is wrong and Lea's 0.075 is wrong: the model shows 75 hundredths, 0.75 = 3/4."
-            },
-            {
-              "option": "Sam and Ana only",
-              "text": "That counts Ana, who is wrong. Sam's 0.75 is right, Ana's 3/40 is wrong and Lea's 0.075 is wrong: the model shows 75 hundredths, 0.75 = 3/4."
-            }
-          ],
-          "right": "Only Sam. Sam's 0.75 is right, Ana's 3/40 is wrong and Lea's 0.075 is wrong: the model shows 75 hundredths, 0.75 = 3/4.",
-          "pic": {
-            "kind": "dgrid",
-            "n": 100,
-            "ks": [
-              75
-            ]
-          }
-        },
-        {
-          "level": "hard",
-          "points": 6,
-          "question": "Which model shows a number between 1/5 and 1/4?",
-          "answer": "21 of 100 small squares shaded",
-          "wrong": [
-            {
-              "option": "20 of 100 small squares shaded",
-              "text": "That is equal to 1/5 = 20/100, not between."
-            },
-            {
-              "option": "28 of 100 small squares shaded",
-              "text": "That is 28/100, outside 20/100 to 25/100."
-            },
-            {
-              "option": "25 of 100 small squares shaded",
-              "text": "That is equal to 1/4 = 25/100, not between."
-            }
-          ],
-          "right": "21 of 100 small squares shaded. 1/5 = 20/100 and 1/4 = 25/100, and 21 is between 20 and 25.",
-          "optionPics": {
-            "21 of 100 small squares shaded": {
-              "kind": "dgrid",
-              "n": 100,
-              "ks": [
-                21
-              ]
-            },
-            "20 of 100 small squares shaded": {
-              "kind": "dgrid",
-              "n": 100,
-              "ks": [
-                20
-              ]
-            },
-            "28 of 100 small squares shaded": {
-              "kind": "dgrid",
-              "n": 100,
-              "ks": [
-                28
-              ]
-            },
             "25 of 100 small squares shaded": {
               "kind": "dgrid",
               "n": 100,
               "ks": [
                 25
+              ]
+            }
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "The square is one whole. What is the shaded part as a fraction in simplest form?",
+          "answer": "13/20",
+          "wrong": [
+            {
+              "option": "7/20",
+              "text": "That is the part not shaded. 65 small squares: 65/100. Divide the top and the bottom by 5: 13/20."
+            },
+            {
+              "option": "6/10",
+              "text": "That counts only the full columns of tenths. 65 small squares: 65/100. Divide the top and the bottom by 5: 13/20."
+            },
+            {
+              "option": "65/1,000",
+              "text": "That reads the 65 hundredths as thousandths. 65 small squares: 65/100. Divide the top and the bottom by 5: 13/20."
+            }
+          ],
+          "right": "13/20. 65 small squares: 65/100. Divide the top and the bottom by 5: 13/20.",
+          "pic": {
+            "kind": "dgrid",
+            "n": 100,
+            "ks": [
+              65
+            ]
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Which decimal and fraction both name the shaded part?",
+          "answer": "0.51 and 510/1,000",
+          "wrong": [
+            {
+              "option": "0.51 and 51/1,000",
+              "text": "51/1,000 is 0.051, not 0.51. 51 hundredths: 0.51, which is also 510 thousandths, 510/1,000."
+            },
+            {
+              "option": "0.051 and 51/1,000",
+              "text": "Both are thousandths: the model shows hundredths. 51 hundredths: 0.51, which is also 510 thousandths, 510/1,000."
+            },
+            {
+              "option": "5.1 and 51/10",
+              "text": "Both read the small squares as tenths. 51 hundredths: 0.51, which is also 510 thousandths, 510/1,000."
+            }
+          ],
+          "right": "0.51 and 510/1,000. 51 hundredths: 0.51, which is also 510 thousandths, 510/1,000.",
+          "pic": {
+            "kind": "dgrid",
+            "n": 100,
+            "ks": [
+              51
+            ]
+          }
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "The square is one whole. Sam says the model shows 0.4. Ana says 2/5. Lea says 0.400. Who is right?",
+          "answer": "Sam, Ana and Lea",
+          "wrong": [
+            {
+              "option": "Sam and Ana only",
+              "text": "That leaves out Lea, who is right. Sam's 0.4 is right, Ana's 2/5 is right and Lea's 0.400 is right: the model shows 40 hundredths, 0.4 = 2/5."
+            },
+            {
+              "option": "Sam and Lea only",
+              "text": "That leaves out Ana, who is right. Sam's 0.4 is right, Ana's 2/5 is right and Lea's 0.400 is right: the model shows 40 hundredths, 0.4 = 2/5."
+            },
+            {
+              "option": "Ana and Lea only",
+              "text": "That leaves out Sam, who is right. Sam's 0.4 is right, Ana's 2/5 is right and Lea's 0.400 is right: the model shows 40 hundredths, 0.4 = 2/5."
+            }
+          ],
+          "right": "Sam, Ana and Lea. Sam's 0.4 is right, Ana's 2/5 is right and Lea's 0.400 is right: the model shows 40 hundredths, 0.4 = 2/5.",
+          "pic": {
+            "kind": "dgrid",
+            "n": 100,
+            "ks": [
+              40
+            ]
+          }
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Which model shows a number between 3/4 and 4/5?",
+          "answer": "77 of 100 small squares shaded",
+          "wrong": [
+            {
+              "option": "75 of 100 small squares shaded",
+              "text": "That is equal to 3/4 = 75/100, not between."
+            },
+            {
+              "option": "73 of 100 small squares shaded",
+              "text": "That is 73/100, outside 75/100 to 80/100."
+            },
+            {
+              "option": "80 of 100 small squares shaded",
+              "text": "That is equal to 4/5 = 80/100, not between."
+            }
+          ],
+          "right": "77 of 100 small squares shaded. 3/4 = 75/100 and 4/5 = 80/100, and 77 is between 75 and 80.",
+          "optionPics": {
+            "77 of 100 small squares shaded": {
+              "kind": "dgrid",
+              "n": 100,
+              "ks": [
+                77
+              ]
+            },
+            "75 of 100 small squares shaded": {
+              "kind": "dgrid",
+              "n": 100,
+              "ks": [
+                75
+              ]
+            },
+            "73 of 100 small squares shaded": {
+              "kind": "dgrid",
+              "n": 100,
+              "ks": [
+                73
+              ]
+            },
+            "80 of 100 small squares shaded": {
+              "kind": "dgrid",
+              "n": 100,
+              "ks": [
+                80
               ]
             }
           }
