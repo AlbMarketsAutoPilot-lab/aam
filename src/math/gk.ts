@@ -21,6 +21,7 @@ import { CHAPTERS as T12 } from "./gk/t12";
 import { CHAPTERS as T13 } from "./gk/t13";
 import { CHAPTERS as T14 } from "./gk/t14";
 import { CHAPTERS as T15 } from "./gk/t15";
+import { THIRDS } from "./gk/third";
 import { polish } from "./grammar";
 
 export type { Rnd, Noun, GkChapter } from "./gk/shared";
@@ -35,4 +36,4 @@ export { sk, MINUS, countBack, subQ, diffBlank, partBlank, wholeBlank, sentenceP
 export { related, TEN, FACTS } from "./gk/t08";
 export { three, whichTwo, threeStory, five, anyOrder, sameSum, twoFacts, thinkAdd } from "./gk/t15";
 
-export const GK: GkChapter[] = polish([...T1, ...T2, ...T3, ...T4, ...T5, ...T6, ...T7, ...T8, ...T9, ...T10, ...T11, ...T12, ...T13, ...T14, ...T15]);
+export const GK: GkChapter[] = polish([...T1, ...T2, ...T3, ...T4, ...T5, ...T6, ...T7, ...T8, ...T9, ...T10, ...T11, ...T12, ...T13, ...T14, ...T15].map((c) => (THIRDS[c.id] ? { ...c, third: THIRDS[c.id] } : c)));

@@ -26,7 +26,7 @@ export const tens = (rnd: Rnd, t: Thing, n: number, anyBoxes = false, two = n > 
   return { kind: "frame", cells: [...many(top, t), ...many(10 - top, null), ...(anyBoxes ? shuffled(rnd, bottom) : bottom)] };
 };
 /** Things in rows of 5: four rows (the pictures of one question are the same size), or (`fit`) only the rows needed. */
-const rows20 = (t: Thing, n: number, fit = false): CountPic => card(Array.from({ length: fit ? Math.max(1, Math.ceil(n / 5)) : 4 }, (_, r) => many(Math.max(0, Math.min(5, n - 5 * r)), t)));
+export const rows20 = (t: Thing, n: number, fit = false): CountPic => card(Array.from({ length: fit ? Math.max(1, Math.ceil(n / 5)) : 4 }, (_, r) => many(Math.max(0, Math.min(5, n - 5 * r)), t)));
 /** Things of two kinds mixed, in rows of 5. */
 const mixedRows = (rnd: Rnd, list: Thing[]): CountPic => { const all = shuffled(rnd, list); return card(Array.from({ length: Math.max(2, Math.ceil(all.length / 5)) }, (_, r) => all.slice(5 * r, 5 * r + 5))); };
 /** Two trains of cubes, one above the other: 10 and the rest (up to 10: one train; `both`: two rows anyway, so the pictures of one question are the same size). */
@@ -39,7 +39,7 @@ const TEN10: Record<Arr, [string, string, string]> = { frames: ["the full ten fr
 const tenFirst = (arr: Arr, n: number) => { const [first, , verb] = TEN10[arr]; return `${cap(first)} ${verb} 10. Count on: ${onFrom(10, n - 10)}.`; };
 
 /** "How many … ?" up to 20: past ten, the right answer counts on from the full ten, and 10 alone is named as a mistake. */
-function count20(rnd: Rnd, level: Level, question: string, noun: Noun, n: number, pic: CountPic, arr: Arr, [lo, hi]: [number, number]): Question {
+export function count20(rnd: Rnd, level: Level, question: string, noun: Noun, n: number, pic: CountPic, arr: Arr, [lo, hi]: [number, number]): Question {
   if (pic.kind === "frame" && pic.cells.length === 10) question = question.replace("on the ten frames", "on the ten frame"); // up to 10: one ten frame
   const q = count(rnd, level, question, noun, n, pic, lo, hi);
   if (n <= 10) return q;

@@ -79,8 +79,8 @@ const squareFacesQ = (rnd: Rnd, level: Level) => solidPick(rnd, level, "Which sh
 /** The flat faces of each solid (the drawn box: 6 long rectangles; the pyramid: a square and triangles). */
 const FACE_OF: Record<SolidKind, Fam[]> = { sphere: [], cube: ["square"], cone: ["circle"], cylinder: ["circle"], box: ["rectangle"], pyramid: ["square", "triangle"] };
 /** "Which solid shape has a face like this one?" (the flat shape in the question; exactly one solid has it). */
-function faceLike(rnd: Rnd, level: Level, f: Fam): Question {
-  const has = ALL_SOLIDS.filter((k) => FACE_OF[k].includes(f)), right = pick(rnd, has), wrong = ALL_SOLIDS.filter((k) => !FACE_OF[k].includes(f) && !(f === "rectangle" && FACE_OF[k].includes("square")));
+export function faceLike(rnd: Rnd, level: Level, f: Fam, only?: SolidKind): Question {
+  const has = ALL_SOLIDS.filter((k) => FACE_OF[k].includes(f)), right = only ?? pick(rnd, has), wrong = ALL_SOLIDS.filter((k) => !FACE_OF[k].includes(f) && !(f === "rectangle" && FACE_OF[k].includes("square")));
   return solidPick(rnd, level, "Which solid shape has a face like this one?", right, wrong, `${cap(sName(right))} has a flat face shaped like ${an(f)}.`, (k) => (FACE_OF[k].length ? `The flat faces of ${sName(k)} are ${FACE_OF[k].map((x) => `${x}s`).join(" and ")}, not ${f}s.` : `${cap(sName(k))} has no flat faces.`),
     { pic: flatPic(MEMBERS[f][0], 2, 0) });
 }
@@ -146,9 +146,9 @@ function buildName(rnd: Rnd, level: Level, big: boolean, n = 3): Question {
   return make(level, "Which solid shape do these small cubes build?", label(right), shuffled(rnd, names).slice(0, 3).map((x) => [label(x), x === "cube" ? "A cube is as long as it is tall and wide: this shape is long." : x === "box" ? "This shape is as long as it is tall and wide, with square faces: it is a cube, not a long box." : `${cap(an(x))} is round in places: cubes build only flat faces.`]),
     `${label(right)}. ${big ? "Two cubes long, two wide and two tall: all its faces are squares, so it is a cube." : `${cap(W(n))} cubes in a row make a long box: some faces are long rectangles.`}`, { pic: { kind: "build", cells: big ? BIG_CUBE : ROW(n) } });
 }
-function buildCount(rnd: Rnd, level: Level, n: number): Question {
+export function buildCount(rnd: Rnd, level: Level, n: number, cells = ROW(n)): Question {
   const opts = four(rnd, n, 1, 8);
-  return make(level, "How many small cubes build this shape?", String(n), opts.filter((o) => o !== n).map((o) => [String(o), `Point to each small cube once and count: ${counting(n)}.`]), `${n}. Point to each small cube once and count: ${counting(n)}.`, { pic: { kind: "build", cells: ROW(n) } });
+  return make(level, "How many small cubes build this shape?", String(n), opts.filter((o) => o !== n).map((o) => [String(o), `Point to each small cube once and count: ${counting(n)}.`]), `${n}. Point to each small cube once and count: ${counting(n)}.`, { pic: { kind: "build", cells } });
 }
 function unrollQ(rnd: Rnd, level: Level): Question {
   return make(level, "You take apart a cylinder and lay its curved side flat. Which flat shape is it?", "rectangle", shuffled(rnd, ["circle", "triangle", "hexagon"]).map((x) => [x, `Not ${an(x)}: the curved side of a can's label, laid flat, has 4 straight sides and 4 square corners.`]),

@@ -55,7 +55,7 @@ A very full profile may need two codes. dgm's first design: `docs/prompts/MathMo
 | 1 | Import the math part of dgm and run its tests | done |
 | 2 | New look: font, blues, stacked fractions, quiz screen | done, design approved by the owner (31 Dec 2026) |
 | 3 | Header, three tabs, profiles, everything open, latest lesson | done, approved by the owner (31 Dec 2026) |
-| 4 | The 10-question system (9 now, the extra hard one per grade in step 6); unfinished quizzes are saved | next, plan approved: `docs/STEP4.md` |
+| 4 | The 10-question system (9 now, the extra hard one per grade in step 6); unfinished quizzes are saved | built (31 Dec 2026), waits for the owner's OK: `docs/STEP4.md` |
 | 5 | Celebrations and encouragement | |
 | 6 | Content, grade by grade: the extra hard question of each chapter, new types where the 3rd question repeats (mostly Kindergarten to Grade 4), every text rechecked and every introduction rewritten long, in one pass | |
 | 7 | Algebra 2 and Geometry (the owner sends the Topic lists) | |
@@ -89,3 +89,14 @@ A very full profile may need two codes. dgm's first design: `docs/prompts/MathMo
 - Pets' pictures: 3 per pet (`cat-happy`, `cat-normal`, `cat-sad`, 1024 x 1024, transparent) in `tools/pets/originals/`; after a change run
   `python3 tools/pets/make-pets.py`. A pet without pictures is not offered.
 - dgm's 55 gifts (`src/math/gifts.ts`, `src/render/gifts/`) are kept for the shop; the app does not use them yet.
+
+## Notes from step 4
+- `quizFor(ch, seed)` in `course.ts` makes the whole quiz from the maker's 6 (`questionsFor`, unchanged). The makers of Kindergarten
+  sometimes repeat a question at another level: `quizFor` leaves it out and takes a new one. Checked in 435,030 quizzes: none twice.
+- **Step 6 writes its questions here:** `extra` (the extra hard one; the chapter also gets `"extra": true` in `data/math/course.json`)
+  and `third` (a level's own 3rd question) of a `GkChapter`, both also in `us`. Kindergarten's are in `src/math/gk/third.ts` (21
+  chapters whose maker has too few), Grade 1's in `g1/t03.ts` (3.3.2, 3.3.3). All use voice clips that exist. Sample of the extra hard: `evExtra`, `g5/t01.ts`.
+- A result is 9 or 10 digits. A chapter that gets its extra hard question later keeps an old result of 30 until it is taken again.
+- Saved per nickname: `open[chapter] = { seed, units, picks, marks, key }`; saved when the first question is opened and after every
+  answer. `marks` (right or wrong) lets the card show them without making the quiz. When `key` no longer fits, the quiz starts again.
+- The units can be changed on the introduction until the first answer.

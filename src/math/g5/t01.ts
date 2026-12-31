@@ -74,6 +74,21 @@ const evStory: Gen = (rnd, level) => {
     [10 ** a - 10 ** (b + 1), `That reads ${P(b)} with one zero too many.`],
   ], `${P(a)} = ${cm(10 ** a)} and ${P(b)} = ${cm(10 ** b)}; ${cm(10 ** a)} − ${cm(10 ** b)} = ${cm(n)}.`, 10 ** b);
 };
+/** The extra hard question: multiply first (a step the question does not name), then subtract. */
+const evExtra = (rnd: Rnd): Question => {
+  const [a, b, c] = re(() => { const x = int(rnd, 3, 6), y = int(rnd, 2, 3), z = int(rnd, 2, x + y - 1); return z !== x ? [x, y, z] : undefined; }), s = a + b, n = 10 ** s - 10 ** c;
+  const q = form(rnd, `A machine makes ${P(a)} stickers each day. It works for ${P(b)} days. Then a store buys ${P(c)} of them. How many stickers are left?`,
+    `A factory fills ${P(b)} boxes with ${P(a)} beads each. Then it sells ${P(c)} of them. How many beads are left?`);
+  return nq("extra", q, n, sh(rnd, [
+    [10 ** (a * b) - 10 ** c, `That reads ${P(a)} ${X} ${P(b)} as ${P(a * b)}: the exponents were multiplied. Multiplying joins the zeros, so ${a} + ${b} zeros.`],
+    [10 ** s, `That is how many there were at first. Subtract the ${P(c)} that are gone.`],
+    [10 ** s + 10 ** c, `That adds ${P(c)}, but these are gone, so subtract.`],
+    [10 ** (s - 1) - 10 ** c, `That has one zero too few: ${P(a)} ${X} ${P(b)} has ${a} + ${b} zeros.`],
+    [10 ** (s - c), "That subtracts the exponents. Write each number first, then subtract."],
+    [10 ** a - 10 ** c, `That leaves out the ${P(b)}: it uses only one group of ${P(a)}.`],
+    [10 ** s - 10 ** (c - 1), `That reads ${P(c)} with one zero too few.`],
+  ] as Cand[]), `First multiply: ${P(a)} ${X} ${P(b)} = ${cm(10 ** a)} ${X} ${cm(10 ** b)} = ${cm(10 ** s)}. Then subtract ${P(c)} = ${cm(10 ** c)}: ${cm(10 ** s)} − ${cm(10 ** c)} = ${cm(n)}.`, 10 ** c);
+};
 
 // ======================= 1.1.2 write powers of ten with exponents =======================
 const wpNum: Gen = (rnd, level) => {
@@ -1130,7 +1145,7 @@ const CH = (id: string, k: keyof typeof T1): GkChapter => { J++; return C(id, IM
 
 // 1.1.3 is the owner-approved sample chapter (src/math/gen-power-of-ten.ts, data/math/g5/1.1.3.json): not built here.
 export const CHAPTERS: GkChapter[] = [
-  CH("1.1.1", "ev"), CH("1.1.2", "wp"), CH("1.1.4", "up"),
+  { ...CH("1.1.1", "ev"), extra: evExtra }, CH("1.1.2", "wp"), CH("1.1.4", "up"),
   CH("1.2.1", "se"), CH("1.2.2", "pv"), CH("1.2.3", "nw"),
   CH("1.3.1", "fd"), CH("1.3.2", "rp"), CH("1.3.3", "di"), CH("1.3.4", "md"), CH("1.3.5", "dw"),
   CH("1.4.1", "xd"), CH("1.4.2", "eq"), CH("1.4.3", "pd"),

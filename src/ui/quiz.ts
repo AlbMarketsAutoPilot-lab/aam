@@ -4,8 +4,10 @@ import "./quiz.css";
 import { countPic } from "../render/art-count";
 import { A, C, INK } from "../render/art-kit";
 import { esc } from "../render/html";
-import { hasUnits, inUnits, loadChapter, loadGrades, questionsFor, type ChapterEntry, type Level, type Question } from "../math/course";
-import { Quiz } from "../math/quiz";
+import { hasUnits, inUnits, loadChapter, loadGrades, type ChapterEntry, type Level, type Question } from "../math/course";
+import type { OpenQuiz } from "../math/progress";
+import { newSeed, restoreQuiz, seededQuiz, type Quiz } from "../math/quiz";
+import { LEVEL_NAMES } from "../math/records";
 import { loadUnits, saveUnits, type Units } from "../math/units";
 import { styleArt } from "./lantern-row";
 import { asked, math, rich } from "./math-text";
@@ -17,7 +19,7 @@ const T = {
   back: "Back to the questions",
   units: "Units",
   sys: { metric: "Metric", us: "US" } as Record<Units, string>,
-  level: { easy: "Easy", medium: "Medium", hard: "Hard" } as Record<Level, string>,
+  level: LEVEL_NAMES,
   points: (p: number, t: number) => `${p} of ${t} points`,
   listen: "Listen to the question",
   right: (p: number) => `Right! You get ${pts(p)}.`,
@@ -29,7 +31,7 @@ const T = {
   understand: "I understand",
   see: "See my result",
   stopTitle: "Stop the quiz?",
-  stopText: "If you stop now, this quiz is not saved.",
+  stopText: "Your answers are saved. You can continue later.",
   stop: "Stop",
   go: "Continue",
   done: "Quiz complete!",
@@ -37,7 +39,7 @@ const T = {
   lessons: "Back to the lessons",
 };
 const pts = (n: number) => `${n} ${n === 1 ? "point" : "points"}`;
-const LEVELS: Level[] = ["easy", "medium", "hard"];
+const LEVELS: Level[] = ["easy", "medium", "hard", "extra"];
 
 export interface QuizResult {
   chapter: string;
@@ -63,7 +65,7 @@ function say(name: string): void {
   void voice.play().catch(() => undefined);
 }
 
-const LANTERN: Record<Level, [string, string]> = { easy: ["#6fb352", "#4e8c38"], medium: [C.yellow, "#c99a1c"], hard: [C.red, "#a8322b"] };
+const LANTERN: Record<Level, [string, string]> = { easy: ["#6fb352", "#4e8c38"], medium: [C.yellow, "#c99a1c"], hard: [C.red, "#a8322b"], extra: ["#9a74d8", "#6f49b0"] };
 /** The level's paper lantern on each question still to answer; its column says the level, too. */
 export const lantern = (l: Level) => {
   const [fill, rib] = LANTERN[l], x = 15, y = 1, o = `stroke="${INK}" stroke-linejoin="round" stroke-linecap="round"`;
@@ -88,9 +90,17 @@ const CROSS = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4l12 12M1
 const WIDE = new Set(["graph", "bar", "barCmp", "lplot", "bars", "sbars", "pgraph", "fbar", "fline", "ray", "ebar", "rtab", "tdia"]);
 const isWide = (q: Question) => Object.values(q.optionPics ?? {}).every((p) => WIDE.has(p.kind) || (p.kind === "blocks" && p.tens >= 6));
 
-/** Shows a quiz on `entry` over `host`; resolves when it is closed (`done` is false when it was stopped). `block`: the
- * block of a word or idea chapter to give. */
-export async function showQuiz(host: HTMLElement, entry: ChapterEntry, rnd: () => number = Math.random, block?: number): Promise<QuizResult | null> {
+export interface QuizOptions {
+  /** The unfinished quiz to go on with; a new one when it is missing or no longer fits. */
+  saved?: OpenQuiz;
+  /** Called when the first question is opened and after every answer: what to save now, and the result so far. */
+  keep: (state: OpenQuiz, result: QuizResult) => void;
+  /** The block of a word or idea chapter to give. */
+  block?: number;
+}
+
+/** Shows a quiz on `entry` over `host`; resolves when it is closed (`done` is false when it was stopped). */
+export async function showQuiz(host: HTMLElement, entry: ChapterEntry, { saved, keep, block }: QuizOptions): Promise<QuizResult | null> {
   await loadGrades([entry]);
   const raw = loadChapter(entry);
   if (!raw) return null;
@@ -100,14 +110,19 @@ export async function showQuiz(host: HTMLElement, entry: ChapterEntry, rnd: () =
     root.className = "quiz";
     root.setAttribute("aria-label", `${entry.number} ${entry.short}`);
     host.append(root);
-    let quiz: Quiz;
-    /** A new quiz, in the units chosen on this device. */
-    const build = () => { const ch = inUnits(raw, loadUnits()); quiz = new Quiz(ch, questionsFor(ch, rnd, block), rnd); };
-    const close = (done: boolean) => {
+    let units: Units = saved?.units ?? loadUnits(), seed = newSeed();
+    const again = saved ? restoreQuiz(inUnits(raw, units), saved) : null;
+    if (again) seed = saved!.seed; else units = loadUnits();
+    const build = () => seededQuiz(inUnits(raw, units), seed, block);
+    let quiz: Quiz = again ?? build();
+    const result = (): QuizResult => ({ chapter: entry.id, done: quiz.done, points: quiz.points, total: quiz.total, right: quiz.slots.map((s) => s.right) });
+    const save = () => keep({ seed, units, picks: quiz.picks, marks: quiz.marks, key: quiz.key }, result());
+    let begun = !!again;
+    const close = () => {
       hush();
       removeEventListener("keydown", onKey);
       root.remove();
-      resolve({ chapter: entry.id, done, points: quiz.points, total: quiz.total, right: quiz.slots.map((s) => s.right) });
+      resolve(result());
     };
     const onKey = (e: KeyboardEvent) => { if (e.key === "Escape" && !root.querySelector("dialog")) { e.preventDefault(); stop(); } };
     addEventListener("keydown", onKey);
@@ -121,29 +136,29 @@ export async function showQuiz(host: HTMLElement, entry: ChapterEntry, rnd: () =
         <div class="qz-points">${T.points(quiz.points, quiz.total)}</div></div>
         <div class="qz-steps" role="img" aria-label="${quiz.answered} of ${quiz.slots.length} questions answered">${quiz.slots.map((_, i) => `<i${i < quiz.answered ? ' class="on"' : ""}></i>`).join("")}</div></header>
         <div class="qz-body ${cls}">${body}</div><div class="qz-buttons">${buttons}</div>`;
-      on(".qz-stop", () => (quiz.done ? close(true) : stop()));
+      on(".qz-stop", () => (quiz.done ? close() : stop()));
       // the new page is read from its start, also by screen readers
       const head = root.querySelector<HTMLElement>("[data-focus]");
       if (head) { head.tabIndex = -1; head.focus({ preventScroll: true }); }
     }
 
-    /** The introduction; `back`: the page it was opened from. */
+    /** The introduction; `back`: the page it was opened from. The units can be changed until the first answer. */
     function intro(first: boolean, back: () => void = board): void {
-      const u = loadUnits();
-      const units = first && hasUnits(raw!) ? `<div class="qz-units" role="group" aria-label="${T.units}"><span>${T.units}</span>${(["metric", "us"] as Units[])
-        .map((s) => `<button class="qz-sys" data-u="${s}" aria-pressed="${s === u}">${T.sys[s]}</button>`).join("")}</div>` : "";
+      const choose = !quiz.answered && hasUnits(raw!) ? `<div class="qz-units" role="group" aria-label="${T.units}"><span>${T.units}</span>${(["metric", "us"] as Units[])
+        .map((s) => `<button class="qz-sys" data-u="${s}" aria-pressed="${s === units}">${T.sys[s]}</button>`).join("")}</div>` : "";
       frame(`<article class="qz-card qz-intro" data-focus>${quiz.chapter.intro.map((p) => `<h3>${rich(p.heading)}</h3><p>${rich(p.text)}</p>`).join("")}</article>`,
-        `${units}<button class="primary qz-go">${first ? T.start : T.back}</button>`);
+        `${choose}<button class="primary qz-go">${first ? T.start : T.back}</button>`);
       on(".qz-go", back);
-      on(".qz-sys", (b) => { if (b.dataset.u !== u) { saveUnits(b.dataset.u as Units); build(); intro(true); } });
+      on(".qz-sys", (b) => { if (b.dataset.u === units) return; units = b.dataset.u as Units; saveUnits(units); quiz = build(); if (begun) save(); intro(first, back); });
     }
 
     /** The questions, by level; `fresh`: the one just answered. */
     function board(fresh = -1): void {
-      const cols = LEVELS.map((lv) => `<div class="qz-col"><h2 class="qz-lv">${T.level[lv]}</h2>${quiz.slots.map((s, i) => {
+      const has = LEVELS.filter((lv) => quiz.slots.some((s) => s.q.level === lv));
+      const cols = has.map((lv) => `<div class="qz-col ${lv}-col"><h2 class="${lv === "extra" ? "sr" : "qz-lv"}">${T.level[lv]}</h2>${quiz.slots.map((s, i) => {
         if (s.q.level !== lv) return "";
         const used = s.right !== null;
-        return `<button class="qz-sq ${lv}" data-i="${i}"${used ? ` aria-disabled="true" aria-label="${pts(s.q.points)}, ${s.right ? "right" : "not right"}"` : ""}>${used ? mark(!!s.right, i === fresh) : lantern(lv)}<span>${pts(s.q.points)}</span></button>`;
+        return `<button class="qz-sq ${lv}" data-i="${i}"${used ? ` aria-disabled="true" aria-label="${pts(s.q.points)}, ${s.right ? "right" : "not right"}"` : ""}>${used ? mark(!!s.right, i === fresh) : lantern(lv)}<span>${lv === "extra" ? `<b>${T.level[lv]}</b> · ` : ""}${pts(s.q.points)}</span></button>`;
       }).join("")}</div>`).join("");
       frame(`<div class="qz-board" data-focus>${cols}</div>`, `<button class="qz-read">${T.read}</button>`, "mid");
       on(".qz-sq", (b) => { const i = Number(b.dataset.i); if (quiz.slots[i].right === null) question(i); });
@@ -153,6 +168,7 @@ export async function showQuiz(host: HTMLElement, entry: ChapterEntry, rnd: () =
     function question(i: number): void {
       const { q, options } = quiz.slots[i], pics = q.optionPics, wide = !!pics && isWide(q);
       quiz.ask(i);
+      if (!begun) { begun = true; save(); } // the same questions come back, also when it is closed before an answer
       frame(`<div class="qz-card"><h2 class="qz-q" data-focus><span class="sr">${T.level[q.level]}, ${pts(q.points)}. </span>${q.say ? `<button class="qz-say" aria-label="${T.listen}">${SPEAKER}</button>` : ""}<span>${asked(q.question)}</span></h2>${q.pic ? `<div class="qz-pic">${countPic(q.pic)}</div>` : ""}</div>
         <div class="qz-opts${wide ? " one" : ""}">${options.map((o, k) => pics?.[o]
           ? `<button class="qz-opt qz-optpic" data-k="${k}" aria-label="${esc(o)}">${countPic(pics[o])}</button>`
@@ -169,7 +185,7 @@ export async function showQuiz(host: HTMLElement, entry: ChapterEntry, rnd: () =
       }
       on(".qz-read", () => intro(false, () => question(i)));
       on(".qz-say", () => say(q.say!));
-      on(".qz-opt", (b) => answered(i, quiz.answer(options[Number(b.dataset.k)]) === "right"));
+      on(".qz-opt", (b) => { const ok = quiz.answer(options[Number(b.dataset.k)]) === "right"; save(); answered(i, ok); });
     }
 
     function answered(i: number, ok: boolean): void {
@@ -186,9 +202,9 @@ export async function showQuiz(host: HTMLElement, entry: ChapterEntry, rnd: () =
 
     function finish(): void {
       frame(`<h2 class="qz-title" data-focus>${T.done}</h2><div class="qz-tally">${LEVELS.flatMap((l) => quiz.slots.filter((s) => s.q.level === l)
-        .map((s) => `<span class="qz-tile ${l}"><span class="sr">${T.level[l]}, ${s.right ? "right" : "not right"}</span>${mark(!!s.right)}${pts(s.right ? s.q.points : 0)}</span>`)).join("")}</div>
+        .map((s) => `<span class="qz-tile ${l}"><span class="sr">${T.level[l]}, ${s.right ? "right" : "not right"}</span>${mark(!!s.right)}<span>${l === "extra" ? `<b aria-hidden="true">${T.level[l]}</b> · ` : ""}${pts(s.right ? s.q.points : 0)}</span></span>`)).join("")}</div>
         <p class="qz-card qz-end">${T.result(quiz.rightCount, quiz.slots.length, quiz.points, quiz.total)}</p>`, `<button class="primary qz-go">${T.lessons}</button>`, "mid");
-      on(".qz-go", () => close(true));
+      on(".qz-go", () => close());
     }
 
     function stop(): void {
@@ -200,11 +216,10 @@ export async function showQuiz(host: HTMLElement, entry: ChapterEntry, rnd: () =
       root.append(w);
       w.showModal();
       w.querySelector<HTMLButtonElement>(".qz-no")!.onclick = () => w.close();
-      w.querySelector<HTMLButtonElement>(".qz-yes")!.onclick = () => close(false);
+      w.querySelector<HTMLButtonElement>(".qz-yes")!.onclick = close;
     }
 
-    build();
-    intro(true);
+    if (again) board(); else intro(true);
   });
 }
 

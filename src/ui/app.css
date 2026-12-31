@@ -59,8 +59,11 @@
 .ls-ch { display: flex; flex-direction: column; gap: .4rem; padding: .7rem; text-align: center; background: var(--card-2); border: 1px solid var(--line); border-radius: .8rem; } .ls-ch.now { border: 2.5px solid var(--btn-1); }
 .ls-ch h5 { margin: 0; font-size: 1rem; font-weight: 500; line-height: 1.3; overflow-wrap: anywhere; }
 .ls-tag { display: block; width: fit-content; margin: .25rem auto 0; padding: .05rem .6rem; border-radius: 1rem; color: #fff; background: var(--btn-2); font-size: .88rem; font-weight: 600; }
-.ls-lans, .ls-tiles { display: flex; justify-content: center; gap: .3rem; } .ls-lans .qz-lantern { width: 1.7rem; height: 2.3rem; }
-.ls-lans * { animation: none !important; } /* up to a hundred on a page: they hang still */
+/* two rows: easy and medium, then hard and extra hard */
+.ls-tiles { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: .2rem clamp(.1rem, 1vw - .06rem, .3rem); } .ls-tiles > i { width: 100%; }
+.ls-tiles > .wait { padding: 0; border: 0; background: none; } .ls-tiles .qz-lantern { display: block; width: 1.7rem; height: 2.3rem; margin-inline: .16rem; }
+.ls-best { font-size: .9rem; color: var(--ink-2); }
+.ls-tiles .qz-lantern * { animation: none !important; } /* up to a hundred on a page: they hang still */
 .ls-tiles > span { padding: .25rem; border-radius: .5rem; background: var(--c); border: 1.5px solid var(--e); } .ls-tiles .qz-mark { width: 1.5rem; height: 1.5rem; }
 .ls-go { margin-top: auto; }
 

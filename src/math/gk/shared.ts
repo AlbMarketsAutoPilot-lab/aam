@@ -45,7 +45,7 @@ export const there = (n: number, noun: Noun) => `There ${n === 1 ? "is" : "are"}
 /** The voice clip of a sentence: "How many coins are there?" → "q-how-many-coins-are-there". */
 export const slug = (text: string) => "q-" + text.toLowerCase().replace(/\+/g, " plus ").replace(/−/g, " minus ").replace(/=/g, " equals ").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
-const POINTS: Record<Level, number> = { easy: 1, medium: 3, hard: 6 };
+const POINTS: Record<Level, number> = { easy: 1, medium: 3, hard: 6, extra: 10 };
 export function make(level: Level, question: string, answer: string, wrong: [string, string][], right: string, extra: Partial<Question> = {}): Question {
   const q: Question = { level, points: POINTS[level], question, answer, wrong: wrong.map(([option, text]) => ({ option, text })), right, say: slug(question), ...extra };
   if (q.say === undefined || !voiced(q)) delete q.say;
@@ -179,8 +179,13 @@ export interface GkChapter {
   quiz: (rnd: Rnd) => Question[];
   /** A chapter with measurement units (owner, 11 Dec 2026): `intro` and `quiz` above are the Metric version, this is
    * the US version, with its own whole numbers. */
-  us?: { intro: IntroPart[]; quiz: (rnd: Rnd) => Question[] };
+  us?: { intro: IntroPart[]; quiz: (rnd: Rnd) => Question[]; extra?: (rnd: Rnd) => Question; third?: Thirds };
+  /** The extra hard question (level "extra", 10 points), the chapter's last; course.json marks such a chapter `extra`. */
+  extra?: (rnd: Rnd) => Question;
+  /** A level's own 3rd question, where the maker's 2 cannot give another one (else `quizFor` takes it from the maker). */
+  third?: Thirds;
 }
+export type Thirds = Partial<Record<Level, (rnd: Rnd) => Question>>;
 export const ONLY: IntroPart = { heading: "Count only what is asked", text: "When different things are together, count only the kind the question asks for and skip the others. Each kind has its own shape. When things are on two rows, look at both rows." };
 export const PICK: IntroPart = { heading: "Choosing a picture", text: "When the question asks which picture shows a number, count the things in each picture. Choose the picture where your count ends on that number." };
 /** Two towers counted together: the mistakes "only one tower" are named (in place of the generic lines). */

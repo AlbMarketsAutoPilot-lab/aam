@@ -3,7 +3,7 @@
 import { ADD, addendBlank, cap, ex, four, type GkChapter, int, make, MINUS, NOUN, of, type Opt, pick, pickOne, type Rnd, sentencePick, shuffled, six, STORY, STORY_PICS, storyQ, storySentence, sumBlank, TENF, wayPick, NAMES } from "../gk";
 import type { IntroPart, Level, Question } from "../course";
 import type { Thing } from "../../render/art-count";
-import { addendStory, addStory, BIGFIRST, C, CHANGE, changeQ, COUNTON, countOnBig, countOnFirst, countOnParts20, countOnSay, doubleMakes, doublesFact, frames20, hopsPic, LINE_SENT, lineLand, lineSentence, lp20, MODEL_SENT, nearDouble, nearFact, ISWAY, SENT1, STORIES1, takeChange, TAKECHANGE, togetherStory, wayTo } from "./shared";
+import { addendStory, addStory, BIGFIRST, C, CHANGE, changeQ, COUNTON, countOnBig, countOnFirst, countOnParts20, countOnSay, doubleMakes, doublesFact, firstBlank, frames20, hopsPic, LINE_SENT, lineLand, lineSentence, lp20, MODEL_SENT, nearDouble, nearFact, ISWAY, SENT1, STORIES1, takeChange, TAKECHANGE, togetherStory, wayTo } from "./shared";
 
 /** Make 10 to add: a from 6 to 9 and b with a + b from 11 to 18 (b at most 9). */
 function m10(rnd: Rnd, i: number): [number, number] {
@@ -131,8 +131,9 @@ export const CHAPTERS: GkChapter[] = [
   C("3.1.3", I3.facts20, T3.facts20),
   C("3.2.1", I3.storySentences20, T3.storySentences20),
   C("3.3.1", I3.doublesModels20, T3.doublesModels20),
-  C("3.3.2", I3.doubles20, T3.doubles20),
-  C("3.3.3", I3.doublesComplete, T3.doublesComplete),
+  // their makers have few doubles per level: the 3rd question (docs/PLAN.md, step 4) is one more of them, or has the blank first
+  { ...C("3.3.2", I3.doubles20, T3.doubles20), third: { medium: (rnd) => { const a = int(rnd, 7, 9); return sumBlank(rnd, "medium", a, a, undefined, 20); } } },
+  { ...C("3.3.3", I3.doublesComplete, T3.doublesComplete), third: { easy: (rnd) => { const a = int(rnd, 6, 7); return firstBlank(rnd, "easy", a, a); }, medium: (rnd) => { const a = int(rnd, 8, 9); return firstBlank(rnd, "medium", a, a); } } },
   C("3.4.1", I3.nearDoubles20, T3.nearDoubles20),
   C("3.5.1", I3.frames, T3.frames),
   C("3.5.2", I3.make10Models, T3.make10Models),

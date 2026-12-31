@@ -3,12 +3,14 @@
 import courseJson from "../../data/math/course.json";
 import { powerOfTenQuiz } from "./gen-power-of-ten";
 import { countLanternsQuiz } from "./gen-count-lanterns";
-import { safeQuiz } from "./safe";
+import { safeOne, safeQuiz } from "./safe";
+import { seeded } from "./seeded";
 import type { CountPic } from "../render/art-count";
 import type { GkChapter } from "./gk";
+import type { Thirds } from "./gk/shared";
 import type { Units } from "./units";
 
-export type Level = "easy" | "medium" | "hard";
+export type Level = "easy" | "medium" | "hard" | "extra";
 
 export interface WrongOption {
   option: string;
@@ -66,6 +68,8 @@ export interface ChapterEntry {
   short: string;
   /** The chapter's file under data/math/, once its texts are approved. */
   file?: string;
+  /** The chapter has an extra hard question: 10 questions, 40 points. */
+  extra?: boolean;
   lesson: { number: string; name: string; short: string };
   topic: { number: string; name: string; short: string };
   grade: { id: string; name: string };
@@ -75,7 +79,7 @@ interface CourseFile {
   grades: {
     id: string;
     name: string;
-    topics: { number: string; name: string; short: string; lessons: { number: string; name: string; short: string; chapters: { id: string; number: string; name: string; short: string; file?: string }[] }[] }[];
+    topics: { number: string; name: string; short: string; lessons: { number: string; name: string; short: string; chapters: { id: string; number: string; name: string; short: string; file?: string; extra?: boolean }[] }[] }[];
   }[];
 }
 
@@ -125,6 +129,9 @@ export function inUnits(ch: Chapter, u: Units): Chapter {
   return u === "us" && ch.us ? { ...ch, intro: ch.us.intro, sets: ch.us.sets, us: undefined, sys: "us" } : ch;
 }
 
+/** The makers of the extra hard question and of a level's own 3rd one, by chapter; the US version under `<id>.us`. */
+const MORE: Record<string, { extra?: (rnd: () => number) => Question; third?: Thirds }> = {};
+
 const loading = new Map<string, Promise<void>>();
 /** Loads the texts and question code of the grades of these chapters (once per grade). */
 export function loadGrades(entries: ChapterEntry[]): Promise<void> {
@@ -134,7 +141,11 @@ export function loadGrades(entries: ChapterEntry[]): Promise<void> {
       const own = COURSE.filter((e) => e.grade.id === id && e.file && `../../data/math/${e.file}` in files);
       p = Promise.all([
         ...own.map((e) => files[`../../data/math/${e.file}`]().then((c) => { texts[e.file!] = c; })),
-        CODE[id]?.().then((l) => { for (const c of l) { GENERATORS[c.id] = c.quiz; if (c.us) GENERATORS_US[c.id] = c.us.quiz; } }),
+        CODE[id]?.().then((l) => { for (const c of l) { 
+          GENERATORS[c.id] = c.quiz;
+          MORE[c.id] = c;
+          if (c.us) { GENERATORS_US[c.id] = c.us.quiz; MORE[`${c.id}.us`] = c.us; }
+        } }),
       ]).then(() => undefined);
       p.catch(() => loading.delete(id)); // a failed load can be tried again
       loading.set(id, p);
@@ -146,11 +157,48 @@ export function loadGrades(entries: ChapterEntry[]): Promise<void> {
 /** The chapter's question maker, without the safety check (`questionsFor` is the way to a quiz). */
 export const makerOf = (ch: Chapter): ((rnd: () => number) => Question[]) | undefined => (ch.sys === "us" ? GENERATORS_US : GENERATORS)[ch.id];
 
-/** The 6 questions of a new quiz on this chapter: generated where the chapter has a generator; a word or idea chapter
+/** The 6 questions the chapter's maker gives (`quizFor` makes the whole quiz of them): generated where the chapter has a generator; a word or idea chapter
  * gives the nickname's block (1–5, in turn: Content safety); else a fixed set at random. */
 export function questionsFor(ch: Chapter, rnd: () => number = Math.random, block?: number): Question[] {
   const gen = makerOf(ch);
   if (gen) return safeQuiz(gen, rnd);
   if (ch.kind === "words" && block !== undefined) return ch.sets[(block - 1) % ch.sets.length].questions;
   return ch.sets[Math.floor(rnd() * ch.sets.length)].questions;
+}
+
+/** Two questions are the same when text, answer and pictures are. */
+const same = (q: Question) => JSON.stringify([q.question, q.answer, q.pic, q.optionPics]);
+/** A question's wording, whatever its numbers and names. */
+const wording = (q: Question) => q.question.replace(/[\d⁰¹²³⁴⁵⁶⁷⁸⁹₀₁₂₃₄₅₆₇₈₉]+/g, "#").replace(/(?<=\S )[A-Z][a-z]+/g, "N");
+/** How many more quizzes are made at most for a question in another wording, and for one that is new at all. */
+const REWORD = 6, RENEW = 200;
+
+/** A whole quiz: 3 easy, 3 medium and 3 hard questions, never the same one twice, then the extra hard one where the chapter
+ * has it. The same seed always gives the same quiz. The maker gives 2 per level (one that repeats another is left out); the
+ * rest come from the level's own `third`, else from the same maker with other numbers, in another wording when one is found
+ * soon. */
+export function quizFor(ch: Chapter, seed: number, block?: number): Question[] {
+  const base = questionsFor(ch, seeded(seed), block);
+  if (!makerOf(ch)) return base;
+  const makers = MORE[ch.sys === "us" ? `${ch.id}.us` : ch.id], more: Question[][] = [], had = new Set<string>();
+  const isNew = (q: Question) => !had.has(same(q));
+  const kept = base.filter((q) => isNew(q) && had.add(same(q)));
+  const out = (["easy", "medium", "hard"] as Level[]).flatMap((level) => {
+    const own = kept.filter((q) => q.level === level), third = makers?.third?.[level];
+    while (own.length < 3) {
+      const words = new Set(own.map(wording));
+      let next: Question | undefined;
+      const rnd = seeded(seed);
+      for (let k = 0; third && !next && k < RENEW; k++) next = [safeOne(third, rnd)].find(isNew);
+      if (!next) for (let k = 0; !(next && (k >= REWORD || !words.has(wording(next)))) && k < RENEW; k++) {
+        const found = (more[k] ??= questionsFor(ch, seeded(seed + k + 1))).filter((q) => q.level === level && isNew(q));
+        next = found.find((q) => !words.has(wording(q))) ?? next ?? found[0];
+      }
+      next ??= base.find((q) => q.level === level)!; // test/math-ten.test.ts: never needed, in any chapter
+      had.add(same(next));
+      own.push(next);
+    }
+    return own;
+  });
+  return makers?.extra ? [...out, safeOne(makers.extra, seeded(seed))] : out;
 }

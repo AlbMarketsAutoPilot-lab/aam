@@ -1,9 +1,9 @@
 // Tab 1: every nickname on this device with its points and lanterns, and the page "Math Lessons" of the current one, with
 // the Lessons and Chapters of one Topic at a time. Everything is open.
 import { COURSE, loadChapter, loadGrades, type ChapterEntry } from "../math/course";
-import { afterQuiz, nextLesson, startLesson } from "../math/play";
+import { afterQuiz, keepOpen, nextLesson, startLesson } from "../math/play";
 import { GRADES, blockFor, findPerson, updatePerson, type MathPerson } from "../math/progress";
-import { CHAPTER_TOTAL, GRADE_NAMES, LEVELS, POINTS, chapterPoints, chapterState, gradeOf, scoreOf } from "../math/records";
+import { GRADE_NAMES, LEVEL_NAMES, POINTS, chapterPoints, chapterState, chapterTotal, countOf, gradeOf, levelsOf, scoreOf } from "../math/records";
 import { esc } from "../render/html";
 import { lanternRow } from "./lantern-row";
 import { lantern, mark, showQuiz } from "./quiz";
@@ -33,9 +33,12 @@ const T = {
   allGrades: "Choose a grade",
   allTopics: "Choose a Topic",
   done: (n: number, all: number) => `${n} of ${all} ${all === 1 ? "chapter" : "chapters"} done`,
-  details: `Each chapter with its answers: ${mark(true)} right, ${mark(false)} not quite. A chapter taken again keeps its best result.`,
+  details: `Each chapter with its answers: ${mark(true)} right, ${mark(false)} not quite. A chapter taken again keeps its best result. One you stop keeps its answers: tap Continue.`,
   practice: "Practice this chapter",
   again: "Try this chapter again",
+  goOn: "Continue",
+  answered: (n: number, all: number) => `${n} of ${all} questions answered`,
+  best: (p: number, t: number) => `Best result: ${p} of ${t} points`,
 };
 const pts = (n: number) => `${n} ${n === 1 ? "point" : "points"}`;
 
@@ -115,12 +118,19 @@ function topicBody(p: MathPerson, grade: string, topic: string): string {
   return `${html}</div>`;
 }
 
+/** A chapter: its best result, or the unfinished quiz (marks so far, lanterns for the rest), or its lanterns. */
 function chapterCard(p: MathPerson, e: ChapterEntry, tag: string): string {
-  const done = chapterState(p, e) === "done" ? p.done[e.id] : "", name = `${esc(e.number)} ${esc(e.short)}`;
+  const done = chapterState(p, e) === "done" ? p.done[e.id] : "", open = p.open[e.id], marks = open?.marks ?? done, name = `${esc(e.number)} ${esc(e.short)}`;
+  const word = open ? T.goOn : done ? T.again : T.practice, levels = levelsOf(marks.length || countOf(e));
+  const tiles = levels.map((l, i) => { const x = marks[i] ?? "-";
+    return x === "-" ? `<span class="wait" aria-hidden="true">${lantern(l)}</span>`
+      : `<span class="${l}"><span class="sr">${LEVEL_NAMES[l]}, ${x === "1" ? "right" : "not quite"}, ${pts(x === "1" ? POINTS[l] : 0)}. </span>${mark(x === "1")}</span>`; });
+  const best: [number, number] = [chapterPoints(done), chapterTotal(done)];
   return `<article class="ls-ch${tag ? " now" : ""}"><h5><b>${esc(e.number)}</b> ${esc(e.short)}${tag ? `<span class="ls-tag">${tag}</span>` : ""}</h5>`
-    + (done ? `<p class="pf-points">${T.points(chapterPoints(done), CHAPTER_TOTAL)}</p><div class="ls-tiles">${[...done].map((x, i) => `<span class="${LEVELS[i]}"><span class="sr">${LEVELS[i]}, ${x === "1" ? "right" : "not quite"}, ${pts(x === "1" ? POINTS[LEVELS[i]] : 0)}. </span>${mark(x === "1")}</span>`).join("")}</div>`
-      : `<div class="ls-lans" aria-hidden="true">${LEVELS.map((l) => lantern(l)).join("")}</div>`)
-    + `<button class="ls-go" data-ch="${e.id}" aria-label="${done ? T.again : T.practice}: ${name}">${done ? T.again : T.practice}</button></article>`;
+    + (open ? `<p class="pf-points">${T.answered(marks.replaceAll("-", "").length, marks.length)}</p>` : done ? `<p class="pf-points">${T.points(...best)}</p>` : "")
+    + `<div class="ls-tiles">${tiles.slice(0, 6).join("")}<i></i>${tiles.slice(6).join("")}</div>`
+    + (open && done ? `<p class="ls-best">${T.best(...best)}</p>` : "")
+    + `<button class="ls-go${open ? " primary" : ""}" data-ch="${e.id}" aria-label="${word}: ${name}">${word}</button></article>`;
 }
 
 let busy = false;
@@ -136,9 +146,10 @@ export async function takeLesson(app: HTMLElement, nick: string, chapter: string
     const p = findPerson(nick), ch = loadChapter(e);
     if (!p || !ch) return;
     updatePerson(startLesson(p, e.id));
-    const r = await showQuiz(document.body, e, Math.random, blockFor(p, e.id));
-    const q = findPerson(nick); // read again: another window may have changed it
-    if (r?.done && q) updatePerson(afterQuiz(q, r, ch.kind));
+    await showQuiz(document.body, e, { saved: p.open[e.id], block: blockFor(p, e.id), keep: (state, r) => {
+      const q = findPerson(nick); // read again: another window may have changed it
+      if (q) updatePerson(r.done ? afterQuiz(q, r, ch.kind) : keepOpen(q, e.id, state));
+    } });
   } finally {
     busy = false;
     app.inert = false;

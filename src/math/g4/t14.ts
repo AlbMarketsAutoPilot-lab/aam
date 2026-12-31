@@ -225,7 +225,7 @@ const same = (x: Sh, y: Sh) => x.s === y.s && x.c === y.c && (x.rot ?? 0) % 360 
 const flatPic = (x: Sh): CountPic => ({ kind: "flat", s: x.s, c: x.c, rot: x.rot ?? 0 });
 const rowPic = (l: (Sh | "?")[], nums = true, more = false, per?: number): CountPic => ({ kind: "prow", cells: l as PCell[], nums, more, ...(per ? { per } : {}) });
 /** a core: one distinct shape of a distinct color for each letter of the form ("AAB") */
-const CORES: Record<Level, string[]> = { easy: ["AB", "ABC", "AAB", "ABB"], medium: ["ABC", "AAB", "ABB", "AABB", "ABCD"], hard: ["AABB", "ABCD", "ABAC", "ABBC", "AABC"] };
+const CORES: Record<string, string[]> = { easy: ["AB", "ABC", "AAB", "ABB"], medium: ["ABC", "AAB", "ABB", "AABB", "ABCD"], hard: ["AABB", "ABCD", "ABAC", "ABBC", "AABC"] };
 function coreOf(rnd: Rnd, form: string): Sh[] {
   const ss = shuffled(rnd, SHAPES), cs = shuffled(rnd, [0, 1, 2, 3, 4, 5]);
   return [...form].map((ch) => { const k = ch.charCodeAt(0) - 65; return { s: ss[k], c: cs[k] }; });

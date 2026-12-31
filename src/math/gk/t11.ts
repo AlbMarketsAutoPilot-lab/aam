@@ -21,7 +21,7 @@ const frames30 = (rnd: Rnd, t: Thing, n: number, anyBoxes = false): CountPic => 
   return { kind: "frame", cells: [...many(10 * full, t), ...(anyBoxes ? shuffled(rnd, last) : last)] };
 };
 export const blocksOf = (n: number, slots?: number): CountPic => (slots ? { kind: "blocks", tens: Math.floor(n / 10), ones: n % 10, slots } : { kind: "blocks", tens: Math.floor(n / 10), ones: n % 10 });
-const rowsOf = (t: Thing, n: number, rows?: number): CountPic => (rows ? { kind: "tenRows", t, n, rows } : { kind: "tenRows", t, n });
+export const rowsOf = (t: Thing, n: number, rows?: number): CountPic => (rows ? { kind: "tenRows", t, n, rows } : { kind: "tenRows", t, n });
 /** "How many … ?" past ten, counted by tens and then by ones. The wrong answers are the real slips: one ten left out or
  * one too many, one of the ones left out or counted two times, the tens and ones swapped. */
 export function countTens(rnd: Rnd, level: Level, question: string, noun: Noun, n: number, pic: CountPic, what: string, [lo, hi]: [number, number]): Question {

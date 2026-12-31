@@ -344,7 +344,7 @@ const RIDDLE14: Record<"easy" | "medium" | "hard", [string, string, string[][]][
     ["I have twice as many sides as a square.", "an octagon", [["a hexagon", "A hexagon has 6 sides: 2 more than a square, not twice as many."], ["a pentagon", "A pentagon has 5 sides."], ["a triangle", "A triangle has 3 sides."]]]],
 };
 function riddle14(rnd: Rnd, level: Level): Question {
-  const [t, r, w] = pick(rnd, RIDDLE14[level]);
+  const [t, r, w] = pick(rnd, RIDDLE14[level as keyof typeof RIDDLE14]);
   return textQ(level, `${t} What shape am I?`, r, shuffled(rnd, w), `${r}. ${t.replace(/^I have/, "It has").replace(/\bmy\b/, "its")}`);
 }
 /** "Kai draws a shape with 5 sides and 2 square corners. Which shape did Kai draw?" */

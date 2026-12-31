@@ -52,13 +52,18 @@ const texts = (q: Question, f = tidy): Question => {
 };
 const noTwice = (q: Question): Question => ({ ...q, right: once(q.right), wrong: q.wrong.map((w) => ({ ...w, text: once(w.text) })) });
 const quiz = (f: (rnd: Rnd) => Question[]) => (rnd: Rnd) => f(rnd).map((q) => noTwice(texts(q)));
+/** The extra hard question and the own 3rd questions, where the chapter has them, with their texts through `f`. */
+const more = (c: Pick<GkChapter, "extra" | "third">, f: (q: Question) => Question) => ({
+  ...(c.extra ? { extra: (rnd: Rnd) => f(c.extra!(rnd)) } : {}),
+  ...(c.third ? { third: Object.fromEntries(Object.entries(c.third).map(([l, make]) => [l, (rnd: Rnd) => f(make(rnd))])) } : {}),
+});
 const intro = (l: IntroPart[]) => l.map((p) => ({ ...p, heading: tidy(p.heading), text: tidy(p.text) }));
 
 /** Grade 3 Topic 17, where numbers first pass 9,999: every number from 1,000 up with its comma, as in Grade 4. */
 const comma = (s: string) => s.replace(/(?<![\d.,])\d{4,}(?!\d)/g, (n) => Number(n).toLocaleString("en-US"));
-export const commas = (list: GkChapter[]): GkChapter[] => list.map((c) => ({ ...c, intro: c.intro.map((p) => ({ ...p, text: comma(p.text) })), quiz: (rnd: Rnd) => c.quiz(rnd).map((q) => texts(q, comma)),
-  ...(c.us ? { us: { ...c.us, intro: c.us.intro.map((p) => ({ ...p, text: comma(p.text) })), quiz: (rnd: Rnd) => c.us!.quiz(rnd).map((q) => texts(q, comma)) } } : {}) }));
+export const commas = (list: GkChapter[]): GkChapter[] => list.map((c) => ({ ...c, intro: c.intro.map((p) => ({ ...p, text: comma(p.text) })), quiz: (rnd: Rnd) => c.quiz(rnd).map((q) => texts(q, comma)), ...more(c, (q) => texts(q, comma)),
+  ...(c.us ? { us: { ...c.us, intro: c.us.intro.map((p) => ({ ...p, text: comma(p.text) })), quiz: (rnd: Rnd) => c.us!.quiz(rnd).map((q) => texts(q, comma)), ...more(c.us, (q) => texts(q, comma)) } } : {}) }));
 
 /** Every chapter of a grade with its texts tidied. */
-export const polish = (list: GkChapter[]): GkChapter[] => list.map((c) => ({ ...c, intro: intro(c.intro), quiz: quiz(c.quiz),
-  ...(c.us ? { us: { ...c.us, intro: intro(c.us.intro), quiz: quiz(c.us.quiz) } } : {}) }));
+export const polish = (list: GkChapter[]): GkChapter[] => list.map((c) => ({ ...c, intro: intro(c.intro), quiz: quiz(c.quiz), ...more(c, (q) => noTwice(texts(q))),
+  ...(c.us ? { us: { ...c.us, intro: intro(c.us.intro), quiz: quiz(c.us.quiz), ...more(c.us, (q) => noTwice(texts(q))) } } : {}) }));
