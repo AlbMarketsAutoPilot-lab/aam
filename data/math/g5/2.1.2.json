@@ -6,12 +6,51 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Compensation",
-      "text": "Compensation makes one number easy, then fixes the answer. To add 5.96 plus 3.47, add 0.04 to 5.96 to make 6, and take 0.04 from 3.47: 6 plus 3.43 is 9.43. The sum stays the same because what you add to one number you take from the other. To subtract, add the same amount to both numbers: the difference stays the same, so 8.25 minus 3.97 is 8.28 minus 4, which is 4.28. Or subtract 4, then add back the 0.03 you took away too many. Money works the same way: $9.98 is 2 cents less than $10."
+      "heading": "Make it easy, then make it right",
+      "text": "A game costs $5.96 and a card costs $3.47. Would you like to add 5.96 + 3.47? Adding 6 is much nicer, and 5.96 is almost 6. Compensation is this trick: change a number a little so that it is easy, and then make up for the change."
     },
     {
-      "heading": "Example",
-      "text": "12.6 minus 4.995: subtract 5 to get 7.6, then add back 0.005: 7.605."
+      "heading": "Adding: give and take",
+      "text": "Think of two glasses of water. If you pour a little from one glass into the other, there is still as much water as before.\n5.96 needs 0.04 to be 6. Take it from the other number:\n- 5.96 + 0.04 = 6\n- 3.47 − 0.04 = 3.43\nSo 5.96 + 3.47 is the same as 6 + 3.43. What you add to one number, you take from the other."
+    },
+    {
+      "heading": "Example 1: Add",
+      "text": "5.96 + 3.47\n1. Give 0.04 to 5.96, and take 0.04 from 3.47.\n2. 6 + 3.43 = **9.43**\nOr fix it at the end: 6 + 3.47 = 9.47. That is 0.04 too much, so take it back: 9.43.",
+      "kind": "example"
+    },
+    {
+      "heading": "Subtracting: both the same way",
+      "text": "A difference is the distance between two numbers. If both numbers move by the same amount in the same direction, the distance stays the same. Your age and your friend's age both grow by 1 each year, but the difference never changes.\nSo when you subtract, add the same amount to both numbers."
+    },
+    {
+      "heading": "Example 2: Subtract",
+      "text": "8.25 − 3.97\n1. 3.97 needs 0.03 to be 4. Add 0.03 to both numbers.\n2. 8.28 − 4 = **4.28**\nOr fix it at the end: 8.25 − 4 = 4.25. You took away 0.03 too much, so add it back: 4.28.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Thousandths",
+      "text": "12.6 − 4.995\n1. Take away 5: 12.6 − 5 = 7.6.\n2. 5 is 0.005 more than 4.995. Add it back: **7.605**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: The same trick again and again",
+      "text": "You buy 4 pens for $1.97 each and pay with a $10 bill. How much change do you get?\n1. Pretend that each pen costs $2. Then 4 pens cost $8, and $2 are left.\n2. But each pen costs $0.03 less, and there are 4 pens. That is 4 times $0.03, so $0.12.\n3. You get that back, too: **$2.12**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- For a sum, the changes go in opposite directions. For a difference, they go in the same direction.\n- After you took away too much, add back. Do not take away again.\n- From 3.97 to 4 is 0.03, not 0.3. Count up: 3.97, 3.98, 3.99, 4.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Was your easy number too big or too small? Then you know if the real answer must be a little less or a little more.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Sum: add to one number, take from the other.\n- Difference: add the same to both numbers.\n- Or use the easy number first and fix the answer at the end.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -125,7 +164,7 @@
         {
           "level": "hard",
           "points": 6,
-          "question": "Tao pays for an $8.94 game with $26.85. How much change does Tao get?",
+          "question": "A game costs $26.85 in one store and $8.94 in another one. How much cheaper is it in the second store?",
           "answer": "$17.91",
           "wrong": [
             {

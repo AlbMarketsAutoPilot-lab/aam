@@ -6,12 +6,47 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Subtract decimals",
-      "text": "Line up the decimal points and write zeros at the end so both numbers have the same places: 9 is 9.000. Subtract from the right. When a digit on top is smaller, regroup 1 from the place to its left. 9 minus 2.375 is 6.625. Two mistakes to avoid: lining up the last digits, and taking the smaller digit from the larger in each place. To subtract two numbers, subtract one, then the other. Check by adding the difference to the number you took away."
+      "heading": "Line up, fill up, regroup",
+      "text": "Subtracting decimals needs three habits. Line up the points. Fill up with zeros. Regroup when the digit on top is too small. If you do these three things, every subtraction works, even with long numbers."
     },
     {
-      "heading": "Example",
-      "text": "504.2 minus 168.75: line up the points, 504.20 minus 168.75 is 335.45."
+      "heading": "Example 1: 9 − 2.375",
+      "text": "1. 9 is a whole number: write 9.000. Now there is something to subtract from.\n2. You cannot take 5 thousandths from 0. There are no hundredths and no tenths to open, so open one of the 9 wholes.\n3. 1 whole is 9 tenths, 9 hundredths and 10 thousandths. So 9.000 is 8 wholes, 9 tenths, 9 hundredths and 10 thousandths.\n4. Subtract: 10 − 5 = 5, 9 − 7 = 2, 9 − 3 = 6 and 8 − 2 = 6.\n9 − 2.375 = **6.625**",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Big numbers",
+      "text": "504.2 − 168.75\n1. Fill up: 504.20 − 168.75.\n2. Subtract from the right and regroup where you must.\n504.2 − 168.75 = **335.45**\nAn estimate: 504 and 169 are about 335 apart. That fits.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Take away more than once",
+      "text": "18 − 2.65 − 2.65 − 2.65\n1. 18 − 2.65 = 15.35\n2. 15.35 − 2.65 = 12.7\n3. 12.7 − 2.65 = **10.05**\nGo step by step. Or add what you take away, 7.95 in all, and subtract it once: 18 − 7.95 = 10.05.",
+      "kind": "example"
+    },
+    {
+      "heading": "Two famous mistakes",
+      "text": "For 30.8 − 1.42, these answers are wrong:\n- 1.66: the last digits were lined up, not the points.\n- 31.42: in each place the smaller digit was taken from the larger one, whatever was on top. The answer is even greater than 30.8!\nThe right way: 30.80 − 1.42 = 29.38."
+    },
+    {
+      "heading": "Example 4: Find the second part first",
+      "text": "A three-part race takes 95.5 seconds. Part 1 takes 33.4 seconds, and part 2 is 1.25 seconds faster. How long is part 3?\n1. Faster means less time: 33.4 − 1.25 = 32.15 seconds for part 2.\n2. Parts 1 and 2 together: 33.4 + 32.15 = 65.55 seconds.\n3. The rest is part 3: 95.5 − 65.55 = **29.95** seconds.\nThe 1.25 is not the time of a part. It only tells the difference between two parts.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- 9 is 9.000, not 0.009.\n- Never turn the digits around. Regroup.\n- When you open a whole, there is one whole less.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Add the answer and the number you took away: 6.625 + 2.375 = 9. You must get the first number back.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Points under points, zeros at the end.\n- Regroup from the left when the top digit is too small.\n- Check by adding.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -46,7 +81,7 @@
           "wrong": [
             {
               "option": "30.292",
-              "text": "That takes each digit of 1.292 from a 0 the wrong way; regroup a whole first. 31 is 31.000; regroup and line up the points: 31.000 − 1.292 = 29.708."
+              "text": "That takes the smaller digit from the larger one in each place. Regroup a whole first. 31 is 31.000; regroup and line up the points: 31.000 − 1.292 = 29.708."
             },
             {
               "option": "28.708",
@@ -125,7 +160,7 @@
         {
           "level": "hard",
           "points": 6,
-          "question": "Ana pays for an $11.72 book and a $6.23 pen with a $50.00 bill. How much change does Ana get?",
+          "question": "Ana pays for an $11.72 book and a $6.23 ball with a $50.00 bill. How much change does Ana get?",
           "answer": "$32.05",
           "wrong": [
             {

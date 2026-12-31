@@ -6,12 +6,73 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Add with blocks",
-      "text": "In these models each square is one whole, each strip is a tenth and each small square is a hundredth. The blue part is the first number and the orange part is the number added. Count whole squares, then strips, then small squares. Ten small squares make one strip, and ten strips make one whole: regroup them. 1 whole, 13 tenths and 16 hundredths is 1 plus 1.3 plus 0.16, which is 2.46. To find how much more to shade, count up from what is shaded to the number you want. Each square can also stand for $1."
+      "heading": "See the sum",
+      "text": "When you add with a picture, you can see what really happens to the digits. Each big square is one whole. It has 10 strips, and each strip is one tenth. Each strip has 10 small squares, and each of them is one hundredth.\nSo one whole is 100 small squares. A number like 1.56 is 1 whole square, 5 strips and 6 small squares, or simply 156 small squares.\nThe first number is blue. The number you add is orange."
     },
     {
-      "heading": "Example",
-      "text": "1.56 blue plus 0.78 orange is 2.34: 14 hundredths make 1 tenth and 4 hundredths."
+      "heading": "Example 1: Read the picture",
+      "text": "What sum does this picture show?\n1. Blue: 1 whole square, 5 strips and 6 small squares. That is 1.56.\n2. Orange fills the second square: 44 small squares. In the third square there are 34 more. Together 78 small squares, so 0.78.\n3. All together: 2 whole squares and 34 small squares.\n1.56 + 0.78 = **2.34**",
+      "kind": "example",
+      "pic": {
+        "kind": "dgrid",
+        "n": 100,
+        "ks": [
+          100,
+          56,
+          0
+        ],
+        "k2": [
+          0,
+          44,
+          34
+        ]
+      }
+    },
+    {
+      "heading": "Why we regroup",
+      "text": "Now add the same numbers place by place.\n1. Hundredths: 6 and 8 are 14 hundredths. Ten of them make a strip, so that is 1 tenth and 4 hundredths.\n2. Tenths: 5 and 7 and the new one are 13 tenths. Ten of them make a whole square, so that is 1 whole and 3 tenths.\n3. Wholes: 1 and the new one are 2.\nRegrouping is not a trick. It only means: ten small ones are traded for one big one."
+    },
+    {
+      "heading": "Example 2: Too many in one place",
+      "text": "What number is 1 whole, 13 tenths and 16 hundredths?\n1. 16 hundredths are 1 tenth and 6 hundredths. Now there are 14 tenths.\n2. 14 tenths are 1 whole and 4 tenths. Now there are 2 wholes.\n3. The number is **2.46**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: How many more?",
+      "text": "35 small squares are shaded. How many more must be shaded to show 1.2?\n1. 1.2 is 120 small squares.\n2. 120 − 35 = 85, so **85** more.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Two colors, and still more",
+      "text": "The blue part is 0.94 and the orange part is 0.38. How many more small squares must be shaded to show 1.8?\n1. What is there already? 94 + 38 = 132 small squares.\n2. What do you want? 1.8 is 180 small squares.\n3. 180 − 132 = **48** more.\nIf each square stands for $1, then each small square is 1 cent. The question is the same.",
+      "kind": "example",
+      "pic": {
+        "kind": "dgrid",
+        "n": 100,
+        "ks": [
+          94,
+          0
+        ],
+        "k2": [
+          6,
+          32
+        ]
+      }
+    },
+    {
+      "heading": "Watch out",
+      "text": "- A strip is 0.1, and a small square is 0.01. Do not mix them up.\n- 1.8 is 180 small squares, not 18.\n- The orange part can begin in one square and go on in the next one. Count both pieces.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Count the full squares. If two of them are full, the sum must be 2 or more.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- 10 small squares make a strip, and 10 strips make a whole.\n- Count wholes, strips, then small squares.\n- For \"how many more\", add what is there first, then subtract it from what you want.",
+      "kind": "sum"
     }
   ],
   "sets": [

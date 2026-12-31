@@ -6,12 +6,52 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Find a sum",
-      "text": "To find two numbers with a given sum, add the pairs and compare with the target. Look at the last places first: 2.46 and 3.84 end in 6 and 4, which make 10 hundredths, and their sum is 6.3. To find the number that adds to another to make a target, subtract: 9.2 minus 3.66 is 5.54. For three numbers, pick two, then find the third. For a price, take each known price from the total. The closest sum is the one with the smallest distance from the target."
+      "heading": "Working toward a target",
+      "text": "Until now you got two numbers and found the sum. Now it is the other way around: you know the sum, and you look for the numbers. That is what you do when you want to spend exactly $10, or when a runner wants to reach an exact time."
     },
     {
-      "heading": "Example",
-      "text": "Which pair makes 8? 2.375 and 5.625, because 375 and 625 thousandths make a whole."
+      "heading": "Look at the last digits",
+      "text": "Which two of these numbers have a sum of 6.3? 2.46, 3.94, 3.84, 2.56\nYou could add all the pairs, and there are six of them. But the last digits save time. 6.3 is 6.30, so the hundredths must make 0 or 10.\n- 2.46 and 3.84: 6 and 4 make 10. Possible!\n- 2.46 and 3.94: 6 and 4 make 10. Possible, too.\n- 2.46 and 2.56: 6 and 6 make 12. No.\nNow test: 2.46 + 3.94 = 6.40 is too much, but 2.46 + 3.84 = 6.30. That is the pair **2.46 and 3.84**."
+    },
+    {
+      "heading": "Example 1: One number is missing",
+      "text": "What must you add to 3.66 to get 9.2?\n1. The missing part is the sum minus the part you know.\n2. 9.20 − 3.66 = **5.54**\n3. Check: 3.66 + 5.54 = 9.20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Three numbers",
+      "text": "Three things cost exactly $20 together. Two of them cost $6.35 and $4.80. What does the third one cost?\n1. The two together: 6.35 + 4.80 = 11.15.\n2. 20 − 11.15 = **8.85** dollars.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The closest sum",
+      "text": "Which sum is closest to 7.5? A sum of 7.492 is 0.008 away. A sum of 7.51 is 0.01 away. So 7.492 is closest.\nClosest can be a little less or a little more. Only the distance counts.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Keep the sum",
+      "text": "5.48 + 3.72 = 9.2. The first number changes to 6.1. What must the second one be, so that the sum stays 9.2?\n1. The two numbers must still make 9.2.\n2. 9.2 − 6.1 = **3.1**\nThe first number got 0.62 more, so the second one gets 0.62 less.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Two clues",
+      "text": "Two numbers have a sum of 8.6, and one is 1.4 more than the other. Is it 5.2 and 3.4, or 5 and 3.6?\n1. The sum: 5.2 + 3.4 = 8.6 and 5 + 3.6 = 8.6. Both pairs fit.\n2. The difference: 5.2 − 3.4 = 1.8 does not fit. 5 − 3.6 = 1.4 fits.\n3. The numbers are **5 and 3.6**.\nA pair is right only if it fits both clues.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- Good last digits are only a hint. Always add to be sure.\n- To find a missing part, subtract. Do not add the target.\n- With two clues, test both of them.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Add the numbers you chose. Do you get the target exactly?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- The last digits tell you which pairs are possible.\n- Missing part = sum minus the known parts.\n- Closest means the smallest distance.",
+      "kind": "sum"
     }
   ],
   "sets": [

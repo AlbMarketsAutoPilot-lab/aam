@@ -57,6 +57,9 @@ So Kindergarten to Grade 4 need many new types; from Grade 5 on the work is the 
 - **Checker:** `test/<grade>/extraNN.ts` works every answer out again; add it to `EXTRA` in the grade's test (see `test/math-g5.test.ts`).
   Quick run: `G5_TOPIC=1.3 G5_RUNS=400 npx vitest run test/math-g5.test.ts -t "extra hard"` (a Lesson is enough as `G5_TOPIC`; `RANK_LOG=<file>` logs the answer's rank).
 - The grade's long check takes about 4 minutes for a Topic, mostly to build the lists of Grades 3 and 4: run it in the background.
+- **From Topic 2 on, copy `extra02.ts`:** `dq` makes the right number equally often the smallest, second, third or greatest; `steps` does so for
+  options at equal distances; `more` in `t02.ts` adds the extra and third questions, also to a US version.
+- **Options of equal value are never shown** (`distinct` in `src/math/safe.ts`): "which one is NOT equal" needs whole equations as options.
 - **Reading a lesson of each chapter with own eyes is worth it:** in Topic 1 it found old mistakes that no test saw (a bookmark dearer than its
   book, "1 ten thousands", "the whole numbers place", a correction that was not true).
 
@@ -121,4 +124,5 @@ npx vitest run test/math-ten.test.ts test/math-chapters.test.ts test/math-gramma
 | Topic | State |
 |---|---|
 | Part A (base and Grade 5, Topic 1) | done, approved and merged 31 Dec 2026 |
-| Grade 5, Topic 2 | next |
+| Grade 5, Topic 2 | done 31 Dec 2026, waiting for the owner's OK |
+| Grade 5, Topic 3 | next |

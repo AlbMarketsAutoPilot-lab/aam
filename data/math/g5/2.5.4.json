@@ -6,12 +6,52 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Add and subtract",
-      "text": "With only adding and subtracting, work from left to right: 7.5 minus 2.25 plus 1.6 is 5.25 plus 1.6, which is 6.85. Do not add 2.25 and 1.6 first: that subtracts 1.6 too. Parentheses come first: 7.5 minus (2.25 plus 1.6) is 7.5 minus 3.85, which is 3.65. Line up the points at every step. In a story, money earned or raised is added and money spent is subtracted."
+      "heading": "Plus and minus in one line",
+      "text": "A piggy bank gets money and loses money. So a line like 7.5 − 2.25 + 1.6 has both signs. In which order do you work? There are only two rules.\n1. Parentheses come first.\n2. Then go from left to right, one step at a time."
     },
     {
-      "heading": "Example",
-      "text": "10.4 plus 3.75 minus 6.08 is 14.15 minus 6.08, which is 8.07."
+      "heading": "Example 1: Left to right",
+      "text": "7.5 − 2.25 + 1.6\n1. 7.50 − 2.25 = 5.25\n2. 5.25 + 1.60 = **6.85**\nDo not add 2.25 and 1.6 first! The plus sign says that 1.6 comes in, not that it goes out.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: The same numbers with parentheses",
+      "text": "7.5 − (2.25 + 1.6)\n1. The parentheses first: 2.25 + 1.6 = 3.85.\n2. 7.5 − 3.85 = **3.65**\nNow both numbers go out. That is why the answer is smaller.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A longer line",
+      "text": "10.4 + 3.75 − 6.08 − 1.2\n1. 10.4 + 3.75 = 14.15\n2. 14.15 − 6.08 = 8.07\n3. 8.07 − 1.2 = **6.87**\nWrite every result down. Then a small mistake does not get lost.",
+      "kind": "example"
+    },
+    {
+      "heading": "A sign belongs to its number",
+      "text": "The sign in front of a number tells what happens to it. You can move a number if you take its sign with it: 9.6 − 4.35 + 0.4 is the same as 9.6 + 0.4 − 4.35. That is 10 − 4.35, and you can do it in your head: 5.65."
+    },
+    {
+      "heading": "Example 4: Money in, money out",
+      "text": "A club has $24.50. It pays $8.75 for balls and then earns $6.40 with cookies. How much does it have now?\n1. Pays means minus, and earns means plus: 24.50 − 8.75 + 6.40.\n2. 24.50 − 8.75 = 15.75, and 15.75 + 6.40 = **22.15** dollars.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: How much greater?",
+      "text": "How much greater is 12.6 − (5.4 − 1.35) than 12.6 − 5.4 − 1.35?\n1. The first one: 5.4 − 1.35 = 4.05, and 12.6 − 4.05 = 8.55.\n2. The second one: 12.6 − 5.4 = 7.2, and 7.2 − 1.35 = 5.85.\n3. The difference: 8.55 − 5.85 = **2.7**.\nIs that a surprise? It is 1.35 two times. In the first one you take away 1.35 less than 5.4, so you end 1.35 higher than 7.2. In the second one you end 1.35 lower.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- Plus does not come before minus. The one farther left comes first.\n- Parentheses after a minus sign change the answer. Never leave them out.\n- Line up the points in every step.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Use easy numbers and go along the line again. For example 1 that is 7.5 − 2.25 + 1.5 = 6.75. The answer 6.85 is close to it, so it is reasonable.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Parentheses first, then from left to right.\n- Each sign belongs to the number after it.\n- To compare two lines, find both values first.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -130,18 +170,18 @@
           "wrong": [
             {
               "option": "$63.22",
-              "text": "That adds the $8.18 spent. $38.67 + $16.37 − $8.18 = $46.86."
+              "text": "That adds the $8.18 spent. $38.67 − $8.18 + $16.37 = $46.86."
             },
             {
               "option": "$14.12",
-              "text": "That takes away the $16.37 earned. $38.67 + $16.37 − $8.18 = $46.86."
+              "text": "That takes away the $16.37 raised. $38.67 − $8.18 + $16.37 = $46.86."
             },
             {
               "option": "$55.04",
-              "text": "That leaves out the $8.18 spent. $38.67 + $16.37 − $8.18 = $46.86."
+              "text": "That leaves out the $8.18 spent. $38.67 − $8.18 + $16.37 = $46.86."
             }
           ],
-          "right": "$46.86. $38.67 + $16.37 − $8.18 = $46.86."
+          "right": "$46.86. $38.67 − $8.18 + $16.37 = $46.86."
         }
       ]
     }

@@ -13,6 +13,7 @@ import { climbs, kindOf, kindsOfGrade, LEVELS, questionKind, repeatsBelow } from
 import { sumsOf } from "../src/math/intro";
 import { checkT1 } from "./g5/check01";
 import { checkExtra1 } from "./g5/extra01";
+import { checkExtra2 } from "./g5/extra02";
 import ch113 from "../data/math/g5/1.1.3.json";
 import { mtExtra, mtThird } from "../src/math/g5/extra01";
 import { checkT2 } from "./g5/check02";
@@ -129,7 +130,7 @@ describe("Grade 5 chapters", () => {
   }, 7_200_000); // the full check (MATH_ALL=1) takes 25 to 45 minutes per grade
 
   it("the extra hard question and the levels' own third ones: 4 different answers, one right (worked out again)", () => {
-    const EXTRA: Record<string, ((q: Question, id: string) => boolean) | undefined> = { "1": checkExtra1 };
+    const EXTRA: Record<string, ((q: Question, id: string) => boolean) | undefined> = { "1": checkExtra1, "2": checkExtra2 };
     // 1.1.3 has its own maker outside G5; its extra and third questions are checked here all the same
     const own113 = { id: "g5-1.1.3", us: undefined, intro: ch113.intro, extra: mtExtra, third: mtThird };
     for (const c of [...CHECKED, own113]) {

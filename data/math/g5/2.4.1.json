@@ -6,12 +6,47 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Add decimals",
-      "text": "Line up the decimal points, so that each place is under the same place. Write zeros at the end so both numbers have the same places: 7.6 is 7.600. A whole number has its point after the ones: 45 is 45.000. Add from the right, and regroup when a place makes 10 or more. 7.6 plus 12.847 is 20.447. Two mistakes to avoid: lining up the last digits instead of the points, and forgetting to regroup. When one amount is more than another, find it first, then add both."
+      "heading": "The point is the anchor",
+      "text": "You already know how to add whole numbers: ones under ones, tens under tens. With decimals it is the same. There is only one more rule: put the points under each other. Then every digit is in the right place by itself.\nWhy does it matter? In 7.6 the 6 means tenths. In 12.847 the 7 means thousandths. You cannot add tenths and thousandths together, just as you cannot add dimes and pennies without changing them."
     },
     {
-      "heading": "Example",
-      "text": "Line up the points: 316.08 plus 287.956 is 604.036."
+      "heading": "Zeros help you",
+      "text": "7.6 has one place after the point, and 12.847 has three. Write zeros at the end so that both have three places: 7.600 and 12.847. These zeros do not change the number.\nA whole number has its point after the ones, even if you do not see it: 45 is 45.000."
+    },
+    {
+      "heading": "Example 1: 7.6 + 12.847",
+      "text": "1. Write 7.600 under 12.847, point under point.\n2. Thousandths: 7 and 0 are 7. Hundredths: 4 and 0 are 4.\n3. Tenths: 8 and 6 are 14. Write 4 and regroup 10 tenths as 1 whole.\n4. Ones: 2 and 7 and 1 are 10. Write 0 and regroup 1 ten. Tens: 1 and 1 are 2.\n7.6 + 12.847 = **20.447**",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Three numbers",
+      "text": "45 + 8.36 + 0.975\n1. Write them as 45.000, 8.360 and 0.975.\n2. Add from the right, place by place.\n45 + 8.36 + 0.975 = **54.335**",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: What went wrong?",
+      "text": "A student adds 7.6 and 12.847 and gets 12.923. What is the mistake?\n1. The student wrote the last digits under each other: the 6 of 7.6 under the 7 of 12.847. The points were not lined up.\n2. So 7.6 was added as if it were 0.076: 12.847 + 0.076 = 12.923.\nAn estimate shows the mistake at once. 8 and 13 are about 21, and 12.923 is far from it.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Each one is more than the one before",
+      "text": "A child saves $6.45 in week 1. In week 2 and in week 3 the child saves $0.85 more than in the week before. How much is that in three weeks?\n1. Week 2: 6.45 + 0.85 = 7.30.\n2. Week 3: 7.30 + 0.85 = 8.15.\n3. Together: 6.45 + 7.30 + 8.15 = **21.90** dollars.\nWrite down every week. The third one is $0.85 more than the second, not more than the first.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- Line up the points, not the last digits.\n- When a place makes 10 or more, regroup. Do not drop the 1.\n- 45 is 45.000, not 0.045.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Round to whole numbers and add in your head. Is your answer close to that?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Points under points.\n- Fill up with zeros at the end.\n- Add from the right and regroup.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -25,23 +60,23 @@
           "wrong": [
             {
               "option": "21.131",
-              "text": "That lines up the last digits, not the decimal points. Write 4.46 as 4.460 and line up the points: 20.685 + 4.460 = 25.145."
+              "text": "That lines up the last digits, not the decimal points. Write 4.46 as 4.460 and line up the points: 4.460 + 20.685 = 25.145."
             },
             {
               "option": "24.045",
-              "text": "That forgets to regroup: 10 in one place make 1 in the place to its left. Write 4.46 as 4.460 and line up the points: 20.685 + 4.460 = 25.145."
+              "text": "That forgets to regroup: 10 in one place make 1 in the place to its left. Write 4.46 as 4.460 and line up the points: 4.460 + 20.685 = 25.145."
             },
             {
               "option": "25.245",
-              "text": "That is 0.1 too much: check the tenths. Write 4.46 as 4.460 and line up the points: 20.685 + 4.460 = 25.145."
+              "text": "That is 0.1 too much: check the tenths. Write 4.46 as 4.460 and line up the points: 4.460 + 20.685 = 25.145."
             }
           ],
-          "right": "25.145. Write 4.46 as 4.460 and line up the points: 20.685 + 4.460 = 25.145."
+          "right": "25.145. Write 4.46 as 4.460 and line up the points: 4.460 + 20.685 = 25.145."
         },
         {
           "level": "easy",
           "points": 1,
-          "question": "What is 3.61 + 18?",
+          "question": "Find the sum: 3.61 + 18.",
           "answer": "21.61",
           "wrong": [
             {
@@ -125,23 +160,23 @@
         {
           "level": "hard",
           "points": 6,
-          "question": "A pen costs $2.13. A notebook costs $2.26 more than the pen. How much do the pen and the notebook cost in all?",
+          "question": "A cap costs $2.13. A scarf costs $2.26 more than the cap. How much do the cap and the scarf cost in all?",
           "answer": "$6.52",
           "wrong": [
             {
               "option": "$4.39",
-              "text": "That is only the second number; add both. The notebook costs $2.13 + $2.26 = $4.39; both: $2.13 + $4.39 = $6.52."
+              "text": "That is only the second amount; add both. The scarf costs $2.13 + $2.26 = $4.39; both: $2.13 + $4.39 = $6.52."
             },
             {
               "option": "$4.26",
-              "text": "That leaves out the extra $2.26. The notebook costs $2.13 + $2.26 = $4.39; both: $2.13 + $4.39 = $6.52."
+              "text": "That leaves out the extra $2.26. The scarf costs $2.13 + $2.26 = $4.39; both: $2.13 + $4.39 = $6.52."
             },
             {
               "option": "$8.78",
-              "text": "That adds $2.26 twice. The notebook costs $2.13 + $2.26 = $4.39; both: $2.13 + $4.39 = $6.52."
+              "text": "That adds $2.26 twice. The scarf costs $2.13 + $2.26 = $4.39; both: $2.13 + $4.39 = $6.52."
             }
           ],
-          "right": "$6.52. The notebook costs $2.13 + $2.26 = $4.39; both: $2.13 + $4.39 = $6.52."
+          "right": "$6.52. The scarf costs $2.13 + $2.26 = $4.39; both: $2.13 + $4.39 = $6.52."
         }
       ]
     }

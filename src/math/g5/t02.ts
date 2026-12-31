@@ -9,12 +9,17 @@
 // thousandths and in the hundreds, decimals with a given sum or difference (pairs, triples, the closest), missing
 // numbers and digits in addition and subtraction sentences, both sides equal, mixed addition and subtraction with
 // parentheses, which mistake (points not lined up, no regrouping, the smaller digit from the larger), and word problems
-// with money, scores, race times, and (2.6.1) distance, weight and liquid volume in Metric and US units. Introductions
-// write the operations in words; no decimal of an introduction is an answer. The wrong answers are the slips named.
+// with money, scores, race times, and (2.6.1) distance, weight and liquid volume in Metric and US units. The introductions
+// are in intro02.ts, the extra hard questions and the levels' own third ones in extra02.ts. The wrong answers are the slips
+// named.
 import { type GkChapter, int, pick, type Rnd, shuffled } from "../gk";
 import type { IntroPart, Level, Question } from "../course";
 import type { CountPic } from "../../render/art-count";
-import { by, C, type Cand, D3, d3q, Dp, form, type Gen, I, noBan, nq, Q6, re, type TCand, tq, vq, who } from "./shared";
+import { own, ownOne } from "../intro";
+import type { Thirds } from "../gk/shared";
+import { EXTRA2, EXTRA2_US, THIRD2, THIRD2_US } from "./extra02";
+import { INTRO2, INTRO2_US } from "./intro02";
+import { by, C, type Cand, D3, d3q, Dp, form, type Gen, mute, nq, Q6, re, type TCand, tq, vq, who } from "./shared";
 
 let US = false;
 /** places after the point of a number kept in thousandths */
@@ -126,8 +131,8 @@ const apStory: Gen = (rnd, level) => {
   const N = who(rnd), k = int(rnd, 0, 2);
   if (k === 0) {
     const a = dv(rnd, 2, 9, 2), c = partner(rnd, a, 0, 4), b = dv(rnd, 1, 9, 2), s = a + b + c;
-    return mq(level, `${N} buys a book for ${$(a)}, a pen for ${$(b)} and a card for ${$(c)}. How much does ${N} spend in all?`, s, [
-      [s - 1000, "That forgets the dollar made by the cents of the book and the card."], [a + c, "That leaves out the pen."], [s + 1000, "That is $1 too much."], [s - 100, "That is 10 cents too little."]],
+    return mq(level, `${N} buys a book for ${$(a)}, a ball for ${$(b)} and a card for ${$(c)}. How much does ${N} spend in all?`, s, [
+      [s - 1000, "That forgets the dollar made by the cents of the book and the card."], [a + c, "That leaves out the ball."], [s + 1000, "That is $1 too much."], [s - 100, "That is 10 cents too little."]],
     `${$(a)} + ${$(c)} = ${$(a + c)}, then ${$(a + c)} + ${$(b)} = ${$(s)}.`);
   }
   const [lo, p] = k === 1 ? [10, 2] : [8, 3], a = dv(rnd, lo, lo + 1, p), c = partner(rnd, a, lo - 1, lo), b = dv(rnd, lo, lo + 1, 2), s = a + b + c;
@@ -181,7 +186,7 @@ const cpWhich: Gen = (rnd, level) => {
 };
 const cpStory: Gen = (rnd, level) => {
   const N = who(rnd), [b, W, e] = below(rnd, 3, 15, 2), a = dv(rnd, W / 1000 + 2, W / 1000 + 20, 2), d = a - b;
-  const q = form(rnd, `${N} has ${$(a)} and spends ${$(b)} on a book. How much money is left?`, `${N} pays for a ${$(b)} game with ${$(a)}. How much change does ${N} get?`, `A coat costs ${$(a)}. ${N} has saved ${$(b)}. How much more does ${N} need?`);
+  const q = form(rnd, `${N} has ${$(a)} and spends ${$(b)} on a book. How much money is left?`, `A game costs ${$(a)} in one store and ${$(b)} in another one. How much cheaper is it in the second store?`, `A coat costs ${$(a)}. ${N} has saved ${$(b)}. How much more does ${N} need?`);
   return mq(level, q, d, [[a - W, `That subtracts ${$(W)} but forgets to add back ${$(e)}.`], [a - W - e, `That takes ${$(e)} away again instead of adding it back.`], [a + b, "That adds; this asks for a difference, so subtract."], ...near(d)],
     `${$(a)} − ${$(W)} = ${$(a - W)}; ${$(W)} is ${$(e)} more than ${$(b)}, so add it back: ${$(d)}.`);
 };
@@ -231,12 +236,17 @@ const prStory: Gen = (rnd, level) => {
 // ======================= 2.2.1 estimate sums and differences by rounding =======================
 const rd = (v: number, p: number) => { const u = 10 ** (3 - p); return Math.round(v / u) * u; };
 const PN = ["whole number", "tenth", "hundredth"];
+/** why an estimate is k steps of its place too great (less than 0: too small): numbers rounded the wrong way, if there are enough of them */
+const wrongWay = (nums: number[], ops: number[], p: number) => (k: number) => {
+  const can = nums.filter((v, i) => Math.sign(v - rd(v, p)) * (i ? ops[i - 1] : 1) === Math.sign(k)).length, n = Math.abs(k);
+  return can >= n ? `That rounds ${n === 1 ? "one number" : "two numbers"} the wrong way.` : `That is ${D3(n * 10 ** (3 - p))} too ${k > 0 ? "much" : "little"}: round each number, then ${ops.every((o) => o > 0) ? "add" : ops.every((o) => o < 0) ? "subtract" : "work"} again.`;
+};
 /** an estimate: each number rounded to p places, then added (+1) or subtracted (−1) as ops say */
 function estQ(rnd: Rnd, level: Level, question: string, nums: number[], ops: number[], p: number): Question {
   const u = 10 ** (3 - p), f = (g: (v: number) => number) => nums.reduce((t, v, i) => t + (i ? ops[i - 1] : 1) * g(v), 0);
-  const e = f((v) => rd(v, p)), exact = f((v) => v), sy = (i: number) => (ops[i - 1] > 0 ? "+" : "−");
+  const e = f((v) => rd(v, p)), exact = f((v) => v), off = wrongWay(nums, ops, p), sy = (i: number) => (ops[i - 1] > 0 ? "+" : "−");
   return d3q(level, question, e, [[exact, "That is the exact answer, not an estimate: round first."], ...shuffled(rnd, [
-    [f((v) => Math.floor(v / u) * u), "That drops the digits instead of rounding."], [f((v) => Math.ceil(v / u) * u), "That rounds every number up."], [e + u, "That rounds one number the wrong way."], [e - u, "That rounds one number the wrong way."]] as Cand[]), [e + 2 * u, "That rounds two numbers the wrong way."], [e - 2 * u, "That rounds two numbers the wrong way."]],
+    [f((v) => Math.floor(v / u) * u), "That drops the digits instead of rounding."], [f((v) => Math.ceil(v / u) * u), "That rounds every number up."], [e + u, off(1)], [e - u, off(-1)]] as Cand[]), [e + 2 * u, off(2)], [e - 2 * u, off(-2)]],
   `Rounded to the nearest ${PN[p]}: ${nums.map((v, i) => `${i ? ` ${sy(i)} ` : ""}${D3(rd(v, p))}`).join("")} = ${D3(e)}.`);
 }
 /** a number whose digit after place p is not 0, 4 or 5 (no near-ties) */
@@ -269,9 +279,10 @@ const erCheck: Gen = (rnd, level) => re(() => {
   const say = (y: boolean, x: number) => (y ? `Yes, it is close to ${D3(x)}` : `No, it should be about ${D3(x)}`);
   return tq(level, `${N} found ${D3(a)} ${add ? "+" : "−"} ${D3(b)} = ${D3(K)}. Round each number to the nearest whole number. Is ${N}'s answer reasonable?`, say(ok, E), [
     [say(!ok, E), ok ? `${D3(K)} is close to the estimate ${D3(E)}, so it is reasonable.` : `${D3(K)} is far from the estimate ${D3(E)}: the points were not lined up.`],
-    [say(ok, E + 1000), "That estimate rounds one number the wrong way."], [say(ok, E - 1000), "That estimate rounds one number the wrong way."]],
+    [say(ok, E + 1000), wrongWay([a, b], [add ? 1 : -1], 0)(1)], [say(ok, E - 1000), wrongWay([a, b], [add ? 1 : -1], 0)(-1)]],
   `${D3(rd(a, 0))} ${add ? "+" : "−"} ${D3(rd(b, 0))} = ${D3(E)}, and ${D3(K)} is ${ok ? "close to it" : "far from it"}.`);
 });
+const price = (l: number[], ops: number[], k: number) => wrongWay(l, ops, 0)(k).replace("number", "price").replace(/^That is 1 /, "That is $1 ");
 const erStory: Gen = (rnd, level) => re(() => {
   const N = who(rnd), r = (v: number) => rd(v, 0), w = (v: number) => `$${D3(v)}`;
   const a = rv(rnd, 5, 25, 2, 0), b = rv(rnd, 5, 25, 2, 0);
@@ -279,13 +290,13 @@ const erStory: Gen = (rnd, level) => re(() => {
     const c = rv(rnd, 3, 15, 2, 0), e = r(a) + r(b) + r(c), ex = a + b + c, t = [a, b, c].reduce((s, v) => s + Math.floor(v / 1000) * 1000, 0);
     if (ex % 1000 === 0) return undefined;
     return vq(level, `${N} buys a game for ${$(a)}, a book for ${$(b)} and a puzzle for ${$(c)}. Round each price to the nearest dollar. About how much does ${N} spend?`, w(e), [
-      [$(ex), "That is the exact cost, not an estimate: round each price first."], [w(t), "That drops the cents instead of rounding."], [w(e + 1000), "That rounds one price the wrong way."], [w(e - 1000), "That rounds one price the wrong way."]],
+      [$(ex), "That is the exact cost, not an estimate: round each price first."], [w(t), "That drops the cents instead of rounding."], [w(e + 1000), price([a, b, c], [1, 1], 1)], [w(e - 1000), price([a, b, c], [1, 1], -1)]],
     `${w(r(a))} + ${w(r(b))} + ${w(r(c))} = ${w(e)}.`);
   }
   const T = pick(rnd, [50, 60, 80, 100]) * 1000, e = T - r(a) - r(b), ex = T - a - b;
   if (ex <= 0 || ex % 1000 === 0) return undefined;
   return vq(level, `${N} has ${w(T)} and buys a jacket for ${$(a)} and shoes for ${$(b)}. Round each price to the nearest dollar. About how much money is left?`, w(e), [
-    [$(ex), "That is the exact amount, not an estimate: round each price first."], [w(r(a) + r(b)), "That is about how much is spent, not how much is left."], [w(e + 1000), "That rounds one price the wrong way."], [w(e - 1000), "That rounds one price the wrong way."]],
+    [$(ex), "That is the exact amount, not an estimate: round each price first."], [w(r(a) + r(b)), "That is about how much is spent, not how much is left."], [w(e + 1000), price([T, a, b], [-1, -1], 1)], [w(e - 1000), price([T, a, b], [-1, -1], -1)]],
   `${w(T)} − ${w(r(a))} − ${w(r(b))} = ${w(e)}.`);
 });
 
@@ -322,7 +333,7 @@ const ebStory: Gen = (rnd, level) => re(() => {
   if (rnd() < 0.5) {
     const e = bm(a) + bm(b), ex = a + b;
     if (ex === e) return undefined;
-    return vq(level, `${N} buys juice for ${$(a)} and a sandwich for ${$(b)}. Use benchmarks to estimate the total cost.`, m(e), [[m(ex), "That is the exact cost, not an estimate."], [m(rd(a, 0) + rd(b, 0)), "That rounds to whole dollars; benchmarks also use quarters and halves."], [m(e + 250), "That uses a benchmark one quarter off."], [m(e - 250), "That uses a benchmark one quarter off."]],
+    return vq(level, `${N} buys a salad for ${$(a)} and a sandwich for ${$(b)}. Use benchmarks to estimate the total cost.`, m(e), [[m(ex), "That is the exact cost, not an estimate."], [m(rd(a, 0) + rd(b, 0)), "That rounds to whole dollars; benchmarks also use quarters and halves."], [m(e + 250), "That uses a benchmark one quarter off."], [m(e - 250), "That uses a benchmark one quarter off."]],
       `${m(bm(a))} + ${m(bm(b))} = ${m(e)}.`);
   }
   const T = int(rnd, 12, 30) * 1000, e = T - bm(a), ex = T - a;
@@ -357,7 +368,7 @@ const abRegroup: Gen = (rnd, level) => {
   `${t} tenths = ${H(10 * t)} and ${h} hundredths = ${H(h)}; ${w} + ${H(10 * t)} + ${H(h)} = ${H(v)}.`);
 };
 const abThree: Gen = (rnd, level) => {
-  const [a, b] = abPair(rnd, 101, 170, 260), c = re(() => { const c = int(rnd, 105, 240); return c % 10 ? c : undefined; }), s = a + b + c;
+  const [a, b] = abPair(rnd, 101, 170, 260), c = re(() => { const c = int(rnd, 105, 240); return c % 10 && c !== a + b ? c : undefined; }), s = a + b + c;
   return d3q(level, form(rnd, `The model shows ${H(a)} + ${H(b)}. Then ${H(c)} more is added. What is the total?`, `Each square is one whole. Add ${H(c)} to the sum the model shows. What is the total?`), 10 * s, [
     [10 * (a + b), `That leaves out ${H(c)}.`], [10 * (a + c), "That leaves out the orange part."], [10 * (s - 100), "That leaves out one whole."], ...near(10 * s)],
   `${H(a)} + ${H(b)} = ${H(a + b)}, then ${H(a + b)} + ${H(c)} = ${H(s)}.`, { pic: addPic(a, b) });
@@ -410,11 +421,11 @@ const sbStory: Gen = (rnd, level) => {
 // ======================= 2.4.1 add decimal numbers =======================
 const adTh: Gen = (rnd, level) => {
   const [a, b] = re(() => { const a = dv(rnd, 1, 20, 3), b = dv(rnd, 1, 20, pick(rnd, [1, 2])); return noCarry(a, b) !== a + b ? [a, b] : undefined; }), s = a + b, [x, y] = rnd() < 0.5 ? [a, b] : [b, a];
-  return d3q(level, form(rnd, `What is ${D3(x)} + ${D3(y)}?`, `Add: ${D3(x)} + ${D3(y)}.`), s, [...slipsAdd(a, b), ...near(s)], `Write ${D3(b)} as ${Dp(b, 3)} and line up the points: ${Dp(a, 3)} + ${Dp(b, 3)} = ${D3(s)}.`);
+  return d3q(level, form(rnd, `What is ${D3(x)} + ${D3(y)}?`, `Add: ${D3(x)} + ${D3(y)}.`), s, [...slipsAdd(a, b), ...near(s)], `Write ${D3(b)} as ${Dp(b, 3)} and line up the points: ${Dp(x, 3)} + ${Dp(y, 3)} = ${D3(s)}.`);
 };
 const adWhole: Gen = (rnd, level) => {
   const W = int(rnd, 10, 60) * 1000, b = dv(rnd, 1, 9, pick(rnd, [2, 3])), s = W + b, [x, y] = rnd() < 0.5 ? [W, b] : [b, W];
-  return d3q(level, form(rnd, `What is ${D3(x)} + ${D3(y)}?`, `Add: ${D3(x)} + ${D3(y)}.`), s, [
+  return d3q(level, form(rnd, `Find the sum: ${D3(x)} + ${D3(y)}.`, `Add the whole number and the decimal: ${D3(x)} + ${D3(y)}.`), s, [
     [misAdd(W, b), `That puts ${D3(W)} after the point: a whole number's point is after its ones.`], [W / 10 + b, `That reads ${D3(W)} as ${D3(W / 10)}.`], ...near(s)],
   `${D3(W)} is ${Dp(W, pl(b))}; line up the points: ${Dp(W, pl(b))} + ${D3(b)} = ${D3(s)}.`);
 };
@@ -442,9 +453,9 @@ const adStory: Gen = (rnd, level) => {
   const [a, b] = k === 0 ? [dv(rnd, 8, 8, 3), dv(rnd, 0, 0, 2)] : k === 1 ? [dv(rnd, 30, 45, 2), dv(rnd, 1, 4, 3)] : [dv(rnd, 1, 9, 2), dv(rnd, 1, 5, 2)];
   const q = [`${N} scored ${D3(a)} on the beam and ${D3(b)} more than that on the floor. What is ${N}'s total for the two events?`,
     `${N} swam the first lap in ${D3(a)} seconds and the second lap in ${D3(b)} seconds more than the first. What was the total time for both laps?`,
-    `A pen costs ${$(a)}. A notebook costs ${$(b)} more than the pen. How much do the pen and the notebook cost in all?`][k], s = 2 * a + b;
-  const c: Cand[] = [[a + b, "That is only the second number; add both."], [2 * a, `That leaves out the extra ${k === 2 ? $(b) : D3(b)}.`], [2 * a + 2 * b, `That adds ${k === 2 ? $(b) : D3(b)} twice.`], ...near(s)], why = `The second is ${D3(a)} + ${D3(b)} = ${D3(a + b)}; both: ${D3(a)} + ${D3(a + b)} = ${D3(s)}.`;
-  return k === 2 ? mq(level, q, s, c, `The notebook costs ${$(a)} + ${$(b)} = ${$(a + b)}; both: ${$(a)} + ${$(a + b)} = ${$(s)}.`) : d3q(level, q, s, c, why);
+    `A cap costs ${$(a)}. A scarf costs ${$(b)} more than the cap. How much do the cap and the scarf cost in all?`][k], s = 2 * a + b;
+  const c: Cand[] = [[a + b, "That is only the second amount; add both."], [2 * a, `That leaves out the extra ${k === 2 ? $(b) : D3(b)}.`], [2 * a + 2 * b, `That adds ${k === 2 ? $(b) : D3(b)} twice.`], ...near(s)], why = `The second is ${D3(a)} + ${D3(b)} = ${D3(a + b)}; both: ${D3(a)} + ${D3(a + b)} = ${D3(s)}.`;
+  return k === 2 ? mq(level, q, s, c, `The scarf costs ${$(a)} + ${$(b)} = ${$(a + b)}; both: ${$(a)} + ${$(a + b)} = ${$(s)}.`) : d3q(level, q, s, c, why);
 };
 
 // ======================= 2.4.2 choose decimals with a particular sum =======================
@@ -520,7 +531,7 @@ const sdTh: Gen = (rnd, level) => {
 };
 const sdWhole: Gen = (rnd, level) => {
   const W = int(rnd, 10, 50) * 1000, b = dv(rnd, 1, 9, pick(rnd, [2, 3])), d = W - b;
-  return d3q(level, form(rnd, `Find the difference: ${D3(W)} − ${D3(b)}.`, `Subtract the decimal from the whole number: ${D3(W)} − ${D3(b)}.`), d, [[absDig(W, b), `That takes each digit of ${D3(b)} from a 0 the wrong way; regroup a whole first.`], [d - 1000, "That regroups one whole too many."], ...near(d)],
+  return d3q(level, form(rnd, `Find the difference: ${D3(W)} − ${D3(b)}.`, `Subtract the decimal from the whole number: ${D3(W)} − ${D3(b)}.`), d, [[absDig(W, b), "That takes the smaller digit from the larger one in each place. Regroup a whole first."], [d - 1000, "That regroups one whole too many."], ...near(d)],
     `${D3(W)} is ${Dp(W, pl(b))}; regroup and line up the points: ${Dp(W, pl(b))} − ${D3(b)} = ${D3(d)}.`);
 };
 const sdBig: Gen = (rnd, level) => {
@@ -543,7 +554,7 @@ const sdMistake: Gen = (rnd, level) => {
 };
 const sdStory: Gen = (rnd, level) => {
   const N = who(rnd), T = pick(rnd, [20, 50]) * 1000, a = dv(rnd, 2, T / 3000, 2), b = dv(rnd, 1, T / 4000, 2), d = T - a - b;
-  const q = form(rnd, `${N} pays for a ${$(a)} book and a ${$(b)} pen with a ${$(T)} bill. How much change does ${N} get?`, `${N} had ${$(T)}, spent ${$(a)} on lunch and ${$(b)} on a bus ticket. How much money is left?`);
+  const q = form(rnd, `${N} pays for a ${$(a)} book and a ${$(b)} ball with a ${$(T)} bill. How much change does ${N} get?`, `${N} had ${$(T)}, spent ${$(a)} on lunch and ${$(b)} on a bus ticket. How much money is left?`);
   return mq(level, q, d, [[T - a, `That takes away only ${$(a)}.`], [a + b, "That is the cost, not what is left."], [T - a + b, `That adds ${$(b)} instead of taking it away.`], ...near(d)], `${$(a)} + ${$(b)} = ${$(a + b)}; ${$(T)} − ${$(a + b)} = ${$(d)}.`);
 };
 
@@ -637,41 +648,41 @@ const asWhich: Gen = (rnd, level) => {
   `${A} − ${B} = ${D3(a - b)}, and ${D3(a - b)} + ${Cc} = ${D3(T)}.`);
 };
 const asStory: Gen = (rnd, level) => {
-  const N = who(rnd), a = dv(rnd, 10, 40, 2), b = dv(rnd, 5, 20, 2), c = dv(rnd, 3, 9, 2), x = a + b - c;
-  const q = form(rnd, `${N} had ${$(a)}, earned ${$(b)} and then spent ${$(c)}. How much money does ${N} have now?`, `A class fund had ${$(a)}. The class spent ${$(c)} on paint and then raised ${$(b)} at a bake sale. How much is in the fund now?`);
-  return mq(level, q, x, [[a + b + c, `That adds the ${$(c)} spent.`], [a - b - c, `That takes away the ${$(b)} earned.`], [a + b, `That leaves out the ${$(c)} spent.`], ...near(x)], `${$(a)} + ${$(b)} − ${$(c)} = ${$(x)}.`);
+  const N = who(rnd), a = dv(rnd, 10, 40, 2), b = dv(rnd, 5, 20, 2), c = dv(rnd, 3, 9, 2), x = a + b - c, k = rnd() < 0.5, got = k ? "earned" : "raised";
+  const q = k ? `${N} had ${$(a)}, earned ${$(b)} and then spent ${$(c)}. How much money does ${N} have now?` : `A class fund had ${$(a)}. The class spent ${$(c)} on paint and then raised ${$(b)} at a bake sale. How much is in the fund now?`;
+  return mq(level, q, x, [[a + b + c, `That adds the ${$(c)} spent.`], [a - b - c, `That takes away the ${$(b)} ${got}.`], [a + b, `That leaves out the ${$(c)} spent.`], ...near(x)], k ? `${$(a)} + ${$(b)} − ${$(c)} = ${$(x)}.` : `${$(a)} − ${$(c)} + ${$(b)} = ${$(x)}.`);
 };
 
 // ======================= 2.6.1 word problems (Metric and US) =======================
 const UN = () => (US ? { d: "miles", m: "pounds", l: "gallons" } : { d: "kilometers", m: "kilograms", l: "liters" });
 const wpTotal: Gen = (rnd, level) => {
   const u = UN(), N = who(rnd), [a, b] = re(() => { const a = dv(rnd, 2, 25, pick(rnd, [1, 2])), b = dv(rnd, 1, 25, 3); return noCarry(a, b) !== a + b ? [a, b] : undefined; }), s = a + b;
-  const q = form(rnd, `${N} biked ${D3(a)} ${u.d} on Saturday and ${D3(b)} ${u.d} on Sunday. How far did ${N} bike in all?`, `A bag of apples weighs ${D3(a)} ${u.m} and a bag of pears weighs ${D3(b)} ${u.m}. What is the total weight?`, `A pot holds ${D3(a)} ${u.l} of soup and a jug holds ${D3(b)} ${u.l} of juice. How much liquid is that in all?`);
+  const q = form(rnd, `${N} biked ${D3(a)} ${u.d} on Saturday and ${D3(b)} ${u.d} on Sunday. How many ${u.d} did ${N} bike in all?`, `A bag of apples weighs ${D3(a)} ${u.m} and a bag of pears weighs ${D3(b)} ${u.m}. How many ${u.m} is that in all?`, `One barrel holds ${D3(a)} ${u.l} of water and another one holds ${D3(b)} ${u.l}. How many ${u.l} is that in all?`);
   return d3q(level, q, s, [...slipsAdd(a, b), [Math.abs(a - b), "That subtracts; in all means add."], ...near(s)], `${D3(a)} + ${D3(b)} = ${D3(s)}.`);
 };
 const wpLeft: Gen = (rnd, level) => {
   const u = UN(), N = who(rnd), [a, b] = re(() => { const a = dv(rnd, 10, 40, pick(rnd, [1, 2])), b = dv(rnd, 2, 9, 3); return absDig(a, b) !== a - b ? [a, b] : undefined; }), d = a - b;
-  const q = form(rnd, `A tank had ${D3(a)} ${u.l} of water. ${N} used ${D3(b)} ${u.l}. How much water is left?`, `${N} has ${D3(a)} ${u.m} of flour and uses ${D3(b)} ${u.m} for bread. How much flour is left?`, `A trail is ${D3(a)} ${u.d} long. ${N} has hiked ${D3(b)} ${u.d}. How far does ${N} still have to go?`);
+  const q = form(rnd, `A tank had ${D3(a)} ${u.l} of water. ${N} used ${D3(b)} ${u.l}. How many ${u.l} of water are left?`, `A bakery has ${D3(a)} ${u.m} of flour and uses ${D3(b)} ${u.m} for bread. How many ${u.m} of flour are left?`, `A trail is ${D3(a)} ${u.d} long. ${N} has hiked ${D3(b)} ${u.d}. How many ${u.d} does ${N} still have to go?`);
   return d3q(level, q, d, [...slipsSub(a, b), [a + b, "That adds; what is left is a difference."], ...near(d)], `${D3(a)} − ${D3(b)} = ${D3(d)}.`);
 };
 const wpCompare: Gen = (rnd, level) => {
   const u = UN(), [N, M] = two(rnd), [a, b] = re(() => { const a = dv(rnd, 5, 20, pick(rnd, [1, 3])), b = dv(rnd, 2, a / 1000 - 1, 2); return absDig(a, b) !== a - b ? [a, b] : undefined; }), d = a - b;
-  const q = form(rnd, `${N}'s backpack weighs ${D3(a)} ${u.m}. ${M}'s backpack weighs ${D3(b)} ${u.m}. How much heavier is ${N}'s backpack?`, `${N} ran ${D3(a)} ${u.d} and ${M} ran ${D3(b)} ${u.d}. How much farther did ${N} run?`, `A red bucket holds ${D3(a)} ${u.l} and a blue bucket holds ${D3(b)} ${u.l}. How much more does the red bucket hold?`);
+  const q = form(rnd, `${N}'s suitcase weighs ${D3(a)} ${u.m}. ${M}'s suitcase weighs ${D3(b)} ${u.m}. How many ${u.m} heavier is ${N}'s suitcase?`, `${N} ran ${D3(a)} ${u.d} and ${M} ran ${D3(b)} ${u.d}. How many ${u.d} farther did ${N} run?`, `A red tub holds ${D3(a)} ${u.l} and a blue tub holds ${D3(b)} ${u.l}. How many more ${u.l} does the red tub hold?`);
   return d3q(level, q, d, [...slipsSub(a, b), [a + b, "That adds; comparing means subtract."], ...near(d)], `${D3(a)} − ${D3(b)} = ${D3(d)}.`);
 };
 const wpTwoStep: Gen = (rnd, level) => {
   const u = UN(), N = who(rnd), a = dv(rnd, 2, 12, 2), b = dv(rnd, 0, 3, 3), s = 2 * a + b;
-  const q = form(rnd, `${N} ran ${D3(a)} ${u.d} on Monday and ${D3(b)} ${u.d} more than that on Tuesday. How far did ${N} run on both days?`, `A small box weighs ${D3(a)} ${u.m}. A big box weighs ${D3(b)} ${u.m} more than the small box. What do the two boxes weigh in all?`);
+  const q = form(rnd, `${N} ran ${D3(a)} ${u.d} on Monday and ${D3(b)} ${u.d} more than that on Tuesday. How many ${u.d} did ${N} run on the two days together?`, `A small box weighs ${D3(a)} ${u.m}. A big box weighs ${D3(b)} ${u.m} more than the small box. How many ${u.m} do the two boxes weigh in all?`);
   return d3q(level, q, s, [[a + b, "That is only the second amount; add both."], [2 * a, `That leaves out the extra ${D3(b)}.`], [2 * a + 2 * b, `That adds ${D3(b)} twice.`], ...near(s)], `The second is ${D3(a)} + ${D3(b)} = ${D3(a + b)}; both: ${D3(a)} + ${D3(a + b)} = ${D3(s)}.`);
 };
 const wpThree: Gen = (rnd, level) => {
   const u = UN(), a = dv(rnd, 30, 80, 1), b = dv(rnd, 5, 20, 2), c = dv(rnd, 2, 15, 3), x = a - b + c;
-  const q = form(rnd, `A tank holds ${D3(a)} ${u.l} of water. ${D3(b)} ${u.l} leak out, then ${D3(c)} ${u.l} are added. How much water is in the tank now?`, `A cart carries ${D3(a)} ${u.m} of sand. It drops off ${D3(b)} ${u.m} and then picks up ${D3(c)} ${u.m}. How much sand does the cart carry now?`);
+  const q = form(rnd, `A tank holds ${D3(a)} ${u.l} of water. ${D3(b)} ${u.l} leak out, then ${D3(c)} ${u.l} are added. How many ${u.l} of water are in the tank now?`, `A cart carries ${D3(a)} ${u.m} of sand. It drops off ${D3(b)} ${u.m} and then picks up ${D3(c)} ${u.m}. How many ${u.m} of sand does the cart carry now?`);
   return d3q(level, q, x, [[a - b - c, `That takes away the ${D3(c)} added.`], [a + b + c, `That adds the ${D3(b)} taken away.`], [a - b, `That leaves out the ${D3(c)} added.`], ...near(x)], `${D3(a)} − ${D3(b)} = ${D3(a - b)}, then ${D3(a - b)} + ${D3(c)} = ${D3(x)}.`);
 };
 const wpModel: Gen = (rnd, level) => {
   const u = UN(), [N, M] = two(rnd), a = dv(rnd, 2, 9, 2), b = dv(rnd, 2, 9, 1), c = dv(rnd, 3, (a + b) / 1000 - 1, 3), x = a + b - c;
-  const q = form(rnd, `${N} walked ${D3(a)} ${u.d} in the morning and ${D3(b)} ${u.d} in the afternoon. ${M} walked ${D3(c)} ${u.d} in all. How much farther did ${N} walk than ${M}?`, `Two bags of rice weigh ${D3(a)} ${u.m} and ${D3(b)} ${u.m}. A bag of beans weighs ${D3(c)} ${u.m}. How much more do the two bags of rice weigh than the beans?`);
+  const q = form(rnd, `${N} walked ${D3(a)} ${u.d} in the morning and ${D3(b)} ${u.d} in the afternoon. ${M} walked ${D3(c)} ${u.d} in all. How many ${u.d} farther did ${N} walk than ${M}?`, `Two bags of rice weigh ${D3(a)} ${u.m} and ${D3(b)} ${u.m}. A bag of beans weighs ${D3(c)} ${u.m}. How many more ${u.m} do the two bags of rice weigh than the beans?`);
   return d3q(level, q, x, [[a + b, "That is only the first total; then subtract."], [a + b + c, `That adds ${D3(c)} instead of taking it away.`], [Math.abs(a - c) || b, "That leaves out one of the first two amounts."], ...near(x)], `${D3(a)} + ${D3(b)} = ${D3(a + b)}, then ${D3(a + b)} − ${D3(c)} = ${D3(x)}.`);
 };
 
@@ -693,32 +704,15 @@ const T2 = {
   wp: Q6(wpTotal, wpLeft, wpCompare, wpTwoStep, wpThree, wpModel),
 };
 
-
-// ---- the introductions: operations in words, their own numbers; none of their decimals is an answer ----
-const wpIntro = (u: { m: string; l: string }) => I("Model with math", `To solve a word problem, decide what is added and what is subtracted, then write an equation. Parts put together are added: in all, total, both. Taking away and comparing are subtracting: left, still to go, how much farther or heavier. Some problems have two steps. If a bag weighs 2.4 ${u.m} and another weighs 0.75 ${u.m} more than it, the second weighs 3.15 ${u.m}, and both weigh 5.55 ${u.m}. When one total is compared with another amount, find the total first, then subtract. Line up the points, and estimate to check that the answer makes sense.`, `A tank has 46.5 ${u.l}; 8.75 ${u.l} leak out and 12.3 ${u.l} are added: 46.5 minus 8.75 plus 12.3 is 50.05 ${u.l}.`);
-const IM: Record<keyof typeof T2, IntroPart[]> = {
-  ap: I("Add three decimals with properties", "The Commutative Property says you can add numbers in any order: it changes the order of the addends. The Associative Property says you can group them in any way: it moves only the parentheses. The sum stays the same. Use them to add in your head: look for two numbers whose parts after the point make a whole number, add those first, then add the rest. For 6.37 plus 4.8 plus 2.63, add 6.37 and 2.63 first: 37 and 63 hundredths make 1 whole, so the pair makes 9, and 9 plus 4.8 is 13.8. With four numbers, make two pairs. A missing number in such an equation is the one not yet on its side.", "1.785 plus 3.6 plus 0.215: 1.785 and 0.215 make 2, and 2 plus 3.6 is 5.6."),
-  cp: I("Compensation", "Compensation makes one number easy, then fixes the answer. To add 5.96 plus 3.47, add 0.04 to 5.96 to make 6, and take 0.04 from 3.47: 6 plus 3.43 is 9.43. The sum stays the same because what you add to one number you take from the other. To subtract, add the same amount to both numbers: the difference stays the same, so 8.25 minus 3.97 is 8.28 minus 4, which is 4.28. Or subtract 4, then add back the 0.03 you took away too many. Money works the same way: $9.98 is 2 cents less than $10.", "12.6 minus 4.995: subtract 5 to get 7.6, then add back 0.005: 7.605."),
-  pr: I("Properties of addition", "Properties let you change the order and the grouping of addends without changing the sum. Commutative: 2.4 plus 5.17 is the same as 5.17 plus 2.4. Associative: the parentheses can move, so 2.4 plus (5.17 plus 1.6) is (2.4 plus 5.17) plus 1.6. Subtraction has neither property: 5.17 minus 2.4 is not 2.4 minus 5.17. Moving the point changes a number: 2.4 is not 0.24. To add a long list, find the pairs that make whole numbers: 14 plus 2.3 plus 6 plus 0.7 is 20 plus 3, which is 23. Check another person's sum by finding it yourself.", "0.875 plus 2.6 plus 0.125 plus 1.4 is 1 plus 4, which is 5."),
-  er: I("Estimate by rounding", "An estimate tells about how much a sum or a difference is. Round each number first, then add or subtract the rounded numbers. To the nearest whole number, look at the tenths: 5 or more rounds up. To the nearest tenth, look at the hundredths. 46.72 plus 18.39 is about 47 plus 18, which is 65. 9.468 minus 3.734 is about 9.5 minus 3.7, which is 5.8. An estimate checks an answer: if an exact answer is far from it, look for a mistake, such as points not lined up. For prices, round to the nearest dollar.", "$24.39 plus $5.81 is about $24 plus $6, which is $30."),
-  eb: I("Estimate with benchmarks", "Benchmarks are easy numbers: whole numbers, and the quarter, half and three quarters between them (0.25, 0.5 and 0.75 past a whole). Replace each number with the benchmark it is closest to, then add or subtract. 4.27 is close to 4.25 and 1.74 is close to 1.75, so 4.27 plus 1.74 is about 6. 7.52 minus 2.23 is about 7.5 minus 2.25, which is 5.25. A benchmark can be closer than the nearest whole number or tenth: 3.26 rounds to 3.3, but its benchmark is 3.25. The exact answer is not the estimate.", "0.48 plus 0.77 plus 2.02 is about 0.5 plus 0.75 plus 2, which is 3.25."),
-  ab: I("Add with blocks", "In these models each square is one whole, each strip is a tenth and each small square is a hundredth. The blue part is the first number and the orange part is the number added. Count whole squares, then strips, then small squares. Ten small squares make one strip, and ten strips make one whole: regroup them. 1 whole, 13 tenths and 16 hundredths is 1 plus 1.3 plus 0.16, which is 2.46. To find how much more to shade, count up from what is shaded to the number you want. Each square can also stand for $1.", "1.56 blue plus 0.78 orange is 2.34: 14 hundredths make 1 tenth and 4 hundredths."),
-  sb: I("Subtract with blocks", "The shaded squares show the first number. The crossed-out part is taken away, and what is shaded but not crossed out is the difference. When there are not enough hundredths, regroup: 1 tenth is 10 hundredths, and 1 whole is 10 tenths. So 4.3 is also 4 wholes, 2 tenths and 10 hundredths, and 6 is 5 wholes, 9 tenths and 10 hundredths. To find how much to cross out, subtract what should be left from what is shaded. Each square can also stand for $1.", "2.15 minus 0.68: regroup, and 1.47 is left."),
-  ad: I("Add decimals", "Line up the decimal points, so that each place is under the same place. Write zeros at the end so both numbers have the same places: 7.6 is 7.600. A whole number has its point after the ones: 45 is 45.000. Add from the right, and regroup when a place makes 10 or more. 7.6 plus 12.847 is 20.447. Two mistakes to avoid: lining up the last digits instead of the points, and forgetting to regroup. When one amount is more than another, find it first, then add both.", "Line up the points: 316.08 plus 287.956 is 604.036."),
-  cs: I("Find a sum", "To find two numbers with a given sum, add the pairs and compare with the target. Look at the last places first: 2.46 and 3.84 end in 6 and 4, which make 10 hundredths, and their sum is 6.3. To find the number that adds to another to make a target, subtract: 9.2 minus 3.66 is 5.54. For three numbers, pick two, then find the third. For a price, take each known price from the total. The closest sum is the one with the smallest distance from the target.", "Which pair makes 8? 2.375 and 5.625, because 375 and 625 thousandths make a whole."),
-  ca: I("Complete addition sentences", "A blank in an addition sentence is a missing part. To find it, subtract the known part from the sum: in 4.18 plus a blank equals 9.5, the blank is 9.5 minus 4.18, which is 5.32. With three parts, subtract both known parts. When both sides are sums, they are equal: find the left sum, then subtract the known number on the right. For a missing digit, try a digit and add to check.", "2.7 plus 0.65 equals a blank plus 1.2: the left side is 3.35, so the blank is 2.15."),
-  sd: I("Subtract decimals", "Line up the decimal points and write zeros at the end so both numbers have the same places: 9 is 9.000. Subtract from the right. When a digit on top is smaller, regroup 1 from the place to its left. 9 minus 2.375 is 6.625. Two mistakes to avoid: lining up the last digits, and taking the smaller digit from the larger in each place. To subtract two numbers, subtract one, then the other. Check by adding the difference to the number you took away.", "504.2 minus 168.75: line up the points, 504.20 minus 168.75 is 335.45."),
-  cd: I("Find a difference", "The difference of two numbers is the greater minus the smaller. To find two numbers with a given difference, subtract pairs and compare. A number 1.25 less than 6.4 is 6.4 minus 1.25, which is 5.15; 1.25 greater is 6.4 plus 1.25, which is 7.65. When two numbers differ by an amount, either one can be the greater: a time 0.4 seconds different from 12.3 seconds is 11.9 or 12.7 seconds. The closest difference has the smallest distance from the target.", "4.625 and 2.5 have a difference of 2.125."),
-  ss: I("Complete subtraction sentences", "In a subtraction sentence the first number is the whole, the number taken away is a part, and the difference is the other part. If the whole is missing, add the two parts: a blank minus 2.6 equals 4.75 means the blank is 7.35. If the part taken away is missing, subtract the difference from the whole: 8.1 minus a blank equals 3.45 means the blank is 4.65. When the other side is a sum or a difference, work it out first. For a missing digit, try a digit and check.", "9.2 minus a blank equals 1.5 plus 2.25: the right side is 3.75, so the blank is 5.45."),
-  as: I("Add and subtract", "With only adding and subtracting, work from left to right: 7.5 minus 2.25 plus 1.6 is 5.25 plus 1.6, which is 6.85. Do not add 2.25 and 1.6 first: that subtracts 1.6 too. Parentheses come first: 7.5 minus (2.25 plus 1.6) is 7.5 minus 3.85, which is 3.65. Line up the points at every step. In a story, money earned or raised is added and money spent is subtracted.", "10.4 plus 3.75 minus 6.08 is 14.15 minus 6.08, which is 8.07."),
-  wp: wpIntro({ m: "kilograms", l: "liters" }),
-};
-const IU = wpIntro({ m: "pounds", l: "gallons" });
-
 let J = 30;
-const CH = (id: string, k: keyof typeof T2): GkChapter => { J++; return C(id, IM[k], noBan(IM[k], by(J, T2[k]))); };
+type Key = keyof typeof T2;
+const one = (intro: IntroPart[], f: (rnd: Rnd) => Question) => ownOne(intro, (rnd) => mute(f(rnd)));
+const more = (intro: IntroPart[], extra: (rnd: Rnd) => Question, third?: Thirds) => ({ extra: one(intro, extra), ...(third ? { third: Object.fromEntries(Object.entries(third).map(([l, f]) => [l, one(intro, f)])) } : {}) });
+/** A chapter: its introduction (intro02.ts), its questions without those the introduction works out, its extra ones (extra02.ts). */
+const CH = (id: string, k: Key): GkChapter => { J++; const i = INTRO2[k]; return { ...C(id, i, own(i, by(J, T2[k]))), ...more(i, EXTRA2[k], THIRD2[k]) }; };
 const usQuiz = (quiz: GkChapter["quiz"]): GkChapter["quiz"] => (rnd) => { US = true; try { return quiz(rnd); } finally { US = false; } };
-const CU = (id: string, k: keyof typeof T2): GkChapter => { J++; return { ...C(id, IM[k], noBan(IM[k], by(J, T2[k]))), us: { intro: IU, quiz: C(id, IU, usQuiz(noBan(IU, by(J + 3, T2[k])))).quiz } }; };
+/** The same with a US version. */
+const CU = (id: string, k: Key): GkChapter => { const m = CH(id, k), i = INTRO2_US; return { ...m, us: { intro: i, quiz: C(id, i, usQuiz(own(i, by(J + 3, T2[k])))).quiz, ...more(i, EXTRA2_US, THIRD2_US) } }; };
 
 export const CHAPTERS: GkChapter[] = [
   CH("2.1.1", "ap"), CH("2.1.2", "cp"), CH("2.1.3", "pr"),

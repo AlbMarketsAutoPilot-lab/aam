@@ -6,12 +6,51 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Model with math",
-      "text": "To solve a word problem, decide what is added and what is subtracted, then write an equation. Parts put together are added: in all, total, both. Taking away and comparing are subtracting: left, still to go, how much farther or heavier. Some problems have two steps. If a bag weighs 2.4 kilograms and another weighs 0.75 kilograms more than it, the second weighs 3.15 kilograms, and both weigh 5.55 kilograms. When one total is compared with another amount, find the total first, then subtract. Line up the points, and estimate to check that the answer makes sense."
+      "heading": "From a story to an equation",
+      "text": "A word problem is a small story with a question at the end. The calculation is often the easy part. The hard part is to find out what happens in the story. For that you need a plan."
     },
     {
-      "heading": "Example",
-      "text": "A tank has 46.5 liters; 8.75 liters leak out and 12.3 liters are added: 46.5 minus 8.75 plus 12.3 is 50.05 liters."
+      "heading": "A plan in four steps",
+      "text": "1. Read the whole story. What do you know? What is asked?\n2. Draw it. A bar for each amount is enough.\n3. Write an equation and solve it. Line up the points.\n4. Look back. Is the answer sensible, and does it answer the question?"
+    },
+    {
+      "heading": "Add or subtract?",
+      "text": "- Parts are put together: add. How much is it in all?\n- A part is taken away: subtract. How much is left, or how far is it still?\n- Two amounts are compared: subtract. How much heavier, how much farther?\nDo not trust one single word. \"More\" can mean add or subtract. \"She has 2 more than I\" tells about her, so you add to find hers. \"How many more does she have?\" asks for the difference, so you subtract."
+    },
+    {
+      "heading": "Example 1: What is left?",
+      "text": "A tank had 36.5 liters of water. A farmer used 7.625 liters. How many liters are left?\n1. A part is taken away, so subtract.\n2. Give both numbers three places: 36.500 and 7.625.\n3. 36.5 − 7.625 = **28.875** liters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Two steps",
+      "text": "A small sack weighs 4.85 kilograms. A big sack weighs 1.375 kilograms more. How many kilograms do they weigh together?\n1. First find the big sack: 4.85 + 1.375 = 6.225 kilograms.\n2. Now add both sacks: 4.85 + 6.225 = **11.075** kilograms.\nThe 1.375 is not a sack. It only tells how much heavier the big sack is.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Out and in",
+      "text": "A cart carries 50.4 kilograms of sand. It drops off 12.75 kilograms and then picks up 3.625 kilograms.\n1. Follow the story in its order: first take away, then add.\n2. 50.4 − 12.75 = 37.65\n3. 37.65 + 3.625 = **41.275** kilograms",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: How much more fits?",
+      "text": "A shelf can hold 40 kilograms. A box on it weighs 9.75 kilograms, and a second box is 2.125 kilograms lighter. How many more kilograms can the shelf hold?\n1. The second box: 9.75 − 2.125 = 7.625 kilograms.\n2. Both boxes: 9.75 + 7.625 = 17.375 kilograms.\n3. What is still free: 40 − 17.375 = **22.625** kilograms.\nThe question asks about the shelf, so the weight of the boxes is not yet the answer. Always read the question once more at the end.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- \"2.125 kilograms lighter\" is not the weight of the box. It is a difference.\n- Do not stop after the first step. Ask: is this what the question wants?\n- Line up the points, not the last digits. 40 is 40.000.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Round every number to a whole number and go through the story again. In example 4 that is 10 and 8 on a shelf for 40, so about 22 kilograms are free. Then put your answer into the story and see if everything fits.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Find out what happens: put together, take away or compare.\n- When an amount is told by a comparison, find that amount first.\n- Estimate, and read the question again at the end.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -20,7 +59,7 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "Sam biked 24.52 kilometers on Saturday and 4.094 kilometers on Sunday. How far did Sam bike in all?",
+          "question": "Sam biked 24.52 kilometers on Saturday and 4.094 kilometers on Sunday. How many kilometers did Sam bike in all?",
           "answer": "28.614",
           "wrong": [
             {
@@ -41,7 +80,7 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "A tank had 29.8 liters of water. Tao used 7.512 liters. How much water is left?",
+          "question": "A tank had 29.8 liters of water. Tao used 7.512 liters. How many liters of water are left?",
           "answer": "22.288",
           "wrong": [
             {
@@ -62,7 +101,7 @@
         {
           "level": "medium",
           "points": 3,
-          "question": "A red bucket holds 20.5 liters and a blue bucket holds 9.01 liters. How much more does the red bucket hold?",
+          "question": "A red tub holds 20.5 liters and a blue tub holds 9.01 liters. How many more liters does the red tub hold?",
           "answer": "11.49",
           "wrong": [
             {
@@ -83,7 +122,7 @@
         {
           "level": "medium",
           "points": 3,
-          "question": "A small box weighs 10.45 kilograms. A big box weighs 1.388 kilograms more than the small box. What do the two boxes weigh in all?",
+          "question": "A small box weighs 10.45 kilograms. A big box weighs 1.388 kilograms more than the small box. How many kilograms do the two boxes weigh in all?",
           "answer": "22.288",
           "wrong": [
             {
@@ -104,7 +143,7 @@
         {
           "level": "hard",
           "points": 6,
-          "question": "A tank holds 30.6 liters of water. 9.87 liters leak out, then 5.686 liters are added. How much water is in the tank now?",
+          "question": "A tank holds 30.6 liters of water. 9.87 liters leak out, then 5.686 liters are added. How many liters of water are in the tank now?",
           "answer": "26.416",
           "wrong": [
             {
@@ -125,7 +164,7 @@
         {
           "level": "hard",
           "points": 6,
-          "question": "Mei walked 7.61 kilometers in the morning and 4.6 kilometers in the afternoon. Tao walked 3.162 kilometers in all. How much farther did Mei walk than Tao?",
+          "question": "Mei walked 7.61 kilometers in the morning and 4.6 kilometers in the afternoon. Tao walked 3.162 kilometers in all. How many kilometers farther did Mei walk than Tao?",
           "answer": "9.048",
           "wrong": [
             {
@@ -149,12 +188,51 @@
   "us": {
     "intro": [
       {
-        "heading": "Model with math",
-        "text": "To solve a word problem, decide what is added and what is subtracted, then write an equation. Parts put together are added: in all, total, both. Taking away and comparing are subtracting: left, still to go, how much farther or heavier. Some problems have two steps. If a bag weighs 2.4 pounds and another weighs 0.75 pounds more than it, the second weighs 3.15 pounds, and both weigh 5.55 pounds. When one total is compared with another amount, find the total first, then subtract. Line up the points, and estimate to check that the answer makes sense."
+        "heading": "From a story to an equation",
+        "text": "A word problem is a small story with a question at the end. The calculation is often the easy part. The hard part is to find out what happens in the story. For that you need a plan."
       },
       {
-        "heading": "Example",
-        "text": "A tank has 46.5 gallons; 8.75 gallons leak out and 12.3 gallons are added: 46.5 minus 8.75 plus 12.3 is 50.05 gallons."
+        "heading": "A plan in four steps",
+        "text": "1. Read the whole story. What do you know? What is asked?\n2. Draw it. A bar for each amount is enough.\n3. Write an equation and solve it. Line up the points.\n4. Look back. Is the answer sensible, and does it answer the question?"
+      },
+      {
+        "heading": "Add or subtract?",
+        "text": "- Parts are put together: add. How much is it in all?\n- A part is taken away: subtract. How much is left, or how far is it still?\n- Two amounts are compared: subtract. How much heavier, how much farther?\nDo not trust one single word. \"More\" can mean add or subtract. \"She has 2 more than I\" tells about her, so you add to find hers. \"How many more does she have?\" asks for the difference, so you subtract."
+      },
+      {
+        "heading": "Example 1: What is left?",
+        "text": "A tank had 45.5 gallons of water. A farmer used 7.625 gallons. How many gallons are left?\n1. A part is taken away, so subtract.\n2. Give both numbers three places: 45.500 and 7.625.\n3. 45.5 − 7.625 = **37.875** gallons.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: Two steps",
+        "text": "A small sack weighs 4.85 pounds. A big sack weighs 1.375 pounds more. How many pounds do they weigh together?\n1. First find the big sack: 4.85 + 1.375 = 6.225 pounds.\n2. Now add both sacks: 4.85 + 6.225 = **11.075** pounds.\nThe 1.375 is not a sack. It only tells how much heavier the big sack is.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: Out and in",
+        "text": "A cart carries 50.4 pounds of sand. It drops off 12.75 pounds and then picks up 3.625 pounds.\n1. Follow the story in its order: first take away, then add.\n2. 50.4 − 12.75 = 37.65\n3. 37.65 + 3.625 = **41.275** pounds",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: How much more fits?",
+        "text": "A shelf can hold 40 pounds. A box on it weighs 9.75 pounds, and a second box is 2.125 pounds lighter. How many more pounds can the shelf hold?\n1. The second box: 9.75 − 2.125 = 7.625 pounds.\n2. Both boxes: 9.75 + 7.625 = 17.375 pounds.\n3. What is still free: 40 − 17.375 = **22.625** pounds.\nThe question asks about the shelf, so the weight of the boxes is not yet the answer. Always read the question once more at the end.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "- \"2.125 pounds lighter\" is not the weight of the box. It is a difference.\n- Do not stop after the first step. Ask: is this what the question wants?\n- Line up the points, not the last digits. 40 is 40.000.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Round every number to a whole number and go through the story again. In example 4 that is 10 and 8 on a shelf for 40, so about 22 pounds are free. Then put your answer into the story and see if everything fits.",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Find out what happens: put together, take away or compare.\n- When an amount is told by a comparison, find that amount first.\n- Estimate, and read the question again at the end.",
+        "kind": "sum"
       }
     ],
     "sets": [
@@ -163,7 +241,7 @@
           {
             "level": "easy",
             "points": 1,
-            "question": "A bag of apples weighs 20.85 pounds and a bag of pears weighs 10.738 pounds. What is the total weight?",
+            "question": "A bag of apples weighs 20.85 pounds and a bag of pears weighs 10.738 pounds. How many pounds is that in all?",
             "answer": "31.588",
             "wrong": [
               {
@@ -184,7 +262,7 @@
           {
             "level": "easy",
             "points": 1,
-            "question": "A trail is 35.65 miles long. Tao has hiked 6.298 miles. How far does Tao still have to go?",
+            "question": "A trail is 35.65 miles long. Tao has hiked 6.298 miles. How many miles does Tao still have to go?",
             "answer": "29.352",
             "wrong": [
               {
@@ -205,7 +283,7 @@
           {
             "level": "medium",
             "points": 3,
-            "question": "Lea's backpack weighs 16.275 pounds. Sam's backpack weighs 15.73 pounds. How much heavier is Lea's backpack?",
+            "question": "Lea's suitcase weighs 16.275 pounds. Sam's suitcase weighs 15.73 pounds. How many pounds heavier is Lea's suitcase?",
             "answer": "0.545",
             "wrong": [
               {
@@ -226,7 +304,7 @@
           {
             "level": "medium",
             "points": 3,
-            "question": "Sam ran 7.16 miles on Monday and 3.277 miles more than that on Tuesday. How far did Sam run on both days?",
+            "question": "Sam ran 7.16 miles on Monday and 3.277 miles more than that on Tuesday. How many miles did Sam run on the two days together?",
             "answer": "17.597",
             "wrong": [
               {
@@ -247,7 +325,7 @@
           {
             "level": "hard",
             "points": 6,
-            "question": "A cart carries 36.5 pounds of sand. It drops off 13.02 pounds and then picks up 10.777 pounds. How much sand does the cart carry now?",
+            "question": "A cart carries 36.5 pounds of sand. It drops off 13.02 pounds and then picks up 10.777 pounds. How many pounds of sand does the cart carry now?",
             "answer": "34.257",
             "wrong": [
               {
@@ -268,7 +346,7 @@
           {
             "level": "hard",
             "points": 6,
-            "question": "Sam walked 9.88 miles in the morning and 7.2 miles in the afternoon. Kai walked 11.188 miles in all. How much farther did Sam walk than Kai?",
+            "question": "Sam walked 9.88 miles in the morning and 7.2 miles in the afternoon. Kai walked 11.188 miles in all. How many miles farther did Sam walk than Kai?",
             "answer": "5.892",
             "wrong": [
               {

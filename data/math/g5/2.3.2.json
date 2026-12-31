@@ -6,12 +6,73 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Subtract with blocks",
-      "text": "The shaded squares show the first number. The crossed-out part is taken away, and what is shaded but not crossed out is the difference. When there are not enough hundredths, regroup: 1 tenth is 10 hundredths, and 1 whole is 10 tenths. So 4.3 is also 4 wholes, 2 tenths and 10 hundredths, and 6 is 5 wholes, 9 tenths and 10 hundredths. To find how much to cross out, subtract what should be left from what is shaded. Each square can also stand for $1."
+      "heading": "See what is taken away",
+      "text": "The shaded part of the picture is the number you start with. The part that is crossed out is taken away. What is shaded and not crossed out is left: that is the difference.\nEach big square is one whole, each strip is a tenth, and each small square is a hundredth."
     },
     {
-      "heading": "Example",
-      "text": "2.15 minus 0.68: regroup, and 1.47 is left."
+      "heading": "Example 1: Read the picture",
+      "text": "Which subtraction does the picture show?\n1. Shaded: 2 whole squares, 1 strip and 5 small squares. That is 2.15.\n2. Crossed out: 15 in the last square and 53 in the one before it. Together 68 small squares, so 0.68.\n3. Left: 1 whole square and 47 small squares.\n2.15 − 0.68 = **1.47**",
+      "kind": "example",
+      "pic": {
+        "kind": "dgrid",
+        "n": 100,
+        "ks": [
+          100,
+          100,
+          15
+        ],
+        "x": [
+          0,
+          53,
+          15
+        ]
+      }
+    },
+    {
+      "heading": "When there are not enough hundredths",
+      "text": "You want to take 8 hundredths from 2.15, but there are only 5. What now? Break up a strip! One tenth is 10 hundredths. Nothing is lost, the number only has another form.\n- 4.3 is 4 wholes and 3 tenths.\n- It is also 4 wholes, 2 tenths and 10 hundredths.\nAnd if there is no strip? Then break up a whole square first. It gives 10 strips, and one of the strips gives 10 small squares.\n- 6 is 6 wholes.\n- It is also 5 wholes, 9 tenths and 10 hundredths."
+    },
+    {
+      "heading": "Example 2: Place by place",
+      "text": "2.15 − 0.68\n1. Break up a strip: 2 wholes, 0 tenths and 15 hundredths. 15 − 8 = 7 hundredths.\n2. There are 0 tenths now, but you need 6. Break up a whole: 1 whole and 10 tenths. 10 − 6 = 4 tenths.\n3. 1 whole is left. The answer is 1.47.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: How many must go?",
+      "text": "1.32 is shaded. How many small squares must be crossed out to leave 0.57?\n1. 1.32 is 132 small squares, and 0.57 is 57.\n2. 132 − 57 = **75** must be crossed out.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Leave one half",
+      "text": "1.24 is shaded, and 38 small squares are crossed out. How many more must be crossed out so that half of the shaded part is left?\n1. All: 124 small squares. Half of 124 is 62.\n2. So 62 must be crossed out in all.\n3. 38 are crossed out already: 62 − 38 = **24** more.\nTake half of what was shaded at the start, not half of what is left now.",
+      "kind": "example",
+      "pic": {
+        "kind": "dgrid",
+        "n": 100,
+        "ks": [
+          100,
+          24
+        ],
+        "x": [
+          14,
+          24
+        ]
+      }
+    },
+    {
+      "heading": "Watch out",
+      "text": "- One tenth is 10 hundredths, not 1 hundredth.\n- When you break up a strip, there is one strip less. Do not count it twice.\n- Never turn the digits around. In 5 − 8 you cannot take 5 from 8. Regroup!",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put the crossed-out part back: 1.47 and 0.68 together must make 2.15 again.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Shaded is the start, crossed out is taken away, the rest is the difference.\n- 1 whole = 10 tenths, and 1 tenth = 10 hundredths.\n- Not enough in one place? Regroup from the place to its left.",
+      "kind": "sum"
     }
   ],
   "sets": [

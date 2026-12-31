@@ -6,12 +6,52 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Estimate by rounding",
-      "text": "An estimate tells about how much a sum or a difference is. Round each number first, then add or subtract the rounded numbers. To the nearest whole number, look at the tenths: 5 or more rounds up. To the nearest tenth, look at the hundredths. 46.72 plus 18.39 is about 47 plus 18, which is 65. 9.468 minus 3.734 is about 9.5 minus 3.7, which is 5.8. An estimate checks an answer: if an exact answer is far from it, look for a mistake, such as points not lined up. For prices, round to the nearest dollar."
+      "heading": "About how much?",
+      "text": "You are in a store with $50. Do your things cost too much? You do not need the exact total. You need to know about how much it is, and fast. That is an estimate.\nAn estimate also protects you from mistakes. If your exact answer is far from the estimate, something went wrong."
     },
     {
-      "heading": "Example",
-      "text": "$24.39 plus $5.81 is about $24 plus $6, which is $30."
+      "heading": "Round first, then calculate",
+      "text": "To round to the nearest whole number, look at the tenths.\n- 0, 1, 2, 3 or 4 tenths: the whole number stays.\n- 5, 6, 7, 8 or 9 tenths: go up to the next whole number.\nTo round to the nearest tenth, look at the hundredths in the same way.\nOnly then add or subtract the easy numbers."
+    },
+    {
+      "heading": "Example 1: A sum",
+      "text": "Estimate 46.72 + 18.39 to the nearest whole number.\n1. 46.72 has 7 tenths, so it rounds up to 47.\n2. 18.39 has 3 tenths, so it stays 18.\n3. 47 + 18 = **65**",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A difference, to the nearest tenth",
+      "text": "Estimate 9.468 − 3.734.\n1. 9.468 has 6 hundredths: it rounds up to 9.5.\n2. 3.734 has 3 hundredths: it rounds down to 3.7.\n3. 9.5 − 3.7 = **5.8**",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Is the answer reasonable?",
+      "text": "Someone writes 52.83 + 6.4 = 53.47. Can that be right?\n1. Estimate: 53 + 6 = 59.\n2. 53.47 is far from 59, so it is not reasonable.\n3. What happened? The points were not lined up: 6.4 was added as if it were 0.64.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: How good is the estimate?",
+      "text": "Three things cost $8.27, $4.85 and $6.79. How far is the estimate from the exact total?\n1. The estimate: 8 + 5 + 7 = 20 dollars.\n2. The exact total: 8.27 + 4.85 + 6.79 = 19.91 dollars.\n3. The difference: 20 − 19.91 = **0.09** dollars, only 9 cents.\nSome prices went up and some went down. That is why the estimate is so good.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Go backward",
+      "text": "Two numbers were rounded to whole numbers, and the estimate of the sum is 31. One number is 12.8. What could the other one be?\n1. 12.8 rounds to 13.\n2. 31 − 13 = 18, so the other number rounds to 18.\n3. It can be 17.5 or a little more, up to just under 18.5. For example, 17.62 or 18.3 would fit.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- Do not just drop the digits after the point. 46.72 is nearer to 47 than to 46.\n- Do not find the exact answer and round it at the end. Round each number first.\n- Use the place the question names: whole number, tenth or dollar.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Compare each rounded number with the real one. To the nearest whole number, they are never more than 0.5 apart. To the nearest tenth, they are never more than 0.05 apart.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Round each number, then add or subtract.\n- The digit to the right of the place decides.\n- Compare the exact answer with the estimate.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -75,7 +115,7 @@
             },
             {
               "option": "131",
-              "text": "That rounds one number the wrong way. Rounded to the nearest whole number: 225 − 93 = 132."
+              "text": "That is 1 too little: round each number, then subtract again. Rounded to the nearest whole number: 225 − 93 = 132."
             }
           ],
           "right": "132. Rounded to the nearest whole number: 225 − 93 = 132."
@@ -113,11 +153,11 @@
             },
             {
               "option": "Yes, it is close to 19",
-              "text": "That estimate rounds one number the wrong way. 27 − 9 = 18, and 17.96 is close to it."
+              "text": "That rounds one number the wrong way. 27 − 9 = 18, and 17.96 is close to it."
             },
             {
               "option": "Yes, it is close to 17",
-              "text": "That estimate rounds one number the wrong way. 27 − 9 = 18, and 17.96 is close to it."
+              "text": "That rounds one number the wrong way. 27 − 9 = 18, and 17.96 is close to it."
             }
           ],
           "right": "Yes, it is close to 18. 27 − 9 = 18, and 17.96 is close to it."

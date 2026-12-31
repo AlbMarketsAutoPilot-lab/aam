@@ -126,14 +126,14 @@ export function checkT2(q: Question): boolean | null {
   }
 
   // ---- worked expressions ----
-  if ((m = /^(?:What is|Add:|Subtract:|Find the value:|Find the difference:|Subtract the decimal from the whole number:|Use properties to add:|Use properties to find|Use compensation to add:|Use compensation to subtract:) ([\d.,()+− ]+?)[?.](?: |$)/.exec(Q))) return one(q, ev(m[1]));
+  if ((m = /^(?:What is|Add:|Find the sum:|Add the whole number and the decimal:|Subtract:|Find the value:|Find the difference:|Subtract the decimal from the whole number:|Use properties to add:|Use properties to find|Use compensation to add:|Use compensation to subtract:) ([\d.,()+− ]+?)[?.](?: |$)/.exec(Q))) return one(q, ev(m[1]));
 
   // ---- stories: the numbers in the order they are told ----
   if (/ more than (?:that|the \w+)/.test(Q)) { expect(n.length, Q).toBe(2); return one(q, 2 * n[0] + n[1]); }
   if (/ now\?$/.test(Q)) { expect(n.length, Q).toBe(3); return one(q, /earned .* spent/.test(Q) ? n[0] + n[1] - n[2] : n[0] - n[1] + n[2]); }
   if (n.length === 3 && / than /.test(Q)) return one(q, n[0] + n[1] - n[2]);
   if (/(left\?|change|still|third one|need\?)/.test(Q)) { const mx = Math.max(...n); return one(q, 2 * mx - n.reduce((a, b) => a + b, 0)); }
-  if (n.length === 2 && /How much (heavier|farther|more)/.test(Q)) return one(q, Math.abs(n[0] - n[1]));
+  if (n.length === 2 && /How (?:much|many)(?: \w+)? (heavier|farther|more|cheaper)/.test(Q)) return one(q, Math.abs(n[0] - n[1]));
   if (/(in all\?|total|together)/.test(Q)) return one(q, n.reduce((a, b) => a + b, 0));
   return null;
 }
