@@ -134,5 +134,5 @@ npx vitest run test/math-ten.test.ts test/math-chapters.test.ts test/math-gramma
 | Grade 5, Topic 2 | done, approved and merged 31 Dec 2026 |
 | Grade 5, Topic 3 | done, approved and merged 31 Dec 2026 |
 | Grade 5, Topic 4 | done, approved and merged 31 Dec 2026 |
-| Grade 5, Topic 5 | done 31 Dec 2026, waits for the owner's OK |
+| Grade 5, Topic 5 | done, approved and merged 31 Dec 2026 |
 | Grade 5, Topic 6 | next |
