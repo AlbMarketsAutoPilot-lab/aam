@@ -6,12 +6,47 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Word problems with zeros",
-      "text": "Equal groups are multiplied: the number of groups times the number in each group. 30 boxes with 800 cups each hold 30 times 800, which is 24,000 cups. With three numbers, multiply two of them first, then the third: 200 trays a day of 30 cookies for 40 days is 6,000 a day, then 240,000 in all. To compare, find each total, then subtract. When the total and the number of rows are known, find the missing factor: 32,000 seats in 40 rows is 800 seats in each row, because 40 times 800 is 32,000."
+      "heading": "Big stories, small facts",
+      "text": "Stories about factories, farms and stadiums have big numbers. Often these numbers end in zeros. Then the multiplication is easy, and you can keep your mind on the story: what is happening, and what is asked?"
     },
     {
-      "heading": "Example",
-      "text": "A shop sells 50 games at $300 each: 50 times 300 is $15,000."
+      "heading": "Equal groups",
+      "text": "Many of these stories have equal groups: boxes with the same number of cups, rows with the same number of seats. Then\nthe number of groups × the number in each group = the number in all.\nBefore you multiply, say it in words: \"There are 30 boxes, and in each one there are 800 cups.\""
+    },
+    {
+      "heading": "Example 1: One multiplication",
+      "text": "A shop gets 30 boxes. Each box holds 800 cups. How many cups is that in all?\n1. 30 groups of 800: multiply.\n2. 3 × 8 = 24, and the factors have three zeros.\n3. 30 × 800 = **24,000** cups.\nMoney works in the same way. 50 games at $300 each cost 50 × 300 = 15,000 dollars.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Three numbers",
+      "text": "A bakery fills 200 trays a day. Each tray holds 30 cookies. How many cookies is that in 40 days?\n1. One day first: 200 × 30 = 6,000 cookies.\n2. Then 40 days: 6,000 × 40 = **240,000** cookies.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The groups are known, and the total, too",
+      "text": "A stadium has 32,000 seats in 40 rows. Every row has the same number of seats. How many seats are in each row?\n1. Here the total is known. A factor is missing: 40 × ___ = 32,000.\n2. 4 × 8 = 32. 32,000 has three zeros, and 40 gives one of them.\n3. So two zeros are left: **800** seats.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: How many are still missing?",
+      "text": "A machine fills 60 bags every hour. Each bag holds 70 nuts. A market orders 50,000 nuts. How many nuts are still missing after 5 hours?\n1. One hour: 60 × 70 = 4,200 nuts.\n2. Five hours: 4,200 × 5 = 21,000 nuts.\n3. Still missing: 50,000 − 21,000 = **29,000** nuts.\nThe question did not name the steps. A good way to find them is to ask, \"What must I know first?\" To know what is missing, you must know what is ready. To know that, you must know one hour.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- Do not add groups and things: 30 boxes and 800 cups are not 830 of anything.\n- \"How many more\" compares two totals. Find both totals, then subtract.\n- With three numbers, no one may be forgotten. One day is not the answer for 40 days.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put your answer into the story. Is it much more than what is in one group? For a missing factor, multiply back. And count the zeros once more.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Equal groups: multiply.\n- Total known, groups known: find the missing factor.\n- In a longer story, ask what you must know first.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -20,133 +55,133 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "A printer prints 200 pages each hour. It prints for 20 hours. How many pages does it print in all?",
-          "answer": "4,000",
+          "question": "A factory makes 800 bottles each hour. It works for 70 hours. How many bottles does it make in all?",
+          "answer": "56,000",
           "wrong": [
             {
-              "option": "220",
-              "text": "That adds the numbers: equal groups are multiplied. 20 × 200 = 4,000."
+              "option": "870",
+              "text": "That adds the numbers: equal groups are multiplied. 70 × 800 = 56,000."
             },
             {
-              "option": "400",
-              "text": "That has one zero too few. 20 × 200 = 4,000."
+              "option": "5,600",
+              "text": "That has one zero too few. 70 × 800 = 56,000."
             },
             {
-              "option": "3,000",
-              "text": "That is 1,000 too little. 20 × 200 = 4,000."
+              "option": "560,000",
+              "text": "That has one zero too many. 70 × 800 = 56,000."
             }
           ],
-          "right": "4,000. 20 × 200 = 4,000.",
+          "right": "56,000. 70 × 800 = 56,000.",
           "shuffle": true
         },
         {
           "level": "easy",
           "points": 1,
-          "question": "A club orders 90 jackets for $420 each. How much does the order cost in all?",
-          "answer": "$37,800",
+          "question": "A city buys 60 bikes at $520 each. How much do the bikes cost in all?",
+          "answer": "$31,200",
           "wrong": [
             {
-              "option": "$510",
-              "text": "That adds the numbers: equal groups are multiplied. 90 × 420 = 37,800."
+              "option": "$580",
+              "text": "That adds the numbers: equal groups are multiplied. 60 × 520 = 31,200."
             },
             {
-              "option": "$3,780",
-              "text": "That has one zero too few. 90 × 420 = 37,800."
+              "option": "$3,120",
+              "text": "That has one zero too few. 60 × 520 = 31,200."
             },
             {
-              "option": "$378,000",
-              "text": "That has one zero too many. 90 × 420 = 37,800."
+              "option": "$312,000",
+              "text": "That has one zero too many. 60 × 520 = 31,200."
             }
           ],
-          "right": "$37,800. 90 × 420 = 37,800.",
+          "right": "$31,200. 60 × 520 = 31,200.",
           "shuffle": true
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "A plant fills 500 boxes a day. Each box holds 20 bottles. How many bottles does it fill in 20 days in all?",
-          "answer": "200,000",
+          "question": "A bakery packs 600 trays a day. Each tray holds 30 rolls. How many rolls does it pack in 60 days in all?",
+          "answer": "1,080,000",
           "wrong": [
             {
-              "option": "2,000,000",
-              "text": "That has one zero too many. 500 × 20 = 10,000 a day; 10,000 × 20 = 200,000."
+              "option": "18,000",
+              "text": "That is one day only: multiply by 60 too. 600 × 30 = 18,000 a day; 18,000 × 60 = 1,080,000."
             },
             {
-              "option": "300,000",
-              "text": "That is 100,000 too much. 500 × 20 = 10,000 a day; 10,000 × 20 = 200,000."
+              "option": "18,060",
+              "text": "That adds the days: multiply by 60. 600 × 30 = 18,000 a day; 18,000 × 60 = 1,080,000."
             },
             {
-              "option": "400,000",
-              "text": "That is 200,000 too much. 500 × 20 = 10,000 a day; 10,000 × 20 = 200,000."
+              "option": "10,800,000",
+              "text": "That has one zero too many. 600 × 30 = 18,000 a day; 18,000 × 60 = 1,080,000."
             }
           ],
-          "right": "200,000. 500 × 20 = 10,000 a day; 10,000 × 20 = 200,000.",
+          "right": "1,080,000. 600 × 30 = 18,000 a day; 18,000 × 60 = 1,080,000.",
           "shuffle": true
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "Truck A carries 80 crates of 200 cans. Truck B carries 40 crates of 500 cans. How many more cans does Truck B carry?",
-          "answer": "4,000",
+          "question": "Truck A carries 50 boxes of 900 screws. Truck B carries 50 boxes of 400 screws. How many more screws does Truck A carry?",
+          "answer": "25,000",
           "wrong": [
             {
-              "option": "400",
-              "text": "That has one zero too few. Truck A: 80 × 200 = 16,000; Truck B: 40 × 500 = 20,000; 20,000 − 16,000 = 4,000."
+              "option": "2,500",
+              "text": "That has one zero too few. Truck A: 50 × 900 = 45,000; Truck B: 50 × 400 = 20,000; 45,000 − 20,000 = 25,000."
+            },
+            {
+              "option": "24,000",
+              "text": "That is 1,000 too little. Truck A: 50 × 900 = 45,000; Truck B: 50 × 400 = 20,000; 45,000 − 20,000 = 25,000."
+            },
+            {
+              "option": "23,000",
+              "text": "That is 2,000 too little. Truck A: 50 × 900 = 45,000; Truck B: 50 × 400 = 20,000; 45,000 − 20,000 = 25,000."
+            }
+          ],
+          "right": "25,000. Truck A: 50 × 900 = 45,000; Truck B: 50 × 400 = 20,000; 45,000 − 20,000 = 25,000.",
+          "shuffle": true
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "An orchard plants 6,000 trees in 30 rows, with the same number of trees in each row. How many trees are in each row?",
+          "answer": "200",
+          "wrong": [
+            {
+              "option": "20",
+              "text": "That has one zero too few. 30 × 200 = 6,000, so each row has 200."
+            },
+            {
+              "option": "2,000",
+              "text": "That has one zero too many. 30 × 200 = 6,000, so each row has 200."
             },
             {
               "option": "20,000",
-              "text": "That is one truck's cans: subtract the other truck's. Truck A: 80 × 200 = 16,000; Truck B: 40 × 500 = 20,000; 20,000 − 16,000 = 4,000."
-            },
-            {
-              "option": "36,000",
-              "text": "That adds the two trucks: compare by subtracting. Truck A: 80 × 200 = 16,000; Truck B: 40 × 500 = 20,000; 20,000 − 16,000 = 4,000."
+              "text": "That has two zeros too many. 30 × 200 = 6,000, so each row has 200."
             }
           ],
-          "right": "4,000. Truck A: 80 × 200 = 16,000; Truck B: 40 × 500 = 20,000; 20,000 − 16,000 = 4,000.",
+          "right": "200. 30 × 200 = 6,000, so each row has 200.",
           "shuffle": true
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "A theater has 63,000 seats in 70 rows, with the same number of seats in each row. How many seats are in each row?",
-          "answer": "900",
+          "question": "An orchard has 40 rows of trees. Each row has 300 trees. Which expression gives how many trees there are in all?",
+          "answer": "40 × 300",
           "wrong": [
             {
-              "option": "90",
-              "text": "That has one zero too few. 70 × 900 = 63,000, so each row has 900."
+              "option": "40 × 3,000",
+              "text": "The story has 300, not 3,000. 40 groups of 300: 40 × 300 = 12,000."
             },
             {
-              "option": "9",
-              "text": "That has two zeros too few. 70 × 900 = 63,000, so each row has 900."
+              "option": "40 + 300",
+              "text": "Equal groups are multiplied, not added. 40 groups of 300: 40 × 300 = 12,000."
             },
             {
-              "option": "9,000",
-              "text": "That has one zero too many. 70 × 900 = 63,000, so each row has 900."
+              "option": "4 × 300",
+              "text": "The story has 40, not 4. 40 groups of 300: 40 × 300 = 12,000."
             }
           ],
-          "right": "900. 70 × 900 = 63,000, so each row has 900.",
-          "shuffle": true
-        },
-        {
-          "level": "hard",
-          "points": 6,
-          "question": "An orchard has 60 rows of trees. Each row has 200 trees. Which expression gives how many trees there are in all?",
-          "answer": "60 × 200",
-          "wrong": [
-            {
-              "option": "6 × 200",
-              "text": "The story has 60, not 6. 60 groups of 200: 60 × 200 = 12,000."
-            },
-            {
-              "option": "60 × 2,000",
-              "text": "The story has 200, not 2,000. 60 groups of 200: 60 × 200 = 12,000."
-            },
-            {
-              "option": "60 + 200",
-              "text": "Equal groups are multiplied, not added. 60 groups of 200: 60 × 200 = 12,000."
-            }
-          ],
-          "right": "60 × 200. 60 groups of 200: 60 × 200 = 12,000."
+          "right": "40 × 300. 40 groups of 300: 40 × 300 = 12,000."
         }
       ]
     }

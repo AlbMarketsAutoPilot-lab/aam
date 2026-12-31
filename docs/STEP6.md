@@ -59,6 +59,9 @@ So Kindergarten to Grade 4 need many new types; from Grade 5 on the work is the 
 - The grade's long check takes about 4 minutes for a Topic, mostly to build the lists of Grades 3 and 4: run it in the background.
 - **From Topic 2 on, copy `extra02.ts`:** `dq` makes the right number equally often the smallest, second, third or greatest; `steps` does so for
   options at equal distances; `more` in `t02.ts` adds the extra and third questions, also to a US version.
+- **Whole numbers, from Topic 3 on:** `wq` in `extra03.ts` is `dq` for whole numbers. Give each extra and third maker its own stride (`one` in `t03.ts`):
+  all of them start from the lesson's seed, and with the same stride two questions of a lesson get the same numbers, so one can answer the other.
+- **Stories fit their numbers:** `groups` and `costs` in `mul03.ts` choose a story by the size of the number (no jacket for $7,000).
 - **Options of equal value are never shown** (`distinct` in `src/math/safe.ts`): "which one is NOT equal" needs whole equations as options.
 - **Reading a lesson of each chapter with own eyes is worth it:** in Topic 1 it found old mistakes that no test saw (a bookmark dearer than its
   book, "1 ten thousands", "the whole numbers place", a correction that was not true).
@@ -125,4 +128,5 @@ npx vitest run test/math-ten.test.ts test/math-chapters.test.ts test/math-gramma
 |---|---|
 | Part A (base and Grade 5, Topic 1) | done, approved and merged 31 Dec 2026 |
 | Grade 5, Topic 2 | done, approved and merged 31 Dec 2026 |
-| Grade 5, Topic 3 | next |
+| Grade 5, Topic 3 | done 31 Dec 2026, waits for the owner's OK (then merge) |
+| Grade 5, Topic 4 | next |

@@ -6,12 +6,51 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Is the answer reasonable?",
-      "text": "An estimate tells whether an answer makes sense. Round each factor to its greatest place and multiply: 417 boxes of 62 cups are about 400 times 60, 24,000 cups. An answer close to the estimate is reasonable; an answer far from it has a mistake. A tens row without its zero, a row left out or an extra zero gives an answer far away. 417 times 62 is 25,854: close to 24,000, so it is reasonable. 3,276 would be far too small."
+      "heading": "Can that be right?",
+      "text": "A calculator shows 3,336 for 417 × 62. Would you believe it? You do not have to work it out again to have doubts. An estimate takes a few seconds and tells you: this cannot be right. \"Reasonable\" means that an answer makes sense. This check is one of the most useful habits in math."
     },
     {
-      "heading": "Example",
-      "text": "6,184 times 39 is about 6,000 times 40, which is 240,000."
+      "heading": "The method",
+      "text": "1. Round each factor to its greatest place.\n2. Multiply the rounded numbers.\n3. Compare: is the answer close to the estimate or far from it?"
+    },
+    {
+      "heading": "Example 1: A good answer",
+      "text": "A shop has 417 boxes with 62 cups each. Someone says that is 25,854 cups. Is it reasonable?\n1. 417 is about 400, and 62 is about 60.\n2. 400 × 60 = **24,000** cups.\n3. 25,854 is close to 24,000. Yes, it is reasonable.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Far away",
+      "text": "Somebody else says 3,336 cups. That is much less than 24,000. It is not reasonable, and something went wrong.",
+      "kind": "example"
+    },
+    {
+      "heading": "Find out what went wrong",
+      "text": "Mistakes leave tracks. Try the usual ones for 417 × 62:\n- The zero of the tens row is lost: 834 + 2,502 = 3,336.\n- Only the ones row was found: 417 × 2 = 834.\n- The numbers were added: 417 + 62 = 479.\n- One zero too many: 258,540.\nSo the 3,336 in example 2 came from a tens row without its zero. Each mistake gives its own wrong number. Work a suspect out and compare it with the answer you have."
+    },
+    {
+      "heading": "Example 3: Be the detective",
+      "text": "A hall has 236 rows of 41 chairs. Someone's answer is 1,180 chairs. What went wrong?\n1. The estimate: 200 × 40 = 8,000. The answer 1,180 is far too small.\n2. Only the ones row? 236 × 1 = 236. No.\n3. Added? 236 + 41 = 277. No.\n4. Tens row without its zero? 236 + 944 = 1,180. Yes! The tens row must be 9,440.\n5. The right product is 236 + 9,440 = **9,676** chairs.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Two people, two answers",
+      "text": "6,184 × 39: one person says 241,176, and another says 24,117. The estimate is 6,000 × 40 = 240,000. The first answer is reasonable, and the second is about 10 times too small. It can also happen that nobody has a reasonable answer.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- Reasonable does not mean exactly right. 25,853 is close to 24,000, too, but it is wrong by 1. An estimate finds big mistakes, not small ones.\n- Count the zeros of the estimate well. With a wrong estimate, a good answer looks bad.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Make the estimate before the exact work, not after it. Then you cannot be tempted to make it fit.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Close to the estimate: reasonable. Far from it: look for the mistake.\n- The usual suspects: a lost zero, a missing row, adding, one zero too many.\n- Reasonable is not yet exact.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -42,7 +81,7 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "A club orders 66 jackets for $229 each. How much does the order cost in all? Which answer is reasonable?",
+          "question": "A city buys 66 bikes at $229 each. How much do the bikes cost in all? Which answer is reasonable?",
           "answer": "$15,114",
           "wrong": [
             {
@@ -64,7 +103,7 @@
         {
           "level": "medium",
           "points": 3,
-          "question": "A school orders 66 boxes of pencils. Each box has 977 pencils. How many pencils are there in all? Tao's answer is 11,724. Is it reasonable?",
+          "question": "A museum has 977 visitors each week. It is open for 66 weeks. How many visitors does it have in all? Tao's answer is 11,724. Is it reasonable?",
           "answer": "No: the estimate is 70,000",
           "wrong": [
             {
@@ -85,7 +124,7 @@
         {
           "level": "medium",
           "points": 3,
-          "question": "A printer prints 7,503 pages each hour. It prints for 68 hours. How many pages does it print in all? Lea says 105,042. Sam says 5,102,040. Whose answer is reasonable?",
+          "question": "A museum has 7,503 visitors each week. It is open for 68 weeks. How many visitors does it have in all? Lea says 105,042. Sam says 5,102,040. Whose answer is reasonable?",
           "answer": "Neither",
           "wrong": [
             {
@@ -106,7 +145,7 @@
         {
           "level": "hard",
           "points": 6,
-          "question": "A printer prints 5,541 pages each hour. It prints for 39 hours. How many pages does it print in all? Which answer is reasonable?",
+          "question": "A factory makes 5,541 bottles each hour. It works for 39 hours. How many bottles does it make in all? Which answer is reasonable?",
           "answer": "216,099",
           "wrong": [
             {
@@ -128,7 +167,7 @@
         {
           "level": "hard",
           "points": 6,
-          "question": "A stadium has 81 sections. Each section has 7,805 seats. How many seats are there in all? Lea's answer is 632,205. Is it reasonable?",
+          "question": "A factory fills 81 boxes. Each box holds 7,805 screws. How many screws are there in all? Lea's answer is 632,205. Is it reasonable?",
           "answer": "Yes: the estimate is 640,000",
           "wrong": [
             {

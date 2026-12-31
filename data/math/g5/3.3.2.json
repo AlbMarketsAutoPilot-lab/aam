@@ -6,12 +6,47 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Word problems: one-digit factors",
-      "text": "Find what is multiplied: equal groups, or times as many. A school has 4 buses of 1,375 riders a week: 4 times 1,375 is 5,500. Times as many means multiply: 8 times as many as 2,145 is 17,160. How many more is the difference: 17,160 minus 2,145 is 15,015. Two-step problems need a plan: find each product, then add them, or subtract what is used or sold. Use the standard algorithm and check with an estimate."
+      "heading": "First the story, then the numbers",
+      "text": "In these stories one number is big and the other has one digit. You already have a safe method for the multiplication. So the most important work comes before it: find out what the story tells and what it asks."
     },
     {
-      "heading": "Example",
-      "text": "6 crates of 2,418 apples, 3,500 sold: 6 times 2,418 is 14,508, and 14,508 minus 3,500 leaves 11,008."
+      "heading": "Two kinds of multiplication stories",
+      "text": "- **Equal groups:** 4 buses with the same number of riders, 6 crates with the same number of apples.\n- **Times as many:** a big school has 3 times as many students as a small one.\nBoth kinds are multiplication. But in the second kind there are two amounts, a small one and a great one. Always ask which one the question wants."
+    },
+    {
+      "heading": "Example 1: Equal groups",
+      "text": "A ship makes 4 trips. It takes 1,375 people on each trip. How many people is that?\n4 × 1,375 = **5,500** people.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Times as many, and how many more",
+      "text": "A village has 2,145 people. A town has 8 times as many. How many more people live in the town?\n1. The town: 2,145 × 8 = 17,160 people.\n2. How many more? Compare the two: 17,160 − 2,145 = **15,015** people.\nYou can also think like this: the town is 8 groups and the village is 1 group. The town has 7 groups more, and 7 × 2,145 is 15,015, too.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Something is taken away",
+      "text": "A farm fills 6 crates with 2,418 nuts each and sells 3,500 nuts. How many nuts are left?\n1. All nuts: 6 × 2,418 = 14,508.\n2. Sold nuts are gone, so subtract: 14,508 − 3,500 = **11,008** nuts.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: One amount leads to the next",
+      "text": "In March a website has 1,234 readers. In April it has 5 times as many. In May it has 250 more readers than in April. How many readers does it have in the three months in all?\n1. March: 1,234.\n2. April: 1,234 × 5 = 6,170.\n3. May: 6,170 + 250 = 6,420.\n4. In all: 1,234 + 6,170 + 6,420 = **13,824** readers.\n\"250 more than in April\" tells you where to add: to April, not to March. A short list like this one keeps everything in order.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- \"8 times as many\" is not \"8 more\". 2,145 + 8 would be only 2,153.\n- Multiply before you subtract, when the story has several crates. The 3,500 nuts are sold from all of them, not from each one.\n- In a story with two prices or two kinds of packs, find each product alone. Then add or compare.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Round and go through the story again. In example 3 that is 6 × 2,000 = 12,000, and minus 3,500 it is about 8,500. We rounded down a lot, so 11,008 is fine. An answer like 1,100 or 110,000 could not be right.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Equal groups and \"times as many\": multiply.\n- \"How many more\": subtract at the end.\n- Write a short list when one amount leads to the next.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -20,7 +55,7 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "A factory fills 9 crates. Each crate holds 9,573 bottles. How many bottles are there in all?",
+          "question": "A printer prints 9,573 pages each hour. It prints for 9 hours. How many pages does it print in all?",
           "answer": "86,157",
           "wrong": [
             {
@@ -32,8 +67,8 @@
               "text": "That adds the numbers: equal groups are multiplied. 9,573 × 9 = 86,157."
             },
             {
-              "option": "180,717",
-              "text": "That adds a regrouped digit before multiplying. 9,573 × 9 = 86,157."
+              "option": "86,057",
+              "text": "That is 100 too little. 9,573 × 9 = 86,157."
             }
           ],
           "right": "86,157. 9,573 × 9 = 86,157.",
@@ -42,7 +77,7 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "A club orders 5 jackets for $2,778 each. How much does the order cost in all?",
+          "question": "A music school buys 5 pianos. Each piano costs $2,778. How much do the pianos cost in all?",
           "answer": "$13,890",
           "wrong": [
             {
@@ -50,12 +85,12 @@
               "text": "That forgets to add the regrouped digits. 2,778 × 5 = 13,890."
             },
             {
-              "option": "$40,050",
-              "text": "That adds a regrouped digit before multiplying. 2,778 × 5 = 13,890."
+              "option": "$2,783",
+              "text": "That adds the numbers: equal groups are multiplied. 2,778 × 5 = 13,890."
             },
             {
-              "option": "$138,900",
-              "text": "That has one zero too many. 2,778 × 5 = 13,890."
+              "option": "$1,389",
+              "text": "That has one zero too few. 2,778 × 5 = 13,890."
             }
           ],
           "right": "$13,890. 2,778 × 5 = 13,890.",
@@ -94,12 +129,12 @@
               "text": "That is how many more: it has 8 times as many, 6,928 × 8. 6,928 × 8 = 55,424."
             },
             {
-              "option": "55,425",
-              "text": "That is 1 too much. 6,928 × 8 = 55,424."
+              "option": "55,524",
+              "text": "That is 100 too much. 6,928 × 8 = 55,424."
             },
             {
-              "option": "55,426",
-              "text": "That is 2 too much. 6,928 × 8 = 55,424."
+              "option": "55,624",
+              "text": "That is 200 too much. 6,928 × 8 = 55,424."
             }
           ],
           "right": "55,424. 6,928 × 8 = 55,424.",
@@ -108,7 +143,7 @@
         {
           "level": "hard",
           "points": 6,
-          "question": "A theater sells 2,686 tickets at $8 on Friday and 327 tickets at $6 on Saturday. How much money is that in all?",
+          "question": "A fair sells 2,686 tickets at $8 on Friday and 327 tickets at $6 on Saturday. How much money is that in all?",
           "answer": "$23,450",
           "wrong": [
             {
@@ -116,12 +151,12 @@
               "text": "That is Friday only: add Saturday. 2,686 × 8 = 21,488 and 327 × 6 = 1,962; 21,488 + 1,962 = 23,450."
             },
             {
-              "option": "$1,962",
-              "text": "That is Saturday only: add Friday. 2,686 × 8 = 21,488 and 327 × 6 = 1,962; 21,488 + 1,962 = 23,450."
+              "option": "$24,104",
+              "text": "That uses $8 for every ticket. 2,686 × 8 = 21,488 and 327 × 6 = 1,962; 21,488 + 1,962 = 23,450."
             },
             {
-              "option": "$18,810",
-              "text": "That forgets the regrouped digits in Friday's money. 2,686 × 8 = 21,488 and 327 × 6 = 1,962; 21,488 + 1,962 = 23,450."
+              "option": "$23,550",
+              "text": "That is 100 too much. 2,686 × 8 = 21,488 and 327 × 6 = 1,962; 21,488 + 1,962 = 23,450."
             }
           ],
           "right": "$23,450. 2,686 × 8 = 21,488 and 327 × 6 = 1,962; 21,488 + 1,962 = 23,450.",

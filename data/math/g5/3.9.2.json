@@ -6,12 +6,48 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Reasonable answers in two steps",
-      "text": "In a problem with more than one step, estimate each step the same way as the exact work. Two orders, 48 boxes of 315 and 23 boxes of 287, are about 50 times 300 plus 20 times 300, which is 21,000. For money left, estimate the cost and subtract. For how many more, estimate both products and subtract. With three factors, round each one. Then compare: an answer close to the estimate is reasonable; one that is far from it, like one order only, a sum instead of a product, or an extra zero, is not."
+      "heading": "Longer stories, the same check",
+      "text": "A story with two or three steps gives more chances for a mistake: a wrong product, a forgotten step, plus instead of minus. That is why a check is even more useful here. The rule is simple: make the same plan twice, once with exact numbers and once with rounded ones."
     },
     {
-      "heading": "Example",
-      "text": "$40,000 minus 37 laptops at $812 is about $40,000 minus $32,000, which is $8,000."
+      "heading": "Example 1: Two products in all",
+      "text": "A shop gets 48 boxes of 315 pens and 23 boxes of 287 pens. Someone says that is 21,721 pens in all. Is it reasonable?\n1. The plan: two products, then add.\n2. Rounded: 50 × 300 + 20 × 300.\n3. 15,000 + 6,000 = **21,000** pens. The answer is close, so it is reasonable.\nIf someone says 15,120, that is only the first kind of boxes. It is far too small.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Money left",
+      "text": "A school has $40,000 and buys 37 printers at $812 each. How much is left: 9,956 dollars or 30,044 dollars?\n1. The cost is about 40 × 800 = 32,000 dollars.\n2. Left: about 40,000 − 32,000 = **8,000** dollars.\n3. So 9,956 is reasonable. The 30,044 is what the printers cost, not what is left.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Three factors",
+      "text": "19 trucks with 42 crates each, and 105 melons in each crate: round every factor. 20 × 40 × 100 = **80,000** melons. An answer like 83,790 is close to it. An answer like 8,379 has lost a zero.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Is there enough?",
+      "text": "A camp needs 9,000 cups. It has 31 packs of 180 cups and 12 packs of 95 cups. Is that enough?\n1. First kind: about 30 × 200 = 6,000 cups.\n2. Second kind: about 10 × 100 = 1,000 cups.\n3. Together about 7,000 cups. No, that is fewer than 9,000.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: What is left on the farm?",
+      "text": "A farm has 25,000 pears. It fills 58 crates with 210 pears each and 390 bags with 21 pears each. Which number of pears left is reasonable: 4,630 or 20,370?\n1. Crates: about 60 × 200 = 12,000. Bags: about 400 × 20 = 8,000.\n2. Packed: about 20,000. Left: about 25,000 − 20,000 = 5,000.\n3. So **4,630** is reasonable. The 20,370 is what was packed.\nThe wrong answer is often a right number for another question!",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- Use the same plan. If the story takes something away, the estimate must take it away, too.\n- Do not put different kinds together first. 48 boxes and 23 boxes are 71 boxes, but they do not hold the same number of pens.\n- Close is not exact. An estimate cannot tell whether the last digits are right.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Say what each option would mean: one kind only, the cost, everything packed, or what is left. Often you can throw out two options before you calculate anything.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Same plan, rounded numbers, every step.\n- Close to the estimate is reasonable. Far too great or far too small is not.\n- Ask which question a wrong number would answer.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -20,12 +56,12 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "A store gets 89 boxes of 702 cans and 87 boxes of 284 cans. How many cans does it get in all? Which answer is reasonable?",
+          "question": "A shop gets 89 boxes of 702 marbles and 87 boxes of 284 marbles. How many marbles does it get in all? Which answer is reasonable?",
           "answer": "87,186",
           "wrong": [
             {
               "option": "24,708",
-              "text": "That is the second order only. It is far from the estimate, 90,000. About 90 × 700 + 90 × 300 = 90,000; exactly 62,478 + 24,708 = 87,186."
+              "text": "That is only the second kind of boxes. It is far from the estimate, 90,000. About 90 × 700 + 90 × 300 = 90,000; exactly 62,478 + 24,708 = 87,186."
             },
             {
               "option": "871,860",
@@ -42,109 +78,109 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "Lea has $20,000. Lea buys 38 computers at $157 each. How much money is left? Which answer is reasonable?",
-          "answer": "$14,034",
+          "question": "A school has $50,000. It buys 73 computers at $423 each. How much money is left? Which answer is reasonable?",
+          "answer": "$19,121",
           "wrong": [
             {
-              "option": "$5,966",
-              "text": "That is the cost, not what is left. It is far from the estimate, 12,000. About 20,000 − 40 × 200 = 12,000; exactly 20,000 − 5,966 = 14,034."
+              "option": "$30,879",
+              "text": "That is the cost, not what is left. It is far from the estimate, 22,000. About 50,000 − 70 × 400 = 22,000; exactly 50,000 − 30,879 = 19,121."
             },
             {
-              "option": "$25,966",
-              "text": "That adds the cost. It is far from the estimate, 12,000. About 20,000 − 40 × 200 = 12,000; exactly 20,000 − 5,966 = 14,034."
+              "option": "$80,879",
+              "text": "That adds the cost. It is far from the estimate, 22,000. About 50,000 − 70 × 400 = 22,000; exactly 50,000 − 30,879 = 19,121."
             },
             {
-              "option": "$140,340",
-              "text": "That has one zero too many. It is far from the estimate, 12,000. About 20,000 − 40 × 200 = 12,000; exactly 20,000 − 5,966 = 14,034."
+              "option": "$191,210",
+              "text": "That has one zero too many. It is far from the estimate, 22,000. About 50,000 − 70 × 400 = 22,000; exactly 50,000 − 30,879 = 19,121."
             }
           ],
-          "right": "$14,034. About 20,000 − 40 × 200 = 12,000; exactly 20,000 − 5,966 = 14,034.",
+          "right": "$19,121. About 50,000 − 70 × 400 = 22,000; exactly 50,000 − 30,879 = 19,121.",
           "shuffle": true
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "A store gets 73 boxes of 423 cans and 56 boxes of 802 cans. How many cans does it get in all? Ana's answer is 75,791. Is it reasonable?",
-          "answer": "Yes: the estimate is 76,000",
+          "question": "A shop gets 54 boxes of 474 marbles and 92 boxes of 663 marbles. How many marbles does it get in all? Tao's answer is 86,592. Is it reasonable?",
+          "answer": "Yes: the estimate is 88,000",
           "wrong": [
             {
-              "option": "No: the estimate is 76,000",
-              "text": "75,791 is close to 76,000. Round to the greatest place: about 76,000, close to 75,791."
+              "option": "No: the estimate is 88,000",
+              "text": "86,592 is close to 88,000. Round to the greatest place: about 88,000, close to 86,592."
             },
             {
-              "option": "Yes: the estimate is 760,000",
-              "text": "That estimate has one zero too many. Round to the greatest place: about 76,000, close to 75,791."
+              "option": "Yes: the estimate is 880,000",
+              "text": "That estimate has one zero too many. Round to the greatest place: about 88,000, close to 86,592."
             },
             {
-              "option": "No: the estimate is 80,000",
-              "text": "That estimate rounds a factor the wrong way. Round to the greatest place: about 76,000, close to 75,791."
+              "option": "No: the estimate is 93,000",
+              "text": "That estimate rounds a factor the wrong way. Round to the greatest place: about 88,000, close to 86,592."
             }
           ],
-          "right": "Yes: the estimate is 76,000. Round to the greatest place: about 76,000, close to 75,791."
+          "right": "Yes: the estimate is 88,000. Round to the greatest place: about 88,000, close to 86,592."
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "Truck A carries 569 crates of 69 cans. Truck B carries 282 crates of 51 cans. How many more cans does Truck A carry? Tao says 24,879. Sam says 53,643. Whose answer is reasonable?",
+          "question": "Truck A carries 826 crates of 56 cans. Truck B carries 697 crates of 28 cans. How many more cans does Truck A carry? Ana says 65,772. Tao says 26,740. Whose answer is reasonable?",
           "answer": "Tao",
           "wrong": [
             {
-              "option": "Sam",
-              "text": "Check that answer with the estimate. About 600 × 70 − 300 × 50 = 27,000: 24,879 is close to it and 53,643 is far from it."
+              "option": "Ana",
+              "text": "Check that answer with the estimate. About 800 × 60 − 700 × 30 = 27,000: 65,772 is far from it and 26,740 is close to it."
             },
             {
               "option": "Both",
-              "text": "The two answers are far apart: they cannot both be close. About 600 × 70 − 300 × 50 = 27,000: 24,879 is close to it and 53,643 is far from it."
+              "text": "The two answers are far apart: they cannot both be close. About 800 × 60 − 700 × 30 = 27,000: 65,772 is far from it and 26,740 is close to it."
             },
             {
               "option": "Neither",
-              "text": "Check that answer with the estimate. About 600 × 70 − 300 × 50 = 27,000: 24,879 is close to it and 53,643 is far from it."
+              "text": "Check that answer with the estimate. About 800 × 60 − 700 × 30 = 27,000: 65,772 is far from it and 26,740 is close to it."
             }
           ],
-          "right": "Tao. About 600 × 70 − 300 × 50 = 27,000: 24,879 is close to it and 53,643 is far from it."
+          "right": "Tao. About 800 × 60 − 700 × 30 = 27,000: 65,772 is far from it and 26,740 is close to it."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "A school has 72 classes. Each class reads 89 books, and each book has 613 pages. How many pages are read in all? Which answer is reasonable?",
-          "answer": "3,928,104",
+          "question": "A warehouse has 21 shelves. Each shelf holds 66 boxes, and each box has 696 pencils. How many pencils are there in all? Which answer is reasonable?",
+          "answer": "964,656",
           "wrong": [
             {
-              "option": "39,281,040",
-              "text": "That has one zero too many. It is far from the estimate, 3,780,000. About 70 × 90 × 600 = 3,780,000; exactly 3,928,104."
+              "option": "9,646,560",
+              "text": "That has one zero too many. It is far from the estimate, 980,000. About 20 × 70 × 700 = 980,000; exactly 964,656."
             },
             {
-              "option": "54,557",
-              "text": "That is one class only. It is far from the estimate, 3,780,000. About 70 × 90 × 600 = 3,780,000; exactly 3,928,104."
+              "option": "45,936",
+              "text": "That is one shelf only. It is far from the estimate, 980,000. About 20 × 70 × 700 = 980,000; exactly 964,656."
             },
             {
-              "option": "7,021",
-              "text": "That adds the pages. It is far from the estimate, 3,780,000. About 70 × 90 × 600 = 3,780,000; exactly 3,928,104."
+              "option": "2,082",
+              "text": "That adds the pencils of one box. It is far from the estimate, 980,000. About 20 × 70 × 700 = 980,000; exactly 964,656."
             }
           ],
-          "right": "3,928,104. About 70 × 90 × 600 = 3,780,000; exactly 3,928,104.",
+          "right": "964,656. About 20 × 70 × 700 = 980,000; exactly 964,656.",
           "shuffle": true
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "A theater sells 7,518 tickets at $8 on Friday and 965 tickets at $7 on Saturday. How much money is that in all? Which answer is reasonable?",
-          "answer": "$66,899",
+          "question": "A fair sells 1,417 tickets at $7 on Friday and 897 tickets at $6 on Saturday. How much money is that in all? Which answer is reasonable?",
+          "answer": "$15,301",
           "wrong": [
             {
-              "option": "$668,990",
-              "text": "That has one zero too many. It is far from the estimate, 71,000. About 8,000 × 8 + 1,000 × 7 = 71,000; exactly 60,144 + 6,755 = 66,899."
+              "option": "$153,010",
+              "text": "That has one zero too many. It is far from the estimate, 12,400. About 1,000 × 7 + 900 × 6 = 12,400; exactly 9,919 + 5,382 = 15,301."
             },
             {
-              "option": "$6,755",
-              "text": "That is Saturday only. It is far from the estimate, 71,000. About 8,000 × 8 + 1,000 × 7 = 71,000; exactly 60,144 + 6,755 = 66,899."
+              "option": "$5,382",
+              "text": "That is Saturday only. It is far from the estimate, 12,400. About 1,000 × 7 + 900 × 6 = 12,400; exactly 9,919 + 5,382 = 15,301."
             },
             {
-              "option": "$8,498",
-              "text": "That adds all the numbers. It is far from the estimate, 71,000. About 8,000 × 8 + 1,000 × 7 = 71,000; exactly 60,144 + 6,755 = 66,899."
+              "option": "$2,327",
+              "text": "That adds all the numbers. It is far from the estimate, 12,400. About 1,000 × 7 + 900 × 6 = 12,400; exactly 9,919 + 5,382 = 15,301."
             }
           ],
-          "right": "$66,899. About 8,000 × 8 + 1,000 × 7 = 71,000; exactly 60,144 + 6,755 = 66,899.",
+          "right": "$15,301. About 1,000 × 7 + 900 × 6 = 12,400; exactly 9,919 + 5,382 = 15,301.",
           "shuffle": true
         }
       ]

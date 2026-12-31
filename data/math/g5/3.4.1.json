@@ -6,12 +6,87 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Area models",
-      "text": "An area model splits each factor into tens and ones. For 36 times 74, split 74 into 70 and 4 on top and 36 into 30 and 6 at the side. The four parts are 30 times 70, 2,100; 30 times 4, 120; 6 times 70, 420; and 6 times 4, 24. Their sum is the product: 2,664. A hidden part is the side number times the top number. A hidden top or side is a part divided by the other number: 2,100 divided by 30 is 70. If the product is known, subtract the parts you have to find the rest. The ones column of the model, 120 plus 24, is 36 times 4."
+      "heading": "Multiplication as a picture",
+      "text": "A rectangle with 36 rows and 74 squares in each row has 36 × 74 squares. Counting them would take hours. But you can cut the rectangle into four parts with easy numbers. That is an area model. It shows why multiplying two-digit numbers works, and later you will meet the same four parts in the standard algorithm."
     },
     {
-      "heading": "Example",
-      "text": "52 times 41: 2,000, 50, 80 and 2 make 2,132."
+      "heading": "Build it",
+      "text": "1. Split the factor at the top into tens and ones: 74 is 70 and 4.\n2. Split the factor at the side in the same way: 36 is 30 and 6.\n3. Each part is its side number times its top number.\n4. Add the four parts."
+    },
+    {
+      "heading": "Example 1: Four easy parts",
+      "text": "What is 36 × 74?\n- 30 × 70 = 2,100\n- 30 × 4 = 120\n- 6 × 70 = 420\n- 6 × 4 = 24\n2,100 + 120 + 420 + 24 = **2,664**",
+      "kind": "example",
+      "pic": {
+        "kind": "amodel",
+        "top": [
+          70,
+          4
+        ],
+        "side": 36,
+        "left": [
+          30,
+          6
+        ],
+        "show": [
+          2100,
+          120,
+          420,
+          24
+        ],
+        "wide": true
+      }
+    },
+    {
+      "heading": "Example 2: Hidden numbers",
+      "text": "Here a top number, a side number and a part are hidden. You can find them all.\n1. The top: 40 times something is 2,000. 40 × 50 = 2,000, so the top is 50.\n2. The side: something times 50 is 150. 3 × 50 = 150, so the side is 3.\n3. The hidden part: 3 × 2 = 6.\n4. All parts: 2,000 + 80 + 150 + 6 = **2,236**. The model shows 43 × 52.\nA part divided by its side gives its top, and a part divided by its top gives its side. Begin where two of the three numbers are known.",
+      "kind": "example",
+      "pic": {
+        "kind": "amodel",
+        "top": [
+          50,
+          2
+        ],
+        "side": 43,
+        "left": [
+          40,
+          3
+        ],
+        "show": [
+          2000,
+          80,
+          150,
+          null
+        ],
+        "wide": true,
+        "askTop": 0,
+        "askLeft": 1
+      }
+    },
+    {
+      "heading": "Example 3: The product is known",
+      "text": "A model of 36 × 74 shows the parts 2,100 and 420, and the product is 2,664. How great are the two other parts together?\n1. Take away what you have: 2,664 − 2,100 − 420 = 144.\n2. The two other parts are the ones column. Its side is all of 36. 36 times something is 144, and that is 4.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: How much greater?",
+      "text": "How much greater is 36 × 74 than 36 × 70? Look at the first model. 36 × 70 is the left column. What comes on top of it is the right column: 120 + 24 = 144. So it is 144 greater. That is 36 × 4, four more squares in each of the 36 rows.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- 30 × 70 is 3 tens times 7 tens. That is 21 hundreds, not 210. Two zeros!\n- Do not multiply only tens by tens and ones by ones. Then two of the four parts are missing.\n- The parts of the top row belong to the tens of the side.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "The part with the tens is always the biggest. The sum must be a bit more than it. Estimate, too: 40 × 70 = 2,800 is near 2,664.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Split both factors into tens and ones.\n- Four parts: side times top. Then add them all.\n- A hidden number can be found by dividing.",
+      "kind": "sum"
     }
   ],
   "sets": [

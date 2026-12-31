@@ -14,6 +14,7 @@ import { sumsOf } from "../src/math/intro";
 import { checkT1 } from "./g5/check01";
 import { checkExtra1 } from "./g5/extra01";
 import { checkExtra2 } from "./g5/extra02";
+import { checkExtra3 } from "./g5/extra03";
 import ch113 from "../data/math/g5/1.1.3.json";
 import { mtExtra, mtThird } from "../src/math/g5/extra01";
 import { checkT2 } from "./g5/check02";
@@ -130,7 +131,7 @@ describe("Grade 5 chapters", () => {
   }, 7_200_000); // the full check (MATH_ALL=1) takes 25 to 45 minutes per grade
 
   it("the extra hard question and the levels' own third ones: 4 different answers, one right (worked out again)", () => {
-    const EXTRA: Record<string, ((q: Question, id: string) => boolean) | undefined> = { "1": checkExtra1, "2": checkExtra2 };
+    const EXTRA: Record<string, ((q: Question, id: string) => boolean) | undefined> = { "1": checkExtra1, "2": checkExtra2, "3": checkExtra3 };
     // 1.1.3 has its own maker outside G5; its extra and third questions are checked here all the same
     const own113 = { id: "g5-1.1.3", us: undefined, intro: ch113.intro, extra: mtExtra, third: mtThird };
     for (const c of [...CHECKED, own113]) {
@@ -142,7 +143,7 @@ describe("Grade 5 chapters", () => {
         const rnd = seeded(2027), seen = new Set<string>();
         for (let k = 0; k < RUNS; k++) {
           const q = f!(rnd), opts = [q.answer, ...q.wrong.map((w) => w.option)];
-          if (seen.size < 60) seen.add(q.question + JSON.stringify(q.pic ?? ""));
+          if (seen.size < 60) seen.add(q.question + q.answer + JSON.stringify(q.pic ?? ""));
           expect([q.say, q.speak], q.question).toEqual([undefined, undefined]);
           expect([opts.length, new Set(opts).size], `${q.question}: ${opts}`).toEqual([4, 4]);
           expect(q.right.startsWith(q.answer), q.right).toBe(true);

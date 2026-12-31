@@ -6,12 +6,55 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Factors with zeros",
-      "text": "A zero inside a factor holds its place: multiply it like any digit. 0 times a number is 0, but add any regrouped digit to it. For 704 times 38: 704 times 8 is 5,632, and 704 times 30 is 21,120; add them: 26,752. Leaving out the zero would multiply 74 instead, a much smaller number. For a factor that ends in zero, multiply without it, then write the zero: 605 times 70 is 605 times 7, 4,235, then a zero: 42,350. A missing factor is checked by multiplying it back."
+      "heading": "A zero is not nothing",
+      "text": "0 is the number of nothing, but in 704 it has an important job. It holds the tens place, so that the 7 stands for 700. Without it, 704 would be 74, and that is a very different number! So when you multiply, a zero is a digit like all the others."
     },
     {
-      "heading": "Example",
-      "text": "3,090 times 21: 3,090 plus 61,800 is 64,890."
+      "heading": "Zero in the middle",
+      "text": "0 times any number is 0. But a regrouped digit from the place before may be waiting. Add it to the 0."
+    },
+    {
+      "heading": "Example 1: Step by step",
+      "text": "What is 704 × 38?\n1. Ones row, 704 × 8: 4 × 8 = 32, write 2, regroup 3. 0 × 8 = 0, and 3 more is 3, write 3. 7 × 8 = 56. The row is 5,632.\n2. Tens row, 704 × 30: write 0. 4 × 3 = 12, write 2, regroup 1. 0 × 3 = 0, and 1 more is 1, write 1. 7 × 3 = 21. The row is 21,120.\n3. Add: 5,632 + 21,120 = **26,752**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Zero at the end",
+      "text": "A zero at the end of the second factor makes the work shorter. The ones row would be all zeros, so you do not write it."
+    },
+    {
+      "heading": "Example 2: Only one row",
+      "text": "What is 605 × 70?\n1. 605 × 7 = 4,235\n2. 70 is ten times 7, so write one zero more: **42,350**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Four digits",
+      "text": "What is 3,090 × 21?\n1. Ones row: 3,090 × 1 = 3,090.\n2. Tens row: 3,090 × 20 = 61,800.\n3. Add: 3,090 + 61,800 = **64,890**.",
+      "kind": "example"
+    },
+    {
+      "heading": "The place of the zero matters",
+      "text": "2,008, 2,080 and 2,800 have the same digits. But their zeros stand in different places, so the 8 is worth 8, 80 or 800. That changes every product."
+    },
+    {
+      "heading": "Example 4: How much greater?",
+      "text": "How much greater is 2,080 × 15 than 2,008 × 15?\n1. 2,080 × 15 = 31,200\n2. 2,008 × 15 = 30,120\n3. 31,200 − 30,120 = **1,080**\nOr shorter: 2,080 is 72 more than 2,008, and 72 × 15 = 1,080.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- Skipping the zero in the middle: 74 × 38 is only 2,812. That is far from 26,752.\n- Writing 0 and forgetting the regrouped digit. In example 1 the 3 would be lost.\n- There are two different zeros in the tens row: the first one shows that you multiply by tens. The other one may come from the product itself.\n- When you compare products, the greater number does not always win. The other factor counts, too: 2,008 × 90 is more than 2,800 × 60.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Estimate: 700 × 40 = 28,000 is near 26,752. Then count the digits of the factor again. Did every one of them get its own step, the zero too? To check a missing factor, multiply it back.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- A zero inside a number keeps the other digits in their places.\n- 0 times a digit is 0, plus the regrouped digit.\n- A zero at the end: multiply without it, then write it.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -113,15 +156,15 @@
           "wrong": [
             {
               "option": "The 0 inside the factor was left out",
-              "text": "Even with 4,408 the product is 105,792. 4,408 × 4 = 17,632 and 4,408 × 20 = 88,160; 17,632 + 88,160 = 105,792."
+              "text": "Without the 0 inside it would be 10,752. 4,408 × 4 = 17,632 and 4,408 × 20 = 88,160; 17,632 + 88,160 = 105,792."
             },
             {
               "option": "The tens row is missing its zero",
-              "text": "With its zero the product is 105,792. 4,408 × 4 = 17,632 and 4,408 × 20 = 88,160; 17,632 + 88,160 = 105,792."
+              "text": "Without that zero it would be 26,448. 4,408 × 4 = 17,632 and 4,408 × 20 = 88,160; 17,632 + 88,160 = 105,792."
             },
             {
               "option": "Only one row was found",
-              "text": "Both rows give 105,792. 4,408 × 4 = 17,632 and 4,408 × 20 = 88,160; 17,632 + 88,160 = 105,792."
+              "text": "One row alone is 17,632 or 88,160. 4,408 × 4 = 17,632 and 4,408 × 20 = 88,160; 17,632 + 88,160 = 105,792."
             }
           ],
           "right": "It is right. 4,408 × 4 = 17,632 and 4,408 × 20 = 88,160; 17,632 + 88,160 = 105,792."

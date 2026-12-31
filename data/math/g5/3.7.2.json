@@ -6,12 +6,47 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Multiply by two-digit numbers",
-      "text": "Multiply by a two-digit number in two rows, the ones row and the tens row, then add. For 3,804 times 26: 3,804 times 6 is 22,824; 3,804 times 20 is 76,080; the product is 98,904. To compare products, estimate first, then multiply the close ones. A missing factor is checked by multiplying back. Compensation changes a factor to a ten: 3,804 times 26 is 3,804 times 30, minus 4 groups of 3,804, which is 15,216."
+      "heading": "Ready for any two-digit factor",
+      "text": "Now you know all the steps. In this chapter you use them for bigger numbers, and you learn when a clever way is shorter than the long one. Good calculators look at the numbers first and only then begin."
     },
     {
-      "heading": "Example",
-      "text": "1,375 times 42: 2,750 plus 55,000 is 57,750."
+      "heading": "Example 1: The standard way",
+      "text": "What is 3,804 × 26?\n1. Ones row: 3,804 × 6 = 22,824.\n2. Tens row: 3,804 × 20 = 76,080.\n3. Add: 22,824 + 76,080 = **98,904**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Compensation",
+      "text": "What is 3,804 × 29? 29 is nearly 30, and 30 is easy.\n1. 3,804 × 30 = 114,120. That is one group too many.\n2. Take one group away: 114,120 − 3,804 = **110,316**.\nFor 28 you would take away two groups of 3,804, which is 7,608. Not 2! What you take away are groups, not ones.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Join the groups",
+      "text": "What is 1,250 × 43 + 1,250 × 56?\n1. Both products have the factor 1,250. 43 groups and 56 groups are 99 groups.\n2. 100 groups would be 125,000.\n3. One group less: 125,000 − 1,250 = **123,750**.\nTwo long multiplications became one short subtraction. It works in the same way when there are 101 groups: then add one group.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Half and twice",
+      "text": "What number makes this true? 1,640 × 18 = 820 × ___\n1. 820 is half of 1,640.\n2. So the other factor must be twice as great: 2 × 18 = **36**.\n3. Check: 1,640 × 18 = 29,520 and 820 × 36 = 29,520.\nThink of cookies on plates. If each plate holds half as many, you need twice as many plates.",
+      "kind": "example"
+    },
+    {
+      "heading": "Compare products",
+      "text": "Which is greater, 5,120 × 38 or 6,870 × 24? Estimate first: 5,000 × 40 = 200,000 and 7,000 × 20 = 140,000. The first one is clearly greater. When two estimates are close, work both products out."
+    },
+    {
+      "heading": "Watch out",
+      "text": "- In compensation, ask, \"Did I take too many groups or too few?\" Too many: subtract. Too few: add.\n- Half and half does not work. If both factors become smaller, the product gets smaller, too.\n- Do not forget the zero of the tens row.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "If a digit of the product is hidden, do not guess: work the product out and read the digit. A missing factor is checked by multiplying back. And an estimate should always be near: 4,000 × 30 = 120,000 for example 1 is a little too much, because both numbers were rounded up.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Look first, then choose your way.\n- Near a ten or a hundred: take whole groups away, or add them.\n- One factor half, the other twice: the product stays.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -112,11 +147,11 @@
           "wrong": [
             {
               "option": "The regrouped digits were not added",
-              "text": "Adding them gives 270,538. 7,957 × 4 = 31,828 and 7,957 × 30 = 238,710; 31,828 + 238,710 = 270,538."
+              "text": "Without the regrouped digits it would be 246,118. 7,957 × 4 = 31,828 and 7,957 × 30 = 238,710; 31,828 + 238,710 = 270,538."
             },
             {
               "option": "Only one row was found",
-              "text": "Both rows give 270,538. 7,957 × 4 = 31,828 and 7,957 × 30 = 238,710; 31,828 + 238,710 = 270,538."
+              "text": "One row alone is 31,828 or 238,710. 7,957 × 4 = 31,828 and 7,957 × 30 = 238,710; 31,828 + 238,710 = 270,538."
             },
             {
               "option": "It is right",

@@ -6,12 +6,55 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "The steps of the algorithm",
-      "text": "The standard algorithm for a two-digit factor has three steps. Step 1, the ones row: multiply by the ones digit. Step 2, the tens row: multiply by the tens, a number like 30, so the row ends in 0. Step 3: add the two rows. For 2,946 times 37: 2,946 times 7 is 20,622; 2,946 times 30 is 88,380; and 20,622 plus 88,380 is 109,002. In each place, write the ones digit and regroup the tens digit to the next place: 6 times 7 is 42, so write 2 and regroup 4. A missing factor can be found from a row: the row divided by the digit."
+      "heading": "Know every step",
+      "text": "When you ride a bike, you do not think about each move. The standard algorithm becomes like that, too. But first you must know what each step does and why. Then you can fill in a missing number, and you can find a mistake, your own or somebody else's."
     },
     {
-      "heading": "Example",
-      "text": "4,123 times 32: 8,246 plus 123,690 is 131,936."
+      "heading": "Three steps",
+      "text": "1. The ones row: the first factor times the ones digit.\n2. The tens row: the first factor times the tens. It ends in 0.\n3. The product: both rows together."
+    },
+    {
+      "heading": "Example 1: The whole work",
+      "text": "What is 2,946 × 37?\n1. Ones row: 2,946 × 7 = 20,622.\n2. Tens row: 2,946 × 30 = 88,380.\n3. Product: 20,622 + 88,380 = **109,002**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Inside a row",
+      "text": "Look at the first small step of the ones row: 6 × 7 = 42. That is 4 tens and 2 ones. Write the 2 in the ones place. Regroup the 4: it goes to the tens and is added after the next multiplication. 4 × 7 = 28, and 4 more is 32. Write 2, regroup 3. And so on to the left."
+    },
+    {
+      "heading": "Which multiplication makes which row?",
+      "text": "In 37 the 3 stands for 30. So the tens row is 2,946 × 30 and not 2,946 × 3. And a row always takes the whole first factor, not only one digit of it."
+    },
+    {
+      "heading": "Example 2: Find the factor",
+      "text": "A number is multiplied by 24. The ones row is 4,936, and the tens row is 24,680. What is the number?\n1. The ones row is the number times 4: ___ × 4 = 4,936. The number is 1,234, because 1,234 × 4 = 4,936.\n2. Check with the tens row: 1,234 × 20 = 24,680. It fits. The number is **1,234**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: From the product back",
+      "text": "1,523 is multiplied by a two-digit number. The ones row is 9,138, and the product is 54,828. What is the two-digit number?\n1. The tens row is what is left: 54,828 − 9,138 = 45,690.\n2. The ones digit: 1,523 × 6 = 9,138, so it is 6.\n3. The tens: 1,523 × 30 = 45,690, so there are 3 tens.\n4. The number is **36**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Where is the mistake?",
+      "text": "Someone works out 4,123 × 32. Ones row: 8,246. Tens row: 12,369. Product: 20,615.\n1. Ones row: 4,123 × 2 = 8,246. Right.\n2. Tens row: 4,123 × 30 = 123,690. Here is the mistake: the zero is missing.\n3. The adding was right, but with a wrong row the product is wrong, too. The right product is 131,936.\nAlways look for the first mistake. What comes after it cannot be right any more.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- A tens row that does not end in 0 is wrong, always.\n- When you add the rows, regroup there, too. A lost thousand is a common mistake.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "The tens row is usually greater than the ones row. Look at both, and compare the sum with an estimate: 3,000 × 40 = 120,000 is near 109,002.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Ones row, tens row, sum.\n- The tens row is the whole number times 10, 20, 30 and so on.\n- To find a mistake, check each step in its order.",
+      "kind": "sum"
     }
   ],
   "sets": [

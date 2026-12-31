@@ -6,12 +6,51 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Estimate in word problems",
-      "text": "When a problem asks about how many or about how much, round each number to its greatest place and work with the rounded numbers. 612 rows of 38 plants are about 600 times 40, 24,000 plants. To see if there is enough, compare the estimate with what is needed. To find about how many more, estimate each total, then subtract. For two totals in all, estimate each, then add. For money left, estimate the cost, then subtract it from the money there is: $9,000 minus about 30 times $200, which is $6,000, leaves about $3,000."
+      "heading": "The little word \"about\"",
+      "text": "\"About how many?\" and \"about how much?\" are an invitation: you may round! A story with ugly numbers turns into a story with nice numbers. The plan stays the same as with exact numbers. Only the calculation gets easy."
     },
     {
-      "heading": "Example",
-      "text": "41 bikes at $289 each cost about 40 times $300, which is $12,000."
+      "heading": "The method",
+      "text": "1. Read the story and find out what must be done: multiply, add, subtract.\n2. Round each number to its greatest place.\n3. Do the plan with the rounded numbers."
+    },
+    {
+      "heading": "Example 1: About how many?",
+      "text": "A garden has 612 rows of 38 plants. About how many plants is that?\n1. Equal groups: multiply.\n2. 612 is about 600, and 38 is about 40.\n3. 600 × 40 = **24,000** plants.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Is it enough?",
+      "text": "A ferry makes 31 trips and takes 88 people on each trip. 1,900 people are waiting. Is there room for everyone?\n1. About 30 × 90 = 2,700 people can ride.\n2. 2,700 is much more than 1,900. Yes, there is room.\nWhen the estimate is very close to the number you need, it cannot decide. Then you must work exactly.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: About how many boxes?",
+      "text": "A school needs about 28,000 sheets of paper. One pack holds 412 sheets. About how many packs is that?\n1. 412 is about 400.\n2. Now ask: 400 × ___ = 28,000. The fact is 4 × 7 = 28.\n3. 28,000 has three zeros, and 400 gives two. So one zero is left: **70** packs.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Two costs, then what is left",
+      "text": "A club has $20,000. It buys 28 tents at $319 each and 42 lamps at $98 each. About how much money is left?\n1. Tents: about 30 × 300 = 9,000 dollars.\n2. Lamps: about 40 × 100 = 4,000 dollars.\n3. Together: 9,000 + 4,000 = 13,000 dollars.\n4. Left: 20,000 − 13,000 = **7,000** dollars.",
+      "kind": "example"
+    },
+    {
+      "heading": "Too much or too little?",
+      "text": "Look at which way you rounded. In a story with 287 boxes of 48 pens you may take 300 × 50. Both numbers were rounded up, so the exact number is less than 15,000. If you want to be sure that your money is enough, round prices up. Then the real cost is not greater than your estimate."
+    },
+    {
+      "heading": "Watch out",
+      "text": "- Round first, then calculate. Do not work out the exact product and round it at the end. That is more work and no estimate.\n- 98 rounds to 100 even though it has only two digits: 9 tens and 8 ones are nearly 10 tens.\n- In a story with two purchases, both cost money. Do not forget the second one.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Say your answer in a sentence: \"About 24,000 plants are in the garden.\" Does that sound possible? Then look at the zeros again. Most mistakes in estimates are lost or extra zeros.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Same plan, rounded numbers.\n- Both numbers rounded up: the estimate is more than the exact number. Both rounded down: less.\n- An estimate near the limit cannot decide.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -42,7 +81,7 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "A school buys 11 laptops at $229 each. About how much do the laptops cost in all?",
+          "question": "A town buys 11 benches. Each bench costs $229. About how much do the benches cost in all?",
           "answer": "$2,000",
           "wrong": [
             {
@@ -50,12 +89,12 @@
               "text": "That has one zero too few. 11 rounds to 10 and $229 to $200: 10 × 200 = 2,000."
             },
             {
-              "option": "$1,000",
-              "text": "That is 1,000 too little. 11 rounds to 10 and $229 to $200: 10 × 200 = 2,000."
+              "option": "$4,000",
+              "text": "11 rounds to 10, not 20. 11 rounds to 10 and $229 to $200: 10 × 200 = 2,000."
             },
             {
-              "option": "$1,999",
-              "text": "That is one too few. 11 rounds to 10 and $229 to $200: 10 × 200 = 2,000."
+              "option": "$3,000",
+              "text": "$229 rounds to $200, not $300. 11 rounds to 10 and $229 to $200: 10 × 200 = 2,000."
             }
           ],
           "right": "$2,000. 11 rounds to 10 and $229 to $200: 10 × 200 = 2,000.",
@@ -129,20 +168,20 @@
         {
           "level": "hard",
           "points": 6,
-          "question": "Sam has $40,000. Sam buys 26 bikes at $948 each. About how much money is left?",
+          "question": "A city has $40,000. It buys 26 bikes at $948 each. About how much money is left?",
           "answer": "$13,000",
           "wrong": [
             {
-              "option": "$12,000",
-              "text": "That is 1,000 too little. The bikes cost about 30 × 900 = 27,000; 40,000 − 27,000 = 13,000."
-            },
-            {
-              "option": "$11,000",
-              "text": "That is 2,000 too little. The bikes cost about 30 × 900 = 27,000; 40,000 − 27,000 = 13,000."
-            },
-            {
               "option": "$27,000",
               "text": "That is the cost: subtract it from the money. The bikes cost about 30 × 900 = 27,000; 40,000 − 27,000 = 13,000."
+            },
+            {
+              "option": "$67,000",
+              "text": "That adds the cost: what is spent is subtracted. The bikes cost about 30 × 900 = 27,000; 40,000 − 27,000 = 13,000."
+            },
+            {
+              "option": "$37,300",
+              "text": "The cost estimate has one zero too few. The bikes cost about 30 × 900 = 27,000; 40,000 − 27,000 = 13,000."
             }
           ],
           "right": "$13,000. The bikes cost about 30 × 900 = 27,000; 40,000 − 27,000 = 13,000.",

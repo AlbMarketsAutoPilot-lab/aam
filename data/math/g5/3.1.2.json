@@ -6,12 +6,52 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Multiply numbers that end in zeros",
-      "text": "Multiply the numbers without their end zeros, then write all the end zeros after the product. For 23 times 400, 23 times 4 is 92, then two zeros: 9,200. For 70 times 1,800, 7 times 18 is 126, then three zeros: 126,000. Some products make zeros of their own: 25 times 4 is 100, so 250 times 40 is 10,000, with four zeros. Making one factor 10 times as great and the other 10 times as small keeps the product: 30 times 500 is the same as 300 times 50. To check a product, see whether its fact is right and count its zeros."
+      "heading": "Zeros at the end make it easy",
+      "text": "23 × 400 looks like hard work. It is not! 400 is 4 hundreds. So 23 × 400 is 23 × 4 hundreds, and that is 92 hundreds. You multiply small numbers, and the zeros only tell how big the pieces are."
     },
     {
-      "heading": "Example",
-      "text": "64 times 300: 64 times 3 is 192, then two zeros: 19,200."
+      "heading": "The method",
+      "text": "1. Leave out the zeros at the end of both factors.\n2. Multiply what is left.\n3. Write all the zeros you left out at the end of the product."
+    },
+    {
+      "heading": "Example 1: One factor ends in zeros",
+      "text": "What is 23 × 400?\n1. Leave out two zeros: 23 × 4 = 92.\n2. Write the two zeros again: **9,200**.\nLeaving out two zeros made the product 100 times as small. Multiplying 92 by 100 repairs it.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Both factors end in zeros",
+      "text": "What is 70 × 1,800?\n1. Leave out one zero and two zeros: 7 × 18 = 126.\n2. Write three zeros: **126,000**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Numbers that are friends",
+      "text": "Some numbers make 100 or 1,000 together. Keep these in your head:\n- 25 × 4 = 100\n- 50 × 2 = 100\n- 125 × 8 = 1,000\nNow look at 25 × 17 × 40. Multiplication lets you change the order, so take the friends first.\n1. 25 × 40 = 1,000\n2. 17 × 1,000 = **17,000**\nIt works backward, too. If 25 × ___ × 40 = 17,000, find 25 × 40 = 1,000 first. Then ask: what times 1,000 is 17,000?",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Move a zero",
+      "text": "30 × 500 and 300 × 50 are the same: 15,000. One factor became 10 times as great and the other 10 times as small. The two changes cancel each other. So a zero may move from one factor to the other.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: How much greater?",
+      "text": "How much greater is 60 × 2,500 than 60 × 2,100?\n1. Both products count groups in the same way: 60 times. Only the other factor changes.\n2. It is 400 greater, because 2,500 − 2,100 = 400.\n3. 60 times 400 more is 60 × 400 = **24,000**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- 25 × 4 = 100 has zeros of its own. For 250 × 40, leave out two zeros, find 100, and write two more: 10,000. That is four zeros.\n- Only zeros at the end may be left out. The zero in 305 stands between digits and must stay.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "To check a product, ask two questions. Is the small multiplication right? Is the number of zeros right? In 40 × 1,200 = 4,800 the fact 4 × 12 = 48 is right, but 40 and 1,200 have three zeros, so it must be 48,000.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Leave out the end zeros, multiply, write them all again.\n- Look for friends: 25 and 4, 50 and 2, 125 and 8.\n- A zero can move from one factor to the other, and the product stays.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -121,7 +161,7 @@
             },
             {
               "option": "680 × 70",
-              "text": "680 × 70 = 47,600, which is 1/10 times 476,000. One factor 10 times as great and the other 10 times as small keep the product: 6,800 × 70 = 476,000."
+              "text": "680 × 70 = 47,600, which is 1/10 of 476,000. One factor 10 times as great and the other 10 times as small keep the product: 6,800 × 70 = 476,000."
             }
           ],
           "right": "6,800 × 70. One factor 10 times as great and the other 10 times as small keep the product: 6,800 × 70 = 476,000."
@@ -134,15 +174,15 @@
           "wrong": [
             {
               "option": "It has one zero too few",
-              "text": "Count the zeros again. 7 × 6 = 42 and the factors have 5 zeros: 7,000 × 600 = 4,200,000."
+              "text": "With one zero too few it would be 420,000. 7 × 6 = 42 and the factors have 5 zeros: 7,000 × 600 = 4,200,000."
             },
             {
               "option": "It has one zero too many",
-              "text": "Count the zeros again. 7 × 6 = 42 and the factors have 5 zeros: 7,000 × 600 = 4,200,000."
+              "text": "With one zero too many it would be 42,000,000. 7 × 6 = 42 and the factors have 5 zeros: 7,000 × 600 = 4,200,000."
             },
             {
               "option": "Its basic fact is wrong",
-              "text": "The basic fact 7 × 6 = 42 is right in it. 7 × 6 = 42 and the factors have 5 zeros: 7,000 × 600 = 4,200,000."
+              "text": "The basic fact 7 × 6 = 42 is used in it. 7 × 6 = 42 and the factors have 5 zeros: 7,000 × 600 = 4,200,000."
             }
           ],
           "right": "It is right. 7 × 6 = 42 and the factors have 5 zeros: 7,000 × 600 = 4,200,000."

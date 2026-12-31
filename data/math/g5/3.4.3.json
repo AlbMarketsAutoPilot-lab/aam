@@ -6,12 +6,50 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "The standard algorithm",
-      "text": "The standard algorithm for 2-digit factors has two rows. For 86 times 47: the ones row is 86 times 7, which is 602. The tens row is 86 times 40, which is 3,440: write a 0 in the ones place first, because you multiply by tens. Add the rows: 602 plus 3,440 is 4,042. Regroup in each row and add the regrouped digits after multiplying. One more group changes the product by the other factor: 86 times 48 is 86 more than 86 times 47. To check work, find which step went wrong: a lost zero, regrouping, or a row left out."
+      "heading": "From four products to two rows",
+      "text": "Four partial products are safe but long to write. The standard algorithm puts them together in two rows: one row for the ones and one row for the tens. It is the method people have used for hundreds of years, because it is short and always works."
     },
     {
-      "heading": "Example",
-      "text": "79 times 63: 237 plus 4,740 is 4,977."
+      "heading": "The two rows",
+      "text": "For 86 × 47, split only the second factor: 47 is 40 and 7.\n- The ones row is 86 × 7.\n- The tens row is 86 × 40.\n- Add the two rows."
+    },
+    {
+      "heading": "Example 1: Step by step",
+      "text": "What is 86 × 47?\n1. Ones row: 6 × 7 = 42. Write 2, regroup 4. 8 × 7 = 56, and 4 more is 60. The row is 602.\n2. Tens row: write a 0 in the ones place first, because you now multiply by 4 tens. 6 × 4 = 24. Write 4, regroup 2. 8 × 4 = 32, and 2 more is 34. The row is 3,440.\n3. Add: 602 + 3,440 = **4,042**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Why the 0?",
+      "text": "86 × 4 is 344. But the 4 in 47 is not 4. It is 40, ten times as much. So the row must be ten times as great, too: 3,440. The 0 pushes every digit into its right place."
+    },
+    {
+      "heading": "One group more, ten groups more",
+      "text": "86 × 47 means 47 groups of 86. So 86 × 48 is one group more: 4,042 + 86. And 86 × 57 is ten groups more: 4,042 + 860 = 4,902. You need no new long work. Only ask how many groups come or go."
+    },
+    {
+      "heading": "Example 2: Digits in the wrong order",
+      "text": "Someone wants to find 32 × 15 but writes 32 × 51. How much too great is the product?\n1. The wrong product: 32 × 51 = 1,632.\n2. The right one: 32 × 15 = 480.\n3. The difference: 1,632 − 480 = **1,152**.\nThere is a shorter way. 51 is 36 more than 15. So there are 36 groups of 32 too many, and 32 × 36 = 1,152.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Missing digits",
+      "text": "□3 × 2□ = 1,161. Which digits are missing?\n1. The product ends in 1. 3 times which digit ends in 1? 3 × 7 = 21. So the second box is 7.\n2. Now □3 × 27 = 1,161. Try 43: 43 × 27 = 1,161. It fits.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- A tens row without its 0 makes the product much too small. 602 + 344 would be only 946.\n- One row alone is not the product. 86 × 7 forgets 40 of the 47 groups.\n- Regrouped digits belong to their own row. Cross them out before you start the next row.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Estimate: 86 × 47 is about 90 × 50 = 4,500, and 4,042 is near it. The number 946 is not. The last digit helps, too: 6 × 7 ends in 2, and so does 4,042.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Ones row, tens row with its 0, then add.\n- The 0 is there because you multiply by tens.\n- One more group changes the product by the whole other factor.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -112,11 +150,11 @@
           "wrong": [
             {
               "option": "The regrouped digits were not added",
-              "text": "Adding them gives 7,395. 85 × 7 = 595 and 85 × 80 = 6,800; 595 + 6,800 = 7,395."
+              "text": "Without the regrouped digits it would be 6,965. 85 × 7 = 595 and 85 × 80 = 6,800; 595 + 6,800 = 7,395."
             },
             {
               "option": "Only one row was found",
-              "text": "Both rows give 7,395. 85 × 7 = 595 and 85 × 80 = 6,800; 595 + 6,800 = 7,395."
+              "text": "One row alone is 595 or 6,800. 85 × 7 = 595 and 85 × 80 = 6,800; 595 + 6,800 = 7,395."
             },
             {
               "option": "It is right",

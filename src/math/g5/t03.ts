@@ -9,58 +9,22 @@
 // product), partial products (which four, the multiplication they come from, a wrong one), the standard algorithm with
 // two-, three- and four-digit numbers, zeros inside a factor, the missing steps of the algorithm, missing digits, which
 // mistake was made, and word problems: one and two steps, times as many, how many more, money left, and which answer is
-// reasonable by an estimate. No measurement units (counts and money), so no Metric and US versions. Introductions write
-// the operations in words; no whole number of an introduction is an answer. The wrong answers are the slips named.
+// reasonable by an estimate. No measurement units (counts and money), so no Metric and US versions. The introductions
+// are in intro03.ts, the extra hard questions and the levels' own third ones in extra03.ts, what they share in mul03.ts. The
+// wrong answers are the slips named.
 import { type GkChapter, int, pick, type Rnd, shuffled } from "../gk";
 import type { IntroPart, Level, Question } from "../course";
-import type { CountPic } from "../../render/art-count";
-import { by, C, type Cand, cm, form, type Gen, I, nq, Q6, re, sup, type TCand, tq, who, X } from "./shared";
+import { own, ownOne } from "../intro";
+import { EXTRA3, THIRD3 } from "./extra03";
+import { INTRO3 } from "./intro03";
+import { $, am, askMany, askMuch, carryFirst, costs, dg, dropZ, fact, four, full, groups, how2, inner, lead, money, mx, noCarry, nz, O, rows, slips2, T, zc } from "./mul03";
+import { by, C, type Cand, cm, form, type Gen, mute, nq, Q6, re, sup, type TCand, tq, who, X } from "./shared";
 
-const dg = (n: number) => String(n).length;
-/** n rounded to its greatest place: 487 → 500, 6,215 → 6,000 */
-const lead = (n: number) => { const p = 10 ** (dg(n) - 1); return Math.round(n / p) * p; };
-/** a d-digit number whose last digit is not 0 */
-const nz = (rnd: Rnd, d: number) => re(() => { const n = int(rnd, 10 ** (d - 1), 10 ** d - 1); return n % 10 ? n : undefined; });
-/** a d-digit number with no 0 and no 1 among its digits (every place regroups or multiplies) */
-const full = (rnd: Rnd, d: number, lo = 2) => re(() => { const n = int(rnd, 10 ** (d - 1), 10 ** d - 1); return String(n).split("").every((c) => Number(c) >= lo) ? n : undefined; });
-/** the zeros at the end of n */
-const zc = (n: number) => { let k = 0; while (n > 0 && n % 10 === 0) { n /= 10; k++; } return k; };
-/** a basic fact a × b (2 to 9, a ≠ b); z0: its product ends in 0 */
-const fact = (rnd: Rnd, z0?: boolean): [number, number] => re(() => { const a = int(rnd, 2, 9), b = int(rnd, 2, 9); return a !== b && (z0 === undefined || ((a * b) % 10 === 0) === z0) ? [a, b] : undefined; });
-const $ = (n: number) => `$${cm(n)}`;
-const money = (q: Question): Question => ({ ...q, answer: `$${q.answer}`, right: `$${q.right}`, wrong: q.wrong.map((w) => ({ ...w, option: `$${w.option}` })) });
-const mx = (a: number, b: number) => `${cm(a)} ${X} ${cm(b)}`;
-const T = (n: number) => n - (n % 10), O = (n: number) => n % 10;
-const digitsOf = (n: number) => String(n).split("").reverse().map(Number);
-/** one-digit multiplier, the regrouped digits not added */
-const noCarry = (a: number, m: number) => { const d = digitsOf(a); return d.reduce((t, x, i) => t + (i === d.length - 1 ? x * m : (x * m) % 10) * 10 ** i, 0); };
-/** one-digit multiplier, the regrouped digit added before multiplying */
-const carryFirst = (a: number, m: number) => { let c = 0, t = 0; digitsOf(a).forEach((x, i) => { const v = (x + c) * m; t += (v % 10) * 10 ** i; c = Math.floor(v / 10); }); return t + c * 10 ** dg(a); };
-/** a × b with b of two digits: the two rows of the standard algorithm */
-const rows = (a: number, b: number) => [a * O(b), a * T(b)];
-const how2 = (a: number, b: number) => { const [r1, r2] = rows(a, b); return `${mx(a, O(b))} = ${cm(r1)} and ${mx(a, T(b))} = ${cm(r2)}; ${cm(r1)} + ${cm(r2)} = ${cm(a * b)}.`; };
-/** the slips of the standard algorithm with a two-digit multiplier */
-const slips2 = (a: number, b: number): Cand[] => {
-  const [r1, r2] = rows(a, b), t = T(b) / 10;
-  return [
-    [r1 + a * t, `The tens row needs its zero: ${mx(a, T(b))} = ${cm(r2)}, not ${cm(a * t)}.`],
-    [noCarry(a, O(b)) + noCarry(a, t) * 10, "That forgets to add the regrouped digits."],
-    [r2, `That is only the tens row: add the ones row, ${cm(r1)}, too.`],
-    [a * b * 10, "That has one zero too many."],
-    [r1, `That is only the ones row: add the tens row, ${cm(r2)}, too.`],
-  ];
-};
 /** answer f·10^k; the slips are zeros too many or too few */
 function zq(level: Level, question: string, f: number, k: number, how: string, lost = ""): Question {
   const c: Cand[] = [-1, 1, -2, 2].filter((j) => k + j >= 0).map((j): Cand => [f * 10 ** (k + j), j === -1 && lost ? lost : `That has ${Math.abs(j) === 1 ? "one zero" : "two zeros"} too ${j > 0 ? "many" : "few"}.`]);
   return nq(level, question, f * 10 ** k, c, how, 10 ** k);
 }
-/** No whole number of 100 or more written in a chapter's introduction is one of its answers. */
-const banW = (parts: IntroPart[], quiz: GkChapter["quiz"]): GkChapter["quiz"] => {
-  const ban = new Set(parts.flatMap((p) => [...p.text.replace(/(\d),(?=\d{3})/g, "$1").matchAll(/\d+/g)].map((x) => x[0]).filter((x) => Number(x) >= 100)));
-  const bad = (q: Question) => ban.has(q.answer.replace(/[$,]/g, ""));
-  return (rnd) => re(() => { const qs = quiz(rnd); return qs.some(bad) ? undefined : qs; });
-};
 /** a category question: what is true of a worked product (the options are fixed sentences) */
 const catQ = (level: Level, question: string, opts: string[], k: number, why: string, wrongWhy: string[]) =>
   tq(level, question, opts[k], opts.map((o, i): TCand => [o, wrongWhy[i]]).filter((_, i) => i !== k), why);
@@ -122,7 +86,7 @@ const ezFriend: Gen = (rnd, level) => {
 };
 const ezSame: Gen = (rnd, level) => {
   const c = nz(rnd, 2), i = int(rnd, 0, 1), b = int(rnd, 2, 9), j = int(rnd, 2, 3), A = c * 10 ** i, B = b * 10 ** j, Pv = A * B;
-  const opt = (x: number, y: number): TCand => [mx(x, y), `${mx(x, y)} = ${cm(x * y)}, which is ${x * y > Pv ? cm((x * y) / Pv) : `1/${cm(Pv / (x * y))}`} times ${cm(Pv)}.`];
+  const opt = (x: number, y: number): TCand => [mx(x, y), `${mx(x, y)} = ${cm(x * y)}, which is ${x * y > Pv ? `${cm((x * y) / Pv)} times` : `1/${cm(Pv / (x * y))} of`} ${cm(Pv)}.`];
   return tq(level, form(rnd, `Which product is the same as ${mx(A, B)}?`, `${mx(A, B)} = ${cm(Pv)}. Which other multiplication has the same product?`), mx(A * 10, B / 10),
     shuffled(rnd, [opt(A * 10, B), opt(A, B / 10), opt(A * 10, B * 10)]), `One factor 10 times as great and the other 10 times as small keep the product: ${mx(A * 10, B / 10)} = ${cm(Pv)}.`);
 };
@@ -131,33 +95,15 @@ const ezCheck: Gen = (rnd, level) => {
   const [a, b] = fact(rnd), f = a * b, i = int(rnd, 1, 3), j = int(rnd, 1, 3), A = a * 10 ** i, B = b * 10 ** j, Pv = A * B, k = int(rnd, 0, 3), n = who(rnd);
   const W = [Pv / 10, Pv * 10, (f + a) * 10 ** (i + j), Pv][k];
   return catQ(level, form(rnd, `Check ${n}'s product: ${mx(A, B)} = ${cm(W)}. Which is true?`, `${n} wrote ${mx(A, B)} = ${cm(W)}. Which is true of ${n}'s product?`), ZCAT, k,
-    `${mx(a, b)} = ${f} and the factors have ${i + j} zeros: ${mx(A, B)} = ${cm(Pv)}.`, ["Count the zeros again.", "Count the zeros again.", `The basic fact ${mx(a, b)} = ${f} is right in it.`, `${cm(W)} is not the product.`]);
+    `${mx(a, b)} = ${f} and the factors have ${i + j} zeros: ${mx(A, B)} = ${cm(Pv)}.`, [`With one zero too few it would be ${cm(Pv / 10)}.`, `With one zero too many it would be ${cm(Pv * 10)}.`, `The basic fact ${mx(a, b)} = ${f} is used in it.`, `${cm(W)} is not the product.`]);
 };
 
 // ======================= word problems (3.1.3, 3.2.2, 3.3.2, 3.8.1, 3.9) =======================
-/** equal groups: [the set-up, what is asked after "How many"/"How much"] */
-type St = (g: number, n: number) => [string, string];
-const GROUPS: St[] = [
-  (g, n) => [`A stadium has ${cm(g)} sections. Each section has ${cm(n)} seats.`, "seats are there in all"],
-  (g, n) => [`A factory fills ${cm(g)} crates. Each crate holds ${cm(n)} bottles.`, "bottles are there in all"],
-  (g, n) => [`An orchard has ${cm(g)} rows of trees. Each row has ${cm(n)} trees.`, "trees are there in all"],
-  (g, n) => [`A printer prints ${cm(n)} pages each hour. It prints for ${cm(g)} hours.`, "pages does it print in all"],
-  (g, n) => [`A school orders ${cm(g)} boxes of pencils. Each box has ${cm(n)} pencils.`, "pencils are there in all"],
-];
-const COSTS: St[] = [
-  (g, p) => [`A school buys ${cm(g)} laptops at ${$(p)} each.`, "do the laptops cost in all"],
-  (g, p) => [`A club orders ${cm(g)} jackets for ${$(p)} each.`, "does the order cost in all"],
-  (g, p) => [`A town buys ${cm(g)} benches. Each bench costs ${$(p)}.`, "do the benches cost in all"],
-];
-/** the fewer things are the groups, the more are in each group */
-const grp = (f: St): St => (g, n) => f(Math.min(g, n), Math.max(g, n));
-const askMany = (s: [string, string], about = false) => `${s[0]} ${about ? "About how" : "How"} many ${s[1]}?`;
-const askMuch = (s: [string, string], about = false) => `${s[0]} ${about ? "About how" : "How"} much ${s[1]}?`;
 /** the slips of a product in a story */
 const storySlips = (g: number, n: number): Cand[] => [[g + n, "That adds the numbers: equal groups are multiplied."], [g * n * 10, "That has one zero too many."], [g * n / 10, "That has one zero too few."]];
 /** a one-step product story (counts or money) */
 function prodStory(rnd: Rnd, level: Level, g: number, n: number, cost: boolean, how: string, extra: Cand[] = []): Question {
-  const q = nq(level, cost ? askMuch(pick(rnd, COSTS)(g, n)) : askMany(grp(pick(rnd, GROUPS))(g, n)), g * n, [...extra, ...storySlips(g, n)], how, 10 ** Math.max(0, zc(g * n)));
+  const q = nq(level, cost ? askMuch(costs(rnd, g, n)) : askMany(groups(rnd, g, n)), g * n, [...extra, ...storySlips(g, n)], how, 10 ** Math.max(dg(g * n) - 3, zc(g * n)));
   return cost ? money(q) : q;
 }
 const ewOne: Gen = (rnd, level) => { const g = int(rnd, 2, 9) * 10, n = int(rnd, 2, 9) * 100; return prodStory(rnd, level, g, n, false, `${mx(g, n)} = ${cm(g * n)}.`); };
@@ -171,18 +117,18 @@ const ewMore: Gen = (rnd, level) => re(() => {
   const a = int(rnd, 2, 9) * 10, b = int(rnd, 2, 9) * 100, c = int(rnd, 2, 9) * 10, d = int(rnd, 2, 9) * 100, x = a * b, y = c * d;
   if (x === y || Math.abs(x - y) < 2000) return undefined;
   const big = x > y ? "A" : "B", diff = Math.abs(x - y);
-  return nq(level, `Truck A carries ${a} crates of ${cm(b)} cans. Truck B carries ${c} crates of ${cm(d)} cans. How many more cans does Truck ${big} carry?`, diff,
-    [[Math.max(x, y), "That is one truck's cans: subtract the other truck's."], [x + y, "That adds the two trucks: compare by subtracting."], [diff * 10, "That has one zero too many."], [diff / 10, "That has one zero too few."]],
+  return nq(level, `Truck A carries ${a} boxes of ${cm(b)} screws. Truck B carries ${c} boxes of ${cm(d)} screws. How many more screws does Truck ${big} carry?`, diff,
+    [[Math.max(x, y), "That is one truck's screws: subtract the other truck's."], [x + y, "That adds the two trucks: compare by subtracting."], [diff * 10, "That has one zero too many."], [diff / 10, "That has one zero too few."]],
     `Truck A: ${mx(a, b)} = ${cm(x)}; Truck B: ${mx(c, d)} = ${cm(y)}; ${cm(Math.max(x, y))} − ${cm(Math.min(x, y))} = ${cm(diff)}.`, 10 ** zc(diff));
 });
 const ewEach: Gen = (rnd, level) => {
   const g = int(rnd, 2, 9) * 10, n = int(rnd, 2, 9) * 100, Pv = g * n;
-  return zq(level, form(rnd, `An orchard plants ${cm(Pv)} trees in ${g} rows, with the same number of trees in each row. How many trees are in each row?`, `A theater has ${cm(Pv)} seats in ${g} rows, with the same number of seats in each row. How many seats are in each row?`),
+  return zq(level, form(rnd, `An orchard plants ${cm(Pv)} trees in ${g} rows, with the same number of trees in each row. How many trees are in each row?`, `A stadium has ${cm(Pv)} seats in ${g} rows, with the same number of seats in each row. How many seats are in each row?`),
     n / 100, 2, `${mx(g, n)} = ${cm(Pv)}, so each row has ${cm(n)}.`);
 };
 const ewExpr: Gen = (rnd, level) => {
-  const g = int(rnd, 2, 9) * 10, n = int(rnd, 2, 9) * 100, s = grp(pick(rnd, GROUPS))(g, n), o = (e: string, t: string): TCand => [e, t];
-  return tq(level, `${s[0]} Which expression gives how many ${s[1].replace(/ (are there|does it print) in all$/, "")} there are in all?`, mx(g, n),
+  const g = int(rnd, 2, 9) * 10, n = int(rnd, 2, 9) * 100, s = groups(rnd, g, n), o = (e: string, t: string): TCand => [e, t];
+  return tq(level, `${s[0]} Which expression gives how many ${s[1].split(" ")[0]} there are in all?`, mx(g, n),
     shuffled(rnd, [o(`${cm(g)} + ${cm(n)}`, "Equal groups are multiplied, not added."), o(mx(g / 10, n), `The story has ${g}, not ${g / 10}.`), o(mx(g, n * 10), `The story has ${cm(n)}, not ${cm(n * 10)}.`)]),
     `${cm(g)} groups of ${cm(n)}: ${mx(g, n)} = ${cm(g * n)}.`);
 };
@@ -232,11 +178,11 @@ const esCompat: Gen = (rnd, level) => re(() => {
 
 // ======================= 3.2.2 estimate products: word problems =======================
 const epAbout: Gen = (rnd, level) => {
-  const g = clear(rnd, 3), n = clear(rnd, 2), s = grp(pick(rnd, GROUPS))(g, n), e = lead(g) * lead(n);
+  const g = clear(rnd, 3), n = clear(rnd, 2), s = groups(rnd, g, n), e = lead(g) * lead(n);
   return nq(level, askMany(s, true), e, [[other(g) * lead(n), `${cm(g)} rounds to ${cm(lead(g))}, not ${cm(other(g))}.`], [lead(g) * other(n), `${n} rounds to ${lead(n)}, not ${other(n)}.`], [e * 10, "That has one zero too many."], [e / 10, "That has one zero too few."]], estHow(g, n), 10 ** zc(e));
 };
 const epCost: Gen = (rnd, level) => {
-  const g = clear(rnd, 2), p = clear(rnd, 3), s = pick(rnd, COSTS)(g, p), e = lead(g) * lead(p);
+  const g = clear(rnd, 2), p = clear(rnd, 3), s = costs(rnd, g, p), e = lead(g) * lead(p);
   return money(nq(level, askMuch(s, true), e, [[other(g) * lead(p), `${g} rounds to ${lead(g)}, not ${other(g)}.`], [lead(g) * other(p), `${$(p)} rounds to ${$(lead(p))}, not ${$(other(p))}.`], [e * 10, "That has one zero too many."], [e / 10, "That has one zero too few."]], `${g} rounds to ${lead(g)} and ${$(p)} to ${$(lead(p))}: ${mx(lead(g), lead(p))} = ${cm(e)}.`, 10 ** zc(e)));
 };
 const epEnough: Gen = (rnd, level) => re(() => {
@@ -261,9 +207,9 @@ const epTotal: Gen = (rnd, level) => {
     `About ${mx(lead(a), lead(b))} = ${cm(x)} and ${mx(lead(c), lead(d))} = ${cm(y)}; ${cm(x)} + ${cm(y)} = ${cm(e)}.`, 10 ** zc(e)));
 };
 const epLeft: Gen = (rnd, level) => re(() => {
-  const g = clear(rnd, 2), p = clear(rnd, 3), e = lead(g) * lead(p), B = (Math.floor(e / 10000) + int(rnd, 1, 3)) * 10000, n = who(rnd);
+  const g = clear(rnd, 2), p = clear(rnd, 3), e = lead(g) * lead(p), B = (Math.floor(e / 10000) + int(rnd, 1, 3)) * 10000;
   if (B - g * p < 1000) return undefined;
-  return money(nq(level, `${n} has ${$(B)}. ${n} buys ${g} bikes at ${$(p)} each. About how much money is left?`, B - e,
+  return money(nq(level, `A city has ${$(B)}. It buys ${g} bikes at ${$(p)} each. About how much money is left?`, B - e,
     [[e, "That is the cost: subtract it from the money."], [B + e, "That adds the cost: what is spent is subtracted."], [B - e / 10, "The cost estimate has one zero too few."], [B - other(g) * lead(p), `${g} rounds to ${lead(g)}, not ${other(g)}.`]],
     `The bikes cost about ${mx(lead(g), lead(p))} = ${cm(e)}; ${cm(B)} − ${cm(e)} = ${cm(B - e)}.`, 1000));
 });
@@ -289,7 +235,7 @@ const m1Err: Gen = (rnd, level) => re(() => {
   const a = full(rnd, 5), m = int(rnd, 3, 9), k = int(rnd, 0, 3), W = [noCarry(a, m), carryFirst(a, m), a * m * 10, a * m][k], n = who(rnd);
   if (new Set([noCarry(a, m), carryFirst(a, m), a * m * 10, a * m]).size < 4) return undefined;
   return catQ(level, form(rnd, `${n} worked out ${mx(a, m)} and got ${cm(W)}. Which is true?`, `Check ${n}'s work: ${mx(a, m)} = ${cm(W)}. Which is true?`), MIST1, k, how1(a, m),
-    [`Adding them gives ${cm(a * m)}.`, `Multiplying first gives ${cm(a * m)}.`, `It has the right number of digits for ${cm(a * m)}.`, `${cm(W)} is not ${cm(a * m)}.`]);
+    [`Without the regrouped digits it would be ${cm(noCarry(a, m))}.`, `Adding before multiplying would give ${cm(carryFirst(a, m))}.`, `With one zero too many it would be ${cm(a * m * 10)}.`, `${cm(W)} is not ${cm(a * m)}.`]);
 });
 const m1Six: Gen = (rnd, level) => { const a = full(rnd, 6), m = int(rnd, 4, 9); return nq(level, form(rnd, `What is ${mx(a, m)}?`, `Use the standard algorithm: what is ${mx(a, m)}?`), a * m, slips1(a, m), how1(a, m), 10); };
 const m1Rel: Gen = (rnd, level) => {
@@ -305,9 +251,9 @@ const w1Cost: Gen = (rnd, level) => { const p = full(rnd, 4), g = int(rnd, 3, 9)
 const w1Left: Gen = (rnd, level) => re(() => {
   const q = int(rnd, 4, 9), s = full(rnd, 4), u = nz(rnd, 4), tot = q * s;
   if (u >= tot - 500) return undefined;
-  return nq(level, form(rnd, `A print shop buys ${q} boxes of ${cm(s)} sheets. It uses ${cm(u)} sheets. How many sheets are left?`, `A farm packs ${q} bins of ${cm(s)} apples. It sells ${cm(u)} apples. How many apples are left?`), tot - u,
+  return nq(level, form(rnd, `A print shop buys ${q} boxes of ${cm(s)} sheets. It uses ${cm(u)} sheets. How many sheets are left?`, `A farm loads ${q} trucks with ${cm(s)} apples each. It sells ${cm(u)} apples. How many apples are left?`), tot - u,
     [[tot, `That is how many there were: subtract the ${cm(u)}.`], [tot + u, `That adds the ${cm(u)}: they are taken away.`], [s - u > 0 ? (s - u) * q : tot - u + 1000, s - u > 0 ? `That subtracts before multiplying: first find ${mx(q, s)}.` : "That is 1,000 too many."], [noCarry(s, q) - u, "That forgets the regrouped digits in the product."]],
-    `${mx(q, s)} = ${cm(tot)}; ${cm(tot)} − ${cm(u)} = ${cm(tot - u)}.`);
+    `${mx(q, s)} = ${cm(tot)}; ${cm(tot)} − ${cm(u)} = ${cm(tot - u)}.`, 100);
 });
 const TIMES: ((n: number, k: number) => [string, string])[] = [
   (n, k) => [`A town library has ${cm(n)} books. The city library has ${k} times as many books.`, "books"],
@@ -317,13 +263,13 @@ const w1Times: Gen = (rnd, level) => {
   const n = full(rnd, 4), k = int(rnd, 3, 9), [s, t] = pick(rnd, TIMES)(n, k), more = rnd() < 0.5, ans = more ? n * (k - 1) : n * k;
   return nq(level, `${s} How many ${more ? "more " : ""}${t} does the ${t === "books" ? "city library" : "big farm"} have?`, ans,
     more ? [[n * k, `That is how many it has: subtract the ${cm(n)} to find how many more.`], [n * k + n, "That adds one more group."], [n + k, `That adds ${k}: ${k} times as many is multiplied.`]] : [[n * (k - 1), `That is how many more: it has ${k} times as many, ${mx(n, k)}.`], [n + k, `That adds ${k}: ${k} times as many is multiplied.`], [noCarry(n, k), "That forgets the regrouped digits."]],
-    more ? `${mx(n, k)} = ${cm(n * k)}; ${cm(n * k)} − ${cm(n)} = ${cm(ans)}.` : `${mx(n, k)} = ${cm(ans)}.`);
+    more ? `${mx(n, k)} = ${cm(n * k)}; ${cm(n * k)} − ${cm(n)} = ${cm(ans)}.` : `${mx(n, k)} = ${cm(ans)}.`, 100);
 };
 const w1Two: Gen = (rnd, level) => {
   const a = full(rnd, 4), b = int(rnd, 3, 9), c = full(rnd, 3), d = int(rnd, 3, 9), s = a * b + c * d;
-  return money(nq(level, `A theater sells ${cm(a)} tickets at ${$(b)} on Friday and ${c} tickets at ${$(d)} on Saturday. How much money is that in all?`, s,
-    [[a * b, "That is Friday only: add Saturday."], [c * d, "That is Saturday only: add Friday."], [(a + c) * b, `That uses ${$(b)} for every ticket.`], [noCarry(a, b) + c * d, "That forgets the regrouped digits in Friday's money."]],
-    `${mx(a, b)} = ${cm(a * b)} and ${mx(c, d)} = ${cm(c * d)}; ${cm(a * b)} + ${cm(c * d)} = ${cm(s)}.`));
+  return money(nq(level, `A fair sells ${cm(a)} tickets at ${$(b)} on Friday and ${c} tickets at ${$(d)} on Saturday. How much money is that in all?`, s,
+    [[a * b, "That is Friday only: add Saturday."], [c * d, "That is Saturday only: add Friday."], [(a + c) * b, `That uses ${$(b)} for every ticket.`], [noCarry(a, b) + c * d, "That forgets the regrouped digits in Friday's money."], [(a + c) * d, `That uses ${$(d)} for every ticket.`]],
+    `${mx(a, b)} = ${cm(a * b)} and ${mx(c, d)} = ${cm(c * d)}; ${cm(a * b)} + ${cm(c * d)} = ${cm(s)}.`, 100));
 };
 const w1More: Gen = (rnd, level) => re(() => {
   const a = full(rnd, 4), b = int(rnd, 3, 9), c = full(rnd, 4), d = int(rnd, 3, 9), x = a * b, y = c * d;
@@ -331,13 +277,10 @@ const w1More: Gen = (rnd, level) => re(() => {
   const big = x > y ? "A" : "B", diff = Math.abs(x - y);
   return nq(level, `Store A sells ${b} packs of ${cm(a)} beads. Store B sells ${d} packs of ${cm(c)} beads. How many more beads does Store ${big} sell?`, diff,
     [[Math.max(x, y), "That is one store's beads: subtract the other store's."], [x + y, "That adds the stores: compare by subtracting."], [Math.abs(a - c) * Math.max(b, d), "That subtracts before multiplying: find each store's beads first."]],
-    `Store A: ${mx(a, b)} = ${cm(x)}; Store B: ${mx(c, d)} = ${cm(y)}; ${cm(Math.max(x, y))} − ${cm(Math.min(x, y))} = ${cm(diff)}.`);
+    `Store A: ${mx(a, b)} = ${cm(x)}; Store B: ${mx(c, d)} = ${cm(y)}; ${cm(Math.max(x, y))} − ${cm(Math.min(x, y))} = ${cm(diff)}.`, 100);
 });
 
 // ======================= 3.4.1 area models (2 digits by 2 digits) =======================
-const four = (a: number, b: number) => [T(a) * T(b), T(a) * O(b), O(a) * T(b), O(a) * O(b)];
-/** an area model of a × b: b split on top, a split at the side (Grade 4's split model) */
-const am = (a: number, b: number, o: Partial<CountPic & { kind: "amodel" }> = {}): CountPic => ({ kind: "amodel", top: [T(b), O(b)], side: a, left: [T(a), O(a)], show: four(a, b), wide: true, ...o });
 const PART = (a: number, b: number) => [`${T(a)} ${X} ${T(b)}`, `${T(a)} ${X} ${O(b)}`, `${O(a)} ${X} ${T(b)}`, `${O(a)} ${X} ${O(b)}`];
 const two2 = (rnd: Rnd) => [full(rnd, 2), full(rnd, 2)];
 const amProd: Gen = (rnd, level) => {
@@ -446,13 +389,15 @@ const m2Near: Gen = (rnd, level) => {
     [[1, `That is how much the factor changes: the product changes by a whole group of ${a}.`], [c, `${c} is the new factor; the product changes by one group of ${a}.`], [a * 2, "That counts two groups; only one group changes."]],
     `${mx(a, c)} has one group of ${a} ${up ? "more" : "fewer"} than ${mx(a, b)}: the product is ${a} ${up ? "greater" : "less"}.`);
 };
+/** what each of these mistakes would really give */
+const whyErr = (a: number, b: number, W: number) => { const [r1, r2] = rows(a, b); return [`Without that zero it would be ${cm(r1 + r2 / 10)}.`, `Without the regrouped digits it would be ${cm(noCarry(a, O(b)) + noCarry(a, T(b) / 10) * 10)}.`, `One row alone is ${cm(r1)} or ${cm(r2)}.`, `${cm(W)} is not ${cm(a * b)}.`]; };
 const MIST2 = ["The tens row is missing its zero", "The regrouped digits were not added", "Only one row was found", "It is right"];
 const m2Err: Gen = (rnd, level) => re(() => {
   const [a, b] = big2(rnd), [r1, r2] = rows(a, b), k = int(rnd, 0, 3), t = T(b) / 10, n = who(rnd);
   const W = [r1 + a * t, noCarry(a, O(b)) + noCarry(a, t) * 10, rnd() < 0.5 ? r1 : r2, a * b][k];
   if (new Set([r1 + a * t, noCarry(a, O(b)) + noCarry(a, t) * 10, r1, r2, a * b]).size < 5) return undefined;
   return catQ(level, form(rnd, `${n} worked out ${mx(a, b)} and got ${cm(W)}. Which is true?`, `Check ${n}'s work: ${mx(a, b)} = ${cm(W)}. Which is true?`), MIST2, k, how2(a, b),
-    [`With its zero the product would be right only if ${cm(W)} were ${cm(a * b)}.`, `Adding them gives ${cm(a * b)}.`, `Both rows give ${cm(a * b)}.`, `${cm(W)} is not ${cm(a * b)}.`]);
+    whyErr(a, b, W));
 });
 const m2Big: Gen = (rnd, level) => { const a = full(rnd, 2, 6), b = full(rnd, 2, 6); return nq(level, form(rnd, `Use the standard algorithm: what is ${mx(a, b)}?`, `What is ${mx(a, b)}? Use the standard algorithm.`), a * b, slips2(a, b), how2(a, b), 10); };
 
@@ -477,14 +422,11 @@ const m3Err: Gen = (rnd, level) => re(() => {
   const W = [r1 + a * t, noCarry(a, O(b)) + noCarry(a, t) * 10, rnd() < 0.5 ? r1 : r2, a * b][k];
   if (new Set([r1 + a * t, noCarry(a, O(b)) + noCarry(a, t) * 10, r1, r2, a * b]).size < 5) return undefined;
   return catQ(level, form(rnd, `${n} worked out ${mx(a, b)} and got ${cm(W)}. Which is true?`, `Check ${n}'s work: ${mx(a, b)} = ${cm(W)}. Which is true?`), MIST2, k, how2(a, b),
-    [`With its zero the product would be right only if ${cm(W)} were ${cm(a * b)}.`, `Adding them gives ${cm(a * b)}.`, `Both rows give ${cm(a * b)}.`, `${cm(W)} is not ${cm(a * b)}.`]);
+    whyErr(a, b, W));
 });
 const m3Big: Gen = (rnd, level) => { const a = full(rnd, 3, 5), b = full(rnd, 2, 6); return nq(level, form(rnd, `What is ${mx(a, b)}?`, `Use the standard algorithm: what is ${mx(a, b)}?`), a * b, slips2(a, b), how2(a, b), 10); };
 
 // ======================= 3.6.1 multiply whole numbers with zeros (created: Lesson 3-6 lists no chapter) =======================
-/** d digits, a 0 inside (not first, not last) */
-const inner = (rnd: Rnd, d: number) => re(() => { const n = nz(rnd, d), s = String(n); return s.slice(1, -1).includes("0") && !/00/.test(s) ? n : undefined; });
-const dropZ = (n: number) => Number(String(n).replace(/0/g, ""));
 const wzIn: Gen = (rnd, level) => {
   const a = inner(rnd, 3), b = full(rnd, 2);
   return nq(level, form(rnd, `What is ${mx(a, b)}?`, `Multiply. Keep the zero in its place: ${mx(a, b)} = ___`), a * b, [[dropZ(a) * b, `That leaves out the 0 of ${a}: it holds the tens place.`], ...slips2(a, b)], how2(a, b), 10);
@@ -509,7 +451,7 @@ const wzErr: Gen = (rnd, level) => re(() => {
   const a = inner(rnd, 4), b = full(rnd, 2), [r1, r2] = rows(a, b), k = int(rnd, 0, 3), n = who(rnd), W = [dropZ(a) * b, r1 + a * (T(b) / 10), rnd() < 0.5 ? r1 : r2, a * b][k];
   if (new Set([dropZ(a) * b, r1 + a * (T(b) / 10), r1, r2, a * b]).size < 5) return undefined;
   return catQ(level, form(rnd, `${n} worked out ${mx(a, b)} and got ${cm(W)}. Which is true?`, `Check ${n}'s work: ${mx(a, b)} = ${cm(W)}. Which is true?`), MISTZ, k, how2(a, b),
-    [`Even with ${cm(a)} the product is ${cm(a * b)}.`, `With its zero the product is ${cm(a * b)}.`, `Both rows give ${cm(a * b)}.`, `${cm(W)} is not ${cm(a * b)}.`]);
+    [`Without the 0 inside it would be ${cm(dropZ(a) * b)}.`, `Without that zero it would be ${cm(r1 + r2 / 10)}.`, `One row alone is ${cm(r1)} or ${cm(r2)}.`, `${cm(W)} is not ${cm(a * b)}.`]);
 });
 const wzBig: Gen = (rnd, level) => {
   const a = inner(rnd, 4), t = int(rnd, 3, 9) * 10;
@@ -544,7 +486,7 @@ const msTop: Gen = (rnd, level) => {
     `${mx(a, O(b))} = ${cm(a * O(b))} and ${mx(a, T(b))} = ${cm(a * T(b))}: the factor is ${cm(a)}.`, 10);
 };
 const msCarry: Gen = (rnd, level) => {
-  const a = full(rnd, 4), m = int(rnd, 3, 9), c = Math.floor((O(a) * m) / 10);
+  const [a, m] = re(() => { const x = full(rnd, 4), k = int(rnd, 3, 9); return O(x) * k > 9 ? [x, k] : undefined; }), c = Math.floor((O(a) * m) / 10);
   return nq(level, form(rnd, `${mx(a, m)} is worked the standard way. ${O(a)} ${X} ${m} = ${O(a) * m}: what digit is regrouped to the tens?`, `In ${mx(a, m)}, the ones give ${O(a)} ${X} ${m} = ${O(a) * m}. What digit is regrouped to the tens?`), c,
     [[(O(a) * m) % 10, `${(O(a) * m) % 10} is written in the ones; the tens digit is regrouped.`], [c + 1, `${O(a) * m} has ${c} tens, not ${c + 1}.`], [m, `${m} is the factor, not the regrouped digit.`]],
     `${O(a) * m} = ${c} tens and ${(O(a) * m) % 10} ones: write ${(O(a) * m) % 10}, regroup ${c}.`);
@@ -574,7 +516,7 @@ const mbErr: Gen = (rnd, level) => re(() => {
   const W = [r1 + a * t, noCarry(a, O(b)) + noCarry(a, t) * 10, rnd() < 0.5 ? r1 : r2, a * b][k];
   if (new Set([r1 + a * t, noCarry(a, O(b)) + noCarry(a, t) * 10, r1, r2, a * b]).size < 5) return undefined;
   return catQ(level, form(rnd, `${n} worked out ${mx(a, b)} and got ${cm(W)}. Which is true?`, `Check ${n}'s work: ${mx(a, b)} = ${cm(W)}. Which is true?`), MIST2, k, how2(a, b),
-    [`With its zero the product would be right only if ${cm(W)} were ${cm(a * b)}.`, `Adding them gives ${cm(a * b)}.`, `Both rows give ${cm(a * b)}.`, `${cm(W)} is not ${cm(a * b)}.`]);
+    whyErr(a, b, W));
 });
 const mbComp: Gen = (rnd, level) => {
   const a = full(rnd, 4), t = int(rnd, 3, 9) * 10, d = int(rnd, 1, 3), b = t - d;
@@ -589,15 +531,15 @@ const wmCost: Gen = (rnd, level) => { const p = full(rnd, 3), g = full(rnd, 2); 
 const wmTwo: Gen = (rnd, level) => {
   const a = full(rnd, 3), b = full(rnd, 2), c = full(rnd, 3), d = full(rnd, 2), s = a * b + c * d;
   return nq(level, `A store gets ${a} boxes of ${b} cans and ${c} boxes of ${d} cans. How many cans does it get in all?`, s,
-    [[a * b, `That is the first order only: add ${mx(c, d)}.`], [c * d, `That is the second order only: add ${mx(a, b)}.`], [(a + c) * b, `That uses ${b} cans for every box.`], [rows(a, b)[0] + a * (T(b) / 10) + c * d, "That forgets a zero in a tens row."]],
+    [[a * b, `That is only the first kind of boxes: add ${mx(c, d)}.`], [c * d, `That is only the second kind of boxes: add ${mx(a, b)}.`], [(a + c) * b, `That uses ${b} cans for every box.`], [rows(a, b)[0] + a * (T(b) / 10) + c * d, "That forgets a zero in a tens row."]],
     `${mx(a, b)} = ${cm(a * b)} and ${mx(c, d)} = ${cm(c * d)}; ${cm(a * b)} + ${cm(c * d)} = ${cm(s)}.`, 10);
 };
 const wmLeft: Gen = (rnd, level) => re(() => {
-  const g = full(rnd, 2), p = full(rnd, 3), cost = g * p, B = (Math.floor(cost / 10000) + int(rnd, 1, 2)) * 10000, n = who(rnd);
+  const g = full(rnd, 2), p = full(rnd, 3), cost = g * p, B = (Math.floor(cost / 10000) + int(rnd, 1, 2)) * 10000;
   if (B - cost < 1000) return undefined;
-  return money(nq(level, `${n} has ${$(B)}. ${n} buys ${g} computers at ${$(p)} each. How much money is left?`, B - cost,
+  return money(nq(level, `A school has ${$(B)}. It buys ${g} computers at ${$(p)} each. How much money is left?`, B - cost,
     [[cost, "That is the cost: subtract it from the money."], [B - (rows(p, g)[0] + p * (T(g) / 10)), "That cost forgets the zero of the tens row."], [B - cost + 1000, "That is 1,000 too much."], [B - cost - 100, "That is 100 too little."]],
-    `${mx(g, p)} = ${cm(cost)}; ${cm(B)} − ${cm(cost)} = ${cm(B - cost)}.`, 10));
+    `${mx(g, p)} = ${cm(cost)}; ${cm(B)} − ${cm(cost)} = ${cm(B - cost)}.`, 100));
 });
 const wmMore: Gen = (rnd, level) => re(() => {
   const a = full(rnd, 3), b = full(rnd, 2), c = full(rnd, 3), d = full(rnd, 2), x = a * b, y = c * d;
@@ -609,7 +551,7 @@ const wmMore: Gen = (rnd, level) => re(() => {
 });
 const wmThree: Gen = (rnd, level) => {
   const a = full(rnd, 2), b = full(rnd, 2), c = full(rnd, 3), s = a * b * c;
-  return nq(level, form(rnd, `A school has ${a} classes. Each class reads ${b} books, and each book has ${c} pages. How many pages are read in all?`, `A factory has ${a} machines. Each machine fills ${b} boxes, and each box holds ${c} beads. How many beads are there in all?`), s,
+  return nq(level, form(rnd, `A warehouse has ${a} shelves. Each shelf holds ${b} boxes, and each box has ${c} pencils. How many pencils are there in all?`, `A factory has ${a} machines. Each machine fills ${b} boxes, and each box holds ${c} beads. How many beads are there in all?`), s,
     [[a * b, `That is ${mx(a, b)} only: multiply by ${c} too.`], [b * c, `That is ${mx(b, c)} only: multiply by ${a} too.`], [a * b + c, `That adds ${c}: multiply by it.`], [s * 10, "That has one zero too many."]],
     `${mx(a, b)} = ${cm(a * b)}; ${mx(a * b, c)} = ${cm(s)}.`, 10);
 };
@@ -633,19 +575,19 @@ function ynQ(rnd: Rnd, level: Level, setup: string, shown: number, e: number, ex
     `Round to the greatest place: about ${cm(e)}, ${ok ? "close to" : "far from"} ${cm(shown)}.`);
 }
 const raWhich: Gen = (rnd, level) => re(() => {
-  const g = nz(rnd, 3), n = nz(rnd, 2), s = grp(pick(rnd, GROUPS))(g, n), e = lead(g) * lead(n), x = g * n, [r1] = rows(g, n);
+  const g = nz(rnd, 3), n = nz(rnd, 2), s = groups(rnd, g, n), e = lead(g) * lead(n), x = g * n, [r1] = rows(g, n);
   return reasonQ(level, `${askMany(s)} Which answer is reasonable?`, x, e, [[r1 + g * (T(n) / 10), "That loses the zero of the tens row."], [x * 10, "That has one zero too many."], [r1, "That is only the ones row."], [g + n, "That adds the numbers."]], `About ${mx(lead(g), lead(n))} = ${cm(e)}; exactly ${mx(g, n)} = ${cm(x)}.`);
 });
 const raCost: Gen = (rnd, level) => re(() => {
-  const g = nz(rnd, 2), p = nz(rnd, 3), s = pick(rnd, COSTS)(g, p), e = lead(g) * lead(p), x = g * p, [r1] = rows(p, g);
+  const g = nz(rnd, 2), p = nz(rnd, 3), s = costs(rnd, g, p), e = lead(g) * lead(p), x = g * p, [r1] = rows(p, g);
   return reasonQ(level, `${askMuch(s)} Which answer is reasonable?`, x, e, [[r1 + p * (T(g) / 10), "That loses the zero of the tens row."], [x * 10, "That has one zero too many."], [r1, "That is only the ones row."], [g + p, "That adds the numbers."]], `About ${mx(lead(g), lead(p))} = ${cm(e)}; exactly ${mx(g, p)} = ${cm(x)}.`, true);
 });
 const raYes: Gen = (rnd, level) => re(() => {
-  const g = clear(rnd, 3), n = clear(rnd, 2), s = grp(pick(rnd, GROUPS))(g, n), e = lead(g) * lead(n), x = g * n, [r1] = rows(g, n), shown = rnd() < 0.5 ? x : r1 + g * (T(n) / 10);
+  const g = clear(rnd, 3), n = clear(rnd, 2), s = groups(rnd, g, n), e = lead(g) * lead(n), x = g * n, [r1] = rows(g, n), shown = rnd() < 0.5 ? x : r1 + g * (T(n) / 10);
   return ynQ(rnd, level, askMany(s), shown, e, x, other(g) * lead(n));
 });
 const raWho: Gen = (rnd, level) => re(() => {
-  const g = nz(rnd, 4), n = nz(rnd, 2), s = grp(pick(rnd, GROUPS))(g, n), e = lead(g) * lead(n), x = g * n, [r1] = rows(g, n), slip = r1 + g * (T(n) / 10);
+  const g = nz(rnd, 4), n = nz(rnd, 2), s = groups(rnd, g, n), e = lead(g) * lead(n), x = g * n, [r1] = rows(g, n), slip = r1 + g * (T(n) / 10);
   const [p, q] = re(() => { const a = who(rnd), b = who(rnd); return a !== b ? [a, b] : undefined; }), k = int(rnd, 0, 2), say = [[x, slip], [slip, x], [slip, x * 10]][k];
   if (off(x, e) >= 0.25 || off(slip, e) <= 0.4) return undefined;
   const ans = k === 0 ? p : k === 1 ? q : "Neither";
@@ -653,27 +595,27 @@ const raWho: Gen = (rnd, level) => re(() => {
     `About ${mx(lead(g), lead(n))} = ${cm(e)}: ${cm(say[0])} is ${off(say[0], e) < 0.25 ? "close to it" : "far from it"} and ${cm(say[1])} is ${off(say[1], e) < 0.25 ? "close to it" : "far from it"}.`);
 });
 const raFour: Gen = (rnd, level) => re(() => {
-  const g = nz(rnd, 4), n = nz(rnd, 2), s = grp(pick(rnd, GROUPS))(g, n), e = lead(g) * lead(n), x = g * n, [r1] = rows(g, n);
+  const g = nz(rnd, 4), n = nz(rnd, 2), s = groups(rnd, g, n), e = lead(g) * lead(n), x = g * n, [r1] = rows(g, n);
   return reasonQ(level, `${askMany(s)} Which answer is reasonable?`, x, e, [[r1 + g * (T(n) / 10), "That loses the zero of the tens row."], [x * 10, "That has one zero too many."], [r1, "That is only the ones row."], [x / 10, "That has one zero too few."]], `About ${mx(lead(g), lead(n))} = ${cm(e)}; exactly ${mx(g, n)} = ${cm(x)}.`);
 });
 const raYes4: Gen = (rnd, level) => re(() => {
-  const g = clear(rnd, 4), n = clear(rnd, 2), s = grp(pick(rnd, GROUPS))(g, n), e = lead(g) * lead(n), x = g * n, shown = rnd() < 0.5 ? x : x * 10;
+  const g = clear(rnd, 4), n = clear(rnd, 2), s = groups(rnd, g, n), e = lead(g) * lead(n), x = g * n, shown = rnd() < 0.5 ? x : x * 10;
   return ynQ(rnd, level, askMany(s), shown, e, x, other(g) * lead(n));
 });
 // ---- 3.9.2 multi-step ----
 const rmSum: Gen = (rnd, level) => re(() => {
   const a = nz(rnd, 2), b = nz(rnd, 3), c = nz(rnd, 2), d = nz(rnd, 3), x = a * b + c * d, e = lead(a) * lead(b) + lead(c) * lead(d);
-  return reasonQ(level, `A store gets ${a} boxes of ${b} cans and ${c} boxes of ${d} cans. How many cans does it get in all? Which answer is reasonable?`, x, e,
-    [[a * b, "That is the first order only."], [c * d, "That is the second order only."], [x * 10, "That has one zero too many."], [(a + c) * (b + d), "That adds before multiplying."]], `About ${mx(lead(a), lead(b))} + ${mx(lead(c), lead(d))} = ${cm(e)}; exactly ${cm(a * b)} + ${cm(c * d)} = ${cm(x)}.`);
+  return reasonQ(level, `A shop gets ${a} boxes of ${b} marbles and ${c} boxes of ${d} marbles. How many marbles does it get in all? Which answer is reasonable?`, x, e,
+    [[a * b, "That is only the first kind of boxes."], [c * d, "That is only the second kind of boxes."], [x * 10, "That has one zero too many."], [(a + c) * (b + d), "That adds before multiplying."]], `About ${mx(lead(a), lead(b))} + ${mx(lead(c), lead(d))} = ${cm(e)}; exactly ${cm(a * b)} + ${cm(c * d)} = ${cm(x)}.`);
 });
 const rmLeft: Gen = (rnd, level) => re(() => {
-  const g = nz(rnd, 2), p = nz(rnd, 3), cost = g * p, ec = lead(g) * lead(p), B = (Math.floor(Math.max(cost, ec) / 10000) + 2) * 10000, n = who(rnd);
-  return reasonQ(level, `${n} has ${$(B)}. ${n} buys ${g} computers at ${$(p)} each. How much money is left? Which answer is reasonable?`, B - cost, B - ec,
+  const g = nz(rnd, 2), p = nz(rnd, 3), cost = g * p, ec = lead(g) * lead(p), B = (Math.floor(Math.max(cost, ec) / 10000) + 2) * 10000;
+  return reasonQ(level, `A school has ${$(B)}. It buys ${g} computers at ${$(p)} each. How much money is left? Which answer is reasonable?`, B - cost, B - ec,
     [[cost, "That is the cost, not what is left."], [B + cost, "That adds the cost."], [(B - cost) * 10, "That has one zero too many."], [B - cost * 10, "That cost has one zero too many."]], `About ${cm(B)} − ${mx(lead(g), lead(p))} = ${cm(B - ec)}; exactly ${cm(B)} − ${cm(cost)} = ${cm(B - cost)}.`, true);
 });
 const rmYes: Gen = (rnd, level) => re(() => {
   const a = clear(rnd, 2), b = clear(rnd, 3), c = clear(rnd, 2), d = clear(rnd, 3), x = a * b + c * d, e = lead(a) * lead(b) + lead(c) * lead(d), shown = rnd() < 0.5 ? x : a * b;
-  return ynQ(rnd, level, `A store gets ${a} boxes of ${b} cans and ${c} boxes of ${d} cans. How many cans does it get in all?`, shown, e, x, other(a) * lead(b) + lead(c) * lead(d));
+  return ynQ(rnd, level, `A shop gets ${a} boxes of ${b} marbles and ${c} boxes of ${d} marbles. How many marbles does it get in all?`, shown, e, x, other(a) * lead(b) + lead(c) * lead(d));
 });
 const rmWho: Gen = (rnd, level) => re(() => {
   const a = nz(rnd, 3), b = nz(rnd, 2), c = nz(rnd, 3), d = nz(rnd, 2), x = a * b - c * d, ex = lead(a) * lead(b) - lead(c) * lead(d);
@@ -687,12 +629,12 @@ const rmWho: Gen = (rnd, level) => re(() => {
 });
 const rmThree: Gen = (rnd, level) => re(() => {
   const a = nz(rnd, 2), b = nz(rnd, 2), c = nz(rnd, 3), x = a * b * c, e = lead(a) * lead(b) * lead(c);
-  return reasonQ(level, `A school has ${a} classes. Each class reads ${b} books, and each book has ${c} pages. How many pages are read in all? Which answer is reasonable?`, x, e,
-    [[a * b * c / 10, "That has one zero too few."], [x * 10, "That has one zero too many."], [b * c, "That is one class only."], [a * b + c, "That adds the pages."]], `About ${lead(a)} ${X} ${lead(b)} ${X} ${cm(lead(c))} = ${cm(e)}; exactly ${cm(x)}.`);
+  return reasonQ(level, `A warehouse has ${a} shelves. Each shelf holds ${b} boxes, and each box has ${c} pencils. How many pencils are there in all? Which answer is reasonable?`, x, e,
+    [[a * b * c / 10, "That has one zero too few."], [x * 10, "That has one zero too many."], [b * c, "That is one shelf only."], [a * b + c, "That adds the pencils of one box."]], `About ${lead(a)} ${X} ${lead(b)} ${X} ${cm(lead(c))} = ${cm(e)}; exactly ${cm(x)}.`);
 });
 const rmTwo: Gen = (rnd, level) => re(() => {
   const a = nz(rnd, 4), b = int(rnd, 3, 9), c = nz(rnd, 3), d = int(rnd, 3, 9), x = a * b + c * d, e = lead(a) * b + lead(c) * d;
-  return reasonQ(level, `A theater sells ${cm(a)} tickets at ${$(b)} on Friday and ${c} tickets at ${$(d)} on Saturday. How much money is that in all? Which answer is reasonable?`, x, e,
+  return reasonQ(level, `A fair sells ${cm(a)} tickets at ${$(b)} on Friday and ${c} tickets at ${$(d)} on Saturday. How much money is that in all? Which answer is reasonable?`, x, e,
     [[a * b, "That is Friday only."], [x * 10, "That has one zero too many."], [c * d, "That is Saturday only."], [(a + c) + (b + d), "That adds all the numbers."]], `About ${mx(lead(a), b)} + ${mx(lead(c), d)} = ${cm(e)}; exactly ${cm(a * b)} + ${cm(c * d)} = ${cm(x)}.`, true);
 });
 
@@ -716,27 +658,16 @@ const T3 = {
   ra: Q6(raWhich, raCost, raYes, raWho, raFour, raYes4),
   rm: Q6(rmSum, rmLeft, rmYes, rmWho, rmThree, rmTwo),
 };
-const IM: Record<keyof typeof T3, IntroPart[]> = {
-  pt: I("Patterns with zeros", "Use a basic fact, then count zeros. 4 times 9 is 36, so 4 times 90 is 360, 4 times 900 is 3,600, and 40 times 900 is 36,000: each zero in a factor puts one more zero in the product. When the basic fact ends in zero, keep its zero too: 5 times 6 is 30, so 50 times 600 is 30,000, which ends with four zeros. A power of ten is 1 with zeros: 10 to the third power is 1,000. So 3 times 10 to the second, times 7 times 10 to the third, is 21 times 10 to the fifth, 2,100,000. For a missing factor, find the fact, then count the zeros still needed.", "8 times 7,000: 8 times 7 is 56, then three zeros: 56,000."),
-  ez: I("Multiply numbers that end in zeros", "Multiply the numbers without their end zeros, then write all the end zeros after the product. For 23 times 400, 23 times 4 is 92, then two zeros: 9,200. For 70 times 1,800, 7 times 18 is 126, then three zeros: 126,000. Some products make zeros of their own: 25 times 4 is 100, so 250 times 40 is 10,000, with four zeros. Making one factor 10 times as great and the other 10 times as small keeps the product: 30 times 500 is the same as 300 times 50. To check a product, see whether its fact is right and count its zeros.", "64 times 300: 64 times 3 is 192, then two zeros: 19,200."),
-  ew: I("Word problems with zeros", "Equal groups are multiplied: the number of groups times the number in each group. 30 boxes with 800 cups each hold 30 times 800, which is 24,000 cups. With three numbers, multiply two of them first, then the third: 200 trays a day of 30 cookies for 40 days is 6,000 a day, then 240,000 in all. To compare, find each total, then subtract. When the total and the number of rows are known, find the missing factor: 32,000 seats in 40 rows is 800 seats in each row, because 40 times 800 is 32,000.", "A shop sells 50 games at $300 each: 50 times 300 is $15,000."),
-  es: I("Estimate products", "To estimate, round each factor to its greatest place, then multiply. 362 times 58 is about 400 times 60, which is 24,000. 7,129 times 41 is about 7,000 times 40, 280,000. The exact product is between the products of the rounded-down and rounded-up factors: 362 times 58 is between 300 times 50 and 400 times 60. If both factors are rounded up, the estimate is more than the exact product; if both are rounded down, it is less. Compatible numbers are easy to multiply: 25, 50, 75 with 4 or 8, and tens. 247 times 39 is about 250 times 40, which is 10,000.", "923 times 18 is about 900 times 20, which is 18,000."),
-  ep: I("Estimate in word problems", "When a problem asks about how many or about how much, round each number to its greatest place and work with the rounded numbers. 612 rows of 38 plants are about 600 times 40, 24,000 plants. To see if there is enough, compare the estimate with what is needed. To find about how many more, estimate each total, then subtract. For two totals in all, estimate each, then add. For money left, estimate the cost, then subtract it from the money there is: $9,000 minus about 30 times $200, which is $6,000, leaves about $3,000.", "41 bikes at $289 each cost about 40 times $300, which is $12,000."),
-  m1: I("Multiply by a one-digit number", "The standard algorithm multiplies each place by the one-digit number, from the ones to the left. Write the ones digit of each product and regroup its tens to the next place: they are added after that place is multiplied, not before. For 47,286 times 3: 6 times 3 is 18, write 8, regroup 1; 8 times 3 is 24, plus 1 is 25, write 5, regroup 2; 2 times 3 is 6, plus 2 is 8; 7 times 3 is 21, write 1, regroup 2; 4 times 3 is 12, plus 2 is 14. So the product is 141,858. A zero in a place gives 0, plus any regrouped digit. Factors can be changed: 6 is 2 times 3, so a number times 6 is twice the number, times 3.", "30,615 times 4 is 122,460."),
-  w1: I("Word problems: one-digit factors", "Find what is multiplied: equal groups, or times as many. A school has 4 buses of 1,375 riders a week: 4 times 1,375 is 5,500. Times as many means multiply: 8 times as many as 2,145 is 17,160. How many more is the difference: 17,160 minus 2,145 is 15,015. Two-step problems need a plan: find each product, then add them, or subtract what is used or sold. Use the standard algorithm and check with an estimate.", "6 crates of 2,418 apples, 3,500 sold: 6 times 2,418 is 14,508, and 14,508 minus 3,500 leaves 11,008."),
-  am: I("Area models", "An area model splits each factor into tens and ones. For 36 times 74, split 74 into 70 and 4 on top and 36 into 30 and 6 at the side. The four parts are 30 times 70, 2,100; 30 times 4, 120; 6 times 70, 420; and 6 times 4, 24. Their sum is the product: 2,664. A hidden part is the side number times the top number. A hidden top or side is a part divided by the other number: 2,100 divided by 30 is 70. If the product is known, subtract the parts you have to find the rest. The ones column of the model, 120 plus 24, is 36 times 4.", "52 times 41: 2,000, 50, 80 and 2 make 2,132."),
-  pp: I("Partial products", "Partial products multiply each place of one factor by each place of the other. For 63 times 28: 60 times 20 is 1,200; 60 times 8 is 480; 3 times 20 is 60; 3 times 8 is 24. Add them: 1,764. You can also split only one factor: 63 times 28 is 63 times 20, 1,260, plus 63 times 8, 504. A tens times a tens part is hundreds, so never drop its zeros. The Distributive Property joins products with the same factor: 63 times 28 plus 63 times 2 is 63 times 30, which is 1,890.", "45 times 31: 1,200, 40, 150 and 5 add to 1,395."),
-  m2: I("The standard algorithm", "The standard algorithm for 2-digit factors has two rows. For 86 times 47: the ones row is 86 times 7, which is 602. The tens row is 86 times 40, which is 3,440: write a 0 in the ones place first, because you multiply by tens. Add the rows: 602 plus 3,440 is 4,042. Regroup in each row and add the regrouped digits after multiplying. One more group changes the product by the other factor: 86 times 48 is 86 more than 86 times 47. To check work, find which step went wrong: a lost zero, regrouping, or a row left out.", "79 times 63: 237 plus 4,740 is 4,977."),
-  m3: I("Three digits by two digits", "Multiply a three-digit number by a two-digit number in two rows. For 638 times 47: the ones row is 638 times 7, 4,466. The tens row is 638 times 40, 25,520, with its 0 in the ones place. Add: 4,466 plus 25,520 is 29,986. Each row may regroup in every place. The product of 638 times 48 is 638 more than 638 times 47, so a missing number in such an equation is the three-digit factor. A digit in a box is found by trying the digits that fit the product.", "527 times 36: 3,162 plus 15,810 is 18,972."),
-  wz: I("Factors with zeros", "A zero inside a factor holds its place: multiply it like any digit. 0 times a number is 0, but add any regrouped digit to it. For 704 times 38: 704 times 8 is 5,632, and 704 times 30 is 21,120; add them: 26,752. Leaving out the zero would multiply 74 instead, a much smaller number. For a factor that ends in zero, multiply without it, then write the zero: 605 times 70 is 605 times 7, 4,235, then a zero: 42,350. A missing factor is checked by multiplying it back.", "3,090 times 21: 3,090 plus 61,800 is 64,890."),
-  ms: I("The steps of the algorithm", "The standard algorithm for a two-digit factor has three steps. Step 1, the ones row: multiply by the ones digit. Step 2, the tens row: multiply by the tens, a number like 30, so the row ends in 0. Step 3: add the two rows. For 2,946 times 37: 2,946 times 7 is 20,622; 2,946 times 30 is 88,380; and 20,622 plus 88,380 is 109,002. In each place, write the ones digit and regroup the tens digit to the next place: 6 times 7 is 42, so write 2 and regroup 4. A missing factor can be found from a row: the row divided by the digit.", "4,123 times 32: 8,246 plus 123,690 is 131,936."),
-  mb: I("Multiply by two-digit numbers", "Multiply by a two-digit number in two rows, the ones row and the tens row, then add. For 3,804 times 26: 3,804 times 6 is 22,824; 3,804 times 20 is 76,080; the product is 98,904. To compare products, estimate first, then multiply the close ones. A missing factor is checked by multiplying back. Compensation changes a factor to a ten: 3,804 times 26 is 3,804 times 30, minus 4 groups of 3,804, which is 15,216.", "1,375 times 42: 2,750 plus 55,000 is 57,750."),
-  wm: I("Multi-digit word problems", "Read the problem, find the groups and what is in each, then multiply with the standard algorithm. 186 buses carry 47 riders each: 186 times 47 is 8,742 riders. For two orders in all, find each product and add. For money left, find the cost and subtract it from the money there is. To compare, find each total and subtract. With three numbers, multiply two, then the third. Check that the answer makes sense with an estimate.", "A club has $30,000 and buys 24 tablets at $615: 24 times 615 is $14,760, so $15,240 is left."),
-  ra: I("Is the answer reasonable?", "An estimate tells whether an answer makes sense. Round each factor to its greatest place and multiply: 417 boxes of 62 cups are about 400 times 60, 24,000 cups. An answer close to the estimate is reasonable; an answer far from it has a mistake. A tens row without its zero, a row left out or an extra zero gives an answer far away. 417 times 62 is 25,854: close to 24,000, so it is reasonable. 3,276 would be far too small.", "6,184 times 39 is about 6,000 times 40, which is 240,000."),
-  rm: I("Reasonable answers in two steps", "In a problem with more than one step, estimate each step the same way as the exact work. Two orders, 48 boxes of 315 and 23 boxes of 287, are about 50 times 300 plus 20 times 300, which is 21,000. For money left, estimate the cost and subtract. For how many more, estimate both products and subtract. With three factors, round each one. Then compare: an answer close to the estimate is reasonable; one that is far from it, like one order only, a sum instead of a product, or an extra zero, is not.", "$40,000 minus 37 laptops at $812 is about $40,000 minus $32,000, which is $8,000."),
-};
 let J = 50;
-const CH = (id: string, k: keyof typeof T3): GkChapter => { J++; return C(id, IM[k], banW(IM[k], by(J, T3[k]))); };
+type Key = keyof typeof T3;
+/** Each of these makers reads the seed with a stride of its own: with the same one, two questions of a lesson would get the same numbers. */
+const one = (intro: IntroPart[], n: number, f: (rnd: Rnd) => Question) => ownOne(intro, (rnd) => mute(f(() => { for (let i = 1; i < n; i++) rnd(); return rnd(); })));
+/** A chapter: its introduction (intro03.ts), its questions without those the introduction works out, its extra ones (extra03.ts). */
+const CH = (id: string, k: Key): GkChapter => {
+  J++;
+  const i = INTRO3[k], third = THIRD3[k];
+  return { ...C(id, i, own(i, by(J, T3[k]))), extra: one(i, 2 + (J % 7), EXTRA3[k]), ...(third ? { third: Object.fromEntries(Object.entries(third).map(([l, f], n) => [l, one(i, 9 + 3 * n + (J % 3), f)])) } : {}) };
+};
 export const CHAPTERS: GkChapter[] = [
   CH("3.1.1", "pt"), CH("3.1.2", "ez"), CH("3.1.3", "ew"),
   CH("3.2.1", "es"), CH("3.2.2", "ep"),

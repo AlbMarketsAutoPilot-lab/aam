@@ -6,12 +6,50 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Multiply by a one-digit number",
-      "text": "The standard algorithm multiplies each place by the one-digit number, from the ones to the left. Write the ones digit of each product and regroup its tens to the next place: they are added after that place is multiplied, not before. For 47,286 times 3: 6 times 3 is 18, write 8, regroup 1; 8 times 3 is 24, plus 1 is 25, write 5, regroup 2; 2 times 3 is 6, plus 2 is 8; 7 times 3 is 21, write 1, regroup 2; 4 times 3 is 12, plus 2 is 14. So the product is 141,858. A zero in a place gives 0, plus any regrouped digit. Factors can be changed: 6 is 2 times 3, so a number times 6 is twice the number, times 3."
+      "heading": "One method for every number",
+      "text": "You can multiply big numbers by a one-digit number with one method that always works: the standard algorithm. An algorithm is a list of steps that you do in the same way every time. It uses what you know: 47,286 is 6 ones, 8 tens, 2 hundreds, 7 thousands and 4 ten thousands. You multiply each of them, starting with the ones."
     },
     {
-      "heading": "Example",
-      "text": "30,615 times 4 is 122,460."
+      "heading": "What regrouping means",
+      "text": "6 ones times 3 are 18 ones. But only one digit fits in the ones place. 18 ones are 1 ten and 8 ones. So write the 8 and carry the 1 ten to the tens. This is regrouping: 10 of one place become 1 of the next place to the left."
+    },
+    {
+      "heading": "Example 1: Step by step",
+      "text": "What is 47,286 × 3?\n1. Ones: 6 × 3 = 18. Write 8, regroup 1.\n2. Tens: 8 × 3 = 24, and 1 more is 25. Write 5, regroup 2.\n3. Hundreds: 2 × 3 = 6, and 2 more is 8. Write 8.\n4. Thousands: 7 × 3 = 21. Write 1, regroup 2.\n5. Ten thousands: 4 × 3 = 12, and 2 more is 14. Write 14.\nThe product is **141,858**.\nIn every place there are two actions: first multiply, then add what was regrouped. Never in the other order.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A zero in the middle",
+      "text": "What is 30,615 × 4?\n1. Ones: 5 × 4 = 20. Write 0, regroup 2.\n2. Tens: 1 × 4 = 4, and 2 more is 6. Write 6.\n3. Hundreds: 6 × 4 = 24. Write 4, regroup 2.\n4. Thousands: 0 × 4 = 0, and 2 more is 2. Write 2.\n5. Ten thousands: 3 × 4 = 12. Write 12.\nThe product is **122,460**. The zero place is not skipped. It takes the regrouped 2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Change the factors",
+      "text": "6 is 2 × 3. So a number times 6 is the same as twice the number, times 3: 21,413 × 6 = 42,826 × 3. When one factor becomes half, the other must become twice as great."
+    },
+    {
+      "heading": "Example 3: A secret number",
+      "text": "A secret number times 6 is 74,058. The same number times 7 is 86,401. What is the secret number times 2?\n1. 7 groups are one group more than 6 groups. So the difference is one group: 86,401 − 74,058 = 12,343. That is the secret number!\n2. Now multiply: 12,343 × 2 = **24,686**.",
+      "kind": "example"
+    },
+    {
+      "heading": "A missing digit",
+      "text": "If a digit of the factor is missing, work from the ones. You know which digit the product shows in every place, so try digits until the place fits. Do not forget the regrouped part."
+    },
+    {
+      "heading": "Watch out",
+      "text": "- Forgetting the regrouped digit makes the product too small.\n- Adding the regrouped digit before you multiply makes it too great. In example 1, 8 + 1 = 9 and 9 × 3 = 27 would be wrong.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Estimate. 47,286 is about 50,000, and 50,000 × 3 = 150,000. Our 141,858 is near it. Then look at the ones digit: 6 × 3 ends in 8, and so does the product.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Start with the ones and go to the left.\n- Multiply, then add the regrouped digit.\n- A zero in a factor still holds its place.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -90,11 +128,11 @@
           "wrong": [
             {
               "option": "A regrouped digit was added before multiplying",
-              "text": "Multiplying first gives 419,720. Multiply each place by 8, from the ones, and add the regrouped digits: 52,465 × 8 = 419,720."
+              "text": "Adding before multiplying would give 1,048,600. Multiply each place by 8, from the ones, and add the regrouped digits: 52,465 × 8 = 419,720."
             },
             {
               "option": "It has one zero too many",
-              "text": "It has the right number of digits for 419,720. Multiply each place by 8, from the ones, and add the regrouped digits: 52,465 × 8 = 419,720."
+              "text": "With one zero too many it would be 4,197,200. Multiply each place by 8, from the ones, and add the regrouped digits: 52,465 × 8 = 419,720."
             },
             {
               "option": "It is right",

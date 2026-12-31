@@ -6,12 +6,46 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Three digits by two digits",
-      "text": "Multiply a three-digit number by a two-digit number in two rows. For 638 times 47: the ones row is 638 times 7, 4,466. The tens row is 638 times 40, 25,520, with its 0 in the ones place. Add: 4,466 plus 25,520 is 29,986. Each row may regroup in every place. The product of 638 times 48 is 638 more than 638 times 47, so a missing number in such an equation is the three-digit factor. A digit in a box is found by trying the digits that fit the product."
+      "heading": "One more digit, the same two rows",
+      "text": "What changes when the first factor has three digits? Nearly nothing! The second factor still has tens and ones, so there are still two rows. Each row is only one step longer."
     },
     {
-      "heading": "Example",
-      "text": "527 times 36: 3,162 plus 15,810 is 18,972."
+      "heading": "The plan",
+      "text": "1. Multiply the three-digit number by the ones digit.\n2. Write a 0, and multiply the three-digit number by the tens digit.\n3. Add the rows."
+    },
+    {
+      "heading": "Example 1: Step by step",
+      "text": "What is 638 × 47?\n1. Ones row, 638 × 7: 8 × 7 = 56, write 6, regroup 5. 3 × 7 = 21, and 5 more is 26, write 6, regroup 2. 6 × 7 = 42, and 2 more is 44. The row is 4,466.\n2. Tens row, 638 × 40: write 0. 8 × 4 = 32, write 2, regroup 3. 3 × 4 = 12, and 3 more is 15, write 5, regroup 1. 6 × 4 = 24, and 1 more is 25. The row is 25,520.\n3. Add: 4,466 + 25,520 = **29,986**.\nIf the short number is written first, as in 47 × 638, turn it around. The product stays the same, and the work is easier with the longer number on top.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Read the rows backward",
+      "text": "312 is multiplied by a two-digit number. The ones row is 1,248, and the tens row is 6,240. What is the two-digit number?\n1. 312 times which digit is 1,248? Try: 312 × 4 = 1,248. The ones digit is 4.\n2. 312 times how many tens is 6,240? 312 × 20 = 6,240. There are 2 tens.\n3. The number is **24**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Make the numbers first",
+      "text": "Use the digits 1, 6 and 0 for the greatest three-digit number and the digits 1 and 3 for the smallest two-digit number. Multiply them.\n1. The greatest number has its greatest digit in front: 610.\n2. The smallest number has its smallest digit in front: 13.\n3. 610 × 3 = 1,830 and 610 × 10 = 6,100. Together: **7,930**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Groups again",
+      "text": "638 × 48 has one group of 638 more than 638 × 47. So 638 × 47 = 638 × 48 − 638. The missing number is the whole 638, not 1."
+    },
+    {
+      "heading": "Watch out",
+      "text": "- Every place can regroup. Write the regrouped digit small above the next place, so that you do not forget it.\n- Do not forget the 0 of the tens row.\n- When a box hides a digit, start with the ones. The ones digit of the product tells a lot.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Round both factors: 600 × 50 = 30,000, and 29,986 is close. A product with four or six digits could not be right here.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Two rows, because the second factor has two digits.\n- In each row: multiply, then add the regrouped digit.\n- The rows tell the digits of the second factor.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -112,11 +146,11 @@
           "wrong": [
             {
               "option": "The tens row is missing its zero",
-              "text": "With its zero the product would be right only if 61,200 were 66,555. 765 × 7 = 5,355 and 765 × 80 = 61,200; 5,355 + 61,200 = 66,555."
+              "text": "Without that zero it would be 11,475. 765 × 7 = 5,355 and 765 × 80 = 61,200; 5,355 + 61,200 = 66,555."
             },
             {
               "option": "The regrouped digits were not added",
-              "text": "Adding them gives 66,555. 765 × 7 = 5,355 and 765 × 80 = 61,200; 5,355 + 61,200 = 66,555."
+              "text": "Without the regrouped digits it would be 61,725. 765 × 7 = 5,355 and 765 × 80 = 61,200; 5,355 + 61,200 = 66,555."
             },
             {
               "option": "It is right",

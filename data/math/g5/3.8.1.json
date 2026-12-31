@@ -6,12 +6,51 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Multi-digit word problems",
-      "text": "Read the problem, find the groups and what is in each, then multiply with the standard algorithm. 186 buses carry 47 riders each: 186 times 47 is 8,742 riders. For two orders in all, find each product and add. For money left, find the cost and subtract it from the money there is. To compare, find each total and subtract. With three numbers, multiply two, then the third. Check that the answer makes sense with an estimate."
+      "heading": "Real life has no easy numbers",
+      "text": "Buses, tickets, boxes: real stories have numbers like 186 and 47. The numbers are harder now, but stories still work in the same way. Make a plan first, and then do each multiplication with care."
     },
     {
-      "heading": "Example",
-      "text": "A club has $30,000 and buys 24 tablets at $615: 24 times 615 is $14,760, so $15,240 is left."
+      "heading": "A plan in four steps",
+      "text": "1. What do I know? What is asked?\n2. What must I find first?\n3. Do the calculations one after another, and write what each result means.\n4. Does the answer fit the story?"
+    },
+    {
+      "heading": "Example 1: One step",
+      "text": "186 buses carry 47 riders each. How many riders is that?\n1. Equal groups: 186 × 47.\n2. 186 × 7 = 1,302 and 186 × 40 = 7,440.\n3. 1,302 + 7,440 = **8,742** riders.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Money left",
+      "text": "A club has $30,000 and buys 24 tablets at $615 each. How much money is left?\n1. The cost: 24 × 615 = 14,760 dollars.\n2. What is left: 30,000 − 14,760 = **15,240** dollars.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Times as many",
+      "text": "A small lake has 1,315 fish. A big lake has 24 times as many. How many more fish are in the big lake?\n1. The big lake: 1,315 × 24 = 31,560 fish.\n2. More than the small one: 31,560 − 1,315 = **30,245** fish.\nWithout the second step you only know how many fish are in the big lake.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Two products, then one more step",
+      "text": "A zoo sells 214 family tickets at $52 each and 368 single tickets at $17 each. Feeding the animals costs $9,000 that week. How much of the ticket money is left?\n1. Family tickets: 214 × 52 = 11,128 dollars.\n2. Single tickets: 368 × 17 = 6,256 dollars.\n3. Together: 11,128 + 6,256 = 17,384 dollars.\n4. After the food: 17,384 − 9,000 = **8,384** dollars.\nSee how each line says what its number means. Then you never mix them up.",
+      "kind": "example"
+    },
+    {
+      "heading": "Three factors",
+      "text": "12 halls with 25 shelves each, and 140 books on each shelf: first 12 × 25 = 300 shelves, then 300 × 140 = 42,000 books. You may choose the order. Begin with the two numbers that are easiest together."
+    },
+    {
+      "heading": "Watch out",
+      "text": "- Two kinds of things with two prices need two products. (214 + 368) × 52 would sell every ticket for the family price.\n- \"In all\" does not always mean add. For equal groups you multiply.\n- Do not stop too early. Read the question again before you give the answer.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Estimate the whole story: 200 × 50 = 10,000 and 400 × 20 = 8,000 make 18,000. Minus 9,000 that is 9,000. Our 8,384 is near it.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Ask what you must know first.\n- Write what each result means.\n- Estimate, and read the question once more at the end.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -20,20 +59,20 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "A factory fills 72 crates. Each crate holds 5,545 bottles. How many bottles are there in all?",
+          "question": "A printer prints 5,545 pages each hour. It prints for 72 hours. How many pages does it print in all?",
           "answer": "399,240",
           "wrong": [
             {
-              "option": "49,905",
-              "text": "The tens row needs its zero: 5,545 × 70 = 388,150, not 38,815. 5,545 × 72 = 399,240."
-            },
-            {
-              "option": "365,930",
-              "text": "That forgets to add the regrouped digits. 5,545 × 72 = 399,240."
-            },
-            {
               "option": "3,992,400",
               "text": "That has one zero too many. 5,545 × 72 = 399,240."
+            },
+            {
+              "option": "400,240",
+              "text": "That is 1,000 too much. 5,545 × 72 = 399,240."
+            },
+            {
+              "option": "401,240",
+              "text": "That is 2,000 too much. 5,545 × 72 = 399,240."
             }
           ],
           "right": "399,240. 5,545 × 72 = 399,240.",
@@ -42,7 +81,7 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "A town buys 22 benches. Each bench costs $222. How much do the benches cost in all?",
+          "question": "A city buys 22 bikes at $222 each. How much do the bikes cost in all?",
           "answer": "$4,884",
           "wrong": [
             {
@@ -50,12 +89,12 @@
               "text": "That has one zero too many. 222 × 22 = 4,884."
             },
             {
-              "option": "$4,885",
-              "text": "That is 1 too much. 222 × 22 = 4,884."
+              "option": "$4,894",
+              "text": "That is 10 too much. 222 × 22 = 4,884."
             },
             {
-              "option": "$4,886",
-              "text": "That is 2 too much. 222 × 22 = 4,884."
+              "option": "$4,904",
+              "text": "That is 20 too much. 222 × 22 = 4,884."
             }
           ],
           "right": "$4,884. 222 × 22 = 4,884.",
@@ -69,11 +108,11 @@
           "wrong": [
             {
               "option": "56,772",
-              "text": "That is the first order only: add 939 × 46. 684 × 83 = 56,772 and 939 × 46 = 43,194; 56,772 + 43,194 = 99,966."
+              "text": "That is only the first kind of boxes: add 939 × 46. 684 × 83 = 56,772 and 939 × 46 = 43,194; 56,772 + 43,194 = 99,966."
             },
             {
               "option": "43,194",
-              "text": "That is the second order only: add 684 × 83. 684 × 83 = 56,772 and 939 × 46 = 43,194; 56,772 + 43,194 = 99,966."
+              "text": "That is only the second kind of boxes: add 684 × 83. 684 × 83 = 56,772 and 939 × 46 = 43,194; 56,772 + 43,194 = 99,966."
             },
             {
               "option": "134,709",
@@ -86,7 +125,7 @@
         {
           "level": "medium",
           "points": 3,
-          "question": "Kai has $60,000. Kai buys 44 computers at $927 each. How much money is left?",
+          "question": "A school has $60,000. It buys 44 computers at $927 each. How much money is left?",
           "answer": "$19,212",
           "wrong": [
             {
@@ -94,12 +133,12 @@
               "text": "That is 100 too little. 44 × 927 = 40,788; 60,000 − 40,788 = 19,212."
             },
             {
-              "option": "$19,202",
-              "text": "That is 10 too little. 44 × 927 = 40,788; 60,000 − 40,788 = 19,212."
+              "option": "$19,012",
+              "text": "That is 200 too little. 44 × 927 = 40,788; 60,000 − 40,788 = 19,212."
             },
             {
-              "option": "$19,192",
-              "text": "That is 20 too little. 44 × 927 = 40,788; 60,000 − 40,788 = 19,212."
+              "option": "$40,788",
+              "text": "That is the cost: subtract it from the money. 44 × 927 = 40,788; 60,000 − 40,788 = 19,212."
             }
           ],
           "right": "$19,212. 44 × 927 = 40,788; 60,000 − 40,788 = 19,212.",
@@ -130,7 +169,7 @@
         {
           "level": "hard",
           "points": 6,
-          "question": "A school has 22 classes. Each class reads 52 books, and each book has 725 pages. How many pages are read in all?",
+          "question": "A warehouse has 22 shelves. Each shelf holds 52 boxes, and each box has 725 pencils. How many pencils are there in all?",
           "answer": "829,400",
           "wrong": [
             {
@@ -142,8 +181,8 @@
               "text": "That is 52 × 725 only: multiply by 22 too. 22 × 52 = 1,144; 1,144 × 725 = 829,400."
             },
             {
-              "option": "1,869",
-              "text": "That adds 725: multiply by it. 22 × 52 = 1,144; 1,144 × 725 = 829,400."
+              "option": "8,294,000",
+              "text": "That has one zero too many. 22 × 52 = 1,144; 1,144 × 725 = 829,400."
             }
           ],
           "right": "829,400. 22 × 52 = 1,144; 1,144 × 725 = 829,400.",
