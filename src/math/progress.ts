@@ -1,55 +1,25 @@
-// Math mode, what the device keeps (M4, docs/prompts/MathMode.md §1 and §7): apart from the saved game and the other small
-// settings, and only on this device (C1). Blocked or tampered storage never gives an error: the game goes on.
+// What the device keeps: per nickname, the age, the pet, the results and the latest lesson, and nothing else. Only on this
+// device. Blocked or tampered storage never gives an error: the app goes on.
 
-/** M4's "Math mode?" question before the start screen was removed in M6 (owner, 30 Nov 2026); its flag is taken off. */
-const ASKED = "dgm.math.asked.v1";
-
-export function dropMathAsked(): void {
-  try {
-    localStorage.removeItem(ASKED);
-  } catch {
-    // storage blocked: nothing was kept there either
-  }
-}
-
-const ON = "dgm.math.on.v1";
-
-/** Whether Math mode is on (owner, 29 Nov 2026: one switch for the device, on for every person at the table or for
- * nobody; robots have nothing to do with it). It stays on until "Deactivate Math mode" on the start screen. */
-export function mathOn(): boolean {
-  try {
-    return localStorage.getItem(ON) === "yes";
-  } catch {
-    return unkeptOn;
-  }
-}
-
-export function setMathOn(on: boolean): void {
-  try {
-    if (on) localStorage.setItem(ON, "yes"); else localStorage.removeItem(ON);
-  } catch {
-    unkeptOn = on; // not kept: only for as long as the page is open
-  }
-}
-
-// ---- The people (M4, MathMode.md §7): per nickname, the age and the math progress, and nothing else ----
-
-const PEOPLE = "dgm.math.v1";
+const PEOPLE = "aam.people.v1", CURRENT = "aam.current.v1";
+/** The pets to choose from. */
+export const PETS = ["dog", "cat", "panda"] as const;
+export type Pet = (typeof PETS)[number];
 /** The longest nickname (owner-approved, 29 Nov 2026: "up to 12"). */
 export const NICK_MAX = 12;
 
 export interface MathPerson {
   /** As the person wrote it (spaces tidied). */
   nick: string;
-  /** 5–13, or 14 for "14 or older" (owner, 23 Dec 2026: Grade 8 and Algebra 1 together, `adult`). */
+  /** 5–13, or 14 for "14 or older". */
   age: number;
-  /** Each chapter done in a game: its 6 questions in the chapter's order, "1" right, "0" wrong ("101101"). */
+  /** Each chapter done, its best result: its 6 questions in the chapter's order, "1" right, "0" wrong ("101101"). */
   done: Record<string, string>;
   /** Word and idea chapters: the next block to give (1–5; after 5 back to 1; Content safety). Missing = block 1. */
   block: Record<string, number>;
-  /** The Gifts unlocked, and the one chosen (M7). */
-  gifts: string[];
-  gift: string | null;
+  pet: Pet | null;
+  /** The latest lesson: the chapter last started, and whether it was finished. */
+  last: { chapter: string; done: boolean } | null;
 }
 
 /** Letters and numbers of any language, and single spaces between words. */
@@ -79,9 +49,9 @@ export function parsePerson(x: unknown): MathPerson | null {
     for (const [k, v] of Object.entries(p.done)) if (CHAPTER.test(k) && typeof v === "string" && /^[01]{6}$/.test(v)) done[k] = v;
   if (p.block && typeof p.block === "object")
     for (const [k, v] of Object.entries(p.block)) if (CHAPTER.test(k) && isInt(v, 1, 5)) block[k] = v;
-  const gifts = Array.isArray(p.gifts) ? p.gifts.filter((g): g is string => typeof g === "string" && /^[a-z0-9-]{1,30}$/.test(g)) : [];
-  const gift = typeof p.gift === "string" && gifts.includes(p.gift) ? p.gift : null;
-  return { nick: tidyNick(p.nick), age: p.age, done, block, gifts, gift };
+  const pet = PETS.includes(p.pet as Pet) ? p.pet : null, l = p.last;
+  const last = l && typeof l === "object" && typeof l.chapter === "string" && CHAPTER.test(l.chapter) ? { chapter: l.chapter, done: l.done === true } : null;
+  return { nick: tidyNick(p.nick), age: p.age, done, block, pet, last };
 }
 
 /** The stored list, checked; a second person with the same nickname is left out. */
@@ -98,20 +68,22 @@ export function parsePeople(raw: string | null): MathPerson[] {
   return out;
 }
 
-/** With storage blocked, the people and the switch last as long as the page is open. */
-let unkept: MathPerson[] = [], unkeptOn = false;
+/** What could not be kept (storage blocked or full) lasts as long as the page is open. */
+let unkept: MathPerson[] | null = null, unkeptNick: string | null = null;
 
 export function loadPeople(): MathPerson[] {
+  if (unkept) return [...unkept];
   try {
     return parsePeople(localStorage.getItem(PEOPLE));
   } catch {
-    return [...unkept];
+    return [];
   }
 }
 
 function savePeople(people: MathPerson[]): boolean {
   try {
     localStorage.setItem(PEOPLE, JSON.stringify({ v: 1, people }));
+    unkept = null;
     return true;
   } catch {
     unkept = people;
@@ -119,13 +91,31 @@ function savePeople(people: MathPerson[]): boolean {
   }
 }
 
+/** The person in the header: the one chosen last, else the first one; null when the device has no nickname. */
+export function currentPerson(): MathPerson | null {
+  let nick = unkeptNick;
+  try {
+    nick ??= localStorage.getItem(CURRENT);
+  } catch { /* the first one */ }
+  return (nick && findPerson(nick)) || (loadPeople()[0] ?? null);
+}
+
+export function setCurrent(nick: string): void {
+  try {
+    localStorage.setItem(CURRENT, nick);
+    unkeptNick = null;
+  } catch {
+    unkeptNick = nick;
+  }
+}
+
 /** A new person; their nickname is checked again against what is stored now. The person, or the problem. */
-export function addPerson(raw: string, age: number): MathPerson | "empty" | "bad" | "taken" {
+export function addPerson(raw: string, age: number, pet: Pet | null = null): MathPerson | "empty" | "bad" | "taken" {
   const people = loadPeople(), why = nickProblem(raw, people);
   if (why) return why;
-  const p: MathPerson = { nick: tidyNick(raw), age, done: {}, block: {}, gifts: [], gift: null };
+  const p: MathPerson = { nick: tidyNick(raw), age, done: {}, block: {}, pet, last: null };
   people.push(p);
-  savePeople(people); // storage blocked: Math mode still works for this game, it is just not kept
+  savePeople(people);
   return p;
 }
 
@@ -137,8 +127,16 @@ export function updatePerson(p: MathPerson): boolean {
   return savePeople(people);
 }
 
-/** Takes a nickname and all its math progress and gifts off this device (M7, "Delete this nickname"). False: no such
- * nickname, or not kept (storage blocked). */
+/** A new nickname for a person; everything else stays. The person, or the problem (its own name in other capitals is fine). */
+export function renamePerson(old: string, raw: string): MathPerson | "empty" | "bad" | "taken" {
+  const people = loadPeople(), i = people.findIndex((q) => sameNick(q.nick, old)), why = nickProblem(raw, people.filter((_, k) => k !== i));
+  if (why || i < 0) return why ?? "bad";
+  people[i] = { ...people[i], nick: tidyNick(raw) };
+  savePeople(people);
+  return people[i];
+}
+
+/** Takes a nickname and everything kept with it off this device. False: no such nickname, or not kept (storage blocked). */
 export function deletePerson(nick: string): boolean {
   const people = loadPeople(), rest = people.filter((q) => !sameNick(q.nick, nick));
   return rest.length < people.length && savePeople(rest);
@@ -149,20 +147,11 @@ export function findPerson(nick: string): MathPerson | null {
   return loadPeople().find((q) => sameNick(q.nick, nick)) ?? null;
 }
 
-// ---- Where a person's course stands (§4: the age chooses the course) ----
-
 /** The grades in course order (data/math/course.json uses these ids). */
 export const GRADES = ["gk", "g1", "g2", "g3", "g4", "g5", "g6", "g7", "g8", "alg1"];
 
-/** 14 and older (14 to 100) follow no school grade: Grade 8 and Algebra 1 are both open to them from the start (owner,
- * 23 Dec 2026). */
-export const adult = (age: number): boolean => age >= 14;
-
-/** The grades a person goes through: from the one for their age (5 = Kindergarten … 13 = Grade 8) up, one after another,
- * so every age can reach Algebra 1; 14 and older: Grade 8 and Algebra 1, side by side (`adult`). */
-export function courseFor(age: number): string[] {
-  return GRADES.slice(Math.min(GRADES.indexOf("g8"), Math.max(0, age - 5)));
-}
+/** The grade an age suggests (5 = Kindergarten … 13 = Grade 8, and 14 or older too). Every grade is open to everyone. */
+export const gradeForAge = (age: number): string => GRADES[Math.min(8, Math.max(0, age - 5))];
 
 /** The block of a word or idea chapter to give now (1–5). */
 export const blockFor = (p: MathPerson, chapter: string): number => p.block[chapter] ?? 1;

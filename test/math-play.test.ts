@@ -1,59 +1,34 @@
-// Math mode M5: the quiz joined to the game (docs/prompts/MathMode.md §4 and the owner's decisions of 29 Nov 2026).
+// The lessons: which one comes next, and what a quiz keeps.
 import { describe, expect, it } from "vitest";
-import { COURSE, questionsFor, type Chapter, type ChapterEntry } from "../src/math/course";
-import { afterQuiz, offerFor } from "../src/math/play";
+import { COURSE, questionsFor, type Chapter } from "../src/math/course";
+import { afterQuiz, nextLesson, startLesson } from "../src/math/play";
 import type { MathPerson } from "../src/math/progress";
 
-const person = (age: number, done: Record<string, string> = {}): MathPerson => ({ nick: "Tiger", age, done, block: {}, gifts: [], gift: null });
+const person = (age: number, done: Record<string, string> = {}): MathPerson => ({ nick: "Tiger", age, done, block: {}, pet: null, last: null });
 const SAMPLE = "g5-1.1.3";
-const ids = (l: ChapterEntry[]) => l.map((e) => e.id);
-const sample = COURSE.find((e) => e.id === SAMPLE)!;
-/** A course of one lesson after another (only the sample chapter has its questions). */
-const course = (n: number): ChapterEntry[] => Array.from({ length: n }, (_, i) =>
-  i === 2 ? sample : { ...sample, id: `g5-1.${1 + Math.floor(i / 4)}.${1 + (i % 4)}`, number: `x${i}`, file: undefined });
 
-describe("the chapters a quiz offers", () => {
-  it("the next 4 not yet done, in course order (MathMode.md §4: after 1.1.2, 1.1.1, 1.1.3, 1.1.4 and 1.2.1)", () => {
-    const c = course(8);
-    expect(ids(offerFor(person(10), c))).toEqual(ids(c.slice(0, 4)));
-    expect(ids(offerFor(person(10, { [c[1].id]: "101101" }), c))).toEqual([c[0].id, c[2].id, c[3].id, c[4].id]);
+describe("the latest lesson", () => {
+  const next = (p: MathPerson) => { const n = nextLesson(p); return n && [n.entry.id, n.how]; };
+  it("a new nickname: the first chapter of the grade its age suggests", () => {
+    expect([5, 10, 13, 14].map((age) => next(person(age)))).toEqual([["gk-1.1.1", "first"], ["g5-1.1.1", "first"], ["g8-1.1.1", "first"], ["g8-1.1.1", "first"]]);
   });
-  it("a 10-year-old starts at Grade 5; the sample chapter is among the first 4", () => {
-    expect(ids(offerFor(person(10)))).toEqual(["g5-1.1.1", "g5-1.1.2", "g5-1.1.3", "g5-1.1.4"]);
+  it("a lesson left in the middle is offered again, whatever the age", () => {
+    expect(next(startLesson(person(10), "alg1-1.1.2"))).toEqual(["alg1-1.1.2", "continue"]);
   });
-  it("whoever has done every chapter is offered the 4 with the fewest points, in course order", () => {
-    const c = course(8), all = Object.fromEntries(c.map((e, i) => [e.id, i % 2 ? "111111" : "100000"]));
-    expect(ids(offerFor(person(10, all), c))).toEqual([0, 2, 4, 6].map((i) => c[i].id));
+  it("a finished one: the next in course order, into the next Lesson, Topic and grade; after the last, none", () => {
+    const i = COURSE.findIndex((e) => e.grade.id === "g6"), after = (id: string) => next({ ...person(10), last: { chapter: id, done: true } });
+    expect(after(SAMPLE)).toEqual(["g5-1.1.4", "next"]);
+    expect(after("g5-1.1.4")).toEqual(["g5-1.2.1", "next"]);
+    expect(after(COURSE[i - 1].id)).toEqual(["g6-1.1.1", "next"]);
+    expect(after(COURSE[COURSE.length - 1].id)).toBeNull();
   });
-  it("each age starts at its own grade", () => {
-    // Grade 5 Topic 1 has its questions (M9): after the sample chapter, the next 4 not yet done
-    expect(ids(offerFor(person(10, { [SAMPLE]: "111111" })))).toEqual(["g5-1.1.1", "g5-1.1.2", "g5-1.1.4", "g5-1.2.1"]);
-    expect(ids(offerFor(person(12)))).toEqual(["g7-1.1.1", "g7-1.1.2", "g7-1.1.3", "g7-1.1.4"]); // Grade 7 has its questions
-    // 13 starts with Grade 8, 14 and older have Grade 8 and Algebra 1 side by side: 2 chapters of each
-    expect(ids(offerFor(person(13)))).toEqual(["g8-1.1.1", "g8-1.1.2", "g8-1.2.1", "g8-1.2.2"]);
-    for (const age of [14, 40]) expect(ids(offerFor(person(age)))).toEqual(["g8-1.1.1", "g8-1.1.2", "alg1-1.1.1", "alg1-1.1.2"]);
+  it("a chapter no longer in the course: as for a new nickname", () => {
+    expect(next({ ...person(10), last: { chapter: "g5-99.9.9", done: true } })).toEqual(["g5-1.1.1", "first"]);
   });
-});
-
-describe("14 and older: Grade 8 and Algebra 1 together (owner, 23 Dec 2026)", () => {
-  const ch = (grade: string, n: number): ChapterEntry => ({ ...sample, id: `${grade}-1.1.${n}`, number: `1.1.${n}`, grade: { id: grade, name: "" } });
-  const c = ["g7", "g8", "alg1"].flatMap((g) => [1, 2, 3, 4, 5].map((n) => ch(g, n)));
-  const done = (...l: string[]) => Object.fromEntries(l.map((id) => [id, "101101"]));
-  const offer = (age: number, ...l: string[]) => ids(offerFor(person(age, done(...l)), c)).map((id) => id.replace("-1.1.", "."));
-  const g8 = (n: number) => `g8-1.1.${n}`, a1 = (n: number) => `alg1-1.1.${n}`;
-  it("the next 2 of each", () => {
-    expect(offer(14)).toEqual(["g8.1", "g8.2", "alg1.1", "alg1.2"]);
-    expect(offer(14, g8(1), a1(2), a1(1))).toEqual(["g8.2", "g8.3", "alg1.3", "alg1.4"]);
-  });
-  it("when one has fewer than 2 left, the other fills up the 4", () => {
-    expect(offer(14, g8(1), g8(2), g8(3), g8(4))).toEqual(["g8.5", "alg1.1", "alg1.2", "alg1.3"]);
-    expect(offer(14, ...[1, 2, 3, 4, 5].map(a1))).toEqual(["g8.1", "g8.2", "g8.3", "g8.4"]);
-    expect(offer(14, ...[1, 2, 3, 4, 5].map(g8))).toEqual(["alg1.1", "alg1.2", "alg1.3", "alg1.4"]);
-    expect(offer(14, ...[1, 2, 3, 4].map(g8), ...[1, 2, 3, 4].map(a1))).toEqual(["g8.5", "alg1.5"]);
-  });
-  it("13 starts with Grade 8 and goes up in order", () => {
-    expect(offer(13)).toEqual(["g8.1", "g8.2", "g8.3", "g8.4"]);
-    expect(offer(13, g8(1), g8(2), g8(3))).toEqual(["g8.4", "g8.5", "alg1.1", "alg1.2"]);
+  it("a finished quiz makes its chapter the finished one; a stopped quiz leaves it to continue", () => {
+    const p = startLesson(person(10), SAMPLE), r = [true, true, true, true, true, true];
+    expect(afterQuiz(p, { chapter: SAMPLE, done: true, right: r }, "number").last).toEqual({ chapter: SAMPLE, done: true });
+    expect(afterQuiz(p, { chapter: SAMPLE, done: false, right: r }, "number").last).toEqual({ chapter: SAMPLE, done: false });
   });
 });
 

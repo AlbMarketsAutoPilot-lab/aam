@@ -1,9 +1,8 @@
 // The lantern rating of the Records (M6, owner 29 Nov 2026): 5 of the game's round red paper lanterns on a string (the
-// same lantern as on the board, src/render/art-lantern.ts: gold caps, ribs, tassel). A lit lantern's candle glows and it
-// sways gently; an unlit one stays deep red and still, as on the board. Each lantern is 20% of the points, a half lantern
+// gold caps, ribs, tassel). A lit lantern's candle glows and it
+// sways gently; an unlit one stays deep red and still. Each lantern is 20% of the points, a half lantern
 // (lit on its left half) 10%.
-import { A, C, INK } from "../render/art-kit";
-import { artCss } from "../render/art";
+import { A, C, INK, KIT_CSS } from "../render/art-kit";
 
 const RED2 = "#a8322b", RED3 = "#7e2421";
 const S = `stroke="${INK}" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"`;
@@ -11,11 +10,11 @@ const S2 = `stroke="${INK}" stroke-width="1.7" stroke-linejoin="round" stroke-li
 
 /** The pictures' motions (sway), added to the page once. */
 let styled = false;
-function style(): void {
+export function styleArt(): void {
   if (styled) return;
   styled = true;
   const st = document.createElement("style");
-  st.textContent = artCss();
+  st.textContent = KIT_CSS;
   document.head.append(st);
 }
 
@@ -44,7 +43,7 @@ export function lanternLabel(halves: number): string {
 
 /** The 5 lanterns with `halves` half lanterns lit (0–10). */
 export function lanternRow(halves: number): string {
-  style();
+  styleArt();
   const id = `lr${++n}`, h = Math.max(0, Math.min(10, Math.round(halves)));
   let s = `<path d="M4 10Q100 24 196 10" fill="none" stroke="${INK}" stroke-width="1.7" stroke-linecap="round"/>`;
   for (let i = 0; i < 5; i++) {

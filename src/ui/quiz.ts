@@ -1,13 +1,13 @@
 // The quiz screen: the introduction, the questions to choose from, one question, its answer, the end. The page scrolls, so
 // no text has to be short; the buttons stay in view. "Read introduction" is on every question.
 import "./quiz.css";
-import { artCss } from "../render/art";
 import { countPic } from "../render/art-count";
 import { A, C, INK } from "../render/art-kit";
 import { esc } from "../render/html";
 import { hasUnits, inUnits, loadChapter, loadGrades, questionsFor, type ChapterEntry, type Level, type Question } from "../math/course";
 import { Quiz } from "../math/quiz";
 import { loadUnits, saveUnits, type Units } from "../math/units";
+import { styleArt } from "./lantern-row";
 import { asked, math, rich } from "./math-text";
 
 const T = {
@@ -65,7 +65,7 @@ function say(name: string): void {
 
 const LANTERN: Record<Level, [string, string]> = { easy: ["#6fb352", "#4e8c38"], medium: [C.yellow, "#c99a1c"], hard: [C.red, "#a8322b"] };
 /** The level's paper lantern on each question still to answer; its column says the level, too. */
-const lantern = (l: Level) => {
+export const lantern = (l: Level) => {
   const [fill, rib] = LANTERN[l], x = 15, y = 1, o = `stroke="${INK}" stroke-linejoin="round" stroke-linecap="round"`;
   let ribs = "";
   for (const k of [-0.62, -0.22, 0.22, 0.62]) ribs += `<path d="M${x + k * 10} ${y + 9.8}q${k * 5.5} 7.2 0 14.4" fill="none" stroke="${rib}" stroke-width=".9"/>`;
@@ -79,7 +79,7 @@ const lantern = (l: Level) => {
     + `</g></svg>`;
 };
 /** Right: a green check. Not right yet: an amber circle with an arrow that goes round (try again), never a red cross. */
-const mark = (ok: boolean, fresh = false) => `<svg class="qz-mark${fresh ? " qz-fresh" : ""}" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="${ok ? "#2f8f52" : "#c8741c"}"/>`
+export const mark = (ok: boolean, fresh = false) => `<svg class="qz-mark${fresh ? " qz-fresh" : ""}" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="${ok ? "#2f8f52" : "#c8741c"}"/>`
   + `<path d="${ok ? "M11.5 21l6 6 11.5-13" : "M28.6 22.5a9 9 0 1 1-2-8.6M27.4 8.6v6.2h-6.2"}" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 const SPEAKER = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" fill="currentColor"/><path d="M15 9a4 4 0 0 1 0 6M17.5 6.5a7.5 7.5 0 0 1 0 11" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>';
 const CROSS = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4l12 12M16 4L4 16" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></svg>';
@@ -88,16 +88,9 @@ const CROSS = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4l12 12M1
 const WIDE = new Set(["graph", "bar", "barCmp", "lplot", "bars", "sbars", "pgraph", "fbar", "fline", "ray", "ebar", "rtab", "tdia"]);
 const isWide = (q: Question) => Object.values(q.optionPics ?? {}).every((p) => WIDE.has(p.kind) || (p.kind === "blocks" && p.tens >= 6));
 
-let styled = false;
-/** The pictures' own motions and colors, once per page. */
-function styleArt(): void {
-  if (styled) return;
-  styled = true;
-  document.head.append(Object.assign(document.createElement("style"), { textContent: artCss() }));
-}
-
-/** Shows a quiz on `entry` over `host`; resolves when it is closed (`done` is false when it was stopped). */
-export async function showQuiz(host: HTMLElement, entry: ChapterEntry, rnd: () => number = Math.random): Promise<QuizResult | null> {
+/** Shows a quiz on `entry` over `host`; resolves when it is closed (`done` is false when it was stopped). `block`: the
+ * block of a word or idea chapter to give. */
+export async function showQuiz(host: HTMLElement, entry: ChapterEntry, rnd: () => number = Math.random, block?: number): Promise<QuizResult | null> {
   await loadGrades([entry]);
   const raw = loadChapter(entry);
   if (!raw) return null;
@@ -109,7 +102,7 @@ export async function showQuiz(host: HTMLElement, entry: ChapterEntry, rnd: () =
     host.append(root);
     let quiz: Quiz;
     /** A new quiz, in the units chosen on this device. */
-    const build = () => { const ch = inUnits(raw, loadUnits()); quiz = new Quiz(ch, questionsFor(ch, rnd), rnd); };
+    const build = () => { const ch = inUnits(raw, loadUnits()); quiz = new Quiz(ch, questionsFor(ch, rnd, block), rnd); };
     const close = (done: boolean) => {
       hush();
       removeEventListener("keydown", onKey);

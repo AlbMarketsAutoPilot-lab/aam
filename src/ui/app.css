@@ -1,0 +1,88 @@
+/* The header, the tabs, the nicknames, the lessons, and the dialogs. */
+.app { min-height: 100dvh; padding: 0 env(safe-area-inset-right) calc(2rem + env(safe-area-inset-bottom)) env(safe-area-inset-left); }
+.app.busy { cursor: progress; }
+.app h2, .dlg h2 { font-size: 1.25rem; line-height: 1.25; } .app h3 { font-size: 1.15rem; line-height: 1.25; }
+.card { padding: 1rem; background: var(--card); border: 1px solid var(--line); border-radius: 1rem; box-shadow: 0 3px 10px #14304f1f; }
+.app img { display: block; }
+
+/* the header: the pet's circle, the nickname, under it the age */
+.ap-head { color: #fff; background: linear-gradient(var(--bar-1), var(--bar-2)); margin: 0 calc(-1 * env(safe-area-inset-right)) 0 calc(-1 * env(safe-area-inset-left)); padding: env(safe-area-inset-top) env(safe-area-inset-right) 0 env(safe-area-inset-left); }
+.ap-in { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: .8rem; align-items: center; max-width: 62rem; margin: auto; padding: .5rem .75rem; }
+.ap-in button { color: #fff; background: none; border-color: transparent; box-shadow: none; }
+.ap-in button:not(.ap-pet) { display: flex; align-items: center; gap: .45rem; justify-self: start; max-width: 100%; padding: 0 .5rem; text-align: left; border-radius: .6rem; }
+.ap-nick span { font-size: 1.35rem; font-weight: 700; overflow-wrap: anywhere; } .ap-nick:not([aria-label]) span { font-size: 1.15rem; } .ap-age { font-weight: 400; }
+.pen { flex: none; width: 1.05rem; opacity: .75; }
+/* the ring: green until the pet has moods (step 8) */
+.ring { display: grid; place-items: center; overflow: hidden; width: 4.6rem; height: 4.6rem; padding: 0; border: 4px solid #2f9e58; border-radius: 50%; background: linear-gradient(#f4f9fe, #cfe3f5); }
+.ring img { width: 100%; height: 100%; }
+.ap-in .ap-pet { grid-row: span 2; border-color: #46c176; background: linear-gradient(#f4f9fe, #cfe3f5); box-shadow: 0 0 0 2px #ffffff40; }
+.ap-in .ap-pet.no { color: var(--btn-2); border: 3px dashed #8fb4d6; } .paw { width: 62%; }
+
+/* the tabs stay in view; the first is the widest */
+.ap-tabs { position: sticky; top: 0; z-index: 5; display: flex; justify-content: center; gap: .3rem; padding: .3rem .5rem 0; background: var(--bar-2); box-shadow: 0 2px 8px #14304f40; margin: 0 calc(-1 * env(safe-area-inset-right)) 0 calc(-1 * env(safe-area-inset-left)); }
+.ap-tabs button { flex: 1 1 0; max-width: 16rem; padding: .3rem .3rem; color: #e3effa; background: #ffffff17; border: 0; border-radius: .8rem .8rem 0 0; box-shadow: none; }
+.ap-tabs button:first-child { flex-grow: 1.7; max-width: 26rem; }
+.ap-tabs button:active { transform: none; }
+.ap-tabs [aria-selected="true"] { color: var(--btn-2); background: var(--sky-1); font-weight: 700; }
+.ap-tabs :focus-visible { outline-offset: -3px; }
+.ap-panel { max-width: 62rem; margin: auto; padding: .9rem .75rem 0; }
+
+/* tab 1: the latest lesson, then the nicknames */
+.pf-go { display: grid; gap: .1rem; width: 100%; max-width: 34rem; margin: 0 auto 1rem; padding: .75rem 1rem; font-weight: 400; overflow-wrap: anywhere; }
+.pf-go b { font-size: 1.3rem; }
+.pf-text { max-width: 51.2rem; margin: 0 auto 1rem; text-align: center; } .pf-text p { margin-top: .25rem; color: var(--ink-2); }
+.pf-newrow { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .4rem .8rem; margin-top: .7rem; }
+.pf-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 25rem)); justify-content: center; gap: .9rem; }
+.pf-card { display: flex; flex-direction: column; text-align: center; } .pf-card.now { border: 2.5px solid var(--btn-1); }
+.pf-top { display: flex; align-items: flex-start; justify-content: space-between; gap: .6rem; min-height: 2.75rem; text-align: left; } .pf-top > div { min-width: 0; }
+.pf-top h3 { font-size: 1.3rem; overflow-wrap: anywhere; } .pf-top p { color: var(--ink-2); }
+.pf-now { flex: none; padding: .15rem .6rem; border-radius: 1rem; color: var(--btn-2); background: var(--card-2); font-size: .92rem; font-weight: 600; }
+.lantern-row { display: block; width: 100%; max-width: 15rem; height: auto; margin: .3rem auto; overflow: visible; }
+.pf-rating { font-weight: 700; font-size: 1.1rem; } .pf-points { font-weight: 600; } .pf-nothing { color: var(--ink-2); }
+.pf-last { margin-top: .5rem; padding-top: .5rem; border-top: 1px solid var(--line); overflow-wrap: anywhere; }
+.pf-btns { display: flex; gap: .6rem; margin-top: auto; padding-top: .8rem; } .pf-btns button { flex: 1; } .pf-btns .primary { flex: 1.7; }
+.pf-none, .tb-card { display: grid; justify-items: center; gap: .7rem; max-width: 30rem; margin: 1rem auto; padding: 1.4rem 1rem; text-align: center; }
+
+/* "Math Lessons" */
+.ls-top { display: flex; align-items: center; justify-content: space-between; gap: .8rem; } .ls-top h2 { font-size: 1.5rem; overflow-wrap: anywhere; min-width: 0; }
+.ls-grade { display: flex; align-items: center; justify-content: center; gap: .6rem; margin: .5rem 0 .8rem; } .ls-grade h3 { min-width: 9.5rem; text-align: center; font-size: 1.35rem; }
+.ls-arrow { display: grid; place-items: center; width: 3.2rem; padding: 0; } .ls-arrow svg { width: 1.4rem; } .ls-arrow:disabled { opacity: .4; cursor: default; }
+.ls-sum { max-width: 25rem; margin: auto; text-align: center; }
+.ls-line { max-width: 42rem; margin: .8rem auto; padding: .6rem 1rem; text-align: center; } .ls-line .qz-mark { display: inline-block; width: 1.2rem; height: 1.2rem; vertical-align: -.25rem; }
+.ls-topic { margin-top: .7rem; padding: 0 1rem; } .ls-topic[open] { padding-bottom: 1rem; }
+.ls-topic summary { display: flex; align-items: center; gap: .6rem; min-height: 3rem; margin: 0 -1rem; padding: .4rem 1rem; border-radius: 1rem; font-size: 1.08rem; font-weight: 700; line-height: 1.25; cursor: pointer; list-style: none; }
+.ls-topic summary::-webkit-details-marker { display: none; }
+.ls-topic summary::before { content: ""; flex: none; width: .55rem; height: .55rem; border: solid var(--btn-1); border-width: 0 .16rem .16rem 0; transform: rotate(-45deg); } .ls-topic[open] summary::before { transform: translateY(-.15rem) rotate(45deg); }
+.ls-topic h4:first-child { margin-top: .3rem; }
+.ls-topic h4 { margin: .9rem 0 .5rem; font-size: 1.02rem; line-height: 1.3; color: var(--btn-2); }
+.ls-chapters { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); gap: .7rem; }
+.ls-ch { display: flex; flex-direction: column; gap: .4rem; padding: .7rem; text-align: center; background: var(--card-2); border: 1px solid var(--line); border-radius: .8rem; } .ls-ch.now { border: 2.5px solid var(--btn-1); }
+.ls-ch h5 { margin: 0; font-size: 1rem; font-weight: 500; line-height: 1.3; overflow-wrap: anywhere; }
+.ls-tag { display: block; width: fit-content; margin: .25rem auto 0; padding: .05rem .6rem; border-radius: 1rem; color: #fff; background: var(--btn-2); font-size: .88rem; font-weight: 600; }
+.ls-lans, .ls-tiles { display: flex; justify-content: center; gap: .3rem; } .ls-lans .qz-lantern { width: 1.7rem; height: 2.3rem; }
+.ls-lans * { animation: none !important; } /* up to a hundred on a page: they hang still */
+.ls-tiles > span { padding: .25rem; border-radius: .5rem; background: var(--c); border: 1.5px solid var(--e); } .ls-tiles .qz-mark { width: 1.5rem; height: 1.5rem; }
+.ls-go { margin-top: auto; }
+
+/* tabs 2 and 3 */
+.app .pet-pic { width: auto; height: min(24rem, 55dvh); } .tb-paw { width: 6rem; height: 6rem; display: grid; place-items: center; color: var(--btn-1); } .tb-paw .paw { width: 100%; }
+
+/* the dialogs */
+.dlg { width: min(27rem, calc(100vw - 1.5rem)); max-height: calc(100dvh - 1.5rem); padding: 1.2rem; overflow-y: auto; color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 1rem; box-shadow: 0 10px 40px #14304f66; }
+.dlg::backdrop { background: #14304f80; }
+.dlg h2 { font-size: 1.4rem; text-align: center; margin-bottom: .4rem; overflow-wrap: anywhere; }
+.dlg label { display: block; margin-top: .8rem; font-weight: 600; }
+.dlg input { display: block; width: 100%; min-height: 3rem; margin-top: .25rem; padding: 0 .8rem; color: inherit; background: #fff; border: 2px solid #8fb4d6; border-radius: .8rem; font: 600 1.2rem "Source Sans 3", system-ui, sans-serif; }
+.dlg-err { min-height: 1.45em; margin-top: .3rem; color: var(--retry); font-weight: 600; }
+.dlg-btns { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: .9rem; } form .dlg-btns { margin-top: .3rem; } .dlg-btns button { flex: 1 1 8rem; }
+.dlg-ages { display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem; margin-top: .8rem; } .dlg-ages button { font-size: 1.15rem; } .dlg-ages .all { grid-column: 1 / -1; }
+.dlg [aria-pressed="true"] { border-color: var(--btn-2); background: #d9e9f8; }
+.dlg-pets { display: flex; flex-wrap: wrap; justify-content: center; gap: .7rem; margin-top: .9rem; } .dlg-pets button { display: grid; justify-items: center; gap: .3rem; padding: .7rem 1rem; } .dlg-pets .ring { width: 6rem; height: 6rem; }
+
+/* a phone on its side: the header in one row, the ages in one more column */
+@media (orientation: landscape) and (max-height: 500px) {
+  .ap-in { grid-template-columns: auto auto 1fr; padding-block: .25rem; } .ap-in .ap-pet { grid-row: auto; width: 3.2rem; height: 3.2rem; }
+  .dlg { width: min(38rem, calc(100vw - 1.5rem)); padding: .8rem 1.2rem; } .dlg-ages { grid-template-columns: repeat(5, 1fr); } .dlg-ages .all { grid-column: auto; padding-inline: .2rem; }
+}
+/* every picture stands still for whoever asks for less motion */
+@media (prefers-reduced-motion: reduce) { .art * { animation: none !important; } }

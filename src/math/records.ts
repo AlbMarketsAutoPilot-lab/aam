@@ -1,9 +1,8 @@
-// Math mode, what the Records show (M6, docs/prompts/MathMode.md §5, owner 29 Nov 2026): per nickname, the math points
-// and the lantern rating, worked out from what a nickname keeps (right or wrong per question of each chapter done, the
-// first time it was done in a game). No DOM, no game engine.
+// Per nickname, the math points and the lantern rating, worked out from what is kept (right or wrong per question of each
+// chapter done). No DOM.
 import { COURSE, type ChapterEntry, type Level } from "./course";
-import { GRADES, adult, courseFor, type MathPerson } from "./progress";
-import { OFFER } from "./play";
+import { gradeForAge, type MathPerson } from "./progress";
+import { nextLesson } from "./play";
 
 /** A chapter's 6 questions, always in this order (MathMode.md Step M2): 2 easy, 2 medium, 2 hard. */
 export const LEVELS: Level[] = ["easy", "easy", "medium", "medium", "hard", "hard"];
@@ -44,34 +43,8 @@ export const GRADE_NAMES: Record<string, string> = {
   g8: "Grade 8", alg1: "Algebra 1",
 };
 
-/**
- * A nickname's grade now (owner, 30 Nov 2026): the first grade of its course (from the age) with a chapter not yet done,
- * or with no chapters in the course yet (they come in M9). Games serve this grade's chapters, never a lower one; when
- * every grade is done, the last one.
- */
-export function gradeOf(p: MathPerson, course: ChapterEntry[] = COURSE): string {
-  const grades = courseFor(p.age);
-  for (const g of grades) {
-    const chapters = course.filter((e) => e.grade.id === g);
-    if (!chapters.length || chapters.some((e) => !(e.id in p.done))) return g;
-  }
-  return grades[grades.length - 1];
-}
+/** The grade to show first: the one of the next lesson, else the one the age suggests. */
+export const gradeOf = (p: MathPerson, course: ChapterEntry[] = COURSE): string => nextLesson(p, course)?.entry.grade.id ?? gradeForAge(p.age);
 
-/** The grade under a nickname on the Records page: its grade now; 14 and older: "Grade 8 and Algebra 1" (owner, 23 Dec 2026). */
-export const gradeLine = (p: MathPerson, course: ChapterEntry[] = COURSE): string =>
-  adult(p.age) ? courseFor(p.age).map((g) => GRADE_NAMES[g]).join(" and ") : GRADE_NAMES[gradeOf(p, course)];
-
-/**
- * A chapter on the Quizzes page (owner, 30 Nov 2026): "done" (open to try again: the best result is kept); "open": one of
- * the next 4 chapters of the nickname's course not yet done (the same ones games offer), or any chapter of a grade below
- * the one its age starts at, and for 14 and older every chapter (owner, 23 Dec 2026); "locked": every other chapter, until the chapters before it are done.
- */
-export function chapterState(p: MathPerson, e: ChapterEntry, course: ChapterEntry[] = COURSE): "done" | "open" | "locked" {
-  if (e.id in p.done) return "done";
-  if (adult(p.age)) return "open";
-  const grades = courseFor(p.age);
-  if (GRADES.indexOf(e.grade.id) < GRADES.indexOf(grades[0])) return "open";
-  const next = course.filter((c) => grades.includes(c.grade.id) && !(c.id in p.done)).slice(0, OFFER);
-  return next.some((c) => c.id === e.id) ? "open" : "locked";
-}
+/** Every chapter is open; a chapter done can be taken again (the best result is kept). */
+export const chapterState = (p: MathPerson, e: ChapterEntry): "done" | "open" => (e.id in p.done ? "done" : "open");

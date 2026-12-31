@@ -1,9 +1,8 @@
-// Math mode M4: what the device keeps per nickname (MathMode.md §1, §7 and Content safety): unique nicknames, broken or
-// tampered data left out, the course from the age, the blocks in turn.
-import { describe, expect, it } from "vitest";
-import { courseFor, blockFor, nextBlock, nickProblem, parsePeople, tidyNick, type MathPerson } from "../src/math/progress";
+// What the device keeps per nickname: unique nicknames, broken or tampered data left out, the blocks in turn.
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+import { addPerson, blockFor, currentPerson, deletePerson, findPerson, gradeForAge, loadPeople, nextBlock, nickProblem, parsePeople, parsePerson, renamePerson, setCurrent, tidyNick, updatePerson, type MathPerson } from "../src/math/progress";
 
-const person = (nick: string, age = 10): MathPerson => ({ nick, age, done: {}, block: {}, gifts: [], gift: null });
+const person = (nick: string, age = 10): MathPerson => ({ nick, age, done: {}, block: {}, pet: null, last: null });
 
 describe("nicknames", () => {
   it("two people on one device never share a nickname, capitals aside", () => {
@@ -27,28 +26,77 @@ describe("nicknames", () => {
 describe("stored people", () => {
   it("keeps good data and leaves out what is broken or repeated", () => {
     const raw = JSON.stringify({ v: 1, people: [
-      { ...person("Tiger"), done: { "g5-1.1.3": "101101", "g5-1.1.4": "12", "bad id": "111111" }, block: { "g6-2.1.1": 3, "g6-2.1.2": 9 }, gifts: ["fox"], gift: "owl" },
+      { ...person("Tiger"), done: { "g5-1.1.3": "101101", "g5-1.1.4": "12", "bad id": "111111" }, block: { "g6-2.1.1": 3, "g6-2.1.2": 9 }, pet: "fox", last: { chapter: "no", done: true } },
       person("tiger"), { nick: "Owl", age: 3 }, { nick: "<x>", age: 10 }, null, "text", person("Owl", 14),
     ] });
     const ps = parsePeople(raw);
     expect(ps.map((p) => p.nick)).toEqual(["Tiger", "Owl"]);
     expect(ps[0].done).toEqual({ "g5-1.1.3": "101101" });
     expect(ps[0].block).toEqual({ "g6-2.1.1": 3 });
-    expect(ps[0].gift).toBeNull();
+    expect([ps[0].pet, ps[0].last]).toEqual([null, null]);
+  });
+  it("keeps the pet and the latest lesson", () => {
+    const p: MathPerson = { ...person("Tiger"), pet: "dog", last: { chapter: "g5-1.1.3", done: true } };
+    expect(parsePerson(JSON.parse(JSON.stringify(p)))).toEqual(p);
+    expect(parsePerson({ ...p, last: { chapter: "g5-1.1.3" } })?.last).toEqual({ chapter: "g5-1.1.3", done: false });
+    expect(parsePerson({ nick: "Owl", age: 9 })).toEqual(person("Owl", 9));
   });
   it("nothing or nonsense stored gives nobody, never an error", () => {
     for (const raw of [null, "", "{", "[]", '{"v":2,"people":[]}', '{"v":1,"people":5}']) expect(parsePeople(raw)).toEqual([]);
   });
 });
 
-describe("the course from the age", () => {
-  it("age 10 starts at Grade 5; 5 at Kindergarten; 13 at Grade 8; then Algebra 1", () => {
-    expect(courseFor(10)).toEqual(["g5", "g6", "g7", "g8", "alg1"]);
-    expect(courseFor(5)[0]).toBe("gk");
-    expect(courseFor(13)).toEqual(["g8", "alg1"]);
+it("the age suggests a grade: 5 Kindergarten, 10 Grade 5, 13 and older Grade 8", () => {
+  expect([5, 10, 13, 14].map(gradeForAge)).toEqual(["gk", "g5", "g8", "g8"]);
+});
+
+describe("the people on the device", () => {
+  let store: Map<string, string>;
+  beforeEach(() => {
+    store = new Map();
+    vi.stubGlobal("localStorage", { getItem: (k: string) => store.get(k) ?? null, setItem: (k: string, v: string) => void store.set(k, v) });
   });
-  it("14 and older: Grade 8 and Algebra 1, both open (owner, 23 Dec 2026)", () => {
-    expect(courseFor(14)).toEqual(["g8", "alg1"]);
+  afterEach(() => vi.unstubAllGlobals());
+  it("two profiles are kept apart, under the app's own names", () => {
+    addPerson("Tiger", 10, "dog"); addPerson("Dad", 14);
+    updatePerson({ ...findPerson("Tiger")!, done: { "g5-1.1.3": "111111" } });
+    expect(findPerson("dad")).toEqual(person("Dad", 14));
+    expect(findPerson("Tiger")).toMatchObject({ pet: "dog", done: { "g5-1.1.3": "111111" } });
+    expect([...store.keys()]).toEqual(["aam.people.v1"]);
+  });
+  it("the current one: the one chosen, else the first", () => {
+    expect(currentPerson()).toBeNull();
+    addPerson("Tiger", 10); addPerson("Dad", 14);
+    expect(currentPerson()?.nick).toBe("Tiger");
+    setCurrent("Dad");
+    expect(currentPerson()?.nick).toBe("Dad");
+    deletePerson("Dad");
+    expect(currentPerson()?.nick).toBe("Tiger");
+  });
+  it("a new nickname for a person keeps everything else; never one already used", () => {
+    addPerson("Tiger", 10, "dog"); addPerson("Dad", 14);
+    expect(renamePerson("Tiger", "dad")).toBe("taken");
+    expect(renamePerson("Tiger", "TIGER")).toMatchObject({ nick: "TIGER", pet: "dog" });
+    expect(renamePerson("tiger", "Red Fox")).toMatchObject({ nick: "Red Fox", age: 10, pet: "dog" });
+    expect(loadPeople().map((p) => p.nick)).toEqual(["Red Fox", "Dad"]);
+  });
+  it("deletes a nickname (any capitals) and keeps the others", () => {
+    addPerson("Tiger", 10); addPerson("Dad", 14);
+    expect(deletePerson("tiger")).toBe(true);
+    expect(loadPeople().map((p) => p.nick)).toEqual(["Dad"]);
+    expect(deletePerson("Nobody")).toBe(false);
+  });
+  it("storage full: the page goes on with what could not be kept", () => {
+    addPerson("Tiger", 10);
+    const set = localStorage.setItem;
+    localStorage.setItem = () => { throw new Error("full"); };
+    addPerson("Dad", 14); setCurrent("Dad");
+    expect(loadPeople().map((p) => p.nick)).toEqual(["Tiger", "Dad"]);
+    expect(currentPerson()?.nick).toBe("Dad");
+    localStorage.setItem = set;
+    expect(updatePerson(findPerson("Dad")!)).toBe(true); // kept again
+    setCurrent("Tiger");
+    expect(parsePeople(store.get("aam.people.v1")!)).toHaveLength(2);
   });
 });
 

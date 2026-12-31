@@ -3,7 +3,7 @@
 // quiz's introduction; the choice is kept on this device. Metric is the default.
 export type Units = "metric" | "us";
 
-const KEY = "dgm.units.v1";
+const KEY = "aam.units.v1";
 
 /** The system chosen on this device (Metric until the player chooses US). */
 export function loadUnits(): Units {

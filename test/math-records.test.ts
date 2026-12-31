@@ -3,13 +3,12 @@
 import { describe, expect, it } from "vitest";
 import fs from "node:fs";
 import { COURSE } from "../src/math/course";
-import { CHAPTER_TOTAL, GRADE_NAMES, LEVELS, chapterPoints, chapterState, gradeLine, gradeOf, halvesLit, scoreOf } from "../src/math/records";
-import type { ChapterEntry } from "../src/math/course";
+import { CHAPTER_TOTAL, GRADE_NAMES, LEVELS, chapterPoints, chapterState, gradeOf, halvesLit, scoreOf } from "../src/math/records";
 import { GRADES } from "../src/math/progress";
 import type { MathPerson } from "../src/math/progress";
 import { lanternLabel } from "../src/ui/lantern-row";
 
-const person = (done: Record<string, string>): MathPerson => ({ nick: "Tiger", age: 10, done, block: {}, gifts: [], gift: null });
+const person = (done: Record<string, string>): MathPerson => ({ nick: "Tiger", age: 10, done, block: {}, pet: null, last: null });
 
 describe("the Records", () => {
   it("a chapter's points: easy 1, medium 3, hard 6, 20 in all", () => {
@@ -39,27 +38,14 @@ describe("the Records", () => {
     expect(scoreOf(person({ "g5-1.1.1": "111101", "g5-1.1.2": "110111", "g5-1.1.3": "101101" }))).toMatchObject({ points: 44, total: 60, percent: 73, halves: 7 });
     expect(scoreOf(person({}))).toMatchObject({ points: 0, total: 0, percent: 0, halves: 0, chapters: [] });
   });
-  it("a nickname's grade: the first grade of its course not all done (or with no chapters yet), never a lower one", () => {
-    const g5 = COURSE.filter((e) => e.grade.id === "g5");
-    expect(gradeOf({ ...person({}), age: 10 })).toBe("g5");
-    expect(gradeOf({ ...person({ "g5-1.1.3": "111111" }), age: 10 })).toBe("g5");
-    expect(gradeOf({ ...person(Object.fromEntries(g5.map((e) => [e.id, "101010"]))), age: 10 })).toBe("g6");
-    expect(gradeOf({ ...person({}), age: 14 })).toBe("g8"); // Grade 8 first, Algebra 1 when it is all done
-    expect(gradeOf({ ...person({}), age: 5 })).toBe("gk");
-    expect(gradeOf({ ...person({ "g5-1.1.3": "111111" }), age: 13 })).toBe("g8"); // a lower grade's chapter: never back
+  it("the grade shown first: the latest lesson's, else the one the age suggests", () => {
+    expect([5, 10, 14].map((age) => gradeOf({ ...person({}), age }))).toEqual(["gk", "g5", "g8"]);
+    expect(gradeOf({ ...person({}), last: { chapter: "g2-1.1.1", done: false } })).toBe("g2");
+    expect(gradeOf({ ...person({}), last: { chapter: COURSE.filter((e) => e.grade.id === "g5").pop()!.id, done: true } })).toBe("g6");
     expect(GRADES.every((g) => GRADE_NAMES[g])).toBe(true);
-    expect([10, 13, 14].map((age) => gradeLine({ ...person({}), age }))).toEqual(["Grade 5", "Grade 8", "Grade 8 and Algebra 1"]);
   });
-  it("Quizzes page: done chapters, the next 4, and lower grades are open; the rest is locked", () => {
-    const g5 = COURSE.find((e) => e.id === "g5-1.1.1")!;
-    const ch = (grade: string, n: number): ChapterEntry => ({ ...g5, id: `${grade}-1.1.${n}`, number: `1.1.${n}`, grade: { id: grade, name: "" } });
-    const course = [ch("g4", 1), ...[1, 2, 3, 4, 5, 6].map((n) => ch("g5", n)), ch("g6", 1)];
-    const tiger = { ...person({ "g5-1.1.2": "111111" }), age: 10 };
-    expect(course.map((e) => chapterState(tiger, e, course))).toEqual(["open", "open", "done", "open", "open", "open", "locked", "locked"]);
-    const grown = { ...person({}), age: 14 }; // every grade is open, Grade 8 and Algebra 1 too
-    expect(course.map((e) => chapterState(grown, e, course))).toEqual(["open", "open", "open", "open", "open", "open", "open", "open"]);
-    const high = ["g8", "alg1"].flatMap((g) => [1, 2, 3, 4, 5].map((n) => ch(g, n)));
-    expect(high.every((e) => chapterState(grown, e, high) === "open")).toBe(true);
-    expect(high.map((e) => chapterState({ ...person({}), age: 13 }, e, high) === "open")).toEqual([true, true, true, true, ...Array(6).fill(false)]);
+  it("every chapter of every grade is open to every age", () => {
+    for (const age of [5, 10, 14]) expect(COURSE.every((e) => chapterState({ ...person({}), age }, e) === "open")).toBe(true);
+    expect(chapterState(person({ "g5-1.1.1": "000000" }), COURSE.find((e) => e.id === "g5-1.1.1")!)).toBe("done");
   });
 });

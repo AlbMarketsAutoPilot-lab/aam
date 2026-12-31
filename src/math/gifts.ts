@@ -1,9 +1,5 @@
-// Math mode, the Gifts (M7, docs/prompts/MathMode.md Step M7, owner 30 Nov 2026): 55 icons a nickname unlocks with its
-// math points (the points of Math Quizzes: each chapter's best result). A gift once unlocked stays unlocked; a nickname
-// may choose one to play with as its token. No DOM, no game engine. Names are owner-approved, word for word.
-import type { MathPerson } from "./progress";
-import { scoreOf } from "./records";
-
+// dgm's 55 gifts: names, points and pictures (src/render/art-gifts.ts). Kept for the pet's shop (step 8 of docs/PLAN.md);
+// nothing in the app uses them yet.
 export interface Gift {
   /** Also the name of its picture (src/render/art-gifts.ts). */
   id: string;
@@ -50,38 +46,3 @@ export const COLLECTIONS: string[] = [C.snacks, C.pals, C.gear, C.space, C.wild,
 
 const BY_ID = new Map(GIFTS.map((x) => [x.id, x]));
 export const giftById = (id: string): Gift | null => BY_ID.get(id) ?? null;
-
-/** A nickname's math points (as Math Quizzes shows them). */
-export const mathPoints = (p: MathPerson): number => scoreOf(p).points;
-
-/** The gifts a nickname has: every gift its points reach, and every gift unlocked before (they stay), in gift order. */
-export function giftsOf(p: MathPerson, pts = mathPoints(p)): Gift[] {
-  const kept = new Set(p.gifts);
-  return GIFTS.filter((x) => x.points <= pts || kept.has(x.id));
-}
-
-/** The person with every gift its points now reach kept (unknown ids stay as they were stored). */
-export function withGifts(p: MathPerson, pts = mathPoints(p)): MathPerson {
-  const have = giftsOf(p, pts).map((x) => x.id), extra = p.gifts.filter((id) => !BY_ID.has(id));
-  const gifts = [...have, ...extra];
-  return gifts.length === p.gifts.length && gifts.every((id, i) => id === p.gifts[i]) ? p : { ...p, gifts };
-}
-
-/** The gifts `after` has that `before` did not (for "You unlocked a gift!"). */
-export function newGifts(before: MathPerson, after: MathPerson): Gift[] {
-  const had = new Set(giftsOf(before).map((x) => x.id));
-  return giftsOf(after).filter((x) => !had.has(x.id));
-}
-
-/** The gift a nickname plays with, or null (its token). */
-export function chosenGift(p: MathPerson): Gift | null {
-  return p.gift && p.gifts.includes(p.gift) ? giftById(p.gift) : null;
-}
-
-/** Choose a gift to play with ("Play with this icon"), or null for the token ("Play with my token"). A gift not yet
- * unlocked cannot be chosen: the person is returned unchanged. */
-export function chooseGift(p: MathPerson, id: string | null): MathPerson {
-  if (id === null) return { ...p, gift: null };
-  const q = withGifts(p);
-  return q.gifts.includes(id) && BY_ID.has(id) ? { ...q, gift: id } : p;
-}
