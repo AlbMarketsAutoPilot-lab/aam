@@ -208,15 +208,15 @@ only what the fixes touch, then report briefly: what was read, what was found, w
 | Grade 7, tests, screens and audit | done 1 Jan 2027, merged to `main` on the owner's word; 145 of 146 long tests passed, the last one (an estimate too far off in 3.2.3) corrected and run again |
 | Grade 8, Topics 1 to 8 | done, tested and merged 1 Jan 2027 |
 | Grade 8, tests, screens and audit | done 1 Jan 2027: every long test passed (2,000 runs per chapter, Metric and US), run as four parts side by side (`G8_TOPIC=1,8`, `2,7`, `3,4`, `5,6` with `G8_RUNS=2000`), about 9 minutes; each chapter has its own fixed seed, so this checks the same as `MATH_ALL=1` |
-| Algebra 1, Topic 1 | done and tested 1 Jan 2027, not merged yet |
-| Algebra 1, Topic 2 | done and tested 1 Jan 2027, not merged yet |
-| Algebra 1, Topic 3 | done and tested 1 Jan 2027, not merged yet |
-| Algebra 1, Topic 4 | done and tested 1 Jan 2027, not merged yet |
-| Algebra 1, Topic 5 | done and tested 1 Jan 2027, not merged yet |
-| Algebra 1, Topic 6 | done and tested 1 Jan 2027, not merged yet |
-| Algebra 1, Topic 7 | done and tested 1 Jan 2027, not merged yet |
-| Algebra 1, Topic 8 | done and tested 1 Jan 2027, not merged yet |
-| Algebra 1, Topic 9 | done and tested 1 Jan 2027, not merged yet |
-| Algebra 1, Topic 10 | done and tested 1 Jan 2027, not merged yet |
-| Algebra 1, Topic 11 | done and tested 1 Jan 2027, not merged yet |
-| Algebra 1, tests, screens and audit | done 1 Jan 2027, not merged yet: every long test passed (2,000 runs per chapter, Metric and US), four parts side by side (`ALG1_TOPIC=1,7`, `4,6`, `3,8,9`, `2,5,10,11` with `ALG1_RUNS=2000`), about 17 minutes. Shared pictures changed (`src/render/art-vol.ts`, `art-func.ts`, `art-biv.ts`, `art-stat.ts`: labels make room for dots, names and the letter y); quick checks of Grades 5 to 8 passed. |
+| Algebra 1, Topic 1 | done, tested and merged 1 Jan 2027 |
+| Algebra 1, Topic 2 | done, tested and merged 1 Jan 2027 |
+| Algebra 1, Topic 3 | done, tested and merged 1 Jan 2027 |
+| Algebra 1, Topic 4 | done, tested and merged 1 Jan 2027 |
+| Algebra 1, Topic 5 | done, tested and merged 1 Jan 2027 |
+| Algebra 1, Topic 6 | done, tested and merged 1 Jan 2027 |
+| Algebra 1, Topic 7 | done, tested and merged 1 Jan 2027 |
+| Algebra 1, Topic 8 | done, tested and merged 1 Jan 2027 |
+| Algebra 1, Topic 9 | done, tested and merged 1 Jan 2027 |
+| Algebra 1, Topic 10 | done, tested and merged 1 Jan 2027 |
+| Algebra 1, Topic 11 | done, tested and merged 1 Jan 2027 |
+| Algebra 1, tests, screens and audit | done 1 Jan 2027, merged to `main` on the owner's word: every long test passed (2,000 runs per chapter, Metric and US), four parts side by side (`ALG1_TOPIC=1,7`, `4,6`, `3,8,9`, `2,5,10,11` with `ALG1_RUNS=2000`), about 17 minutes. Shared pictures changed (`src/render/art-vol.ts`, `art-func.ts`, `art-biv.ts`, `art-stat.ts`: labels make room for dots, names and the letter y); quick checks of Grades 5 to 8 passed. |
