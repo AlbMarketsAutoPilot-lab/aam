@@ -6,12 +6,52 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Turn mixed numbers into fractions",
-      "text": "Write every mixed number as a fraction greater than 1: whole number times denominator, plus numerator. 2 3/11 is 25/11. A whole number is a fraction with the denominator 1. Then multiply numerators and denominators, simplify, and write a mixed number again. 2 3/11 times 2/5 is 25/11 times 2/5: 50/55, or 10/11. Common factors make the work easier. If you multiply only the wholes and only the fractions, two parts are lost. Estimate first to notice such a mistake."
+      "heading": "One way for everything",
+      "text": "Whole numbers, fractions and mixed numbers: there is one way that always works.\n1. Write every number as a fraction. 5 is 5/1, and 2 3/11 is 25/11.\n2. Divide by common factors if you can.\n3. Multiply the numerators and the denominators.\n4. Write a mixed number in simplest form."
     },
     {
-      "heading": "Example",
-      "text": "3 times 4 2/13 is 3 times 54/13: 162/13, or 12 6/13."
+      "heading": "From a mixed number to a fraction",
+      "text": "2 3/11: 2 wholes have 2 × 11 = 22 parts, and 3 more are 25 parts. So it is 25/11. The denominator stays."
+    },
+    {
+      "heading": "Example 1: Mixed times mixed",
+      "text": "2 3/11 × 1 4/5 = 25/11 × 9/5. Divide 25 and 5 by 5: 5/11 × 9/1 = 45/11 = **4 1/11**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Mixed times whole",
+      "text": "3 2/11 × 4 = 35/11 × 4 = 140/11 = **12 8/11**. Or in parts: 3 × 4 = 12 and 2/11 × 4 = 8/11.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Three numbers",
+      "text": "1/2 × 6 × 1 2/11 = 1/2 × 6 × 13/11 = 78/22 = **3 6/11**. You can change the order: 1/2 × 6 is 3, and that is easy.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: The wrong sign",
+      "text": "Ben should multiply a number by 3. But he adds 3 and gets 5 2/11. What is the right answer?\n1. Undo the mistake: 5 2/11 − 3 = 2 2/11. That is the number.\n2. Now do the right thing: 2 2/11 × 3 = **6 6/11**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Half of a mixed number",
+      "text": "Half of 5 1/11 is 1/2 × 56/11 = 28/11 = **2 6/11**. Half of 5 alone would not be a whole number, so the way with fractions is easier.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- 2 3/11 is not 23/11 and not 6/11. It is 2 wholes plus 3 parts.\n- Do not add the whole number to the numerator.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Round both numbers and multiply. 2 3/11 × 1 4/5 is about 2 × 2 = 4, and the answer 4 1/11 fits.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Everything becomes a fraction.\n- Simplify before you multiply.\n- Estimate to check.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -20,128 +60,128 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "Multiply: 8 × 3 1/6. Write the answer in simplest form.",
-          "answer": "25 1/3",
+          "question": "Find the product: 3 1/8 × 3. Give the answer in simplest form.",
+          "answer": "9 3/8",
           "wrong": [
             {
-              "option": "24 1/6",
-              "text": "The fraction was not multiplied by 8. 8 × 3 1/6 = 8 × 19/6 = 152/6 = 25 1/3."
+              "option": "9 1/8",
+              "text": "The fraction was not multiplied by 3. 3 1/8 × 3 = 25/8 × 3 = 75/8 = 9 3/8."
             },
             {
-              "option": "4 1/3",
-              "text": "The whole number 3 was not multiplied by 8. 8 × 3 1/6 = 8 × 19/6 = 152/6 = 25 1/3."
+              "option": "9",
+              "text": "That leaves out the fraction. 3 1/8 × 3 = 25/8 × 3 = 75/8 = 9 3/8."
             },
             {
-              "option": "11 1/6",
-              "text": "That adds instead of multiplying. 8 × 3 1/6 = 8 × 19/6 = 152/6 = 25 1/3."
+              "option": "3 3/8",
+              "text": "The whole number 3 was not multiplied by 3. 3 1/8 × 3 = 25/8 × 3 = 75/8 = 9 3/8."
             }
           ],
-          "right": "25 1/3. 8 × 3 1/6 = 8 × 19/6 = 152/6 = 25 1/3."
+          "right": "9 3/8. 3 1/8 × 3 = 25/8 × 3 = 75/8 = 9 3/8."
         },
         {
           "level": "easy",
           "points": 1,
-          "question": "What is 3/4 of 1 2/5? Write the answer in simplest form.",
-          "answer": "1 1/20",
+          "question": "Multiply: 6/7 × 1 1/4. Give the answer in simplest form.",
+          "answer": "1 1/14",
           "wrong": [
             {
-              "option": "3/4",
-              "text": "That multiplies only the whole number 1. 3/4 × 1 2/5 = 3/4 × 7/5 = 21/20 = 1 1/20."
+              "option": "1 11/24",
+              "text": "That turns 6/7 around. 6/7 × 1 1/4 = 6/7 × 5/4 = 30/28 = 1 1/14."
             },
             {
-              "option": "1 13/15",
-              "text": "That turns 3/4 around. 3/4 × 1 2/5 = 3/4 × 7/5 = 21/20 = 1 1/20."
+              "option": "6/7",
+              "text": "That multiplies only the whole number 1. 6/7 × 1 1/4 = 6/7 × 5/4 = 30/28 = 1 1/14."
             },
             {
-              "option": "3/10",
-              "text": "That multiplies only the fraction 2/5. 3/4 × 1 2/5 = 3/4 × 7/5 = 21/20 = 1 1/20."
+              "option": "1 3/14",
+              "text": "The whole number 1 was not multiplied. 6/7 × 1 1/4 = 6/7 × 5/4 = 30/28 = 1 1/14."
             }
           ],
-          "right": "1 1/20. 3/4 × 1 2/5 = 3/4 × 7/5 = 21/20 = 1 1/20."
+          "right": "1 1/14. 6/7 × 1 1/4 = 6/7 × 5/4 = 30/28 = 1 1/14."
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "Write the mixed numbers as fractions greater than 1: 2 1/6 × 2 5/8 = 13/6 × ___. Which fraction goes in the blank?",
-          "answer": "21/8",
+          "question": "2 1/10 × 5 3/5 = 21/10 × ___. Which fraction greater than 1 goes in the blank?",
+          "answer": "28/5",
           "wrong": [
             {
-              "option": "21/9",
-              "text": "The denominator stays 8. 2 5/8: 2 × 8 + 5 = 21, so it is 21/8."
+              "option": "28/6",
+              "text": "The denominator stays 5. 5 3/5: 5 × 5 + 3 = 28, so it is 28/5."
             },
             {
-              "option": "16/8",
-              "text": "The numerator 5 was not added. 2 5/8: 2 × 8 + 5 = 21, so it is 21/8."
+              "option": "25/5",
+              "text": "The numerator 3 was not added. 5 3/5: 5 × 5 + 3 = 28, so it is 28/5."
             },
             {
-              "option": "15/8",
-              "text": "That adds 2 and 5 to 8. 2 5/8: 2 × 8 + 5 = 21, so it is 21/8."
+              "option": "13/5",
+              "text": "That adds 5 and 3 to 5. 5 3/5: 5 × 5 + 3 = 28, so it is 28/5."
             }
           ],
-          "right": "21/8. 2 5/8: 2 × 8 + 5 = 21, so it is 21/8."
+          "right": "28/5. 5 3/5: 5 × 5 + 3 = 28, so it is 28/5."
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "Write both numbers as fractions greater than 1 and multiply: 8 1/2 × 6 3/8. Give the answer in simplest form.",
-          "answer": "54 3/16",
+          "question": "Multiply: 6 1/8 × 5 1/6. Write the answer in simplest form.",
+          "answer": "31 31/48",
           "wrong": [
             {
-              "option": "14 7/8",
-              "text": "That adds instead of multiplying. 8 1/2 × 6 3/8 = 17/2 × 51/8 = 867/16 = 54 3/16."
+              "option": "11 7/24",
+              "text": "That adds instead of multiplying. 6 1/8 × 5 1/6 = 49/8 × 31/6 = 1,519/48 = 31 31/48."
             },
             {
-              "option": "51 3/16",
-              "text": "One part is missing: 8 × 3/8. 8 1/2 × 6 3/8 = 17/2 × 51/8 = 867/16 = 54 3/16."
+              "option": "30 1/48",
+              "text": "That multiplies only the wholes together and the fractions together. 6 1/8 × 5 1/6 = 49/8 × 31/6 = 1,519/48 = 31 31/48."
             },
             {
-              "option": "48 3/16",
-              "text": "That multiplies only the wholes together and the fractions together. 8 1/2 × 6 3/8 = 17/2 × 51/8 = 867/16 = 54 3/16."
+              "option": "31 1/48",
+              "text": "One part is missing: 1/8 × 5. 6 1/8 × 5 1/6 = 49/8 × 31/6 = 1,519/48 = 31 31/48."
             }
           ],
-          "right": "54 3/16. 8 1/2 × 6 3/8 = 17/2 × 51/8 = 867/16 = 54 3/16."
+          "right": "31 31/48. 6 1/8 × 5 1/6 = 49/8 × 31/6 = 1,519/48 = 31 31/48."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "Multiply the three numbers: 3/4 × 6 × 2 1/5. Give the answer in simplest form.",
-          "answer": "9 9/10",
+          "question": "Multiply the three numbers: 5/6 × 3 × 2 1/6. Give the answer in simplest form.",
+          "answer": "5 5/12",
           "wrong": [
             {
-              "option": "13 1/5",
-              "text": "3/4 was left out. 3/4 × 6 × 2 1/5 = 3/4 × 6 × 11/5 = 198/20 = 9 9/10."
+              "option": "2 1/2",
+              "text": "2 1/6 was left out. 5/6 × 3 × 2 1/6 = 5/6 × 3 × 13/6 = 195/36 = 5 5/12."
             },
             {
-              "option": "22",
-              "text": "That adds the denominators. 3/4 × 6 × 2 1/5 = 3/4 × 6 × 11/5 = 198/20 = 9 9/10."
+              "option": "16 1/4",
+              "text": "That adds the denominators. 5/6 × 3 × 2 1/6 = 5/6 × 3 × 13/6 = 195/36 = 5 5/12."
             },
             {
-              "option": "4 1/2",
-              "text": "2 1/5 was left out. 3/4 × 6 × 2 1/5 = 3/4 × 6 × 11/5 = 198/20 = 9 9/10."
+              "option": "6 1/2",
+              "text": "5/6 was left out. 5/6 × 3 × 2 1/6 = 5/6 × 3 × 13/6 = 195/36 = 5 5/12."
             }
           ],
-          "right": "9 9/10. 3/4 × 6 × 2 1/5 = 3/4 × 6 × 11/5 = 198/20 = 9 9/10."
+          "right": "5 5/12. 5/6 × 3 × 2 1/6 = 5/6 × 3 × 13/6 = 195/36 = 5 5/12."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "Kai says that 7 2/3 × 1 1/2 is 7. How did Kai get this answer?",
-          "answer": "Left out both fractions",
+          "question": "Tao says that 3 1/6 × 4 2/5 is 7 17/30. How did Tao get this answer?",
+          "answer": "Added the two numbers",
           "wrong": [
-            {
-              "option": "Worked it out right",
-              "text": "Then the answer would be 11 1/2. That way gives 7. 7 2/3 × 1 1/2 = 23/3 × 3/2 = 69/6 = 11 1/2."
-            },
             {
               "option": "Left out two of the four parts",
-              "text": "Then the answer would be 7 1/3. That way gives 7. 7 2/3 × 1 1/2 = 23/3 × 3/2 = 69/6 = 11 1/2."
+              "text": "Then the answer would be 12 1/15. That way gives 7 17/30. 3 1/6 × 4 2/5 = 19/6 × 22/5 = 418/30 = 13 14/15."
             },
             {
-              "option": "Added the two numbers",
-              "text": "Then the answer would be 9 1/6. That way gives 7. 7 2/3 × 1 1/2 = 23/3 × 3/2 = 69/6 = 11 1/2."
+              "option": "Worked it out right",
+              "text": "Then the answer would be 13 14/15. That way gives 7 17/30. 3 1/6 × 4 2/5 = 19/6 × 22/5 = 418/30 = 13 14/15."
+            },
+            {
+              "option": "Left out both fractions",
+              "text": "Then the answer would be 12. That way gives 7 17/30. 3 1/6 × 4 2/5 = 19/6 × 22/5 = 418/30 = 13 14/15."
             }
           ],
-          "right": "Left out both fractions. That way gives 7. 7 2/3 × 1 1/2 = 23/3 × 3/2 = 69/6 = 11 1/2."
+          "right": "Added the two numbers. That way gives 7 17/30. 3 1/6 × 4 2/5 = 19/6 × 22/5 = 418/30 = 13 14/15."
         }
       ]
     }

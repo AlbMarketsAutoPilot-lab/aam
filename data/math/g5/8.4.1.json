@@ -6,12 +6,55 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "A part of a part",
-      "text": "1/11 times 1/13 is one eleventh of one thirteenth. Cut a square into 11 columns and 13 rows: there are 143 equal small parts. One column and one row overlap in exactly one part, so the product is 1/143. You multiply the denominators, because the rows cut every column. The product of two unit fractions is smaller than both of them. More parts mean smaller parts. If one denominator is missing, ask which number times the one you know makes the denominator of the product."
+      "heading": "A piece of a piece",
+      "text": "Take a piece of paper. Fold it into 3 equal columns and color one of them. That is 1/3. Now fold it the other way into 4 equal rows. Each column is cut into 4 pieces. One of these pieces is 1/4 of 1/3.\nWhat part of the whole paper is it? There are 3 × 4 = 12 equal pieces, so one piece is 1/12. In the picture it is the green part, where the column and the row cross.",
+      "pic": {
+        "kind": "fgrid",
+        "a": 1,
+        "n": 3,
+        "b": 1,
+        "m": 4,
+        "mode": "mix"
+      }
     },
     {
-      "heading": "Example",
-      "text": "1/11 of 1/12 of a cake is 1/132 of the cake."
+      "heading": "The rule for unit fractions",
+      "text": "Multiply the denominators. The numerator is 1 × 1 = 1.\n1/3 × 1/4 = 1/12."
+    },
+    {
+      "heading": "Example 1: A cake",
+      "text": "There is 1/2 of a cake left. Ivy takes 1/11 of this piece. That is 1/11 × 1/2 = **1/22** of the whole cake. Ivy's piece is small, and the fraction is small, too: the denominator is greater.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Folding",
+      "text": "A strip is folded into 7 equal parts, and each part again into 11 equal parts. There are 7 × 11 = 77 small parts. Each one is **1/77** of the strip.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A denominator is missing",
+      "text": "1/11 × ___ = 1/99. What times 11 is 99? It is 9. So the missing fraction is 1/9.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Two products that are equal",
+      "text": "1/8 × 1/3 = 1/2 × ___\n1. The left side: 1/24.\n2. The right side must be 1/24, too. 2 × 12 = 24.\n3. The missing fraction is **1/12**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- Do not add the denominators. Columns and rows cross, so you multiply.\n- A greater denominator means a smaller piece. 1/77 is less than 1/22.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "A piece of a piece must be smaller than both fractions. 1/12 is smaller than 1/3 and smaller than 1/4.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- 1/n × 1/m: n columns and m rows make n × m pieces.\n- The product of two unit fractions is a unit fraction.\n- The more pieces, the smaller each one is.",
+      "kind": "sum"
     }
   ],
   "sets": [

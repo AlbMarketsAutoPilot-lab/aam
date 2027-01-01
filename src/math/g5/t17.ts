@@ -8,7 +8,7 @@
 import { type GkChapter, int, pick, type Rnd, shuffled } from "../gk";
 import type { IntroPart, Level, Question } from "../course";
 import { by, C, type Cand, cm, D, d3q, D3, form, type Gen, I, nq, Q6, re, sup, type TCand, tq, vq, who, X } from "./shared";
-import { ans, F, gcd, grid, line, type R, type RC, S, SF } from "./t08";
+import { ans, F, gcd, grid, line, type R, type RC, S, SF } from "./frac08";
 import { alt, cap, NB } from "./t14";
 
 let US = false;

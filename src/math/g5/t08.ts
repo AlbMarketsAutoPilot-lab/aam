@@ -6,128 +6,18 @@
 // place, areas with fraction sides, mixed numbers (estimates, the four parts of an area model, hops, rows of squares),
 // multiplying as scaling with reasons, and stories with one, two and three steps. Answers are in simplest form unless the
 // question asks for a fraction greater than 1. 8.3.3, 8.5.2, 8.6.2, 8.9.1 and 8.9.2 have units: Metric (kilometers, meters,
-// kilograms, liters) and US (miles, yards, pounds, quarts, cups), each with its own numbers. Introductions write the
-// operations in words and use elevenths, thirteenths and seventeenths. A number is [numerator, denominator]; [k, 1] is k.
+// kilograms, liters) and US (miles, yards, pounds, quarts, cups), each with its own numbers. The introductions use
+// elevenths, thirteenths and seventeenths. A number is [numerator, denominator]; [k, 1] is k.
 import { type GkChapter, int, pick, type Rnd, shuffled } from "../gk";
-import type { IntroPart, Level, Question } from "../course";
-import type { CountPic } from "../../render/art-count";
-import type { FBar, FGrid, FLine } from "../../render/art-frac";
-import { by, C, type Cand, cm, form, type Gen, I, noBan, nq, Q6, re, type TCand, tq, vq, who, X } from "./shared";
+import type { Level, Question } from "../course";
+import { type Cand, form, type Gen, Q6, re, type TCand, tq, vq, who, X } from "./shared";
+import { builder } from "./build";
+import { EXTRA8, THIRD8 } from "./extra08";
+import { fp, gcd, whole, lcm, red, v, fr, raw, S, K, mk, mul, add, sub, same, wp, ex, chain, how, SF, ans, calc, num, xq, miss, top, N, F, M, fit, den, small, two, nd, FR, line, strips, rows, groups, grid, arr, type R, type RC } from "./frac08";
+import { INTRO8, INTRO8_US } from "./intro08";
 
 let US = false;
-export type R = [number, number];
-export type RC = [R, string];
-export const gcd = (a: number, b: number): number => (b ? gcd(b, a % b) : a);
-const lcm = (a: number, b: number) => (a / gcd(a, b)) * b;
-export const red = ([t, n]: R): R => { const g = gcd(Math.abs(t), n) || 1; return [t / g, n / g]; };
-export const v = (r: R) => r[0] / r[1];
-const fr = (t: number, n: number) => `${cm(t)}/${cm(n)}`;
-/** as it is: 3/4, 5/4, 6 */
-const raw = ([t, n]: R) => (n === 1 ? cm(t) : fr(t, n));
-/** in simplest form: 6/4 → "1 1/2" */
-export const S = (r: R) => { const [t, n] = red(r), w = Math.floor(t / n), p = t % n; return p ? (w ? `${cm(w)} ${fr(p, n)}` : fr(p, n)) : cm(w); };
-export const K = (k: number): R => [k, 1];
-const mk = (w: number, [t, n]: R): R => [w * n + t, n];
-export const mul = (...rs: R[]): R => rs.reduce((x, y): R => [x[0] * y[0], x[1] * y[1]], [1, 1]);
-export const add = (a: R, b: R): R => [a[0] * b[1] + b[0] * a[1], a[1] * b[1]];
-export const sub = (a: R, b: R): R => [a[0] * b[1] - b[0] * a[1], a[1] * b[1]];
-const same = (a: R, b: R) => a[0] * b[1] === b[0] * a[1];
-const isK = (r: R) => r[1] === 1, isM = (r: R) => r[1] > 1 && r[0] > r[1], whole = (r: R) => r[0] % r[1] === 0;
-const wp = (r: R) => Math.floor(r[0] / r[1]), fp = (r: R): R => [r[0] % r[1], r[1]];
-const ex = (rs: R[], f: (r: R) => string = S) => rs.map(f).join(` ${X} `);
-const chain = (st: string[]) => `${st.filter((x, i) => x !== st[i - 1]).join(" = ")}.`;
-/** the work: 1 1/2 × 2 2/3 = 3/2 × 8/3 = 24/6 = 4. */
-const how = (l: R[], f: (r: R) => string = S) => { const rs = l.map(red); return chain([ex(rs, f), ex(rs, raw), raw(mul(...rs)), S(mul(...rs))]); };
-export const SF = (rnd: Rnd) => form(rnd, " Write the answer in simplest form.", " Give the answer in simplest form.");
-
-/** the slips of a product, the usual ones first */
-function slips(rnd: Rnd, rs: R[]): RC[] {
-  const out: RC[] = [], p = mul(...rs), put = (r: R, t: string) => { if (r[0] > 0 && r[1] > 0) out.push([r, t]); };
-  if (rs.length > 2) {
-    rs.forEach((r, i) => put(mul(...rs.filter((_, j) => j !== i)), `${S(r)} was left out.`));
-    const nk = rs.filter((r) => !isK(r)); if (nk.length > 1) put([p[0], nk.reduce((x, r) => x + r[1], 0)], "That adds the denominators.");
-    return shuffled(rnd, out);
-  }
-  const [x, y] = rs;
-  if (isK(x) || isK(y)) {
-    const k = isK(x) ? x[0] : y[0], r = isK(x) ? y : x, [t, n] = r, w = wp(r), q = fp(r);
-    if (isK(r)) { put(K(k + t), "That adds."); return out; }
-    if (w) {
-      put(add(K(k * w), q), `The fraction was not multiplied by ${k}.`);
-      put(add(K(w), mul(K(k), q)), `The whole number ${w} was not multiplied by ${k}.`);
-      put(K(k * w), "That leaves out the fraction.");
-    } else {
-      put([t, n * k], `That multiplies the denominator by ${k}.`);
-      if (t > 1) put([k, n], `That is only 1/${n} of ${k}.`);
-      if (t < n - 1 || t > 1) put([k * (n - t), n], `That is ${S([n - t, n])} of ${k}, the other part.`);
-      put([k * n, t], "That turns the fraction around.");
-      if (whole(p) && t > 1) put(K(k * t), `That multiplies by ${t} but does not divide by ${n}.`);
-    }
-    put(add(K(k), r), "That adds instead of multiplying.");
-  } else if (isM(x) && isM(y)) {
-    const [a, b, f, g] = [wp(x), wp(y), fp(x), fp(y)];
-    put(add(K(a * b), mul(f, g)), "That multiplies only the wholes together and the fractions together.");
-    put(K(a * b), "That leaves out the fractions.");
-    put(sub(p, mul(f, K(b))), `One part is missing: ${S(f)} ${X} ${b}.`); put(sub(p, mul(K(a), g)), `One part is missing: ${a} ${X} ${S(g)}.`);
-    put(add(x, y), "That adds instead of multiplying.");
-  } else if (isM(x) || isM(y)) {
-    const m = isM(x) ? x : y, f = isM(x) ? y : x;
-    put(mul(f, K(wp(m))), `That multiplies only the whole number ${wp(m)}.`);
-    put(add(K(wp(m)), mul(f, fp(m))), `The whole number ${wp(m)} was not multiplied.`);
-    put(mul(f, fp(m)), `That multiplies only the fraction ${S(fp(m))}.`); put(add(x, y), "That adds instead of multiplying.");
-    put(mul(m, [f[1], f[0]]), `That turns ${raw(f)} around.`);
-  } else {
-    put([x[0] + y[0], x[1] + y[1]], "That adds the numerators and the denominators."); put(add(x, y), "That adds instead of multiplying.");
-    put([x[0] * y[0], x[1] + y[1]], "That adds the denominators."); put([x[0] + y[0], x[1] * y[1]], "That adds the numerators.");
-    put([x[0] * y[0], lcm(x[1], y[1])], "The denominators were not multiplied."); put(mul(x, [y[1], y[0]]), "That turns the second fraction around.");
-  }
-  return shuffled(rnd, out);
-}
-/** an answer that is a number: a whole number (the mistakes whole too) or a fraction in simplest form */
-export function ans(level: Level, q: string, a: R, cands: RC[], why: string, extra: Partial<Question> = {}): Question {
-  const cs = cands.filter(([r]) => r[0] > 0 && r[1] > 0 && !same(r, a) && red(r)[1] < 1000);
-  if (whole(a)) return nq(level, q, a[0] / a[1], cs.filter(([r]) => whole(r)).map(([r, t]): Cand => [r[0] / r[1], t]), why, 1, extra);
-  const d = red(a)[1], near = [1, -1, 2, -2, 3].map((k): TCand => [red(a)[0] + k > 0 ? S([red(a)[0] + k, d]) : "0", `That is ${S([Math.abs(k), d])} too ${k > 0 ? "much" : "little"}.`]);
-  return vq(level, q, S(a), [...cs.map(([r, t]): TCand => [S(r), t]), ...near], why, extra);
-}
-type Opt = { pre?: string; first?: RC[]; f?: (r: R) => string; extra?: Partial<Question> };
-/** a question answered by one product */
-const calc = (rnd: Rnd, level: Level, q: string, rs: R[], o: Opt = {}) => ans(level, q, mul(...rs), [...(o.first ?? []), ...slips(rnd, rs)], (o.pre ?? "") + how(rs, o.f), o.extra);
-/** a whole-number answer with its own mistakes */
-export const num = (level: Level, q: string, n: number, cands: Cand[], why: string, extra: Partial<Question> = {}) => nq(level, q, n, cands, why, 1, extra);
-/** which multiplication? the mistakes whose value is right (`ok`) are left out */
-const xq = (level: Level, q: string, A: R[], cands: [R[], string][], ok: (r: R) => boolean, why: string, extra: Partial<Question> = {}, f: (r: R) => string = S) =>
-  tq(level, q, ex(A, f), cands.filter(([rs]) => rs.every((r) => r[0] > 0 && r[1] > 0 && (f === raw || r[1] === 1 || r[0] % r[1])) && !ok(mul(...rs))).map(([rs, t]): TCand => [ex(rs, f), t]), why, extra);
-/** a missing fraction: near mistakes keep the denominator */
-const miss = (level: Level, q: string, a: R, cands: RC[], why: string, extra: Partial<Question> = {}) => ans(level, q, a, cands, why, extra);
-
-export { calc, chain, how, raw, slips };
-// ---- numbers ----
-export const top = (rnd: Rnd, n: number, lo = 1) => re(() => { const t = int(rnd, lo, n - 1); return gcd(t, n) === 1 ? t : undefined; });
-const N = [3, 4, 5, 6, 7, 8, 9, 10, 12];
-/** a fraction less than 1 in simplest form, its numerator from `lo` */
-export const F = (rnd: Rnd, dens = N, lo = 1): R => { const n = pick(rnd, dens.filter((n) => n > lo)); return [top(rnd, n, lo), n]; };
-/** a mixed number */
-export const M = (rnd: Rnd, lo: number, hi: number, dens = N): R => mk(int(rnd, lo, hi), F(rnd, dens));
-/** several numbers that fit a test */
-const fit = <T extends R[]>(f: () => T, ok: (...r: T) => boolean): T => re(() => { const x = f(); return ok(...x) ? x : undefined; });
-const den = (r: R) => red(r)[1];
-export const small = (lim: number) => (r: R) => !whole(r) && den(r) <= lim;
-export const two = (rnd: Rnd): [string, string] => { const a = who(rnd); return [a, re(() => { const b = who(rnd); return b === a ? undefined : b; })]; };
 const u = (m: string, us: string) => (US ? us : m);
-const nd = (k: number) => `${k}${k % 100 > 10 && k % 100 < 14 ? "th" : (["th", "st", "nd", "rd"][k % 10] ?? "th")}`;
-const FR: Record<number, string> = { 2: "halves", 3: "thirds", 4: "fourths", 5: "fifths", 6: "sixths", 7: "sevenths", 8: "eighths", 9: "ninths", 10: "tenths", 12: "twelfths" };
-
-// ---- pictures ----
-export const line = (n: number, to: number, o: Partial<FLine> = {}): { pic: CountPic } => ({ pic: { kind: "fline", n, to, ...o } });
-/** t parts of 1/n on whole strips */
-const strips = (t: number, n: number): { pic: CountPic } => ({ pic: { kind: "fbar", bars: Array.from({ length: Math.ceil(t / n) }, (_, i): FBar => ({ n, k: Math.min(n, t - i * n) })) } });
-const rows = (k: number, a: number, n: number): { pic: CountPic } => ({ pic: { kind: "fbar", bars: Array.from({ length: k }, (): FBar => ({ n, k: a })) } });
-/** k groups of a parts on one strip, each group in its own color */
-const groups = (k: number, a: number, n: number): CountPic => ({ kind: "fbar", bars: [{ n, k: a, ...(k > 1 ? { k2: a } : {}), ...(k > 2 ? { k3: a } : {}) }] });
-export const grid = (x: R, y: R, o: Partial<FGrid> = {}): { pic: CountPic } => ({ pic: { kind: "fgrid", a: x[0], n: x[1], b: y[0], m: y[1], ...o } });
-const arr = (r: number, c: number, on: number): { pic: CountPic } => ({ pic: { kind: "farr", rows: r, cols: c, on } });
-
 // ======================= 8.1.1 unit fractions by whole numbers, models =======================
 /** k hops of 1/n past 1, not a whole number, on at most 24 parts */
 const hopU = (rnd: Rnd): [number, number, number] => re(() => { const n = pick(rnd, [3, 4, 5, 6, 8]), k = int(rnd, n + 1, 14), to = Math.floor(k / n) + 1; return k % n && n * to <= 20 ? [k, n, to] : undefined; });
@@ -525,7 +415,7 @@ const b2Pair: Gen = (rnd, level) => {
 const b2Three: Gen = (rnd, level) => { const [a, b, c] = f3(rnd, 40), p = mul(a, b, c), t = mul(a, c); return miss(level, form(rnd, `${S(a)} ${X} ___ ${X} ${S(c)} = ${S(p)}. Which fraction goes in the blank?`, `One of three fractions is missing: ${S(a)} ${X} ___ ${X} ${S(c)} = ${S(p)}. Which one is it?`), b, shuffled(rnd, [[t, `That is ${ex([a, c])}, the part you know.`], [p, "That is the product."], [mul(b, a), `That already has ${S(a)} in it.`], [mul(b, c), `That already has ${S(c)} in it.`]] as RC[]), `${ex([a, c])} = ${S(t)}, and ${ex([t, b])} = ${S(p)}.`); };
 const b2Sum: Gen = (rnd, level) => {
   const [x, y, c, A] = re((): [R, R, R, R] | undefined => { const D = [2, 3, 4, 5, 6, 8, 9, 10], x = F(rnd, D, 1), y = F(rnd, D), c = F(rnd, D), A = add(mul(x, y), c); return small(30)(A) && den(mul(x, y)) <= 24 && !same(x, y) ? [x, y, c, A] : undefined; }), p = mul(x, y);
-  return miss(level, form(rnd, `${S(x)} ${X} ___ + ${S(c)} = ${S(A)}. Which fraction goes in the blank?`, `Work backward: ${S(x)} ${X} ___ + ${S(c)} = ${S(A)}. Which fraction is missing?`), y, shuffled(rnd, [[p, `That is ${S(A)} − ${S(c)}. It is ${S(x)} times the missing fraction.`], [sub(A, x), `Take ${S(c)} away, not ${S(x)}.`], [mul(x, A), "That multiplies the sum."], [A, "That is the sum."]] as RC[]), `${S(A)} − ${S(c)} = ${S(p)}, and ${ex([x, y])} = ${S(p)}.`);
+  return miss(level, form(rnd, `${S(x)} ${X} ___ + ${S(c)} = ${S(A)}. Which fraction goes in the blank?`, `Work backward: ${S(x)} ${X} ___ + ${S(c)} = ${S(A)}. Which fraction is missing?`), y, shuffled(rnd, [[p, `That is ${S(A)} − ${S(c)}. It is ${S(x)} times the missing fraction.`], ...(S(c) === S(x) ? [] : [[sub(A, x), `Take ${S(c)} away, not ${S(x)}.`]]), [mul(x, A), "That multiplies the sum."], [A, "That is the sum."]] as RC[]), `${S(A)} − ${S(c)} = ${S(p)}, and ${ex([x, y])} = ${S(p)}.`);
 };
 
 // ======================= 8.6.1 fraction multiplication and area =======================
@@ -765,7 +655,7 @@ const xwMore: Gen = (rnd, level) => {
 };
 const ING = (): [string, string, string][] => (US ? [["bread", "flour", "cup"], ["soup", "water", "cup"], ["rice pudding", "milk", "cup"], ["stew", "beans", "pound"]] : [["bread", "flour", "kilogram"], ["soup", "water", "liter"], ["rice pudding", "milk", "liter"], ["stew", "beans", "kilogram"]]);
 const RD = () => (US ? [2, 3, 4] : [2, 4, 5, 10]);
-const kM = (rnd: Rnd, lo: number, hi: number, w = 3): [number, R] => re(() => { const k = int(rnd, lo, hi), x = M(rnd, 1, US ? w + 2 : w, RD()); return (k * x[0]) % x[1] ? [k, x] : undefined; });
+const kM = (rnd: Rnd, lo: number, hi: number, w = 2): [number, R] => re(() => { const k = int(rnd, lo, hi), x = M(rnd, 1, US ? w + 2 : w, RD()); return (k * x[0]) % x[1] ? [k, x] : undefined; });
 const rcBatch: Gen = (rnd, level) => { const [k, x] = kM(rnd, 3, 9), [d, i, un] = pick(rnd, ING()); return calc(rnd, level, form(rnd, `One batch of ${d} needs ${S(x)} ${un}s of ${i}. How many ${un}s of ${i} do ${k} batches need?`, `A cook uses ${S(x)} ${un}s of ${i} for one pan of ${d} and makes ${k} pans. How many ${un}s of ${i} is that?`) + SF(rnd), [K(k), x]); };
 const rcPart: Gen = (rnd, level) => { const t = fit((): [R, R] => [F(rnd, [2, 3, 4, 5]), M(rnd, 1, 5, RD())], (a, b) => small(24)(mul(a, b))), [d, i, un] = pick(rnd, ING()), nm = who(rnd); return calc(rnd, level, form(rnd, `A recipe for ${d} needs ${S(t[1])} ${un}s of ${i}. ${nm} makes only ${S(t[0])} of the recipe. How many ${un}s of ${i} does ${nm} need?`, `${nm} makes ${S(t[0])} of a recipe for ${d}. The full recipe has ${S(t[1])} ${un}s of ${i}. How many ${un}s are in the smaller one?`) + SF(rnd), t); };
 const rcMix: Gen = (rnd, level) => { const t = fit((): [R, R] => [M(rnd, 1, 4, [2, 3, 4]), M(rnd, 1, 4, RD())], (a, b) => small(24)(mul(a, b)) && !same(a, b)), [d, i, un] = pick(rnd, ING()), nm = who(rnd); return calc(rnd, level, form(rnd, `A recipe for ${d} needs ${S(t[1])} ${un}s of ${i}. ${nm} makes ${S(t[0])} times the recipe for a party. How many ${un}s of ${i} does ${nm} need?`, `For a school fair, ${nm} makes ${S(t[0])} times a recipe for ${d} that has ${S(t[1])} ${un}s of ${i}. How many ${un}s of ${i} is that?`) + SF(rnd), t); };
@@ -795,42 +685,8 @@ const T8 = {
   sj: Q6(sjSay, sjPick, sjSame, sjClaim, sjOrder, sjFit), sf: Q6(sfPick, sfSay, sfFactor, sfBetween, sfOrder, sfOne),
   xw: Q6(xwHike, xwTimes, xwArea, xwWeek, xwRoll, xwMore), re: Q6(rcBatch, rcPart, rcMix, rcTwoI, rcLeft, rcPeople),
 };
-const IM: Record<keyof typeof T8, IntroPart[]> = {
-  um: I("Groups of a unit fraction", "A whole number times a unit fraction counts equal parts. 15 times 1/11 is 15 parts of 1/11, so 15/11. On a number line that is 15 hops, each 1/11 long. On strips, 11 parts fill one strip and 4 more parts are on the next: 1 4/11. The size of the parts stays the same; only their number grows. To see how many hops go to a whole number, count 11 for each whole. If the line has smaller parts, first find how many of them make one hop.", "30 hops of 1/13 end at 30/13, that is 2 4/13."),
-  cm: I("What a model must show", "A model of a multiplication shows two things: how many groups, and how much is in each group. For 4 times 3/13 you need 4 groups, and each group has 3 parts of 1/13. On a strip every group has its own color. On a number line every group is one hop from 0. A model with the same total but other groups shows another multiplication. To find a mistake, check the number of groups first and then the parts in one group. All parts together are the product: 12 parts of 1/13.", "5 groups of 2/11 are 5 colors with 2 parts each."),
-  qm: I("Models and equations", "Read an equation from a model step by step. The first number is the number of groups or hops. The fraction is one group. The product is everything together. For 5 times 4/11 there are 5 groups with 4 parts, 20 parts of 1/11: 20/11, or 1 9/11. If the number of groups is missing, count how many groups fit. If the fraction is missing, look at one group only, not at all of them. The same product can come from other groups: 20 parts are also 10 groups of 2/11.", "6 times 3/13 is 18 times 1/13: 18/13, or 1 5/13."),
-  mu: I("Count by a unit fraction", "The multiples of 1/11 are 1/11, 2/11, 3/11 and so on: every step adds one part. The 15th multiple is 15 times 1/11, 15/11 or 1 4/11. With other denominators the numbers are often written in simplest form, and then the denominators change: 11/22 looks like one half. Write all of them with the same denominator again to see the steps. A number is a multiple of a unit fraction if it can be written with that denominator. To find which multiple it is, look at its numerator then.", "2 5/11 is 27/11, the 27th multiple of 1/11."),
-  mf: I("Count by a fraction", "The multiples of 3/11 are 3/11, 6/11, 9/11, 1 1/11: every step adds 3/11. The 8th multiple is 8 times 3/11: 24/11, or 2 2/11. To find which multiple a number is, write it as one fraction and count the groups: 2 2/11 is 24/11, and 24 parts are 8 groups of 3 parts. If you know a multiple and its place, share the parts equally to find the fraction. Then you can find every other multiple of it. A sum in simplest form can hide the steps, so go back to the same denominator.", "The 5th multiple of 4/13 is 20/13, or 1 7/13."),
-  ar: I("A fraction of an array", "The denominator tells you into how many equal parts all the counters are shared. The numerator tells you how many of these parts you take. In an array with 11 equal rows, one row is 1/11 of the counters, and 4 rows are 4/11 of them. So first find one part by dividing, then multiply by the numerator. What is not colored is the rest: 7/11. If you see only 4/11 of an array, share these counters into 4 rows; 11 such rows are the whole array.", "132 counters in 11 rows: one row has 12, so 5/11 of them are 60."),
-  fo: I("A fraction of a number", "To find a fraction of a number, divide by the denominator and multiply by the numerator. 4/11 of 660: 660 divided by 11 is 60, and 4 times 60 is 240. To go back from a part to the whole number, do the opposite: if 4/11 of a number is 240, one part is 60, and 11 parts are 660. For the rest, take all the parts away from the whole number. For a part of a part, work in two steps and use the result of the first step in the second one. An hour has 60 minutes, a day 24 hours.", "3/13 of 390 is 3 times 30, and that is 90."),
-  nl: I("A part of the way", "3/11 times 5 means 3 of 11 equal hops on the way from 0 to 5. The 11 hops share the 5 wholes, so one hop is 5 divided by 11: 5/11. Three hops are 15/11, or 1 4/11. The product is less than 5, because you go only a part of the way. What is left to 5 is the other 8 hops. To find which part of the way a point is, count how many hops lead to it and how many hops there are in all. The whole numbers next to a product show where to look for it.", "One of 13 equal hops to 4 is 4/13, and 5 hops are 1 7/13."),
-  m1: I("Multiply and simplify", "A fraction times a whole number: multiply the numerator, keep the denominator. 7/11 times 9 is 63/11, or 5 8/11. You can change the order: 9 times 7/11 is 7 times 9/11. If the whole number and the denominator have a common factor, divide both by it first; the product stays the same, and the numbers are smaller. 5/22 times 8 is 5/11 times 4. With three factors do one step after the other. If the whole number is missing, write the product as one fraction and divide its numerator.", "5/22 times 8 is 40/22, or 1 9/11."),
-  m2: I("More than one operation", "Without parentheses, multiply first and then add or subtract. 5 times 4/11 plus 3/22 is 40/22 and 3/22: 1 21/22. With parentheses, do them first; the number in front multiplies everything inside. To compare products, work out each one, or ask how close the fraction is to 1. If both sides of an equals sign have a product, work out the side you know first. Then ask which part of the other whole number it is: 6 of 22 is 3/11.", "4/11 times 33 is 12, and 12 of 26 is 6/13."),
-  mw: I("Which numbers to multiply", "Equal groups mean multiply: 9 bags with 4/11 of a unit each are 36/11. A part of an amount means multiply too: 4/11 of $220 is $80. Then read the question again. What is still missing? Take the part away from the whole. How much more? Take one product away from the other. If something comes only once, add it after multiplying. If you know a part and want the rest, find one part first by dividing, then multiply by the parts that are left.", "36/11 is 3 3/11."),
-  ug: I("A part of a part", "1/11 times 1/13 is one eleventh of one thirteenth. Cut a square into 11 columns and 13 rows: there are 143 equal small parts. One column and one row overlap in exactly one part, so the product is 1/143. You multiply the denominators, because the rows cut every column. The product of two unit fractions is smaller than both of them. More parts mean smaller parts. If one denominator is missing, ask which number times the one you know makes the denominator of the product.", "1/11 of 1/12 of a cake is 1/132 of the cake."),
-  fg: I("The overlap is the product", "For 3/11 times 4/13, cut a square into 11 columns and 13 rows, 143 parts. Shade 3 columns in one color and 4 rows in another. Where both colors meet there are 3 times 4 parts, so 12 parts, and the product is 12/143. You multiply the numerators for the parts in the overlap and the denominators for all the parts. The part with only one color is what is left of it without the overlap. If one fraction is missing, look at the rows or the columns again.", "5/11 times 2/13 is 10/143."),
-  ff: I("Multiply two fractions", "Multiply the numerators, multiply the denominators, then simplify. 3/11 times 5/6 is 15/66, or 5/22. You can simplify before you multiply: divide a numerator and a denominator by their common factor, also across the two fractions. Here 3 and 6 are divided by 3: 1/11 times 5/2. You do not need a common denominator, and you never add the denominators. Three fractions work the same way. Parentheses come first. A part of a part is less than the part, so check that your product is small enough.", "4/13 of 5/8 is 20/104, or 5/26."),
-  fw: I("Stories with a part of a part", "If a story takes a fraction of something that is already a fraction, multiply. 5/11 of a yard is grass, and 2/3 of the grass is dry: 2/3 of 5/11 is 10/33 of the yard. Ask: a part of what? Part of the grass, or part of the whole yard? For the part that is not dry, take the other part of the grass first, 1/3 of 5/11: 5/33. If there is a third fraction, multiply once more. If the story gives a whole number of people or things, take one fraction after the other.", "3/13 of 2/11 is 6/143."),
-  b1: I("Find the missing factor", "In a product of fractions the numerators are multiplied and the denominators are multiplied. So 3/11 times a fraction is 12/143 if 3 times its numerator is 12 and 11 times its denominator is 143: the fraction is 4/13. If the product was simplified, this does not work at once. Then write the product with a greater numerator and denominator first. 3/11 times what is 2/11? Write 2/11 as 6/33: the fraction is 2/3 of a whole. Check by multiplying again.", "4/13 times 2/11 is 8/143."),
-  b2: I("Harder missing numbers", "First find out what the missing factor must give. If both sides have a product, work out the side you know. If something is added, take it away first. If there are three factors, multiply the two you know. Then compare: the product may be in simplest form, so write it with other numbers until the numerator and the denominator fit. 3/11 times what is 6/55? 3 times 2 is 6 and 11 times 5 is 55. Test every answer: put it in the blank and multiply.", "2/13 times 3/11 is 6/143, and so is 3/13 times 2/11."),
-  ua: I("Area with fraction sides", "A square with sides of 1 unit has an area of 1 square unit. Cut it into 11 columns and 13 rows, and every small rectangle is 1/143 of a square unit. A rectangle that is 5/11 unit wide and 4/13 unit tall covers 5 times 4 of them: 20/143 of a square unit. So the area is width times height, as with whole numbers. If a side is longer than 1 unit, the rectangle goes on into the next square, but each square is still 1 square unit. To count tiles, count how many fit across and down.", "8/11 by 2/13 is 16 small rectangles of 1/143."),
-  ma: I("Area in real life", "Area is length times width, also with fractions. A sheet that is 7/11 long and 5/13 wide in the same unit has an area of 35/143 square units. Both sides must be in the same unit, and the area is in square units. A square has equal sides, so multiply the side by itself. For a part of an area, multiply once more. To compare two areas, or to find what is left after a piece is cut out, find both areas first and then subtract. Do not mix it up with the perimeter, the way around.", "2/11 times 2/11 is 4/121."),
-  rc: I("Areas and missing sides", "The area of a rectangle is one side times the other. If the area and one side are known, find the fraction that gives the area: 3/11 times a side is 6/143, so the side is 2/13. For the perimeter you need both sides: add them and take the sum two times. The perimeter of a square is four times its side, so one side is a fourth of it. Two rectangles with the same height that stand side by side are one longer rectangle: add their widths, then multiply.", "A square with a side of 3/11 has an area of 9/121."),
-  ep: I("Estimate a product", "Round each mixed number to the nearest whole number and multiply. 21 1/13 is close to 21, and 19 12/13 is close to 20: about 420. If both numbers were rounded up, the estimate is too great; if both were rounded down, it is too small. The exact product lies between the product of the lower whole numbers and the product of the upper ones. For a fraction of a number, choose a whole number close by that the denominator divides. An estimate shows at once which answer cannot be right.", "20 12/13 times 30 1/13 is about 21 times 30."),
-  am: I("Four parts of a rectangle", "For 2 1/11 times 1 3/13, draw a rectangle that is 2 1/11 wide and 1 3/13 tall. Cut each side into its whole number and its fraction. Now there are four parts: 2 times 1, 2 times 3/13, 1/11 times 1, and 1/11 times 3/13. The product is the sum of all four parts, not only the first and the last one. You can also count small parts: 23 columns and 16 rows, each part 1/143 of a square. If one part is missing, ask which whole or fraction was not used yet.", "The parts are 2, 6/13, 1/11 and 3/143."),
-  mm: I("Turn mixed numbers into fractions", "Write every mixed number as a fraction greater than 1: whole number times denominator, plus numerator. 2 3/11 is 25/11. A whole number is a fraction with the denominator 1. Then multiply numerators and denominators, simplify, and write a mixed number again. 2 3/11 times 2/5 is 25/11 times 2/5: 50/55, or 10/11. Common factors make the work easier. If you multiply only the wholes and only the fractions, two parts are lost. Estimate first to notice such a mistake.", "3 times 4 2/13 is 3 times 54/13: 162/13, or 12 6/13."),
-  im: I("Fractions greater than 1", "A fraction greater than 1 has more parts than one whole. 14/11 is one whole and 3 parts. In an area model each big square is 1 whole. Cut every square into the same columns and rows. For 14/11 times 2/13 the rectangle is 14 columns wide, into the second square, and 2 rows tall: 28 parts. Each part is 1/143 of one square, so the product is 28/143. Never count all the squares as one whole. On a number line, a hop of 14/11 goes past the first whole number.", "3 hops of 14/11 end at 42/11, or 3 9/11."),
-  x1: I("Rows of a mixed number", "Draw 1 2/11 as one full box and 2 parts of the next one. For 4 times 1 2/11 draw four such rows. Count the full boxes: 4. Count the parts: 4 times 2 parts are 8 parts of 1/11. Together that is 4 8/11. So you multiply the whole number and the fraction, and add. If the parts make more than one box, trade them for a whole. If the number of rows or the number in one row is missing, write everything in small parts and divide. The white parts show how much is missing to full boxes.", "3 rows of 2 5/13 are 6 and 15/13: 7 2/13."),
-  x2: I("Hops longer than 1", "A hop of 1 3/11 goes over one whole and 3 more parts: 14 parts of 1/11. Four hops are 4 times 14 parts, 56/11, or 5 1/11. To find how many hops lead to a point, count the small parts to the point and divide by the parts in one hop. To find the length of a hop, divide the parts by the number of hops. If you know one hop, you know where any number of hops ends, also outside of the picture. Whole number times denominator plus numerator gives the parts in one hop.", "5 hops of 2 1/13 are 135/13, or 10 5/13."),
-  sj: I("Greater, less or the same?", "You can compare a product with a number without multiplying. Look at the other factor. If it is less than 1, you take only a part, and the product is less than the number: 9/11 times 200 is less than 200. If it is greater than 1, you get the number and more: 13/11 times 200 is greater than 200. If it is equal to 1, like 11/11, nothing changes. So multiplying does not always make a number greater. A factor greater than one half gives more than half of the number.", "13/11 times 200 is more than 200, because 13/11 is more than 1."),
-  sf: I("Scaling fractions", "The same rule works for every number: a factor less than 1 makes it smaller, a factor greater than 1 makes it greater, and a factor equal to 1 keeps it. 5/13 times 3 1/11 is less than 3 1/11. 1 5/13 times 3 1/11 is more than 3 1/11. If one factor is greater than 1 and the other less than 1, the product is between them. To put things in order, compare every factor with 1 and with each other. Two scalings one after the other are one scaling: multiply the two factors.", "10/11 times 2 1/5 is 2, so both together make a number 2 times as great."),
-  xw: I("Mixed numbers in stories", "Equal amounts each hour, each week or each piece: multiply. Times as long, times as heavy: multiply. Length and width: multiply for the area. Estimate first with whole numbers. Then turn the mixed numbers into fractions and multiply: 2 3/11 times 1 1/5 is 25/11 times 6/5, 150/55, or 2 8/11. Read the question once more. If it asks what is left or how much more, there is one step to go: subtract. If two amounts come again and again, add them first and then multiply.", "3 times 1 4/11 is 3 12/11, or 4 1/11."),
-  re: I("Change a recipe", "To cook more or less than a recipe, multiply every amount by the same number. Three batches: times 3. Half as much and a little more: times a fraction. For a recipe for some people, ask how many times as many people will come: 26 people are 2 times 13 people. 2 3/11 of a unit two times is 4 6/11. If two amounts are in one batch, add them first. If you want to know what is left, take what you used away from what you had. Write the amount in simplest form.", "5/11 of 2 1/5 units is 1 unit."),
-};
-const usQuiz = (quiz: GkChapter["quiz"]): GkChapter["quiz"] => (rnd) => { US = true; try { return quiz(rnd); } finally { US = false; } };
 let J = 0; // small strides through the seed: many questions here try numbers until they fit
-const CH = (id: string, k: keyof typeof T8): GkChapter => { J = (J % 10) + 1; return C(id, IM[k], noBan(IM[k], by(J, T8[k]))); };
-const CU = (id: string, k: keyof typeof T8): GkChapter => { const c = CH(id, k); return { ...c, us: { intro: c.intro, quiz: C(id, c.intro, usQuiz(noBan(c.intro, by(J + 3, T8[k])))).quiz } }; };
+const { CH, CU } = builder({ T: T8, intro: INTRO8, introUS: INTRO8_US, extra: EXTRA8, third: THIRD8, stride: () => (J = (J % 10) + 1), setUS: (on) => { US = on; } });
 export const CHAPTERS: GkChapter[] = [
   CH("8.1.1", "um"), CH("8.1.2", "cm"), CH("8.1.3", "qm"), CH("8.1.4", "mu"), CH("8.1.5", "mf"),
   CH("8.2.1", "ar"), CH("8.2.2", "fo"), CH("8.2.3", "nl"),

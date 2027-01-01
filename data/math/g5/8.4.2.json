@@ -6,12 +6,55 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "The overlap is the product",
-      "text": "For 3/11 times 4/13, cut a square into 11 columns and 13 rows, 143 parts. Shade 3 columns in one color and 4 rows in another. Where both colors meet there are 3 times 4 parts, so 12 parts, and the product is 12/143. You multiply the numerators for the parts in the overlap and the denominators for all the parts. The part with only one color is what is left of it without the overlap. If one fraction is missing, look at the rows or the columns again."
+      "heading": "Columns and rows",
+      "text": "The square in the picture is 1 whole. 3 of the 5 columns are blue or green: 3/5. 2 of the 4 rows are yellow or green: 2/4. The green part is where both meet. It is 2/4 of the 3/5.\nCount the small parts: in the whole square there are 5 × 4 = 20, and in the green part there are 3 × 2 = 6. So 3/5 × 2/4 = 6/20, in simplest form 3/10.",
+      "pic": {
+        "kind": "fgrid",
+        "a": 3,
+        "n": 5,
+        "b": 2,
+        "m": 4,
+        "mode": "mix"
+      }
     },
     {
-      "heading": "Example",
-      "text": "5/11 times 2/13 is 10/143."
+      "heading": "What the picture tells",
+      "text": "- All the small parts: denominator times denominator.\n- The green parts: numerator times numerator."
+    },
+    {
+      "heading": "Example 1: Without a picture",
+      "text": "How many parts does a square for 4/11 × 2/3 have, and how many are green? 11 × 3 = 33 parts, and 4 × 2 = 8 of them are green. The product is **8/33**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A missing fraction",
+      "text": "4/11 × ___ = 20/77. The square has 77 parts, so there are 77 ÷ 11 = 7 rows. 20 parts are green in 4 columns, so 20 ÷ 4 = 5 rows are used. The fraction is **5/7**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Only blue",
+      "text": "In the square for 4/11 × 2/3, what part is blue, but not green? Blue and green together are 4 columns with 3 parts, that is 12 parts. 8 of them are green. So 12 − 8 = 4 parts are only blue: **4/33**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: No color at all",
+      "text": "What part of this square stays white? White are the columns without blue and the rows without yellow. 11 − 4 = 7 columns and 3 − 2 = 1 row: 7 × 1 = 7 parts. That is **7/33**. Do not just subtract 4/11 and 2/3 from 1. Then the green part would be taken away two times.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- Count all the small parts of the square, not only the white ones.\n- Do not add. 4 columns and 2 rows make 8 parts, not 6.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "The green part is smaller than the blue columns and smaller than the yellow rows.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Columns show one fraction, rows the other.\n- Green parts over all parts is the product.\n- The four areas of the square together are 1.",
+      "kind": "sum"
     }
   ],
   "sets": [

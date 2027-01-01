@@ -6,12 +6,56 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Hops longer than 1",
-      "text": "A hop of 1 3/11 goes over one whole and 3 more parts: 14 parts of 1/11. Four hops are 4 times 14 parts, 56/11, or 5 1/11. To find how many hops lead to a point, count the small parts to the point and divide by the parts in one hop. To find the length of a hop, divide the parts by the number of hops. If you know one hop, you know where any number of hops ends, also outside of the picture. Whole number times denominator plus numerator gives the parts in one hop."
+      "heading": "Long hops",
+      "text": "A kangaroo makes hops that are longer than 1. In the picture each hop is 1 1/4 long. That is 5 parts of 1/4. Three hops are 3 × 5 = 15 parts, and 15/4 is 3 3/4.\nSo 3 × 1 1/4 = 3 3/4. Every hop is the same length, and you go on from the point where the last one ended.",
+      "pic": {
+        "kind": "fline",
+        "n": 4,
+        "to": 4,
+        "from": 0,
+        "hops": 3,
+        "step": 5
+      }
     },
     {
-      "heading": "Example",
-      "text": "5 hops of 2 1/13 are 135/13, or 10 5/13."
+      "heading": "Example 1: Many hops",
+      "text": "8 hops of 2 3/11. 2 3/11 is 25/11, and 8 × 25/11 = 200/11 = **18 2/11**. Nobody wants to draw 200 parts, so calculate!",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: How many hops?",
+      "text": "How many hops of 1 2/11 go from 0 to 7 1/11? One hop has 13 parts. 7 1/11 has 78 parts. 78 ÷ 13 = **6** hops.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: How long is one hop?",
+      "text": "5 equal hops end at 8 2/11. 8 2/11 is 90/11, and 90 ÷ 5 = 18 parts. One hop is 18/11 = **1 7/11** long.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Forward and back",
+      "text": "A frog starts at 0. It makes 5 hops of 1 4/11 to the right and then 2 hops of 1 1/2 back to the left. Where is it?\n1. To the right: 5 × 15/11 = 75/11 = 6 9/11.\n2. To the left: 2 × 1 1/2 = 3.\n3. 6 9/11 − 3 = **3 9/11**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The hops you do not see",
+      "text": "A picture shows 3 hops of 1 2/11, but the line ends. Where do 10 hops end? 10 × 13/11 = 130/11 = **11 9/11**. You do not need a longer line.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- Count the hops, not the marks. Three hops have four marks: the start and three ends.\n- A hop of 1 2/11 has 13 parts, not 2 and not 12.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "8 hops of 2 3/11 go farther than 8 × 2 = 16, but not as far as 8 × 3 = 24.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Change the hop into parts of the same size.\n- Number of hops × parts in a hop = all the parts.\n- Missing hops: divide the parts.",
+      "kind": "sum"
     }
   ],
   "sets": [

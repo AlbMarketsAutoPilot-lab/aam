@@ -6,12 +6,50 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Area with fraction sides",
-      "text": "A square with sides of 1 unit has an area of 1 square unit. Cut it into 11 columns and 13 rows, and every small rectangle is 1/143 of a square unit. A rectangle that is 5/11 unit wide and 4/13 unit tall covers 5 times 4 of them: 20/143 of a square unit. So the area is width times height, as with whole numbers. If a side is longer than 1 unit, the rectangle goes on into the next square, but each square is still 1 square unit. To count tiles, count how many fit across and down."
+      "heading": "Inside the unit square",
+      "text": "The big square in the picture has sides of 1 unit. Its area is 1 square unit. It is cut into 4 columns and 3 rows, so there are 12 small rectangles. Each one is 1/4 unit wide and 1/3 unit tall, and its area is 1/4 × 1/3 = 1/12 square unit.\nThe blue rectangle is 3 columns wide and 2 rows tall. It has 3 × 2 = 6 small rectangles: 6/12, or 1/2 square unit. And this is the same as 3/4 × 2/3.\nSo area and multiplying fractions are one thing: width times height.",
+      "pic": {
+        "kind": "fgrid",
+        "a": 3,
+        "n": 4,
+        "b": 2,
+        "m": 3
+      }
     },
     {
-      "heading": "Example",
-      "text": "8/11 by 2/13 is 16 small rectangles of 1/143."
+      "heading": "Example 1: Read the sides",
+      "text": "A blue rectangle is 5 of 11 columns wide and 3 of 4 rows tall. Its sides are 5/11 and 3/4 unit. The area is 5/11 × 3/4 = **15/44** square unit.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Tiles",
+      "text": "How many tiles of 1/11 unit by 1/4 unit cover this rectangle? 5 fit across and 3 fit down: 5 × 3 = 15 tiles.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Wider than 1 unit",
+      "text": "A rectangle is 1 2/11 units wide and 3/4 unit tall. 1 2/11 is 13/11, so it is 13 columns wide: 13/11 × 3/4 = **39/44** square unit. All the small parts are still 1/44, because one unit square has 44 of them.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Some tiles are missing",
+      "text": "A rectangle of 5/11 unit by 3/4 unit is covered with tiles of 1/11 by 1/4 unit. Then 4 tiles fall off. What area is still covered?\n1. 15 tiles were there, and 15 − 4 = 11 are left.\n2. Each tile has an area of 1/44 square unit.\n3. 11 tiles are 11/44 = **1/4** square unit.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- Two unit squares side by side do not change the size of the parts.\n- The area of one tile is 1/44, not 1/11 and not 1/15.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Is the rectangle inside one unit square? Then its area is less than 1.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Count the tiles and multiply by the area of one tile.\n- Or multiply width by height. Both give the same area.\n- The unit is a square unit.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -21,156 +59,156 @@
           "level": "easy",
           "points": 1,
           "question": "The sides of the big square are 1 unit long. Every small rectangle has the same area. How many square units is it?",
-          "answer": "1/12",
+          "answer": "1/8",
           "wrong": [
             {
+              "option": "3/8",
+              "text": "That is the area of the blue rectangle, not of one small one. 4 columns and 2 rows. 1/4 × 1/2 = 1/8."
+            },
+            {
               "option": "1/6",
-              "text": "That is the area of the blue rectangle, not of one small one. 3 columns and 4 rows. 1/3 × 1/4 = 1/12."
+              "text": "That adds the denominators. 4 columns and 2 rows. 1/4 × 1/2 = 1/8."
             },
             {
-              "option": "2/7",
-              "text": "That adds the numerators and the denominators. 3 columns and 4 rows. 1/3 × 1/4 = 1/12."
-            },
-            {
-              "option": "7/12",
-              "text": "That adds instead of multiplying. 3 columns and 4 rows. 1/3 × 1/4 = 1/12."
+              "option": "1/2",
+              "text": "That turns the second fraction around. 4 columns and 2 rows. 1/4 × 1/2 = 1/8."
             }
           ],
-          "right": "1/12. 3 columns and 4 rows. 1/3 × 1/4 = 1/12.",
+          "right": "1/8. 4 columns and 2 rows. 1/4 × 1/2 = 1/8.",
           "pic": {
             "kind": "fgrid",
-            "a": 2,
-            "n": 3,
+            "a": 3,
+            "n": 4,
             "b": 1,
-            "m": 4
+            "m": 2
           }
         },
         {
           "level": "easy",
           "points": 1,
-          "question": "How many square units is the blue rectangle? The big square is 1 square unit. Give the answer in simplest form.",
-          "answer": "1/4",
+          "question": "How many square units is the blue rectangle? The big square is 1 square unit. Write the answer in simplest form.",
+          "answer": "5/42",
           "wrong": [
             {
-              "option": "1/3",
-              "text": "That compares the blue parts with the white ones. It is 1/3 unit wide and 3/4 unit tall. 1/3 × 3/4 = 3/12 = 1/4."
+              "option": "5/37",
+              "text": "That compares the blue parts with the white ones. It is 5/6 unit wide and 1/7 unit tall. 5/6 × 1/7 = 5/42."
             },
             {
-              "option": "1 1/12",
-              "text": "That adds instead of multiplying. It is 1/3 unit wide and 3/4 unit tall. 1/3 × 3/4 = 3/12 = 1/4."
+              "option": "5 5/6",
+              "text": "That turns the second fraction around. It is 5/6 unit wide and 1/7 unit tall. 5/6 × 1/7 = 5/42."
             },
             {
-              "option": "4/9",
-              "text": "That turns the second fraction around. It is 1/3 unit wide and 3/4 unit tall. 1/3 × 3/4 = 3/12 = 1/4."
+              "option": "6/13",
+              "text": "That adds the numerators and the denominators. It is 5/6 unit wide and 1/7 unit tall. 5/6 × 1/7 = 5/42."
             }
           ],
-          "right": "1/4. It is 1/3 unit wide and 3/4 unit tall. 1/3 × 3/4 = 3/12 = 1/4.",
+          "right": "5/42. It is 5/6 unit wide and 1/7 unit tall. 5/6 × 1/7 = 5/42.",
           "pic": {
             "kind": "fgrid",
-            "a": 1,
-            "n": 3,
-            "b": 3,
-            "m": 4
+            "a": 5,
+            "n": 6,
+            "b": 1,
+            "m": 7
           }
         },
         {
           "level": "medium",
           "points": 3,
           "question": "The big square has sides of 1 unit. Which multiplication gives the area of the blue rectangle?",
-          "answer": "4/7 × 2/3",
+          "answer": "6/7 × 1/6",
           "wrong": [
             {
-              "option": "4/8 × 2/3",
-              "text": "There are 7 columns in one square, not 8. It is 4 of 7 columns wide and 2 of 3 rows tall: 4/7 × 2/3."
+              "option": "6/7 × 1/7",
+              "text": "There are 6 rows in one square, not 7. It is 6 of 7 columns wide and 1 of 6 rows tall: 6/7 × 1/6."
             },
             {
-              "option": "5/7 × 2/3",
-              "text": "The rectangle is 4 columns wide, not 5. It is 4 of 7 columns wide and 2 of 3 rows tall: 4/7 × 2/3."
+              "option": "6/8 × 1/6",
+              "text": "There are 7 columns in one square, not 8. It is 6 of 7 columns wide and 1 of 6 rows tall: 6/7 × 1/6."
             },
             {
-              "option": "4/7 × 3/3",
-              "text": "The rectangle is 2 rows tall, not 3. It is 4 of 7 columns wide and 2 of 3 rows tall: 4/7 × 2/3."
+              "option": "6/7 × 2/6",
+              "text": "The rectangle is 1 row tall, not 2. It is 6 of 7 columns wide and 1 of 6 rows tall: 6/7 × 1/6."
             }
           ],
-          "right": "4/7 × 2/3. It is 4 of 7 columns wide and 2 of 3 rows tall: 4/7 × 2/3.",
+          "right": "6/7 × 1/6. It is 6 of 7 columns wide and 1 of 6 rows tall: 6/7 × 1/6.",
           "pic": {
             "kind": "fgrid",
-            "a": 4,
+            "a": 6,
             "n": 7,
-            "b": 2,
-            "m": 3
+            "b": 1,
+            "m": 6
           }
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "Tiles are 1/8 unit wide and 1/12 unit tall. How many of them cover a rectangle that is 3/8 unit wide and 5/12 unit tall?",
-          "answer": "15",
+          "question": "A rectangle is 8/9 unit wide and 9/10 unit tall. How many tiles of 1/9 unit by 1/10 unit cover it?",
+          "answer": "72",
           "wrong": [
             {
-              "option": "8",
-              "text": "That adds the rows and the columns. 3 tiles fit across and 5 fit down: 3 × 5 = 15."
+              "option": "17",
+              "text": "That adds the rows and the columns. 8 tiles fit across and 9 fit down: 8 × 9 = 72."
             },
             {
-              "option": "96",
-              "text": "That many tiles cover a whole unit square. 3 tiles fit across and 5 fit down: 3 × 5 = 15."
+              "option": "18",
+              "text": "Those tiles are outside of the rectangle. 8 tiles fit across and 9 fit down: 8 × 9 = 72."
             },
             {
-              "option": "81",
-              "text": "Those tiles are outside of the rectangle. 3 tiles fit across and 5 fit down: 3 × 5 = 15."
+              "option": "90",
+              "text": "That many tiles cover a whole unit square. 8 tiles fit across and 9 fit down: 8 × 9 = 72."
             }
           ],
-          "right": "15. 3 tiles fit across and 5 fit down: 3 × 5 = 15.",
+          "right": "72. 8 tiles fit across and 9 fit down: 8 × 9 = 72.",
           "shuffle": true
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "The blue rectangle is wider than 1 unit. Each big square is 1 square unit. How many square units is the blue rectangle? Give the answer in simplest form.",
-          "answer": "2 1/16",
+          "question": "The blue rectangle is wider than 1 unit. Each big square is 1 square unit. How many square units is the blue rectangle? Write the answer in simplest form.",
+          "answer": "2 1/12",
           "wrong": [
             {
-              "option": "11/16",
-              "text": "All the big squares together are more than 1 square unit. It is 2 3/4 units wide and 3/4 unit tall. 2 3/4 × 3/4 = 11/4 × 3/4 = 33/16 = 2 1/16."
+              "option": "25/36",
+              "text": "All the big squares together are more than 1 square unit. It is 2 1/2 units wide and 5/6 unit tall. 2 1/2 × 5/6 = 5/2 × 5/6 = 25/12 = 2 1/12."
             },
             {
-              "option": "2 9/16",
-              "text": "The whole number 2 was not multiplied. It is 2 3/4 units wide and 3/4 unit tall. 2 3/4 × 3/4 = 11/4 × 3/4 = 33/16 = 2 1/16."
+              "option": "5/12",
+              "text": "That multiplies only the fraction 1/2. It is 2 1/2 units wide and 5/6 unit tall. 2 1/2 × 5/6 = 5/2 × 5/6 = 25/12 = 2 1/12."
             },
             {
-              "option": "9/16",
-              "text": "That multiplies only the fraction 3/4. It is 2 3/4 units wide and 3/4 unit tall. 2 3/4 × 3/4 = 11/4 × 3/4 = 33/16 = 2 1/16."
+              "option": "3",
+              "text": "That turns 5/6 around. It is 2 1/2 units wide and 5/6 unit tall. 2 1/2 × 5/6 = 5/2 × 5/6 = 25/12 = 2 1/12."
             }
           ],
-          "right": "2 1/16. It is 2 3/4 units wide and 3/4 unit tall. 2 3/4 × 3/4 = 11/4 × 3/4 = 33/16 = 2 1/16.",
+          "right": "2 1/12. It is 2 1/2 units wide and 5/6 unit tall. 2 1/2 × 5/6 = 5/2 × 5/6 = 25/12 = 2 1/12.",
           "pic": {
             "kind": "fgrid",
-            "a": 11,
-            "n": 4,
-            "b": 3,
-            "m": 4
+            "a": 5,
+            "n": 2,
+            "b": 5,
+            "m": 6
           }
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "How many squares with sides of 1/4 unit cover a rectangle that is 3/4 unit wide and 4 units long?",
-          "answer": "48",
+          "question": "A rectangle is 4/5 unit wide and 3 units long. It is covered with squares that have sides of 1/5 unit. How many squares are there?",
+          "answer": "60",
           "wrong": [
             {
               "option": "12",
-              "text": "Along 4 units there are 16 squares, not 4. 3 squares fit across and 4 × 4 = 16 fit along: 3 × 16 = 48."
+              "text": "Along 3 units there are 15 squares, not 3. 4 squares fit across and 3 × 5 = 15 fit along: 4 × 15 = 60."
             },
             {
-              "option": "16",
-              "text": "That is one row of squares only. 3 squares fit across and 4 × 4 = 16 fit along: 3 × 16 = 48."
+              "option": "15",
+              "text": "That is one row of squares only. 4 squares fit across and 3 × 5 = 15 fit along: 4 × 15 = 60."
             },
             {
-              "option": "64",
-              "text": "That covers a rectangle that is 1 unit wide. 3 squares fit across and 4 × 4 = 16 fit along: 3 × 16 = 48."
+              "option": "19",
+              "text": "That adds the rows and the columns. 4 squares fit across and 3 × 5 = 15 fit along: 4 × 15 = 60."
             }
           ],
-          "right": "48. 3 squares fit across and 4 × 4 = 16 fit along: 3 × 16 = 48.",
+          "right": "60. 4 squares fit across and 3 × 5 = 15 fit along: 4 × 15 = 60.",
           "shuffle": true
         }
       ]

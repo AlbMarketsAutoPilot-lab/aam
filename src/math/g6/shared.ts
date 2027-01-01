@@ -4,13 +4,13 @@
 import type { GkChapter, Rnd } from "../gk";
 import type { IntroPart, Level, Question } from "../course";
 import { by, C as C5, D, noBan, X } from "../g5/shared";
-import { ans, chain, gcd, type R, raw, type RC, red, S } from "../g5/t08";
+import { ans, chain, gcd, type R, raw, type RC, red, S } from "../g5/frac08";
 import { NB } from "../g5/t14";
 import { shuffled } from "../gk";
 
 export { type Cand, cm, D, form, type Gen, I, nq, Q6, re, sup, type TCand, tq, vq, who, X } from "../g5/shared";
 export { add as dAdd, type DC, dd, type Dn, dq, F as dF, M as usd, md, mq, mul as dMul, nm, sh, sub as dSub, W } from "../g5/t04";
-export { add as fAdd, ans, calc, chain, F as frac, gcd, grid, how, K, line, M as mixed, mul as fMul, type R, raw, type RC, red, S, SF, slips, sub as fSub, two, v as val } from "../g5/t08";
+export { add as fAdd, ans, calc, chain, F as frac, gcd, grid, how, K, line, M as mixed, mul as fMul, type R, raw, type RC, red, S, SF, slips, sub as fSub, two, v as val } from "../g5/frac08";
 export { alt, NB } from "../g5/t14";
 
 const C6 = (id: string, intro: GkChapter["intro"], quiz: GkChapter["quiz"]): GkChapter => ({ ...C5(id, intro, quiz), id: `g6-${id}` });

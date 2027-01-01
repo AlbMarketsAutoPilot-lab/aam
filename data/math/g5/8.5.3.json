@@ -6,12 +6,43 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Find the missing factor",
-      "text": "In a product of fractions the numerators are multiplied and the denominators are multiplied. So 3/11 times a fraction is 12/143 if 3 times its numerator is 12 and 11 times its denominator is 143: the fraction is 4/13. If the product was simplified, this does not work at once. Then write the product with a greater numerator and denominator first. 3/11 times what is 2/11? Write 2/11 as 6/33: the fraction is 2/3 of a whole. Check by multiplying again."
+      "heading": "Look at the top and at the bottom",
+      "text": "In a multiplication the numerators make one little task and the denominators make another one. If a number is missing, look only at its own task."
     },
     {
-      "heading": "Example",
-      "text": "4/13 times 2/11 is 8/143."
+      "heading": "Example 1: A whole fraction is missing",
+      "text": "3/11 × ___ = 15/88\n1. Top: 3 times what is 15? It is 5.\n2. Bottom: 11 times what is 88? It is 8.\n3. The missing fraction is **5/8**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Only one number is missing",
+      "text": "7/13 × 4/___ = 28/39. The tops fit: 7 × 4 = 28. Bottom: 13 times what is 39? The number is **3**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The product was simplified",
+      "text": "2/11 × ___ = 3/22\nTop: 2 times what is 3? That does not work. So the product was simplified. Write it with greater numbers: 3/22 = 6/44. Now 2 × 3 = 6 and 11 × 4 = 44. The missing fraction is **3/4**.\nTry the product with 2 times, 3 times or 4 times the numbers, until both tasks work.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A secret fraction",
+      "text": "3/11 times a secret fraction is 15/77. What is the secret fraction times 1/2?\n1. First find the secret fraction: 3 × 5 = 15 and 11 × 7 = 77. It is 5/7.\n2. Now multiply: 5/7 × 1/2 = **5/14**.\nDo not multiply the product 15/77 by 1/2. The 3/11 is still in it.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- The numerators are multiplied, not added. 3 and what make 15? Not 12!\n- A missing factor can be greater than the product. 5/8 is greater than 15/88.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put the fraction into the blank and multiply. Then simplify. You must get the product.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Numerators and denominators: two small tasks.\n- If a task does not work, write the product with greater numbers.\n- \"Which fraction of 2/11 is 3/22?\" is the same question.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -20,28 +51,28 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "6/7 × ___ = 6/35. Which fraction goes in the blank?",
-          "answer": "1/5",
+          "question": "8/9 × ___ = 40/63. Which fraction goes in the blank?",
+          "answer": "5/7",
           "wrong": [
             {
               "option": "6/7",
-              "text": "That is the fraction you know already. 6 × 1 = 6 and 7 × 5 = 35."
+              "text": "8/9 × 6/7 is 16/21. 8 × 5 = 40 and 9 × 7 = 63."
             },
             {
-              "option": "36/245",
-              "text": "That multiplies the product by 6/7 again. 6 × 1 = 6 and 7 × 5 = 35."
+              "option": "8/9",
+              "text": "That is the fraction you know already. 8 × 5 = 40 and 9 × 7 = 63."
             },
             {
-              "option": "2/5",
-              "text": "6/7 × 2/5 is 12/35. 6 × 1 = 6 and 7 × 5 = 35."
+              "option": "40/63",
+              "text": "That is the product. 8 × 5 = 40 and 9 × 7 = 63."
             }
           ],
-          "right": "1/5. 6 × 1 = 6 and 7 × 5 = 35."
+          "right": "5/7. 8 × 5 = 40 and 9 × 7 = 63."
         },
         {
           "level": "easy",
           "points": 1,
-          "question": "7/12 × ___/6 = 35/72. What number goes in the blank?",
+          "question": "A numerator is missing: 7/8 × ___/6 = 35/48. What number is it?",
           "answer": "5",
           "wrong": [
             {
@@ -63,87 +94,87 @@
         {
           "level": "medium",
           "points": 3,
-          "question": "A denominator is missing: 1/5 × 11/___ = 11/60. What number is it?",
-          "answer": "12",
+          "question": "A denominator is missing: 1/8 × 3/___ = 3/80. What number is it?",
+          "answer": "10",
           "wrong": [
             {
-              "option": "5",
-              "text": "That is the denominator you know already. 5 × 12 = 60."
+              "option": "8",
+              "text": "That is the denominator you know already. 8 × 10 = 80."
             },
             {
-              "option": "11",
-              "text": "That is 1 too little. 5 × 12 = 60."
+              "option": "9",
+              "text": "That is 1 too little. 8 × 10 = 80."
             },
             {
-              "option": "10",
-              "text": "That is 2 too little. 5 × 12 = 60."
+              "option": "7",
+              "text": "That is 3 too little. 8 × 10 = 80."
             }
           ],
-          "right": "12. 5 × 12 = 60.",
+          "right": "10. 8 × 10 = 80.",
           "shuffle": true
         },
         {
           "level": "medium",
           "points": 3,
           "question": "Three of these sentences are wrong. Which one is right?",
-          "answer": "7/8 × 3/4 = 21/32",
+          "answer": "3/4 × 3/5 = 9/20",
           "wrong": [
             {
-              "option": "7/8 × 3/4 = 10/12",
-              "text": "The numerators and the denominators were added. 7 × 3 = 21 and 8 × 4 = 32."
+              "option": "3/4 × 3/5 = 6/9",
+              "text": "The numerators and the denominators were added. 3 × 3 = 9 and 4 × 5 = 20."
             },
             {
-              "option": "7/8 × 3/4 = 10/32",
-              "text": "The numerators were added. 7 × 3 = 21 and 8 × 4 = 32."
+              "option": "3/4 × 3/5 = 9/9",
+              "text": "The denominators were added. 3 × 3 = 9 and 4 × 5 = 20."
             },
             {
-              "option": "7/8 × 3/4 = 21/12",
-              "text": "The denominators were added. 7 × 3 = 21 and 8 × 4 = 32."
+              "option": "3/4 × 3/5 = 15/12",
+              "text": "The second fraction was turned around. 3 × 3 = 9 and 4 × 5 = 20."
             }
           ],
-          "right": "7/8 × 3/4 = 21/32. 7 × 3 = 21 and 8 × 4 = 32."
+          "right": "3/4 × 3/5 = 9/20. 3 × 3 = 9 and 4 × 5 = 20."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "The product is in simplest form: ___ × 5/6 = 5/21. Which fraction goes in the blank?",
-          "answer": "2/7",
+          "question": "The product is in simplest form: ___ × 3/10 = 11/40. Which fraction goes in the blank?",
+          "answer": "11/12",
           "wrong": [
             {
-              "option": "1/4",
-              "text": "5/6 × 1/4 is 5/24. 5/6 × 2/7 = 10/42 = 5/21."
+              "option": "33/400",
+              "text": "That multiplies the product by 3/10 again. 3/10 × 11/12 = 33/120 = 11/40."
             },
             {
-              "option": "25/126",
-              "text": "That multiplies the product by 5/6 again. 5/6 × 2/7 = 10/42 = 5/21."
+              "option": "1",
+              "text": "3/10 × 1 is 3/10. 3/10 × 11/12 = 33/120 = 11/40."
             },
             {
-              "option": "5/6",
-              "text": "That is the fraction you know already. 5/6 × 2/7 = 10/42 = 5/21."
+              "option": "3/11",
+              "text": "That subtracts the numerators and the denominators. 3/10 × 11/12 = 33/120 = 11/40."
             }
           ],
-          "right": "2/7. 5/6 × 2/7 = 10/42 = 5/21."
+          "right": "11/12. 3/10 × 11/12 = 33/120 = 11/40."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "2/7 times a fraction is 3/14. Which fraction is it?",
-          "answer": "3/4",
+          "question": "Which fraction of 7/12 is 7/40?",
+          "answer": "3/10",
           "wrong": [
             {
-              "option": "3/49",
-              "text": "That multiplies the product by 2/7 again. 2/7 × 3/4 = 6/28 = 3/14."
+              "option": "7/12",
+              "text": "That is the fraction you know already. 7/12 × 3/10 = 21/120 = 7/40."
             },
             {
-              "option": "3/14",
-              "text": "That is the product. 2/7 × 3/4 = 6/28 = 3/14."
+              "option": "3/11",
+              "text": "7/12 × 3/11 is 7/44. 7/12 × 3/10 = 21/120 = 7/40."
             },
             {
-              "option": "4/21",
-              "text": "That subtracts the numerators and the denominators. 2/7 × 3/4 = 6/28 = 3/14."
+              "option": "7/40",
+              "text": "That is the product. 7/12 × 3/10 = 21/120 = 7/40."
             }
           ],
-          "right": "3/4. 2/7 × 3/4 = 6/28 = 3/14."
+          "right": "3/10. 7/12 × 3/10 = 21/120 = 7/40."
         }
       ]
     }

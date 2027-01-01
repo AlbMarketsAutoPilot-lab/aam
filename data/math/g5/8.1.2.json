@@ -6,12 +6,54 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "What a model must show",
-      "text": "A model of a multiplication shows two things: how many groups, and how much is in each group. For 4 times 3/13 you need 4 groups, and each group has 3 parts of 1/13. On a strip every group has its own color. On a number line every group is one hop from 0. A model with the same total but other groups shows another multiplication. To find a mistake, check the number of groups first and then the parts in one group. All parts together are the product: 12 parts of 1/13."
+      "heading": "Which picture fits?",
+      "text": "3 × 2/11 means 3 groups with 2/11 in each group. A good model shows three things:\n- the number of groups: 3,\n- the parts in each group: 2,\n- the parts of one whole: 11.\nIn the picture the strip has 11 parts. Every color is one group. You see 3 colors with 2 parts each, so this is a model of 3 × 2/11.",
+      "pic": {
+        "kind": "fbar",
+        "bars": [
+          {
+            "n": 11,
+            "k": 2,
+            "k2": 2,
+            "k3": 2
+          }
+        ]
+      }
     },
     {
-      "heading": "Example",
-      "text": "5 groups of 2/11 are 5 colors with 2 parts each."
+      "heading": "Example 1: Read a strip",
+      "text": "A strip has 13 parts. There are 4 colors, and each color has 3 parts. Which multiplication is it?\nGroups: 4. In each group: 3 of 13 parts. So it is 4 × 3/13. The colored parts together are 12/13.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Read the hops",
+      "text": "On a number line each whole is cut into 11 parts. There are 5 hops, and each hop goes over 4 parts. This is 5 × 4/11. The last hop ends at 20/11, and that is **1 9/11**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Find the mistake",
+      "text": "Someone draws 3 × 5/13 with three strips. On every strip 6 parts are blue. What is wrong? The groups are right, but in each group there is one part too many.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: How many strips do I need?",
+      "text": "You want to color 5 groups of 4/11, one right after the other, without leaving a gap. Each strip has 11 parts. How many strips do you need?\n1. Count the parts: 5 × 4 = 20.\n2. One strip has 11 parts. 20 is more than 11, but less than 22.\n3. So one strip is not enough. You need 2 strips, and 2 parts stay white.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- 3 × 2/11 and 2 × 3/11 have the same product, but they are different pictures.\n- Count the parts of one whole. Two strips with 11 parts each do not make a denominator of 22.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Say the picture aloud: \"4 groups of 3 thirteenths\". Then write the numbers in this order.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Groups first, then the fraction in one group.\n- The denominator tells how many parts one whole has.\n- Look at groups, parts in a group and parts in a whole.",
+      "kind": "sum"
     }
   ],
   "sets": [

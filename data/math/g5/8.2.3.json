@@ -7,11 +7,50 @@
   "intro": [
     {
       "heading": "A part of the way",
-      "text": "3/11 times 5 means 3 of 11 equal hops on the way from 0 to 5. The 11 hops share the 5 wholes, so one hop is 5 divided by 11: 5/11. Three hops are 15/11, or 1 4/11. The product is less than 5, because you go only a part of the way. What is left to 5 is the other 8 hops. To find which part of the way a point is, count how many hops lead to it and how many hops there are in all. The whole numbers next to a product show where to look for it."
+      "text": "In the picture the way from 0 to 3 is cut into 5 equal hops. Each hop is 1/5 of the way. How long is one hop? 3 wholes shared into 5 hops: 3 ÷ 5 = 3/5. So 1/5 × 3 = 3/5.\nTwo hops go 2/5 of the way: 2/5 × 3 = 6/5, and that is 1 1/5.",
+      "pic": {
+        "kind": "fline",
+        "n": 5,
+        "to": 3,
+        "from": 0,
+        "hops": 5,
+        "step": 3
+      }
     },
     {
-      "heading": "Example",
-      "text": "One of 13 equal hops to 4 is 4/13, and 5 hops are 1 7/13."
+      "heading": "Example 1: Where do the hops end?",
+      "text": "11 equal hops go from 0 to 4. Where do 7 hops end?\n1. One hop is 1/11 of 4: 4/11.\n2. 7 hops: 7 × 4/11 = 28/11 = **2 6/11**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Two different questions",
+      "text": "In example 1, which part of the way is it? That is 7/11. And which number is it? That is 2 6/11. Be careful: the part of the way is less than 1, but the number can be greater than 1.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: How far is it to the end?",
+      "text": "From 2 6/11 to 4 it is 4 − 2 6/11 = 1 5/11. You can also count the hops that are left: 4 hops of 4/11 are 16/11, and that is **1 5/11**, too.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Two points",
+      "text": "Point A is 2/3 of the way from 0 to 5. Point B is 1/11 of the way from 0 to 5. How far is it from B to A?\n1. A: 2/3 × 5 = 10/3 = 3 1/3.\n2. B: 1/11 × 5 = 5/11.\n3. Distance: 3 1/3 − 5/11 = 3 11/33 − 15/33 = **2 29/33**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- The line does not always end at 1. Look at the last number!\n- 7/11 of the way to 4 is not 7/11.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Half of the way to 4 is 2. 7/11 is a little more than 1/2, so the point must be a little after 2. It is.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- One hop is the whole way divided by the number of hops.\n- a/n × K: a hops, when n hops go to K.\n- Part of the way and number on the line are two different things.",
+      "kind": "sum"
     }
   ],
   "sets": [

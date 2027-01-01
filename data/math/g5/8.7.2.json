@@ -6,12 +6,53 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Four parts of a rectangle",
-      "text": "For 2 1/11 times 1 3/13, draw a rectangle that is 2 1/11 wide and 1 3/13 tall. Cut each side into its whole number and its fraction. Now there are four parts: 2 times 1, 2 times 3/13, 1/11 times 1, and 1/11 times 3/13. The product is the sum of all four parts, not only the first and the last one. You can also count small parts: 23 columns and 16 rows, each part 1/143 of a square. If one part is missing, ask which whole or fraction was not used yet."
+      "heading": "Four parts",
+      "text": "A mixed number is a whole number plus a fraction. If you multiply two mixed numbers, every piece of the first one meets every piece of the second one. That makes four parts. The picture shows 2 1/4 × 1 1/3:\n- blue: whole times whole,\n- two parts with a whole and a fraction,\n- and one small part: fraction times fraction.",
+      "pic": {
+        "kind": "fgrid",
+        "a": 9,
+        "n": 4,
+        "b": 4,
+        "m": 3,
+        "mode": "parts",
+        "top": 1,
+        "left": 1
+      }
     },
     {
-      "heading": "Example",
-      "text": "The parts are 2, 6/13, 1/11 and 3/143."
+      "heading": "Example 1: Add the four parts",
+      "text": "What is 4 1/2 × 3 1/11?\n1. 4 × 3 = 12.\n2. 4 × 1/11 = 4/11.\n3. 1/2 × 3 = 1 1/2.\n4. 1/2 × 1/11 = 1/22.\nTogether: 12 + 4/11 + 1 1/2 + 1/22. With 22 in the denominator: 12 8/22 + 1 11/22 + 1/22 = 13 20/22 = **13 10/11**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A part is missing",
+      "text": "An area model of 3 1/11 × 2 1/2 has the parts 6, 1 1/2, ___ and 1/22. Which one is missing? 3 × 2 = 6, 3 × 1/2 = 1 1/2 and 1/11 × 1/2 = 1/22 are there. So 1/11 × 2 = **2/11** is missing.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Count the small parts",
+      "text": "2 1/4 × 1 1/3 is 9/4 × 4/3. The picture has 9 columns and 4 rows: 36 small parts. One big square has 12 of them, so the product is 36/12 = 3.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: How much do the fractions add?",
+      "text": "How much greater is 2 1/11 × 3 1/2 than 2 × 3? Here 2 × 3 = 6 is only the first of four parts. The other three are 2 × 1/2 = 1, 1/11 × 3 = 3/11 and 1/11 × 1/2 = 1/22. Together they make 1 7/22. So the product is **1 7/22** greater.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- The most common mistake is to multiply only whole by whole and fraction by fraction. Then two of the four parts are missing!\n- One big square is one whole, not the whole model.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Estimate first. 4 1/2 × 3 1/11 must be more than 12 and less than 20.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Mixed times mixed: four parts.\n- Write all four down, then add.\n- Or count the small parts of the model.",
+      "kind": "sum"
     }
   ],
   "sets": [

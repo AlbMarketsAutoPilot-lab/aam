@@ -102,7 +102,7 @@ const w3: Maker = (rnd) => {
 const cl = (rnd: Rnd, w: number): R => { const n = int(rnd, 12, 20); return rnd() < 0.5 && w > 1 ? mk(w - 1, [n - 1, n]) : mk(w, [1, n]); };
 /** 7.6.1: three numbers to round and take away from a rounded one. */
 const em: Maker = (rnd) => {
-  const [a, b, c] = Array.from({ length: 3 }, () => int(rnd, 1, 5)), s = a + b + c, x = int(rnd, 2, 9), q = [s + x, a, b, c].map((w) => cl(rnd, w)), [G, A, B, C1] = q.map((r) => S(r)), N = who(rnd), dn = q.reduce((k, r, i) => k + (i ? -1 : 1) * Math.floor(v(r)), 0);
+  const [a, b, c] = Array.from({ length: 3 }, () => int(rnd, 1, 5)), s = a + b + c, x = int(rnd, 4, 12), q = [s + x, a, b, c].map((w) => cl(rnd, w)), [G, A, B, C1] = q.map((r) => S(r)), N = who(rnd), dn = q.reduce((k, r, i) => k + (i ? -1 : 1) * Math.floor(v(r)), 0);
   return wn(rnd, L, form(rnd, `It takes ${G} hours to paint a house. The first three rooms take ${A}, ${B} and ${C1} hours. About how many hours are left after that?`, `${N} has ${G} meters of string and cuts off ${A}, ${B} and ${C1} meters. About how many meters are left?`), x, [
     [dn, "That cuts off the fractions. Round each number to the closest whole number."], [s, "That is about how much the three parts are together."], [x + c, `The third part, ${C1}, was forgotten.`], [x + a, `The first part, ${A}, was forgotten.`], [x + b, `The second part, ${B}, was forgotten.`], [s + x, "That is the number at the start, rounded."],
   ].filter(([y]) => y !== x) as [number, string][], `Round each number: ${s + x}, ${a}, ${b} and ${c}. ${a} + ${b} + ${c} = ${s}, and ${s + x} − ${s} = ${x}.`, { u: 2 });

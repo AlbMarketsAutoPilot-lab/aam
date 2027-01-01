@@ -6,12 +6,53 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "A fraction of an array",
-      "text": "The denominator tells you into how many equal parts all the counters are shared. The numerator tells you how many of these parts you take. In an array with 11 equal rows, one row is 1/11 of the counters, and 4 rows are 4/11 of them. So first find one part by dividing, then multiply by the numerator. What is not colored is the rest: 7/11. If you see only 4/11 of an array, share these counters into 4 rows; 11 such rows are the whole array."
+      "heading": "Parts of many things",
+      "text": "Look at the array. It has 5 equal rows with 6 counters in each, 30 in all. 2 rows are blue.\nOne row is 1/5 of all the counters, and two rows are 2/5. So 2/5 × 30 = 12. Just count: 2 rows with 6 counters are 12.",
+      "pic": {
+        "kind": "farr",
+        "rows": 5,
+        "cols": 6,
+        "on": 2
+      }
     },
     {
-      "heading": "Example",
-      "text": "132 counters in 11 rows: one row has 12, so 5/11 of them are 60."
+      "heading": "The two steps",
+      "text": "1. Divide by the denominator: how many counters are in one row?\n2. Multiply by the numerator: how many rows do you take?"
+    },
+    {
+      "heading": "Example 1: Find a part",
+      "text": "What is 7/11 × 55? Think of 55 counters in 11 equal rows. 55 ÷ 11 = 5 in each row. 7 rows are 7 × 5 = **35** counters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: The white counters",
+      "text": "In an array with 11 rows 7 rows are blue. The other 4 rows are white. So 4/11 of the counters are white. Count the rows, not the columns!",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: From the part to the whole",
+      "text": "18 counters are 2/11 of an array. How many are there in all?\n2 rows are 18 counters, so one row is 9. The whole array has 11 rows: 11 × 9 = **99**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Two colors",
+      "text": "An array has 44 counters. 3/11 of them are blue. Half of the other counters are red. The rest stays white. How many are white?\n1. Blue: 44 ÷ 11 = 4, and 3 × 4 = 12.\n2. The others: 44 − 12 = 32.\n3. Half of them are red: 16. So 16 counters stay white.\n\"Half of the others\" is not half of all. Always ask: a part of what?",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- 7/11 × 55 is not 7. The fraction counts rows, and a row has many counters.\n- Do not stop after the division. That is only one row.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "A fraction less than 1 gives a number that is less than all. And the blue and the white counters together must be all of them.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Divide by the denominator, multiply by the numerator.\n- The denominator tells the number of equal rows.\n- From a part to the whole: first find one row.",
+      "kind": "sum"
     }
   ],
   "sets": [

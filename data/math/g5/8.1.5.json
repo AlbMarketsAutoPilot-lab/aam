@@ -6,12 +6,48 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Count by a fraction",
-      "text": "The multiples of 3/11 are 3/11, 6/11, 9/11, 1 1/11: every step adds 3/11. The 8th multiple is 8 times 3/11: 24/11, or 2 2/11. To find which multiple a number is, write it as one fraction and count the groups: 2 2/11 is 24/11, and 24 parts are 8 groups of 3 parts. If you know a multiple and its place, share the parts equally to find the fraction. Then you can find every other multiple of it. A sum in simplest form can hide the steps, so go back to the same denominator."
+      "heading": "Bigger steps",
+      "text": "Now the steps are not 1/11, but for example 4/11. Count by 4/11:\n4/11, 8/11, 1 1/11, 1 5/11, 1 9/11 and so on.\nEach time 4 parts are added. When you have 11 parts or more, you make a new whole."
     },
     {
-      "heading": "Example",
-      "text": "The 5th multiple of 4/13 is 20/13, or 1 7/13."
+      "heading": "Example 1: The next number",
+      "text": "1 2/13, 1 7/13, 1 12/13, ___\n1. Each step is 5/13.\n2. 1 12/13 + 5/13 = 1 17/13.\n3. 17/13 is one whole and 4/13. The next number is **2 4/13**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A multiple that is far away",
+      "text": "What is the 9th multiple of 4/11? You do not have to count nine times. 9 × 4/11 = 36/11 = **3 3/11**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Which multiple is it?",
+      "text": "4 4/11 = ___ × 4/11\n4 4/11 is 48/11. 48 parts in steps of 4: 48 ÷ 4 = 12. It is the 12th multiple.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: The first one after a whole number",
+      "text": "What is the least multiple of 4/11 that is greater than 2?\n1. 2 wholes are 22 parts of 1/11.\n2. Count by 4: 4, 8, 12, 16, 20, 24. The first one after 22 is 24.\n3. 24/11 = **2 2/11**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: From one multiple to another",
+      "text": "The 3rd multiple of a fraction is 1 4/11. What is the 8th multiple? 1 4/11 = 15/11, so one step is 5/11. Then 8 × 5/11 = 40/11 = **3 7/11**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- The numerator grows by the step, and the denominator stays.\n- From the 3rd to the 8th multiple it is 5 steps, not 5.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Change the number into parts. The number of parts must be a multiple of the numerator: 48 is a multiple of 4.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- The k-th multiple of a/n is k × a/n.\n- Work with the number of parts. It is a whole number, and that is easy.\n- Make new wholes at the end.",
+      "kind": "sum"
     }
   ],
   "sets": [

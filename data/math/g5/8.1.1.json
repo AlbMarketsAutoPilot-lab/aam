@@ -6,12 +6,51 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Groups of a unit fraction",
-      "text": "A whole number times a unit fraction counts equal parts. 15 times 1/11 is 15 parts of 1/11, so 15/11. On a number line that is 15 hops, each 1/11 long. On strips, 11 parts fill one strip and 4 more parts are on the next: 1 4/11. The size of the parts stays the same; only their number grows. To see how many hops go to a whole number, count 11 for each whole. If the line has smaller parts, first find how many of them make one hop."
+      "heading": "Hops of the same length",
+      "text": "A unit fraction has a 1 on top: 1/2, 1/3, 1/11. It is one part of a whole that is cut into equal parts.\nIn the picture every hop is 1/6 long. There are 5 hops, and they start at 0. So they end at 5/6. We write 5 × 1/6 = 5/6. Multiplying is a short way to add the same number again and again.",
+      "pic": {
+        "kind": "fline",
+        "n": 6,
+        "to": 1,
+        "from": 0,
+        "hops": 5,
+        "step": 1
+      }
     },
     {
-      "heading": "Example",
-      "text": "30 hops of 1/13 end at 30/13, that is 2 4/13."
+      "heading": "Example 1: More than one whole",
+      "text": "13 hops of 1/11 start at 0. Where do they end?\n1. 13 × 1/11 = 13/11.\n2. 11 parts make one whole, and 2 parts are left.\n3. The hops end at **1 2/11**.\nThe denominator stays 11, because the size of the hops does not change.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Strips",
+      "text": "Two strips are cut into 14 parts each. On the first one all the parts are blue, and on the second one 7 of them. That is 14 + 7 = 21 parts of 1/14.\n21 × 1/14 = 21/14 = 1 7/14, and in simplest form **1 1/2**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: How many hops?",
+      "text": "How many hops of 1/11 go from 0 to 3? One whole has 11 hops, so three wholes have 3 × 11 = 33 hops.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Smaller hops to the same place",
+      "text": "A rabbit makes 4 hops of 1/11 and stops at a flower. A mouse goes to the same flower with hops of 1/22. How many hops does the mouse make?\n1. A hop of the mouse is half as long as a hop of the rabbit.\n2. So the mouse needs two hops for each hop of the rabbit: 4 × 2 = 8 hops.\n3. Check it: 4/11 and 8/22 are the same number.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- Do not multiply the denominator. 13 hops of 1/11 are not 1/143. That would be a tiny step!\n- All the strips together are not one whole. Each strip is one whole.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Are there more hops than parts in a whole? Then you must land after 1.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- k hops of 1/n end at k/n.\n- As many parts as the denominator says make one whole.\n- Write the answer in simplest form.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -20,27 +59,27 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "The number line shows 7 hops of 1/6 that start at 0. What number do they reach? Give the answer in simplest form.",
-          "answer": "1 1/6",
+          "question": "Each hop on the number line is 1/3 long, and there are 7 hops from 0. Where does the last hop end? Write the answer in simplest form.",
+          "answer": "2 1/3",
           "wrong": [
             {
-              "option": "42",
-              "text": "That turns the fraction around. 7 × 1/6 = 7/6 = 1 1/6."
+              "option": "7 1/3",
+              "text": "That adds instead of multiplying. 7 × 1/3 = 7/3 = 2 1/3."
             },
             {
-              "option": "5 5/6",
-              "text": "That is 5/6 of 7, the other part. 7 × 1/6 = 7/6 = 1 1/6."
+              "option": "4 2/3",
+              "text": "That is 2/3 of 7, the other part. 7 × 1/3 = 7/3 = 2 1/3."
             },
             {
-              "option": "1/42",
-              "text": "That multiplies the denominator by 7. 7 × 1/6 = 7/6 = 1 1/6."
+              "option": "21",
+              "text": "That turns the fraction around. 7 × 1/3 = 7/3 = 2 1/3."
             }
           ],
-          "right": "1 1/6. 7 × 1/6 = 7/6 = 1 1/6.",
+          "right": "2 1/3. 7 × 1/3 = 7/3 = 2 1/3.",
           "pic": {
             "kind": "fline",
-            "n": 6,
-            "to": 2,
+            "n": 3,
+            "to": 3,
             "from": 0,
             "hops": 7
           }
@@ -49,26 +88,26 @@
           "level": "easy",
           "points": 1,
           "question": "Look at the hops: how many are there, and how long is each one? Which multiplication do they show?",
-          "answer": "10 × 1/6",
+          "answer": "10 × 1/3",
           "wrong": [
             {
-              "option": "10 × 1/7",
-              "text": "Each whole is cut into 6 parts, not 7. There are 10 hops, and each one is 1/6 long."
+              "option": "3 × 1/10",
+              "text": "The number of hops and the parts of a whole are turned around. There are 10 hops, and each one is 1/3 long."
             },
             {
-              "option": "11 × 1/6",
-              "text": "There are 10 hops, not 11. There are 10 hops, and each one is 1/6 long."
+              "option": "9 × 1/3",
+              "text": "There are 10 hops, not 9. There are 10 hops, and each one is 1/3 long."
             },
             {
-              "option": "6 × 1/10",
-              "text": "The number of hops and the parts of a whole are turned around. There are 10 hops, and each one is 1/6 long."
+              "option": "10 × 1/4",
+              "text": "Each whole is cut into 3 parts, not 4. There are 10 hops, and each one is 1/3 long."
             }
           ],
-          "right": "10 × 1/6. There are 10 hops, and each one is 1/6 long.",
+          "right": "10 × 1/3. There are 10 hops, and each one is 1/3 long.",
           "pic": {
             "kind": "fline",
-            "n": 6,
-            "to": 2,
+            "n": 3,
+            "to": 4,
             "from": 0,
             "hops": 10
           }
@@ -76,61 +115,65 @@
         {
           "level": "medium",
           "points": 3,
-          "question": "The number line shows 3 hops of 1/5. How many more hops of 1/5 are needed to reach 2?",
-          "answer": "7",
+          "question": "10 hops of 1/5 start at 0. How many more of these hops go on to 3?",
+          "answer": "5",
           "wrong": [
             {
+              "option": "4",
+              "text": "That is 1 too little. 3 is 15 × 1/5, and 15 − 10 = 5."
+            },
+            {
               "option": "3",
-              "text": "That is the number of hops already there. 2 is 10 × 1/5, and 10 − 3 = 7."
+              "text": "That is 2 too little. 3 is 15 × 1/5, and 15 − 10 = 5."
             },
             {
-              "option": "10",
-              "text": "That counts all the hops from 0. 2 is 10 × 1/5, and 10 − 3 = 7."
-            },
-            {
-              "option": "12",
-              "text": "That goes one whole too far. 2 is 10 × 1/5, and 10 − 3 = 7."
+              "option": "15",
+              "text": "That counts all the hops from 0. 3 is 15 × 1/5, and 15 − 10 = 5."
             }
           ],
-          "right": "7. 2 is 10 × 1/5, and 10 − 3 = 7.",
+          "right": "5. 3 is 15 × 1/5, and 15 − 10 = 5.",
           "shuffle": true,
           "pic": {
             "kind": "fline",
             "n": 5,
-            "to": 2,
+            "to": 3,
             "from": 0,
-            "hops": 3
+            "hops": 10
           }
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "Each strip is 1 whole, and each part is 1/5. How much is blue in all? Write the answer in simplest form.",
-          "answer": "1 4/5",
+          "question": "Each strip is 1 whole, and each part is 1/12. How much is blue in all? Give the answer in simplest form.",
+          "answer": "2 1/3",
           "wrong": [
             {
-              "option": "9/10",
-              "text": "That takes all the strips together as 1 whole. There are 9 blue parts. 9 × 1/5 = 9/5 = 1 4/5."
+              "option": "7/9",
+              "text": "That takes all the strips together as 1 whole. There are 28 blue parts. 28 × 1/12 = 28/12 = 2 1/3."
             },
             {
-              "option": "7 1/5",
-              "text": "That is 4/5 of 9, the other part. There are 9 blue parts. 9 × 1/5 = 9/5 = 1 4/5."
+              "option": "25 2/3",
+              "text": "That is 11/12 of 28, the other part. There are 28 blue parts. 28 × 1/12 = 28/12 = 2 1/3."
             },
             {
-              "option": "45",
-              "text": "That turns the fraction around. There are 9 blue parts. 9 × 1/5 = 9/5 = 1 4/5."
+              "option": "336",
+              "text": "That turns the fraction around. There are 28 blue parts. 28 × 1/12 = 28/12 = 2 1/3."
             }
           ],
-          "right": "1 4/5. There are 9 blue parts. 9 × 1/5 = 9/5 = 1 4/5.",
+          "right": "2 1/3. There are 28 blue parts. 28 × 1/12 = 28/12 = 2 1/3.",
           "pic": {
             "kind": "fbar",
             "bars": [
               {
-                "n": 5,
-                "k": 5
+                "n": 12,
+                "k": 12
               },
               {
-                "n": 5,
+                "n": 12,
+                "k": 12
+              },
+              {
+                "n": 12,
                 "k": 4
               }
             ]
@@ -139,51 +182,51 @@
         {
           "level": "hard",
           "points": 6,
-          "question": "The red dot is at ___ × 1/4. What number goes in the blank?",
-          "answer": "6",
+          "question": "The red dot is at ___ × 1/3. What number goes in the blank?",
+          "answer": "7",
           "wrong": [
             {
-              "option": "2",
-              "text": "That is one whole too little. Each small part is 1/12, so 3 of them make 1/4. The dot is at 6 × 1/4 = 1 1/2."
-            },
-            {
-              "option": "18",
-              "text": "That counts the small parts. Each of them is 1/12, not 1/4. Each small part is 1/12, so 3 of them make 1/4. The dot is at 6 × 1/4 = 1 1/2."
+              "option": "14",
+              "text": "That counts the small parts. Each of them is 1/6, not 1/3. Each small part is 1/6, so 2 of them make 1/3. The dot is at 7 × 1/3 = 2 1/3."
             },
             {
               "option": "10",
-              "text": "That is one whole too much. Each small part is 1/12, so 3 of them make 1/4. The dot is at 6 × 1/4 = 1 1/2."
+              "text": "That is one whole too much. Each small part is 1/6, so 2 of them make 1/3. The dot is at 7 × 1/3 = 2 1/3."
+            },
+            {
+              "option": "8",
+              "text": "That is 1 too much. Each small part is 1/6, so 2 of them make 1/3. The dot is at 7 × 1/3 = 2 1/3."
             }
           ],
-          "right": "6. Each small part is 1/12, so 3 of them make 1/4. The dot is at 6 × 1/4 = 1 1/2.",
+          "right": "7. Each small part is 1/6, so 2 of them make 1/3. The dot is at 7 × 1/3 = 2 1/3.",
           "shuffle": true,
           "pic": {
             "kind": "fline",
-            "n": 12,
-            "to": 2,
-            "dot": 18
+            "n": 6,
+            "to": 3,
+            "dot": 14
           }
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "Each part of the strips is 1/6 hour. Tao practices the violin for the blue parts and Lea for the orange parts. How many hours do they practice together? Give the answer in simplest form.",
-          "answer": "1 1/2",
+          "question": "Each part of the strips is 1/6 hour. Mei practices chess for the blue parts and Lea for the orange parts. How many hours do they practice together? Write the answer in simplest form.",
+          "answer": "1 1/3",
           "wrong": [
             {
-              "option": "3/4",
-              "text": "Each strip is 1 hour, not both strips together. 4 blue parts and 5 orange parts are 9 parts. 9 × 1/6 = 9/6 = 1 1/2."
-            },
-            {
               "option": "2/3",
-              "text": "That is only Tao's time. 4 blue parts and 5 orange parts are 9 parts. 9 × 1/6 = 9/6 = 1 1/2."
+              "text": "Each strip is 1 hour, not both strips together. 4 blue parts and 4 orange parts are 8 parts. 8 × 1/6 = 8/6 = 1 1/3."
             },
             {
-              "option": "5/6",
-              "text": "That is only Lea's time. 4 blue parts and 5 orange parts are 9 parts. 9 × 1/6 = 9/6 = 1 1/2."
+              "option": "48",
+              "text": "That turns the fraction around. 4 blue parts and 4 orange parts are 8 parts. 8 × 1/6 = 8/6 = 1 1/3."
+            },
+            {
+              "option": "6 2/3",
+              "text": "That is 5/6 of 8, the other part. 4 blue parts and 4 orange parts are 8 parts. 8 × 1/6 = 8/6 = 1 1/3."
             }
           ],
-          "right": "1 1/2. 4 blue parts and 5 orange parts are 9 parts. 9 × 1/6 = 9/6 = 1 1/2.",
+          "right": "1 1/3. 4 blue parts and 4 orange parts are 8 parts. 8 × 1/6 = 8/6 = 1 1/3.",
           "pic": {
             "kind": "fbar",
             "bars": [
@@ -194,7 +237,7 @@
               {
                 "n": 6,
                 "k": 0,
-                "k2": 5
+                "k2": 4
               }
             ]
           }

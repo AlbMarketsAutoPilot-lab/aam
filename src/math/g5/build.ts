@@ -26,6 +26,12 @@ export const builder = <K extends string>(p: Parts<K>) => {
   return { CH, CU };
 };
 
+/** How many of the three wrong options are smaller than the answer: real mistakes (`rl`, `rh` of them) come before near misses. */
+export const side = (rnd: Rnd, rl: number, rh: number, lo: number, hi: number): number => {
+  const ks = [0, 1, 2, 3].filter((k) => k <= lo && 3 - k <= hi), ws = ks.map((k) => [1, 0.8, 0.55, 0.4][Math.max(0, k - rl) + Math.max(0, 3 - k - rh)]), t = ws.reduce((x, y) => x + y, 0); let r = rnd() * t;
+  for (let i = 0; i < ks.length; i++) { r -= ws[i]; if (r < 0) return ks[i]; }
+  return ks[ks.length - 1];
+};
 /** Options by their value: the answer is equally often the smallest, second, third or greatest, when there are mistakes enough on
  * both sides; `near(k)` (k = 1, −1, 2, −2 …) gives a plain near miss where a side has too few. */
 export const bq = (rnd: Rnd, level: Level, question: string, ans: number, show: (v: number) => string, cands: [number, string][], why: string, near: (k: number) => [number, string] | undefined, pic?: CountPic): Question => {
@@ -33,8 +39,9 @@ export const bq = (rnd: Rnd, level: Level, question: string, ans: number, show: 
   const take = ([v, t]: [number, string]) => { if (!(v > 1e-9) || had.some((x) => same(x, v)) || words.has(show(v))) return false; had.push(v); words.add(show(v)); (v < ans ? lo : hi).push([show(v), t]); return true; };
   const lo: TCand[] = [], hi: TCand[] = [];
   for (const c of sh(rnd, cands)) take(c);
+  const real = [lo.length, hi.length];
   for (let k = 1; k < 6 && (lo.length < 3 || hi.length < 3); k++) for (const j of [k, -k]) { const c = near(j); if (c && (j > 0 ? hi : lo).length < 3) take(c); }
-  const k = int(rnd, Math.max(0, 3 - hi.length), Math.min(3, lo.length));
+  const k = side(rnd, real[0], real[1], lo.length, hi.length);
   return vq(level, question, show(ans), [...lo.slice(0, k), ...hi.slice(0, 3 - k)], why, pic ? { pic } : {});
 };
 /** the same for whole numbers, near misses in steps of `u` */

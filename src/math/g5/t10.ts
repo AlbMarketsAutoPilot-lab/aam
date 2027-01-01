@@ -12,7 +12,7 @@ import { type GkChapter, int, pick, type Rnd, shuffled } from "../gk";
 import type { IntroPart, Level, Question } from "../course";
 import type { CountPic } from "../../render/art-count";
 import { by, C, type Cand, cm, D, form, type Gen, I, noBan, Q6, re, type TCand, tq, who, X } from "./shared";
-import { add, ans, gcd, K, mul, num, type R, type RC, red, S, small, sub, v } from "./t08";
+import { add, ans, gcd, K, mul, num, type R, type RC, red, S, small, sub, v } from "./frac08";
 
 const sum = (a: number[]) => a.reduce((x, y) => x + y, 0);
 /** one of two or three question types in the same place of the quiz */

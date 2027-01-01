@@ -14,7 +14,7 @@
 import { cap, type GkChapter, int, pick, type Rnd, shuffled } from "../gk";
 import type { IntroPart, Level, Question } from "../course";
 import { by, C, type Cand, cm, D, form, type Gen, I, noBan, nq, Q6, re, type TCand, tq, vq, who, X } from "./shared";
-import { gcd, type R, S, two, v } from "./t08";
+import { gcd, type R, S, two, v } from "./frac08";
 
 // ---- the units; v is the size in the kind's smallest unit ----
 let US = false;

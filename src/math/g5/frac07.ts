@@ -4,6 +4,7 @@ import { int, pick, type Rnd, shuffled } from "../gk";
 import type { Level, Question } from "../course";
 import type { CountPic } from "../../render/art-count";
 import type { FBar } from "../../render/art-frac";
+import { side } from "./build";
 import { form, re, type TCand, tq, vq, who } from "./shared";
 
 export type R = [number, number];
@@ -126,9 +127,10 @@ export const fq = (rnd: Rnd, level: Level, q: string, ans: R, cands: [R, string]
   const a = red(ans), L = a[1], seen = [v(a)], lo: TCand[] = [], hi: TCand[] = [];
   const take = ([r, t]: [R, string], most = 9) => { const x = v(r), l = x < seen[0] ? lo : hi; if (!(r[1] > 0) || !(x > 1e-9) || l.length >= most || seen.some((y) => Math.abs(x - y) < 1e-9)) return; seen.push(x); l.push([f(r), t]); };
   for (const c of shuffled(rnd, cands)) take(c);
-  const u = L === 1 ? 2 : L < 5 ? 2 * L : L, step = (k: number): [R, string] => [[a[0] * (u / L) + k, u], `That is ${S([Math.abs(k), u])} too ${k > 0 ? "much" : "little"}: check your work.`];
+  const real = [lo.length, hi.length], u = L === 1 ? 2 : L < 5 ? 2 * L : L, step = (k: number): [R, string] => [[a[0] * (u / L) + k, u], `That is ${S([Math.abs(k), u])} too ${k > 0 ? "much" : "little"}: check your work.`];
   for (const k of [1, -1, 2, -2, 3, -3]) take(step(k), 3);
   if (v(a) > 2) for (const k of [1, -1]) take([[a[0] + k * L, L], `That is one whole too ${k > 0 ? "much" : "little"}.`], 3);
-  const k = int(rnd, Math.max(0, 3 - hi.length), Math.min(3, lo.length));
+  for (const [n, w] of [[2, "half"], [3, "a third"], [4, "a fourth"]] as const) if (L < 50) take([[a[0], n * L], `That is only ${w} of the right answer: check your work.`], 3);
+  const k = side(rnd, real[0], real[1], lo.length, hi.length);
   return vq(level, q, f(a), [...lo.slice(0, k), ...hi.slice(0, 3 - k)], why, extra);
 };
