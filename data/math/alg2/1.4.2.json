@@ -1,0 +1,195 @@
+{
+  "id": "alg2-1.4.2",
+  "number": "1.4.2",
+  "name": "Write a formula for an arithmetic sequence",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "A formula for every term",
+      "text": "An arithmetic sequence has two kinds of formulas.\n- **Explicit**: aₙ = dn + c. You get every term at once. d is the common difference.\n- **Recursive**: a₁ = … and aₙ = aₙ₋₁ + d. You get each term from the one before."
+    },
+    {
+      "heading": "Example 1: From one term and d",
+      "text": "d = 20 and a₁₅ = 340. 20n is 300 for n = 15. But 340 is needed, so add 40: aₙ = 20n + 40.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Recursive",
+      "text": "a₂ = 130 and a₅ = 220. In 3 steps, the change is 90, so d = 30. One step back: a₁ = 100. The formula is a₁ = 100, aₙ = aₙ₋₁ + 30.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: From two terms",
+      "text": "a₁₀ = 500 and a₃₀ = 900. d = 400 ÷ 20 = 20. 20n is 200 for n = 10, so 300 is missing: aₙ = 20n + 300. Test: n = 30 gives 900.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A story",
+      "text": "A plumber gets an amount for the trip and the same amount for every hour. 2 hours cost $1,300, and 5 hours cost $2,500. In 3 hours, the price grows by $1,200: $400 per hour. 2 hours are $800, so the trip costs $500. aₙ = 400n + 500.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A new sequence",
+      "text": "aₙ = 20n + 30 and bₙ = 10aₙ − 50. Put the formula in: 200n + 300 − 50 = 200n + 250. The 30 is multiplied, too.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Two conditions",
+      "text": "a₁ + a₃ = 260 and a₁₀ = 210. With a₁ and d: 2a₁ + 2d = 260, and a₁ + 9d = 210. The first one gives a₁ + d = 130. Subtract: 8d = 80, so d = 10 and a₁ = 120. aₙ = 10n + 110.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Take only some terms",
+      "text": "aₙ = 10n + 60. Take the 3rd, 23rd, 43rd term, and so on. What is the formula bₙ?\n1. b₁ = a₃ = 90, and b₂ = a₂₃ = 290.\n2. Each step is 200: 20 steps of 10.\n3. 200n is 200 for n = 1, but 90 is needed. So subtract 110.\n4. bₙ = 200n − 110.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "In aₙ = dn + c, c is **not** the first term. The first term is d + c.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put n = 1 and one more n into your formula.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- d stands in front of n. Then make one term fit.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "An arithmetic sequence has the common difference −12, and a₈ = −72. What is the formula for the nth term?",
+          "answer": "aₙ = −12n + 24",
+          "wrong": [
+            {
+              "option": "aₙ = −12n − 72",
+              "text": "For n = 8, this gives −168, not −72. The common difference stands in front of n: −12n. For n = 8, that is −96. To get −72, 24 must be added."
+            },
+            {
+              "option": "aₙ = 24n − 12",
+              "text": "The two numbers are switched: the common difference stands in front of n. The common difference stands in front of n: −12n. For n = 8, that is −96. To get −72, 24 must be added."
+            },
+            {
+              "option": "aₙ = 12n − 168",
+              "text": "The common difference is −12. Look at its sign. The common difference stands in front of n: −12n. For n = 8, that is −96. To get −72, 24 must be added."
+            }
+          ],
+          "right": "aₙ = −12n + 24. The common difference stands in front of n: −12n. For n = 8, that is −96. To get −72, 24 must be added."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "An arithmetic sequence has a₃ = −28 and a₉ = −82. Which rule gives the first term and the step?",
+          "answer": "a₁ = −10, aₙ = aₙ₋₁ − 9",
+          "wrong": [
+            {
+              "option": "a₁ = −10, aₙ = aₙ₋₁ − 54",
+              "text": "−54 is the change for 6 steps. The formula needs one step. d = −54 ÷ 6 = −9. Go back 2 steps from a₃ to get a₁ = −10."
+            },
+            {
+              "option": "a₁ = −10, aₙ = aₙ₋₁ + 9",
+              "text": "The terms fall from −28 to −82. d = −54 ÷ 6 = −9. Go back 2 steps from a₃ to get a₁ = −10."
+            },
+            {
+              "option": "a₁ = −28, aₙ = aₙ₋₁ − 9",
+              "text": "−28 is a₃. The formula needs the first term. d = −54 ÷ 6 = −9. Go back 2 steps from a₃ to get a₁ = −10."
+            }
+          ],
+          "right": "a₁ = −10, aₙ = aₙ₋₁ − 9. d = −54 ÷ 6 = −9. Go back 2 steps from a₃ to get a₁ = −10."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "In an arithmetic sequence, a₃ = 43 and a₁₁ = 131. What is the formula for the nth term?",
+          "answer": "aₙ = 11n + 10",
+          "wrong": [
+            {
+              "option": "aₙ = 88n − 221",
+              "text": "88 is the change for 8 steps, not for one step. d = 88 ÷ 8 = 11. For n = 3, 11n is 33, and 43 is needed. So 10 is added."
+            },
+            {
+              "option": "aₙ = 11n + 21",
+              "text": "For n = 3, this gives 54, not 43. d = 88 ÷ 8 = 11. For n = 3, 11n is 33, and 43 is needed. So 10 is added."
+            },
+            {
+              "option": "aₙ = 11n + 43",
+              "text": "For n = 3, this gives 76, not 43. d = 88 ÷ 8 = 11. For n = 3, 11n is 33, and 43 is needed. So 10 is added."
+            }
+          ],
+          "right": "aₙ = 11n + 10. d = 88 ÷ 8 = 11. For n = 3, 11n is 33, and 43 is needed. So 10 is added."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "A gym costs a fee at the start and the same price every month. After 4 months, $100 are paid, and after 9 months $150. aₙ are the dollars for n months. Which formula is right?",
+          "answer": "aₙ = 10n + 60",
+          "wrong": [
+            {
+              "option": "aₙ = 50n + 60",
+              "text": "$50 come in 5 months, not in one. In 5 months, the amount grows by $50: that is $10 per month. 4 months give $40, so $60 were there from the start."
+            },
+            {
+              "option": "aₙ = 10n",
+              "text": "The amount at the start is missing: 4 × $10 is not $100. In 5 months, the amount grows by $50: that is $10 per month. 4 months give $40, so $60 were there from the start."
+            },
+            {
+              "option": "aₙ = 10n + 100",
+              "text": "$100 is the amount for 4 months, not the amount at the start. In 5 months, the amount grows by $50: that is $10 per month. 4 months give $40, so $60 were there from the start."
+            }
+          ],
+          "right": "aₙ = 10n + 60. In 5 months, the amount grows by $50: that is $10 per month. 4 months give $40, so $60 were there from the start."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "A sequence has the formula aₙ = 5n − 8. Another one is bₙ = 2aₙ − 1. Which formula fits the second one?",
+          "answer": "bₙ = 10n − 17",
+          "wrong": [
+            {
+              "option": "bₙ = 5n − 17",
+              "text": "The 5n is multiplied by 2, too. 2(5n − 8) − 1 = 10n − 16 − 1. So each step of bₙ is 10."
+            },
+            {
+              "option": "bₙ = 10n − 9",
+              "text": "The −8 is multiplied by 2, too. 2(5n − 8) − 1 = 10n − 16 − 1. So each step of bₙ is 10."
+            },
+            {
+              "option": "bₙ = 9n − 16",
+              "text": "−1 is a number without n. It does not belong to the step. 2(5n − 8) − 1 = 10n − 16 − 1. So each step of bₙ is 10."
+            }
+          ],
+          "right": "bₙ = 10n − 17. 2(5n − 8) − 1 = 10n − 16 − 1. So each step of bₙ is 10."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "In an arithmetic sequence, a₁ + a₄ = 83 and a₅ = 64. Which formula is right?",
+          "answer": "aₙ = 9n + 19",
+          "wrong": [
+            {
+              "option": "aₙ = 10n + 14",
+              "text": "Then a₅ is right, but a₁ + a₄ would be 78. Write the terms with a₁ and d: 2a₁ + 3d = 83 and a₁ + 4d = 64. That gives d = 9 and a₁ = 28."
+            },
+            {
+              "option": "aₙ = −9n + 109",
+              "text": "Then a₅ is right, but a₁ + a₄ would be 173. Write the terms with a₁ and d: 2a₁ + 3d = 83 and a₁ + 4d = 64. That gives d = 9 and a₁ = 28."
+            },
+            {
+              "option": "aₙ = 9n + 28",
+              "text": "Then a₅ would be 73. Write the terms with a₁ and d: 2a₁ + 3d = 83 and a₁ + 4d = 64. That gives d = 9 and a₁ = 28."
+            }
+          ],
+          "right": "aₙ = 9n + 19. Write the terms with a₁ and d: 2a₁ + 3d = 83 and a₁ + 4d = 64. That gives d = 9 and a₁ = 28."
+        }
+      ]
+    }
+  ]
+}

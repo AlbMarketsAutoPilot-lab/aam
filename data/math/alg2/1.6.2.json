@@ -1,0 +1,195 @@
+{
+  "id": "alg2-1.6.2",
+  "number": "1.6.2",
+  "name": "Solve a system of equations in three variables using substitution",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Three letters, three equations",
+      "text": "A solution of such a system is a **triple** (x, y, z) that makes all three equations true. With **substitution**, you go step by step: three letters become two, two become one.\n1. Solve one equation for one letter.\n2. Put it into the **two** others. Now there are two equations with two letters.\n3. Solve them, and go back."
+    },
+    {
+      "heading": "Example 1: Like stairs",
+      "text": "z = 20, y + z = 50 and x + y + z = 90. Start at the top: y = 30, and then x = 40.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Everything with x",
+      "text": "y = x + 10, z = 2x and x + y + z = 210. Put both in: 4x + 10 = 210. So x = 50, y = 60 and z = 100.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Put a whole side in",
+      "text": "z = x − 20 and 30x + y − 10z = 500. Use parentheses: 30x + y − 10(x − 20) = 500. That is 20x + y + 200 = 500, so 20x + y = 300. Look at the signs.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Test a triple",
+      "text": "Is (10, 20, 30) a solution of x + y + z = 60, 2x + y = 40 and y + z = 40? The third one gives 50, not 40. So it is not. All three must be true.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Solve for a letter first",
+      "text": "x + 2y − z = 100. Alone: z = x + 2y − 100. Choose a letter with 1 or −1 in front of it, then there are no fractions.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Pairs",
+      "text": "x + y = 70, y + z = 90 and x + z = 80. Add all three: 2x + 2y + 2z = 240. So x + y + z = 120. Then z = 120 − 70 = 50, x = 30 and y = 40.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: No order at all",
+      "text": "x = 90 − 2y − z, y = 2x − z and z = 2x − 30. What is x + y + z?\n1. Put z into the second one: y = 2x − 2x + 30. So y = 30.\n2. Put z into the first one: x = 90 − 2y − 2x + 30, so 3x + 2y = 120.\n3. With y = 30: 3x = 60, so x = 20.\n4. Then z = 40 − 30 = 10. Together, x + y + z = 60.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Put the letter into **both** other equations, and never back into the one it came from.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put the triple into all three equations.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- 3 letters → 2 letters → 1 letter, and back.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "A: z = −2\nB: y − 3z = −1\nC: x + 4y + 2z = −33\nWhat is x?",
+          "answer": "−1",
+          "wrong": [
+            {
+              "option": "−10",
+              "text": "That is the sum of all three. Put z = −2 into B: y + 6 = −1, so y = −7. Put both into C: x − 28 − 4 = −33, so x = −1."
+            },
+            {
+              "option": "−5",
+              "text": "Put z into C, too: 2z = −4. Put z = −2 into B: y + 6 = −1, so y = −7. Put both into C: x − 28 − 4 = −33, so x = −1."
+            },
+            {
+              "option": "1",
+              "text": "Look at the signs. Put your numbers into all equations, and check. Put z = −2 into B: y + 6 = −1, so y = −7. Put both into C: x − 28 − 4 = −33, so x = −1."
+            }
+          ],
+          "right": "−1. Put z = −2 into B: y + 6 = −1, so y = −7. Put both into C: x − 28 − 4 = −33, so x = −1."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "A: y = x + 7\nB: z = x + 1\nC: x + y + z = 23\nSolve the system. Find y.",
+          "answer": "12",
+          "wrong": [
+            {
+              "option": "−12",
+              "text": "Look at the signs. Put your numbers into all equations, and check. Put A and B into C: x + x + 7 + x + 1 = 23, so 3x + 8 = 23 and x = 5. Then y = 12."
+            },
+            {
+              "option": "6",
+              "text": "That is z. Put A and B into C: x + x + 7 + x + 1 = 23, so 3x + 8 = 23 and x = 5. Then y = 12."
+            },
+            {
+              "option": "5",
+              "text": "That is x. Put A and B into C: x + x + 7 + x + 1 = 23, so 3x + 8 = 23 and x = 5. Then y = 12."
+            }
+          ],
+          "right": "12. Put A and B into C: x + x + 7 + x + 1 = 23, so 3x + 8 = 23 and x = 5. Then y = 12."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "A: z = 2x − 4y − 7\nB: −5x − y + 2z = −4\nUse A to replace z in B. Which equation is right?",
+          "answer": "−x − 9y = 10",
+          "wrong": [
+            {
+              "option": "−x − 5y = 3",
+              "text": "Multiply every term of A by 2. −5x − y + 2(2x − 4y − 7) = −4. Multiply out, put the same letters together, and bring the number to the right side."
+            },
+            {
+              "option": "−x − 9y = −18",
+              "text": "−14 goes to the other side with the opposite sign. −5x − y + 2(2x − 4y − 7) = −4. Multiply out, put the same letters together, and bring the number to the right side."
+            },
+            {
+              "option": "−3x − 5y = 3",
+              "text": "Here z is multiplied by 2. So all of A is multiplied by it. −5x − y + 2(2x − 4y − 7) = −4. Multiply out, put the same letters together, and bring the number to the right side."
+            }
+          ],
+          "right": "−x − 9y = 10. −5x − y + 2(2x − 4y − 7) = −4. Multiply out, put the same letters together, and bring the number to the right side."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "A: y = −2x + 7\nB: 2x + 3y = 5\nC: −2x − y + z = −4\nSolve the system. What is (x, y, z)?",
+          "answer": "(4, −1, 3)",
+          "wrong": [
+            {
+              "option": "(5, −2, 3)",
+              "text": "It does not solve A. Put x in, and compare y. Put A into B: that gives x = 4. Then A gives y = −1, and C gives z = 3."
+            },
+            {
+              "option": "(4, −1, −3)",
+              "text": "It does not solve C: the left side would be −10, not −4. Put A into B: that gives x = 4. Then A gives y = −1, and C gives z = 3."
+            },
+            {
+              "option": "(4, 0, 2)",
+              "text": "It does not solve A. Put x in, and compare y. Put A into B: that gives x = 4. Then A gives y = −1, and C gives z = 3."
+            }
+          ],
+          "right": "(4, −1, 3). Put A into B: that gives x = 4. Then A gives y = −1, and C gives z = 3."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "A: x − 2y − z = −13\nB: 4x − 3y = −26\nC: x − z = −1\nWhat is z?",
+          "answer": "−1",
+          "wrong": [
+            {
+              "option": "3",
+              "text": "That is the sum of all three. Solve A for x: x = −13 + 2y + z. Put that into the other equations. The solution is x = −2, y = 6, z = −1. So z is −1."
+            },
+            {
+              "option": "6",
+              "text": "That is y. Solve A for x: x = −13 + 2y + z. Put that into the other equations. The solution is x = −2, y = 6, z = −1. So z is −1."
+            },
+            {
+              "option": "1",
+              "text": "Look at the signs. Put your numbers into all equations, and check. Solve A for x: x = −13 + 2y + z. Put that into the other equations. The solution is x = −2, y = 6, z = −1. So z is −1."
+            }
+          ],
+          "right": "−1. Solve A for x: x = −13 + 2y + z. Put that into the other equations. The solution is x = −2, y = 6, z = −1. So z is −1."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "A: x + y = −15\nB: y + z = −1\nC: x + z = 12\nFind y.",
+          "answer": "−14",
+          "wrong": [
+            {
+              "option": "−2",
+              "text": "That is the sum of all three. Solve A for x and B for z: x = −15 − y and z = −1 − y. Put both into C: −16 − 2y = 12, so y = −14."
+            },
+            {
+              "option": "−4",
+              "text": "That is the sum of all three right sides. Solve A for x and B for z: x = −15 − y and z = −1 − y. Put both into C: −16 − 2y = 12, so y = −14."
+            },
+            {
+              "option": "14",
+              "text": "Look at the signs. Put your numbers in, and check. Solve A for x and B for z: x = −15 − y and z = −1 − y. Put both into C: −16 − 2y = 12, so y = −14."
+            }
+          ],
+          "right": "−14. Solve A for x and B for z: x = −15 − y and z = −1 − y. Put both into C: −16 − 2y = 12, so y = −14."
+        }
+      ]
+    }
+  ]
+}

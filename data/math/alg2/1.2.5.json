@@ -1,0 +1,195 @@
+{
+  "id": "alg2-1.2.5",
+  "number": "1.2.5",
+  "name": "Function transformation rules",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "What happens to every point?",
+      "text": "A **transformation rule** tells where each point (x, y) goes. (x, y) → (x + 20, −3y) means: 20 is added to x, and y is multiplied by −3.\n- The first part changes x: left and right, width.\n- The second part changes y: up and down, height."
+    },
+    {
+      "heading": "Example 1: From a function to a rule",
+      "text": "g(x) = f(x − 20) + 50 moves the graph 20 to the right and 50 up. So the rule is (x, y) → (x + 20, y + 50). In the rule, the sign is the real direction.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Use a rule",
+      "text": "(x, y) → (2x − 50, −y + 10). The point (30, 40) goes to (10, −30).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: From a rule to a function",
+      "text": "(x, y) → (x/10, y − 20) makes the graph 10 times narrower and moves it 20 down. So g(x) = f(10x) − 20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Find the rule",
+      "text": "(10, 20) goes to (40, 60), and (20, 50) goes to (50, 150). x grows by 30 both times. y is multiplied by 3 both times. So the rule is (x, y) → (x + 30, 3y). One point alone is not enough.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Two rules, one after the other",
+      "text": "First (x, y) → (x + 20, 2y), then (x, y) → (3x, y − 10). Put the first result into the second rule: 3(x + 20) = 3x + 60, and 2y − 10. Together: (x, y) → (3x + 60, 2y − 10).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A range",
+      "text": "The range of f is [10, 40). The rule changes y into −2y + 100. 10 becomes 80, and 40 becomes 20. So the new range is (20, 80].",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Undo a rule that is used twice",
+      "text": "The rule (x, y) → (2x + 10, −y + 30) is used twice. A point ends at (110, 20). Where did it start?\n1. Go back once: 2x + 10 = 110 gives x = 50. −y + 30 = 20 gives y = 10.\n2. Go back again from (50, 10): 2x + 10 = 50 gives x = 20. −y + 30 = 10 gives y = 20.\n3. The start is (20, 20).",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "f(x − 20) has a minus sign, but its rule has **x + 20**.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put the point you found into the rule. Do you get the end?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- First part for x, second part for y.\n- To go back, undo the last step first.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "g(x) = −f(x + 7) − 3. Where does a point (x, y) of f go?",
+          "answer": "(x, y) → (x − 7, −y − 3)",
+          "wrong": [
+            {
+              "option": "(x, y) → (x − 7, y − 3)",
+              "text": "A minus sign in front of f changes the heights: the graph turns over the x-axis. The graph turns over the x-axis and moves 7 left and 3 down. So x becomes x − 7, and y becomes −y − 3."
+            },
+            {
+              "option": "(x, y) → (x − 7, −y + 3)",
+              "text": "The number at the end is −3: that is added to the height. The graph turns over the x-axis and moves 7 left and 3 down. So x becomes x − 7, and y becomes −y − 3."
+            },
+            {
+              "option": "(x, y) → (x + 7, −y − 3)",
+              "text": "Inside the parentheses, the move goes against the sign: x − 3 moves the graph 3 to the right. The graph turns over the x-axis and moves 7 left and 3 down. So x becomes x − 7, and y becomes −y − 3."
+            }
+          ],
+          "right": "(x, y) → (x − 7, −y − 3). The graph turns over the x-axis and moves 7 left and 3 down. So x becomes x − 7, and y becomes −y − 3."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Use the rule (x, y) → (−x − 8, 3y − 8) for the point (6, 1). Which point do you get?",
+          "answer": "(−14, −5)",
+          "wrong": [
+            {
+              "option": "(−9, 10)",
+              "text": "Here x is 6, and y is 1. Here they are switched. x: −(6) − 8 = −14. y: 3(1) − 8 = −5."
+            },
+            {
+              "option": "(−5, −14)",
+              "text": "Here x and y are switched. x: −(6) − 8 = −14. y: 3(1) − 8 = −5."
+            },
+            {
+              "option": "(−14, 5)",
+              "text": "Work out the sign of the height again. x: −(6) − 8 = −14. y: 3(1) − 8 = −5."
+            }
+          ],
+          "right": "(−14, −5). x: −(6) − 8 = −14. y: 3(1) − 8 = −5."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "The rule (x, y) → (5x, −y + 4) takes the graph of f to the graph of g. What is g(x)?",
+          "answer": "g(x) = −f(x/5) + 4",
+          "wrong": [
+            {
+              "option": "g(x) = −f(x/5) − 4",
+              "text": "4 is added to the height. Every x-value is multiplied by 5: that is x/5 inside the parentheses. The height y becomes −y + 4."
+            },
+            {
+              "option": "g(x) = f(x/5) + 4",
+              "text": "Look at the sign in front of y. Every x-value is multiplied by 5: that is x/5 inside the parentheses. The height y becomes −y + 4."
+            },
+            {
+              "option": "g(x) = −f(5x) − 4",
+              "text": "Both changes are turned around. A number inside the parentheses works on x, and the other way around: f(2x) is half as wide as f(x). Every x-value is multiplied by 5: that is x/5 inside the parentheses. The height y becomes −y + 4."
+            }
+          ],
+          "right": "g(x) = −f(x/5) + 4. Every x-value is multiplied by 5: that is x/5 inside the parentheses. The height y becomes −y + 4."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "A rule takes (3, 5) to (−2, 10) and (4, 9) to (−1, 18). Which rule fits both points?",
+          "answer": "(x, y) → (x − 5, 2y)",
+          "wrong": [
+            {
+              "option": "(x, y) → (x − 5, −2y)",
+              "text": "With this rule, (3, 5) would go to (−2, −10). Test both points: x: (3) − 5 = −2 and (4) − 5 = −1. The heights fit in the same way."
+            },
+            {
+              "option": "(x, y) → (x + 5, 2y)",
+              "text": "With this rule, (3, 5) would go to (8, 10). Test both points: x: (3) − 5 = −2 and (4) − 5 = −1. The heights fit in the same way."
+            },
+            {
+              "option": "(x, y) → (x − 5, y + 5)",
+              "text": "It fits the first point, but (4, 9) would go to (−1, 14). Test both points: x: (3) − 5 = −2 and (4) − 5 = −1. The heights fit in the same way."
+            }
+          ],
+          "right": "(x, y) → (x − 5, 2y). Test both points: x: (3) − 5 = −2 and (4) − 5 = −1. The heights fit in the same way."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "First use (x, y) → (−x + 5, y − 7), then (x, y) → (2x − 5, −y − 4). Which rule do you get for both together?",
+          "answer": "(x, y) → (−2x + 5, −y + 3)",
+          "wrong": [
+            {
+              "option": "(x, y) → (−2x, −y − 11)",
+              "text": "The second rule also works on the numbers that the first rule has added. After the first rule, the point is (−x + 5, y − 7). Put these into the second rule: x becomes −2x + 5, and y becomes −y + 3."
+            },
+            {
+              "option": "(x, y) → (2x + 5, y + 3)",
+              "text": "Look at the signs in front of x and y. After the first rule, the point is (−x + 5, y − 7). Put these into the second rule: x becomes −2x + 5, and y becomes −y + 3."
+            },
+            {
+              "option": "(x, y) → (−2x + 10, −y − 11)",
+              "text": "The order is turned around here. After the first rule, the point is (−x + 5, y − 7). Put these into the second rule: x becomes −2x + 5, and y becomes −y + 3."
+            }
+          ],
+          "right": "(x, y) → (−2x + 5, −y + 3). After the first rule, the point is (−x + 5, y − 7). Put these into the second rule: x becomes −2x + 5, and y becomes −y + 3."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "The range of f is (−3, 1]. The rule (x, y) → (2x, −y − 7) takes f to g. Which interval is the range of g?",
+          "answer": "[−8, −4)",
+          "wrong": [
+            {
+              "option": "[−1, 3)",
+              "text": "Then the number at the end is added, too. y becomes −y − 7: −3 goes to −4, and 1 goes to −8. −3 is left out, so −4 is, too."
+            },
+            {
+              "option": "(4, 8]",
+              "text": "Look at the sign of the number in front. y becomes −y − 7: −3 goes to −4, and 1 goes to −8. −3 is left out, so −4 is, too."
+            },
+            {
+              "option": "(−13, −5]",
+              "text": "That is the number for the x-values. y becomes −y − 7: −3 goes to −4, and 1 goes to −8. −3 is left out, so −4 is, too."
+            }
+          ],
+          "right": "[−8, −4). y becomes −y − 7: −3 goes to −4, and 1 goes to −8. −3 is left out, so −4 is, too."
+        }
+      ]
+    }
+  ]
+}

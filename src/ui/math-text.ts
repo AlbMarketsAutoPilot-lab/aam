@@ -72,7 +72,17 @@ const bare = (t: string) => (t[0] === "(" && partner(t, 0, 1) === t.length - 1 ?
 
 const RADICAL = '<svg viewBox="0 0 12 20" preserveAspectRatio="none" aria-hidden="true"><path d="M.8 12.4l2.3-1.3 3.3 7.4L11.6.9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></svg>';
 
-function pieces(t: string, p: Pieces): string {
+/** Algebra 2: a matrix ⟦1, 2 | 5; 3, −1 | 4⟧ (a bar before the last column) and a sum ∑[k=1;20], its limits above and below the sign. */
+function blocks(t: string, p: Pieces): string {
+  return t.replace(/⟦([^⟧]+)⟧/g, (all, m: string) => {
+    const rows = m.split(";").map((r) => r.split(/,\s+|\|/).map((c) => c.trim())), bar = m.includes("|") ? rows[0].length - 1 : -1;
+    const html = `<span class="mt-mx" role="img" aria-label="matrix, ${rows.map((r, i) => `row ${i + 1}: ${esc(r.join(", "))}`).join("; ")}" style="grid-template-columns:repeat(${rows[0].length},auto)">${rows.map((r) => r.map((c, i) => `<span${i === bar ? ' class="bar"' : ""}>${pieces(c, p)}</span>`).join("")).join("")}</span>`;
+    return p.put(html, all);
+  }).replace(/∑\[([a-z])=([^;\]]+);([^\]]+)\]/g, (all, k: string, a: string, b: string) => p.put(`<span class="mt-sum"><span class="sr">sum for ${k} from ${esc(a)} to ${esc(b)} of </span><span aria-hidden="true">${line(b)}</span><b aria-hidden="true">∑</b><span aria-hidden="true">${line(`${k} = ${a}`)}</span></span>`, all));
+}
+
+function pieces(t0: string, p: Pieces): string {
+  let t = /[⟦∑]/.test(t0) ? blocks(t0, p) : t0;
   // exponents that are no whole number, x^(2/3) and 2^(x + 1): raised, their fractions on one line
   for (let at = t.indexOf("^("); at >= 0; at = t.indexOf("^(", at + 1)) {
     const c = partner(t, at + 1, 1);

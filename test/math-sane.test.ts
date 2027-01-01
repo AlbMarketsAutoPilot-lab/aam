@@ -5,7 +5,7 @@ import { describe, expect, it } from "vitest";
 import { COURSE, inUnits, loadChapter, loadGrades, quizFor, type Question } from "../src/math/course";
 
 const RUNS = Number(process.env.SANE_RUNS ?? (process.env.MATH_ALL ? 20 : 4)), FROM = Number(process.env.SANE_FROM ?? 1);
-const GRADES = (process.env.SANE_GRADE ?? "gk,g1,g2,g3,g4,g5,g6,g7,g8,alg1").split(",");
+const GRADES = (process.env.SANE_GRADE ?? "gk,g1,g2,g3,g4,g5,g6,g7,g8,alg1,alg2").split(",");
 const E1 = "[-−(√]?(?:___|[(]|\\d)[\\d.,/ +−×÷()⁰¹²³⁴⁵⁶⁷⁸⁹⁻_]*";
 const SUPS = "⁰¹²³⁴⁵⁶⁷⁸⁹";
 const calc = (t0: string): number => {

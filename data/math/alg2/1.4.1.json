@@ -1,0 +1,195 @@
+{
+  "id": "alg2-1.4.1",
+  "number": "1.4.1",
+  "name": "Find terms of an arithmetic sequence",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Steps of the same size",
+      "text": "In an **arithmetic sequence**, every step adds the same number: the **common difference** d. a₁ is the first term, a₂ the second one, aₙ the nth one.\n- From a₁ to aₙ, there are n − 1 steps: aₙ = a₁ + (n − 1)d.\n- From one term to another, count the steps: the difference of their places."
+    },
+    {
+      "heading": "Example 1: A term in the middle",
+      "text": "a₁₁ = 200 and a₁₃ = 300. a₁₂ stands in the middle: half of 500 is 250.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Start anywhere",
+      "text": "d = 20 and a₅ = 300. From a₅ to a₅₅, there are 50 steps. So a₅₅ = 300 + 1,000 = 1,300.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Find d and the start",
+      "text": "a₄ = 200 and a₂₄ = 800. In 20 steps, the change is 600. So d = 30. Go back 3 steps: a₁ = 200 − 90 = 110.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Fill the gap",
+      "text": "100, ?, ?, ?, 500. There are 4 steps, not 3. Each one is 400 ÷ 4 = 100. So the missing numbers are 200, 300 and 400.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The sum of two terms",
+      "text": "a₆ + a₁₀ = 800. a₈ is in the middle of both, so a₈ = 400. This works for every pair with the same middle.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Fractions",
+      "text": "a₁ = 50 and a₃ = 65. d = 15/2. So a₂ = 115/2, and a₅ = 80.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: The first term past a limit",
+      "text": "a₃ = 120 and a₇ = 160. Which term is the first one greater than 1,005?\n1. d = 40 ÷ 4 = 10, and a₁ = 100.\n2. aₙ = 100 + 10(n − 1) = 10n + 90.\n3. 10n + 90 > 1,005, so n > 91.5.\n4. The first one is a₉₂ = 1,010.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "From a₅ to a₅₅, there are 50 steps, not 55.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Walk a few steps from your first term. Do you meet the terms you know?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Number of steps = difference of the places.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "In an arithmetic sequence, a₁₇ = −30 and a₂₃ = −6. What is a₂₀?",
+          "answer": "−18",
+          "wrong": [
+            {
+              "option": "−36",
+              "text": "That is the sum of the two terms. Divide it by 2. a₂₀ stands in the middle of a₁₇ and a₂₃. So it is half of their sum: (−30 − 6) ÷ 2 = −18."
+            },
+            {
+              "option": "−42",
+              "text": "Here a₂₀ stands between the two terms. a₂₀ stands in the middle of a₁₇ and a₂₃. So it is half of their sum: (−30 − 6) ÷ 2 = −18."
+            },
+            {
+              "option": "−19",
+              "text": "That is 1 too little: check your work. a₂₀ stands in the middle of a₁₇ and a₂₃. So it is half of their sum: (−30 − 6) ÷ 2 = −18."
+            }
+          ],
+          "right": "−18. a₂₀ stands in the middle of a₁₇ and a₂₃. So it is half of their sum: (−30 − 6) ÷ 2 = −18."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "An arithmetic sequence has the common difference 9, and a₇ = −10. What is a₃₅?",
+          "answer": "242",
+          "wrong": [
+            {
+              "option": "233",
+              "text": "From a₇ to a₃₅, there are 35 − 7 = 28 steps. From a₇ to a₃₅, there are 28 steps of 9: −10 + 252 = 242."
+            },
+            {
+              "option": "251",
+              "text": "From a₇ to a₃₅, there are 35 − 7 = 28 steps. From a₇ to a₃₅, there are 28 steps of 9: −10 + 252 = 242."
+            },
+            {
+              "option": "296",
+              "text": "−10 is a₇, not a₁. From a₇ to a₃₅, there are 28 steps of 9: −10 + 252 = 242."
+            }
+          ],
+          "right": "242. From a₇ to a₃₅, there are 28 steps of 9: −10 + 252 = 242."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "a₉ = −76 and a₁₃ = −120 are two terms of an arithmetic sequence. What is the common difference d?",
+          "answer": "−11",
+          "wrong": [
+            {
+              "option": "11",
+              "text": "From −76 to −120, the terms fall. From a₉ to a₁₃, there are 4 steps, and the change is −44. So d = −11."
+            },
+            {
+              "option": "12",
+              "text": "That is a₁. From a₉ to a₁₃, there are 4 steps, and the change is −44. So d = −11."
+            },
+            {
+              "option": "−10",
+              "text": "That is 1 too much: check your work. From a₉ to a₁₃, there are 4 steps, and the change is −44. So d = −11."
+            }
+          ],
+          "right": "−11. From a₉ to a₁₃, there are 4 steps, and the change is −44. So d = −11."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Which 4 numbers stand between −27 and 33, so that all 6 numbers are an arithmetic sequence?",
+          "answer": "−15, −3, 9, 21",
+          "wrong": [
+            {
+              "option": "45, 57, 69, 81",
+              "text": "These numbers would come after 33. From −27 to 33, there are 5 steps. The change is 60, so each step is 60 ÷ 5 = 12."
+            },
+            {
+              "option": "−14, −1, 12, 25",
+              "text": "The last step to 33 would not be 13. From −27 to 33, there are 5 steps. The change is 60, so each step is 60 ÷ 5 = 12."
+            },
+            {
+              "option": "−16, −5, 6, 17",
+              "text": "The last step to 33 would not be 11. From −27 to 33, there are 5 steps. The change is 60, so each step is 60 ÷ 5 = 12."
+            }
+          ],
+          "right": "−15, −3, 9, 21. From −27 to 33, there are 5 steps. The change is 60, so each step is 60 ÷ 5 = 12."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "In an arithmetic sequence, a₃ + a₅ = −22 and a₆ = −17. Find a₁.",
+          "answer": "−2",
+          "wrong": [
+            {
+              "option": "−11",
+              "text": "That is a₄, the middle term. a₄ is half of the sum: −11. From a₄ to a₆, there are 2 steps, so d = −3. Then a₁ = −11 + 9 = −2."
+            },
+            {
+              "option": "−3",
+              "text": "That is the common difference. a₄ is half of the sum: −11. From a₄ to a₆, there are 2 steps, so d = −3. Then a₁ = −11 + 9 = −2."
+            },
+            {
+              "option": "−5",
+              "text": "Count the steps again: from a₄ to a₁, there are 3. a₄ is half of the sum: −11. From a₄ to a₆, there are 2 steps, so d = −3. Then a₁ = −11 + 9 = −2."
+            }
+          ],
+          "right": "−2. a₄ is half of the sum: −11. From a₄ to a₆, there are 2 steps, so d = −3. Then a₁ = −11 + 9 = −2."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "An arithmetic sequence has a₁ = −3/2 and a₃ = 11/2. What is a₇?",
+          "answer": "39/2",
+          "wrong": [
+            {
+              "option": "23",
+              "text": "From a₃ to a₇, there are 4 steps. From a₁ to a₃, the change is 7 in 2 steps, so d = 7/2. From a₁ to a₇, there are 6 steps, which gives 39/2."
+            },
+            {
+              "option": "81/2",
+              "text": "7 is the change for 2 steps, not for one step. From a₁ to a₃, the change is 7 in 2 steps, so d = 7/2. From a₁ to a₇, there are 6 steps, which gives 39/2."
+            },
+            {
+              "option": "20",
+              "text": "That is 1/2 too much: check your work. From a₁ to a₃, the change is 7 in 2 steps, so d = 7/2. From a₁ to a₇, there are 6 steps, which gives 39/2."
+            }
+          ],
+          "right": "39/2. From a₁ to a₃, the change is 7 in 2 steps, so d = 7/2. From a₁ to a₇, there are 6 steps, which gives 39/2."
+        }
+      ]
+    }
+  ]
+}

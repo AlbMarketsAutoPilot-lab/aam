@@ -15,10 +15,11 @@ import { G6 } from "../src/math/g6";
 import { G7 } from "../src/math/g7";
 import { G8 } from "../src/math/g8";
 import { ALG1 } from "../src/math/alg1";
+import { ALG2 } from "../src/math/alg2";
 import type { IntroPart, Question } from "../src/math/course";
 
 type Ch = { id: string; intro: IntroPart[]; quiz: (rnd: () => number) => Question[] };
-const ALL: Ch[] = [...GK, ...G1, ...G2, ...G3, ...G4, ...G5, ...G6, ...G7, ...G8, ...ALG1]
+const ALL: Ch[] = [...GK, ...G1, ...G2, ...G3, ...G4, ...G5, ...G6, ...G7, ...G8, ...ALG1, ...ALG2]
   .flatMap((c): Ch[] => (c.us ? [c, { id: `${c.id}/us`, intro: c.us.intro, quiz: c.us.quiz }] : [c]));
 const RUNS = Number(process.env.GRAMMAR_RUNS ?? 40);
 

@@ -1,0 +1,8 @@
+// Algebra 2 (docs/STEP7.md), built as Algebra 1 (src/math/alg1.ts): every chapter has a generator, its pictures are drawn from its numbers,
+// and the tests work every answer out again (test/math-alg2.test.ts, test/alg2/). Each chapter goes past Algebra 1. One file per Topic:
+// src/math/alg2/tNN.ts; what several Topics use is in alg2/shared.ts. data/math/alg2/ is written by tools/math/make-gk.mjs.
+import type { GkChapter } from "./gk";
+import { CHAPTERS as T1 } from "./alg2/t01";
+import { polish } from "./grammar";
+
+export const ALG2: GkChapter[] = polish([...T1]);

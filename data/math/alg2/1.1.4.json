@@ -1,0 +1,979 @@
+{
+  "id": "alg2-1.1.4",
+  "number": "1.1.4",
+  "name": "Find the slope of a linear function",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "One number for the whole line",
+      "text": "The **slope** of a linear function is the change of f(x) divided by the change of x. It is the same between any two points."
+    },
+    {
+      "heading": "Example 1: Two values",
+      "text": "f(20) = 300 and f(50) = 900. The change of f(x) is 600, the change of x is 30. The slope is 600 ÷ 30 = 20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Look at the axes",
+      "text": "On this graph, one space up means 10. From (0, −20) to (4, 20), the height changes by 40, and x changes by 4. The slope is 10, not 1.",
+      "kind": "example",
+      "pic": {
+        "kind": "win",
+        "x": [
+          -5,
+          5
+        ],
+        "y": [
+          -50,
+          50
+        ],
+        "sy": 10,
+        "crv": [
+          [
+            [
+              -3,
+              -50
+            ],
+            [
+              -3,
+              -50
+            ],
+            [
+              -2.9,
+              -49
+            ],
+            [
+              -2.8,
+              -48
+            ],
+            [
+              -2.7,
+              -47
+            ],
+            [
+              -2.6,
+              -46
+            ],
+            [
+              -2.5,
+              -45
+            ],
+            [
+              -2.4,
+              -44
+            ],
+            [
+              -2.3,
+              -43
+            ],
+            [
+              -2.2,
+              -42
+            ],
+            [
+              -2.1,
+              -41
+            ],
+            [
+              -2,
+              -40
+            ],
+            [
+              -1.9,
+              -39
+            ],
+            [
+              -1.8,
+              -38
+            ],
+            [
+              -1.7,
+              -37
+            ],
+            [
+              -1.6,
+              -36
+            ],
+            [
+              -1.5,
+              -35
+            ],
+            [
+              -1.4,
+              -34
+            ],
+            [
+              -1.3,
+              -33
+            ],
+            [
+              -1.2,
+              -32
+            ],
+            [
+              -1.1,
+              -31
+            ],
+            [
+              -1,
+              -30
+            ],
+            [
+              -0.9,
+              -29
+            ],
+            [
+              -0.8,
+              -28
+            ],
+            [
+              -0.7,
+              -27
+            ],
+            [
+              -0.6,
+              -26
+            ],
+            [
+              -0.5,
+              -25
+            ],
+            [
+              -0.4,
+              -24
+            ],
+            [
+              -0.3,
+              -23
+            ],
+            [
+              -0.2,
+              -22
+            ],
+            [
+              -0.1,
+              -21
+            ],
+            [
+              0,
+              -20
+            ],
+            [
+              0.1,
+              -19
+            ],
+            [
+              0.2,
+              -18
+            ],
+            [
+              0.3,
+              -17
+            ],
+            [
+              0.4,
+              -16
+            ],
+            [
+              0.5,
+              -15
+            ],
+            [
+              0.6,
+              -14
+            ],
+            [
+              0.7,
+              -13
+            ],
+            [
+              0.8,
+              -12
+            ],
+            [
+              0.9,
+              -11
+            ],
+            [
+              1,
+              -10
+            ],
+            [
+              1.1,
+              -9
+            ],
+            [
+              1.2,
+              -8
+            ],
+            [
+              1.3,
+              -7
+            ],
+            [
+              1.4,
+              -6
+            ],
+            [
+              1.5,
+              -5
+            ],
+            [
+              1.6,
+              -4
+            ],
+            [
+              1.7,
+              -3
+            ],
+            [
+              1.8,
+              -2
+            ],
+            [
+              1.9,
+              -1
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2.1,
+              1
+            ],
+            [
+              2.2,
+              2
+            ],
+            [
+              2.3,
+              3
+            ],
+            [
+              2.4,
+              4
+            ],
+            [
+              2.5,
+              5
+            ],
+            [
+              2.6,
+              6
+            ],
+            [
+              2.7,
+              7
+            ],
+            [
+              2.8,
+              8
+            ],
+            [
+              2.9,
+              9
+            ],
+            [
+              3,
+              10
+            ],
+            [
+              3.1,
+              11
+            ],
+            [
+              3.2,
+              12
+            ],
+            [
+              3.3,
+              13
+            ],
+            [
+              3.4,
+              14
+            ],
+            [
+              3.5,
+              15
+            ],
+            [
+              3.6,
+              16
+            ],
+            [
+              3.7,
+              17
+            ],
+            [
+              3.8,
+              18
+            ],
+            [
+              3.9,
+              19
+            ],
+            [
+              4,
+              20
+            ],
+            [
+              4.1,
+              21
+            ],
+            [
+              4.2,
+              22
+            ],
+            [
+              4.3,
+              23
+            ],
+            [
+              4.4,
+              24
+            ],
+            [
+              4.5,
+              25
+            ],
+            [
+              4.6,
+              26
+            ],
+            [
+              4.7,
+              27
+            ],
+            [
+              4.8,
+              28
+            ],
+            [
+              4.9,
+              29
+            ],
+            [
+              5,
+              30
+            ]
+          ]
+        ],
+        "pts": [
+          [
+            0,
+            -20
+          ],
+          [
+            4,
+            20
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 3: A rule for every x",
+      "text": "f(x + 40) = f(x) + 800. So 40 steps to the right change f by 800. One step changes it by 20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Other forms",
+      "text": "f(x) = (30x + 70)/50. The whole numerator is divided by 50, so the slope is 3/5.\n20x + 50y = 700. Solve for y: 50y = −20x + 700, so the slope is −2/5.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: An unknown number",
+      "text": "The slope is 10, f(20) = k and f(50) = 4k. From 20 to 50, f grows by 300. So 4k = k + 300, and k = 100.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A new function",
+      "text": "f has the slope 20. What is the slope of g(x) = 3f(x) − 15x + 80? When x grows by 1, 3f(x) grows by 60, and 15x takes 15 away. So the slope is 45. The 80 does not change it.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: A function inside itself",
+      "text": "f is linear with a negative slope, and f(f(x)) = 100x + 180. What is f(30)?\n1. Write f(x) = mx + b. Then f(f(x)) = m(mx + b) + b.\n2. The slope is m × m = 100. It must be negative: m = −10.\n3. The number without x is −10b + b = −9b = 180. So b = −20.\n4. f(30) = −300 − 20 = −320.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Subtract in the same order above and below. And read the numbers on both axes.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Does the line rise? Then the slope is positive.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Slope = change of f(x) ÷ change of x.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "f is linear. f(9) = −11 and f(18) = −7. What is the slope of f?",
+          "answer": "4/9",
+          "wrong": [
+            {
+              "option": "−4/9",
+              "text": "From −11 to −7, f grows. f(x) changes by −7 − (−11) = 4, and x changes by 18 − 9 = 9. 4 ÷ 9 = 4/9."
+            },
+            {
+              "option": "−2/3",
+              "text": "Subtract the values. Do not add them. f(x) changes by −7 − (−11) = 4, and x changes by 18 − 9 = 9. 4 ÷ 9 = 4/9."
+            },
+            {
+              "option": "4",
+              "text": "That is the change of f(x). Divide it by the change of x, 9. f(x) changes by −7 − (−11) = 4, and x changes by 18 − 9 = 9. 4 ÷ 9 = 4/9."
+            }
+          ],
+          "right": "4/9. f(x) changes by −7 − (−11) = 4, and x changes by 18 − 9 = 9. 4 ÷ 9 = 4/9."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "What is the slope of this linear function? Look at the numbers of both axes.",
+          "answer": "10",
+          "wrong": [
+            {
+              "option": "−10",
+              "text": "From left to right, the line goes up. From (−4, −60) to (−2, −40), x changes by 2 and the height by 20. 20 ÷ 2 = 10."
+            },
+            {
+              "option": "9",
+              "text": "That is 1 too little: check your work. From (−4, −60) to (−2, −40), x changes by 2 and the height by 20. 20 ÷ 2 = 10."
+            },
+            {
+              "option": "8",
+              "text": "That is 2 too little: check your work. From (−4, −60) to (−2, −40), x changes by 2 and the height by 20. 20 ÷ 2 = 10."
+            }
+          ],
+          "right": "10. From (−4, −60) to (−2, −40), x changes by 2 and the height by 20. 20 ÷ 2 = 10.",
+          "pic": {
+            "kind": "win",
+            "x": [
+              -5,
+              5
+            ],
+            "y": [
+              -100,
+              100
+            ],
+            "sy": 20,
+            "crv": [
+              [
+                [
+                  -5,
+                  -70
+                ],
+                [
+                  -4.9,
+                  -69
+                ],
+                [
+                  -4.8,
+                  -68
+                ],
+                [
+                  -4.7,
+                  -67
+                ],
+                [
+                  -4.6,
+                  -66
+                ],
+                [
+                  -4.5,
+                  -65
+                ],
+                [
+                  -4.4,
+                  -64
+                ],
+                [
+                  -4.3,
+                  -63
+                ],
+                [
+                  -4.2,
+                  -62
+                ],
+                [
+                  -4.1,
+                  -61
+                ],
+                [
+                  -4,
+                  -60
+                ],
+                [
+                  -3.9,
+                  -59
+                ],
+                [
+                  -3.8,
+                  -58
+                ],
+                [
+                  -3.7,
+                  -57
+                ],
+                [
+                  -3.6,
+                  -56
+                ],
+                [
+                  -3.5,
+                  -55
+                ],
+                [
+                  -3.4,
+                  -54
+                ],
+                [
+                  -3.3,
+                  -53
+                ],
+                [
+                  -3.2,
+                  -52
+                ],
+                [
+                  -3.1,
+                  -51
+                ],
+                [
+                  -3,
+                  -50
+                ],
+                [
+                  -2.9,
+                  -49
+                ],
+                [
+                  -2.8,
+                  -48
+                ],
+                [
+                  -2.7,
+                  -47
+                ],
+                [
+                  -2.6,
+                  -46
+                ],
+                [
+                  -2.5,
+                  -45
+                ],
+                [
+                  -2.4,
+                  -44
+                ],
+                [
+                  -2.3,
+                  -43
+                ],
+                [
+                  -2.2,
+                  -42
+                ],
+                [
+                  -2.1,
+                  -41
+                ],
+                [
+                  -2,
+                  -40
+                ],
+                [
+                  -1.9,
+                  -39
+                ],
+                [
+                  -1.8,
+                  -38
+                ],
+                [
+                  -1.7,
+                  -37
+                ],
+                [
+                  -1.6,
+                  -36
+                ],
+                [
+                  -1.5,
+                  -35
+                ],
+                [
+                  -1.4,
+                  -34
+                ],
+                [
+                  -1.3,
+                  -33
+                ],
+                [
+                  -1.2,
+                  -32
+                ],
+                [
+                  -1.1,
+                  -31
+                ],
+                [
+                  -1,
+                  -30
+                ],
+                [
+                  -0.9,
+                  -29
+                ],
+                [
+                  -0.8,
+                  -28
+                ],
+                [
+                  -0.7,
+                  -27
+                ],
+                [
+                  -0.6,
+                  -26
+                ],
+                [
+                  -0.5,
+                  -25
+                ],
+                [
+                  -0.4,
+                  -24
+                ],
+                [
+                  -0.3,
+                  -23
+                ],
+                [
+                  -0.2,
+                  -22
+                ],
+                [
+                  -0.1,
+                  -21
+                ],
+                [
+                  0,
+                  -20
+                ],
+                [
+                  0.1,
+                  -19
+                ],
+                [
+                  0.2,
+                  -18
+                ],
+                [
+                  0.3,
+                  -17
+                ],
+                [
+                  0.4,
+                  -16
+                ],
+                [
+                  0.5,
+                  -15
+                ],
+                [
+                  0.6,
+                  -14
+                ],
+                [
+                  0.7,
+                  -13
+                ],
+                [
+                  0.8,
+                  -12
+                ],
+                [
+                  0.9,
+                  -11
+                ],
+                [
+                  1,
+                  -10
+                ],
+                [
+                  1.1,
+                  -9
+                ],
+                [
+                  1.2,
+                  -8
+                ],
+                [
+                  1.3,
+                  -7
+                ],
+                [
+                  1.4,
+                  -6
+                ],
+                [
+                  1.5,
+                  -5
+                ],
+                [
+                  1.6,
+                  -4
+                ],
+                [
+                  1.7,
+                  -3
+                ],
+                [
+                  1.8,
+                  -2
+                ],
+                [
+                  1.9,
+                  -1
+                ],
+                [
+                  2,
+                  0
+                ],
+                [
+                  2.1,
+                  1
+                ],
+                [
+                  2.2,
+                  2
+                ],
+                [
+                  2.3,
+                  3
+                ],
+                [
+                  2.4,
+                  4
+                ],
+                [
+                  2.5,
+                  5
+                ],
+                [
+                  2.6,
+                  6
+                ],
+                [
+                  2.7,
+                  7
+                ],
+                [
+                  2.8,
+                  8
+                ],
+                [
+                  2.9,
+                  9
+                ],
+                [
+                  3,
+                  10
+                ],
+                [
+                  3.1,
+                  11
+                ],
+                [
+                  3.2,
+                  12
+                ],
+                [
+                  3.3,
+                  13
+                ],
+                [
+                  3.4,
+                  14
+                ],
+                [
+                  3.5,
+                  15
+                ],
+                [
+                  3.6,
+                  16
+                ],
+                [
+                  3.7,
+                  17
+                ],
+                [
+                  3.8,
+                  18
+                ],
+                [
+                  3.9,
+                  19
+                ],
+                [
+                  4,
+                  20
+                ],
+                [
+                  4.1,
+                  21
+                ],
+                [
+                  4.2,
+                  22
+                ],
+                [
+                  4.3,
+                  23
+                ],
+                [
+                  4.4,
+                  24
+                ],
+                [
+                  4.5,
+                  25
+                ],
+                [
+                  4.6,
+                  26
+                ],
+                [
+                  4.7,
+                  27
+                ],
+                [
+                  4.8,
+                  28
+                ],
+                [
+                  4.9,
+                  29
+                ],
+                [
+                  5,
+                  30
+                ]
+              ]
+            ],
+            "pts": [
+              [
+                -4,
+                -60
+              ],
+              [
+                -2,
+                -40
+              ]
+            ]
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "For every x, f(x + 3) = f(x) + 21. f is linear. Find its slope.",
+          "answer": "7",
+          "wrong": [
+            {
+              "option": "18",
+              "text": "Divide, do not subtract. When x grows by 3, f changes by 21. 21 ÷ 3 = 7."
+            },
+            {
+              "option": "63",
+              "text": "3 units change f by 21. One unit changes it by less. When x grows by 3, f changes by 21. 21 ÷ 3 = 7."
+            },
+            {
+              "option": "21",
+              "text": "21 is the change for 3 units of x. The slope is the change for 1 unit. When x grows by 3, f changes by 21. 21 ÷ 3 = 7."
+            }
+          ],
+          "right": "7. When x grows by 3, f changes by 21. 21 ÷ 3 = 7."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "The graph of f is the line 7x − 6y = −25. What is its slope?",
+          "answer": "7/6",
+          "wrong": [
+            {
+              "option": "6/7",
+              "text": "Divide by the number in front of y, −6. Solve for y: −6y = −7x − 25. Divide by −6: the slope is 7/6."
+            },
+            {
+              "option": "−6/7",
+              "text": "Solve for y, and divide by −6. Solve for y: −6y = −7x − 25. Divide by −6: the slope is 7/6."
+            },
+            {
+              "option": "7",
+              "text": "7 stands in front of x, but y does not stand alone. Solve for y: −6y = −7x − 25. Divide by −6: the slope is 7/6."
+            }
+          ],
+          "right": "7/6. Solve for y: −6y = −7x − 25. Divide by −6: the slope is 7/6."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "The linear function f has the slope −5. f(2) = k and f(7) = 3k − 49. Find k.",
+          "answer": "12",
+          "wrong": [
+            {
+              "option": "6",
+              "text": "Subtract k: f(7) − f(2) is the change. x grows by 5, so f changes by 5 × (−5) = −25. That gives 3k − 49 = k − 25, and so k = 12."
+            },
+            {
+              "option": "−13",
+              "text": "That is f(7). x grows by 5, so f changes by 5 × (−5) = −25. That gives 3k − 49 = k − 25, and so k = 12."
+            },
+            {
+              "option": "37",
+              "text": "From 2 to 7, f falls: the change is −25. x grows by 5, so f changes by 5 × (−5) = −25. That gives 3k − 49 = k − 25, and so k = 12."
+            }
+          ],
+          "right": "12. x grows by 5, so f changes by 5 × (−5) = −25. That gives 3k − 49 = k − 25, and so k = 12."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "The slope of the linear function f is −9. Find the slope of g(x) = 5f(x) + 2x − 7.",
+          "answer": "−43",
+          "wrong": [
+            {
+              "option": "−35",
+              "text": "Only f(x) is multiplied by 5, not 2x. When x grows by 1, 5f(x) changes by 5 × (−9) = −45, and 2x changes by 2. Together: −43."
+            },
+            {
+              "option": "−7",
+              "text": "Here f(x) is multiplied by 5, so its slope is, too. When x grows by 1, 5f(x) changes by 5 × (−9) = −45, and 2x changes by 2. Together: −43."
+            },
+            {
+              "option": "−42",
+              "text": "That is 1 too much: check your work. When x grows by 1, 5f(x) changes by 5 × (−9) = −45, and 2x changes by 2. Together: −43."
+            }
+          ],
+          "right": "−43. When x grows by 1, 5f(x) changes by 5 × (−9) = −45, and 2x changes by 2. Together: −43."
+        }
+      ]
+    }
+  ]
+}

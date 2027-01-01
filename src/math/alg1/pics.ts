@@ -20,7 +20,7 @@ export const scat = (o: { nx: number; ny: number; sx: number; sy: number; x0?: n
 /** pieces of a graph with closed and open ends */
 export const pieces = (crv: [number, number][][], closed: [number, number][], opn: [number, number][], x = 5, y = 3): CountPic => ({ kind: "quad4", x, y, pts: closed.map(([a, b]) => [a, b, ""]), crv, opn }) as CountPic;
 /** half planes: the boundary line through two points, `s` 1 shaded above (or on the right), `d` dashed */
-export const half2 = (hp: { p: [[number, number], [number, number]]; s: 1 | -1; d?: 1 }[], x = 5, y = 3, more: object = {}): CountPic => ({ kind: "quad4", x, y, pts: [], hp, ...more }) as CountPic;
+export const half2 = (hp: { p: [[number, number], [number, number]]; s: 1 | -1; d?: 1; v?: [number, number, number] }[], x = 5, y = 3, more: object = {}): CountPic => ({ kind: "quad4", x, y, pts: [], hp, ...more }) as CountPic;
 type P2 = [number, number];
 type P2S = [string, string];
 /** curves in a window whose grid has the steps 1 and `sy`; `pts` are marked; a function may be NaN outside its domain */

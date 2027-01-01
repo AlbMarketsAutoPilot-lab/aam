@@ -8,7 +8,7 @@ import { sound } from "../src/math/safe";
 import { seeded } from "../src/math/seeded";
 
 const L = "\u0305", RUNS = Number(process.env.DISTINCT_RUNS ?? 25), FROM = Number(process.env.DISTINCT_FROM ?? 1);
-const GRADES = (process.env.DISTINCT_GRADE ?? "gk,g1,g2,g3,g4,g5,g6,g7,g8,alg1").split(",");
+const GRADES = (process.env.DISTINCT_GRADE ?? "gk,g1,g2,g3,g4,g5,g6,g7,g8,alg1,alg2").split(",");
 
 describe("the 4 answers show 4 different numbers", () => {
   it("knows which answers clash", () => {

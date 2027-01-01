@@ -175,7 +175,7 @@ export function findPerson(nick: string): MathPerson | null {
 }
 
 /** The grades in course order (data/math/course.json uses these ids). */
-export const GRADES = ["gk", "g1", "g2", "g3", "g4", "g5", "g6", "g7", "g8", "alg1"];
+export const GRADES = ["gk", "g1", "g2", "g3", "g4", "g5", "g6", "g7", "g8", "alg1", "alg2"];
 
 /** The grade an age suggests (5 = Kindergarten … 13 = Grade 8, and 14 or older too). Every grade is open to everyone. */
 export const gradeForAge = (age: number): string => GRADES[Math.min(8, Math.max(0, age - 5))];

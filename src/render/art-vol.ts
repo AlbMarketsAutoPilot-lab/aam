@@ -173,8 +173,9 @@ export function iline(p: ILine): string {
 // open circles (the point does not belong to the graph); a closed end of a piece of a graph is a point with the letter "".
 // Topic 4: `hp`, half planes (inequalities): the boundary line through `p`, dashed with `d`, shaded above (`s` 1; of a vertical
 // line: on its right) or below; the second one is yellow with a red line, and what both have in common is green.
+// Algebra 2 Topic 1: `v` [h, k, a] of a half plane: its boundary is the V of y = a|x − h| + k instead of a line (`p`: two points of one arm).
 // Topic 5: `sm`, a picture that is an answer: thicker curves and larger dots and open circles, so that both kinds of ends can be told apart.
-export type Quad4 = { kind: "quad4"; x: number; y: number; pts: [number, number, string][]; sc?: number; loop?: XY[]; note?: string; lns?: { p: XY[]; n?: string }[]; crv?: XY[][]; figs?: { p: XY[]; n?: string[]; c?: 1 }[]; mir?: [XY, XY]; opn?: XY[]; hp?: { p: [XY, XY]; s: 1 | -1; d?: 1 }[]; sm?: true };
+export type Quad4 = { kind: "quad4"; x: number; y: number; pts: [number, number, string][]; sc?: number; loop?: XY[]; note?: string; lns?: { p: XY[]; n?: string }[]; crv?: XY[][]; figs?: { p: XY[]; n?: string[]; c?: 1 }[]; mir?: [XY, XY]; opn?: XY[]; hp?: { p: [XY, XY]; s: 1 | -1; d?: 1; v?: [number, number, number] }[]; sm?: true };
 export function quad4(p: Quad4): string {
   const cw = 29, ch = 25, W = p.x * 2 * cw + 44, H = p.y * 2 * ch + 40, ox = W / 2, oy = H / 2, X = (v: number) => ox + v * cw, Y = (v: number) => oy - v * ch, sc = p.sc ?? 1;
   let g = "", s = "";
@@ -191,9 +192,15 @@ export function quad4(p: Quad4): string {
       f.forEach((q, k) => { const n = f[(k + 1) % f.length], u = side(q), w = side(n); if (u >= 0) sh.push(q); if (u * w < 0) { const t = u / (u - w), m: XY = [q[0] + t * (n[0] - q[0]), q[1] + t * (n[1] - q[1])]; sh.push(m); ed.push(m); } else if (u === 0) ed.push(q); });
       return sh;
     };
-    const both = p.hp.reduce((f, h) => cut(f, h), box); let ln = "";
-    p.hp.forEach((h, i) => { const ed: XY[] = [], sh = cut(box, h, ed); s += `<path d="${D(sh)}z" fill="${i ? "#ffd23f80" : "#5aa9e680"}"/>`; ln += `<path d="${D(ed)}" fill="none" stroke="${i ? C.red : C.deep}" stroke-width="3.6"${h.d ? ` stroke-dasharray="9 7"` : ""}/>`; });
-    if (p.hp.length > 1 && both.length > 2) s += `<path d="${D(both)}z" fill="#3fc46cb0"/>`;
+    // a V is two pieces, left and right of its corner, each cut by its own arm
+    type Cut = { p: [XY, XY]; s: number };
+    const parts = (h: NonNullable<Quad4["hp"]>[number]): Cut[][] => { if (!h.v) return [[h]]; const [x, y, a] = h.v; return [1, -1].map((e): Cut[] => [{ p: [[x, 0], [x, 1]], s: e }, { p: [[x, y], [x + 1, y + a * e]], s: h.s }]); };
+    const edge = (h: NonNullable<Quad4["hp"]>[number]): XY[] => {
+      const [x, y, a] = h.v!, top = a > 0 ? p.y : -p.y, arm = (e: number): XY => { const t = Math.min(e > 0 ? p.x - x : x + p.x, (top - y) / a); return [x + e * t, y + a * t]; }; return [arm(-1), [x, y], arm(1)];
+    };
+    const both = p.hp.reduce((l, h) => l.flatMap((f) => parts(h).map((cs) => cs.reduce((g2, c) => cut(g2, c), f))), [box]).filter((f) => f.length > 2); let ln = "";
+    p.hp.forEach((h, i) => { let ed: XY[] = []; const sh = h.v ? parts(h).map((cs) => cs.reduce((f, c) => cut(f, c), box)).filter((f) => f.length > 2) : [cut(box, h, ed)]; if (h.v) ed = edge(h); s += `<path d="${sh.map((f) => `${D(f)}z`).join("")}" fill="${i ? "#ffd23f" : "#5aa9e6"}${p.hp!.length > 2 ? "3d" : "80"}"/>`; ln += `<path d="${D(ed)}" fill="none" stroke="${i ? C.red : C.deep}" stroke-width="3.6"${h.d ? ` stroke-dasharray="9 7"` : ""}/>`; });
+    if (p.hp.length > 1 && both.length) s += `<path d="${both.map((f) => `${D(f)}z`).join("")}" fill="#3fc46cb0"/>`;
     s += ln;
   }
   // beside a dot without a figure: where its letter or name begins (or ends)
@@ -249,7 +256,7 @@ export function quad4(p: Quad4): string {
   for (const [x, y] of p.opn ?? []) s += `<circle cx="${f1(X(x))}" cy="${f1(Y(y))}" r="${p.sm ? 6.6 : 5}" fill="#ffffff" stroke="${C.deep}" stroke-width="${p.sm ? 3.4 : 2.8}"/>`;
   s += dots + tips;
   if (p.note) s += t17(ox, H + 14, p.note, "middle", 21);
-  return card17(W, H + (p.note ? 24 : 0), `A coordinate plane with four quadrants${p.note ? `, ${p.note}` : ""}${(p.lns ?? []).map((l) => `, a line ${l.n ?? ""} through ${l.p.map(([x, y]) => `(${z17(x * sc)}, ${z17(y * sc)})`).join(" and ")}`).join("")}${p.crv ? `, a curve through ${p.crv.map((c) => c.filter(([x, y]) => x % 1 === 0 && y % 1 === 0).map(([x, y]) => `(${z17(x * sc)}, ${z17(y * sc)})`).join(", ")).join("; ")}` : ""}${p.loop ? `, a figure with corners ${p.loop.map(([x, y]) => `(${z17(x * sc)}, ${z17(y * sc)})`).join(", ")}` : ""}${(p.figs ?? []).map((q) => `, ${q.c ? "an orange" : "a blue"} figure with corners ${q.p.map(([x, y], i) => `${q.n?.[i] ?? ""}(${z17(x * sc)}, ${z17(y * sc)})`).join(", ")}`).join("")}${p.mir ? ", a dashed mirror line" : ""}${(p.hp ?? []).map((h) => `, a ${h.d ? "dashed" : "solid"} line through ${h.p.map(([x, y]) => `(${z17(x)}, ${z17(y)})`).join(" and ")}, shaded ${h.p[0][0] === h.p[1][0] ? (h.s > 0 ? "on its right" : "on its left") : h.s > 0 ? "above" : "below"}`).join("")}${p.pts.map(([x, y, l]) => `, ${l || "a point"} at (${z17(x * sc)}, ${z17(y * sc)})`).join("")}${(p.opn ?? []).map(([x, y]) => `, an open circle at (${z17(x * sc)}, ${z17(y * sc)})`).join("")}.`, s + lab);
+  return card17(W, H + (p.note ? 24 : 0), `A coordinate plane with four quadrants${p.note ? `, ${p.note}` : ""}${(p.lns ?? []).map((l) => `, a line ${l.n ?? ""} through ${l.p.map(([x, y]) => `(${z17(x * sc)}, ${z17(y * sc)})`).join(" and ")}`).join("")}${p.crv ? `, a curve through ${p.crv.map((c) => c.filter(([x, y]) => x % 1 === 0 && y % 1 === 0).map(([x, y]) => `(${z17(x * sc)}, ${z17(y * sc)})`).join(", ")).join("; ")}` : ""}${p.loop ? `, a figure with corners ${p.loop.map(([x, y]) => `(${z17(x * sc)}, ${z17(y * sc)})`).join(", ")}` : ""}${(p.figs ?? []).map((q) => `, ${q.c ? "an orange" : "a blue"} figure with corners ${q.p.map(([x, y], i) => `${q.n?.[i] ?? ""}(${z17(x * sc)}, ${z17(y * sc)})`).join(", ")}`).join("")}${p.mir ? ", a dashed mirror line" : ""}${(p.hp ?? []).map((h) => `, a ${h.d ? "dashed" : "solid"} ${h.v ? `V with its corner at (${z17(h.v[0])}, ${z17(h.v[1])}), one arm` : "line"} through ${h.p.map(([x, y]) => `(${z17(x)}, ${z17(y)})`).join(" and ")}, shaded ${h.p[0][0] === h.p[1][0] ? (h.s > 0 ? "on its right" : "on its left") : h.s > 0 ? "above" : "below"}`).join("")}${p.pts.map(([x, y, l]) => `, ${l || "a point"} at (${z17(x * sc)}, ${z17(y * sc)})`).join("")}${(p.opn ?? []).map(([x, y]) => `, an open circle at (${z17(x * sc)}, ${z17(y * sc)})`).join("")}.`, s + lab);
 }
 // ---- Math mode M9 (Grade 6 Topic 2): three groups of numbers, one inside the other ----
 // `names`: of the outer, the middle and the inner box ("?" is a red box). `items`: a number or a letter with its box (0 is

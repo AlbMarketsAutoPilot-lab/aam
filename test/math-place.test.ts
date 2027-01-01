@@ -12,10 +12,11 @@ import { G6 } from "../src/math/g6";
 import { G7 } from "../src/math/g7";
 import { G8 } from "../src/math/g8";
 import { ALG1 } from "../src/math/alg1";
+import { ALG2 } from "../src/math/alg2";
 import { seeded } from "../src/math/gk";
 
 describe("where the right number stands among the 4", () => {
-  for (const [grade, list] of [["Grade 1", G1], ["Grade 2", G2], ["Grade 3", G3], ["Grade 4", G4], ["Grade 5", G5], ["Grade 6", G6], ["Grade 7", G7], ["Grade 8", G8], ["Algebra 1", ALG1]] as const) {
+  for (const [grade, list] of [["Grade 1", G1], ["Grade 2", G2], ["Grade 3", G3], ["Grade 4", G4], ["Grade 5", G5], ["Grade 6", G6], ["Grade 7", G7], ["Grade 8", G8], ["Algebra 1", ALG1], ["Algebra 2", ALG2]] as const) {
     it(`${grade}: each of the 4 places holds the right number in 20% to 30% of number questions`, () => {
       const place = [0, 0, 0, 0];
       // a grade with few chapters yet gets more seeds, so that it has enough number questions

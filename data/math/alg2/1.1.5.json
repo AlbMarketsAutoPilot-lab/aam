@@ -1,0 +1,1199 @@
+{
+  "id": "alg2-1.1.5",
+  "number": "1.1.5",
+  "name": "Average rate of change",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "A rate between two points",
+      "text": "A curve does not have one slope. But between two points, you can still ask: how much does f change **per unit** of x? This is the **average rate of change**:\n- change of f(x) ÷ change of x.\n- It is the slope of the straight line through the two points of the graph."
+    },
+    {
+      "heading": "Example 1: A parabola",
+      "text": "f(x) = x² on [0, 20]. f(0) = 0 and f(20) = 400. The rate is 400 ÷ 20 = 20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A trip",
+      "text": "After 4 hours, a truck has gone 250 kilometers. After 9 hours, it has gone 700 kilometers. That is 450 kilometers in 5 hours: 90 kilometers per hour between these two times.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A table",
+      "text": "A plane is 900 meters high at second 20 and 600 meters high at second 70. The height changes by −300 meters in 50 seconds: −6 meters per second.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: From the graph",
+      "text": "The line through (1, 1) and (3, 9) has the slope 4. So the average rate of x² on [1, 3] is 4.",
+      "kind": "example",
+      "pic": {
+        "kind": "win",
+        "x": [
+          -4,
+          6
+        ],
+        "y": [
+          -1,
+          10
+        ],
+        "crv": [
+          [
+            [
+              -3.162,
+              10
+            ],
+            [
+              -3.1,
+              9.61
+            ],
+            [
+              -3,
+              9
+            ],
+            [
+              -2.9,
+              8.41
+            ],
+            [
+              -2.8,
+              7.84
+            ],
+            [
+              -2.7,
+              7.29
+            ],
+            [
+              -2.6,
+              6.76
+            ],
+            [
+              -2.5,
+              6.25
+            ],
+            [
+              -2.4,
+              5.76
+            ],
+            [
+              -2.3,
+              5.29
+            ],
+            [
+              -2.2,
+              4.84
+            ],
+            [
+              -2.1,
+              4.41
+            ],
+            [
+              -2,
+              4
+            ],
+            [
+              -1.9,
+              3.61
+            ],
+            [
+              -1.8,
+              3.24
+            ],
+            [
+              -1.7,
+              2.89
+            ],
+            [
+              -1.6,
+              2.56
+            ],
+            [
+              -1.5,
+              2.25
+            ],
+            [
+              -1.4,
+              1.96
+            ],
+            [
+              -1.3,
+              1.69
+            ],
+            [
+              -1.2,
+              1.44
+            ],
+            [
+              -1.1,
+              1.21
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              -0.9,
+              0.81
+            ],
+            [
+              -0.8,
+              0.64
+            ],
+            [
+              -0.7,
+              0.49
+            ],
+            [
+              -0.6,
+              0.36
+            ],
+            [
+              -0.5,
+              0.25
+            ],
+            [
+              -0.4,
+              0.16
+            ],
+            [
+              -0.3,
+              0.09
+            ],
+            [
+              -0.2,
+              0.04
+            ],
+            [
+              -0.1,
+              0.01
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0.1,
+              0.01
+            ],
+            [
+              0.2,
+              0.04
+            ],
+            [
+              0.3,
+              0.09
+            ],
+            [
+              0.4,
+              0.16
+            ],
+            [
+              0.5,
+              0.25
+            ],
+            [
+              0.6,
+              0.36
+            ],
+            [
+              0.7,
+              0.49
+            ],
+            [
+              0.8,
+              0.64
+            ],
+            [
+              0.9,
+              0.81
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1.1,
+              1.21
+            ],
+            [
+              1.2,
+              1.44
+            ],
+            [
+              1.3,
+              1.69
+            ],
+            [
+              1.4,
+              1.96
+            ],
+            [
+              1.5,
+              2.25
+            ],
+            [
+              1.6,
+              2.56
+            ],
+            [
+              1.7,
+              2.89
+            ],
+            [
+              1.8,
+              3.24
+            ],
+            [
+              1.9,
+              3.61
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              2.1,
+              4.41
+            ],
+            [
+              2.2,
+              4.84
+            ],
+            [
+              2.3,
+              5.29
+            ],
+            [
+              2.4,
+              5.76
+            ],
+            [
+              2.5,
+              6.25
+            ],
+            [
+              2.6,
+              6.76
+            ],
+            [
+              2.7,
+              7.29
+            ],
+            [
+              2.8,
+              7.84
+            ],
+            [
+              2.9,
+              8.41
+            ],
+            [
+              3,
+              9
+            ],
+            [
+              3.1,
+              9.61
+            ],
+            [
+              3.162,
+              10
+            ]
+          ],
+          [
+            [
+              0.5,
+              -1
+            ],
+            [
+              0.5,
+              -1
+            ],
+            [
+              0.6,
+              -0.6
+            ],
+            [
+              0.7,
+              -0.2
+            ],
+            [
+              0.8,
+              0.2
+            ],
+            [
+              0.9,
+              0.6
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1.1,
+              1.4
+            ],
+            [
+              1.2,
+              1.8
+            ],
+            [
+              1.3,
+              2.2
+            ],
+            [
+              1.4,
+              2.6
+            ],
+            [
+              1.5,
+              3
+            ],
+            [
+              1.6,
+              3.4
+            ],
+            [
+              1.7,
+              3.8
+            ],
+            [
+              1.8,
+              4.2
+            ],
+            [
+              1.9,
+              4.6
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              2.1,
+              5.4
+            ],
+            [
+              2.2,
+              5.8
+            ],
+            [
+              2.3,
+              6.2
+            ],
+            [
+              2.4,
+              6.6
+            ],
+            [
+              2.5,
+              7
+            ],
+            [
+              2.6,
+              7.4
+            ],
+            [
+              2.7,
+              7.8
+            ],
+            [
+              2.8,
+              8.2
+            ],
+            [
+              2.9,
+              8.6
+            ],
+            [
+              3,
+              9
+            ],
+            [
+              3.1,
+              9.4
+            ],
+            [
+              3.2,
+              9.8
+            ],
+            [
+              3.25,
+              10
+            ]
+          ]
+        ],
+        "pts": [
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            9
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 5: Which one is faster?",
+      "text": "On [0, 10], x² has the rate 10, and 7x has the rate 7. But on [0, 5], x² has the rate 5. So it depends on the interval.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Two speeds",
+      "text": "A train goes 1 hour at 200 kilometers per hour and 4 hours at 300 kilometers per hour. That is 1,400 kilometers in 5 hours: 280 kilometers per hour. It is not the middle of the two speeds, because the times are different.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Find the end of the interval",
+      "text": "A rocket has the height h(t) = −5t² + 200t meters after t seconds. From t = 0 to t = k, the average rate is 50 meters per second. What is k?\n1. The change is −5k² + 200k. Divide it by k: −5k + 200.\n2. −5k + 200 = 50, so 5k = 150.\n3. k = 30.\nIf the interval starts at another time p, t² has the rate k + p, because k² − p² = (k − p)(k + p).",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Two rates are not added, and their middle is only right for equal times.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Is your rate negative? Then the value must have become smaller.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Average rate = change of the value ÷ change of x.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "What is the average rate of change of f(x) = −x² − 3x − 8 on the interval [1, 6]?",
+          "answer": "−10",
+          "wrong": [
+            {
+              "option": "−50",
+              "text": "That is the change of f(x). Divide it by the change of x, 5. f(1) = −12 and f(6) = −62. The change −50 divided by 5 is −10."
+            },
+            {
+              "option": "−15",
+              "text": "The rate uses both ends of the interval, not only x = 6. f(1) = −12 and f(6) = −62. The change −50 divided by 5 is −10."
+            },
+            {
+              "option": "−37",
+              "text": "That is the middle of the two values, not a rate. f(1) = −12 and f(6) = −62. The change −50 divided by 5 is −10."
+            }
+          ],
+          "right": "−10. f(1) = −12 and f(6) = −62. The change −50 divided by 5 is −10."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "3 hours after the start, a car has gone 300 kilometers. 7 hours after the start, it has gone 720 kilometers. What is its average speed between these two times?",
+          "answer": "105 kilometers per hour",
+          "wrong": [
+            {
+              "option": "84 kilometers per hour",
+              "text": "From 3 to 7 hours, there are 4 hours. The car goes 720 − 300 = 420 kilometers in 7 − 3 = 4 hours. 420 ÷ 4 = 105."
+            },
+            {
+              "option": "100 kilometers per hour",
+              "text": "That is the average speed of the first 3 hours. The car goes 720 − 300 = 420 kilometers in 7 − 3 = 4 hours. 420 ÷ 4 = 105."
+            },
+            {
+              "option": "420 kilometers per hour",
+              "text": "That is the distance. Divide it by 4 hours. The car goes 720 − 300 = 420 kilometers in 7 − 3 = 4 hours. 420 ÷ 4 = 105."
+            }
+          ],
+          "right": "105 kilometers per hour. The car goes 720 − 300 = 420 kilometers in 7 − 3 = 4 hours. 420 ÷ 4 = 105."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "The height of a drone in meters, measured every 3 seconds:\nTime: 0, 3, 6, 9, 12\nHeight: 20, 40, 50, 10, 60\nWhat is the average rate of change from second 3 to second 9?",
+          "answer": "−5 meters per second",
+          "wrong": [
+            {
+              "option": "−15 meters per second",
+              "text": "The times are 3 seconds apart, not 1 second. The height changes by 10 − 40 = −30 in 6 seconds. −30 ÷ 6 = −5."
+            },
+            {
+              "option": "−30 meters per second",
+              "text": "That is the change of the height. Divide it by 6 seconds. The height changes by 10 − 40 = −30 in 6 seconds. −30 ÷ 6 = −5."
+            },
+            {
+              "option": "5 meters per second",
+              "text": "From 40 to 10, the drone sinks. The height changes by 10 − 40 = −30 in 6 seconds. −30 ÷ 6 = −5."
+            }
+          ],
+          "right": "−5 meters per second. The height changes by 10 − 40 = −30 in 6 seconds. −30 ÷ 6 = −5."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "What is the average rate of change of f(x) = x³ − 3x from x = −3 to x = −1?",
+          "answer": "10",
+          "wrong": [
+            {
+              "option": "−16",
+              "text": "(−3)³ is −27. 2 − (−18) is the change of the value, −1 − (−3) the change of x. The rate is 10."
+            },
+            {
+              "option": "−8",
+              "text": "Subtract the two values. Do not add them. 2 − (−18) is the change of the value, −1 − (−3) the change of x. The rate is 10."
+            },
+            {
+              "option": "−10",
+              "text": "Subtract in the same order above and below. 2 − (−18) is the change of the value, −1 − (−3) the change of x. The rate is 10."
+            }
+          ],
+          "right": "10. 2 − (−18) is the change of the value, −1 − (−3) the change of x. The rate is 10."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Which function has the least average rate of change on [1, 5]?",
+          "answer": "f(x) = −7x − 7",
+          "wrong": [
+            {
+              "option": "f(x) = 2x² − 7x − 4",
+              "text": "Here the rate is 5. For this function, f(1) = −14 and f(5) = −42. The rate is −7, the least of the four."
+            },
+            {
+              "option": "f(x) = −x² + 8x + 8",
+              "text": "Here the rate is 2. For this function, f(1) = −14 and f(5) = −42. The rate is −7, the least of the four."
+            },
+            {
+              "option": "f(x) = x² + 3x + 4",
+              "text": "Here the rate is 9. For this function, f(1) = −14 and f(5) = −42. The rate is −7, the least of the four."
+            }
+          ],
+          "right": "f(x) = −7x − 7. For this function, f(1) = −14 and f(5) = −42. The rate is −7, the least of the four."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "A bus drives 2 hours at 90 kilometers per hour. Then it drives 3 hours at 110 kilometers per hour. What is its average speed on the whole trip?",
+          "answer": "102 kilometers per hour",
+          "wrong": [
+            {
+              "option": "90 kilometers per hour",
+              "text": "That is the speed of the first part only. The distance is 2 × 90 + 3 × 110 = 510 kilometers. The time is 5 hours. 510 ÷ 5 = 102."
+            },
+            {
+              "option": "98 kilometers per hour",
+              "text": "Each speed belongs to its own time. Here the two times are switched. The distance is 2 × 90 + 3 × 110 = 510 kilometers. The time is 5 hours. 510 ÷ 5 = 102."
+            },
+            {
+              "option": "110 kilometers per hour",
+              "text": "That is the speed of the second part only. The distance is 2 × 90 + 3 × 110 = 510 kilometers. The time is 5 hours. 510 ÷ 5 = 102."
+            }
+          ],
+          "right": "102 kilometers per hour. The distance is 2 × 90 + 3 × 110 = 510 kilometers. The time is 5 hours. 510 ÷ 5 = 102."
+        }
+      ]
+    }
+  ],
+  "us": {
+    "intro": [
+      {
+        "heading": "A rate between two points",
+        "text": "A curve does not have one slope. But between two points, you can still ask: how much does f change **per unit** of x? This is the **average rate of change**:\n- change of f(x) ÷ change of x.\n- It is the slope of the straight line through the two points of the graph."
+      },
+      {
+        "heading": "Example 1: A parabola",
+        "text": "f(x) = x² on [0, 20]. f(0) = 0 and f(20) = 400. The rate is 400 ÷ 20 = 20.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: A trip",
+        "text": "After 4 hours, a truck has gone 150 miles. After 9 hours, it has gone 400 miles. That is 250 miles in 5 hours: 50 miles per hour between these two times.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: A table",
+        "text": "A plane is 3,000 feet high at second 20 and 2,000 feet high at second 70. The height changes by −1,000 feet in 50 seconds: −20 feet per second.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: From the graph",
+        "text": "The line through (1, 1) and (3, 9) has the slope 4. So the average rate of x² on [1, 3] is 4.",
+        "kind": "example",
+        "pic": {
+          "kind": "win",
+          "x": [
+            -4,
+            6
+          ],
+          "y": [
+            -1,
+            10
+          ],
+          "crv": [
+            [
+              [
+                -3.162,
+                10
+              ],
+              [
+                -3.1,
+                9.61
+              ],
+              [
+                -3,
+                9
+              ],
+              [
+                -2.9,
+                8.41
+              ],
+              [
+                -2.8,
+                7.84
+              ],
+              [
+                -2.7,
+                7.29
+              ],
+              [
+                -2.6,
+                6.76
+              ],
+              [
+                -2.5,
+                6.25
+              ],
+              [
+                -2.4,
+                5.76
+              ],
+              [
+                -2.3,
+                5.29
+              ],
+              [
+                -2.2,
+                4.84
+              ],
+              [
+                -2.1,
+                4.41
+              ],
+              [
+                -2,
+                4
+              ],
+              [
+                -1.9,
+                3.61
+              ],
+              [
+                -1.8,
+                3.24
+              ],
+              [
+                -1.7,
+                2.89
+              ],
+              [
+                -1.6,
+                2.56
+              ],
+              [
+                -1.5,
+                2.25
+              ],
+              [
+                -1.4,
+                1.96
+              ],
+              [
+                -1.3,
+                1.69
+              ],
+              [
+                -1.2,
+                1.44
+              ],
+              [
+                -1.1,
+                1.21
+              ],
+              [
+                -1,
+                1
+              ],
+              [
+                -0.9,
+                0.81
+              ],
+              [
+                -0.8,
+                0.64
+              ],
+              [
+                -0.7,
+                0.49
+              ],
+              [
+                -0.6,
+                0.36
+              ],
+              [
+                -0.5,
+                0.25
+              ],
+              [
+                -0.4,
+                0.16
+              ],
+              [
+                -0.3,
+                0.09
+              ],
+              [
+                -0.2,
+                0.04
+              ],
+              [
+                -0.1,
+                0.01
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0.1,
+                0.01
+              ],
+              [
+                0.2,
+                0.04
+              ],
+              [
+                0.3,
+                0.09
+              ],
+              [
+                0.4,
+                0.16
+              ],
+              [
+                0.5,
+                0.25
+              ],
+              [
+                0.6,
+                0.36
+              ],
+              [
+                0.7,
+                0.49
+              ],
+              [
+                0.8,
+                0.64
+              ],
+              [
+                0.9,
+                0.81
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1.1,
+                1.21
+              ],
+              [
+                1.2,
+                1.44
+              ],
+              [
+                1.3,
+                1.69
+              ],
+              [
+                1.4,
+                1.96
+              ],
+              [
+                1.5,
+                2.25
+              ],
+              [
+                1.6,
+                2.56
+              ],
+              [
+                1.7,
+                2.89
+              ],
+              [
+                1.8,
+                3.24
+              ],
+              [
+                1.9,
+                3.61
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                2.1,
+                4.41
+              ],
+              [
+                2.2,
+                4.84
+              ],
+              [
+                2.3,
+                5.29
+              ],
+              [
+                2.4,
+                5.76
+              ],
+              [
+                2.5,
+                6.25
+              ],
+              [
+                2.6,
+                6.76
+              ],
+              [
+                2.7,
+                7.29
+              ],
+              [
+                2.8,
+                7.84
+              ],
+              [
+                2.9,
+                8.41
+              ],
+              [
+                3,
+                9
+              ],
+              [
+                3.1,
+                9.61
+              ],
+              [
+                3.162,
+                10
+              ]
+            ],
+            [
+              [
+                0.5,
+                -1
+              ],
+              [
+                0.5,
+                -1
+              ],
+              [
+                0.6,
+                -0.6
+              ],
+              [
+                0.7,
+                -0.2
+              ],
+              [
+                0.8,
+                0.2
+              ],
+              [
+                0.9,
+                0.6
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1.1,
+                1.4
+              ],
+              [
+                1.2,
+                1.8
+              ],
+              [
+                1.3,
+                2.2
+              ],
+              [
+                1.4,
+                2.6
+              ],
+              [
+                1.5,
+                3
+              ],
+              [
+                1.6,
+                3.4
+              ],
+              [
+                1.7,
+                3.8
+              ],
+              [
+                1.8,
+                4.2
+              ],
+              [
+                1.9,
+                4.6
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                2.1,
+                5.4
+              ],
+              [
+                2.2,
+                5.8
+              ],
+              [
+                2.3,
+                6.2
+              ],
+              [
+                2.4,
+                6.6
+              ],
+              [
+                2.5,
+                7
+              ],
+              [
+                2.6,
+                7.4
+              ],
+              [
+                2.7,
+                7.8
+              ],
+              [
+                2.8,
+                8.2
+              ],
+              [
+                2.9,
+                8.6
+              ],
+              [
+                3,
+                9
+              ],
+              [
+                3.1,
+                9.4
+              ],
+              [
+                3.2,
+                9.8
+              ],
+              [
+                3.25,
+                10
+              ]
+            ]
+          ],
+          "pts": [
+            [
+              1,
+              1
+            ],
+            [
+              3,
+              9
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Example 5: Which one is faster?",
+        "text": "On [0, 10], x² has the rate 10, and 7x has the rate 7. But on [0, 5], x² has the rate 5. So it depends on the interval.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 6: Two speeds",
+        "text": "A train goes 1 hour at 120 miles per hour and 4 hours at 200 miles per hour. That is 920 miles in 5 hours: 184 miles per hour. It is not the middle of the two speeds, because the times are different.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 7: Find the end of the interval",
+        "text": "A rocket has the height h(t) = −16t² + 640t feet after t seconds. From t = 0 to t = k, the average rate is 160 feet per second. What is k?\n1. The change is −16k² + 640k. Divide it by k: −16k + 640.\n2. −16k + 640 = 160, so 16k = 480.\n3. k = 30.\nIf the interval starts at another time p, t² has the rate k + p, because k² − p² = (k − p)(k + p).",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "Two rates are not added, and their middle is only right for equal times.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Is your rate negative? Then the value must have become smaller.",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Average rate = change of the value ÷ change of x.",
+        "kind": "sum"
+      }
+    ],
+    "sets": [
+      {
+        "questions": [
+          {
+            "level": "easy",
+            "points": 1,
+            "question": "What is the average rate of change of f(x) = 2x² + 4x + 4 on the interval [−4, 1]?",
+            "answer": "−2",
+            "wrong": [
+              {
+                "option": "−10",
+                "text": "That is the change of f(x). Divide it by the change of x, 5. f(−4) = 20 and f(1) = 10. The change −10 divided by 5 is −2."
+              },
+              {
+                "option": "6",
+                "text": "Subtract the two values. Do not add them. f(−4) = 20 and f(1) = 10. The change −10 divided by 5 is −2."
+              },
+              {
+                "option": "15",
+                "text": "That is the middle of the two values, not a rate. f(−4) = 20 and f(1) = 10. The change −10 divided by 5 is −2."
+              }
+            ],
+            "right": "−2. f(−4) = 20 and f(1) = 10. The change −10 divided by 5 is −2."
+          },
+          {
+            "level": "easy",
+            "points": 1,
+            "question": "One hour after the start, a car has gone 65 miles. 5 hours after the start, it has gone 265 miles. How fast was it on average between these two times?",
+            "answer": "50 miles per hour",
+            "wrong": [
+              {
+                "option": "53 miles per hour",
+                "text": "That is the average speed of the whole trip. Here only the time from 1 to 5 hours counts. The car goes 265 − 65 = 200 miles in 5 − 1 = 4 hours. 200 ÷ 4 = 50."
+              },
+              {
+                "option": "65 miles per hour",
+                "text": "That is the average speed of the first hour. The car goes 265 − 65 = 200 miles in 5 − 1 = 4 hours. 200 ÷ 4 = 50."
+              },
+              {
+                "option": "200 miles per hour",
+                "text": "That is the distance. Divide it by 4 hours. The car goes 265 − 65 = 200 miles in 5 − 1 = 4 hours. 200 ÷ 4 = 50."
+              }
+            ],
+            "right": "50 miles per hour. The car goes 265 − 65 = 200 miles in 5 − 1 = 4 hours. 200 ÷ 4 = 50."
+          },
+          {
+            "level": "medium",
+            "points": 3,
+            "question": "The height of a drone in feet, measured every 2 seconds:\nTime: 0, 2, 4, 6, 8\nHeight: 90, 105, 70, 100, 145\nWhat is the average rate of change from second 0 to second 4?",
+            "answer": "−5 feet per second",
+            "wrong": [
+              {
+                "option": "−10 feet per second",
+                "text": "The times are 2 seconds apart, not 1 second. The height changes by 70 − 90 = −20 in 4 seconds. −20 ÷ 4 = −5."
+              },
+              {
+                "option": "5 feet per second",
+                "text": "From 90 to 70, the drone sinks. The height changes by 70 − 90 = −20 in 4 seconds. −20 ÷ 4 = −5."
+              },
+              {
+                "option": "−4 feet per second",
+                "text": "That is 1 foot per second too much: check your work. The height changes by 70 − 90 = −20 in 4 seconds. −20 ÷ 4 = −5."
+              }
+            ],
+            "right": "−5 feet per second. The height changes by 70 − 90 = −20 in 4 seconds. −20 ÷ 4 = −5."
+          },
+          {
+            "level": "medium",
+            "points": 3,
+            "question": "What is the average rate of change of f(x) = −5|x + 5| + 4 from x = −8 to x = −1?",
+            "answer": "−5/7",
+            "wrong": [
+              {
+                "option": "−5",
+                "text": "That is the slope right of the corner. The interval begins left of it. −16 − (−11) is the change of the value, −1 − (−8) the change of x. The rate is −5/7."
+              },
+              {
+                "option": "−6/7",
+                "text": "That is 1/7 too little: check your work. −16 − (−11) is the change of the value, −1 − (−8) the change of x. The rate is −5/7."
+              },
+              {
+                "option": "5/7",
+                "text": "Subtract in the same order above and below. −16 − (−11) is the change of the value, −1 − (−8) the change of x. The rate is −5/7."
+              }
+            ],
+            "right": "−5/7. −16 − (−11) is the change of the value, −1 − (−8) the change of x. The rate is −5/7."
+          },
+          {
+            "level": "hard",
+            "points": 6,
+            "question": "Which function has the least average rate of change on [2, 6]?",
+            "answer": "f(x) = −x² + 9x − 2",
+            "wrong": [
+              {
+                "option": "f(x) = 4x − 6",
+                "text": "Here the rate is 4. For this function, f(2) = 12 and f(6) = 16. The rate is 1, the least of the four."
+              },
+              {
+                "option": "f(x) = x² − 2x + 3",
+                "text": "Here the rate is 6. For this function, f(2) = 12 and f(6) = 16. The rate is 1, the least of the four."
+              },
+              {
+                "option": "f(x) = 2x² − 8x + 9",
+                "text": "Here the rate is 8. For this function, f(2) = 12 and f(6) = 16. The rate is 1, the least of the four."
+              }
+            ],
+            "right": "f(x) = −x² + 9x − 2. For this function, f(2) = 12 and f(6) = 16. The rate is 1, the least of the four."
+          },
+          {
+            "level": "hard",
+            "points": 6,
+            "question": "A bus drives 3 hours at 35 miles per hour. Then it drives 2 hours at 65 miles per hour. What is its average speed on the whole trip?",
+            "answer": "47 miles per hour",
+            "wrong": [
+              {
+                "option": "35 miles per hour",
+                "text": "That is the speed of the first part only. The distance is 3 × 35 + 2 × 65 = 235 miles. The time is 5 hours. 235 ÷ 5 = 47."
+              },
+              {
+                "option": "50 miles per hour",
+                "text": "The two parts do not take the same time. So do not take the middle of the two speeds. The distance is 3 × 35 + 2 × 65 = 235 miles. The time is 5 hours. 235 ÷ 5 = 47."
+              },
+              {
+                "option": "100 miles per hour",
+                "text": "Speeds of two parts are not added. The distance is 3 × 35 + 2 × 65 = 235 miles. The time is 5 hours. 235 ÷ 5 = 47."
+              }
+            ],
+            "right": "47 miles per hour. The distance is 3 × 35 + 2 × 65 = 235 miles. The time is 5 hours. 235 ÷ 5 = 47."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "id": "alg2-1.7.1",
+  "number": "1.7.1",
+  "name": "Solve a system of equations using augmented matrices",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Only the numbers",
+      "text": "An **augmented matrix** is a system without its letters. Each equation is a row, each letter has its column, and the right sides stand behind the bar.\n20x + 30y = 800 and 10x − 50y = 700 become\n⟦20, 30 | 800; 10, −50 | 700⟧\nThree **row steps** do not change the solution:\n- switch two rows;\n- multiply or divide a row by a number that is not 0;\n- add a multiple of one row to another one."
+    },
+    {
+      "heading": "Example 1: Order and zeros",
+      "text": "50y + x = 90 and 30x = 20y. First put them in order: x + 50y = 90 and 30x − 20y = 0. If a letter is missing, its number is 0.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: The goal",
+      "text": "⟦1, 0 | 40; 0, 1 | 70⟧\nThe first row says x = 40, the second one y = 70.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A row step",
+      "text": "⟦1, 20 | 30; 50, 10 | 90⟧\nR₂ − 50R₁ means: row 2 minus 50 times row 1. The new row 2 is 0, −990 | −1,410. Row 1 stays.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Make a 0",
+      "text": "Row 1 starts with 1, and row 2 with 80. So R₂ − 80R₁ makes the first number of row 2 a 0. If row 2 starts with −80, use R₂ + 80R₁.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Stairs",
+      "text": "⟦1, 10, 20 | 900; 0, 1, 30 | 950; 0, 0, 1 | 30⟧\nStart at the bottom: z = 30. Then y + 900 = 950, so y = 50. Then x + 500 + 600 = 900, so x = −200.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Special rows",
+      "text": "0, 0 | 0 says nothing new: there are infinitely many solutions. 0, 0 | 50 says that 0 is 50: there is no solution.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Find the mistake",
+      "text": "Start: ⟦1, 20 | 90; 10, 250 | 1,000⟧\nStep 1, R₂ − 10R₁: ⟦1, 20 | 90; 0, 50 | 100⟧\nStep 2, R₂ ÷ 50: ⟦1, 20 | 90; 0, 1 | 2⟧\nStep 3, R₁ − 20R₂: ⟦1, 0 | 70; 0, 1 | 2⟧\n1. Step 1: 250 − 200 = 50 and 1,000 − 900 = 100. Right.\n2. Step 2: 100 ÷ 50 = 2. Right.\n3. Step 3: 90 − 40 = 50, not 70. So step 3 is wrong, and x = 50.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A row step changes **every** number of the row, also the one behind the bar.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put the solution into the first matrix, row by row.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Make 0s below, then 1s, then 0s above.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "A: −3x − 6y = −4\nB: 6y − 7x = −11\nHow do you write this system as an augmented matrix?",
+          "answer": "⟦−3, −6 | −4; −7, 6 | −11⟧",
+          "wrong": [
+            {
+              "option": "⟦−3, −6 | −4; 6, −7 | −11⟧",
+              "text": "In B, y stands first. But the first column is for x. Bring both equations into the form \"x, then y, then the number\": −3x − 6y = −4 and −7x + 6y = −11. Each one is a row."
+            },
+            {
+              "option": "⟦−6, −3 | −4; −7, 6 | −11⟧",
+              "text": "In the first row, the numbers of x and y are switched. Bring both equations into the form \"x, then y, then the number\": −3x − 6y = −4 and −7x + 6y = −11. Each one is a row."
+            },
+            {
+              "option": "⟦−3, −7 | −4; −6, 6 | −11⟧",
+              "text": "Each equation is a row, not a column. Bring both equations into the form \"x, then y, then the number\": −3x − 6y = −4 and −7x + 6y = −11. Each one is a row."
+            }
+          ],
+          "right": "⟦−3, −6 | −4; −7, 6 | −11⟧. Bring both equations into the form \"x, then y, then the number\": −3x − 6y = −4 and −7x + 6y = −11. Each one is a row."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "⟦1, 0 | −3; 0, 1 | −4⟧\nThe row steps are finished. What is the solution?",
+          "answer": "x = −3, y = −4",
+          "wrong": [
+            {
+              "option": "x = −4, y = −3",
+              "text": "The first row belongs to x. Each row has a single 1. The first row says x = −3, the second one y = −4."
+            },
+            {
+              "option": "x = 1, y = 1",
+              "text": "The 1s are the numbers in front of the letters. The solution stands behind the bar. Each row has a single 1. The first row says x = −3, the second one y = −4."
+            },
+            {
+              "option": "x = −2, y = −4",
+              "text": "The 1 in the first row stands in front of x. It is not added. Each row has a single 1. The first row says x = −3, the second one y = −4."
+            }
+          ],
+          "right": "x = −3, y = −4. Each row has a single 1. The first row says x = −3, the second one y = −4."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "⟦−5, −1 | 4; −2, 5 | 4⟧\nReplace row 2 by R₂ − 3R₁. Which matrix do you get?",
+          "answer": "⟦−5, −1 | 4; 13, 8 | −8⟧",
+          "wrong": [
+            {
+              "option": "⟦−5, −1 | 4; 3, 6 | 0⟧",
+              "text": "Each number of row 1 is multiplied by 3 first. Work out row 2 number by number. The first one is −2 − 3 × (−5) = 13. All other rows stay."
+            },
+            {
+              "option": "⟦−5, −1 | 4; −17, 2 | 16⟧",
+              "text": "The step is R₂ − 3R₁. Look at its sign. Work out row 2 number by number. The first one is −2 − 3 × (−5) = 13. All other rows stay."
+            },
+            {
+              "option": "⟦−5, −1 | 4; 13, 8 | 4⟧",
+              "text": "The number behind the bar changes, too. Work out row 2 number by number. The first one is −2 − 3 × (−5) = 13. All other rows stay."
+            }
+          ],
+          "right": "⟦−5, −1 | 4; 13, 8 | −8⟧. Work out row 2 number by number. The first one is −2 − 3 × (−5) = 13. All other rows stay."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "⟦2, 7 | 4; −4, 3 | −4⟧\nWhich step makes the first number of row 2 a 0?",
+          "answer": "R₂ + 2R₁",
+          "wrong": [
+            {
+              "option": "R₁ + 2R₂",
+              "text": "That would change row 1, not the row with the wrong number. Row 1 starts with 2, and row 2 with −4. −4 + 2 × 2 = 0."
+            },
+            {
+              "option": "R₂ − R₁",
+              "text": "That gives −6, not 0. Row 1 starts with 2, and row 2 with −4. −4 + 2 × 2 = 0."
+            },
+            {
+              "option": "R₂ − 2R₁",
+              "text": "That gives −4 − 2 × 2 = −8, not 0. Row 1 starts with 2, and row 2 with −4. −4 + 2 × 2 = 0."
+            }
+          ],
+          "right": "R₂ + 2R₁. Row 1 starts with 2, and row 2 with −4. −4 + 2 × 2 = 0."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "⟦1, −4, 1 | −10; 0, 1, −3 | −11; 0, 0, 3 | 15⟧\nWhat is y?",
+          "answer": "4",
+          "wrong": [
+            {
+              "option": "1",
+              "text": "That is x. Row 3 gives z = 5. Row 2 says y − 3z = −11, so y = 4."
+            },
+            {
+              "option": "10",
+              "text": "That is the sum of all three. Row 3 gives z = 5. Row 2 says y − 3z = −11, so y = 4."
+            },
+            {
+              "option": "34",
+              "text": "Divide row 3 by 3 first: z = 5. Row 3 gives z = 5. Row 2 says y − 3z = −11, so y = 4."
+            }
+          ],
+          "right": "4. Row 3 gives z = 5. Row 2 says y − 3z = −11, so y = 4."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "⟦−5, 3 | −27; −4, −5 | −29⟧\nSolve the system with row steps. What is the solution?",
+          "answer": "x = 6, y = 1",
+          "wrong": [
+            {
+              "option": "x = 1, y = 6",
+              "text": "Put it into row 1: that gives 13, not −27. Row 1 says −5x + 3y = −27, and row 2 says −4x − 5y = −29. Row steps lead to ⟦1, 0 | 6; 0, 1 | 1⟧."
+            },
+            {
+              "option": "x = −6, y = 1",
+              "text": "Put it into row 1: that gives 33, not −27. Row 1 says −5x + 3y = −27, and row 2 says −4x − 5y = −29. Row steps lead to ⟦1, 0 | 6; 0, 1 | 1⟧."
+            },
+            {
+              "option": "x = 7, y = 1",
+              "text": "Put it into row 1: that gives −32, not −27. Row 1 says −5x + 3y = −27, and row 2 says −4x − 5y = −29. Row steps lead to ⟦1, 0 | 6; 0, 1 | 1⟧."
+            }
+          ],
+          "right": "x = 6, y = 1. Row 1 says −5x + 3y = −27, and row 2 says −4x − 5y = −29. Row steps lead to ⟦1, 0 | 6; 0, 1 | 1⟧."
+        }
+      ]
+    }
+  ]
+}

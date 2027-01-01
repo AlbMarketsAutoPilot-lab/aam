@@ -1,0 +1,195 @@
+{
+  "id": "alg2-1.6.1",
+  "number": "1.6.1",
+  "name": "Solve a system of equations using any method",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Choose the way that fits",
+      "text": "A **system** of two equations can be solved by **graphing**, **substitution** or **elimination**. Look at the equations before you start.\n- A letter stands alone: substitution.\n- Equal or opposite numbers in front of a letter: add or subtract.\n- Fractions, decimals or parentheses: clean up first."
+    },
+    {
+      "heading": "Example 1: Remove the fractions",
+      "text": "x/20 + y/30 = 10. Multiply everything by 60: 3x + 2y = 600. The right side is multiplied, too.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Remove the parentheses",
+      "text": "5(x − 10) + y = 200 becomes 5x + y = 250.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Remove the decimals",
+      "text": "0.25x + 0.5y = 40. Multiply by 100: 25x + 50y = 4,000. Divide by 25: x + 2y = 160.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A shortcut",
+      "text": "20x + 30y = 800 and 30x + 20y = 700. What is x + y? Add the equations: 50x + 50y = 1,500. So x + y = 30. You do not need x and y alone.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Unknown numbers",
+      "text": "ax + by = 110 and bx + ay = 130 have the solution (50, 10). Put it in: 50a + 10b = 110 and 50b + 10a = 130. That gives a = 7/4 and b = 9/4.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: None or infinitely many",
+      "text": "20x + 30y = 50 and 40x + 60y = c. The left side of the second one is 2 times the first one.\n- c = 100: the same line, infinitely many solutions.\n- Any other c: two parallel lines, no solution.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: A letter in front of x and y",
+      "text": "kx + 50y = 70 and 18x + ky = 42. For which k is there no solution?\n1. The numbers of x and y need the same ratio: k × k = 50 × 18 = 900.\n2. So k = 30 or k = −30.\n3. k = 30: 30x + 50y = 70 and 18x + 30y = 42. The first one is 5/3 times the second one, also on the right side. So there are infinitely many solutions.\n4. k = −30: the left sides fit, but the right sides do not. So there is no solution for k = −30.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "What you do to an equation, do to **both sides** and every term.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put x and y into both equations as they were at the start.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Clean up, choose a way, solve, test.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Which equation is the same as x/6 + y/8 = −8, without fractions?",
+          "answer": "4x + 3y = −192",
+          "wrong": [
+            {
+              "option": "24x + 24y = −192",
+              "text": "Divide by the denominators, too. Multiply each part by 24: 24 ÷ 6 = 4, 24 ÷ 8 = 3, and 24 × (−8) = −192."
+            },
+            {
+              "option": "3x + 4y = −192",
+              "text": "The numbers in front of x and y are switched. Multiply each part by 24: 24 ÷ 6 = 4, 24 ÷ 8 = 3, and 24 × (−8) = −192."
+            },
+            {
+              "option": "4x + 3y = −8",
+              "text": "The right side is multiplied by 24, too. Multiply each part by 24: 24 ÷ 6 = 4, 24 ÷ 8 = 3, and 24 × (−8) = −192."
+            }
+          ],
+          "right": "4x + 3y = −192. Multiply each part by 24: 24 ÷ 6 = 4, 24 ÷ 8 = 3, and 24 × (−8) = −192."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "A: 3(x − 6) + y = −14\nB: 4x + 3(y + 2) = 23\nWhat is x?",
+          "answer": "−1",
+          "wrong": [
+            {
+              "option": "1",
+              "text": "Look at the signs. Put your numbers in, and check. Multiply out: 3x + y = 4 and 4x + 3y = 17. The solution is x = −1, y = 7. x is −1."
+            },
+            {
+              "option": "6",
+              "text": "That is the sum of x and y. Multiply out: 3x + y = 4 and 4x + 3y = 17. The solution is x = −1, y = 7. x is −1."
+            },
+            {
+              "option": "7",
+              "text": "That is y. Multiply out: 3x + y = 4 and 4x + 3y = 17. The solution is x = −1, y = 7. x is −1."
+            }
+          ],
+          "right": "−1. Multiply out: 3x + y = 4 and 4x + 3y = 17. The solution is x = −1, y = 7. x is −1."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "A: 0.2x + 0.9y = 11.9\nB: 0.7x − 0.3y = 3.7\nWhat is x?",
+          "answer": "10",
+          "wrong": [
+            {
+              "option": "1",
+              "text": "Multiply both sides of an equation by 10, not only one side. Multiply both equations by 10: 2x + 9y = 119 and 7x − 3y = 37. The solution is x = 10, y = 11. x is 10."
+            },
+            {
+              "option": "9",
+              "text": "That is 1 too little: check your work. Multiply both equations by 10: 2x + 9y = 119 and 7x − 3y = 37. The solution is x = 10, y = 11. x is 10."
+            },
+            {
+              "option": "21",
+              "text": "That is the sum of x and y. Multiply both equations by 10: 2x + 9y = 119 and 7x − 3y = 37. The solution is x = 10, y = 11. x is 10."
+            }
+          ],
+          "right": "10. Multiply both equations by 10: 2x + 9y = 119 and 7x − 3y = 37. The solution is x = 10, y = 11. x is 10."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "A: 7x + 3y = 39\nB: 3x + 7y = 51\nFind the value of x + y.",
+          "answer": "9",
+          "wrong": [
+            {
+              "option": "−3",
+              "text": "That is x − y. Add the two equations: 10x + 10y = 90. Divide by 10: x + y = 9."
+            },
+            {
+              "option": "−9",
+              "text": "The number is right, but its sign is wrong. Add the two equations: 10x + 10y = 90. Divide by 10: x + y = 9."
+            },
+            {
+              "option": "90",
+              "text": "That is 10(x + y). Divide by 10. Add the two equations: 10x + 10y = 90. Divide by 10: x + y = 9."
+            }
+          ],
+          "right": "9. Add the two equations: 10x + 10y = 90. Divide by 10: x + y = 9."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "A: ax + by = −2\nB: bx − ay = −24\nThe solution is (5, −2). What is a?",
+          "answer": "−2",
+          "wrong": [
+            {
+              "option": "5",
+              "text": "That is x. The question asks for the letter a. Put x = 5 and y = −2 in: 5a − 2b = −2 and 2a + 5b = −24. That gives a = −2 and b = −4."
+            },
+            {
+              "option": "2",
+              "text": "Look at the signs. Put your numbers in, and check. Put x = 5 and y = −2 in: 5a − 2b = −2 and 2a + 5b = −24. That gives a = −2 and b = −4."
+            },
+            {
+              "option": "−1",
+              "text": "That is 1 too much: check your work. Put x = 5 and y = −2 in: 5a − 2b = −2 and 2a + 5b = −24. That gives a = −2 and b = −4."
+            }
+          ],
+          "right": "−2. Put x = 5 and y = −2 in: 5a − 2b = −2 and 2a + 5b = −24. That gives a = −2 and b = −4."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "A: 5x + 3y = 7\nB: kx − 6y = −14\nFor which k does this system have infinitely many solutions?",
+          "answer": "−10",
+          "wrong": [
+            {
+              "option": "−11",
+              "text": "That is 1 too little: check your work. Both equations must be the same line. Compare the other numbers: B is −2 times A. So k = −2 × 5 = −10."
+            },
+            {
+              "option": "−12",
+              "text": "That is 2 too little: check your work. Both equations must be the same line. Compare the other numbers: B is −2 times A. So k = −2 × 5 = −10."
+            },
+            {
+              "option": "−13",
+              "text": "That is 3 too little: check your work. Both equations must be the same line. Compare the other numbers: B is −2 times A. So k = −2 × 5 = −10."
+            }
+          ],
+          "right": "−10. Both equations must be the same line. Compare the other numbers: B is −2 times A. So k = −2 × 5 = −10."
+        }
+      ]
+    }
+  ]
+}

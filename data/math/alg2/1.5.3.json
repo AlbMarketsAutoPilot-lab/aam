@@ -1,0 +1,490 @@
+{
+  "id": "alg2-1.5.3",
+  "number": "1.5.3",
+  "name": "Solve systems of linear and absolute value inequalities by graphing",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "A V as a border",
+      "text": "y ≥ a|x − h| + k is the region **above** a V, y ≤ a|x − h| + k the region below it. Together with a line, you get a system. Its solutions are in the part that both have in common."
+    },
+    {
+      "heading": "Example 1: Above a V",
+      "text": "y ≥ |x − 1| − 2. The corner is (1, −2), the V opens up, and the region is above it. The border is solid.",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 5,
+        "pts": [],
+        "hp": [
+          {
+            "p": [
+              [
+                1,
+                -2
+              ],
+              [
+                2,
+                -1
+              ]
+            ],
+            "s": 1,
+            "v": [
+              1,
+              -2,
+              1
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: A V and a line",
+      "text": "y ≥ |x − 1| − 2 and y < 2. Green is above the V and below the dashed line.",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 5,
+        "pts": [],
+        "hp": [
+          {
+            "p": [
+              [
+                1,
+                -2
+              ],
+              [
+                2,
+                -1
+              ]
+            ],
+            "s": 1,
+            "v": [
+              1,
+              -2,
+              1
+            ]
+          },
+          {
+            "p": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "s": -1,
+            "d": 1
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Example 3: Test a point",
+      "text": "Does (25, 60) solve y > 2|x − 20| + 30 and y < x + 40? The V has the height 2 × 5 + 30 = 40 at x = 25, and 60 is greater. The line has the height 65, and 60 is less. So it solves both.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: From the picture to the system",
+      "text": "Read the corner first. Then see where the V opens, which side is green, and if the borders are dashed.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The area",
+      "text": "y ≥ 2|x − 50| + 10 and y ≤ 70. The corner has the height 10, so the triangle is 60 high. 2|x − 50| = 60 gives x = 20 and x = 80, so it is 60 wide. The area is 60 × 60 ÷ 2 = 1,800.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: How far does the region go?",
+      "text": "y ≥ 3|x − 20| and y ≤ x + 20. The right arm meets the line where 3(x − 20) = x + 20: x = 40. The left arm: −3(x − 20) = x + 20 gives x = 10. So x goes from 10 to 40.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Count the points",
+      "text": "x and y are whole numbers. How many points solve y ≥ 10|x − 30| + 20 and y ≤ 50?\n1. At x = 30, y goes from 20 to 50: 31 points.\n2. At x = 31 and x = 29, y goes from 30 to 50: 21 points each.\n3. 2 away from the corner, y goes from 40 to 50: 11 points each.\n4. 3 away, only y = 50 is left: 1 point each.\n5. Together: 31 + 2 × 33 = 97.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "With < or >, the points **on** the border do not count.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put the corner and one more point of your region into both inequalities.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Corner, direction, side, kind of the border.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Which inequality does this picture show?",
+          "answer": "y ≤ 2|x + 3| − 1",
+          "wrong": [
+            {
+              "option": "y ≤ 2|x + 3| + 1",
+              "text": "The corner of the V is (−3, −1). Look at its height. The corner of the V is (−3, −1), and it opens up. The region is below it, and the border is solid."
+            },
+            {
+              "option": "y ≤ −2|x + 3| − 1",
+              "text": "The V opens up. The corner of the V is (−3, −1), and it opens up. The region is below it, and the border is solid."
+            },
+            {
+              "option": "y < 2|x + 3| − 1",
+              "text": "A dashed border does not belong to the region: < or >. A solid one belongs to it: ≤ or ≥. The corner of the V is (−3, −1), and it opens up. The region is below it, and the border is solid."
+            }
+          ],
+          "right": "y ≤ 2|x + 3| − 1. The corner of the V is (−3, −1), and it opens up. The region is below it, and the border is solid.",
+          "pic": {
+            "kind": "quad4",
+            "x": 5,
+            "y": 5,
+            "pts": [],
+            "hp": [
+              {
+                "p": [
+                  [
+                    -3,
+                    -1
+                  ],
+                  [
+                    -2,
+                    1
+                  ]
+                ],
+                "s": -1,
+                "v": [
+                  -3,
+                  -1,
+                  2
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "A: y > 2|x + 6| + 2\nB: y ≤ −x + 4\nWhich point lies in the region where both are true?",
+          "answer": "(−8, 8)",
+          "wrong": [
+            {
+              "option": "(−4, 2)",
+              "text": "It does not solve y > 2|x + 6| + 2: for x = −4, the V has the height 6. For x = −8, the V has the height 6, and the line has the height 12. 8 fits both signs."
+            },
+            {
+              "option": "(−2, 7)",
+              "text": "It does not solve y ≤ −x + 4: for x = −2, the line has the height 6. For x = −8, the V has the height 6, and the line has the height 12. 8 fits both signs."
+            },
+            {
+              "option": "(−3, 9)",
+              "text": "It does not solve y ≤ −x + 4: for x = −3, the line has the height 7. For x = −8, the V has the height 6, and the line has the height 12. 8 fits both signs."
+            }
+          ],
+          "right": "(−8, 8). For x = −8, the V has the height 6, and the line has the height 12. 8 fits both signs."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Green shows all solutions of a system. Which system is it?",
+          "answer": "y < |x + 2| + 1 and y > 1",
+          "wrong": [
+            {
+              "option": "y > |x + 2| + 1 and y > 1",
+              "text": "Green is below the V. The corner of the V is (−2, 1). Green is below the V and above the line."
+            },
+            {
+              "option": "y < |x + 2| + 1 and y ≥ 1",
+              "text": "The line is dashed. A dashed border does not belong to the region: < or >. A solid one belongs to it: ≤ or ≥. The corner of the V is (−2, 1). Green is below the V and above the line."
+            },
+            {
+              "option": "y ≤ |x + 2| + 1 and y > 1",
+              "text": "The border of the V is dashed. A dashed border does not belong to the region: < or >. A solid one belongs to it: ≤ or ≥. The corner of the V is (−2, 1). Green is below the V and above the line."
+            }
+          ],
+          "right": "y < |x + 2| + 1 and y > 1. The corner of the V is (−2, 1). Green is below the V and above the line.",
+          "pic": {
+            "kind": "quad4",
+            "x": 5,
+            "y": 5,
+            "pts": [],
+            "hp": [
+              {
+                "p": [
+                  [
+                    -2,
+                    1
+                  ],
+                  [
+                    -1,
+                    2
+                  ]
+                ],
+                "s": -1,
+                "d": 1,
+                "v": [
+                  -2,
+                  1,
+                  1
+                ]
+              },
+              {
+                "p": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    1,
+                    1
+                  ]
+                ],
+                "s": 1,
+                "d": 1
+              }
+            ]
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "A: y ≥ 2|x − 2| − 2\nB: y ≤ 2\nWhich picture shows in green where both are true?",
+          "answer": "y ≥ 2|x − 2| − 2, y ≤ 2",
+          "wrong": [
+            {
+              "option": "y ≥ 2|x + 2| − 2, y ≤ 2",
+              "text": "The corner of the V is (2, −2): there, the value between the bars is 0. The corner of the V is (2, −2). A is the part above the V, and B the part below the line. Green is where both lie on each other."
+            },
+            {
+              "option": "y ≥ −2|x − 2| − 2, y ≤ 2",
+              "text": "The number in front of the bars is positive. So the V opens up. The corner of the V is (2, −2). A is the part above the V, and B the part below the line. Green is where both lie on each other."
+            },
+            {
+              "option": "y ≤ 2|x − 2| − 2, y ≤ 2",
+              "text": "For A, the wrong side of the V is shaded. The corner of the V is (2, −2). A is the part above the V, and B the part below the line. Green is where both lie on each other."
+            }
+          ],
+          "right": "y ≥ 2|x − 2| − 2, y ≤ 2. The corner of the V is (2, −2). A is the part above the V, and B the part below the line. Green is where both lie on each other.",
+          "optionPics": {
+            "y ≥ 2|x − 2| − 2, y ≤ 2": {
+              "kind": "quad4",
+              "x": 4,
+              "y": 4,
+              "pts": [],
+              "hp": [
+                {
+                  "p": [
+                    [
+                      2,
+                      -2
+                    ],
+                    [
+                      3,
+                      0
+                    ]
+                  ],
+                  "s": 1,
+                  "v": [
+                    2,
+                    -2,
+                    2
+                  ]
+                },
+                {
+                  "p": [
+                    [
+                      0,
+                      2
+                    ],
+                    [
+                      1,
+                      2
+                    ]
+                  ],
+                  "s": -1
+                }
+              ],
+              "sm": true
+            },
+            "y ≥ 2|x + 2| − 2, y ≤ 2": {
+              "kind": "quad4",
+              "x": 4,
+              "y": 4,
+              "pts": [],
+              "hp": [
+                {
+                  "p": [
+                    [
+                      -2,
+                      -2
+                    ],
+                    [
+                      -1,
+                      0
+                    ]
+                  ],
+                  "s": 1,
+                  "v": [
+                    -2,
+                    -2,
+                    2
+                  ]
+                },
+                {
+                  "p": [
+                    [
+                      0,
+                      2
+                    ],
+                    [
+                      1,
+                      2
+                    ]
+                  ],
+                  "s": -1
+                }
+              ],
+              "sm": true
+            },
+            "y ≥ −2|x − 2| − 2, y ≤ 2": {
+              "kind": "quad4",
+              "x": 4,
+              "y": 4,
+              "pts": [],
+              "hp": [
+                {
+                  "p": [
+                    [
+                      2,
+                      -2
+                    ],
+                    [
+                      3,
+                      -4
+                    ]
+                  ],
+                  "s": 1,
+                  "v": [
+                    2,
+                    -2,
+                    -2
+                  ]
+                },
+                {
+                  "p": [
+                    [
+                      0,
+                      2
+                    ],
+                    [
+                      1,
+                      2
+                    ]
+                  ],
+                  "s": -1
+                }
+              ],
+              "sm": true
+            },
+            "y ≤ 2|x − 2| − 2, y ≤ 2": {
+              "kind": "quad4",
+              "x": 4,
+              "y": 4,
+              "pts": [],
+              "hp": [
+                {
+                  "p": [
+                    [
+                      2,
+                      -2
+                    ],
+                    [
+                      3,
+                      0
+                    ]
+                  ],
+                  "s": -1,
+                  "v": [
+                    2,
+                    -2,
+                    2
+                  ]
+                },
+                {
+                  "p": [
+                    [
+                      0,
+                      2
+                    ],
+                    [
+                      1,
+                      2
+                    ]
+                  ],
+                  "s": -1
+                }
+              ],
+              "sm": true
+            }
+          }
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "A: y ≤ −3|x − 5| + 4\nB: y ≥ −23\nWhat is the area of the region where both are true?",
+          "answer": "243",
+          "wrong": [
+            {
+              "option": "27",
+              "text": "That is the height of the triangle only. The region is a triangle. Its height is 27, from −23 to 4. The V has the height −23 at x = −4 and x = 14, so the width is 18. 18 × 27 ÷ 2 = 243."
+            },
+            {
+              "option": "18",
+              "text": "That is the width of the triangle only. The region is a triangle. Its height is 27, from −23 to 4. The V has the height −23 at x = −4 and x = 14, so the width is 18. 18 × 27 ÷ 2 = 243."
+            },
+            {
+              "option": "207",
+              "text": "The height goes from 4 to −23. The region is a triangle. Its height is 27, from −23 to 4. The V has the height −23 at x = −4 and x = 14, so the width is 18. 18 × 27 ÷ 2 = 243."
+            }
+          ],
+          "right": "243. The region is a triangle. Its height is 27, from −23 to 4. The V has the height −23 at x = −4 and x = 14, so the width is 18. 18 × 27 ÷ 2 = 243."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "A: y ≥ 4|x + 6| − 7\nB: y ≤ −2x − 1\nWhat is the least value of x in the region where both are true?",
+          "answer": "−15",
+          "wrong": [
+            {
+              "option": "−16",
+              "text": "That is 1 too little: check your work. The region ends where the left arm of the V meets the line: −4(x + 6) − 7 = −2x − 1 gives x = −15."
+            },
+            {
+              "option": "−17",
+              "text": "That is 2 too little: check your work. The region ends where the left arm of the V meets the line: −4(x + 6) − 7 = −2x − 1 gives x = −15."
+            },
+            {
+              "option": "3",
+              "text": "Put the number in: the V and the line do not have the same height there. The region ends where the left arm of the V meets the line: −4(x + 6) − 7 = −2x − 1 gives x = −15."
+            }
+          ],
+          "right": "−15. The region ends where the left arm of the V meets the line: −4(x + 6) − 7 = −2x − 1 gives x = −15."
+        }
+      ]
+    }
+  ]
+}

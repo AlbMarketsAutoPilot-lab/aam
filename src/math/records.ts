@@ -45,7 +45,7 @@ export function scoreOf(p: MathPerson, course: ChapterEntry[] = COURSE): Score {
 /** The grades' names as the game shows them (owner, 30 Nov 2026: as in the course). */
 export const GRADE_NAMES: Record<string, string> = {
   gk: "Kindergarten", g1: "Grade 1", g2: "Grade 2", g3: "Grade 3", g4: "Grade 4", g5: "Grade 5", g6: "Grade 6", g7: "Grade 7",
-  g8: "Grade 8", alg1: "Algebra 1",
+  g8: "Grade 8", alg1: "Algebra 1", alg2: "Algebra 2",
 };
 
 /** The grade to show first: the one of the next lesson, else the one the age suggests. */

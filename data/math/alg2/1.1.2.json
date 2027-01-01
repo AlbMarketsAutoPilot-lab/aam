@@ -1,0 +1,195 @@
+{
+  "id": "alg2-1.1.2",
+  "number": "1.1.2",
+  "name": "Linear functions over unit intervals",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "The same change, again and again",
+      "text": "A unit interval has the length 1, for example from x = 40 to x = 41. A **linear function** changes by the same number over every unit interval. This number is the **slope**.\n- It does not matter where the interval starts.\n- An interval of length 5 changes the function 5 times as much."
+    },
+    {
+      "heading": "Example 1: Read the slope",
+      "text": "f(x) = 20x + 300. From x = 40 to x = 41, f grows by 20. From x = 70 to x = 71, it also grows by 20. The 300 plays no part.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: The next value",
+      "text": "f is linear, f(40) = 500 and f(41) = 530. The change is 30. So f(42) = 560, and f(43) = 590.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Is it linear?",
+      "text": "100, 130, 160, 190: the change is always 30. That can be a linear function. 100, 200, 400, 800: the changes are 100, 200 and 400. That cannot be one.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A jump of many steps",
+      "text": "From x = 40 to x = 41, f falls by 20, and f(41) = 900. From 41 to 61, there are 20 steps. So f(61) = 900 − 400 = 500.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: With a letter",
+      "text": "f(x) = 20x + 300. What is f(x + 4) − f(x)? x grows by 4, so f grows by 4 × 20 = 80. This is true for every x.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A longer interval",
+      "text": "On every interval of length 5, f grows by 150. So the slope is 150 ÷ 5 = 30.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: The value in the middle",
+      "text": "f is linear. f(40) + f(60) = 1,000, and f(70) = 900. What is f(80)?\n1. 50 is in the middle of 40 and 60. So f(50) is half of the sum: 500.\n2. From 50 to 70, f grows by 400 in 20 steps. Each step is 20.\n3. From 70 to 80, there are 10 steps: f(80) = 900 + 200 = 1,100.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Count the steps, not the numbers: from 41 to 61, there are 20 steps.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Do all your values have the same change for each step of 1?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Change = number of steps × slope.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "f(x) = 12x + 15. By how much does f change from x = 15 to x = 16?",
+          "answer": "12",
+          "wrong": [
+            {
+              "option": "−12",
+              "text": "The slope is 12, so f grows. The slope is 12: that is the change over an interval of length 1. Where it starts does not matter."
+            },
+            {
+              "option": "11",
+              "text": "That is 1 too little: check your work. The slope is 12: that is the change over an interval of length 1. Where it starts does not matter."
+            },
+            {
+              "option": "195",
+              "text": "That is f(15), not the change. The slope is 12: that is the change over an interval of length 1. Where it starts does not matter."
+            }
+          ],
+          "right": "12. The slope is 12: that is the change over an interval of length 1. Where it starts does not matter."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "f is linear. f(7) = 44 and f(8) = 40. What is f(12)?",
+          "answer": "24",
+          "wrong": [
+            {
+              "option": "20",
+              "text": "From 8 to 12, there are only 4 steps of length 1. From 7 to 8, f changes by −4. So it changes by 4 × (−4) = −16 from 8 to 12: 40 − 16 = 24."
+            },
+            {
+              "option": "23",
+              "text": "That is 1 too little: check your work. From 7 to 8, f changes by −4. So it changes by 4 × (−4) = −16 from 8 to 12: 40 − 16 = 24."
+            },
+            {
+              "option": "44",
+              "text": "Each step changes f by −4, not by 1. From 7 to 8, f changes by −4. So it changes by 4 × (−4) = −16 from 8 to 12: 40 − 16 = 24."
+            }
+          ],
+          "right": "24. From 7 to 8, f changes by −4. So it changes by 4 × (−4) = −16 from 8 to 12: 40 − 16 = 24."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Only one of these lists can be f(0), f(1), f(2), f(3), f(4) of a linear function. Which one?",
+          "answer": "10, 5, 0, −5, −10",
+          "wrong": [
+            {
+              "option": "10, 5, −1, −8, −16",
+              "text": "The changes are −5, −6, −7, −8. They are not equal. A linear function changes by its slope over every interval of length 1. Here every change is −5."
+            },
+            {
+              "option": "10, 30, 90, 270, 810",
+              "text": "Each number is 3 times the one before. The changes are not equal. A linear function changes by its slope over every interval of length 1. Here every change is −5."
+            },
+            {
+              "option": "10, 11, 10, 11, 10",
+              "text": "The values go up and down. A linear function always goes the same way. A linear function changes by its slope over every interval of length 1. Here every change is −5."
+            }
+          ],
+          "right": "10, 5, 0, −5, −10. A linear function changes by its slope over every interval of length 1. Here every change is −5."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "f is linear. From x = 3 to x = 4, f grows by 2. f(4) = −3. Find f(−1).",
+          "answer": "−13",
+          "wrong": [
+            {
+              "option": "−5",
+              "text": "The steps are counted from 4, not from 0. From 4 to −1, there are 5 steps of length 1 to the left. Each changes f by −2: −3 − 10 = −13."
+            },
+            {
+              "option": "−11",
+              "text": "From 4 to −1, there are 5 steps. From 4 to −1, there are 5 steps of length 1 to the left. Each changes f by −2: −3 − 10 = −13."
+            },
+            {
+              "option": "−10",
+              "text": "That is the change. Start at f(4) = −3. From 4 to −1, there are 5 steps of length 1 to the left. Each changes f by −2: −3 − 10 = −13."
+            }
+          ],
+          "right": "−13. From 4 to −1, there are 5 steps of length 1 to the left. Each changes f by −2: −3 − 10 = −13."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "f(x) = −9x − 3. For every x, f(x + 7/3) − f(x) is the same number. Which one?",
+          "answer": "−21",
+          "wrong": [
+            {
+              "option": "−24",
+              "text": "−3 stands in both parts, so it disappears. x grows by 7/3, and the slope is −9. So f changes by (7/3) × (−9) = −21, for every x."
+            },
+            {
+              "option": "−9",
+              "text": "That is the change for 1 unit. Here x grows by 7/3. x grows by 7/3, and the slope is −9. So f changes by (7/3) × (−9) = −21, for every x."
+            },
+            {
+              "option": "7/3",
+              "text": "That is the change of x, not of f. x grows by 7/3, and the slope is −9. So f changes by (7/3) × (−9) = −21, for every x."
+            }
+          ],
+          "right": "−21. x grows by 7/3, and the slope is −9. So f changes by (7/3) × (−9) = −21, for every x."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "On every interval of length 3, the linear function f falls by 11. f(3) = −15. What is f(x)?",
+          "answer": "f(x) = (−11/3)x − 4",
+          "wrong": [
+            {
+              "option": "f(x) = (−11/3)x − 26",
+              "text": "Go back from x = 3 to x = 0 with the right sign. The slope is the change for 1 unit: −11 ÷ 3 = −11/3. At x = 3, (−11/3) × 3 = −11, so −4 is missing to −15."
+            },
+            {
+              "option": "f(x) = (−11/3)x − 15",
+              "text": "−15 is the value at x = 3, not at x = 0. The slope is the change for 1 unit: −11 ÷ 3 = −11/3. At x = 3, (−11/3) × 3 = −11, so −4 is missing to −15."
+            },
+            {
+              "option": "f(x) = (11/3)x − 26",
+              "text": "Here f falls, so the slope is negative. The slope is the change for 1 unit: −11 ÷ 3 = −11/3. At x = 3, (−11/3) × 3 = −11, so −4 is missing to −15."
+            }
+          ],
+          "right": "f(x) = (−11/3)x − 4. The slope is the change for 1 unit: −11 ÷ 3 = −11/3. At x = 3, (−11/3) × 3 = −11, so −4 is missing to −15."
+        }
+      ]
+    }
+  ]
+}

@@ -67,5 +67,7 @@ For Geometry: the same three prompts with "Geometry" instead of "Algebra 2".
 ## Progress
 | Topic | State |
 |---|---|
-| Algebra 2 | waits for the owner's Topic list |
+| Algebra 2, set-up | done: `src/math/alg2/` (`shared.ts`, `build.ts`), new signs ∑ and matrices (`src/ui/math-text.ts`), V as a border (`hp` with `v`), `test/alg2/kit.ts` for the checkers |
+| Algebra 2, Topic 1 (Linear Functions and Systems, 26 chapters; US: 1.1.5, 1.6.4, 1.7.2) | written; its checker (`test/alg2/check01.ts`, `extra01.ts`) is **written, never run yet**: first mistakes may be its own |
+| Algebra 2, Topic 2 and on | waits for the owner's list |
 | Geometry | after Algebra 2; waits for the owner's Topic list |

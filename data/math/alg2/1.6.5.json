@@ -1,0 +1,195 @@
+{
+  "id": "alg2-1.6.5",
+  "number": "1.6.5",
+  "name": "Is (x, y) a solution to the system of inequalities?",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Test a point",
+      "text": "A point (x, y) is a **solution** of a system when it makes **every** inequality true. Put x and y in, and compare."
+    },
+    {
+      "heading": "Example 1: One after the other",
+      "text": "Is (20, 50) a solution of y > 2x and y ≤ x + 30? 50 > 40 is true. 50 ≤ 50 is true, too, because ≤ takes the border in. So it is.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: One is not enough",
+      "text": "Is (20, 50) a solution of y > 2x and y < x + 30? 50 < 50 is false. So it is not, even though the first one is true.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: With an absolute value",
+      "text": "y ≥ 3|x − 30| + 10 and the point (20, 45). |20 − 30| = 10, so the right side is 40. 45 ≥ 40 is true.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Limits in a story",
+      "text": "At most 60 people fit on a boat, and at least 20 are children. 30 adults and 25 children: 55 people, 25 children. Both are true. 45 adults and 20 children: 65 people. That is too many.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: How many values?",
+      "text": "For which whole numbers k does (20, k) solve y > x + 30 and y ≤ 3x + 10? k > 50 and k ≤ 70. These are the numbers from 51 to 70: 20 numbers.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A point with one letter",
+      "text": "(k, 5k) solves y < 2x + 200. So 5k < 2k + 200, and 3k < 200. The greatest whole number is k = 66.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: All k",
+      "text": "For which k does (k, 70) solve y ≥ 2|x − 50| + 30 and y > x + 15?\n1. The first one: 70 ≥ 2|k − 50| + 30, so |k − 50| ≤ 20. That is [30, 70].\n2. The second one: 70 > k + 15, so k < 55.\n3. Both together: [30, 55).\n4. 55 is left out, because the sign is >.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The first number of a point is x, the second one is y.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Is every inequality true? One false one is enough to say no.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Put in, compare, and look at < and ≤.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "A: y ≤ 3x − 6\nB: y > −x − 6\nC: y ≥ 2x + 6\nPut (1, −7) in. Which inequalities are true?",
+          "answer": "Only A",
+          "wrong": [
+            {
+              "option": "B and C",
+              "text": "A is true: the right side is −3, and y is −7. A: the right side is −3, and y is −7, so it is true. B: the right side is −7, and y is −7, so it is false. C: the right side is 8, and y is −7, so it is false."
+            },
+            {
+              "option": "Only B",
+              "text": "A is true: the right side is −3, and y is −7. A: the right side is −3, and y is −7, so it is true. B: the right side is −7, and y is −7, so it is false. C: the right side is 8, and y is −7, so it is false."
+            },
+            {
+              "option": "Only C",
+              "text": "A is true: the right side is −3, and y is −7. A: the right side is −3, and y is −7, so it is true. B: the right side is −7, and y is −7, so it is false. C: the right side is 8, and y is −7, so it is false."
+            }
+          ],
+          "right": "Only A. A: the right side is −3, and y is −7, so it is true. B: the right side is −7, and y is −7, so it is false. C: the right side is 8, and y is −7, so it is false."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "A: y ≤ 2x + 2\nB: y < x + 5\nC: x ≥ −3\nWhich point solves all three?",
+          "answer": "(5, −1)",
+          "wrong": [
+            {
+              "option": "(0, 4)",
+              "text": "It solves the other two, but not A: the right side is 2, and y is 4. A: the right side is 12, and y is −1; B: the right side is 10, and y is −1; C: x is 5. All three are true."
+            },
+            {
+              "option": "(−4, −7)",
+              "text": "It solves the other two, but not C: x is −4. A: the right side is 12, and y is −1; B: the right side is 10, and y is −1; C: x is 5. All three are true."
+            },
+            {
+              "option": "(3, 8)",
+              "text": "It solves the other two, but not B: the right side is 8, and y is 8. A: the right side is 12, and y is −1; B: the right side is 10, and y is −1; C: x is 5. All three are true."
+            }
+          ],
+          "right": "(5, −1). A: the right side is 12, and y is −1; B: the right side is 10, and y is −1; C: x is 5. All three are true."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "(−4, −4) is a solution of one of these systems. Which one?",
+          "answer": "y ≥ −|x + 5| − 4 and y < −2x − 8",
+          "wrong": [
+            {
+              "option": "y > −|x − 5| + 3 and y > 2x + 7",
+              "text": "The second one is not true: the right side is −1, and y is −4. Put x = −4 in. In the first one, the right side is −5, and y is −4. In the second one, the right side is 0, and y is −4. Both are true."
+            },
+            {
+              "option": "y ≤ −2|x + 3| − 3 and y > −x − 8",
+              "text": "Both are not true. In the first one, the right side is −5, and y is −4. Put x = −4 in. In the second one, the right side is 0, and y is −4. Both are true."
+            },
+            {
+              "option": "y > 3|x + 4| − 2 and y ≤ −x − 4",
+              "text": "The first one is not true: the right side is −2, and y is −4. Put x = −4 in. In the first one, the right side is −5, and y is −4. In the second one, the right side is 0, and y is −4. Both are true."
+            }
+          ],
+          "right": "y ≥ −|x + 5| − 4 and y < −2x − 8. Put x = −4 in. In the first one, the right side is −5, and y is −4. In the second one, the right side is 0, and y is −4. Both are true."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "A school buys lamps for $35 each and desks for $60 each. It can pay at most $950, it needs at least 5 desks, and it has room for at most 18 things. Which choice fits all limits?",
+          "answer": "6 lamps and 8 desks",
+          "wrong": [
+            {
+              "option": "10 lamps and 10 desks",
+              "text": "Those are 20 things. There is room for only 18. That is 14 things for $690, with 8 desks. All three limits are kept."
+            },
+            {
+              "option": "11 lamps and 4 desks",
+              "text": "It needs at least 5 desks. That is 14 things for $690, with 8 desks. All three limits are kept."
+            },
+            {
+              "option": "3 lamps and 15 desks",
+              "text": "That costs $1,005. That is more than $950. That is 14 things for $690, with 8 desks. All three limits are kept."
+            }
+          ],
+          "right": "6 lamps and 8 desks. That is 14 things for $690, with 8 desks. All three limits are kept."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "A: y > 3x − 1\nB: y < x − 8\nFor how many whole numbers k does (−5, k) solve both?",
+          "answer": "2",
+          "wrong": [
+            {
+              "option": "1",
+              "text": "That is 1 too little: check your work. For x = −5, A says k > −16, and B says k < −13. Count the whole numbers from −15 to −14."
+            },
+            {
+              "option": "4",
+              "text": "Look at the signs: −16 is not possible, and −13 is not possible. For x = −5, A says k > −16, and B says k < −13. Count the whole numbers from −15 to −14."
+            },
+            {
+              "option": "3",
+              "text": "Look at the signs: −16 is not possible, and −13 is not possible. For x = −5, A says k > −16, and B says k < −13. Count the whole numbers from −15 to −14."
+            }
+          ],
+          "right": "2. For x = −5, A says k > −16, and B says k < −13. Count the whole numbers from −15 to −14."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "A: y ≤ −x + 14\nB: y > 2x − 14\nWhat is the least whole number k for which (k, −2k) solves both?",
+          "answer": "−14",
+          "wrong": [
+            {
+              "option": "−15",
+              "text": "For k = −15, A is not true. Put x = k and y = −2k into A: −2k ≤ −k + 14. It gives k ≥ −14. B is true for k = −14, too."
+            },
+            {
+              "option": "4",
+              "text": "That comes from B only. A gives another limit. Put x = k and y = −2k into A: −2k ≤ −k + 14. It gives k ≥ −14. B is true for k = −14, too."
+            },
+            {
+              "option": "−13",
+              "text": "Here k = −14 solves both, too. Put x = k and y = −2k into A: −2k ≤ −k + 14. It gives k ≥ −14. B is true for k = −14, too."
+            }
+          ],
+          "right": "−14. Put x = k and y = −2k into A: −2k ≤ −k + 14. It gives k ≥ −14. B is true for k = −14, too."
+        }
+      ]
+    }
+  ]
+}

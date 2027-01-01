@@ -1,0 +1,385 @@
+{
+  "id": "alg2-1.6.4",
+  "number": "1.6.4",
+  "name": "Solve a system of equations using any method: word problems",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "From a story to equations",
+      "text": "1. Name the unknown things with letters.\n2. Each fact gives one equation. Two unknowns need two facts, three need three.\n3. Solve with the way that fits, and read the question again."
+    },
+    {
+      "heading": "Example 1: Two prices",
+      "text": "10 cups and 20 plates cost $700. 10 cups and 30 plates cost $900. Subtract: 10 plates cost $200, so a plate costs $20. Then 10 cups cost $300, and a cup costs $30.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: With and against",
+      "text": "A plane flies 1,800 kilometers in 2 hours with the wind. Against the wind, it needs 3 hours for 2,100 kilometers. With: p + w = 900. Against: p − w = 700. Add: 2p = 1,600, so the plane flies 800 kilometers per hour, and the wind 100 kilometers per hour.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Three kinds of tickets",
+      "text": "200 tickets are sold. There are 3 times as many child tickets as senior tickets. With s senior tickets, there are 3s child tickets and 200 − 4s adult tickets. Now one more fact, such as the money, is enough.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Angles",
+      "text": "In a triangle, B is 2 times A, and C is 20° more than A. A + 2A + A + 20° = 180°, so 4A = 160°. A = 40°, B = 80°, C = 60°.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A mixture",
+      "text": "You mix a drink with 10% juice and one with 60% juice, and get 100 liters with 30%.\n- x + y = 100\n- 10x + 60y = 3,000\nPut x = 100 − y in: 50y = 2,000. So y = 40 and x = 60.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Three shoppers",
+      "text": "Each one buys other numbers of three things. That gives three equations. Remove one letter twice, as in the lesson before.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: A hidden fact",
+      "text": "The mean weight of three dogs is 20 kilograms. A and B weigh 45 kilograms together. C weighs 3 kilograms less than A. How much does B weigh?\n1. All three weigh 60 kilograms. That is what the mean tells.\n2. C = 60 − 45 = 15.\n3. A = 18.\n4. B = 27 kilograms.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "\"C weighs 10 more than A\" means C = A + 10, not A = C + 10.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put your numbers into the **story**, not only into the equations.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- As many facts as unknowns. A mean gives a sum.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "4 notebooks and 4 pens cost $28. 3 notebooks and 2 pens cost $18.50. What is the price of one notebook?",
+          "answer": "$4.50",
+          "wrong": [
+            {
+              "option": "$7",
+              "text": "That is the price of one notebook and one pen together. 4x + 4y = 28 and 3x + 2y = 18.5 give x = 4.5 and y = 2.5."
+            },
+            {
+              "option": "$18",
+              "text": "That is the price of 4 notebooks. 4x + 4y = 28 and 3x + 2y = 18.5 give x = 4.5 and y = 2.5."
+            },
+            {
+              "option": "$5",
+              "text": "That is $0.50 too much: check your work. 4x + 4y = 28 and 3x + 2y = 18.5 give x = 4.5 and y = 2.5."
+            }
+          ],
+          "right": "$4.50. 4x + 4y = 28 and 3x + 2y = 18.5 give x = 4.5 and y = 2.5."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "A boat goes 34 kilometers with the current in 2 hours. Against the current, it goes 27 kilometers in 3 hours. What is the speed of the boat without the current?",
+          "answer": "13 kilometers per hour",
+          "wrong": [
+            {
+              "option": "9 kilometers per hour",
+              "text": "That is the speed against the current. With the current: b + c = 34 ÷ 2 = 17. Against it: b − c = 27 ÷ 3 = 9. Add both equations: 2b = 26."
+            },
+            {
+              "option": "4 kilometers per hour",
+              "text": "That is the speed of the current. With the current: b + c = 34 ÷ 2 = 17. Against it: b − c = 27 ÷ 3 = 9. Add both equations: 2b = 26."
+            },
+            {
+              "option": "12 kilometers per hour",
+              "text": "That is 1 kilometer per hour too little: check your work. With the current: b + c = 34 ÷ 2 = 17. Against it: b − c = 27 ÷ 3 = 9. Add both equations: 2b = 26."
+            }
+          ],
+          "right": "13 kilometers per hour. With the current: b + c = 34 ÷ 2 = 17. Against it: b − c = 27 ÷ 3 = 9. Add both equations: 2b = 26."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "A zoo sells 130 tickets for $650 in all. A child ticket costs $4, an adult ticket $8 and a senior ticket $5. There are three times as many child tickets as adult tickets. Find the number of senior tickets.",
+          "answer": "10",
+          "wrong": [
+            {
+              "option": "30",
+              "text": "That is the number of adult tickets. With a = adult tickets, there are 3a child tickets and 130 − 4a senior tickets. 12a + 8a + 5(130 − 4a) = 650 gives a = 30."
+            },
+            {
+              "option": "120",
+              "text": "That is the number of child and adult tickets together. With a = adult tickets, there are 3a child tickets and 130 − 4a senior tickets. 12a + 8a + 5(130 − 4a) = 650 gives a = 30."
+            },
+            {
+              "option": "43",
+              "text": "The three kinds do not have the same number of tickets. With a = adult tickets, there are 3a child tickets and 130 − 4a senior tickets. 12a + 8a + 5(130 − 4a) = 650 gives a = 30."
+            }
+          ],
+          "right": "10. With a = adult tickets, there are 3a child tickets and 130 − 4a senior tickets. 12a + 8a + 5(130 − 4a) = 650 gives a = 30."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "A box holds 33 coins: nickels (5¢), dimes (10¢) and quarters (25¢). They are worth $2.85. There are 9 more dimes than quarters. How many quarters are there?",
+          "answer": "3",
+          "wrong": [
+            {
+              "option": "2",
+              "text": "That is 1 too little: check your work. With q quarters, there are q + 9 dimes and 24 − 2q nickels. 25q + 10(q + 9) + 5(24 − 2q) = 285 gives q = 3."
+            },
+            {
+              "option": "18",
+              "text": "That is the number of nickels. With q quarters, there are q + 9 dimes and 24 − 2q nickels. 25q + 10(q + 9) + 5(24 − 2q) = 285 gives q = 3."
+            },
+            {
+              "option": "15",
+              "text": "That is the number of dimes and quarters together. With q quarters, there are q + 9 dimes and 24 − 2q nickels. 25q + 10(q + 9) + 5(24 − 2q) = 285 gives q = 3."
+            }
+          ],
+          "right": "3. With q quarters, there are q + 9 dimes and 24 − 2q nickels. 25q + 10(q + 9) + 5(24 − 2q) = 285 gives q = 3."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "One kind of salt water has 20% salt, and another kind has 80%. You mix them and get 20 liters with 35% salt. How many liters of the kind with 20% are in the mix?",
+          "answer": "15 liters",
+          "wrong": [
+            {
+              "option": "7 liters",
+              "text": "That is the amount of salt in the mix. x + y = 20 and 20x + 80y = 700. Put x = 20 − y in: 60y = 300, so y = 5 and x = 15."
+            },
+            {
+              "option": "4 liters",
+              "text": "That is 20% of 20. The mix has 35%. x + y = 20 and 20x + 80y = 700. Put x = 20 − y in: 60y = 300, so y = 5 and x = 15."
+            },
+            {
+              "option": "16 liters",
+              "text": "That is 1 liter too much: check your work. x + y = 20 and 20x + 80y = 700. Put x = 20 − y in: 60y = 300, so y = 5 and x = 15."
+            }
+          ],
+          "right": "15 liters. x + y = 20 and 20x + 80y = 700. Put x = 20 − y in: 60y = 300, so y = 5 and x = 15."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "1 pen, 3 rulers and 3 books cost $31.\n2 pens, 3 rulers and 2 books cost $29.\n4 pens, 4 rulers and 2 books cost $40.\nHow much does one ruler cost?",
+          "answer": "$3",
+          "wrong": [
+            {
+              "option": "$4",
+              "text": "Put your prices into all three lines, and check. Three equations: x + 3y + 3z = 31, 2x + 3y + 2z = 29, 4x + 4y + 2z = 40. They give x = 4, y = 3 and z = 6."
+            },
+            {
+              "option": "$6",
+              "text": "That is the price of one book. Three equations: x + 3y + 3z = 31, 2x + 3y + 2z = 29, 4x + 4y + 2z = 40. They give x = 4, y = 3 and z = 6."
+            },
+            {
+              "option": "$13",
+              "text": "That is the price of all three things together. Three equations: x + 3y + 3z = 31, 2x + 3y + 2z = 29, 4x + 4y + 2z = 40. They give x = 4, y = 3 and z = 6."
+            }
+          ],
+          "right": "$3. Three equations: x + 3y + 3z = 31, 2x + 3y + 2z = 29, 4x + 4y + 2z = 40. They give x = 4, y = 3 and z = 6."
+        }
+      ]
+    }
+  ],
+  "us": {
+    "intro": [
+      {
+        "heading": "From a story to equations",
+        "text": "1. Name the unknown things with letters.\n2. Each fact gives one equation. Two unknowns need two facts, three need three.\n3. Solve with the way that fits, and read the question again."
+      },
+      {
+        "heading": "Example 1: Two prices",
+        "text": "10 cups and 20 plates cost $700. 10 cups and 30 plates cost $900. Subtract: 10 plates cost $200, so a plate costs $20. Then 10 cups cost $300, and a cup costs $30.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: With and against",
+        "text": "A plane flies 1,000 miles in 2 hours with the wind. Against the wind, it needs 3 hours for 1,200 miles. With: p + w = 500. Against: p − w = 400. Add: 2p = 900, so the plane flies 450 miles per hour, and the wind 50 miles per hour.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: Three kinds of tickets",
+        "text": "200 tickets are sold. There are 3 times as many child tickets as senior tickets. With s senior tickets, there are 3s child tickets and 200 − 4s adult tickets. Now one more fact, such as the money, is enough.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: Angles",
+        "text": "In a triangle, B is 2 times A, and C is 20° more than A. A + 2A + A + 20° = 180°, so 4A = 160°. A = 40°, B = 80°, C = 60°.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: A mixture",
+        "text": "You mix a drink with 10% juice and one with 60% juice, and get 100 gallons with 30%.\n- x + y = 100\n- 10x + 60y = 3,000\nPut x = 100 − y in: 50y = 2,000. So y = 40 and x = 60.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 6: Three shoppers",
+        "text": "Each one buys other numbers of three things. That gives three equations. Remove one letter twice, as in the lesson before.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 7: A hidden fact",
+        "text": "The mean weight of three dogs is 50 pounds. A and B weigh 110 pounds together. C weighs 10 pounds less than A. How much does B weigh?\n1. All three weigh 150 pounds. That is what the mean tells.\n2. C = 150 − 110 = 40.\n3. A = 50.\n4. B = 60 pounds.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "\"C weighs 10 more than A\" means C = A + 10, not A = C + 10.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Put your numbers into the **story**, not only into the equations.",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- As many facts as unknowns. A mean gives a sum.",
+        "kind": "sum"
+      }
+    ],
+    "sets": [
+      {
+        "questions": [
+          {
+            "level": "easy",
+            "points": 1,
+            "question": "2 muffins and 4 juices cost $21. 5 muffins and 7 juices cost $40.50. What is the price of one muffin?",
+            "answer": "$2.50",
+            "wrong": [
+              {
+                "option": "$3.50",
+                "text": "The two things do not cost the same. 2x + 4y = 21 and 5x + 7y = 40.5 give x = 2.5 and y = 4."
+              },
+              {
+                "option": "$6.50",
+                "text": "That is the price of one muffin and one juice together. 2x + 4y = 21 and 5x + 7y = 40.5 give x = 2.5 and y = 4."
+              },
+              {
+                "option": "$4",
+                "text": "That is the price of one juice. 2x + 4y = 21 and 5x + 7y = 40.5 give x = 2.5 and y = 4."
+              }
+            ],
+            "right": "$2.50. 2x + 4y = 21 and 5x + 7y = 40.5 give x = 2.5 and y = 4."
+          },
+          {
+            "level": "easy",
+            "points": 1,
+            "question": "A boat goes 108 miles with the current in 3 hours. Against the current, it goes 144 miles in 6 hours. How fast is the boat in still water?",
+            "answer": "30 miles per hour",
+            "wrong": [
+              {
+                "option": "24 miles per hour",
+                "text": "That is the speed against the current. With the current: b + c = 108 ÷ 3 = 36. Against it: b − c = 144 ÷ 6 = 24. Add both equations: 2b = 60."
+              },
+              {
+                "option": "6 miles per hour",
+                "text": "That is the speed of the current. With the current: b + c = 108 ÷ 3 = 36. Against it: b − c = 144 ÷ 6 = 24. Add both equations: 2b = 60."
+              },
+              {
+                "option": "29 miles per hour",
+                "text": "That is 1 mile per hour too little: check your work. With the current: b + c = 108 ÷ 3 = 36. Against it: b − c = 144 ÷ 6 = 24. Add both equations: 2b = 60."
+              }
+            ],
+            "right": "30 miles per hour. With the current: b + c = 108 ÷ 3 = 36. Against it: b − c = 144 ÷ 6 = 24. Add both equations: 2b = 60."
+          },
+          {
+            "level": "medium",
+            "points": 3,
+            "question": "A zoo sells 182 tickets for $978 in all. A child ticket costs $2, an adult ticket $15 and a senior ticket $6. There are three times as many child tickets as adult tickets. How many senior tickets are sold?",
+            "answer": "30",
+            "wrong": [
+              {
+                "option": "29",
+                "text": "That is 1 too little: check your work. With a = adult tickets, there are 3a child tickets and 182 − 4a senior tickets. 6a + 15a + 6(182 − 4a) = 978 gives a = 38."
+              },
+              {
+                "option": "61",
+                "text": "The three kinds do not have the same number of tickets. With a = adult tickets, there are 3a child tickets and 182 − 4a senior tickets. 6a + 15a + 6(182 − 4a) = 978 gives a = 38."
+              },
+              {
+                "option": "38",
+                "text": "That is the number of adult tickets. With a = adult tickets, there are 3a child tickets and 182 − 4a senior tickets. 6a + 15a + 6(182 − 4a) = 978 gives a = 38."
+              }
+            ],
+            "right": "30. With a = adult tickets, there are 3a child tickets and 182 − 4a senior tickets. 6a + 15a + 6(182 − 4a) = 978 gives a = 38."
+          },
+          {
+            "level": "medium",
+            "points": 3,
+            "question": "A box holds 26 coins: nickels (5¢), dimes (10¢) and quarters (25¢). They are worth $2.65. There are 2 more dimes than quarters. How many quarters are there?",
+            "answer": "5",
+            "wrong": [
+              {
+                "option": "4",
+                "text": "That is 1 too little: check your work. With q quarters, there are q + 2 dimes and 24 − 2q nickels. 25q + 10(q + 2) + 5(24 − 2q) = 265 gives q = 5."
+              },
+              {
+                "option": "14",
+                "text": "That is the number of nickels. With q quarters, there are q + 2 dimes and 24 − 2q nickels. 25q + 10(q + 2) + 5(24 − 2q) = 265 gives q = 5."
+              },
+              {
+                "option": "7",
+                "text": "That is the number of dimes. With q quarters, there are q + 2 dimes and 24 − 2q nickels. 25q + 10(q + 2) + 5(24 − 2q) = 265 gives q = 5."
+              }
+            ],
+            "right": "5. With q quarters, there are q + 2 dimes and 24 − 2q nickels. 25q + 10(q + 2) + 5(24 − 2q) = 265 gives q = 5."
+          },
+          {
+            "level": "hard",
+            "points": 6,
+            "question": "One kind of milk mix has 10% cream, and another kind has 55%. You mix them and get 24 quarts with 25% cream. How many quarts of the kind with 10% are in the mix?",
+            "answer": "16 quarts",
+            "wrong": [
+              {
+                "option": "12 quarts",
+                "text": "Equal parts would give 32.5%, not 25%. x + y = 24 and 10x + 55y = 600. Put x = 24 − y in: 45y = 360, so y = 8 and x = 16."
+              },
+              {
+                "option": "6 quarts",
+                "text": "That is the amount of cream in the mix. x + y = 24 and 10x + 55y = 600. Put x = 24 − y in: 45y = 360, so y = 8 and x = 16."
+              },
+              {
+                "option": "8 quarts",
+                "text": "That is the amount of the kind with 55%. x + y = 24 and 10x + 55y = 600. Put x = 24 − y in: 45y = 360, so y = 8 and x = 16."
+              }
+            ],
+            "right": "16 quarts. x + y = 24 and 10x + 55y = 600. Put x = 24 − y in: 45y = 360, so y = 8 and x = 16."
+          },
+          {
+            "level": "hard",
+            "points": 6,
+            "question": "3 pens, 1 ruler and 3 books cost $41.\n3 pens, 3 rulers and 3 books cost $51.\n1 pen, 1 ruler and 2 books cost $25.\nHow much does one pen cost?",
+            "answer": "$4",
+            "wrong": [
+              {
+                "option": "$5",
+                "text": "Put your prices into all three lines, and check. Three equations: 3x + y + 3z = 41, 3x + 3y + 3z = 51, x + y + 2z = 25. They give x = 4, y = 5 and z = 8."
+              },
+              {
+                "option": "$8",
+                "text": "That is the price of one book. Three equations: 3x + y + 3z = 41, 3x + 3y + 3z = 51, x + y + 2z = 25. They give x = 4, y = 5 and z = 8."
+              },
+              {
+                "option": "$17",
+                "text": "That is the price of all three things together. Three equations: 3x + y + 3z = 41, 3x + 3y + 3z = 51, x + y + 2z = 25. They give x = 4, y = 5 and z = 8."
+              }
+            ],
+            "right": "$4. Three equations: 3x + y + 3z = 41, 3x + 3y + 3z = 51, x + y + 2z = 25. They give x = 4, y = 5 and z = 8."
+          }
+        ]
+      }
+    ]
+  }
+}

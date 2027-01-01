@@ -1,0 +1,525 @@
+{
+  "id": "alg2-1.5.2",
+  "number": "1.5.2",
+  "name": "Solve systems of linear inequalities by graphing",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Many conditions, one region",
+      "text": "Each **inequality** with x and y belongs to half of the plane. In a system, all must be true: only where all halves lie on each other are the solutions.\n1. Draw each border. ≤ and ≥ give a solid line, < and > a dashed one.\n2. Find the side: y > … is above, y < … is below. x > 3 is to the right of the vertical line x = 3.\n3. Take the part that all have in common. In our pictures, it is **green**."
+    },
+    {
+      "heading": "Example 1: Two borders",
+      "text": "y ≥ x − 1 and y < −x + 3. Green is above the solid line and below the dashed one.",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 5,
+        "pts": [],
+        "hp": [
+          {
+            "p": [
+              [
+                0,
+                -1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "s": 1
+          },
+          {
+            "p": [
+              [
+                0,
+                3
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "s": -1,
+            "d": 1
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: Three borders",
+      "text": "Now x ≥ −2 is added. The region becomes a triangle.",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 5,
+        "pts": [],
+        "hp": [
+          {
+            "p": [
+              [
+                0,
+                -1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "s": 1
+          },
+          {
+            "p": [
+              [
+                0,
+                3
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "s": -1,
+            "d": 1
+          },
+          {
+            "p": [
+              [
+                -2,
+                0
+              ],
+              [
+                -2,
+                1
+              ]
+            ],
+            "s": 1
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Example 3: A corner",
+      "text": "At a corner, two borders meet. y = 2x + 10 and y = −x + 70: 2x + 10 = −x + 70 gives x = 20, and y = 50. The corner is (20, 50). Test it in all the other inequalities, too.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: The highest point",
+      "text": "y ≤ 2x + 10 and y ≤ −x + 70. To the left, the first border is the limit, to the right the second one. So the highest point is the corner (20, 50). y can be at most 50.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A story with limits",
+      "text": "A bakery can make at most 100 cakes. Small ones bring $10, big ones $30. It needs at least $1,800. 100 small ones bring $1,000. Each big one in place of a small one brings $20 more. $800 are missing, so it needs 40 big ones.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: The greatest value",
+      "text": "Where is 30x + 20y the greatest in a region with the corners (0, 0), (40, 0), (40, 20) and (0, 60)? It is always at a corner. The values are 0, 1,200, 1,600 and 1,200. So the greatest value is 1,600.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: The area",
+      "text": "x ≥ 0, y ≥ x + 10 and y ≤ −2x + 100. What is the area?\n1. On x = 0, the borders have the heights 10 and 100. This side is 90 long.\n2. The borders meet at x + 10 = −2x + 100: x = 30.\n3. The third corner is 30 away from the side on x = 0.\n4. The area is 90 × 30 ÷ 2 = 1,350.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A point must solve **all** inequalities, not only one or two.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Take a point in your region, and put it into every inequality.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Solid: ≤ and ≥. Dashed: < and >. Look for corners.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "A: y ≤ 2x + 7\nB: y ≥ −x + 4\nC: x ≤ 1\nWhich point is a corner of the region with all solutions?",
+          "answer": "(−1, 5)",
+          "wrong": [
+            {
+              "option": "(5, −1)",
+              "text": "(5, −1) does not solve x ≤ 1. The borders of A and B meet where 2x + 7 = −x + 4: at x = −1, y = 5. This point also solves C."
+            },
+            {
+              "option": "(1, 0)",
+              "text": "(1, 0) does not solve y ≥ −x + 4. The borders of A and B meet where 2x + 7 = −x + 4: at x = −1, y = 5. This point also solves C."
+            },
+            {
+              "option": "(0, 5)",
+              "text": "This point lies inside the region. At a corner, two borders meet. The borders of A and B meet where 2x + 7 = −x + 4: at x = −1, y = 5. This point also solves C."
+            }
+          ],
+          "right": "(−1, 5). The borders of A and B meet where 2x + 7 = −x + 4: at x = −1, y = 5. This point also solves C."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "The green region shows where three inequalities are all true. Two of them are y > (1/2)x and x ≤ 0. What is the third one?",
+          "answer": "y ≤ 2",
+          "wrong": [
+            {
+              "option": "y > 2",
+              "text": "The side and the kind of the border are both wrong. The third border is solid, and the green region is below it."
+            },
+            {
+              "option": "x ≤ 2",
+              "text": "Here x = a number is a vertical line. This border is horizontal. The third border is solid, and the green region is below it."
+            },
+            {
+              "option": "y ≥ 2",
+              "text": "The green region is on the other side of this border. The third border is solid, and the green region is below it."
+            }
+          ],
+          "right": "y ≤ 2. The third border is solid, and the green region is below it.",
+          "pic": {
+            "kind": "quad4",
+            "x": 5,
+            "y": 5,
+            "pts": [],
+            "hp": [
+              {
+                "p": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    1,
+                    0.5
+                  ]
+                ],
+                "s": 1,
+                "d": 1
+              },
+              {
+                "p": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    1
+                  ]
+                ],
+                "s": -1
+              },
+              {
+                "p": [
+                  [
+                    0,
+                    2
+                  ],
+                  [
+                    1,
+                    2
+                  ]
+                ],
+                "s": -1
+              }
+            ]
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "A: y < x + 1\nB: y ≥ −x + 2\nC: x ≥ 3\nIn which picture does green show the solutions of all three?",
+          "answer": "y < x + 1, y ≥ −x + 2, x ≥ 3",
+          "wrong": [
+            {
+              "option": "y ≤ x + 1, y > −x + 2, x > 3",
+              "text": "A dashed border does not belong to the region: < or >. A solid one belongs to it: ≤ or ≥. Draw the three borders. A is the part below its line, B the part above its line. Green is where all three parts lie on each other."
+            },
+            {
+              "option": "y < x + 1, y ≤ −x + 2, x ≥ 3",
+              "text": "The wrong side of the border of B is shaded. Draw the three borders. A is the part below its line, B the part above its line. Green is where all three parts lie on each other."
+            },
+            {
+              "option": "y < x + 1, y ≥ −x + 2, x ≤ 3",
+              "text": "The wrong side of the border of C is shaded. Draw the three borders. A is the part below its line, B the part above its line. Green is where all three parts lie on each other."
+            }
+          ],
+          "right": "y < x + 1, y ≥ −x + 2, x ≥ 3. Draw the three borders. A is the part below its line, B the part above its line. Green is where all three parts lie on each other.",
+          "optionPics": {
+            "y < x + 1, y ≥ −x + 2, x ≥ 3": {
+              "kind": "quad4",
+              "x": 4,
+              "y": 4,
+              "pts": [],
+              "hp": [
+                {
+                  "p": [
+                    [
+                      0,
+                      1
+                    ],
+                    [
+                      1,
+                      2
+                    ]
+                  ],
+                  "s": -1,
+                  "d": 1
+                },
+                {
+                  "p": [
+                    [
+                      0,
+                      2
+                    ],
+                    [
+                      1,
+                      1
+                    ]
+                  ],
+                  "s": 1
+                },
+                {
+                  "p": [
+                    [
+                      3,
+                      0
+                    ],
+                    [
+                      3,
+                      1
+                    ]
+                  ],
+                  "s": 1
+                }
+              ],
+              "sm": true
+            },
+            "y ≤ x + 1, y > −x + 2, x > 3": {
+              "kind": "quad4",
+              "x": 4,
+              "y": 4,
+              "pts": [],
+              "hp": [
+                {
+                  "p": [
+                    [
+                      0,
+                      1
+                    ],
+                    [
+                      1,
+                      2
+                    ]
+                  ],
+                  "s": -1
+                },
+                {
+                  "p": [
+                    [
+                      0,
+                      2
+                    ],
+                    [
+                      1,
+                      1
+                    ]
+                  ],
+                  "s": 1,
+                  "d": 1
+                },
+                {
+                  "p": [
+                    [
+                      3,
+                      0
+                    ],
+                    [
+                      3,
+                      1
+                    ]
+                  ],
+                  "s": 1,
+                  "d": 1
+                }
+              ],
+              "sm": true
+            },
+            "y < x + 1, y ≤ −x + 2, x ≥ 3": {
+              "kind": "quad4",
+              "x": 4,
+              "y": 4,
+              "pts": [],
+              "hp": [
+                {
+                  "p": [
+                    [
+                      0,
+                      1
+                    ],
+                    [
+                      1,
+                      2
+                    ]
+                  ],
+                  "s": -1,
+                  "d": 1
+                },
+                {
+                  "p": [
+                    [
+                      0,
+                      2
+                    ],
+                    [
+                      1,
+                      1
+                    ]
+                  ],
+                  "s": -1
+                },
+                {
+                  "p": [
+                    [
+                      3,
+                      0
+                    ],
+                    [
+                      3,
+                      1
+                    ]
+                  ],
+                  "s": 1
+                }
+              ],
+              "sm": true
+            },
+            "y < x + 1, y ≥ −x + 2, x ≤ 3": {
+              "kind": "quad4",
+              "x": 4,
+              "y": 4,
+              "pts": [],
+              "hp": [
+                {
+                  "p": [
+                    [
+                      0,
+                      1
+                    ],
+                    [
+                      1,
+                      2
+                    ]
+                  ],
+                  "s": -1,
+                  "d": 1
+                },
+                {
+                  "p": [
+                    [
+                      0,
+                      2
+                    ],
+                    [
+                      1,
+                      1
+                    ]
+                  ],
+                  "s": 1
+                },
+                {
+                  "p": [
+                    [
+                      3,
+                      0
+                    ],
+                    [
+                      3,
+                      1
+                    ]
+                  ],
+                  "s": -1
+                }
+              ],
+              "sm": true
+            }
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "A: y ≥ −2x − 5\nB: y ≥ 3x − 15\nWhat is the least value of y in the region with all solutions?",
+          "answer": "−9",
+          "wrong": [
+            {
+              "option": "−15",
+              "text": "That is the height of one border at x = 0. There, the other inequality is not true. The region has its lowest point where the two borders meet: −2x − 5 = 3x − 15 at x = 2. There, y = −9."
+            },
+            {
+              "option": "2",
+              "text": "That is the x-value of this point. The question asks for y. The region has its lowest point where the two borders meet: −2x − 5 = 3x − 15 at x = 2. There, y = −9."
+            },
+            {
+              "option": "−5",
+              "text": "At x = 0, y can get only to −5. Farther right, it gets lower. The region has its lowest point where the two borders meet: −2x − 5 = 3x − 15 at x = 2. There, y = −9."
+            }
+          ],
+          "right": "−9. The region has its lowest point where the two borders meet: −2x − 5 = 3x − 15 at x = 2. There, y = −9."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "A school sale sells muffins for $4 and cakes for $10. It can sell at most 25 things in all, and it needs at least $189. At least how many cakes must it sell?",
+          "answer": "15",
+          "wrong": [
+            {
+              "option": "10",
+              "text": "That is the number of muffins. With 25 muffins, it gets $100. Each of the cakes in place of one of the muffins gives $6 more. $89 are missing: 15 × $6 = $90 is the first amount that is enough."
+            },
+            {
+              "option": "13",
+              "text": "The numbers of muffins and cakes do not have to be the same. With 25 muffins, it gets $100. Each of the cakes in place of one of the muffins gives $6 more. $89 are missing: 15 × $6 = $90 is the first amount that is enough."
+            },
+            {
+              "option": "14",
+              "text": "Then the most is 14 × $10 + 11 × $4 = $184. That is not enough. With 25 muffins, it gets $100. Each of the cakes in place of one of the muffins gives $6 more. $89 are missing: 15 × $6 = $90 is the first amount that is enough."
+            }
+          ],
+          "right": "15. With 25 muffins, it gets $100. Each of the cakes in place of one of the muffins gives $6 more. $89 are missing: 15 × $6 = $90 is the first amount that is enough."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "A region has the borders x ≥ 0, y ≥ 0, x ≤ 3 and x + y ≤ 6. Find the greatest value of 5x + 2y for the points of this region.",
+          "answer": "21",
+          "wrong": [
+            {
+              "option": "27",
+              "text": "(3, 6) is not in the region: x + y ≤ 6 is not true there. The greatest value is always at a corner. The corners are (0, 0), (3, 0), (3, 3), (0, 6), with the values 0, 15, 21, 12."
+            },
+            {
+              "option": "30",
+              "text": "(6, 0) is not in the region: x ≤ 3 is not true there. The greatest value is always at a corner. The corners are (0, 0), (3, 0), (3, 3), (0, 6), with the values 0, 15, 21, 12."
+            },
+            {
+              "option": "22",
+              "text": "That is 1 too much: check your work. The greatest value is always at a corner. The corners are (0, 0), (3, 0), (3, 3), (0, 6), with the values 0, 15, 21, 12."
+            }
+          ],
+          "right": "21. The greatest value is always at a corner. The corners are (0, 0), (3, 0), (3, 3), (0, 6), with the values 0, 15, 21, 12."
+        }
+      ]
+    }
+  ]
+}

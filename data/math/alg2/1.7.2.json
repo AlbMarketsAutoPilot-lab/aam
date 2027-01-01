@@ -1,0 +1,385 @@
+{
+  "id": "alg2-1.7.2",
+  "number": "1.7.2",
+  "name": "Solve a system of equations using augmented matrices: word problems",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "From the story to the matrix",
+      "text": "1. Say what x, y and z are.\n2. Write one equation for each fact.\n3. Write the numbers as rows. A letter that is not there gives a 0.\n4. Do the row steps, and answer the question of the story."
+    },
+    {
+      "heading": "Example 1: Number and weight",
+      "text": "300 bags weigh 2,500 kilograms together. Small ones weigh 5 kilograms, big ones 10 kilograms. The first row counts the bags, the second one weighs them:\n⟦1, 1 | 300; 5, 10 | 2,500⟧",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Read the end",
+      "text": "x, y and z are the lengths of three ropes in meters.\n⟦1, 0, 0 | 50; 0, 1, 0 | 60; 0, 0, 1 | 90⟧\nThe third rope is 90 meters long. All three together are 200 meters long.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A sentence becomes a row",
+      "text": "\"There are 50 more big boxes than small ones.\" That is y = x + 50, so −x + y = 50. With a third letter that is missing, the row is −1, 1, 0 | 50.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Two unknowns",
+      "text": "⟦1, 1 | 300; 1, 3 | 500⟧\nR₂ − R₁ gives the row 0, 2 | 200. So y = 100 and x = 200.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Three rows like stairs",
+      "text": "⟦1, 1, 1 | 300; 0, 1, 2 | 350; 0, 0, 1 | 150⟧\nz = 150, then y = 50, then x = 100.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Say what it means",
+      "text": "x = 200 is not yet an answer. If x is the number of small bags, the answer is: there are 200 small bags.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: One step further",
+      "text": "x, y and z are the weights of a red, a blue and a green stone in kilograms.\n⟦1, 1, 1 | 90; 0, 1, 1 | 70; 0, 0, 10 | 400⟧\nHow much do 10 red stones and 2 green stones weigh together?\n1. Row 3: 10z = 400, so z = 40.\n2. Row 2: y = 30.\n3. Row 1: x = 20.\n4. 10 red ones weigh 200, 2 green ones 80. Together: 280 kilograms.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Keep the order of the columns the same in **every** row.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put your answer into the story. Do all numbers fit?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Facts become rows, things become columns.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "36 tickets are sold. A child ticket costs $4, and an adult ticket costs $9. Together that is $284. x is the number of child tickets, and y the number of adult tickets. How do you write this as an augmented matrix?",
+          "answer": "⟦1, 1 | 36; 4, 9 | 284⟧",
+          "wrong": [
+            {
+              "option": "⟦1, 1 | 36; 9, 4 | 284⟧",
+              "text": "Here x belongs to the child tickets, with 4 each. Number: x + y = 36. Money: 4x + 9y = 284. Each equation is a row."
+            },
+            {
+              "option": "⟦4, 9 | 36; 1, 1 | 284⟧",
+              "text": "Here x + y is the number of tickets: 36. Number: x + y = 36. Money: 4x + 9y = 284. Each equation is a row."
+            },
+            {
+              "option": "⟦1, 4 | 36; 1, 9 | 284⟧",
+              "text": "Each equation is a row, not a column. Number: x + y = 36. Money: 4x + 9y = 284. Each equation is a row."
+            }
+          ],
+          "right": "⟦1, 1 | 36; 4, 9 | 284⟧. Number: x + y = 36. Money: 4x + 9y = 284. Each equation is a row."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "x, y and z are the numbers of red, blue and green boats. The row steps end with this matrix:\n⟦1, 0, 0 | 28; 0, 1, 0 | 10; 0, 0, 1 | 21⟧\nHow many red boats are there?",
+          "answer": "28",
+          "wrong": [
+            {
+              "option": "1",
+              "text": "The 1 stands in front of the letter. The answer stands behind the bar. The matrix says x = 28, y = 10, z = 21. Red boats: that is x."
+            },
+            {
+              "option": "21",
+              "text": "That is z. The question asks for x. The matrix says x = 28, y = 10, z = 21. Red boats: that is x."
+            },
+            {
+              "option": "10",
+              "text": "That is y. The question asks for x. The matrix says x = 28, y = 10, z = 21. Red boats: that is x."
+            }
+          ],
+          "right": "28. The matrix says x = 28, y = 10, z = 21. Red boats: that is x."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "A ship takes 33 boxes with 330 kilograms in all. Small boxes weigh 4 kilograms, middle ones 11 kilograms and big ones 13 kilograms. There are 11 more middle boxes than small ones. Which matrix belongs to this story? The columns are small, middle, big.",
+          "answer": "⟦1, 1, 1 | 33; 4, 11, 13 | 330; −1, 1, 0 | 11⟧",
+          "wrong": [
+            {
+              "option": "⟦1, 1, 1 | 33; 4, 11, 13 | 330; 1, −1, 0 | 11⟧",
+              "text": "The third row says x − y = 11. But y is greater than x. Number: x + y + z = 33. Weight: 4x + 11y + 13z = 330. The third sentence: y = x + 11, so −x + y = 11."
+            },
+            {
+              "option": "⟦1, 1, 1 | 33; 4, 11, 13 | 330; 0, 1, 0 | 11⟧",
+              "text": "The third row says y = 11. But 11 is only how many more there are. Number: x + y + z = 33. Weight: 4x + 11y + 13z = 330. The third sentence: y = x + 11, so −x + y = 11."
+            },
+            {
+              "option": "⟦1, 1, 1 | 330; 4, 11, 13 | 33; −1, 1, 0 | 11⟧",
+              "text": "33 is the number of all boxes. It belongs to the row with the 1s. Number: x + y + z = 33. Weight: 4x + 11y + 13z = 330. The third sentence: y = x + 11, so −x + y = 11."
+            }
+          ],
+          "right": "⟦1, 1, 1 | 33; 4, 11, 13 | 330; −1, 1, 0 | 11⟧. Number: x + y + z = 33. Weight: 4x + 11y + 13z = 330. The third sentence: y = x + 11, so −x + y = 11."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "4 old boxes and 6 new boxes weigh 98 kilograms. 2 old boxes and 1 new box weigh 19 kilograms. The matrix is\n⟦4, 6 | 98; 2, 1 | 19⟧\nFind the weight of one new box.",
+          "answer": "15 kilograms",
+          "wrong": [
+            {
+              "option": "17 kilograms",
+              "text": "That is one old and one new box together. Row steps lead to ⟦1, 0 | 2; 0, 1 | 15⟧. x is the weight of a old box, and y the weight of a new box."
+            },
+            {
+              "option": "90 kilograms",
+              "text": "That is the weight of 6 new boxes in the first row. Row steps lead to ⟦1, 0 | 2; 0, 1 | 15⟧. x is the weight of a old box, and y the weight of a new box."
+            },
+            {
+              "option": "16 kilograms",
+              "text": "That is 1 kilogram too much: check your work. Row steps lead to ⟦1, 0 | 2; 0, 1 | 15⟧. x is the weight of a old box, and y the weight of a new box."
+            }
+          ],
+          "right": "15 kilograms. Row steps lead to ⟦1, 0 | 2; 0, 1 | 15⟧. x is the weight of a old box, and y the weight of a new box."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "x, y and z are the prices of a ball, a net and a bat in dollars. After some row steps, the matrix is:\n⟦1, 4, 4 | 86; 0, 1, 3 | 27; 0, 0, 2 | 8⟧\nHow much does a net cost?",
+          "answer": "$15",
+          "wrong": [
+            {
+              "option": "$4",
+              "text": "That is z. Row 3 gives z = 4. Row 2 says y + 3z = 27, so y = 15."
+            },
+            {
+              "option": "$29",
+              "text": "That is the sum of all three. Row 3 gives z = 4. Row 2 says y + 3z = 27, so y = 15."
+            },
+            {
+              "option": "$27",
+              "text": "Row 2 has more letters than y. Put the others in first. Row 3 gives z = 4. Row 2 says y + 3z = 27, so y = 15."
+            }
+          ],
+          "right": "$15. Row 3 gives z = 4. Row 2 says y + 3z = 27, so y = 15."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "A farm packs 28 bags of apples with 155 kilograms in all. A small bag holds 5 kilograms, a big one 8 kilograms. x is the number of small bags, y the number of big ones.\n⟦1, 1 | 28; 5, 8 | 155⟧\nHow many small bags are there?",
+          "answer": "23",
+          "wrong": [
+            {
+              "option": "14",
+              "text": "The two kinds do not have the same number of bags. Row step R₂ − 5R₁ gives 3y = 15, so y = 5. Then x = 28 − 5 = 23."
+            },
+            {
+              "option": "15",
+              "text": "That is 3y. Divide by 3. Row step R₂ − 5R₁ gives 3y = 15, so y = 5. Then x = 28 − 5 = 23."
+            },
+            {
+              "option": "5",
+              "text": "That is the number of big bags. Row step R₂ − 5R₁ gives 3y = 15, so y = 5. Then x = 28 − 5 = 23."
+            }
+          ],
+          "right": "23. Row step R₂ − 5R₁ gives 3y = 15, so y = 5. Then x = 28 − 5 = 23."
+        }
+      ]
+    }
+  ],
+  "us": {
+    "intro": [
+      {
+        "heading": "From the story to the matrix",
+        "text": "1. Say what x, y and z are.\n2. Write one equation for each fact.\n3. Write the numbers as rows. A letter that is not there gives a 0.\n4. Do the row steps, and answer the question of the story."
+      },
+      {
+        "heading": "Example 1: Number and weight",
+        "text": "300 bags weigh 9,000 pounds together. Small ones weigh 20 pounds, big ones 40 pounds. The first row counts the bags, the second one weighs them:\n⟦1, 1 | 300; 20, 40 | 9,000⟧",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: Read the end",
+        "text": "x, y and z are the lengths of three ropes in feet.\n⟦1, 0, 0 | 50; 0, 1, 0 | 60; 0, 0, 1 | 90⟧\nThe third rope is 90 feet long. All three together are 200 feet long.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: A sentence becomes a row",
+        "text": "\"There are 50 more big boxes than small ones.\" That is y = x + 50, so −x + y = 50. With a third letter that is missing, the row is −1, 1, 0 | 50.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: Two unknowns",
+        "text": "⟦1, 1 | 300; 1, 3 | 500⟧\nR₂ − R₁ gives the row 0, 2 | 200. So y = 100 and x = 200.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: Three rows like stairs",
+        "text": "⟦1, 1, 1 | 300; 0, 1, 2 | 350; 0, 0, 1 | 150⟧\nz = 150, then y = 50, then x = 100.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 6: Say what it means",
+        "text": "x = 200 is not yet an answer. If x is the number of small bags, the answer is: there are 200 small bags.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 7: One step further",
+        "text": "x, y and z are the weights of a red, a blue and a green stone in pounds.\n⟦1, 1, 1 | 90; 0, 1, 1 | 70; 0, 0, 10 | 400⟧\nHow much do 10 red stones and 2 green stones weigh together?\n1. Row 3: 10z = 400, so z = 40.\n2. Row 2: y = 30.\n3. Row 1: x = 20.\n4. 10 red ones weigh 200, 2 green ones 80. Together: 280 pounds.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "Keep the order of the columns the same in **every** row.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Put your answer into the story. Do all numbers fit?",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Facts become rows, things become columns.",
+        "kind": "sum"
+      }
+    ],
+    "sets": [
+      {
+        "questions": [
+          {
+            "level": "easy",
+            "points": 1,
+            "question": "81 tickets are sold. A child ticket costs $5, and an adult ticket costs $6. Together that is $465. x is the number of child tickets, and y the number of adult tickets. Which augmented matrix fits?",
+            "answer": "⟦1, 1 | 81; 5, 6 | 465⟧",
+            "wrong": [
+              {
+                "option": "⟦1, 5 | 81; 1, 6 | 465⟧",
+                "text": "Each equation is a row, not a column. Number: x + y = 81. Money: 5x + 6y = 465. Each equation is a row."
+              },
+              {
+                "option": "⟦1, 1 | 81; 6, 5 | 465⟧",
+                "text": "Here x belongs to the child tickets, with 5 each. Number: x + y = 81. Money: 5x + 6y = 465. Each equation is a row."
+              },
+              {
+                "option": "⟦5, 6 | 81; 1, 1 | 465⟧",
+                "text": "Here x + y is the number of tickets: 81. Number: x + y = 81. Money: 5x + 6y = 465. Each equation is a row."
+              }
+            ],
+            "right": "⟦1, 1 | 81; 5, 6 | 465⟧. Number: x + y = 81. Money: 5x + 6y = 465. Each equation is a row."
+          },
+          {
+            "level": "easy",
+            "points": 1,
+            "question": "x, y and z are the prices of a hat, a scarf and a coat in dollars. The row steps end with this matrix:\n⟦1, 0, 0 | 27; 0, 1, 0 | 10; 0, 0, 1 | 30⟧\nHow much do all three cost together?",
+            "answer": "$67",
+            "wrong": [
+              {
+                "option": "$3",
+                "text": "The 1s stand in front of the letters. The answers stand behind the bar. The matrix says x = 27, y = 10, z = 30. Together that is $67."
+              },
+              {
+                "option": "$68",
+                "text": "That is $1 too much: check your work. The matrix says x = 27, y = 10, z = 30. Together that is $67."
+              },
+              {
+                "option": "$69",
+                "text": "That is $2 too much: check your work. The matrix says x = 27, y = 10, z = 30. Together that is $67."
+              }
+            ],
+            "right": "$67. The matrix says x = 27, y = 10, z = 30. Together that is $67."
+          },
+          {
+            "level": "medium",
+            "points": 3,
+            "question": "A ship takes 66 boxes with 605 pounds in all. Small boxes weigh 6 pounds, middle ones 10 pounds and big ones 13 pounds. There are 11 more middle boxes than small ones. Which augmented matrix fits? The columns are small, middle, big.",
+            "answer": "⟦1, 1, 1 | 66; 6, 10, 13 | 605; −1, 1, 0 | 11⟧",
+            "wrong": [
+              {
+                "option": "⟦1, 1, 1 | 605; 6, 10, 13 | 66; −1, 1, 0 | 11⟧",
+                "text": "66 is the number of all boxes. It belongs to the row with the 1s. Number: x + y + z = 66. Weight: 6x + 10y + 13z = 605. The third sentence: y = x + 11, so −x + y = 11."
+              },
+              {
+                "option": "⟦1, 1, 1 | 66; 6, 10, 13 | 605; 0, 1, 0 | 11⟧",
+                "text": "The third row says y = 11. But 11 is only how many more there are. Number: x + y + z = 66. Weight: 6x + 10y + 13z = 605. The third sentence: y = x + 11, so −x + y = 11."
+              },
+              {
+                "option": "⟦1, 1, 1 | 66; 6, 10, 13 | 605; 1, −1, 0 | 11⟧",
+                "text": "The third row says x − y = 11. But y is greater than x. Number: x + y + z = 66. Weight: 6x + 10y + 13z = 605. The third sentence: y = x + 11, so −x + y = 11."
+              }
+            ],
+            "right": "⟦1, 1, 1 | 66; 6, 10, 13 | 605; −1, 1, 0 | 11⟧. Number: x + y + z = 66. Weight: 6x + 10y + 13z = 605. The third sentence: y = x + 11, so −x + y = 11."
+          },
+          {
+            "level": "medium",
+            "points": 3,
+            "question": "1 red box and 1 blue box weigh 16 pounds. 4 red boxes and 2 blue boxes weigh 50 pounds. The matrix is\n⟦1, 1 | 16; 4, 2 | 50⟧\nHow much does one red box weigh?",
+            "answer": "9 pounds",
+            "wrong": [
+              {
+                "option": "7 pounds",
+                "text": "That is the weight of one blue box. Row steps lead to ⟦1, 0 | 9; 0, 1 | 7⟧. x is the weight of a red box, and y the weight of a blue box."
+              },
+              {
+                "option": "8 pounds",
+                "text": "That is 1 pound too little: check your work. Row steps lead to ⟦1, 0 | 9; 0, 1 | 7⟧. x is the weight of a red box, and y the weight of a blue box."
+              },
+              {
+                "option": "16 pounds",
+                "text": "That is one red and one blue box together. Row steps lead to ⟦1, 0 | 9; 0, 1 | 7⟧. x is the weight of a red box, and y the weight of a blue box."
+              }
+            ],
+            "right": "9 pounds. Row steps lead to ⟦1, 0 | 9; 0, 1 | 7⟧. x is the weight of a red box, and y the weight of a blue box."
+          },
+          {
+            "level": "hard",
+            "points": 6,
+            "question": "x, y and z are the lengths of a red board, a blue board and a green board in feet. After some row steps, the matrix is:\n⟦1, 3, 2 | 41; 0, 1, 1 | 15; 0, 0, 3 | 30⟧\nHow long is a blue board?",
+            "answer": "5 feet",
+            "wrong": [
+              {
+                "option": "4 feet",
+                "text": "That is 1 foot too little: check your work. Row 3 gives z = 10. Row 2 says y + z = 15, so y = 5."
+              },
+              {
+                "option": "15 feet",
+                "text": "Row 2 has more letters than y. Put the others in first. Row 3 gives z = 10. Row 2 says y + z = 15, so y = 5."
+              },
+              {
+                "option": "10 feet",
+                "text": "That is z. Row 3 gives z = 10. Row 2 says y + z = 15, so y = 5."
+              }
+            ],
+            "right": "5 feet. Row 3 gives z = 10. Row 2 says y + z = 15, so y = 5."
+          },
+          {
+            "level": "hard",
+            "points": 6,
+            "question": "A farm packs 28 bags of apples with 268 pounds in all. A small bag holds 7 pounds, a big one 13 pounds. x is the number of small bags, y the number of big ones.\n⟦1, 1 | 28; 7, 13 | 268⟧\nFind the number of big bags.",
+            "answer": "12",
+            "wrong": [
+              {
+                "option": "72",
+                "text": "That is 6y. Divide by 6. Row step R₂ − 7R₁ gives 6y = 72, so y = 12. Then x = 28 − 12 = 16."
+              },
+              {
+                "option": "16",
+                "text": "That is the number of small bags. Row step R₂ − 7R₁ gives 6y = 72, so y = 12. Then x = 28 − 12 = 16."
+              },
+              {
+                "option": "14",
+                "text": "The two kinds do not have the same number of bags. Row step R₂ − 7R₁ gives 6y = 72, so y = 12. Then x = 28 − 12 = 16."
+              }
+            ],
+            "right": "12. Row step R₂ − 7R₁ gives 6y = 72, so y = 12. Then x = 28 − 12 = 16."
+          }
+        ]
+      }
+    ]
+  }
+}

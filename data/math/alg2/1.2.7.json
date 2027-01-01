@@ -1,0 +1,1095 @@
+{
+  "id": "alg2-1.2.7",
+  "number": "1.2.7",
+  "name": "Describe function transformations",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "From the rule to words",
+      "text": "Sometimes you see both functions and must say what has happened. Look at four places: in front of f, at the end, in front of x, and at the number inside."
+    },
+    {
+      "heading": "Example 1: A number in front of x and a move",
+      "text": "f(10x − 200) = f(10(x − 20)). Take the 10 out first. Now you read: compress horizontally by the factor 1/10, then move 20 to the right. Not 200.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Two parabolas",
+      "text": "f(x) = (x − 20)² + 30 and g(x) = (x − 50)² + 10. The vertex goes from (20, 30) to (50, 10). So the graph moves 30 to the right and 20 down.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Two graphs",
+      "text": "g is f, turned over the x-axis and moved 1 up. To test it, follow one point through both steps.",
+      "kind": "example",
+      "pic": {
+        "kind": "win",
+        "x": [
+          -5,
+          5
+        ],
+        "y": [
+          -5,
+          5
+        ],
+        "crv": [
+          [
+            [
+              -4,
+              3
+            ],
+            [
+              -3.9,
+              2.8
+            ],
+            [
+              -3.8,
+              2.6
+            ],
+            [
+              -3.7,
+              2.4
+            ],
+            [
+              -3.6,
+              2.2
+            ],
+            [
+              -3.5,
+              2
+            ],
+            [
+              -3.4,
+              1.8
+            ],
+            [
+              -3.3,
+              1.6
+            ],
+            [
+              -3.2,
+              1.4
+            ],
+            [
+              -3.1,
+              1.2
+            ],
+            [
+              -3,
+              1
+            ],
+            [
+              -2.9,
+              0.8
+            ],
+            [
+              -2.8,
+              0.6
+            ],
+            [
+              -2.7,
+              0.4
+            ],
+            [
+              -2.6,
+              0.2
+            ],
+            [
+              -2.5,
+              0
+            ],
+            [
+              -2.4,
+              -0.2
+            ],
+            [
+              -2.3,
+              -0.4
+            ],
+            [
+              -2.2,
+              -0.6
+            ],
+            [
+              -2.1,
+              -0.8
+            ],
+            [
+              -2,
+              -1
+            ],
+            [
+              -1.9,
+              -1.2
+            ],
+            [
+              -1.8,
+              -1.4
+            ],
+            [
+              -1.7,
+              -1.6
+            ],
+            [
+              -1.6,
+              -1.8
+            ],
+            [
+              -1.5,
+              -2
+            ],
+            [
+              -1.4,
+              -2.2
+            ],
+            [
+              -1.3,
+              -2.4
+            ],
+            [
+              -1.2,
+              -2.6
+            ],
+            [
+              -1.1,
+              -2.8
+            ],
+            [
+              -1,
+              -3
+            ],
+            [
+              -0.9,
+              -2.875
+            ],
+            [
+              -0.8,
+              -2.75
+            ],
+            [
+              -0.7,
+              -2.625
+            ],
+            [
+              -0.6,
+              -2.5
+            ],
+            [
+              -0.5,
+              -2.375
+            ],
+            [
+              -0.4,
+              -2.25
+            ],
+            [
+              -0.3,
+              -2.125
+            ],
+            [
+              -0.2,
+              -2
+            ],
+            [
+              -0.1,
+              -1.875
+            ],
+            [
+              0,
+              -1.75
+            ],
+            [
+              0.1,
+              -1.625
+            ],
+            [
+              0.2,
+              -1.5
+            ],
+            [
+              0.3,
+              -1.375
+            ],
+            [
+              0.4,
+              -1.25
+            ],
+            [
+              0.5,
+              -1.125
+            ],
+            [
+              0.6,
+              -1
+            ],
+            [
+              0.7,
+              -0.875
+            ],
+            [
+              0.8,
+              -0.75
+            ],
+            [
+              0.9,
+              -0.625
+            ],
+            [
+              1,
+              -0.5
+            ],
+            [
+              1.1,
+              -0.375
+            ],
+            [
+              1.2,
+              -0.25
+            ],
+            [
+              1.3,
+              -0.125
+            ],
+            [
+              1.4,
+              0
+            ],
+            [
+              1.5,
+              0.125
+            ],
+            [
+              1.6,
+              0.25
+            ],
+            [
+              1.7,
+              0.375
+            ],
+            [
+              1.8,
+              0.5
+            ],
+            [
+              1.9,
+              0.625
+            ],
+            [
+              2,
+              0.75
+            ],
+            [
+              2.1,
+              0.875
+            ],
+            [
+              2.2,
+              1
+            ],
+            [
+              2.3,
+              1.125
+            ],
+            [
+              2.4,
+              1.25
+            ],
+            [
+              2.5,
+              1.375
+            ],
+            [
+              2.6,
+              1.5
+            ],
+            [
+              2.7,
+              1.625
+            ],
+            [
+              2.8,
+              1.75
+            ],
+            [
+              2.9,
+              1.875
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          [
+            [
+              -4,
+              -2
+            ],
+            [
+              -3.9,
+              -1.8
+            ],
+            [
+              -3.8,
+              -1.6
+            ],
+            [
+              -3.7,
+              -1.4
+            ],
+            [
+              -3.6,
+              -1.2
+            ],
+            [
+              -3.5,
+              -1
+            ],
+            [
+              -3.4,
+              -0.8
+            ],
+            [
+              -3.3,
+              -0.6
+            ],
+            [
+              -3.2,
+              -0.4
+            ],
+            [
+              -3.1,
+              -0.2
+            ],
+            [
+              -3,
+              0
+            ],
+            [
+              -2.9,
+              0.2
+            ],
+            [
+              -2.8,
+              0.4
+            ],
+            [
+              -2.7,
+              0.6
+            ],
+            [
+              -2.6,
+              0.8
+            ],
+            [
+              -2.5,
+              1
+            ],
+            [
+              -2.4,
+              1.2
+            ],
+            [
+              -2.3,
+              1.4
+            ],
+            [
+              -2.2,
+              1.6
+            ],
+            [
+              -2.1,
+              1.8
+            ],
+            [
+              -2,
+              2
+            ],
+            [
+              -1.9,
+              2.2
+            ],
+            [
+              -1.8,
+              2.4
+            ],
+            [
+              -1.7,
+              2.6
+            ],
+            [
+              -1.6,
+              2.8
+            ],
+            [
+              -1.5,
+              3
+            ],
+            [
+              -1.4,
+              3.2
+            ],
+            [
+              -1.3,
+              3.4
+            ],
+            [
+              -1.2,
+              3.6
+            ],
+            [
+              -1.1,
+              3.8
+            ],
+            [
+              -1,
+              4
+            ],
+            [
+              -0.9,
+              3.875
+            ],
+            [
+              -0.8,
+              3.75
+            ],
+            [
+              -0.7,
+              3.625
+            ],
+            [
+              -0.6,
+              3.5
+            ],
+            [
+              -0.5,
+              3.375
+            ],
+            [
+              -0.4,
+              3.25
+            ],
+            [
+              -0.3,
+              3.125
+            ],
+            [
+              -0.2,
+              3
+            ],
+            [
+              -0.1,
+              2.875
+            ],
+            [
+              0,
+              2.75
+            ],
+            [
+              0.1,
+              2.625
+            ],
+            [
+              0.2,
+              2.5
+            ],
+            [
+              0.3,
+              2.375
+            ],
+            [
+              0.4,
+              2.25
+            ],
+            [
+              0.5,
+              2.125
+            ],
+            [
+              0.6,
+              2
+            ],
+            [
+              0.7,
+              1.875
+            ],
+            [
+              0.8,
+              1.75
+            ],
+            [
+              0.9,
+              1.625
+            ],
+            [
+              1,
+              1.5
+            ],
+            [
+              1.1,
+              1.375
+            ],
+            [
+              1.2,
+              1.25
+            ],
+            [
+              1.3,
+              1.125
+            ],
+            [
+              1.4,
+              1
+            ],
+            [
+              1.5,
+              0.875
+            ],
+            [
+              1.6,
+              0.75
+            ],
+            [
+              1.7,
+              0.625
+            ],
+            [
+              1.8,
+              0.5
+            ],
+            [
+              1.9,
+              0.375
+            ],
+            [
+              2,
+              0.25
+            ],
+            [
+              2.1,
+              0.125
+            ],
+            [
+              2.2,
+              0
+            ],
+            [
+              2.3,
+              -0.125
+            ],
+            [
+              2.4,
+              -0.25
+            ],
+            [
+              2.5,
+              -0.375
+            ],
+            [
+              2.6,
+              -0.5
+            ],
+            [
+              2.7,
+              -0.625
+            ],
+            [
+              2.8,
+              -0.75
+            ],
+            [
+              2.9,
+              -0.875
+            ],
+            [
+              3,
+              -1
+            ]
+          ]
+        ],
+        "n": [
+          "f",
+          "g"
+        ],
+        "pts": [
+          [
+            -4,
+            3
+          ],
+          [
+            -1,
+            -3
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 4: A fraction",
+      "text": "g(x) = −(1/20)f(x) + 30. Three steps: compress vertically by the factor 1/20, reflect over the x-axis, move 30 up.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Complete the square",
+      "text": "f(x) = x² + 50 and g(x) = x² − 40x + 430. g(x) = (x − 20)² + 30. The vertex goes from (0, 50) to (20, 30): 20 to the right and 20 down.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A minus sign and a move inside",
+      "text": "g(x) = f(−x + 30). There are two ways to say it:\n- first move 30 to the left, which gives f(x + 30), then reflect over the y-axis;\n- first reflect, which gives f(−x), then move 30 to the **right**: f(−(x − 30)).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: From one changed function to another",
+      "text": "g(x) = 2f(x) + 30, and h(x) = 10f(x) + 70. Which steps take g to h?\n1. f(x) is multiplied by 2 in g and by 10 in h. So multiply g by 5.\n2. 5g(x) = 10f(x) + 150. The 30 is multiplied, too.\n3. To get 70 at the end, move the graph 80 down.\n4. h(x) = 5g(x) − 80.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "2x − 6 moves the graph by 3, not by 6.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Do your steps with one point of f. Is it on the graph of g?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Write the inside as a product first.\n- Follow one point, for example the vertex or the corner.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "g(x) = f(2x + 4). How do you get the graph of g from the graph of f?",
+          "answer": "Compress horizontally by the factor 1/2, then move 2 left",
+          "wrong": [
+            {
+              "option": "Compress horizontally by the factor 1/2, then move 2 right",
+              "text": "Inside the parentheses, the move goes against the sign: x − 3 moves the graph 3 to the right. 2x + 4 = 2(x + 2). The 2 makes the graph narrower, and x + 2 moves it 2 left."
+            },
+            {
+              "option": "Compress horizontally by the factor 1/2, then move 4 left",
+              "text": "The 4 is divided by 2, too: 2x + 4 = 2(x + 2). 2x + 4 = 2(x + 2). The 2 makes the graph narrower, and x + 2 moves it 2 left."
+            },
+            {
+              "option": "Stretch horizontally by the factor 2, then move 2 left",
+              "text": "A number inside the parentheses works on x, and the other way around: f(2x) is half as wide as f(x). 2x + 4 = 2(x + 2). The 2 makes the graph narrower, and x + 2 moves it 2 left."
+            }
+          ],
+          "right": "Compress horizontally by the factor 1/2, then move 2 left. 2x + 4 = 2(x + 2). The 2 makes the graph narrower, and x + 2 moves it 2 left."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "f(x) = |x + 2| + 6 and g(x) = |x − 4| + 4. How does the graph of f move to become the graph of g?",
+          "answer": "Move 6 right and 2 down",
+          "wrong": [
+            {
+              "option": "Move 6 right and 2 up",
+              "text": "The corner goes from the height 6 to the height 4. The corner (−2, 6) goes to (4, 4). x changes by 6, and the height by −2."
+            },
+            {
+              "option": "Move 4 right and 4 up",
+              "text": "That would be the move from (0, 0). But f starts from (−2, 6). The corner (−2, 6) goes to (4, 4). x changes by 6, and the height by −2."
+            },
+            {
+              "option": "Move 6 left and 2 down",
+              "text": "The corner goes from x = −2 to x = 4. The corner (−2, 6) goes to (4, 4). x changes by 6, and the height by −2."
+            }
+          ],
+          "right": "Move 6 right and 2 down. The corner (−2, 6) goes to (4, 4). x changes by 6, and the height by −2."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "How do you get the dashed graph g from f?",
+          "answer": "Reflect over the y-axis, then move 1 right",
+          "wrong": [
+            {
+              "option": "Reflect over the x-axis, then move 1 up",
+              "text": "Over the x-axis, up and down would change places. (−1, 3) goes to (1, 3) by the reflection, and then to (2, 3)."
+            },
+            {
+              "option": "Reflect over the y-axis, then move 1 left",
+              "text": "Then (−1, 3) would go to (0, 3). (−1, 3) goes to (1, 3) by the reflection, and then to (2, 3)."
+            },
+            {
+              "option": "Move 1 right, without a reflection",
+              "text": "A move alone does not turn the graph around. (−1, 3) goes to (1, 3) by the reflection, and then to (2, 3)."
+            }
+          ],
+          "right": "Reflect over the y-axis, then move 1 right. (−1, 3) goes to (1, 3) by the reflection, and then to (2, 3).",
+          "pic": {
+            "kind": "win",
+            "x": [
+              -5,
+              5
+            ],
+            "y": [
+              -5,
+              5
+            ],
+            "crv": [
+              [
+                [
+                  -2,
+                  1
+                ],
+                [
+                  -1.9,
+                  1.2
+                ],
+                [
+                  -1.8,
+                  1.4
+                ],
+                [
+                  -1.7,
+                  1.6
+                ],
+                [
+                  -1.6,
+                  1.8
+                ],
+                [
+                  -1.5,
+                  2
+                ],
+                [
+                  -1.4,
+                  2.2
+                ],
+                [
+                  -1.3,
+                  2.4
+                ],
+                [
+                  -1.2,
+                  2.6
+                ],
+                [
+                  -1.1,
+                  2.8
+                ],
+                [
+                  -1,
+                  3
+                ],
+                [
+                  -0.9,
+                  3
+                ],
+                [
+                  -0.8,
+                  3
+                ],
+                [
+                  -0.7,
+                  3
+                ],
+                [
+                  -0.6,
+                  3
+                ],
+                [
+                  -0.5,
+                  3
+                ],
+                [
+                  -0.4,
+                  3
+                ],
+                [
+                  -0.3,
+                  3
+                ],
+                [
+                  -0.2,
+                  3
+                ],
+                [
+                  -0.1,
+                  3
+                ],
+                [
+                  0,
+                  3
+                ],
+                [
+                  0.1,
+                  3
+                ],
+                [
+                  0.2,
+                  3
+                ],
+                [
+                  0.3,
+                  3
+                ],
+                [
+                  0.4,
+                  3
+                ],
+                [
+                  0.5,
+                  3
+                ],
+                [
+                  0.6,
+                  3
+                ],
+                [
+                  0.7,
+                  3
+                ],
+                [
+                  0.8,
+                  3
+                ],
+                [
+                  0.9,
+                  3
+                ],
+                [
+                  1,
+                  3
+                ]
+              ],
+              [
+                [
+                  0,
+                  3
+                ],
+                [
+                  0.1,
+                  3
+                ],
+                [
+                  0.2,
+                  3
+                ],
+                [
+                  0.3,
+                  3
+                ],
+                [
+                  0.4,
+                  3
+                ],
+                [
+                  0.5,
+                  3
+                ],
+                [
+                  0.6,
+                  3
+                ],
+                [
+                  0.7,
+                  3
+                ],
+                [
+                  0.8,
+                  3
+                ],
+                [
+                  0.9,
+                  3
+                ],
+                [
+                  1,
+                  3
+                ],
+                [
+                  1.1,
+                  3
+                ],
+                [
+                  1.2,
+                  3
+                ],
+                [
+                  1.3,
+                  3
+                ],
+                [
+                  1.4,
+                  3
+                ],
+                [
+                  1.5,
+                  3
+                ],
+                [
+                  1.6,
+                  3
+                ],
+                [
+                  1.7,
+                  3
+                ],
+                [
+                  1.8,
+                  3
+                ],
+                [
+                  1.9,
+                  3
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  2.1,
+                  2.8
+                ],
+                [
+                  2.2,
+                  2.6
+                ],
+                [
+                  2.3,
+                  2.4
+                ],
+                [
+                  2.4,
+                  2.2
+                ],
+                [
+                  2.5,
+                  2
+                ],
+                [
+                  2.6,
+                  1.8
+                ],
+                [
+                  2.7,
+                  1.6
+                ],
+                [
+                  2.8,
+                  1.4
+                ],
+                [
+                  2.9,
+                  1.2
+                ],
+                [
+                  3,
+                  1
+                ]
+              ]
+            ],
+            "n": [
+              "f",
+              "g"
+            ],
+            "pts": [
+              [
+                -2,
+                1
+              ],
+              [
+                -1,
+                3
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            "pt2": [
+              [
+                0,
+                3
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "g(x) = −(1/2)f(x) − 1. How do you get the graph of g from the graph of f?",
+          "answer": "Compress vertically by the factor 1/2, reflect over the x-axis, then move 1 down",
+          "wrong": [
+            {
+              "option": "Stretch vertically by the factor 2, reflect over the x-axis, then move 1 down",
+              "text": "Every height is multiplied by 1/2. So the graph becomes flatter. The factor in front is −1/2: it compresses the heights and turns the graph over. At the end, 1 is subtracted."
+            },
+            {
+              "option": "Compress horizontally by the factor 1/2, reflect over the x-axis, then move 1 down",
+              "text": "The number stands in front of f, so it changes the heights. The factor in front is −1/2: it compresses the heights and turns the graph over. At the end, 1 is subtracted."
+            },
+            {
+              "option": "Compress vertically by the factor 1/2, then move 1 down",
+              "text": "A minus sign in front of f changes the heights: the graph turns over the x-axis. The factor in front is −1/2: it compresses the heights and turns the graph over. At the end, 1 is subtracted."
+            }
+          ],
+          "right": "Compress vertically by the factor 1/2, reflect over the x-axis, then move 1 down. The factor in front is −1/2: it compresses the heights and turns the graph over. At the end, 1 is subtracted."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "f(x) = x² + 7 and g(x) = x² − 8x + 7. How does the graph of f move to become the graph of g?",
+          "answer": "Move 4 right and 16 down",
+          "wrong": [
+            {
+              "option": "Move 8 left and 16 down",
+              "text": "The numbers in front of x are not the x-values of the vertices. Complete the square. Complete the square: f(x) = x² + 7 and g(x) = (x − 4)² − 9. The vertex goes from (0, 7) to (4, −9)."
+            },
+            {
+              "option": "Move 4 right and 16 up",
+              "text": "The vertex goes from the height 7 to the height −9. Complete the square: f(x) = x² + 7 and g(x) = (x − 4)² − 9. The vertex goes from (0, 7) to (4, −9)."
+            },
+            {
+              "option": "Move 4 right and 15 down",
+              "text": "Do not compare the last numbers. Write both rules with their vertex. Complete the square: f(x) = x² + 7 and g(x) = (x − 4)² − 9. The vertex goes from (0, 7) to (4, −9)."
+            }
+          ],
+          "right": "Move 4 right and 16 down. Complete the square: f(x) = x² + 7 and g(x) = (x − 4)² − 9. The vertex goes from (0, 7) to (4, −9)."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "g(x) = f(−x + 8). Which steps take the graph of f to the graph of g?",
+          "answer": "Reflect over the y-axis, then move 8 right",
+          "wrong": [
+            {
+              "option": "Move 8 left, then reflect over the x-axis",
+              "text": "A minus sign in front of f changes the heights: the graph turns over the x-axis. Reflect: f(−x). Then put x − 8 in the place of x: f(−(x − 8)) = f(−x + 8)."
+            },
+            {
+              "option": "Reflect over the x-axis, then move 8 right",
+              "text": "A minus sign in front of f changes the heights: the graph turns over the x-axis. Reflect: f(−x). Then put x − 8 in the place of x: f(−(x − 8)) = f(−x + 8)."
+            },
+            {
+              "option": "Reflect over the y-axis, then move 8 left",
+              "text": "That gives f(−(x + 8)) = f(−x − 8). Reflect: f(−x). Then put x − 8 in the place of x: f(−(x − 8)) = f(−x + 8)."
+            }
+          ],
+          "right": "Reflect over the y-axis, then move 8 right. Reflect: f(−x). Then put x − 8 in the place of x: f(−(x − 8)) = f(−x + 8)."
+        }
+      ]
+    }
+  ]
+}
