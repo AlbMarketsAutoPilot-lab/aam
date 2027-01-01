@@ -6,12 +6,64 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "A little more than three times",
-      "text": "The distance around a circle is its circumference. It is always the same number of times as long as the diameter: π times, about 3.14 or 22/7. So multiply the diameter by π. If you know the radius, double it first. An exact answer keeps the sign π. To go back, divide the circumference by π and get the diameter. In one turn, a wheel rolls its circumference. For a half circle, take half of the way around, and add the straight side if you go all around it."
+      "heading": "Around the circle",
+      "text": "The **circumference** is the distance around a circle. It is always the same number of times as long as the diameter: **π** times, about 3.14 or 22/7.\nCircumference = π × diameter"
     },
     {
-      "heading": "Example",
-      "text": "Diameter 9,000 units: 3.14 × 9,000 = **28,260** units, or exactly 9,000π units."
+      "heading": "Example 1: From the diameter",
+      "text": "A diameter of 1,000 meters: 3.14 × 1,000 = **3,140** meters, or exactly 1,000π meters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: From the radius",
+      "text": "A radius of 150 meters: double it first. 3.14 × 300 = **942** meters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Back to the diameter",
+      "text": "It is 628 meters around a lake. 628 ÷ 3.14 = **200** meters is the diameter.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A wheel",
+      "text": "In one turn, a wheel rolls its circumference. Diameter 0.9 meters: 3.14 × 0.9 = 2.826 meters. In 1,000 turns, it rolls 2,826 meters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A half circle",
+      "text": "Diameter 100 centimeters: half of the way around is 314 ÷ 2 = 157 centimeters. All around, the straight side counts, too: 157 + 100 = **257** centimeters.",
+      "kind": "example",
+      "pic": {
+        "kind": "circ",
+        "s": "half",
+        "q": [
+          50
+        ],
+        "t": [
+          "d"
+        ],
+        "by": "d"
+      }
+    },
+    {
+      "heading": "Example 6: How far in some minutes?",
+      "text": "A wheel has a diameter of 0.5 meters. It turns 5 times every second. How many meters does it roll in 10 minutes?\n1. One turn: 3.14 × 0.5 = 1.57 meters.\n2. One second: 5 × 1.57 = 7.85 meters.\n3. 10 minutes are 600 seconds: 600 × 7.85 = **4,710** meters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Use the diameter. If you multiply π only by the radius, you get half of the circle.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "The circumference is a little more than 3 times the diameter.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Circumference = π × diameter.\n- From the radius: double it first.\n- Back: divide by π.\n- With the sign π, the answer is exact.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -52,20 +104,20 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "The diameter of a circle is 36 meters. Write its circumference in meters with π.",
+          "question": "The diameter of a round sign is 36 centimeters. What is its exact circumference, in centimeters, with π?",
           "answer": "36π",
           "wrong": [
             {
-              "option": "18π",
-              "text": "Do not halve the diameter. Circumference = π × diameter, so it is 36π."
-            },
-            {
-              "option": "35π",
-              "text": "That is 1 too little. Circumference = π × diameter, so it is 36π."
-            },
-            {
               "option": "38π",
               "text": "Multiply, do not add. Circumference = π × diameter, so it is 36π."
+            },
+            {
+              "option": "144π",
+              "text": "This is the diameter already, so do not double it. Circumference = π × diameter, so it is 36π."
+            },
+            {
+              "option": "72π",
+              "text": "This is the diameter already, so do not double it. Circumference = π × diameter, so it is 36π."
             }
           ],
           "right": "36π. Circumference = π × diameter, so it is 36π."
@@ -73,73 +125,73 @@
         {
           "level": "medium",
           "points": 3,
-          "question": "The radius of a clock is 21 centimeters. What is its circumference, in centimeters? Use 22/7 for π.",
-          "answer": "132",
+          "question": "The radius of a round mirror is 3.5 meters. Use 22/7 for π. How many meters is its circumference?",
+          "answer": "22",
           "wrong": [
             {
-              "option": "121",
-              "text": "Check your division by 7. The diameter is 2 × 21 = 42. 42 ÷ 7 = 6, and 22 × 6 = 132."
+              "option": "11",
+              "text": "Take the diameter, twice the radius. The diameter is 2 × 3.5 = 7. 7 ÷ 7 = 1, and 22 × 1 = 22."
             },
             {
-              "option": "1,386",
-              "text": "That is the area. The diameter is 2 × 21 = 42. 42 ÷ 7 = 6, and 22 × 6 = 132."
+              "option": "21",
+              "text": "That is 1 too little. The diameter is 2 × 3.5 = 7. 7 ÷ 7 = 1, and 22 × 1 = 22."
             },
             {
-              "option": "264",
-              "text": "That doubles the radius twice. The diameter is 2 × 21 = 42. 42 ÷ 7 = 6, and 22 × 6 = 132."
+              "option": "77",
+              "text": "Divide by 7, too. The diameter is 2 × 3.5 = 7. 7 ÷ 7 = 1, and 22 × 1 = 22."
             }
           ],
-          "right": "132. The diameter is 2 × 21 = 42. 42 ÷ 7 = 6, and 22 × 6 = 132."
+          "right": "22. The diameter is 2 × 3.5 = 7. 7 ÷ 7 = 1, and 22 × 1 = 22."
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "A tire has a diameter of 0.5 meters. How many meters does it roll in 10 turns? Use 3.14 for π.",
-          "answer": "15.7",
+          "question": "How many meters does a bicycle wheel roll in 50 turns if its diameter is 0.5 meters? Use 3.14 for π.",
+          "answer": "78.5",
           "wrong": [
             {
-              "option": "5",
-              "text": "In one turn it rolls its circumference, not its diameter. One turn is 3.14 × 0.5 = 1.57. 1.57 × 10 = 15.7."
+              "option": "25",
+              "text": "In one turn it rolls its circumference, not its diameter. One turn is 3.14 × 0.5 = 1.57. 1.57 × 50 = 78.5."
             },
             {
-              "option": "1.57",
-              "text": "That is only one turn. One turn is 3.14 × 0.5 = 1.57. 1.57 × 10 = 15.7."
+              "option": "157",
+              "text": "The diameter is given, so do not double it. One turn is 3.14 × 0.5 = 1.57. 1.57 × 50 = 78.5."
             },
             {
-              "option": "7.85",
-              "text": "The diameter is given, so do not halve it. One turn is 3.14 × 0.5 = 1.57. 1.57 × 10 = 15.7."
+              "option": "785",
+              "text": "The decimal point is one place too far to the right. One turn is 3.14 × 0.5 = 1.57. 1.57 × 50 = 78.5."
             }
           ],
-          "right": "15.7. One turn is 3.14 × 0.5 = 1.57. 1.57 × 10 = 15.7."
+          "right": "78.5. One turn is 3.14 × 0.5 = 1.57. 1.57 × 50 = 78.5."
         },
         {
           "level": "hard",
           "points": 6,
           "question": "How many centimeters is it all around? Use 3.14 for π.",
-          "answer": "48.83",
+          "answer": "113.08",
           "wrong": [
             {
-              "option": "33.915",
-              "text": "That is only a quarter of the circumference. Half of the circumference is 3.14 × 19 ÷ 2 = 29.83. With the straight side: 29.83 + 19 = 48.83."
+              "option": "69.08",
+              "text": "The straight side belongs to the perimeter, too. Half of the circumference is 3.14 × 44 ÷ 2 = 69.08. With the straight side: 69.08 + 44 = 113.08."
             },
             {
-              "option": "39.33",
-              "text": "The straight side is the whole diameter. Half of the circumference is 3.14 × 19 ÷ 2 = 29.83. With the straight side: 29.83 + 19 = 48.83."
+              "option": "78.54",
+              "text": "That is only a quarter of the circumference. Half of the circumference is 3.14 × 44 ÷ 2 = 69.08. With the straight side: 69.08 + 44 = 113.08."
             },
             {
-              "option": "29.83",
-              "text": "The straight side belongs to the perimeter, too. Half of the circumference is 3.14 × 19 ÷ 2 = 29.83. With the straight side: 29.83 + 19 = 48.83."
+              "option": "91.08",
+              "text": "The straight side is the whole diameter. Half of the circumference is 3.14 × 44 ÷ 2 = 69.08. With the straight side: 69.08 + 44 = 113.08."
             }
           ],
-          "right": "48.83. Half of the circumference is 3.14 × 19 ÷ 2 = 29.83. With the straight side: 29.83 + 19 = 48.83.",
+          "right": "113.08. Half of the circumference is 3.14 × 44 ÷ 2 = 69.08. With the straight side: 69.08 + 44 = 113.08.",
           "pic": {
             "kind": "circ",
             "s": "half",
             "q": [
-              9.5
+              22
             ],
             "t": [
-              "9.5 cm"
+              "22 cm"
             ],
             "by": "r"
           }
@@ -147,23 +199,23 @@
         {
           "level": "hard",
           "points": 6,
-          "question": "Two half circles with a diameter of 70 meters and two straight parts of 104 meters make an ice rink. How many meters is it around? Use 3.14 for π.",
-          "answer": "427.8",
+          "question": "Two wheels roll the same way. Their diameters are 60 centimeters and 20 centimeters. The greater wheel turns 80 times. How often does the smaller one turn?",
+          "answer": "240",
           "wrong": [
             {
-              "option": "348",
-              "text": "The ends are half circles, not straight sides. The two half circles make one circle: 3.14 × 70 = 219.8. The straight sides are 2 × 104 = 208. 219.8 + 208 = 427.8."
+              "option": "80",
+              "text": "The smaller wheel rolls less far in one turn. The circumference of the large wheel is 60 ÷ 20 = 3 times as long. 80 × 3 = 240."
             },
             {
-              "option": "219.8",
-              "text": "The straight sides are missing. The two half circles make one circle: 3.14 × 70 = 219.8. The straight sides are 2 × 104 = 208. 219.8 + 208 = 427.8."
+              "option": "120",
+              "text": "Multiply by the factor, do not add the difference. The circumference of the large wheel is 60 ÷ 20 = 3 times as long. 80 × 3 = 240."
             },
             {
-              "option": "323.8",
-              "text": "There are two straight sides. The two half circles make one circle: 3.14 × 70 = 219.8. The straight sides are 2 × 104 = 208. 219.8 + 208 = 427.8."
+              "option": "160",
+              "text": "Compare the two circumferences. The circumference of the large wheel is 60 ÷ 20 = 3 times as long. 80 × 3 = 240."
             }
           ],
-          "right": "427.8. The two half circles make one circle: 3.14 × 70 = 219.8. The straight sides are 2 × 104 = 208. 219.8 + 208 = 427.8."
+          "right": "240. The circumference of the large wheel is 60 ÷ 20 = 3 times as long. 80 × 3 = 240."
         }
       ]
     }
@@ -171,12 +223,64 @@
   "us": {
     "intro": [
       {
-        "heading": "A little more than three times",
-        "text": "The distance around a circle is its circumference. It is always the same number of times as long as the diameter: π times, about 3.14 or 22/7. So multiply the diameter by π. If you know the radius, double it first. An exact answer keeps the sign π. To go back, divide the circumference by π and get the diameter. In one turn, a wheel rolls its circumference. For a half circle, take half of the way around, and add the straight side if you go all around it."
+        "heading": "Around the circle",
+        "text": "The **circumference** is the distance around a circle. It is always the same number of times as long as the diameter: **π** times, about 3.14 or 22/7.\nCircumference = π × diameter"
       },
       {
-        "heading": "Example",
-        "text": "Diameter 9,000 units: 3.14 × 9,000 = **28,260** units, or exactly 9,000π units."
+        "heading": "Example 1: From the diameter",
+        "text": "A diameter of 2,000 feet: 3.14 × 2,000 = **6,280** feet, or exactly 2,000π feet.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: From the radius",
+        "text": "A radius of 250 feet: double it first. 3.14 × 500 = **1,570** feet.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: Back to the diameter",
+        "text": "It is 942 feet around a pond. 942 ÷ 3.14 = **300** feet is the diameter.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: A wheel",
+        "text": "In one turn, a wheel rolls its circumference. Diameter 4 feet: 3.14 × 4 = 12.56 feet. In 1,000 turns, it rolls 12,560 feet.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: A half circle",
+        "text": "Diameter 200 inches: half of the way around is 628 ÷ 2 = 314 inches. All around, the straight side counts, too: 314 + 200 = **514** inches.",
+        "kind": "example",
+        "pic": {
+          "kind": "circ",
+          "s": "half",
+          "q": [
+            50
+          ],
+          "t": [
+            "d"
+          ],
+          "by": "d"
+        }
+      },
+      {
+        "heading": "Example 6: How far in some minutes?",
+        "text": "A wheel has a diameter of 2 feet. It turns 5 times every second. How many feet does it roll in 10 minutes?\n1. One turn: 3.14 × 2 = 6.28 feet.\n2. One second: 5 × 6.28 = 31.4 feet.\n3. 10 minutes are 600 seconds: 600 × 31.4 = **18,840** feet.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "Use the diameter. If you multiply π only by the radius, you get half of the circle.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "The circumference is a little more than 3 times the diameter.",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Circumference = π × diameter.\n- From the radius: double it first.\n- Back: divide by π.\n- With the sign π, the answer is exact.",
+        "kind": "sum"
       }
     ],
     "sets": [
@@ -217,23 +321,23 @@
           {
             "level": "easy",
             "points": 1,
-            "question": "The radius of a circle is 36 inches. Write its circumference in inches with π.",
-            "answer": "72π",
+            "question": "The radius of a circle is 33.5 inches. Write its circumference in inches with π.",
+            "answer": "67π",
             "wrong": [
               {
-                "option": "18π",
-                "text": "Double the radius, do not halve it. Circumference = 2 × π × radius: 2 × 36 = 72, so it is 72π."
+                "option": "16.75π",
+                "text": "Double the radius, do not halve it. Circumference = 2 × π × radius: 2 × 33.5 = 67, so it is 67π."
               },
               {
-                "option": "36π",
-                "text": "Take the diameter, twice the radius. Circumference = 2 × π × radius: 2 × 36 = 72, so it is 72π."
+                "option": "33.5π",
+                "text": "Take the diameter, twice the radius. Circumference = 2 × π × radius: 2 × 33.5 = 67, so it is 67π."
               },
               {
-                "option": "38π",
-                "text": "Double the radius, do not add 2. Circumference = 2 × π × radius: 2 × 36 = 72, so it is 72π."
+                "option": "35.5π",
+                "text": "Double the radius, do not add 2. Circumference = 2 × π × radius: 2 × 33.5 = 67, so it is 67π."
               }
             ],
-            "right": "72π. Circumference = 2 × π × radius: 2 × 36 = 72, so it is 72π."
+            "right": "67π. Circumference = 2 × π × radius: 2 × 33.5 = 67, so it is 67π."
           },
           {
             "level": "medium",
@@ -259,7 +363,7 @@
           {
             "level": "medium",
             "points": 3,
-            "question": "A tire has a diameter of 2 feet. How many feet does it roll in 150 turns? Use 3.14 for π.",
+            "question": "A cart wheel has a diameter of 2 feet. How many feet does it roll in 150 turns? Use 3.14 for π.",
             "answer": "942",
             "wrong": [
               {

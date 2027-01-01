@@ -2,7 +2,7 @@
 // chapters up to it have taught. test/g7/extra03.ts works every answer out again.
 import { int, pick, type Rnd } from "../gk";
 import { clean, type Cn, dec as N, type Maker, pct, usd, xn } from "./build";
-import { D, M, re, u, who, X } from "./shared";
+import { D, M, re, two, u, who, X } from "./shared";
 
 const I1 = { int: true } as const;
 const isI = (v: number) => Number.isInteger(clean(v));
@@ -31,7 +31,7 @@ const pw: Maker = (rnd) => {
 };
 /** 3.1.3: "60% more" as boxes, with the total. */
 const sm: Maker = (rnd) => {
-  const [A, B] = who(rnd), w = pick(rnd, ["stickers", "marbles", "cards", "shells"]), { p, b, s, k, more } = re(() => {
+  const [A, B] = two(rnd), w = pick(rnd, ["stickers", "marbles", "cards", "shells"]), { p, b, s, k, more } = re(() => {
     const more = rnd() < 0.6, p = pick(rnd, more ? [20, 25, 40, 50, 60, 75, 80] : [20, 25, 40, 60, 75, 80]), b = p % 25 ? 5 : p % 50 ? 4 : 2, s = more ? b + (b * p) / 100 : b - (b * p) / 100, k = int(rnd, 4, 30); return isI(s) ? { p, b, s, k, more } : undefined;
   }), all = (b + s) * k, r = s * k;
   return xn(rnd, `${A} has ${p}% ${more ? "more" : "fewer"} ${w} than ${B}. Together they have ${all} ${w}. How many does ${A} have?`, r, [
@@ -78,7 +78,7 @@ const ti: Maker = (rnd) => {
 };
 /** 3.3.3: when are two kinds of pay equal? */
 const tt: Maker = (rnd) => {
-  const [A, B] = who(rnd), { f, a, b } = re(() => { const f = 20 * int(rnd, 10, 35), a = int(rnd, 2, 6), b = int(rnd, a + 2, 15), s = (100 * f) / (b - a); return isI(s / 50) && s >= 2000 && s <= 12000 && s !== 10000 ? { f, a, b } : undefined; }), s = (100 * f) / (b - a);
+  const [A, B] = two(rnd), { f, a, b } = re(() => { const f = 20 * int(rnd, 10, 35), a = int(rnd, 2, 6), b = int(rnd, a + 2, 15), s = (100 * f) / (b - a); return isI(s / 50) && s >= 2000 && s <= 12000 && s !== 10000 ? { f, a, b } : undefined; }), s = (100 * f) / (b - a);
   return xn(rnd, `${A} earns ${usd(f)} a week plus a commission of ${a}% on all sales. ${B} has no fixed pay, but gets a commission of ${b}% on all sales. For which sales do both earn the same?`, s, [
     [(100 * f) / b, `${A} gets a commission, too: ${a}% of all sales.`], [(100 * f) / (a + b), "Take the difference of the two percents, not the sum."], [(100 * f) / a, `That only makes ${A}'s commission as great as the fixed pay.`], [((b - a) * f) / 10, `Divide the ${usd(f)} by the difference of the percents.`], [s * 2, "Put this number in for both of them, and compare."], [s / 2, "Put this number in for both of them, and compare."],
   ], `${B} gets ${b}% ${M} ${a}% = ${b - a}% more of the sales. This must make up for ${usd(f)}: ${usd(f)} ${D} ${d(b - a)} = ${usd(s)}.`, { f: usd, u: 500, ok: (v) => isI(v) });
@@ -99,7 +99,7 @@ const cw: Maker = (rnd) => {
 };
 /** 3.4.3: two guesses for the same thing. */
 const pe: Maker = (rnd) => {
-  const [A, B] = who(rnd), w = u("meters", "feet"), T = pick(rnd, ["tower", "hill", "building"]), { n, p, q, a, b, lo, hi } = re(() => {
+  const [A, B] = two(rnd), w = u("meters", "feet"), T = pick(rnd, ["tower", "hill", "building"]), { n, p, q, a, b, lo, hi } = re(() => {
     const n = u(10 * int(rnd, 4, 30), 20 * int(rnd, 6, 45)), p = pick(rnd, [5, 10, 15, 20, 25, 30]), q = pick(rnd, [5, 7.5, 10, 12.5, 15, 20, 25, 30, 35]), lo = rnd() < 0.6, hi = rnd() < 0.5, a = (n * (100 + (lo ? -p : p))) / 100, b = (n * (100 + (hi ? q : -q))) / 100; return p !== q && a !== b && isI(a) && isI(b) ? { n, p, q, a, b, lo, hi } : undefined;
   }), e = Math.abs(b - n);
   return xn(rnd, `${A} guesses that a ${T} is ${N(a)} ${w} high. That is ${p}% too ${lo ? "low" : "high"}. ${B} guesses ${N(b)} ${w}. What is ${B}'s percent error?`, q, [
@@ -131,21 +131,21 @@ const fp: Maker = (rnd) => {
 };
 /** 3.5.3: a sale, a tax, and the money that is left. */
 const pt: Maker = (rnd) => {
-  const [t, lo, hi] = pick(rnd, TH), [A] = who(rnd), { n, p, q, m, x, b } = re(() => { const n = 5 * int(rnd, lo / 5, hi / 5), p = five(rnd, 10, 50), q = pick(rnd, [4, 5, 6, 7.5, 8, 9]), m = (n * (100 - p)) / 100, x = (m * q) / 100, e = m + x, b = pick(rnd, [60, 100, 150, 200, 300, 400, 500, 600]); return at(m) && at(x) && b - e > 4 && e > b / 3 ? { n, p, q, m, x, b } : undefined; }), r = clean(b - m - x);
+  const [t, lo, hi] = pick(rnd, TH), A = who(rnd), { n, p, q, m, x, b } = re(() => { const n = 5 * int(rnd, lo / 5, hi / 5), p = five(rnd, 10, 50), q = pick(rnd, [4, 5, 6, 7.5, 8, 9]), m = (n * (100 - p)) / 100, x = (m * q) / 100, e = m + x, b = pick(rnd, [60, 100, 150, 200, 300, 400, 500, 600]); return at(m) && at(x) && b - e > 4 && e > b / 3 ? { n, p, q, m, x, b } : undefined; }), r = clean(b - m - x);
   return xn(rnd, `${A} has ${usd(b)} and buys a ${t} that costs ${usd(n)}. It is ${p}% off, and then ${N(q)}% sales tax is added. How much money does ${A} have left?`, r, [
     [b - m, `The sales tax of ${usd(x)} is missing.`], [b - (n * (100 - p + q)) / 100, "The two percents belong to different prices, so they cannot be put together."], [m + x, `That is what ${A} pays. The question asks what is left.`], [b - m + x, "The tax is paid, too. It does not come back."], [b - m - (n * q) / 100, `The tax is a percent of the sale price, ${usd(m)}, not of ${usd(n)}.`], [b - (n * p) / 100, `${usd((n * p) / 100)} is what ${A} saves, not what ${A} pays.`],
   ], `The sale price is ${d(100 - p)} ${X} ${usd(n)} = ${usd(m)}. The tax is ${d(q)} ${X} ${usd(m)} = ${usd(x)}. Together that is ${usd(m + x)}, and ${usd(b)} ${M} ${usd(m + x)} = ${usd(r)}.`, { f: usd, u: r >= 20 ? 2 : 1 });
 };
 /** 3.5.4: a percent off, then dollars off. */
 const sp: Maker = (rnd) => {
-  const [t, lo, hi] = pick(rnd, TH), [A] = who(rnd), { n, p, c, m } = re(() => { const n = 5 * int(rnd, lo / 5, hi / 5), p = five(rnd, 10, 60), c = pick(rnd, [5, 8, 10, 12, 15, 20, 25, 30]), m = (n * (100 - p)) / 100; return at(m) && c < m / 3 && n !== 100 && m !== 100 ? { n, p, c, m } : undefined; }), e = m - c, f = (100 - p) / 100;
+  const [t, lo, hi] = pick(rnd, TH), A = who(rnd), { n, p, c, m } = re(() => { const n = 5 * int(rnd, lo / 5, hi / 5), p = five(rnd, 10, 60), c = pick(rnd, [5, 8, 10, 12, 15, 20, 25, 30]), m = (n * (100 - p)) / 100; return at(m) && c < m / 3 && n !== 100 && m !== 100 ? { n, p, c, m } : undefined; }), e = m - c, f = (100 - p) / 100;
   return xn(rnd, `A ${t} is ${p}% off. At the register, another ${usd(c)} is taken off. ${A} pays ${usd(e)}. What was the original price?`, n, [
     [e / f, `That leaves out the ${usd(c)}. Add them first.`], [e / f + c, `The ${usd(c)} were taken off last, so add them first.`], [((e + c) * (100 + p)) / 100, `The ${p}% were a percent of the original price, not of ${usd(m)}.`], [m, "That is the sale price. One more step is needed."], [(e - c) / f, `The ${usd(c)} were taken off. To go back, add them.`], [m / (p / 100), `${usd(m)} is ${100 - p}% of the original price, not ${p}%.`],
   ], `Before the last step it was ${usd(e)} + ${usd(c)} = ${usd(m)}. That is ${100 - p}% of the original price. ${usd(m)} ${D} ${N(f)} = ${usd(n)}.`, { f: usd, u: n >= 200 ? 10 : 5 });
 };
 /** 3.6.1: two accounts together. */
 const si: Maker = (rnd) => {
-  const [A] = who(rnd), { a, b, p, q, t, x, y } = re(() => { const a = 200 * int(rnd, 2, 30), b = 200 * int(rnd, 2, 30), p = int(rnd, 3, 12) / 2, q = int(rnd, 3, 12) / 2, t = int(rnd, 3, 12), x = (a * p) / 100, y = (b * q) / 100; return a !== b && p !== q && isI(x) && isI(y) && x !== y ? { a, b, p, q, t, x, y } : undefined; }), all = t * (x + y);
+  const A = who(rnd), { a, b, p, q, t, x, y } = re(() => { const a = 200 * int(rnd, 2, 30), b = 200 * int(rnd, 2, 30), p = int(rnd, 3, 12) / 2, q = int(rnd, 3, 12) / 2, t = int(rnd, 3, 12), x = (a * p) / 100, y = (b * q) / 100; return a !== b && p !== q && isI(x) && isI(y) && x !== y ? { a, b, p, q, t, x, y } : undefined; }), all = t * (x + y);
   return xn(rnd, `${A} puts ${usd(a)} into an account with ${N(p)}% simple interest per year, and ${usd(b)} into another one with ${N(q)}%. After how many years is the interest of both accounts ${usd(all)} in all?`, t, [
     [all / x, "That is the time for the first account alone."], [all / y, "That is the time for the second account alone."], [(100 * all) / ((a + b) * (p + q)), "The two rates belong to different amounts, so they cannot be added."], [(200 * all) / ((a + b) * (p + q)), "The middle of the two rates is right only for equal amounts."], [t * 2, "Both accounts bring interest in the same years."], [t + 1, `After ${t + 1} years, it is ${usd(all + x + y)}.`], [t - 1, `After ${t - 1} years, it is only ${usd(all - x - y)}.`],
   ], `In one year: ${d(p)} ${X} ${usd(a)} = ${usd(x)}, and ${d(q)} ${X} ${usd(b)} = ${usd(y)}. Together: ${usd(x + y)}. ${usd(all)} ${D} ${usd(x + y)} = ${t}.`, I1);

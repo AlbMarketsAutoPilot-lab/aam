@@ -2,7 +2,7 @@
 // chapters up to it have taught. test/g7/extra02.ts works every answer out again.
 import { int, pick, type Rnd } from "../gk";
 import { clean, dec as N, fra as F, imp, type Maker, rf, usd, xn } from "./build";
-import { D, M, re, u, who, X } from "./shared";
+import { D, M, re, two, u, who, X } from "./shared";
 
 const I1 = { int: true } as const;
 const isI = (v: number) => Number.isInteger(clean(v));
@@ -34,7 +34,7 @@ const up: Maker = (rnd) => {
 };
 /** 2.1.3: a head start is caught up. */
 const cr: Maker = (rnd) => {
-  const w = u("kilometers", "miles"), [A, B] = who(rnd), { a, b, m, n, d } = re(() => {
+  const w = u("kilometers", "miles"), [A, B] = two(rnd), { a, b, m, n, d } = re(() => {
     const a = u(int(rnd, 12, 20), int(rnd, 8, 12)), b = u(int(rnd, 17, 32), int(rnd, 11, 20)), m = pick(rnd, [10, 12, 15, 20, 30, 40, 45]), n = pick(rnd, [10, 12, 15, 20, 30, 40, 45]), d = half(rnd, 1, u(8, 5));
     return b - a >= 3 && m !== n && at((a * m) / 60, 1) && at((b * n) / 60, 1) && isI((60 * d) / (b - a)) && (60 * d) / (b - a) >= 5 ? { a, b, m, n, d } : undefined;
   }), r = (60 * d) / (b - a), x = clean((a * m) / 60), y = clean((b * n) / 60);
@@ -82,7 +82,7 @@ const sw: Maker = (rnd) => {
 };
 /** 2.3.4: how much is missing for the same color? */
 const dw: Maker = (rnd) => {
-  const w = u("liters", "gallons"), [A, B] = who(rnd), [P, Q] = pick(rnd, [["blue", "white"], ["red", "yellow"], ["green", "white"]] as const), { k, a, b, h } = re(() => { const k = pick(rnd, [1.5, 2, 2.5, 3, 3.5, 4]), a = int(rnd, 2, 9), b = int(rnd, 5, 20), h = int(rnd, 2, b - 2); return isI(k * a) && isI(k * b) && b > a && h !== a ? { k, a, b, h } : undefined; }), r = b - h;
+  const w = u("liters", "gallons"), [A, B] = two(rnd), [P, Q] = pick(rnd, [["blue", "white"], ["red", "yellow"], ["green", "white"]] as const), { k, a, b, h } = re(() => { const k = pick(rnd, [1.5, 2, 2.5, 3, 3.5, 4]), a = int(rnd, 2, 9), b = int(rnd, 5, 20), h = int(rnd, 2, b - 2); return isI(k * a) && isI(k * b) && b > a && h !== a ? { k, a, b, h } : undefined; }), r = b - h;
   return xn(rnd, `${A} mixes ${k * a} ${w} of ${P} paint with ${a} ${w} of ${Q} paint. ${B} has mixed ${k * b} ${w} of ${P} with ${h} ${w} of ${Q}. How many ${w} of ${Q} must ${B} add to get the same color?`, r, [
     [b, `So much ${Q} is needed in all. ${h} ${w} are there already.`], [a + k * (b - a) - h, `The same difference is not the same ratio. Find how much ${P} belongs to 1 of ${Q}.`], [Math.abs(h - a), `More ${P} needs more ${Q}, too. ${a} ${w} are not enough.`], [k * b - h, `That would make both colors equal: ${k * b} and ${k * b}.`], [b + h, `The ${h} ${w} are there already, so take them away.`], [h, `So much ${Q} is there already.`], [b - a, `That only compares how much ${Q} is needed for both.`], [k * r, `That is the ${P} paint for the ${Q} paint that is missing.`],
   ], `${A} takes ${k * a} ${D} ${a} = ${N(k)} ${w} of ${P} for 1 of ${Q}. So ${k * b} ${w} of ${P} need ${k * b} ${D} ${N(k)} = ${b} of ${Q}. ${b} ${M} ${h} = ${r}.`, I1);
@@ -152,7 +152,7 @@ const gw: Maker = (rnd) => {
 };
 /** 2.6.1: change from a bill. */
 const ws: Maker = (rnd) => {
-  const w = u("kilogram", "pound"), [A] = who(rnd), [W, lo, hi] = pick(rnd, [["pears", u(2.4, 1.2), u(4.6, 2.4)], ["grapes", u(4, 2), u(8, 4)], ["tomatoes", u(2.6, 1.4), u(5.5, 3)], ["cherries", u(7, 3.5), u(13, 6)]] as const);
+  const w = u("kilogram", "pound"), A = who(rnd), [W, lo, hi] = pick(rnd, [["pears", u(2.4, 1.2), u(4.6, 2.4)], ["grapes", u(4, 2), u(8, 4)], ["tomatoes", u(2.6, 1.4), u(5.5, 3)], ["cherries", u(7, 3.5), u(13, 6)]] as const);
   const { p, a, n, b } = re(() => { const p = int(rnd, 20 * lo, 20 * hi) / 20, a = int(rnd, 2, 8), n = half(rnd, 1, 12), b = pick(rnd, [20, 50, 100]), c = clean(p * n); return n !== a && at(c) && c < b - 1 && c > b * 0.15 && n * 2 !== a ? { p, a, n, b } : undefined; }), c = clean(p * n), g = clean(b - c);
   return xn(rnd, `${a} ${w}s of ${W} cost ${usd(p * a)}. ${A} buys some ${W}, pays with a $${b} bill and gets ${usd(g)} back. How many ${w}s does ${A} buy?`, n, [
     [g / p, `${usd(g)} is the change. First find what ${A} pays for the ${W}.`], [b / p, `${A} does not spend the whole $${b}. Take away the change first.`], [c / (p * a), `Divide by the price of 1 ${w}, not by the price of ${a}.`], [c / a, `Divide by the price of 1 ${w}, not by ${a}.`], [n + a, `The ${a} ${w}s only tell the price.`],

@@ -6,12 +6,53 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Center, radius, diameter",
-      "text": "All points of a circle have the same distance from its center. A segment from the center to the circle is a radius. A chord joins two points on the circle. A chord through the center is a diameter, the longest chord. The diameter is twice as long as the radius, and all radii of a circle are equal. The circumference is the distance around. An arc is a part of the circle. On a grid, count the steps from the center to find the radius."
+      "heading": "The parts of a circle",
+      "text": "All points of a circle have the same distance from its **center**.\n- **Radius**: from the center to the circle\n- **Diameter**: through the center, from side to side\n- **Chord**: joins two points on the circle\n- **Circumference**: the distance around\n- **Arc**: a part of the circle"
     },
     {
-      "heading": "Example",
-      "text": "A radius of 150 units belongs to a diameter of 2 × 150 = **300** units."
+      "heading": "Example 1: Twice and half",
+      "text": "A radius of 150 units belongs to a diameter of 2 × 150 = **300** units. A diameter of 90 units belongs to a radius of 90 ÷ 2 = **45** units.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: The longest chord",
+      "text": "A diameter is a chord, too: the longest one. No chord is longer than 300 units in the circle of Example 1.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: All radii are equal",
+      "text": "O is the center, and P and Q are points on the circle. OP is 65 units long. Then OQ is 65 units long, too. If PQ is 70 units long, triangle OPQ has the perimeter 65 + 65 + 70 = **200** units.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Circles in a row",
+      "text": "12 equal coins lie in a row without gaps. The row is 360 units long. Each diameter is 360 ÷ 12 = 30 units, and each radius is 15 units.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: On a grid",
+      "text": "The center is (20, 20), and (20, 50) is on the circle. The radius is 30 units. So (50, 20), (20, −10) and (−10, 20) are on the circle, too.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Circles in a rectangle",
+      "text": "5 equal circles lie in a row and fit exactly into a rectangle. The rectangle has a perimeter of 600 units. What is the radius of a circle?\n1. The rectangle is 5 diameters long and 1 diameter wide.\n2. Its perimeter: 5 + 1 + 5 + 1 = 12 diameters.\n3. One diameter: 600 ÷ 12 = 50 units.\n4. The radius: 50 ÷ 2 = **25** units.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Read carefully: does the question give the radius or the diameter?",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Go back with your number: a radius of 25 gives a diameter of 50, and the rectangle is 250 by 50 units. 2 × (250 + 50) = 600. It fits.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Diameter = 2 × radius.\n- All radii of a circle are equal.\n- A chord has both ends on the circle. The diameter is the longest one.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -20,78 +61,78 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "O is the center. Which segment is a radius?",
-          "answer": "OG",
+          "question": "Which segment is no radius, no chord, and no diameter?",
+          "answer": "KF",
           "wrong": [
             {
-              "option": "HE",
-              "text": "It goes through the center from one side to the other, so it is a diameter. It goes from the center to the circle, so it is a radius."
+              "option": "LC",
+              "text": "Both ends are on the circle, but it misses the center, so it is a chord. Only one end is on the circle, and the other end is not the center."
             },
             {
-              "option": "AC",
-              "text": "Only one end is on the circle, and the other end is not the center. It goes from the center to the circle, so it is a radius."
+              "option": "DG",
+              "text": "It goes through the center from one side to the other, so it is a diameter. Only one end is on the circle, and the other end is not the center."
             },
             {
-              "option": "FK",
-              "text": "Both ends are on the circle, but it misses the center, so it is a chord. It goes from the center to the circle, so it is a radius."
+              "option": "OB",
+              "text": "It goes from the center to the circle, so it is a radius. Only one end is on the circle, and the other end is not the center."
             }
           ],
-          "right": "OG. It goes from the center to the circle, so it is a radius.",
+          "right": "KF. Only one end is on the circle, and the other end is not the center.",
           "pic": {
             "kind": "parts",
             "pts": [
               [
-                "H",
-                255,
-                1
-              ],
-              [
-                "E",
-                75,
+                "D",
+                45,
                 1
               ],
               [
                 "G",
-                303,
+                225,
                 1
               ],
               [
-                "F",
-                349,
+                "B",
+                95,
                 1
               ],
               [
-                "K",
-                48,
-                1
-              ],
-              [
-                "A",
-                126,
+                "L",
+                147,
                 1
               ],
               [
                 "C",
-                203,
+                195,
+                1
+              ],
+              [
+                "K",
+                282,
+                1
+              ],
+              [
+                "F",
+                348,
                 0.55
               ]
             ],
             "seg": [
               [
                 "O",
+                "B"
+              ],
+              [
+                "D",
                 "G"
               ],
               [
-                "H",
-                "E"
-              ],
-              [
-                "F",
-                "K"
-              ],
-              [
-                "A",
+                "L",
                 "C"
+              ],
+              [
+                "K",
+                "F"
               ]
             ]
           }
@@ -99,72 +140,72 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "The diameter of a circle is 7.5 units. How many units is its radius?",
-          "answer": "3.75",
+          "question": "The radius of a circle is 30.8 units. How many units is its diameter?",
+          "answer": "61.6",
           "wrong": [
             {
-              "option": "15",
-              "text": "The radius is half of the diameter, not twice as long. The radius is half of the diameter: 7.5 ÷ 2 = 3.75."
+              "option": "61.1",
+              "text": "Half of 61.1 is 30.55. The diameter is twice the radius: 2 × 30.8 = 61.6."
             },
             {
-              "option": "9.5",
-              "text": "Double or halve, do not add 2. The radius is half of the diameter: 7.5 ÷ 2 = 3.75."
+              "option": "948.64",
+              "text": "Do not multiply it by itself. The diameter is twice the radius: 2 × 30.8 = 61.6."
             },
             {
-              "option": "56.25",
-              "text": "Do not multiply it by itself. The radius is half of the diameter: 7.5 ÷ 2 = 3.75."
+              "option": "62.6",
+              "text": "Half of 62.6 is 31.3. The diameter is twice the radius: 2 × 30.8 = 61.6."
             }
           ],
-          "right": "3.75. The radius is half of the diameter: 7.5 ÷ 2 = 3.75."
+          "right": "61.6. The diameter is twice the radius: 2 × 30.8 = 61.6."
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "O is the center. What is the perimeter of triangle BOC?",
-          "answer": "72",
+          "question": "O is the center. What is the perimeter of triangle DOL?",
+          "answer": "112",
           "wrong": [
             {
-              "option": "60",
-              "text": "BC is a chord, not a radius. OB and OC are radii, 20 units each. 20 + 20 + 32 = 72."
+              "option": "81",
+              "text": "OL is a radius, too, so it is 31 units long. OD and OL are radii, 31 units each. 31 + 31 + 50 = 112."
             },
             {
-              "option": "40",
-              "text": "The chord BC is missing. OB and OC are radii, 20 units each. 20 + 20 + 32 = 72."
+              "option": "93",
+              "text": "DL is a chord, not a radius. OD and OL are radii, 31 units each. 31 + 31 + 50 = 112."
             },
             {
-              "option": "52",
-              "text": "OC is a radius, too, so it is 20 units long. OB and OC are radii, 20 units each. 20 + 20 + 32 = 72."
+              "option": "62",
+              "text": "The chord DL is missing. OD and OL are radii, 31 units each. 31 + 31 + 50 = 112."
             }
           ],
-          "right": "72. OB and OC are radii, 20 units each. 20 + 20 + 32 = 72.",
+          "right": "112. OD and OL are radii, 31 units each. 31 + 31 + 50 = 112.",
           "pic": {
             "kind": "parts",
             "pts": [
               [
-                "B",
-                0,
+                "D",
+                150,
                 1
               ],
               [
-                "C",
-                107,
+                "L",
+                259,
                 1
               ]
             ],
             "seg": [
               [
                 "O",
-                "B",
-                "20"
+                "D",
+                "31"
               ],
               [
                 "O",
-                "C"
+                "L"
               ],
               [
-                "B",
-                "C",
-                "32"
+                "D",
+                "L",
+                "50"
               ]
             ]
           }
@@ -172,65 +213,65 @@
         {
           "level": "medium",
           "points": 3,
-          "question": "Which word means \"the distance around the circle\"?",
-          "answer": "Circumference",
+          "question": "Which word means \"the point with the same distance to all points on the circle\"?",
+          "answer": "Center",
           "wrong": [
-            {
-              "option": "Center",
-              "text": "The center is the point in the middle. The circumference is the distance around the circle."
-            },
-            {
-              "option": "Diameter",
-              "text": "A diameter goes from one side to the other through the center. The circumference is the distance around the circle."
-            },
             {
               "option": "Chord",
-              "text": "A chord joins two points on the circle, and it can miss the center. The circumference is the distance around the circle."
+              "text": "A chord joins two points on the circle, and it can miss the center. The center is the point in the middle."
+            },
+            {
+              "option": "Arc",
+              "text": "An arc is a curved part of the circle. The center is the point in the middle."
+            },
+            {
+              "option": "Radius",
+              "text": "A radius goes from the center to the circle. The center is the point in the middle."
             }
           ],
-          "right": "Circumference. The circumference is the distance around the circle."
+          "right": "Center. The center is the point in the middle."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "3 equal round cookies lie in a straight row, each touching the next one. The row is 66 units long. What is the diameter of each one, in units?",
-          "answer": "22",
+          "question": "A row of 7 equal coins without gaps is 77 units long. What is the radius of each one, in units?",
+          "answer": "5.5",
           "wrong": [
             {
-              "option": "16.5",
-              "text": "There are 3 of them in the row, not 4. Each one is 66 ÷ 3 = 22 units wide."
+              "option": "38.5",
+              "text": "That is half of the whole row. Each one is 77 ÷ 7 = 11 units wide, and the radius is half of that: 11 ÷ 2 = 5.5."
             },
             {
-              "option": "11",
-              "text": "That is the radius. Each one is 66 ÷ 3 = 22 units wide."
+              "option": "22",
+              "text": "That is the width of two of them. Each one is 77 ÷ 7 = 11 units wide, and the radius is half of that: 11 ÷ 2 = 5.5."
             },
             {
-              "option": "21.5",
-              "text": "Then the row is 64.5 units long. Each one is 66 ÷ 3 = 22 units wide."
+              "option": "6.5",
+              "text": "Then the row is 91 units long. Each one is 77 ÷ 7 = 11 units wide, and the radius is half of that: 11 ÷ 2 = 5.5."
             }
           ],
-          "right": "22. Each one is 66 ÷ 3 = 22 units wide."
+          "right": "5.5. Each one is 77 ÷ 7 = 11 units wide, and the radius is half of that: 11 ÷ 2 = 5.5."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "The center of a circle is (−1, 4), and (−1, −4) is a point on the circle. Which other point is on the circle?",
-          "answer": "(−9, 4)",
+          "question": "A circle has the center (0, 2). One end of a diameter is (−3, −2). Where is the other end?",
+          "answer": "(3, 6)",
           "wrong": [
             {
-              "option": "(7, 12)",
-              "text": "It is 8 to the side and 8 up or down from the center, so its distance is not 8. The radius is 8, and this point is also 8 units from the center."
+              "option": "(−1, 0)",
+              "text": "That is between the first end and the center. From the first end to the center it is 3 right and 4 up. Go the same way again."
             },
             {
-              "option": "(−9, −4)",
-              "text": "It is 8 to the side and 8 up or down from the center, so its distance is not 8. The radius is 8, and this point is also 8 units from the center."
+              "option": "(3, −2)",
+              "text": "The second number must change, too. From the first end to the center it is 3 right and 4 up. Go the same way again."
             },
             {
-              "option": "(−1, 11)",
-              "text": "Its distance from the center is 7, not 8. The radius is 8, and this point is also 8 units from the center."
+              "option": "(3, 4)",
+              "text": "That is only the way from the center to the end. Start at the center. From the first end to the center it is 3 right and 4 up. Go the same way again."
             }
           ],
-          "right": "(−9, 4). The radius is 8, and this point is also 8 units from the center."
+          "right": "(3, 6). From the first end to the center it is 3 right and 4 up. Go the same way again."
         }
       ]
     }

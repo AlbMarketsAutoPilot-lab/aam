@@ -6,12 +6,53 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Let chance play",
-      "text": "A simulation copies a real situation with something simple: a coin, a number cube, a spinner, cards or random digits. First, the probability must be the same as in the situation. Half fits a coin, thirds and sixths fit a number cube, tenths fit the digits from 0 to 9, where 0 counts, too. Second, the number of tries must fit: five games need five tries. Then repeat the whole thing many times, count how often the event comes, and divide by the number of all repeats."
+      "heading": "Copy it with something simple",
+      "text": "A **simulation** copies a real situation with a coin, a cube, a spinner, cards or random digits.\n1. The probability must be the same.\n2. The number of tries must fit, too.\n3. Repeat it many times, and count."
     },
     {
-      "heading": "Example",
-      "text": "A bird sings on 90% of all mornings. The digits 0 to 8 mean that it sings, and 9 means that it does not. **9 of 10** digits fit."
+      "heading": "Example 1: What fits?",
+      "text": "- 1/2: a coin\n- 1/3 or 1/6: a number cube\n- 1/10, 30% or 0.9: the digits from 0 to 9",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Digits",
+      "text": "A bird sings on 90% of all mornings. The digits 0 to 8 mean that it sings, and 9 means that it does not. **9 of 10** digits fit. Do not forget the 0.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Five games",
+      "text": "A team wins half of its games. For 5 games, flip a coin 5 times. That is **one** repeat. Then do it again, 100 times or more.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Read the results",
+      "text": "In 200 repeats, the team won at least 4 games 38 times. So the probability is about 38/200, and that is 19%.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Cards",
+      "text": "A bus is late on 9 of 45 days. That is 1/5. Take the cards 1 to 5, and the 1 means \"late\". You can also take 1 to 20, and 1 to 4 mean \"late\".",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: From the digits to a prediction",
+      "text": "A player hits 80% of all free throws. In a simulation, the lowest digits mean a hit, beginning with 0. Each group stands for 2 free throws: 47, 90, 13, 88, 05, 29, 61, 70, 98, 34. In about how many of 300 games does the player hit both?\n1. 80% are 8 of 10 digits: 0 to 7 mean a hit. 8 and 9 mean a miss.\n2. Both digits must fit: 47, 13, 05, 61, 70 and 34. That is 6 of 10 groups, 60%.\n3. 60% of 300 games is **180** games.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "0 is a digit, too. From 0 to 7 there are 8 digits, not 7.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Count the outcomes that mean \"yes\", and divide by all. Is it the same probability as in the story?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- The same probability, and the right number of tries.\n- One repeat copies the whole situation once.\n- Result: how often it came ÷ all repeats.\n- More repeats give a better estimate.",
+      "kind": "sum"
     }
   ],
   "sets": [

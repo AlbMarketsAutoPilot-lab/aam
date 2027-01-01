@@ -6,12 +6,91 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Read first, then calculate",
-      "text": "A chart shows the data, and you find the numbers in it. Read each bar at the scale. In a dot plot, every dot is one number. In a frequency table, the second row tells how often each number comes. Then use the numbers: the mean is the sum divided by how many there are, the median is the middle one in order, the mode comes most often, and the range is the greatest minus the least. If a bar is missing and you know the mean, find the sum of all bars first."
+      "heading": "Find the numbers first",
+      "text": "A chart shows the data. Read the numbers in it, and then work with them.\n- Bars: read the height at the scale.\n- Dot plot: every dot is one number.\n- Frequency table: the second row tells **how often** each number comes."
     },
     {
-      "heading": "Example",
-      "text": "Four bars of 100, 120, 150, and 190 have the sum 560, so the mean is 560 ÷ 4 = **140**."
+      "heading": "Example 1: The mean of the bars",
+      "text": "The four bars show 100, 120, 150 and 190 visitors. The sum is 560. 560 ÷ 4 = **140** visitors on average.",
+      "kind": "example",
+      "pic": {
+        "kind": "bars",
+        "labels": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu"
+        ],
+        "vals": [
+          100,
+          120,
+          150,
+          190
+        ],
+        "max": 200,
+        "by": 50
+      }
+    },
+    {
+      "heading": "Example 2: Median and range",
+      "text": "In order, the two middle bars are 120 and 150. The median is halfway between them: 135. The range is 190 − 100 = 90.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A frequency table",
+      "text": "0 pets in 5 families, 1 pet in 10 families, 2 pets in 10 families. The number of pets is 5 × 0 + 10 × 1 + 10 × 2 = 30. There are 25 families, so the mean is 30 ÷ 25 = 1.2 pets.",
+      "kind": "example",
+      "pic": {
+        "kind": "freq",
+        "head": [
+          "Pets",
+          "Families"
+        ],
+        "rows": [
+          [
+            "0",
+            5
+          ],
+          [
+            "1",
+            10
+          ],
+          [
+            "2",
+            10
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 4: Mode",
+      "text": "In this table, two numbers come 10 times. If one number comes most often, it is the mode. In a dot plot, it has the highest column.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A missing bar",
+      "text": "The mean of 4 bars is 130. Three of them are 100, 140 and 150. All four together: 4 × 130 = 520. The three: 390. So the missing bar is **130**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: One more day",
+      "text": "The bars of Example 1 show four days. With a fifth day, the mean is 10 higher than before. How many visitors come on the fifth day?\n1. The mean of four days is 140. So the new mean is 150.\n2. Five days together: 5 × 150 = 750.\n3. The four days have 560. So the fifth day has 750 − 560 = **190** visitors.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "In a frequency table, divide by the number of all things, not by the number of rows.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "The mean lies between the least and the greatest number. If your mean is outside, look for a mistake.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Mean: the sum divided by how many there are.\n- Median: the middle one in order.\n- Mode: the one that comes most often.\n- Range: the greatest minus the least.",
+      "kind": "sum"
     }
   ],
   "sets": [

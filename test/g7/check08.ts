@@ -319,7 +319,7 @@ const RULES: Rule[] = [
   [X("A square hole with sides of # ~ is cut lengthwise through a block. The front of the block is # by # ~, and the block is # ~ long. How many square ~ must be painted if the hole is painted inside, too?"), (g) => { U(g, "aaaa"); const [s, a, b, L] = g.n; return eq(hole(s, a, b, L)); }],
   [X("A wooden block is # ~ long. Its front is # by # ~. A square hole, # by # ~, goes straight through from the front to the back. What is the whole surface area with the inside of the hole, in square ~?"), (g) => { U(g, "aaaa"); const [L, a, b, s, t] = g.n; expect(s).toBe(t); return eq(hole(s, a, b, L)); }],
   // ---- 8.9.1 and 8.9.2 ----
-  [X("Find the volume of this prism in cubic ~.||How many cubic ~ fill this prism?||What is the volume of the [w], in cubic ~?||Find how many cubic ~ this triangular prism holds."), ({ q }) => { const w = wedge(q); return eq((w.b * w.h * w.L) / 2); }],
+  [X("Find the volume of this prism in cubic ~.||How many cubic ~ fill this prism?||What is the volume of th{is|e} [w], in cubic ~?||Find how many cubic ~ this triangular prism holds."), ({ q }) => { const w = wedge(q); return eq((w.b * w.h * w.L) / 2); }],
   [X("The volume of a cube is # cubic ~. What is the length of one edge, in ~?||A cube has a volume of # cubic ~. How many ~ long is each edge?"), (g) => { U(g, "aa"); return whole(Math.cbrt(g.n[0])); }],
   [X("The volume is # cubic ~. How long is the prism?||Volume: # cubic ~. What is the length?"), ({ q, n }) => { const w = wedge(q, "?"), v = (2 * n[0]) / w.b / w.h; same(v, w.L, "the length"); return eq(v); }],
   [X("The volume of a prism is # cubic ~, and its height is # ~. How many square ~ does its base cover?"), (g) => { U(g, "aaa"); return eq(g.n[0] / g.n[1]); }],

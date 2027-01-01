@@ -6,12 +6,53 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "More samples, better estimates",
-      "text": "Two random samples of the same population are almost never the same: chance picks others each time. So one sample can be a little off. Take several, and see how far apart their results are. If they lie close together, you can trust them. For the best estimate, use all of them. If the samples are equally large, take the mean of their results. If they are not, put them together into one large sample first. Large samples vary less than small ones, but only if they are random."
+      "heading": "Two samples are not the same",
+      "text": "Chance picks others each time. So two random samples of the same population almost never give the same result. Take **several** samples, and use them all."
     },
     {
-      "heading": "Example",
-      "text": "Samples of 4,000 people have 2,100, 2,300, and 2,500 yes answers. The mean is 6,900 ÷ 3 = **2,300**, so about 57.5% say yes."
+      "heading": "Example 1: The mean of the results",
+      "text": "Three random samples of 4,000 people each have 2,100, 2,300 and 2,500 yes answers. The mean is 6,900 ÷ 3 = **2,300**. So about 2,300 of 4,000 say yes, and that is 57.5%.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: How far apart?",
+      "text": "Two samples of 100 of the 7,000 people of a town: 31 and 35 of them have a boat. The population is 70 times the sample. 70 × 31 = 2,170, and 70 × 35 = 2,450. The two estimates are 2,450 − 2,170 = **280** apart.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Can you trust them?",
+      "text": "- Results 51%, 52%, 50%, 51%: close together. You can trust them.\n- Results 31%, 65%, 48%, 20%: far apart. Take larger samples.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Samples of different sizes",
+      "text": "30 of 100 people in one sample have a cat, and 150 of 300 in a second one. Put them together: 180 of 400 people, and that is 45%. Do not take the mean of 30% and 50%: the second sample is larger, so it counts more.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Random comes first",
+      "text": "Ten samples of 500 people who send in a letter are all biased in the same way. One random sample is better than all of them.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A missing result",
+      "text": "Three random samples of 100 of the 6,000 people of a town are taken. In the first two, 23 and 31 people have a garden. All three samples together give the estimate 1,600 people. How many people in the third sample have a garden?\n1. The three samples have 300 people. 6,000 ÷ 300 = 20, so the population is 20 times as large.\n2. 1,600 ÷ 20 = 80 people in the three samples have a garden.\n3. 80 − 23 − 31 = **26** people in the third one.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "For the best estimate, never pick the sample you like best. Use them all.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "The best estimate lies between the least and the greatest single estimate.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Samples of the same size: take the mean of the results.\n- Samples of different sizes: put them together into one.\n- Large random samples vary less than small ones.",
+      "kind": "sum"
     }
   ],
   "sets": [

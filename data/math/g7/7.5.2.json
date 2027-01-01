@@ -6,12 +6,81 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Lists, trees, and tables",
-      "text": "An outcome of a compound event has a part from each event, such as H4 for heads and a 4. To find the whole sample space, go in order: take the first part, put every second part with it, then take the next one. A tree diagram shows this as paths, and a table as cells. In a table of sums the same number can stand in several cells, and each cell is one outcome. A red 2 with a blue 5 is not the same as a red 5 with a blue 2. If the order does not matter, as in a team of two, count each pair only once."
+      "heading": "List them in order",
+      "text": "Each outcome of a compound event has a part from each event. H4 means heads and a 4. To find **all** of them, go in order."
     },
     {
-      "heading": "Example",
-      "text": "Of 20 players, 2 are picked. 20 × 19 = 380 counts each pair twice, so there are 380 ÷ 2 = **190** pairs."
+      "heading": "Example 1: A list",
+      "text": "A, B or C, and then 7, 8 or 9: A7, A8, A9, B7, B8, B9, C7, C8, C9. That is 3 × 3 = 9 outcomes.",
+      "kind": "example",
+      "pic": {
+        "kind": "otree",
+        "a": [
+          "A",
+          "B",
+          "C"
+        ],
+        "b": [
+          "7",
+          "8",
+          "9"
+        ],
+        "outs": true
+      }
+    },
+    {
+      "heading": "Example 2: A table of sums",
+      "text": "Two spinners show 10, 20, 30 and 10, 20, 30. The sums are 20, 30, 40, and 30, 40, 50, and 40, 50, 60. The sum 40 stands in **3** cells. So it has 3 outcomes.",
+      "kind": "example",
+      "pic": {
+        "kind": "ogrid",
+        "op": "+",
+        "a": [
+          10,
+          20,
+          30
+        ],
+        "b": [
+          10,
+          20,
+          30
+        ]
+      }
+    },
+    {
+      "heading": "Example 3: Red and blue",
+      "text": "Two cubes are rolled. A red 2 with a blue 5 is not the same as a red 5 with a blue 2. These are two outcomes with the sum 7.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Which event has more?",
+      "text": "For two cubes, the sum 7 has 6 outcomes: 1 and 6, 2 and 5, 3 and 4, and each one also the other way around. The sum 12 has only one. So 7 is more likely.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The order does not matter",
+      "text": "2 of 20 players are picked for a team. 20 × 19 = 380 counts each pair twice: Ana and Ben, and Ben and Ana. So there are 380 ÷ 2 = **190** pairs.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Two of the same kind",
+      "text": "In a room there are 15 students and 13 teachers. Two of these people are picked. How many pairs have two students or two teachers?\n1. Two students: 15 × 14 ÷ 2 = 105 pairs.\n2. Two teachers: 13 × 12 ÷ 2 = 78 pairs.\n3. Together: 105 + 78 = **183** pairs.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Ask each time: does the order matter? President and helper: yes. A team of two: no.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Test your way with 3 people: A, B, C. There are 3 pairs, and 3 × 2 ÷ 2 = 3. Right.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Go in order: take the first part, and put every second part with it.\n- In a table, each cell is one outcome.\n- If the order does not matter, divide by 2.",
+      "kind": "sum"
     }
   ],
   "sets": [

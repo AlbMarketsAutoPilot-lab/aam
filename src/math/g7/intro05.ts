@@ -447,7 +447,7 @@ One ticket costs $28. A class can spend at most $600. 28t ≤ 600, and 600 ÷ 28
 #example Example 3: Shared equally
 20 friends share the money from a sale. Each one wants at least $50. m ÷ 20 ≥ 50, so m ≥ 1,000.
 #example Example 4: It gets less
-An account at $0 pays $15 every day. The balance must stay above −$240. −15d > −240. Divide by −15 and turn the sign around: d < 16.
+An account starts at $0, and $15 are taken out every day. The balance must stay above −$240. −15d > −240. Divide by −15 and turn the sign around: d < 16.
 #example Example 5: How many more?
 A player has −70 points and needs more than 90 points to win. −70 + p > 90, so p > 160.
 #example Example 6: Some are there already

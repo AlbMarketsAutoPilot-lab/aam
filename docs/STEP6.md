@@ -198,4 +198,7 @@ only what the fixes touch, then report briefly: what was read, what was found, w
 | Grade 7, Topic 3 | done 1 Jan 2027, on the branch |
 | Grade 7, Topic 4 | done 1 Jan 2027, on the branch |
 | Grade 7, Topic 5 | done 1 Jan 2027, on the branch |
-| Grade 7 | next: Topic 6 |
+| Grade 7, Topic 6 | done 1 Jan 2027, on the branch |
+| Grade 7, Topic 7 | done 1 Jan 2027, on the branch |
+| Grade 7, Topic 8 | done 1 Jan 2027, on the branch |
+| Grade 7 | all Topics written; next: tests and audit |

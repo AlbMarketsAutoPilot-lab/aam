@@ -6,12 +6,84 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Names for two angles",
-      "text": "Two angles that make a right angle together are complementary: 90°. Two angles that make a straight line are supplementary: 180°. Only the measures count, so the two angles can lie far apart. Adjacent angles share a side and the vertex. Where two lines cross, the angles opposite each other are vertical angles, and they are always equal. In a name such as angle PQR, the letter in the middle is the vertex. A small square marks a right angle."
+      "heading": "Pairs of angles",
+      "text": "- **Complementary**: together 90°, a right angle\n- **Supplementary**: together 180°, a straight line\n- **Adjacent**: they share a side and the vertex\n- **Vertical**: opposite each other where two lines cross. They are always equal."
     },
     {
-      "heading": "Example",
-      "text": "Angles of 5° and 85° are complementary. Angles of 5° and 175° are **supplementary**."
+      "heading": "Example 1: Measures",
+      "text": "Angles of 5° and 85° are complementary. Angles of 5° and 175° are **supplementary**. They need not lie next to each other. Only the measures count.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Two lines",
+      "text": "Two lines cross. Going around, the angles are 1, 2, 3 and 4. Angles 1 and 3 are vertical, and so are 2 and 4. Angles 1 and 2 are adjacent and supplementary.",
+      "kind": "example",
+      "pic": {
+        "kind": "rays",
+        "dirs": [
+          0,
+          50,
+          180,
+          230
+        ],
+        "labs": [
+          [
+            0,
+            1,
+            "1"
+          ],
+          [
+            1,
+            2,
+            "2"
+          ],
+          [
+            2,
+            3,
+            "3"
+          ],
+          [
+            3,
+            0,
+            "4"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 3: Three letters",
+      "text": "In angle PQR, the letter in the middle is the vertex. So the angle is at Q, and its sides go to P and to R.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: The small square",
+      "text": "A small square marks a right angle. The two angles that share it make 90° together: they are adjacent and complementary.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: True or not?",
+      "text": "- \"Two obtuse angles can be supplementary.\" Not true: each one is more than 90°, so together they are more than 180°.\n- \"Vertical angles can be 90° each.\" True: then the two lines are perpendicular.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A chain of angles",
+      "text": "Angles A and B are vertical. Angles B and C are supplementary. Angles C and D are complementary. Angle A measures 172°. How large is angle D?\n1. Vertical angles are equal: B = 172°.\n2. Supplementary: C = 180° − 172° = 8°.\n3. Complementary: D = 90° − 8° = **82°**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not mix up the two words. Complementary: 90°. Supplementary: 180°. In the alphabet, C comes before S, and 90 comes before 180.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Add the two measures. Do you get 90° or 180°?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Complementary 90°, supplementary 180°.\n- Vertical angles are equal.\n- Adjacent angles share a side and the vertex.\n- The middle letter is the vertex.",
+      "kind": "sum"
     }
   ],
   "sets": [

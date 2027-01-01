@@ -7,11 +7,52 @@
   "intro": [
     {
       "heading": "Base times height",
-      "text": "The volume of a prism is the area of its base times its height. The base is one of the two equal faces, and it can be a triangle or any other shape. If the prism lies on its side, the height is its length. For a triangle, take half of base times height first. In a cube all edges are equal, so the volume is the edge times itself, three times. To go back, divide the volume by the area of the base. For a cube, look for the number that gives the volume."
+      "text": "The **volume** of a prism is the area of its base times its height. The base is one of the two equal faces. If the prism lies on its side, its height is its length."
     },
     {
-      "heading": "Example",
-      "text": "The base is 200 square units, the height 45 units: 200 × 45 = **9,000** cubic units."
+      "heading": "Example 1: A prism",
+      "text": "The base has 200 square centimeters, and the height is 45 centimeters. 200 × 45 = **9,000** cubic centimeters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A triangle as base",
+      "text": "The triangle has a base of 60 and a height of 50 centimeters: 60 × 50 ÷ 2 = 1,500 square centimeters. The prism is 90 centimeters long: **135,000** cubic centimeters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A cube",
+      "text": "Edges of 30 meters: 30 × 30 × 30 = **27,000** cubic meters. Back: which number, three times as a factor, gives 27,000? It is 30.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Back to the height",
+      "text": "The volume is 8,000 cubic meters, and the base has 160 square meters. 8,000 ÷ 160 = **50** meters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Two parts",
+      "text": "A barn is 50 meters long. Its front is a rectangle with 200 square meters and a triangle with 60 square meters. 260 × 50 = **13,000** cubic meters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: From the surface of a cube",
+      "text": "The surface area of a cube is 5,400 square centimeters. A prism has the same volume, and its base has 450 square centimeters. How many centimeters high is the prism?\n1. The cube has 6 equal faces: 5,400 ÷ 6 = 900 square centimeters.\n2. 30 × 30 = 900, so an edge is 30 centimeters long.\n3. The volume: 30 × 30 × 30 = 27,000 cubic centimeters.\n4. The height of the prism: 27,000 ÷ 450 = **60** centimeters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "For a triangle as base, do not forget to take half.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "The answer has cubic units. If you multiply only two lengths, it is an area.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Volume of a prism = base × height.\n- Height = volume ÷ base. Base = volume ÷ height.\n- Cube: edge × edge × edge.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -131,44 +172,44 @@
         {
           "level": "hard",
           "points": 6,
-          "question": "A cube with edges of 9 centimeters and a box have the same volume. The box is 18 centimeters long and 15 centimeters wide. How many centimeters high is it?",
-          "answer": "2.7",
+          "question": "A cube with edges of 24 centimeters and a box have the same volume. The box is 20 centimeters long and 12 centimeters wide. How many centimeters high is it?",
+          "answer": "57.6",
           "wrong": [
             {
-              "option": "3.7",
-              "text": "Check: 18 × 15 × 3.7 = 999, not 729. The cube is 9 × 9 × 9 = 729. The base of the box is 18 × 15 = 270. 729 ÷ 270 = 2.7."
+              "option": "40",
+              "text": "Multiply the edges, do not add them. The cube is 24 × 24 × 24 = 13,824. The base of the box is 20 × 12 = 240. 13,824 ÷ 240 = 57.6."
             },
             {
-              "option": "9",
-              "text": "The height is the same only if the base is the same, too. The cube is 9 × 9 × 9 = 729. The base of the box is 18 × 15 = 270. 729 ÷ 270 = 2.7."
+              "option": "57.1",
+              "text": "Check: 20 × 12 × 57.1 = 13,704, not 13,824. The cube is 24 × 24 × 24 = 13,824. The base of the box is 20 × 12 = 240. 13,824 ÷ 240 = 57.6."
             },
             {
-              "option": "4.5",
-              "text": "Compare the volumes, not the areas. The cube is 9 × 9 × 9 = 729. The base of the box is 18 × 15 = 270. 729 ÷ 270 = 2.7."
+              "option": "14.4",
+              "text": "That uses the surface of the cube, not its volume. The cube is 24 × 24 × 24 = 13,824. The base of the box is 20 × 12 = 240. 13,824 ÷ 240 = 57.6."
             }
           ],
-          "right": "2.7. The cube is 9 × 9 × 9 = 729. The base of the box is 18 × 15 = 270. 729 ÷ 270 = 2.7."
+          "right": "57.6. The cube is 24 × 24 × 24 = 13,824. The base of the box is 20 × 12 = 240. 13,824 ÷ 240 = 57.6."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "A hall is 28 meters long and 9 meters wide. Its walls are 4 meters high, and on top is a roof in the form of a triangular prism that is 5 meters higher. How many cubic meters of air are inside?",
-          "answer": "1,638",
+          "question": "The front of a greenhouse is a rectangle, 13 meters wide and 5 meters high, with a triangle 4 meters high on top. The greenhouse is 24 meters long. What is its volume, in cubic meters?",
+          "answer": "2,184",
           "wrong": [
             {
-              "option": "1,323",
-              "text": "Take half for the triangle only once. Box: 28 × 9 × 4 = 1,008. Roof: 9 × 5 ÷ 2 × 28 = 630. 1,008 + 630 = 1,638."
+              "option": "2,808",
+              "text": "The roof is a triangular prism: take half. Box: 24 × 13 × 5 = 1,560. Roof: 13 × 4 ÷ 2 × 24 = 624. 1,560 + 624 = 2,184."
             },
             {
-              "option": "630",
-              "text": "That is only the space under the roof. Box: 28 × 9 × 4 = 1,008. Roof: 9 × 5 ÷ 2 × 28 = 630. 1,008 + 630 = 1,638."
+              "option": "2,194",
+              "text": "That is 10 too much. Box: 24 × 13 × 5 = 1,560. Roof: 13 × 4 ÷ 2 × 24 = 624. 1,560 + 624 = 2,184."
             },
             {
-              "option": "2,268",
-              "text": "The roof is a triangular prism: take half. Box: 28 × 9 × 4 = 1,008. Roof: 9 × 5 ÷ 2 × 28 = 630. 1,008 + 630 = 1,638."
+              "option": "91",
+              "text": "That is the area of the front. Multiply it by 24. Box: 24 × 13 × 5 = 1,560. Roof: 13 × 4 ÷ 2 × 24 = 624. 1,560 + 624 = 2,184."
             }
           ],
-          "right": "1,638. Box: 28 × 9 × 4 = 1,008. Roof: 9 × 5 ÷ 2 × 28 = 630. 1,008 + 630 = 1,638."
+          "right": "2,184. Box: 24 × 13 × 5 = 1,560. Roof: 13 × 4 ÷ 2 × 24 = 624. 1,560 + 624 = 2,184."
         }
       ]
     }
@@ -177,11 +218,52 @@
     "intro": [
       {
         "heading": "Base times height",
-        "text": "The volume of a prism is the area of its base times its height. The base is one of the two equal faces, and it can be a triangle or any other shape. If the prism lies on its side, the height is its length. For a triangle, take half of base times height first. In a cube all edges are equal, so the volume is the edge times itself, three times. To go back, divide the volume by the area of the base. For a cube, look for the number that gives the volume."
+        "text": "The **volume** of a prism is the area of its base times its height. The base is one of the two equal faces. If the prism lies on its side, its height is its length."
       },
       {
-        "heading": "Example",
-        "text": "The base is 200 square units, the height 45 units: 200 × 45 = **9,000** cubic units."
+        "heading": "Example 1: A prism",
+        "text": "The base has 300 square inches, and the height is 45 inches. 300 × 45 = **13,500** cubic inches.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: A triangle as base",
+        "text": "The triangle has a base of 40 and a height of 50 inches: 40 × 50 ÷ 2 = 1,000 square inches. The prism is 90 inches long: **90,000** cubic inches.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: A cube",
+        "text": "Edges of 40 feet: 40 × 40 × 40 = **64,000** cubic feet. Back: which number, three times as a factor, gives 64,000? It is 40.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: Back to the height",
+        "text": "The volume is 9,000 cubic feet, and the base has 150 square feet. 9,000 ÷ 150 = **60** feet.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: Two parts",
+        "text": "A barn is 60 feet long. Its front is a rectangle with 700 square feet and a triangle with 200 square feet. 900 × 60 = **54,000** cubic feet.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 6: From the surface of a cube",
+        "text": "The surface area of a cube is 5,400 square inches. A prism has the same volume, and its base has 540 square inches. How many inches high is the prism?\n1. The cube has 6 equal faces: 5,400 ÷ 6 = 900 square inches.\n2. 30 × 30 = 900, so an edge is 30 inches long.\n3. The volume: 30 × 30 × 30 = 27,000 cubic inches.\n4. The height of the prism: 27,000 ÷ 540 = **50** inches.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "For a triangle as base, do not forget to take half.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "The answer has cubic units. If you multiply only two lengths, it is an area.",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Volume of a prism = base × height.\n- Height = volume ÷ base. Base = volume ÷ height.\n- Cube: edge × edge × edge.",
+        "kind": "sum"
       }
     ],
     "sets": [
@@ -301,7 +383,7 @@
           {
             "level": "hard",
             "points": 6,
-            "question": "A cube with edges of 12 feet and a box have the same volume. The box is 30 feet long and 8 feet wide. How many feet high is it?",
+            "question": "A cube with edges of 12 inches and a box have the same volume. The box is 30 inches long and 8 inches wide. How many inches high is it?",
             "answer": "7.2",
             "wrong": [
               {
@@ -322,23 +404,23 @@
           {
             "level": "hard",
             "points": 6,
-            "question": "The front of a hall is a rectangle, 13 feet wide and 6 feet high, with a triangle 8 feet high on top. The hall is 20 feet long. What is its volume, in cubic feet?",
-            "answer": "2,600",
+            "question": "A hall is 45 feet long and 18 feet wide. Its walls are 9 feet high, and on top is a roof in the form of a triangular prism that is 4 feet higher. How many cubic feet of air are inside?",
+            "answer": "8,910",
             "wrong": [
               {
-                "option": "130",
-                "text": "That is the area of the front. Multiply it by 20. Box: 20 × 13 × 6 = 1,560. Roof: 13 × 8 ÷ 2 × 20 = 1,040. 1,560 + 1,040 = 2,600."
+                "option": "5,670",
+                "text": "Add the space under the roof, do not subtract it. Box: 45 × 18 × 9 = 7,290. Roof: 18 × 4 ÷ 2 × 45 = 1,620. 7,290 + 1,620 = 8,910."
               },
               {
-                "option": "1,820",
-                "text": "Take half only for the roof. Box: 20 × 13 × 6 = 1,560. Roof: 13 × 8 ÷ 2 × 20 = 1,040. 1,560 + 1,040 = 2,600."
+                "option": "10,530",
+                "text": "The roof is a triangular prism: take half. Box: 45 × 18 × 9 = 7,290. Roof: 18 × 4 ÷ 2 × 45 = 1,620. 7,290 + 1,620 = 8,910."
               },
               {
-                "option": "2,080",
-                "text": "Take half for the triangle only once. Box: 20 × 13 × 6 = 1,560. Roof: 13 × 8 ÷ 2 × 20 = 1,040. 1,560 + 1,040 = 2,600."
+                "option": "8,920",
+                "text": "That is 10 too much. Box: 45 × 18 × 9 = 7,290. Roof: 18 × 4 ÷ 2 × 45 = 1,620. 7,290 + 1,620 = 8,910."
               }
             ],
-            "right": "2,600. Box: 20 × 13 × 6 = 1,560. Roof: 13 × 8 ÷ 2 × 20 = 1,040. 1,560 + 1,040 = 2,600."
+            "right": "8,910. Box: 45 × 18 × 9 = 7,290. Roof: 18 × 4 ÷ 2 × 45 = 1,620. 7,290 + 1,620 = 8,910."
           }
         ]
       }

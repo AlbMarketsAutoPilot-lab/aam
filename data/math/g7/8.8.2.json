@@ -6,12 +6,53 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Bases and sides",
-      "text": "The surface area is the area of all faces together. A prism has two equal bases. Its side faces are rectangles, and together they are as long as the perimeter of the base and as high as the prism. So take two times the base, and add the perimeter times the height. A pyramid has only one base, and its side faces are triangles. Each triangle is half of base times height. A hole through a solid takes away two pieces outside, but it adds the walls inside."
+      "heading": "All faces together",
+      "text": "The **surface area** is the area of all faces of a solid.\n- Prism: 2 × base + perimeter of the base × height\n- Pyramid: 1 × base + all triangles"
     },
     {
-      "heading": "Example",
-      "text": "Base area 900, perimeter 200, height 100: 1,800 + 20,000 = **21,800**."
+      "heading": "Example 1: A prism",
+      "text": "The base has 900 square centimeters and a perimeter of 200 centimeters. The height is 100 centimeters. 2 × 900 = 1,800, and 200 × 100 = 20,000. Together: **21,800** square centimeters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Why the perimeter?",
+      "text": "Unfold the side faces. They make one long rectangle: as long as the perimeter of the base, and as high as the prism.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A pyramid",
+      "text": "The base is a square with sides of 60 meters. Each triangle is 50 meters high: 60 × 50 ÷ 2 = 1,500. 3,600 + 4 × 1,500 = **9,600** square meters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Back to the height",
+      "text": "The surface area is 5,000 square centimeters, the base has 1,000 square centimeters and a perimeter of 150 centimeters. Without the two bases, 3,000 are left. 3,000 ÷ 150 = **20** centimeters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A hole",
+      "text": "A hole straight through a block takes away two pieces outside: one in front and one behind. But it adds the walls inside. So the surface area mostly gets larger.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Cubes in a row",
+      "text": "7 wooden cubes with edges of 10 centimeters are glued together in a row. Then the whole row is painted. How many square centimeters are painted?\n1. One face has 10 × 10 = 100 square centimeters.\n2. Each cube shows 4 faces: in front, behind, above and below. 7 × 4 = 28 faces.\n3. At the two ends, there are 2 more faces: 30 in all.\n4. 30 × 100 = **3,000** square centimeters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Where two cubes are glued, two faces are hidden. Do not count all 6 faces of each cube.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Count the faces first, and then work out the areas.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Prism: two bases, and perimeter × height.\n- Pyramid: one base and its triangles.\n- Glued faces do not count.\n- The answer has square units.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -151,23 +192,23 @@
         {
           "level": "hard",
           "points": 6,
-          "question": "A square hole with sides of 3 meters is cut lengthwise through a block. The front of the block is 20 by 8 meters, and the block is 21 meters long. How many square meters must be painted if the hole is painted inside, too?",
-          "answer": "1,730",
+          "question": "A square hole with sides of 2 centimeters is cut lengthwise through a block. The front of the block is 6 by 8 centimeters, and the block is 20 centimeters long. How many square centimeters must be painted if the hole is painted inside, too?",
+          "answer": "808",
           "wrong": [
             {
-              "option": "1,428",
-              "text": "The front and the back are missing. Front and back: 2 × (20 × 8 − 3 × 3) = 302. Outside: 2 × (20 + 8) × 21 = 1,176. In the hole: 4 × 3 × 21 = 252. Together 302 + 1,176 + 252 = 1,730."
+              "option": "728",
+              "text": "The hole has four walls inside, not two. Front and back: 2 × (6 × 8 − 2 × 2) = 88. Outside: 2 × (6 + 8) × 20 = 560. In the hole: 4 × 2 × 20 = 160. Together 88 + 560 + 160 = 808."
             },
             {
-              "option": "1,739",
-              "text": "The hole takes away two squares, not one. Front and back: 2 × (20 × 8 − 3 × 3) = 302. Outside: 2 × (20 + 8) × 21 = 1,176. In the hole: 4 × 3 × 21 = 252. Together 302 + 1,176 + 252 = 1,730."
+              "option": "816",
+              "text": "The hole takes away a square at the front and at the back. Front and back: 2 × (6 × 8 − 2 × 2) = 88. Outside: 2 × (6 + 8) × 20 = 560. In the hole: 4 × 2 × 20 = 160. Together 88 + 560 + 160 = 808."
             },
             {
-              "option": "3,171",
-              "text": "That is the volume of the wood. Front and back: 2 × (20 × 8 − 3 × 3) = 302. Outside: 2 × (20 + 8) × 21 = 1,176. In the hole: 4 × 3 × 21 = 252. Together 302 + 1,176 + 252 = 1,730."
+              "option": "880",
+              "text": "That is the volume of the wood. Front and back: 2 × (6 × 8 − 2 × 2) = 88. Outside: 2 × (6 + 8) × 20 = 560. In the hole: 4 × 2 × 20 = 160. Together 88 + 560 + 160 = 808."
             }
           ],
-          "right": "1,730. Front and back: 2 × (20 × 8 − 3 × 3) = 302. Outside: 2 × (20 + 8) × 21 = 1,176. In the hole: 4 × 3 × 21 = 252. Together 302 + 1,176 + 252 = 1,730."
+          "right": "808. Front and back: 2 × (6 × 8 − 2 × 2) = 88. Outside: 2 × (6 + 8) × 20 = 560. In the hole: 4 × 2 × 20 = 160. Together 88 + 560 + 160 = 808."
         }
       ]
     }
@@ -175,12 +216,53 @@
   "us": {
     "intro": [
       {
-        "heading": "Bases and sides",
-        "text": "The surface area is the area of all faces together. A prism has two equal bases. Its side faces are rectangles, and together they are as long as the perimeter of the base and as high as the prism. So take two times the base, and add the perimeter times the height. A pyramid has only one base, and its side faces are triangles. Each triangle is half of base times height. A hole through a solid takes away two pieces outside, but it adds the walls inside."
+        "heading": "All faces together",
+        "text": "The **surface area** is the area of all faces of a solid.\n- Prism: 2 × base + perimeter of the base × height\n- Pyramid: 1 × base + all triangles"
       },
       {
-        "heading": "Example",
-        "text": "Base area 900, perimeter 200, height 100: 1,800 + 20,000 = **21,800**."
+        "heading": "Example 1: A prism",
+        "text": "The base has 700 square inches and a perimeter of 110 inches. The height is 100 inches. 2 × 700 = 1,400, and 110 × 100 = 11,000. Together: **12,400** square inches.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: Why the perimeter?",
+        "text": "Unfold the side faces. They make one long rectangle: as long as the perimeter of the base, and as high as the prism.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: A pyramid",
+        "text": "The base is a square with sides of 80 feet. Each triangle is 50 feet high: 80 × 50 ÷ 2 = 2,000. 6,400 + 4 × 2,000 = **14,400** square feet.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: Back to the height",
+        "text": "The surface area is 6,000 square inches, the base has 1,500 square inches and a perimeter of 200 inches. Without the two bases, 3,000 are left. 3,000 ÷ 200 = **15** inches.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: A hole",
+        "text": "A hole straight through a block takes away two pieces outside: one in front and one behind. But it adds the walls inside. So the surface area mostly gets larger.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 6: Cubes in a row",
+        "text": "9 wooden cubes with edges of 10 inches are glued together in a row. Then the whole row is painted. How many square inches are painted?\n1. One face has 10 × 10 = 100 square inches.\n2. Each cube shows 4 faces: in front, behind, above and below. 9 × 4 = 36 faces.\n3. At the two ends, there are 2 more faces: 38 in all.\n4. 38 × 100 = **3,800** square inches.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "Where two cubes are glued, two faces are hidden. Do not count all 6 faces of each cube.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Count the faces first, and then work out the areas.",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Prism: two bases, and perimeter × height.\n- Pyramid: one base and its triangles.\n- Glued faces do not count.\n- The answer has square units.",
+        "kind": "sum"
       }
     ],
     "sets": [
@@ -320,23 +402,23 @@
           {
             "level": "hard",
             "points": 6,
-            "question": "A wooden block is 38 inches long. Its front is 18 by 12 inches. A square hole, 3 by 3 inches, goes straight through from the front to the back. What is the whole surface area with the inside of the hole, in square inches?",
-            "answer": "3,150",
+            "question": "A square hole with sides of 6 inches is cut lengthwise through a block. The front of the block is 16 by 9 inches, and the block is 35 inches long. How many square inches must be painted if the hole is painted inside, too?",
+            "answer": "2,806",
             "wrong": [
               {
-                "option": "2,922",
-                "text": "The hole has four walls inside, not two. Front and back: 2 × (18 × 12 − 3 × 3) = 414. Outside: 2 × (18 + 12) × 38 = 2,280. In the hole: 4 × 3 × 38 = 456. Together 414 + 2,280 + 456 = 3,150."
+                "option": "3,780",
+                "text": "That is the volume of the wood. Front and back: 2 × (16 × 9 − 6 × 6) = 216. Outside: 2 × (16 + 9) × 35 = 1,750. In the hole: 4 × 6 × 35 = 840. Together 216 + 1,750 + 840 = 2,806."
               },
               {
-                "option": "2,736",
-                "text": "The front and the back are missing. Front and back: 2 × (18 × 12 − 3 × 3) = 414. Outside: 2 × (18 + 12) × 38 = 2,280. In the hole: 4 × 3 × 38 = 456. Together 414 + 2,280 + 456 = 3,150."
+                "option": "2,842",
+                "text": "The hole takes away two squares, not one. Front and back: 2 × (16 × 9 − 6 × 6) = 216. Outside: 2 × (16 + 9) × 35 = 1,750. In the hole: 4 × 6 × 35 = 840. Together 216 + 1,750 + 840 = 2,806."
               },
               {
-                "option": "7,866",
-                "text": "That is the volume of the wood. Front and back: 2 × (18 × 12 − 3 × 3) = 414. Outside: 2 × (18 + 12) × 38 = 2,280. In the hole: 4 × 3 × 38 = 456. Together 414 + 2,280 + 456 = 3,150."
+                "option": "2,878",
+                "text": "The hole takes away a square at the front and at the back. Front and back: 2 × (16 × 9 − 6 × 6) = 216. Outside: 2 × (16 + 9) × 35 = 1,750. In the hole: 4 × 6 × 35 = 840. Together 216 + 1,750 + 840 = 2,806."
               }
             ],
-            "right": "3,150. Front and back: 2 × (18 × 12 − 3 × 3) = 414. Outside: 2 × (18 + 12) × 38 = 2,280. In the hole: 4 × 3 × 38 = 456. Together 414 + 2,280 + 456 = 3,150."
+            "right": "2,806. Front and back: 2 × (16 × 9 − 6 × 6) = 216. Outside: 2 × (16 + 9) × 35 = 1,750. In the hole: 4 × 6 × 35 = 840. Together 216 + 1,750 + 840 = 2,806."
           }
         ]
       }

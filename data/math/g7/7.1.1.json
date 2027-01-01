@@ -6,12 +6,53 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "A number from 0 to 1",
-      "text": "Probability tells how likely something is. It is a number from 0 to 1, written as a fraction, a decimal or a percent. 0 means impossible, 1 or 100% means certain, and one half means as likely as not. The nearer to 1, the more likely. To compare probabilities, write all of them in the same form. Something happens or it does not, so these two probabilities add to 1. If you count things, divide the number of good ones by the number of all. When you add or take away some, both numbers can change."
+      "heading": "How likely is it?",
+      "text": "**Probability** tells how likely something is. It is a number from 0 to 1, written as a fraction, a decimal or a percent.\n- 0: impossible\n- near 0: unlikely\n- 1/2: as likely as not\n- near 1: likely\n- 1, or 100%: certain"
     },
     {
-      "heading": "Example",
-      "text": "13 of 65 lamps are red. The probability of red is 13/65 = 1/5, so the probability of another color is **4/5**."
+      "heading": "Example 1: Words and numbers",
+      "text": "Rain with a probability of 0.97 is likely. Snow with 0.01 is unlikely. A number less than 7 on a number cube has the probability 1: it is certain.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Good ones and all",
+      "text": "13 of 65 lamps are red. Divide the red ones by all: 13/65 = 1/5. So the probability of red is **1/5**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: It happens, or it does not",
+      "text": "These two probabilities add to 1. If red has 1/5, then \"not red\" has 1 − 1/5 = **4/5**. If a train is late with 3%, it is on time with 100% − 3% = 97%.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Compare",
+      "text": "Which is the most likely: 3/5, 0.58 or 55%? Write them all as percents: 60%, 58%, 55%. So 3/5 is.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: What can it not be?",
+      "text": "1.2, 105% and −0.1 are no probabilities. Nothing is more than certain, and nothing is less than impossible.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Change the bag",
+      "text": "A bag has 20 red and 24 blue marbles. You add red marbles until the probability of red is 3/5. How many do you add?\n1. The blue marbles stay the same. Then they are 1 − 3/5 = 2/5 of all.\n2. 2/5 are 24 marbles, so 1/5 is 12 marbles, and all are 5 × 12 = 60.\n3. Red: 60 − 24 = 36. So you add 36 − 20 = **16** red marbles.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not add 3/5 of the marbles. With every new marble, the number of all marbles changes, too.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put your numbers in: 36 of 60 is 36/60 = 3/5. It fits.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Probability: good ones ÷ all.\n- From 0 (impossible) to 1 (certain).\n- \"Not\": subtract from 1.\n- To compare, use the same form for all.",
+      "kind": "sum"
     }
   ],
   "sets": [

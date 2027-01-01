@@ -6,12 +6,67 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "A sample in five numbers",
-      "text": "A box plot shows the least number, the first quartile, the median, the third quartile, and the greatest number of a sample. They cut the sample into four parts with about one quarter of the data each. If the sample is random, the same is true for the population: about one quarter of all lies in each part. The box is the middle half, and its length is the interquartile range. A box plot does not show how many numbers there are, and it does not show the mean."
+      "heading": "Four parts of a sample",
+      "text": "A box plot shows five numbers: the least number, the first quartile, the median, the third quartile, and the greatest number. They cut the sample into **four parts**. Each part has about one quarter of the data, 25%."
     },
     {
-      "heading": "Example",
-      "text": "If the box of a sample goes from 300 to 437, the interquartile range is 437 − 300 = **137**, and about half of all lie between these numbers."
+      "heading": "Example 1: Read the plot",
+      "text": "In the picture, the least number is 204, the first quartile 210, the median 216, the third quartile 226, and the greatest number 236. The box goes from 210 to 226.",
+      "kind": "example",
+      "pic": {
+        "kind": "bplot",
+        "from": 200,
+        "st": 2,
+        "boxes": [
+          [
+            204,
+            210,
+            216,
+            226,
+            236
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: The box",
+      "text": "The box is the middle half. Its length is the **interquartile range**: 226 − 210 = **16**. The range goes from end to end: 236 − 204 = 32.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: From the sample to all",
+      "text": "If the sample is random, the same is true for the population. Of 8,000 ropes, about how many measure over 226 meters? That is one part of four: 8,000 ÷ 4 = **2,000** ropes.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: What you cannot read",
+      "text": "A box plot does not show how many numbers there are, and it does not show the mean.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: One number changes",
+      "text": "The greatest number was wrong. It is 240, not 236. The box and the median stay as they are. Only the range changes: 240 − 204 = 36.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: From the box to the population",
+      "text": "There are 45 ropes of the sample in the box. The population is 100 times as large as the sample. About how many of all the ropes measure under 210 meters?\n1. The box is half of the sample. So the sample has 2 × 45 = 90 ropes.\n2. The population has 100 × 90 = 9,000 ropes.\n3. Under 210 meters is one part of four: 9,000 ÷ 4 = **2,250** ropes.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A long part does not have more data. Its numbers only lie farther apart.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Left and right of the median, there is always the same number of data: one half each.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Each of the four parts has about 25%.\n- The box has about 50%.\n- Interquartile range: the third quartile minus the first quartile.\n- A random sample tells about the population.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -239,12 +294,67 @@
   "us": {
     "intro": [
       {
-        "heading": "A sample in five numbers",
-        "text": "A box plot shows the least number, the first quartile, the median, the third quartile, and the greatest number of a sample. They cut the sample into four parts with about one quarter of the data each. If the sample is random, the same is true for the population: about one quarter of all lies in each part. The box is the middle half, and its length is the interquartile range. A box plot does not show how many numbers there are, and it does not show the mean."
+        "heading": "Four parts of a sample",
+        "text": "A box plot shows five numbers: the least number, the first quartile, the median, the third quartile, and the greatest number. They cut the sample into **four parts**. Each part has about one quarter of the data, 25%."
       },
       {
-        "heading": "Example",
-        "text": "If the box of a sample goes from 300 to 437, the interquartile range is 437 − 300 = **137**, and about half of all lie between these numbers."
+        "heading": "Example 1: Read the plot",
+        "text": "In the picture, the least number is 204, the first quartile 210, the median 216, the third quartile 226, and the greatest number 236. The box goes from 210 to 226.",
+        "kind": "example",
+        "pic": {
+          "kind": "bplot",
+          "from": 200,
+          "st": 2,
+          "boxes": [
+            [
+              204,
+              210,
+              216,
+              226,
+              236
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Example 2: The box",
+        "text": "The box is the middle half. Its length is the **interquartile range**: 226 − 210 = **16**. The range goes from end to end: 236 − 204 = 32.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: From the sample to all",
+        "text": "If the sample is random, the same is true for the population. Of 10,000 ropes, about how many measure over 226 yards? That is one part of four: 10,000 ÷ 4 = **2,500** ropes.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: What you cannot read",
+        "text": "A box plot does not show how many numbers there are, and it does not show the mean.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: One number changes",
+        "text": "The greatest number was wrong. It is 240, not 236. The box and the median stay as they are. Only the range changes: 240 − 204 = 36.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 6: From the box to the population",
+        "text": "There are 55 ropes of the sample in the box. The population is 100 times as large as the sample. About how many of all the ropes measure under 210 yards?\n1. The box is half of the sample. So the sample has 2 × 55 = 110 ropes.\n2. The population has 100 × 110 = 11,000 ropes.\n3. Under 210 yards is one part of four: 11,000 ÷ 4 = **2,750** ropes.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "A long part does not have more data. Its numbers only lie farther apart.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Left and right of the median, there is always the same number of data: one half each.",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Each of the four parts has about 25%.\n- The box has about 50%.\n- Interquartile range: the third quartile minus the first quartile.\n- A random sample tells about the population.",
+        "kind": "sum"
       }
     ],
     "sets": [

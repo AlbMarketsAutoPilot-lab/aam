@@ -189,7 +189,7 @@ x/340 = 45/51. Multiply across the equal sign: 51x = 340 × 45 = 15,300. Then di
 49/70 = x/130. In simplest form, 49/70 is 7/10. Then x is 130 ÷ 10 × 7 = **91**. Small numbers save work.
 #example Example 4: Decimals and fractions
 - 2.5/x = 7/14: the right side is 1/2. So x is twice as much as 2.5, and that is 5.
-- The ratio of x to 4/5 is as great as the ratio 5 : 16. The cross products are x × 16 and 4/5 × 5, and the second one is 4. So x = 4 ÷ 16 = **1/4**.
+- The ratio of x to 4/5 is equal to the ratio 5 : 16. The cross products are x × 16 and 4/5 × 5, and the second one is 4. So x = 4 ÷ 16 = **1/4**.
 #example Example 5: More than x in one place
 (x + 15)/40 = 63/56. Call the whole place x + 15 one number. 63/56 = 9/8, and 9/8 of 40 is 45. So x + 15 = 45, and x = 30.
 #example Example 6: Two proportions in a chain
@@ -489,7 +489,7 @@ A graph of words typed goes through (30, 2,190). 2,190 ÷ 30 = 73. So the point 
 2. The rest: 25 ÷ 12.5 = 2 hours.
 3. The whole trip: 6 + 2 = 8 hours}.
 #watch Watch out
-Do not switch the numbers of a point: (3, 330) is not 3 {kilometers|miles} in 330 hours.
+Do not switch the numbers of a point: {(3, 330) is not 3 kilometers in 330 hours|(3, 210) is not 3 miles in 210 hours}.
 #check Check yourself
 Say the sentence aloud, with both units. Does it make sense?
 #sum Remember

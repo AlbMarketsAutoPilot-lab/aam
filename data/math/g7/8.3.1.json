@@ -6,12 +6,53 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Do the short sides meet?",
-      "text": "Three lengths make a triangle only if the two shorter ones together are longer than the longest one. If they are just as long, they lie flat on it. If two sides are known, the third side is greater than their difference and less than their sum. The three angles of a triangle always make 180°. Three possible sides fix exactly one triangle. Three angles fix the form but not the size, so many triangles fit. An isosceles triangle has two equal sides: test which side can come twice."
+      "heading": "Three sides, one triangle",
+      "text": "Three lengths make a triangle only if the two shorter ones together are **longer** than the longest one."
     },
     {
-      "heading": "Example",
-      "text": "Two sides are 100 and 60: the third is greater than 100 − 60 = 40 and less than 100 + 60 = 160."
+      "heading": "Example 1: Test it",
+      "text": "- 50, 60, 100: 50 + 60 = 110, and that is more than 100. It works.\n- 50, 60, 110: 50 + 60 = 110. The sides lie flat. No triangle.\n- 50, 60, 130: too short. No triangle.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: The third side",
+      "text": "Two sides are 100 and 60 units long. The third side is greater than 100 − 60 = **40** and less than 100 + 60 = **160**. You can write: 40 < x < 160.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Whole numbers",
+      "text": "The greatest whole number for the third side is then 159, and the least is 41. From 41 to 159, there are 159 − 41 + 1 = **119** lengths.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Two equal sides",
+      "text": "An isosceles triangle has sides of 50 and 120 units. 50, 50, 120? 50 + 50 = 100 is too short. So it is 120, 120, 50, and the perimeter is 290 units.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: How many triangles?",
+      "text": "- Three possible sides: exactly one triangle.\n- Three angles that make 180°: many triangles. They have the same form, but not the same size.\n- Two sides only: many triangles.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: The greatest and the least perimeter",
+      "text": "Two sides of a triangle are 80 and 50 units long. The third side is a whole number of units. How much greater is the greatest possible perimeter than the least possible one?\n1. The third side is more than 80 − 50 = 30 and less than 80 + 50 = 130.\n2. The greatest one is 129, and the least one is 31.\n3. The other two sides stay the same. So the perimeters are 129 − 31 = **98** units apart.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "\"Greater than 30\" does not take in the 30. With 30, the three sides lie flat on each other.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Always add the two **shorter** sides, and compare with the longest one.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- The two shorter sides together: longer than the longest side.\n- Third side: between the difference and the sum.\n- The three angles of a triangle make 180°.",
+      "kind": "sum"
     }
   ],
   "sets": [

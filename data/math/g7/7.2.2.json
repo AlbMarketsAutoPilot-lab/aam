@@ -6,12 +6,53 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "What to expect",
-      "text": "With a probability you can predict what happens in many tries. Multiply the probability by the number of tries. This is what you expect, not what happens for sure: the real number is often a little higher or lower. If you know how often something should happen, you can find the number of tries, too: find one equal part first. For games with prizes, find the number of winners you expect, and then the money. A game keeps what the players pay minus what the winners get."
+      "heading": "What do you expect?",
+      "text": "With a probability, you can predict what happens in many tries:\n**probability × number of tries**.\nIt is what you expect. What really happens is often a little more or less."
     },
     {
-      "heading": "Example",
-      "text": "The probability to win is 2/13. In 13,000 games you expect 13,000 ÷ 13 × 2 = **2,000** wins."
+      "heading": "Example 1: Wins",
+      "text": "The probability to win is 2/13. In 13,000 games, you expect 13,000 ÷ 13 × 2 = **2,000** wins.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A number cube",
+      "text": "Two of the six faces are greater than 4: the 5 and the 6. In 900 rolls, you expect 900 ÷ 6 × 2 = **300** of them.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: How many more?",
+      "text": "In a bag, 11 of 30 marbles are green, and 8 of 30 are red. In 1,500 tries, you expect 1,500 ÷ 30 = 50 times as many: 550 green and 400 red ones. That is 150 more green ones.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Back to the tries",
+      "text": "Yellow has the probability 3/8. You want yellow about 300 times. 3/8 of the tries are 300, so 1/8 is 100, and you need **800** tries.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Prizes",
+      "text": "1 of every 25 tickets wins $20. 1,500 tickets are sold. You expect 1,500 ÷ 25 = 60 winners, and 60 × $20 = **$1,200** for prizes.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: How high can the prize be?",
+      "text": "At a fair, a game costs $3, and the probability to win is 1/5. 500 people play. The school wants to keep $700. How much can each winner get?\n1. The players pay 500 × $3 = $1,500.\n2. $1,500 − $700 = $800 are left for the winners.\n3. You expect 500 ÷ 5 = 100 winners. $800 ÷ 100 = **$8** for each one.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "\"Expect\" does not mean \"for sure\". It can be 97 or 104 winners. Then the school keeps a little more or less.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "What you expect is never more than the number of tries.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Expected number: probability × tries.\n- Number of tries: find one equal part first.\n- A game keeps what the players pay minus what the winners get.",
+      "kind": "sum"
     }
   ],
   "sets": [

@@ -6,12 +6,74 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "A model made from data",
-      "text": "A probability model lists all possible results with their probabilities. If the results are equally likely, each one has the same probability. If not, take the probabilities from data: divide each number in a table by the total. All probabilities of a model add to 1, or 100%. In a table with two groups, divide by the total of the group that the question is about. Then use the model to predict. If many results are far from what a model says, the model is probably wrong: the cube or the spinner is not fair."
+      "heading": "All results, and how likely they are",
+      "text": "A **probability model** lists all possible results with their probabilities. Together, they make 1, or 100%."
     },
     {
-      "heading": "Example",
-      "text": "A table shows 23 cats, 40 dogs, and 37 birds. The total is 100, so the probability of a cat is 23/100, and of 30,000 pets about **6,900** are cats."
+      "heading": "Example 1: Equally likely",
+      "text": "A spinner with 9 equal parts: each part has the probability 1/9. Together: 9 × 1/9 = 1.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: From data",
+      "text": "A table shows 23 cats, 40 dogs and 37 birds, 100 animals in all. The probability of a cat is 23/100. Of 30,000 pets, about **6,900** are cats.",
+      "kind": "example",
+      "pic": {
+        "kind": "freq",
+        "head": [
+          "Pet",
+          "Number"
+        ],
+        "rows": [
+          [
+            "Cat",
+            23
+          ],
+          [
+            "Dog",
+            40
+          ],
+          [
+            "Bird",
+            37
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 3: What is missing?",
+      "text": "Red 28%, blue 33%, green ?. The sum must be 100%: 100% − 28% − 33% = **39%**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Two groups",
+      "text": "45 of 150 grade 7 students walk, and 60 of 120 grade 8 students. For a grade 7 student, the probability is 45/150 = 3/10. Divide by the total of **this** group, not by all 270 students.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Does the model fit?",
+      "text": "A number cube is rolled 1,200 times. You expect each number about 200 times. The 6 comes 395 times. That is far too often. The cube is probably not fair.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Times as likely",
+      "text": "On a spinner, red is twice as likely as blue, and blue is 4 times as likely as green. About how many of 1,300 spins land on red?\n1. Green is 1 part. Blue is 4 parts, and red is 2 × 4 = 8 parts.\n2. 1 + 4 + 8 = 13 parts.\n3. 1,300 ÷ 13 = 100 spins for one part. Red: 8 × 100 = **800** spins.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Small differences are normal. 190 or 212 sixes in 1,200 rolls do not mean that a cube is not fair.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Add all the probabilities of your model. Is the sum 1?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- A model: all results and their probabilities.\n- The sum is 1, or 100%.\n- From data: divide each number by the total.\n- If many results are far from the model, the model is probably wrong.",
+      "kind": "sum"
     }
   ],
   "sets": [

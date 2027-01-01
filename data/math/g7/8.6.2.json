@@ -6,12 +6,53 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Around it or over it?",
-      "text": "First decide what the story asks for. The way around a circle, a fence, a ribbon, or one turn of a wheel is the circumference: π times the diameter. Covering a circle with grass, paint, or cloth takes its area: π times the radius times the radius. Then check whether the story gives the radius or the diameter. A path around a circle is a ring: add its width to the radius, and subtract the inner circle. If the radius grows by a factor, the area grows by this factor twice."
+      "heading": "Around it, or all over it?",
+      "text": "First decide what the story asks for.\n- A fence, a ribbon, one turn of a wheel: **circumference**, π × diameter\n- Grass, paint, cloth, all that is lit: **area**, π × radius × radius"
     },
     {
-      "heading": "Example",
-      "text": "If the radius is multiplied by 0.1, the area is multiplied by 0.1 × 0.1 = **0.01**."
+      "heading": "Example 1: A fence",
+      "text": "A round field is 200 meters wide. A fence around it has 3.14 × 200 = **628** meters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Grass",
+      "text": "The same field: the radius is 100 meters. 3.14 × 100 × 100 = **31,400** square meters of grass.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: With a price",
+      "text": "Stone costs $60 per square meter. A round floor has a radius of 30 meters: 3.14 × 30 × 30 = 2,826 square meters. 2,826 × $60 = **$169,560**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A path around a pond",
+      "text": "The pond has a radius of 30 meters, and the path is 10 meters wide. The outer radius is 40 meters. 5,024 − 2,826 = **2,198** square meters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A larger radius",
+      "text": "If the radius is 10 times as long, the circumference is 10 times as long, too. But the area is 10 × 10 = **100** times as large.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A fence around the path",
+      "text": "A round pond has a diameter of 60 meters. Around it runs a path, 5 meters wide. A fence stands along the outer edge of the path. It costs $10 per meter. How much does the fence cost?\n1. The path is on both sides: 60 + 5 + 5 = 70 meters is the outer diameter.\n2. The fence: 3.14 × 70 = 219.8 meters.\n3. 219.8 × $10 = **$2,198**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A path makes the radius longer once, but the diameter twice: it is on both sides.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Look at the units. A length has meters, and an area has square meters.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Around: circumference. All over: area.\n- Ring: outer circle minus inner circle.\n- Radius times a factor: the area grows by this factor twice.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -88,18 +129,18 @@
           "wrong": [
             {
               "option": "$1,318.80",
-              "text": "The price goes with the area, not with the circumference. The area is 3.14 × 7 × 7 = 153.86. 153.86 × 30 = 4,615.8."
+              "text": "The price goes with the area, not with the circumference. The area is 3.14 × 7 × 7 = 153.86. 153.86 × 30 = 4,615.80."
             },
             {
               "option": "$1,470",
-              "text": "The factor π is missing. The area is 3.14 × 7 × 7 = 153.86. 153.86 × 30 = 4,615.8."
+              "text": "The factor π is missing. The area is 3.14 × 7 × 7 = 153.86. 153.86 × 30 = 4,615.80."
             },
             {
               "option": "$153.86",
-              "text": "That is the area. Multiply it by $30. The area is 3.14 × 7 × 7 = 153.86. 153.86 × 30 = 4,615.8."
+              "text": "That is the area. Multiply it by $30. The area is 3.14 × 7 × 7 = 153.86. 153.86 × 30 = 4,615.80."
             }
           ],
-          "right": "$4,615.80. The area is 3.14 × 7 × 7 = 153.86. 153.86 × 30 = 4,615.8."
+          "right": "$4,615.80. The area is 3.14 × 7 × 7 = 153.86. 153.86 × 30 = 4,615.80."
         },
         {
           "level": "hard",
@@ -149,12 +190,53 @@
   "us": {
     "intro": [
       {
-        "heading": "Around it or over it?",
-        "text": "First decide what the story asks for. The way around a circle, a fence, a ribbon, or one turn of a wheel is the circumference: π times the diameter. Covering a circle with grass, paint, or cloth takes its area: π times the radius times the radius. Then check whether the story gives the radius or the diameter. A path around a circle is a ring: add its width to the radius, and subtract the inner circle. If the radius grows by a factor, the area grows by this factor twice."
+        "heading": "Around it, or all over it?",
+        "text": "First decide what the story asks for.\n- A fence, a ribbon, one turn of a wheel: **circumference**, π × diameter\n- Grass, paint, cloth, all that is lit: **area**, π × radius × radius"
       },
       {
-        "heading": "Example",
-        "text": "If the radius is multiplied by 0.1, the area is multiplied by 0.1 × 0.1 = **0.01**."
+        "heading": "Example 1: A fence",
+        "text": "A round field is 300 feet wide. A fence around it has 3.14 × 300 = **942** feet.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: Grass",
+        "text": "A round field has a radius of 100 feet. 3.14 × 100 × 100 = **31,400** square feet of grass.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: With a price",
+        "text": "Stone costs $4 per square foot. A round floor has a radius of 30 feet: 3.14 × 30 × 30 = 2,826 square feet. 2,826 × $4 = **$11,304**.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: A path around a pond",
+        "text": "The pond has a radius of 50 feet, and the path is 10 feet wide. The outer radius is 60 feet. 11,304 − 7,850 = **3,454** square feet.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: A larger radius",
+        "text": "If the radius is 10 times as long, the circumference is 10 times as long, too. But the area is 10 × 10 = **100** times as large.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 6: A fence around the path",
+        "text": "A round pond has a diameter of 80 feet. Around it runs a path, 10 feet wide. A fence stands along the outer edge of the path. It costs $5 per foot. How much does the fence cost?\n1. The path is on both sides: 80 + 10 + 10 = 100 feet is the outer diameter.\n2. The fence: 3.14 × 100 = 314 feet.\n3. 314 × $5 = **$1,570**.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "A path makes the radius longer once, but the diameter twice: it is on both sides.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Look at the units. A length has feet, and an area has square feet.",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Around: circumference. All over: area.\n- Ring: outer circle minus inner circle.\n- Radius times a factor: the area grows by this factor twice.",
+        "kind": "sum"
       }
     ],
     "sets": [

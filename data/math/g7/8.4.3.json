@@ -6,12 +6,73 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Angles make equations",
-      "text": "Expressions with x can stand for the measures of angles. The picture tells you the equation. Vertical angles are equal, so set the two expressions equal. Angles on a straight line have the sum 180, and angles in a right angle have the sum 90. Put like terms together and solve for x. Then read the question again: does it ask for x or for the angle? To get the angle, put x into its expression. The complement of an angle x is 90 − x, and its supplement is 180 − x."
+      "heading": "Angles with x",
+      "text": "Expressions with x can stand for measures of angles. The **picture** tells you the equation.\n- Vertical: the two expressions are equal.\n- On a straight line: their sum is 180.\n- In a right angle: their sum is 90."
     },
     {
-      "heading": "Example",
-      "text": "Vertical angles of 2x° and 170°: 2x = 170, so **x = 85**."
+      "heading": "Example 1: Vertical angles",
+      "text": "2x° and 170°: 2x = 170, so **x = 85**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: On a straight line",
+      "text": "(3x + 40)° and (x + 20)°: 3x + 40 + x + 20 = 180. So 4x + 60 = 180, and 4x = 120. That gives x = **30**.",
+      "kind": "example",
+      "pic": {
+        "kind": "rays",
+        "dirs": [
+          0,
+          130,
+          180
+        ],
+        "labs": [
+          [
+            0,
+            1,
+            "(3x + 40)°"
+          ],
+          [
+            1,
+            2,
+            "(x + 20)°"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 3: In a right angle",
+      "text": "(x + 15)° and (2x + 30)°: 3x + 45 = 90, so 3x = 45, and x = 15.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: x or the angle?",
+      "text": "In Example 2, x is 30. But the angles have 3 × 30 + 40 = **130** and 30 + 20 = 50 degrees. Read the question again: what does it ask for?",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Complement and supplement",
+      "text": "The supplement of an angle x is 180 − x, and its complement is 90 − x. \"The supplement is 5 times the complement\": 180 − x = 5(90 − x). So 180 − x = 450 − 5x, and 4x = 270. That gives x = 67.5.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: The angle next to them",
+      "text": "Two lines cross. Two vertical angles have the measures (6x + 20)° and (2x + 60)°. How large is the angle next to them?\n1. Vertical angles are equal: 6x + 20 = 2x + 60.\n2. Subtract 2x and 20: 4x = 40, so x = 10.\n3. The vertical angles have 6 × 10 + 20 = 80 degrees.\n4. The angle next to them: 180° − 80° = **100°**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not stop at x. Mostly the question asks for an angle, and not for x.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put x into **both** expressions. Vertical angles must come out equal: 2 × 10 + 60 = 80. It fits.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Vertical: equal. Straight line: sum 180. Right angle: sum 90.\n- Like terms first, then solve for x.\n- Put x in to get the angle.",
+      "kind": "sum"
     }
   ],
   "sets": [

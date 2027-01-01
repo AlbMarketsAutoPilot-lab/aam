@@ -6,12 +6,53 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Boxes in real life",
-      "text": "The volume of a box is length times width times height. In stories, first find out which height counts: water may end below the top. If something sinks in a tank, the water rises, and the extra layer has the same volume as the thing. If you pour water into another box, its volume stays the same; divide it by the area of the new bottom. For a flow, divide the amount by the amount per minute. If you pack cubes, only whole cubes count, so look at each edge on its own."
+      "heading": "Boxes in stories",
+      "text": "Volume of a box: length × width × height. In a story, ask first **which height** counts."
     },
     {
-      "heading": "Example",
-      "text": "The water in a tank of 200 by 100 rises by 19: 200 × 100 × 19 = **380,000**."
+      "heading": "Example 1: Not full",
+      "text": "A tank is 200 by 100 centimeters at the bottom and 90 centimeters high. The water ends 20 centimeters below the top: it is 70 centimeters high. 200 × 100 × 70 = **1,400,000** cubic centimeters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Something sinks",
+      "text": "A stone sinks in a tank of 200 by 100 centimeters, and the water rises by 19 centimeters. The new layer is as large as the stone: 200 × 100 × 19 = **380,000** cubic centimeters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Pour it over",
+      "text": "36,000 cubic centimeters of water are poured into a box with a bottom of 60 by 50 centimeters. 36,000 ÷ 3,000 = **12** centimeters high.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A flow",
+      "text": "One liter is 1,000 cubic centimeters. A tank of 400,000 cubic centimeters holds 400 liters. With 20 liters per minute, it is full after **20** minutes.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Whole cubes",
+      "text": "How many cubes with edges of 7 centimeters fit into a box of 30 by 22 by 15 centimeters? 4 along the length, 3 along the width, 2 high: 4 × 3 × 2 = **24**. The rest at the edges stays empty.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Several equal stones",
+      "text": "An aquarium is 100 centimeters long and 45 centimeters wide. The water is 30 centimeters deep. 10 equal stones sink to the bottom, and now the water is 34 centimeters deep. What is the volume of one stone?\n1. The water rises by 34 − 30 = 4 centimeters.\n2. All the stones: 100 × 45 × 4 = 18,000 cubic centimeters.\n3. One stone: 18,000 ÷ 10 = **1,800** cubic centimeters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "For whole cubes, do not divide the volumes. A cube cannot be cut to fill the rest.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put your height back into length × width × height. You must get the volume again.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- The layer that rises has the volume of the thing that sinks.\n- Water that is poured over keeps its volume.\n- Flow: the amount ÷ the amount per minute.\n- Whole cubes: look at each edge on its own.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -125,7 +166,7 @@
         {
           "level": "hard",
           "points": 6,
-          "question": "A carton is 19 by 16 by 14 centimeters inside. How many whole soap boxes fit in it if each is a cube with edges of 2 centimeters?",
+          "question": "A carton is 39 by 33 by 28 centimeters inside. How many whole soap boxes fit in it if each is a cube with edges of 4 centimeters?",
           "answer": "504",
           "wrong": [
             {
@@ -149,12 +190,53 @@
   "us": {
     "intro": [
       {
-        "heading": "Boxes in real life",
-        "text": "The volume of a box is length times width times height. In stories, first find out which height counts: water may end below the top. If something sinks in a tank, the water rises, and the extra layer has the same volume as the thing. If you pour water into another box, its volume stays the same; divide it by the area of the new bottom. For a flow, divide the amount by the amount per minute. If you pack cubes, only whole cubes count, so look at each edge on its own."
+        "heading": "Boxes in stories",
+        "text": "Volume of a box: length × width × height. In a story, ask first **which height** counts."
       },
       {
-        "heading": "Example",
-        "text": "The water in a tank of 200 by 100 rises by 19: 200 × 100 × 19 = **380,000**."
+        "heading": "Example 1: Not full",
+        "text": "A tank is 100 by 60 inches at the bottom and 70 inches high. The water ends 20 inches below the top: it is 50 inches high. 100 × 60 × 50 = **300,000** cubic inches.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: Something sinks",
+        "text": "A stone sinks in a tank of 100 by 60 inches, and the water rises by 12 inches. The new layer is as large as the stone: 100 × 60 × 12 = **72,000** cubic inches.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: Pour it over",
+        "text": "54,000 cubic inches of water are poured into a box with a bottom of 60 by 50 inches. 54,000 ÷ 3,000 = **18** inches high.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: A flow",
+        "text": "One gallon is 231 cubic inches. A tank of 92,400 cubic inches holds 400 gallons. With 20 gallons per minute, it is full after **20** minutes.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: Whole cubes",
+        "text": "How many cubes with edges of 7 inches fit into a box of 37 by 22 by 15 inches? 5 along the length, 3 along the width, 2 high: 5 × 3 × 2 = **30**. The rest at the edges stays empty.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 6: Several equal stones",
+        "text": "An aquarium is 70 inches long and 20 inches wide. The water is 30 inches deep. 10 equal stones sink to the bottom, and now the water is 31.5 inches deep. What is the volume of one stone?\n1. The water rises by 31.5 − 30 = 1.5 inches.\n2. All the stones: 70 × 20 × 1.5 = 2,100 cubic inches.\n3. One stone: 2,100 ÷ 10 = **210** cubic inches.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "For whole cubes, do not divide the volumes. A cube cannot be cut to fill the rest.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Put your height back into length × width × height. You must get the volume again.",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- The layer that rises has the volume of the thing that sinks.\n- Water that is poured over keeps its volume.\n- Flow: the amount ÷ the amount per minute.\n- Whole cubes: look at each edge on its own.",
+        "kind": "sum"
       }
     ],
     "sets": [

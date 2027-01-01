@@ -6,12 +6,84 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Try it and count",
-      "text": "Theoretical probability comes from thinking: how many of the equally likely outcomes fit? Experimental probability comes from trying: divide how often something happened by the number of all tries. The two are often not the same, because chance plays a part. With many tries, the experimental probability comes close to the theoretical one. A coin or a number cube has no memory: what came before does not change the next try. To put two series together, add the counts first, never the percents."
+      "heading": "Think or try",
+      "text": "- **Theoretical** probability comes from thinking: how many of the equally likely outcomes fit?\n- **Experimental** probability comes from trying: how often did it happen, divided by all tries?"
     },
     {
-      "heading": "Example",
-      "text": "A cap falls 3,000 times, and 21 times it lands on its edge. The experimental probability is 21 ÷ 3,000 = 0.007, or **0.7%**."
+      "heading": "Example 1: From tries",
+      "text": "A cap falls 3,000 times, and 21 times it lands on its edge. 21 ÷ 3,000 = 0.007. The experimental probability is **0.7%**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: From a table",
+      "text": "Red came 90 times, blue 120 times and green 90 times. That is 300 in all. Blue: 120/300 = 2/5.",
+      "kind": "example",
+      "pic": {
+        "kind": "freq",
+        "head": [
+          "Color",
+          "Spins"
+        ],
+        "rows": [
+          [
+            "Red",
+            90
+          ],
+          [
+            "Blue",
+            120
+          ],
+          [
+            "Green",
+            90
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 3: Compare the two",
+      "text": "A spinner has 3 equal parts, and one is red. In 300 spins, red came 115 times. Theory: 1/3 = 100/300. Experiment: 115/300. The difference is 15/300 = **1/20**.",
+      "kind": "example",
+      "pic": {
+        "kind": "spin",
+        "s": [
+          [
+            "R",
+            "B",
+            "G"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 4: Two days together",
+      "text": "On one day, 30 of 200 buses are late, and on the next day, 90 of 300. Together: 120 of 500, and that is 24%. Do not add 15% and 30%, and do not take the mean: the second day has more buses.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: No memory",
+      "text": "A coin showed heads 6 times in a row. What comes next? Heads or tails, each with 1/2. The coin does not know what came before. But in 20,000 flips, the part of heads comes close to 1/2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Only the new tries",
+      "text": "After 150 shots, Ben's experimental probability to score is 40%. After 100 more shots, it is 50% for all shots together. How many of the 100 shots did Ben score?\n1. First: 40% of 150 is 60 goals.\n2. All shots: 150 + 100 = 250, and 50% of 250 is 125 goals.\n3. The new ones: 125 − 60 = **65** goals.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Add the counts first, and never the percents.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "The result for both parts together lies between the two single results.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Theoretical: think. Experimental: try.\n- Experimental: how often it happened ÷ all tries.\n- With many tries, the two come close to each other.\n- A coin has no memory.",
+      "kind": "sum"
     }
   ],
   "sets": [

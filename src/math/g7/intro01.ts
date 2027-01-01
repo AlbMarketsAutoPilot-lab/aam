@@ -51,13 +51,13 @@ You have 90 tiles worth +1 and 65 tiles worth −1. Each tile worth −1 cancels
 #example Example 4: Several changes
 {A game figure goes 900 meters forward and then 650 meters back. It is 900 − 650 = 250 meters in front of the start. So **250 meters back** take it to the start again|A game figure goes 900 yards forward and then 650 yards back. It is 900 − 650 = 250 yards in front of the start. So **250 yards back** take it to the start again}.
 #example Example 5: The same changes twice
-{A diver sinks 30 meters and rises 12 meters. Then the diver does the same once more, and after that rises 16 meters. How many meters are missing to the surface?
+{A diver sinks 30 meters and rises 12 meters. Then the diver does the same once more, and after that rises 16 meters. How many meters must the diver still rise to reach the surface?
 1. Sinking 30 and rising 12 makes 30 − 12 = 18 meters down.
 2. Twice that is 2 × 18 = 36 meters down.
-3. After rising 16 meters, 36 − 16 = **20** meters are missing|A diver sinks 90 feet and rises 35 feet. Then the diver does the same once more, and after that rises 40 feet. How many feet are missing to the surface?
+3. After rising 16 meters, 36 − 16 = **20** meters are left|A diver sinks 90 feet and rises 35 feet. Then the diver does the same once more, and after that rises 40 feet. How many feet must the diver still rise to reach the surface?
 1. Sinking 90 and rising 35 makes 90 − 35 = 55 feet down.
 2. Twice that is 2 × 55 = 110 feet down.
-3. After rising 40 feet, 110 − 40 = **70** feet are missing}.
+3. After rising 40 feet, 110 − 40 = **70** feet are left}.
 #watch Watch out
 Do not only add all the numbers of a story. First decide the direction of every change: up or down, in or out.
 #check Check yourself
@@ -924,7 +924,7 @@ Somebody takes a number, multiplies it by −8, adds 100, and divides the result
 3. Before the multiplication it was −400 ÷ (−8) = **50**.
 Check: 50 × (−8) = −400, then −400 + 100 = −300, then −300 ÷ (−10) = 30.
 #watch Watch out
-In −3,600 ÷ ___ = −90, do not multiply −3,600 by −90. The divisor is less far from 0 than the dividend here.
+In −3,600 ÷ ___ = −90, do not multiply −3,600 by −90. The divisor is closer to 0 than the dividend here.
 #check Check yourself
 Put your number into the equation. Both the size and the sign must fit.
 #sum Remember

@@ -6,12 +6,53 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "All that can happen",
-      "text": "The sample space is the list of all outcomes that are possible, each one once. An event is a part of it: the outcomes that fit. When you count the numbers from one number to another, both ends belong to it, so subtract and add 1. Even or odd numbers come in steps of 2. Outcomes are equally likely only if each of them has the same chance. Five red marbles and one blue one give two colors, but not equally likely. If a number fits two rules, do not count it twice."
+      "heading": "Everything that can happen",
+      "text": "- The **sample space** is the list of all possible outcomes, each one once.\n- An **event** is a part of it: the outcomes that fit."
     },
     {
-      "heading": "Example",
-      "text": "From 105 to 190 there are 190 − 105 + 1 = **86** whole numbers, so the sample space has 86 outcomes."
+      "heading": "Example 1: A list",
+      "text": "A number cube has the sample space 1, 2, 3, 4, 5, 6. The event \"greater than 4\" has the outcomes 5 and 6.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Count from one number to another",
+      "text": "From 105 to 190: 190 − 105 + 1 = **86** whole numbers. Both ends count, so add 1.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Even or odd numbers",
+      "text": "Even numbers from 110 to 150: they come in steps of 2. 150 − 110 = 40, and 40 ÷ 2 = 20 steps. That makes 20 + 1 = **21** numbers.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Multiples",
+      "text": "Multiples of 8 from 100 to 150: 104, 112, 120, 128, 136 and 144. That is 6 outcomes.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Equally likely?",
+      "text": "A bag has 5 red marbles and 1 blue one. The color has two outcomes, red and blue, but they are not equally likely. If you look at each marble, there are 6 equally likely outcomes.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: One or the other, or both",
+      "text": "A whole number from 100 to 160 is picked. The event is \"a multiple of 7 or of 10\". How many outcomes does it have?\n1. Multiples of 7: 105, 112, 119, 126, 133, 140, 147, 154. That is 8.\n2. Multiples of 10: 100, 110, 120, 130, 140, 150, 160. That is 7.\n3. 140 is in both lists. Count it only once: 8 + 7 − 1 = **14**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "If a number fits two rules, do not count it twice.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Test your way with a short list. From 3 to 5 there are 5 − 3 + 1 = 3 numbers: 3, 4, 5. Right.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Sample space: all outcomes, each one once.\n- Event: the outcomes that fit.\n- From a to b: subtract and add 1.\n- \"Or\": what fits both counts once.",
+      "kind": "sum"
     }
   ],
   "sets": [

@@ -6,12 +6,63 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "A part of the circle",
-      "text": "A half circle has half of the area of the whole circle, and a quarter circle has one fourth of it. Find the whole circle first: π times the radius times the radius. Then divide by 2 or by 4. Look at the picture: the straight side of a half circle is the diameter, but the straight sides of a quarter circle are radii. For figures with several parts, add the parts. If a part is cut out, subtract it. To go back, first find the area of the whole circle."
+      "heading": "Parts of a circle",
+      "text": "Find the **whole circle** first. Then take the part.\n- Half circle: divide by 2.\n- Quarter circle: divide by 4."
     },
     {
-      "heading": "Example",
-      "text": "Half circle with radius 100 units: 31,400 ÷ 2 = **15,700** square units."
+      "heading": "Example 1: A half circle",
+      "text": "Radius 100 meters: the whole circle has 31,400 square meters. The half: **15,700** square meters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A quarter circle",
+      "text": "Radius 60 centimeters: 3.14 × 60 × 60 = 11,304. A quarter of it is **2,826** square centimeters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Which line is it?",
+      "text": "The straight side of a half circle is the **diameter**. The two straight sides of a quarter circle are radii.",
+      "kind": "example",
+      "pic": {
+        "kind": "circ",
+        "s": "quarter",
+        "q": [
+          60
+        ],
+        "t": [
+          "r"
+        ]
+      }
+    },
+    {
+      "heading": "Example 4: Two parts together",
+      "text": "A window is a rectangle, 200 by 150 centimeters, with a half circle on the side of 200 centimeters. The radius is 100 centimeters. 30,000 + 15,700 = **45,700** square centimeters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Cut out",
+      "text": "A quarter circle with a radius of 60 centimeters is cut out of a square with sides of 60 centimeters: 3,600 − 2,826 = **774** square centimeters are left.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: The field inside a track",
+      "text": "A track has two straight parts of 150 meters and a half circle at each end. One lap is 614 meters. What is the area inside the track?\n1. The two half circles make one circle. Its circumference: 614 − 300 = 314 meters.\n2. The diameter: 314 ÷ 3.14 = 100 meters. The radius: 50 meters.\n3. The rectangle: 150 × 100 = 15,000 square meters. The circle: 3.14 × 50 × 50 = 7,850 square meters.\n4. Together: **22,850** square meters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "If the picture shows the straight side of a half circle, take half of it for the radius.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "A quarter circle covers a little more than three quarters of the square with the same side.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Whole circle first, and then divide by 2 or 4.\n- Several parts: add. Cut out: subtract.\n- Back: find the whole circle first.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -192,12 +243,63 @@
   "us": {
     "intro": [
       {
-        "heading": "A part of the circle",
-        "text": "A half circle has half of the area of the whole circle, and a quarter circle has one fourth of it. Find the whole circle first: π times the radius times the radius. Then divide by 2 or by 4. Look at the picture: the straight side of a half circle is the diameter, but the straight sides of a quarter circle are radii. For figures with several parts, add the parts. If a part is cut out, subtract it. To go back, first find the area of the whole circle."
+        "heading": "Parts of a circle",
+        "text": "Find the **whole circle** first. Then take the part.\n- Half circle: divide by 2.\n- Quarter circle: divide by 4."
       },
       {
-        "heading": "Example",
-        "text": "Half circle with radius 100 units: 31,400 ÷ 2 = **15,700** square units."
+        "heading": "Example 1: A half circle",
+        "text": "Radius 60 feet: the whole circle has 11,304 square feet. The half: **5,652** square feet.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: A quarter circle",
+        "text": "Radius 80 inches: 3.14 × 80 × 80 = 20,096. A quarter of it is **5,024** square inches.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: Which line is it?",
+        "text": "The straight side of a half circle is the **diameter**. The two straight sides of a quarter circle are radii.",
+        "kind": "example",
+        "pic": {
+          "kind": "circ",
+          "s": "quarter",
+          "q": [
+            60
+          ],
+          "t": [
+            "r"
+          ]
+        }
+      },
+      {
+        "heading": "Example 4: Two parts together",
+        "text": "A window is a rectangle, 120 by 100 inches, with a half circle on the side of 120 inches. The radius is 60 inches. 12,000 + 5,652 = **17,652** square inches.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: Cut out",
+        "text": "A quarter circle with a radius of 80 inches is cut out of a square with sides of 80 inches: 6,400 − 5,024 = **1,376** square inches are left.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 6: The field inside a track",
+        "text": "A track has two straight parts of 400 feet and a half circle at each end. One lap is 1,428 feet. What is the area inside the track?\n1. The two half circles make one circle. Its circumference: 1,428 − 800 = 628 feet.\n2. The diameter: 628 ÷ 3.14 = 200 feet. The radius: 100 feet.\n3. The rectangle: 400 × 200 = 80,000 square feet. The circle: 3.14 × 100 × 100 = 31,400 square feet.\n4. Together: **111,400** square feet.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "If the picture shows the straight side of a half circle, take half of it for the radius.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "A quarter circle covers a little more than three quarters of the square with the same side.",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Whole circle first, and then divide by 2 or 4.\n- Several parts: add. Cut out: subtract.\n- Back: find the whole circle first.",
+        "kind": "sum"
       }
     ],
     "sets": [

@@ -6,12 +6,53 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Every length grows alike",
-      "text": "A scale drawing shows a real thing smaller or larger, and all its lengths change by the same factor. The scale tells you what one unit in the drawing stands for. From the drawing to the real thing you multiply by the scale. From the real thing to the drawing you divide. If several units of the drawing belong to one real length, first find out what one unit stands for. For a real area, change both sides first and then multiply them. For a new scale, go through the real length."
+      "heading": "Small drawing, large thing",
+      "text": "A **scale drawing** shows a real thing smaller or larger. All lengths change by the same factor. The scale tells you what one unit of the drawing stands for.\n- From the drawing to the real thing: **multiply** by the scale.\n- From the real thing to the drawing: **divide** by the scale."
     },
     {
-      "heading": "Example",
-      "text": "Scale: 1 unit stands for 200 steps. A line of 70 units is 70 × 200 = **14,000** steps long."
+      "heading": "Example 1: From the drawing",
+      "text": "Scale: 1 centimeter = 20 meters. A street is 7.5 centimeters long in the drawing. 7.5 × 20 = **150** meters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: To the drawing",
+      "text": "A real bridge is 150 meters long. Scale: 1 centimeter = 30 meters. 150 ÷ 30 = **5** centimeters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Several units on a map",
+      "text": "9 centimeters on a map show 72 kilometers. So 1 centimeter shows 72 ÷ 9 = 8 kilometers, and 20 centimeters show 160 kilometers.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A new scale",
+      "text": "A hall is 30 centimeters long in a plan with 1 centimeter = 1.5 meters. The real hall is 45 meters long. In a plan with 1 centimeter = 9 meters, it is 45 ÷ 9 = 5 centimeters long.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Areas",
+      "text": "A yard is 10 by 8 centimeters in a drawing with 1 centimeter = 6 meters. The real sides are 60 and 48 meters. The real area is 60 × 48 = 2,880 square meters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: What does the floor cost?",
+      "text": "In a plan with the scale 1 centimeter = 2 meters, a hall is 9 by 8 centimeters. A new floor costs $25 per square meter. How much does it cost for the hall?\n1. The real sides: 9 × 2 = 18 meters and 8 × 2 = 16 meters.\n2. The real area: 18 × 16 = 288 square meters.\n3. The price: 288 × $25 = **$7,200**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "For an area, change **both** sides first. If you multiply the small area by the scale only once, the result is too small.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Is your result possible? A wall is a few meters long, not a few hundred.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Drawing → real: multiply. Real → drawing: divide.\n- If several units are given, find out what 1 unit stands for.\n- New scale: go through the real length.\n- Area: change both sides, and then multiply.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -20,65 +61,65 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "The scale of a plan of a school is 1 centimeter = 1.2 meters. The hall is 9.8 centimeters long in the drawing. How many meters long is the real hall?",
-          "answer": "11.76",
+          "question": "The scale of a drawing of a harbor is 1 centimeter = 4.5 meters. How many meters long is the real pier if it measures 7.2 centimeters in the drawing?",
+          "answer": "32.4",
           "wrong": [
             {
-              "option": "1.176",
-              "text": "The decimal point is one place too far to the left. 9.8 × 1.2 = 11.76."
+              "option": "1.6",
+              "text": "Multiply by the scale to get the real length. 7.2 × 4.5 = 32.4."
             },
             {
-              "option": "12.96",
-              "text": "That counts one centimeter too many. 9.8 × 1.2 = 11.76."
+              "option": "3.24",
+              "text": "The decimal point is one place too far to the left. 7.2 × 4.5 = 32.4."
             },
             {
-              "option": "117.6",
-              "text": "The decimal point is one place too far to the right. 9.8 × 1.2 = 11.76."
+              "option": "36.9",
+              "text": "That counts one centimeter too many. 7.2 × 4.5 = 32.4."
             }
           ],
-          "right": "11.76. 9.8 × 1.2 = 11.76."
+          "right": "32.4. 7.2 × 4.5 = 32.4."
         },
         {
           "level": "easy",
           "points": 1,
-          "question": "A real wall is 36 meters long. How many centimeters long is it in a floor plan with the scale 1 centimeter = 4 meters?",
-          "answer": "9",
+          "question": "A real wall is 4.8 meters long. How many centimeters long is it in a floor plan with the scale 1 centimeter = 0.8 meters?",
+          "answer": "6",
           "wrong": [
             {
-              "option": "8",
-              "text": "Check: 8 × 4 = 32. 36 ÷ 4 = 9."
+              "option": "5",
+              "text": "Check: 5 × 0.8 = 4. 4.8 ÷ 0.8 = 6."
             },
             {
-              "option": "0.9",
-              "text": "The decimal point is one place too far to the left. 36 ÷ 4 = 9."
+              "option": "3.84",
+              "text": "Divide by the scale to get the length in the drawing. 4.8 ÷ 0.8 = 6."
             },
             {
-              "option": "144",
-              "text": "Divide by the scale to get the length in the drawing. 36 ÷ 4 = 9."
+              "option": "7",
+              "text": "Check: 7 × 0.8 = 5.6. 4.8 ÷ 0.8 = 6."
             }
           ],
-          "right": "9. 36 ÷ 4 = 9."
+          "right": "6. 4.8 ÷ 0.8 = 6."
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "1 cm = 2 m. Find the real area in square meters.",
-          "answer": "66",
+          "question": "Scale: 1 cm = 4 m. Real area, in square meters?",
+          "answer": "216",
           "wrong": [
             {
-              "option": "76",
-              "text": "That is 10 too much. The real sides are 5.5 × 2 = 11 and 3 × 2 = 6. 11 × 6 = 66."
+              "option": "108",
+              "text": "Square the scale, do not double it. The real sides are 4.5 × 4 = 18 and 3 × 4 = 12. 18 × 12 = 216."
             },
             {
-              "option": "16.5",
-              "text": "That is the area of the drawing. The real sides are 5.5 × 2 = 11 and 3 × 2 = 6. 11 × 6 = 66."
+              "option": "13.5",
+              "text": "That is the area of the drawing. The real sides are 4.5 × 4 = 18 and 3 × 4 = 12. 18 × 12 = 216."
             },
             {
-              "option": "33",
-              "text": "Both sides grow, so the scale counts twice. The real sides are 5.5 × 2 = 11 and 3 × 2 = 6. 11 × 6 = 66."
+              "option": "226",
+              "text": "That is 10 too much. The real sides are 4.5 × 4 = 18 and 3 × 4 = 12. 18 × 12 = 216."
             }
           ],
-          "right": "66. The real sides are 5.5 × 2 = 11 and 3 × 2 = 6. 11 × 6 = 66.",
+          "right": "216. The real sides are 4.5 × 4 = 18 and 3 × 4 = 12. 18 × 12 = 216.",
           "pic": {
             "kind": "afig",
             "polys": [
@@ -89,11 +130,11 @@
                     0
                   ],
                   [
-                    5.5,
+                    4.5,
                     0
                   ],
                   [
-                    5.5,
+                    4.5,
                     3
                   ],
                   [
@@ -111,19 +152,19 @@
                   0
                 ],
                 "b": [
-                  5.5,
+                  4.5,
                   0
                 ],
-                "t": "5.5 cm",
+                "t": "4.5 cm",
                 "at": "s"
               },
               {
                 "a": [
-                  5.5,
+                  4.5,
                   0
                 ],
                 "b": [
-                  5.5,
+                  4.5,
                   3
                 ],
                 "t": "3 cm",
@@ -135,65 +176,65 @@
         {
           "level": "medium",
           "points": 3,
-          "question": "A trail map shows 18 kilometers as 5 centimeters. How many kilometers long is a trail that measures 22 centimeters on this map?",
-          "answer": "79.2",
+          "question": "A trail map shows 17 kilometers as 8 centimeters. How many kilometers long is a trail that measures 28 centimeters on this map?",
+          "answer": "59.5",
           "wrong": [
             {
-              "option": "75.6",
-              "text": "That is one centimeter too few. 22 × 18 ÷ 5 = 396 ÷ 5 = 79.2."
+              "option": "37",
+              "text": "The lengths grow by the same factor, not by the same amount. 28 × 17 ÷ 8 = 476 ÷ 8 = 59.5."
             },
             {
-              "option": "82.8",
-              "text": "That is one centimeter too many. 22 × 18 ÷ 5 = 396 ÷ 5 = 79.2."
+              "option": "57.375",
+              "text": "That is one centimeter too few. 28 × 17 ÷ 8 = 476 ÷ 8 = 59.5."
             },
             {
-              "option": "396",
-              "text": "18 kilometers belong to 5 centimeters, not to 1. 22 × 18 ÷ 5 = 396 ÷ 5 = 79.2."
+              "option": "59.4",
+              "text": "That is 0.1 too little. 28 × 17 ÷ 8 = 476 ÷ 8 = 59.5."
             }
           ],
-          "right": "79.2. 22 × 18 ÷ 5 = 396 ÷ 5 = 79.2."
+          "right": "59.5. 28 × 17 ÷ 8 = 476 ÷ 8 = 59.5."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "In a drawing of a park with the scale 1 centimeter = 3 meters, the path is 22 centimeters long. How many centimeters long is it in a new drawing with the scale 1 centimeter = 5 meters?",
-          "answer": "13.2",
+          "question": "In a drawing of a park with the scale 1 centimeter = 6 meters, the path is 12 centimeters long. How many centimeters long is it in a new drawing with the scale 1 centimeter = 3 meters?",
+          "answer": "24",
           "wrong": [
             {
-              "option": "12.2",
-              "text": "Check: 12.2 × 5 = 61, not 66. The real path is 22 × 3 = 66 meters long. 66 ÷ 5 = 13.2."
+              "option": "72",
+              "text": "That is the real length in meters. The real path is 12 × 6 = 72 meters long. 72 ÷ 3 = 24."
             },
             {
-              "option": "14.2",
-              "text": "Check: 14.2 × 5 = 71, not 66. The real path is 22 × 3 = 66 meters long. 66 ÷ 5 = 13.2."
+              "option": "25",
+              "text": "Check: 25 × 3 = 75, not 72. The real path is 12 × 6 = 72 meters long. 72 ÷ 3 = 24."
             },
             {
-              "option": "20",
-              "text": "The length does not change by the difference of the scales. The real path is 22 × 3 = 66 meters long. 66 ÷ 5 = 13.2."
+              "option": "26",
+              "text": "That is 2 too much. The real path is 12 × 6 = 72 meters long. 72 ÷ 3 = 24."
             }
           ],
-          "right": "13.2. The real path is 22 × 3 = 66 meters long. 66 ÷ 5 = 13.2."
+          "right": "24. The real path is 12 × 6 = 72 meters long. 72 ÷ 3 = 24."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "A road of 45 kilometers is 4.5 centimeters long on a map. How many kilometers is a second road if it measures 9.5 centimeters on this map?",
-          "answer": "95",
+          "question": "On a road map, 5 centimeters show 28 kilometers. A tour has three parts: 7, 3.5, and 4.5 centimeters. A van drives 20 kilometers per hour. How many hours does the tour take?",
+          "answer": "4.2",
           "wrong": [
             {
-              "option": "85",
-              "text": "That is one centimeter too few. One centimeter shows 45 ÷ 4.5 = 10 kilometers. 9.5 × 10 = 95."
+              "option": "5.2",
+              "text": "In 5.2 hours it drives 104 kilometers. 7 + 3.5 + 4.5 = 15 on the map. 15 × 28 ÷ 5 = 84 kilometers. 84 ÷ 20 = 4.2."
             },
             {
-              "option": "50",
-              "text": "The lengths grow by the same factor, not by the same amount. One centimeter shows 45 ÷ 4.5 = 10 kilometers. 9.5 × 10 = 95."
+              "option": "21",
+              "text": "28 kilometers belong to 5 centimeters, not to 1. 7 + 3.5 + 4.5 = 15 on the map. 15 × 28 ÷ 5 = 84 kilometers. 84 ÷ 20 = 4.2."
             },
             {
-              "option": "75",
-              "text": "That is 20 too little. One centimeter shows 45 ÷ 4.5 = 10 kilometers. 9.5 × 10 = 95."
+              "option": "4.3",
+              "text": "That is 0.1 too much. 7 + 3.5 + 4.5 = 15 on the map. 15 × 28 ÷ 5 = 84 kilometers. 84 ÷ 20 = 4.2."
             }
           ],
-          "right": "95. One centimeter shows 45 ÷ 4.5 = 10 kilometers. 9.5 × 10 = 95."
+          "right": "4.2. 7 + 3.5 + 4.5 = 15 on the map. 15 × 28 ÷ 5 = 84 kilometers. 84 ÷ 20 = 4.2."
         }
       ]
     }
@@ -201,12 +242,53 @@
   "us": {
     "intro": [
       {
-        "heading": "Every length grows alike",
-        "text": "A scale drawing shows a real thing smaller or larger, and all its lengths change by the same factor. The scale tells you what one unit in the drawing stands for. From the drawing to the real thing you multiply by the scale. From the real thing to the drawing you divide. If several units of the drawing belong to one real length, first find out what one unit stands for. For a real area, change both sides first and then multiply them. For a new scale, go through the real length."
+        "heading": "Small drawing, large thing",
+        "text": "A **scale drawing** shows a real thing smaller or larger. All lengths change by the same factor. The scale tells you what one unit of the drawing stands for.\n- From the drawing to the real thing: **multiply** by the scale.\n- From the real thing to the drawing: **divide** by the scale."
       },
       {
-        "heading": "Example",
-        "text": "Scale: 1 unit stands for 200 steps. A line of 70 units is 70 × 200 = **14,000** steps long."
+        "heading": "Example 1: From the drawing",
+        "text": "Scale: 1 inch = 20 feet. A street is 9.5 inches long in the drawing. 9.5 × 20 = **190** feet.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: To the drawing",
+        "text": "A real bridge is 180 feet long. Scale: 1 inch = 30 feet. 180 ÷ 30 = **6** inches.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: Several units on a map",
+        "text": "9 inches on a map show 63 miles. So 1 inch shows 63 ÷ 9 = 7 miles, and 20 inches show 140 miles.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: A new scale",
+        "text": "A hall is 30 inches long in a plan with 1 inch = 3 feet. The real hall is 90 feet long. In a plan with 1 inch = 9 feet, it is 90 ÷ 9 = 10 inches long.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: Areas",
+        "text": "A yard is 10 by 7 inches in a drawing with 1 inch = 6 feet. The real sides are 60 and 42 feet. The real area is 60 × 42 = 2,520 square feet.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 6: What does the floor cost?",
+        "text": "In a plan with the scale 1 inch = 6 feet, a hall is 9 by 8 inches. A new floor costs $5 per square foot. How much does it cost for the hall?\n1. The real sides: 9 × 6 = 54 feet and 8 × 6 = 48 feet.\n2. The real area: 54 × 48 = 2,592 square feet.\n3. The price: 2,592 × $5 = **$12,960**.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "For an area, change **both** sides first. If you multiply the small area by the scale only once, the result is too small.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Is your result possible? A wall is a few feet long, not a few hundred.",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Drawing → real: multiply. Real → drawing: divide.\n- If several units are given, find out what 1 unit stands for.\n- New scale: go through the real length.\n- Area: change both sides, and then multiply.",
+        "kind": "sum"
       }
     ],
     "sets": [
@@ -215,7 +297,7 @@
           {
             "level": "easy",
             "points": 1,
-            "question": "The scale of a floor plan is 1 inch = 4.5 feet. How many feet long is the real wall if it measures 10.4 inches in the drawing?",
+            "question": "The scale of a drawing of a park is 1 inch = 4.5 feet. How many feet long is the real path if it measures 10.4 inches in the drawing?",
             "answer": "46.8",
             "wrong": [
               {
@@ -236,7 +318,7 @@
           {
             "level": "easy",
             "points": 1,
-            "question": "A real pier is 12 feet long. You make a drawing of a harbor with the scale 1 inch = 0.5 feet. How many inches long do you draw the pier?",
+            "question": "A real wall is 12 feet long. You make a floor plan with the scale 1 inch = 0.5 feet. How many inches long do you draw the wall?",
             "answer": "24",
             "wrong": [
               {
@@ -330,65 +412,65 @@
           {
             "level": "medium",
             "points": 3,
-            "question": "A trail map shows 37 miles as 5 inches. How many miles long is a trail that measures 28 inches on this map?",
-            "answer": "207.2",
+            "question": "A trail map shows 29 miles as 5 inches. The trail around a lake is 7 inches long on this map. How many miles is it really?",
+            "answer": "40.6",
             "wrong": [
               {
-                "option": "214.6",
-                "text": "That is one inch too many. 28 × 37 ÷ 5 = 1,036 ÷ 5 = 207.2."
+                "option": "46.4",
+                "text": "That is one inch too many. 7 × 29 ÷ 5 = 203 ÷ 5 = 40.6."
               },
               {
-                "option": "1,036",
-                "text": "37 miles belong to 5 inches, not to 1. 28 × 37 ÷ 5 = 1,036 ÷ 5 = 207.2."
+                "option": "203",
+                "text": "29 miles belong to 5 inches, not to 1. 7 × 29 ÷ 5 = 203 ÷ 5 = 40.6."
               },
               {
-                "option": "207.3",
-                "text": "That is 0.1 too much. 28 × 37 ÷ 5 = 1,036 ÷ 5 = 207.2."
+                "option": "40.7",
+                "text": "That is 0.1 too much. 7 × 29 ÷ 5 = 203 ÷ 5 = 40.6."
               }
             ],
-            "right": "207.2. 28 × 37 ÷ 5 = 1,036 ÷ 5 = 207.2."
+            "right": "40.6. 7 × 29 ÷ 5 = 203 ÷ 5 = 40.6."
           },
           {
             "level": "hard",
             "points": 6,
-            "question": "In a drawing of a harbor with the scale 1 inch = 5 feet, the pier is 12 inches long. How many inches long is it in a new drawing with the scale 1 inch = 2 feet?",
-            "answer": "30",
+            "question": "In a plan of a school with the scale 1 inch = 7 feet, the hall is 12 inches long. How many inches long is it in a new drawing with the scale 1 inch = 8 feet?",
+            "answer": "10.5",
             "wrong": [
               {
-                "option": "15",
-                "text": "The length does not change by the difference of the scales. The real pier is 12 × 5 = 60 feet long. 60 ÷ 2 = 30."
+                "option": "9.5",
+                "text": "Check: 9.5 × 8 = 76, not 84. The real hall is 12 × 7 = 84 feet long. 84 ÷ 8 = 10.5."
               },
               {
-                "option": "29",
-                "text": "Check: 29 × 2 = 58, not 60. The real pier is 12 × 5 = 60 feet long. 60 ÷ 2 = 30."
+                "option": "84",
+                "text": "That is the real length in feet. The real hall is 12 × 7 = 84 feet long. 84 ÷ 8 = 10.5."
               },
               {
-                "option": "4.8",
-                "text": "Find the real length with the old scale, and then divide by the new one. The real pier is 12 × 5 = 60 feet long. 60 ÷ 2 = 30."
+                "option": "13",
+                "text": "The length does not change by the difference of the scales. The real hall is 12 × 7 = 84 feet long. 84 ÷ 8 = 10.5."
               }
             ],
-            "right": "30. The real pier is 12 × 5 = 60 feet long. 60 ÷ 2 = 30."
+            "right": "10.5. The real hall is 12 × 7 = 84 feet long. 84 ÷ 8 = 10.5."
           },
           {
             "level": "hard",
             "points": 6,
-            "question": "On a road map, 5 inches show 21 miles. A bus goes 15 miles per hour. How many hours does it need for three roads of 8.5, 6, and 3 inches on the map?",
-            "answer": "4.9",
+            "question": "A road of 68.75 miles is 5.5 inches long on a map. Another road is 6 inches long on the same map. How many miles long is it really?",
+            "answer": "75",
             "wrong": [
               {
-                "option": "24.5",
-                "text": "21 miles belong to 5 inches, not to 1. 8.5 + 6 + 3 = 17.5 on the map. 17.5 × 21 ÷ 5 = 73.5 miles. 73.5 ÷ 15 = 4.9."
+                "option": "62.5",
+                "text": "That is one inch too few. One inch shows 68.75 ÷ 5.5 = 12.5 miles. 6 × 12.5 = 75."
               },
               {
-                "option": "5.9",
-                "text": "In 5.9 hours it drives 88.5 miles. 8.5 + 6 + 3 = 17.5 on the map. 17.5 × 21 ÷ 5 = 73.5 miles. 73.5 ÷ 15 = 4.9."
+                "option": "412.5",
+                "text": "Divide by 5.5, too. One inch shows 68.75 ÷ 5.5 = 12.5 miles. 6 × 12.5 = 75."
               },
               {
-                "option": "5",
-                "text": "That is 0.1 too much. 8.5 + 6 + 3 = 17.5 on the map. 17.5 × 21 ÷ 5 = 73.5 miles. 73.5 ÷ 15 = 4.9."
+                "option": "87.5",
+                "text": "That is one inch too many. One inch shows 68.75 ÷ 5.5 = 12.5 miles. 6 × 12.5 = 75."
               }
             ],
-            "right": "4.9. 8.5 + 6 + 3 = 17.5 on the map. 17.5 × 21 ÷ 5 = 73.5 miles. 73.5 ÷ 15 = 4.9."
+            "right": "75. One inch shows 68.75 ÷ 5.5 = 12.5 miles. 6 × 12.5 = 75."
           }
         ]
       }

@@ -6,12 +6,53 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "From the past to the next tries",
-      "text": "Often you cannot work out a probability by thinking: how many seeds grow, or how many buses are late? Then use what happened before. Divide how often it happened by the number of all tries. That is the experimental probability. Multiply it by the number of the next tries to predict what will happen. For things that do not happen, subtract. The other way around, find one equal part first. The prediction is an estimate, and it is better if it comes from many tries."
+      "heading": "Learn from what happened",
+      "text": "Sometimes you cannot find a probability by thinking: how many seeds grow, or how many trains are late? Then use what happened before.\n1. Experimental probability: how often it happened ÷ all tries\n2. Multiply it by the number of the next tries."
     },
     {
-      "heading": "Example",
-      "text": "11 of 70 trains are late. Of 70,000 trains, expect 11/70 × 70,000 = **11,000** late ones."
+      "heading": "Example 1: Trains",
+      "text": "11 of 70 trains are late. Of 70,000 trains, you expect 11/70 × 70,000 = **11,000** late ones.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: The other ones",
+      "text": "In a test, 9 of 450 bulbs are broken. That is 2%. Of 20,000 bulbs, about 400 are broken. So 20,000 − 400 = **19,600** work.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Back to the tries",
+      "text": "21 of 100 throws go in. How many throws do you need for 210 hits? 210 is 10 times 21, so you need 1,000 throws.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Experiment and theory",
+      "text": "A spinner has 8 equal parts, and one is red. In 400 spins, red came 60 times. Predict 2,000 spins:\n- Theory: 2,000 ÷ 8 = 250\n- Experiment: 5 times 60 is 300\nThe two predictions are 50 apart.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Money",
+      "text": "Of 100 guests, 35 take a large pizza for $16, and 65 a small one for $11. For 100 guests, that is $560 + $715 = $1,275. For 300 guests, expect 3 times as much: $3,825.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: How many packs?",
+      "text": "In a test, 45 of 60 seeds grow. A gardener needs 700 plants. The seeds come in packs of 30. How many packs should the gardener buy?\n1. 45/60 = 3/4 of the seeds grow.\n2. 3/4 of the seeds must be 700. So the gardener needs 700 ÷ 3 × 4 seeds. That is a little more than 933.\n3. 31 packs have 930 seeds: a little too few. So buy **32** packs.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A prediction is an estimate. It is better if it comes from many tries.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "32 packs have 960 seeds. 3/4 of 960 is 720 plants. That is enough.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Use the experimental probability to predict.\n- \"Does not happen\": subtract.\n- Back to the tries: find one equal part first.\n- Packs: round up.",
+      "kind": "sum"
     }
   ],
   "sets": [

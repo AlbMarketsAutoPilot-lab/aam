@@ -6,12 +6,53 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Two events together",
-      "text": "For a compound event, count the outcomes in a list, a tree or a table, and divide by the number of all outcomes. If the first event does not change the second, you can also multiply the two probabilities: that one happens and then the other. If two orders are possible, such as red then blue or blue then red, add both. For \"at least once\", find the probability that it does not happen at all, and subtract it from 1. That is faster than counting everything."
+      "heading": "Two things happen",
+      "text": "For a compound event, you can count: outcomes that fit ÷ all outcomes. Or you can **multiply** the probabilities, if the first event does not change the second one."
     },
     {
-      "heading": "Example",
-      "text": "The probability to win is 3/11. Winning twice has the probability 3/11 × 3/11 = **9/121**."
+      "heading": "Example 1: Twice",
+      "text": "The probability to win is 3/11. Winning twice: 3/11 × 3/11 = **9/121**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: This and that",
+      "text": "A coin shows heads, and a card from 1 to 20 shows a multiple of 7. 7 and 14 fit, so it is 2/20 = 1/10. Together: 1/2 × 1/10 = **1/20**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Count in a table",
+      "text": "Two number cubes have 36 outcomes. The sum 7 comes 6 times. 6/36 = 1/6.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Two ways",
+      "text": "A bag has 1 red and 9 blue marbles. You take one, put it back, and take one again. One of each color can come in two ways:\n- red, then blue: 1/10 × 9/10 = 9/100\n- blue, then red: 9/10 × 1/10 = 9/100\nTogether: 18/100 = **9/50**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: At least once",
+      "text": "The probability to win is 1/10. You play twice. Not at all: 9/10 × 9/10 = 81/100. So at least one win: 1 − 81/100 = **19/100**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Two different bags",
+      "text": "Bag A has 3 red and 8 blue marbles. Bag B has 1 red and 9 blue ones. You take one marble from each bag. What is the probability of two different colors?\n1. Red from A, blue from B: 3/11 × 9/10 = 27/110.\n2. Blue from A, red from B: 8/11 × 1/10 = 8/110.\n3. Add the two ways: 35/110 = **7/22**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "\"And then\": multiply. \"This way or that way\": add.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Same colors: 3/11 × 1/10 + 8/11 × 9/10 = 75/110. With the 35/110 for different colors, that makes 110/110 = 1. It fits.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Both happen: multiply.\n- Two ways: add them.\n- At least once: 1 minus \"not at all\".\n- The probability of two things together is smaller than each one alone.",
+      "kind": "sum"
     }
   ],
   "sets": [

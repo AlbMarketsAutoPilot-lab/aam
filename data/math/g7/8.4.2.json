@@ -6,12 +6,79 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "One angle tells the others",
-      "text": "If you know one angle, look at how the next one is connected to it. Vertical angles are equal. Angles that make a straight line add up to 180°. Angles that make a right angle add up to 90°. Subtract what you know from 180 or from 90. Sometimes you need a step in between: find an angle next to the one you look for first. If two angles are given as a ratio, add the parts, divide the whole by them, and multiply."
+      "heading": "One angle leads to the next",
+      "text": "If you know one angle, ask how the next one belongs to it.\n- Vertical: the same measure\n- On a straight line: together 180°\n- In a right angle: together 90°"
     },
     {
-      "heading": "Example",
-      "text": "Two crossing lines make an angle of 6°. The angle next to it is 180 − 6 = **174°**."
+      "heading": "Example 1: Two lines cross",
+      "text": "One angle has 6°. The angle next to it has 180° − 6° = **174°**. The one opposite has 6°.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Three on a line",
+      "text": "The picture shows it: 50° + 60° + 70° = 180°. If you know only two of them, 15° and 20°, the third one has 180° − 15° − 20° = **145°**.",
+      "kind": "example",
+      "pic": {
+        "kind": "rays",
+        "dirs": [
+          0,
+          50,
+          110,
+          180
+        ],
+        "labs": [
+          [
+            0,
+            1,
+            "50°"
+          ],
+          [
+            1,
+            2,
+            "60°"
+          ],
+          [
+            2,
+            3,
+            "70°"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 3: Two steps",
+      "text": "A right angle and two lines: next to the angle you look for, there is one of 4°, and it is vertical to a known one. So go first to the vertical angle (4°), and then to the right angle: 90° − 4° = **86°**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A ratio",
+      "text": "Two complementary angles have the ratio 1:17. That is 18 parts. 90° ÷ 18 = 5°. So they have 5° and **85°**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Three lines",
+      "text": "Three lines cross at one point. Every angle has an equal one on the other side. The three angles on one side of a line make 180°.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A ratio with three parts",
+      "text": "Three angles make a straight line. Their measures are in the ratio 3 to 5 to 10. How much larger is the largest angle than the smallest one?\n1. 3 + 5 + 10 = 18 parts.\n2. One part is 180° ÷ 18 = 10°.\n3. The largest has 10 parts and the smallest 3 parts. That is 7 parts more: 7 × 10° = **70°**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Two angles that look equal need not be equal. Use only what the picture says: lines, right angles, and measures.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Add all the angles around the point. They must make 360°.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Vertical angles are equal.\n- Straight line: 180°. Right angle: 90°. All around: 360°.\n- Ratio: add the parts, divide, multiply.\n- Sometimes a step in between is needed.",
+      "kind": "sum"
     }
   ],
   "sets": [

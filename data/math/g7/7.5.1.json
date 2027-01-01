@@ -6,12 +6,53 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Multiply the choices",
-      "text": "A compound event has two or more parts, for example a coin and then a number cube. A tree diagram shows all outcomes: every branch of the first event gets all branches of the second. So multiply the numbers of outcomes, never add them. If the same event is repeated, multiply the same number again and again. If nobody can be chosen twice, there is one less to choose from each time. If you know the number of all outcomes and one part is missing, divide."
+      "heading": "Multiply the outcomes",
+      "text": "A **compound event** has two or more parts, such as a coin and then a number cube. Every outcome of the first part goes with every outcome of the second part. So **multiply**."
     },
     {
-      "heading": "Example",
-      "text": "13 colors, 2 sizes, and 5 shapes make 13 × 2 × 5 = **130** different kites."
+      "heading": "Example 1: Kites",
+      "text": "13 colors, 2 sizes and 5 shapes make 13 × 2 × 5 = **130** different kites.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A coin and a cube",
+      "text": "The coin has 2 outcomes, and the cube has 6: 2 × 6 = 12 outcomes, from H1 to T6.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The same again",
+      "text": "A coin is flipped 10 times. Each flip has 2 outcomes: 2 multiplied 10 times by itself is 2¹⁰ = **1,024**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Nobody twice",
+      "text": "20 people choose a captain and then a helper. For the captain there are 20 ways. Then only 19 people are left: 20 × 19 = **380** ways.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A part is missing",
+      "text": "There are 180 different cakes: 12 kinds, 3 sizes and some colors. 12 × 3 = 36, and 180 ÷ 36 = 5 colors.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A rule for the first digit",
+      "text": "A code has 3 different digits from 1 to 9. How many codes start with an even digit?\n1. First digit: 2, 4, 6 or 8. That is 4 ways.\n2. Second digit: 8 of the 9 digits are left.\n3. Third digit: 7 are left.\n4. 4 × 8 × 7 = **224** codes.\nBegin with the place that has the rule.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not add the outcomes. 13 colors and 2 sizes make 26 kites, not 15.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Draw a small tree with 2 and 3 branches. Count the ends: 2 × 3 = 6.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Every one goes with every other one: multiply.\n- The same event again: multiply the same number again.\n- Nobody twice: one less each time.\n- A part is missing: divide.",
+      "kind": "sum"
     }
   ],
   "sets": [

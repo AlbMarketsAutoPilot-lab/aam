@@ -6,12 +6,53 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Any base will do",
-      "text": "Every prism has the volume base times height, even if its base has a strange shape. Find the area of the base first. A trapezoid is the sum of its parallel sides times its height, divided by 2. A regular polygon can be cut into equal triangles. If there is a hole, subtract its area from the base. Lengths that you do not need can be written in the picture, such as the slanted sides of a triangle. To find a length of the base, divide the volume by the length of the prism first."
+      "heading": "Any base",
+      "text": "Every prism has the volume **base × height**, even if the base has a strange shape. So find the area of the base first."
     },
     {
-      "heading": "Example",
-      "text": "A base of 6 triangles with 50 square units each, 90 high: 300 × 90 = **27,000**."
+      "heading": "Example 1: A trapezoid",
+      "text": "The parallel sides are 50 and 70 centimeters, and they are 20 centimeters apart. (50 + 70) × 20 ÷ 2 = 1,200 square centimeters. The prism is 100 centimeters long: **120,000** cubic centimeters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A regular polygon",
+      "text": "6 equal triangles with 50 square centimeters each make a base of 300 square centimeters. Height 90 centimeters: 300 × 90 = **27,000** cubic centimeters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: With a hole",
+      "text": "A base of 50 by 40 centimeters has a hole of 30 by 20 centimeters. 2,000 − 600 = 1,400 square centimeters. Height 60 centimeters: **84,000** cubic centimeters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Too many numbers",
+      "text": "A picture may show lengths that you do not need, such as the slanted sides of a triangle. For the area, take the base and the height that stands on it at a right angle.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Back to the base",
+      "text": "A triangular prism has 20,000 cubic centimeters and is 50 centimeters long. Its triangle has 20,000 ÷ 50 = 400 square centimeters. The height is 20 centimeters, so the base is 400 × 2 ÷ 20 = **40** centimeters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Concrete stairs",
+      "text": "Stairs of concrete have 6 equal steps. Each step is 15 centimeters high and 30 centimeters deep, and the stairs are 200 centimeters wide. How many cubic centimeters of concrete are in them?\n1. Look at the stairs from the side. The first step is 1 block high, the next one 2 blocks, and so on, up to 6.\n2. 1 + 2 + 3 + 4 + 5 + 6 = 21 blocks.\n3. From the side, one block has 15 × 30 = 450 square centimeters. Together: 21 × 450 = 9,450 square centimeters.\n4. Times the width: 9,450 × 200 = **1,890,000** cubic centimeters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The stairs are solid: there is concrete also under the upper steps.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "The base must be the face that is the same from one end to the other end.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Find the area of the base, and multiply by the height.\n- Trapezoid: the sum of the parallel sides × height ÷ 2.\n- Polygon: count the equal triangles.\n- Hole: subtract it from the base.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -20,7 +61,7 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "What is the volume of the tent, in cubic meters?",
+          "question": "What is the volume of this prism, in cubic meters?",
           "answer": "135",
           "wrong": [
             {
@@ -55,107 +96,107 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "The front of a flower box is a trapezoid with parallel sides of 3 centimeters and 8 centimeters and a height of 6 centimeters. The flower box is 29 centimeters long. How many cubic centimeters is its volume?",
-          "answer": "957",
+          "question": "The base of a prism is a trapezoid. Its parallel sides are 13 and 21 centimeters long, and they are 2 centimeters apart. The prism is 5 centimeters long. What is its volume, in cubic centimeters?",
+          "answer": "170",
           "wrong": [
             {
-              "option": "522",
-              "text": "The side of 8 counts, too. Trapezoid: (3 + 8) × 6 ÷ 2 = 33. 33 × 29 = 957."
+              "option": "130",
+              "text": "The side of 21 counts, too. Trapezoid: (13 + 21) × 2 ÷ 2 = 34. 34 × 5 = 170."
             },
             {
-              "option": "33",
-              "text": "That is the area of the trapezoid. Multiply it by 29. Trapezoid: (3 + 8) × 6 ÷ 2 = 33. 33 × 29 = 957."
+              "option": "34",
+              "text": "That is the area of the trapezoid. Multiply it by 5. Trapezoid: (13 + 21) × 2 ÷ 2 = 34. 34 × 5 = 170."
             },
             {
-              "option": "947",
-              "text": "That is 10 too little. Trapezoid: (3 + 8) × 6 ÷ 2 = 33. 33 × 29 = 957."
+              "option": "85",
+              "text": "Take half only once. Trapezoid: (13 + 21) × 2 ÷ 2 = 34. 34 × 5 = 170."
             }
           ],
-          "right": "957. Trapezoid: (3 + 8) × 6 ÷ 2 = 33. 33 × 29 = 957."
+          "right": "170. Trapezoid: (13 + 21) × 2 ÷ 2 = 34. 34 × 5 = 170."
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "A triangular prism is 13 meters long and has a volume of 988 cubic meters. The base of its triangle is 8 meters. How many meters is the height of the triangle?",
-          "answer": "19",
+          "question": "A triangular prism is 15 meters long and has a volume of 990 cubic meters. The height of its triangle is 11 meters. How many meters is the base of the triangle?",
+          "answer": "12",
           "wrong": [
             {
-              "option": "18",
-              "text": "Check: 8 × 18 ÷ 2 × 13 = 936. The triangle has an area of 988 ÷ 13 = 76. Twice that is 152, and 152 ÷ 8 = 19."
+              "option": "24",
+              "text": "Double the area only once. The triangle has an area of 990 ÷ 15 = 66. Twice that is 132, and 132 ÷ 11 = 12."
             },
             {
-              "option": "76",
-              "text": "That is the area of the triangle. The triangle has an area of 988 ÷ 13 = 76. Twice that is 152, and 152 ÷ 8 = 19."
+              "option": "90",
+              "text": "Divide by the length 15, too. The triangle has an area of 990 ÷ 15 = 66. Twice that is 132, and 132 ÷ 11 = 12."
             },
             {
-              "option": "38",
-              "text": "Double the area only once. The triangle has an area of 988 ÷ 13 = 76. Twice that is 152, and 152 ÷ 8 = 19."
+              "option": "13",
+              "text": "Check: 11 × 13 ÷ 2 × 15 = 1,072.5. The triangle has an area of 990 ÷ 15 = 66. Twice that is 132, and 132 ÷ 11 = 12."
             }
           ],
-          "right": "19. The triangle has an area of 988 ÷ 13 = 76. Twice that is 152, and 152 ÷ 8 = 19."
+          "right": "12. The triangle has an area of 990 ÷ 15 = 66. Twice that is 132, and 132 ÷ 11 = 12."
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "The base of a prism is a regular pentagon. It is made of 5 equal triangles, each with a base of 20 centimeters and a height of 13.8 centimeters. The prism is 6 centimeters high. What is its volume, in cubic centimeters?",
-          "answer": "4,140",
+          "question": "5 equal triangles make the base of a prism, a regular pentagon. Each triangle is 7 meters wide and 4.8 meters high, and the prism is 21 meters high. How many cubic meters is its volume?",
+          "answer": "1,764",
           "wrong": [
             {
-              "option": "2,070",
-              "text": "Take half only once. One triangle: 20 × 13.8 ÷ 2 = 138. The base: 5 × 138 = 690. 690 × 6 = 4,140."
+              "option": "352.8",
+              "text": "There are 5 triangles in the base. One triangle: 7 × 4.8 ÷ 2 = 16.8. The base: 5 × 16.8 = 84. 84 × 21 = 1,764."
             },
             {
-              "option": "600",
-              "text": "That is the area of the 5 side faces. One triangle: 20 × 13.8 ÷ 2 = 138. The base: 5 × 138 = 690. 690 × 6 = 4,140."
+              "option": "1,411.2",
+              "text": "There are 5 triangles, not 4. One triangle: 7 × 4.8 ÷ 2 = 16.8. The base: 5 × 16.8 = 84. 84 × 21 = 1,764."
             },
             {
-              "option": "828",
-              "text": "There are 5 triangles in the base. One triangle: 20 × 13.8 ÷ 2 = 138. The base: 5 × 138 = 690. 690 × 6 = 4,140."
+              "option": "882",
+              "text": "Take half only once. One triangle: 7 × 4.8 ÷ 2 = 16.8. The base: 5 × 16.8 = 84. 84 × 21 = 1,764."
             }
           ],
-          "right": "4,140. One triangle: 20 × 13.8 ÷ 2 = 138. The base: 5 × 138 = 690. 690 × 6 = 4,140."
+          "right": "1,764. One triangle: 7 × 4.8 ÷ 2 = 16.8. The base: 5 × 16.8 = 84. 84 × 21 = 1,764."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "A metal frame is 13 centimeters high. Its base is a rectangle of 24 by 10 centimeters with a rectangular hole of 14 by 5 centimeters that goes all the way through. How many cubic centimeters of material are in it?",
-          "answer": "2,210",
+          "question": "Seen from above, a metal frame is a rectangle of 19 by 12 centimeters with an open middle of 8 by 8 centimeters. It is 24 centimeters high. What is the volume of the material, in cubic centimeters?",
+          "answer": "3,936",
           "wrong": [
             {
-              "option": "910",
-              "text": "That is the volume of the hole. Base: 24 × 10 − 14 × 5 = 170. 170 × 13 = 2,210."
+              "option": "1,536",
+              "text": "That is the volume of the hole. Base: 19 × 12 − 8 × 8 = 164. 164 × 24 = 3,936."
             },
             {
-              "option": "170",
-              "text": "That is the area of the base. Multiply it by 13. Base: 24 × 10 − 14 × 5 = 170. 170 × 13 = 2,210."
+              "option": "5,472",
+              "text": "The hole must be subtracted. Base: 19 × 12 − 8 × 8 = 164. 164 × 24 = 3,936."
             },
             {
-              "option": "650",
-              "text": "Subtract the areas, not the sides. Base: 24 × 10 − 14 × 5 = 170. 170 × 13 = 2,210."
+              "option": "7,008",
+              "text": "Subtract the hole, do not add it. Base: 19 × 12 − 8 × 8 = 164. 164 × 24 = 3,936."
             }
           ],
-          "right": "2,210. Base: 24 × 10 − 14 × 5 = 170. 170 × 13 = 2,210."
+          "right": "3,936. Base: 19 × 12 − 8 × 8 = 164. 164 × 24 = 3,936."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "Along its length of 28 meters, the depth of a pool grows evenly from 2 to 3 meters. The pool is 12 meters wide. How many hours does a pump need to fill it, at 30 cubic meters per hour?",
-          "answer": "28",
+          "question": "Along its length of 27 meters, the depth of a pool grows evenly from 2 to 3 meters. The pool is 6 meters wide. How many hours does a pump need to fill it, at 30 cubic meters per hour?",
+          "answer": "13.5",
           "wrong": [
             {
-              "option": "22.4",
-              "text": "It is 2 deep only at one end. The side of the pool is a trapezoid: (2 + 3) × 28 ÷ 2 = 70. 70 × 12 = 840 cubic meters. 840 ÷ 30 = 28."
+              "option": "12.5",
+              "text": "In 12.5 hours the pump gives 375 cubic meters. The side of the pool is a trapezoid: (2 + 3) × 27 ÷ 2 = 67.5. 67.5 × 6 = 405 cubic meters. 405 ÷ 30 = 13.5."
             },
             {
-              "option": "27",
-              "text": "In 27 hours the pump gives 810 cubic meters. The side of the pool is a trapezoid: (2 + 3) × 28 ÷ 2 = 70. 70 × 12 = 840 cubic meters. 840 ÷ 30 = 28."
+              "option": "2.7",
+              "text": "That is only the part below the slope. The side of the pool is a trapezoid: (2 + 3) × 27 ÷ 2 = 67.5. 67.5 × 6 = 405 cubic meters. 405 ÷ 30 = 13.5."
             },
             {
-              "option": "14",
-              "text": "Take half only once. The side of the pool is a trapezoid: (2 + 3) × 28 ÷ 2 = 70. 70 × 12 = 840 cubic meters. 840 ÷ 30 = 28."
+              "option": "6.75",
+              "text": "Take half only once. The side of the pool is a trapezoid: (2 + 3) × 27 ÷ 2 = 67.5. 67.5 × 6 = 405 cubic meters. 405 ÷ 30 = 13.5."
             }
           ],
-          "right": "28. The side of the pool is a trapezoid: (2 + 3) × 28 ÷ 2 = 70. 70 × 12 = 840 cubic meters. 840 ÷ 30 = 28."
+          "right": "13.5. The side of the pool is a trapezoid: (2 + 3) × 27 ÷ 2 = 67.5. 67.5 × 6 = 405 cubic meters. 405 ÷ 30 = 13.5."
         }
       ]
     }
@@ -163,12 +204,53 @@
   "us": {
     "intro": [
       {
-        "heading": "Any base will do",
-        "text": "Every prism has the volume base times height, even if its base has a strange shape. Find the area of the base first. A trapezoid is the sum of its parallel sides times its height, divided by 2. A regular polygon can be cut into equal triangles. If there is a hole, subtract its area from the base. Lengths that you do not need can be written in the picture, such as the slanted sides of a triangle. To find a length of the base, divide the volume by the length of the prism first."
+        "heading": "Any base",
+        "text": "Every prism has the volume **base × height**, even if the base has a strange shape. So find the area of the base first."
       },
       {
-        "heading": "Example",
-        "text": "A base of 6 triangles with 50 square units each, 90 high: 300 × 90 = **27,000**."
+        "heading": "Example 1: A trapezoid",
+        "text": "The parallel sides are 40 and 60 inches, and they are 20 inches apart. (40 + 60) × 20 ÷ 2 = 1,000 square inches. The prism is 90 inches long: **90,000** cubic inches.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: A regular polygon",
+        "text": "6 equal triangles with 70 square inches each make a base of 420 square inches. Height 50 inches: 420 × 50 = **21,000** cubic inches.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: With a hole",
+        "text": "A base of 50 by 30 inches has a hole of 40 by 20 inches. 1,500 − 800 = 700 square inches. Height 60 inches: **42,000** cubic inches.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: Too many numbers",
+        "text": "A picture may show lengths that you do not need, such as the slanted sides of a triangle. For the area, take the base and the height that stands on it at a right angle.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: Back to the base",
+        "text": "A triangular prism has 27,000 cubic inches and is 60 inches long. Its triangle has 27,000 ÷ 60 = 450 square inches. The height is 20 inches, so the base is 450 × 2 ÷ 20 = **45** inches.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 6: Concrete stairs",
+        "text": "Stairs of concrete have 6 equal steps. Each step is 6 inches high and 10 inches deep, and the stairs are 90 inches wide. How many cubic inches of concrete are in them?\n1. Look at the stairs from the side. The first step is 1 block high, the next one 2 blocks, and so on, up to 6.\n2. 1 + 2 + 3 + 4 + 5 + 6 = 21 blocks.\n3. From the side, one block has 6 × 10 = 60 square inches. Together: 21 × 60 = 1,260 square inches.\n4. Times the width: 1,260 × 90 = **113,400** cubic inches.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "The stairs are solid: there is concrete also under the upper steps.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "The base must be the face that is the same from one end to the other end.",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Find the area of the base, and multiply by the height.\n- Trapezoid: the sum of the parallel sides × height ÷ 2.\n- Polygon: count the equal triangles.\n- Hole: subtract it from the base.",
+        "kind": "sum"
       }
     ],
     "sets": [
@@ -177,7 +259,7 @@
           {
             "level": "easy",
             "points": 1,
-            "question": "What is the volume of the tent, in cubic inches?",
+            "question": "What is the volume of this prism, in cubic inches?",
             "answer": "4,830",
             "wrong": [
               {
@@ -212,107 +294,107 @@
           {
             "level": "easy",
             "points": 1,
-            "question": "The base of a prism is a trapezoid. Its parallel sides are 3 and 19 inches long, and they are 17 inches apart. The prism is 40 inches long. What is its volume, in cubic inches?",
-            "answer": "7,480",
+            "question": "The base of a prism is a trapezoid. Its parallel sides are 6 and 8 inches long, and they are 12 inches apart. The prism is 5 inches long. What is its volume, in cubic inches?",
+            "answer": "420",
             "wrong": [
               {
-                "option": "2,040",
-                "text": "The side of 19 counts, too. Trapezoid: (3 + 19) × 17 ÷ 2 = 187. 187 × 40 = 7,480."
+                "option": "210",
+                "text": "Take half only once. Trapezoid: (6 + 8) × 12 ÷ 2 = 84. 84 × 5 = 420."
               },
               {
-                "option": "187",
-                "text": "That is the area of the trapezoid. Multiply it by 40. Trapezoid: (3 + 19) × 17 ÷ 2 = 187. 187 × 40 = 7,480."
+                "option": "84",
+                "text": "That is the area of the trapezoid. Multiply it by 5. Trapezoid: (6 + 8) × 12 ÷ 2 = 84. 84 × 5 = 420."
               },
               {
-                "option": "3,740",
-                "text": "Take half only once. Trapezoid: (3 + 19) × 17 ÷ 2 = 187. 187 × 40 = 7,480."
+                "option": "840",
+                "text": "Take half for the trapezoid. Trapezoid: (6 + 8) × 12 ÷ 2 = 84. 84 × 5 = 420."
               }
             ],
-            "right": "7,480. Trapezoid: (3 + 19) × 17 ÷ 2 = 187. 187 × 40 = 7,480."
+            "right": "420. Trapezoid: (6 + 8) × 12 ÷ 2 = 84. 84 × 5 = 420."
           },
           {
             "level": "medium",
             "points": 3,
-            "question": "A triangular prism is 8 feet long and has a volume of 476 cubic feet. The height of its triangle is 7 feet. How many feet is the base of the triangle?",
-            "answer": "17",
+            "question": "A triangular prism is 10 inches long and has a volume of 750 cubic inches. The height of its triangle is 5 inches. How many inches is the base of the triangle?",
+            "answer": "30",
             "wrong": [
+              {
+                "option": "60",
+                "text": "Double the area only once. The triangle has an area of 750 ÷ 10 = 75. Twice that is 150, and 150 ÷ 5 = 30."
+              },
+              {
+                "option": "31",
+                "text": "Check: 5 × 31 ÷ 2 × 10 = 775. The triangle has an area of 750 ÷ 10 = 75. Twice that is 150, and 150 ÷ 5 = 30."
+              },
+              {
+                "option": "75",
+                "text": "That is the area of the triangle. The triangle has an area of 750 ÷ 10 = 75. Twice that is 150, and 150 ÷ 5 = 30."
+              }
+            ],
+            "right": "30. The triangle has an area of 750 ÷ 10 = 75. Twice that is 150, and 150 ÷ 5 = 30."
+          },
+          {
+            "level": "medium",
+            "points": 3,
+            "question": "The base of a prism is a regular octagon. It is made of 8 equal triangles, each with a base of 6 inches and a height of 7.2 inches. The prism is 17 inches high. What is its volume, in cubic inches?",
+            "answer": "2,937.6",
+            "wrong": [
+              {
+                "option": "2,570.4",
+                "text": "There are 8 triangles, not 7. One triangle: 6 × 7.2 ÷ 2 = 21.6. The base: 8 × 21.6 = 172.8. 172.8 × 17 = 2,937.6."
+              },
+              {
+                "option": "5,875.2",
+                "text": "Take half for the triangles. One triangle: 6 × 7.2 ÷ 2 = 21.6. The base: 8 × 21.6 = 172.8. 172.8 × 17 = 2,937.6."
+              },
+              {
+                "option": "2,937.7",
+                "text": "That is 0.1 too much. One triangle: 6 × 7.2 ÷ 2 = 21.6. The base: 8 × 21.6 = 172.8. 172.8 × 17 = 2,937.6."
+              }
+            ],
+            "right": "2,937.6. One triangle: 6 × 7.2 ÷ 2 = 21.6. The base: 8 × 21.6 = 172.8. 172.8 × 17 = 2,937.6."
+          },
+          {
+            "level": "hard",
+            "points": 6,
+            "question": "Seen from above, a concrete block is a rectangle of 24 by 17 inches with an open middle of 16 by 2 inches. It is 40 inches high. What is the volume of the material, in cubic inches?",
+            "answer": "15,040",
+            "wrong": [
+              {
+                "option": "16,320",
+                "text": "The hole must be subtracted. Base: 24 × 17 − 16 × 2 = 376. 376 × 40 = 15,040."
+              },
+              {
+                "option": "16,288",
+                "text": "The hole goes all the way through, so it has the same height. Base: 24 × 17 − 16 × 2 = 376. 376 × 40 = 15,040."
+              },
+              {
+                "option": "17,600",
+                "text": "Subtract the hole, do not add it. Base: 24 × 17 − 16 × 2 = 376. 376 × 40 = 15,040."
+              }
+            ],
+            "right": "15,040. Base: 24 × 17 − 16 × 2 = 376. 376 × 40 = 15,040."
+          },
+          {
+            "level": "hard",
+            "points": 6,
+            "question": "A swimming pool is 32 feet long and 15 feet wide. Its floor is a slope: at one end the water is 1 foot deep, at the other end 7 feet. A pump fills it at 30 cubic feet per hour. How many hours does it take?",
+            "answer": "64",
+            "wrong": [
+              {
+                "option": "32",
+                "text": "Take half only once. The side of the pool is a trapezoid: (1 + 7) × 32 ÷ 2 = 128. 128 × 15 = 1,920 cubic feet. 1,920 ÷ 30 = 64."
+              },
               {
                 "option": "16",
-                "text": "Check: 7 × 16 ÷ 2 × 8 = 448. The triangle has an area of 476 ÷ 8 = 59.5. Twice that is 119, and 119 ÷ 7 = 17."
+                "text": "It is 1 deep only at one end. The side of the pool is a trapezoid: (1 + 7) × 32 ÷ 2 = 128. 128 × 15 = 1,920 cubic feet. 1,920 ÷ 30 = 64."
               },
               {
-                "option": "15",
-                "text": "That is 2 too little. The triangle has an area of 476 ÷ 8 = 59.5. Twice that is 119, and 119 ÷ 7 = 17."
-              },
-              {
-                "option": "68",
-                "text": "Divide by the length 8, too. The triangle has an area of 476 ÷ 8 = 59.5. Twice that is 119, and 119 ÷ 7 = 17."
+                "option": "112",
+                "text": "It is 7 deep only at one end. The side of the pool is a trapezoid: (1 + 7) × 32 ÷ 2 = 128. 128 × 15 = 1,920 cubic feet. 1,920 ÷ 30 = 64."
               }
             ],
-            "right": "17. The triangle has an area of 476 ÷ 8 = 59.5. Twice that is 119, and 119 ÷ 7 = 17."
-          },
-          {
-            "level": "medium",
-            "points": 3,
-            "question": "The base of a prism is a regular hexagon. It is made of 6 equal triangles, each with a base of 9 feet and a height of 7.8 feet. The prism is 30 feet high. What is its volume, in cubic feet?",
-            "answer": "6,318",
-            "wrong": [
-              {
-                "option": "12,636",
-                "text": "Take half for the triangles. One triangle: 9 × 7.8 ÷ 2 = 35.1. The base: 6 × 35.1 = 210.6. 210.6 × 30 = 6,318."
-              },
-              {
-                "option": "6,328",
-                "text": "That is 10 too much. One triangle: 9 × 7.8 ÷ 2 = 35.1. The base: 6 × 35.1 = 210.6. 210.6 × 30 = 6,318."
-              },
-              {
-                "option": "210.6",
-                "text": "That is the area of the base. Multiply it by 30. One triangle: 9 × 7.8 ÷ 2 = 35.1. The base: 6 × 35.1 = 210.6. 210.6 × 30 = 6,318."
-              }
-            ],
-            "right": "6,318. One triangle: 9 × 7.8 ÷ 2 = 35.1. The base: 6 × 35.1 = 210.6. 210.6 × 30 = 6,318."
-          },
-          {
-            "level": "hard",
-            "points": 6,
-            "question": "A metal frame is 9 inches high. Its base is a rectangle of 20 by 12 inches with a rectangular hole of 10 by 8 inches that goes all the way through. How many cubic inches of material are in it?",
-            "answer": "1,440",
-            "wrong": [
-              {
-                "option": "720",
-                "text": "Do not take half: the base is made of rectangles. Base: 20 × 12 − 10 × 8 = 160. 160 × 9 = 1,440."
-              },
-              {
-                "option": "360",
-                "text": "Subtract the areas, not the sides. Base: 20 × 12 − 10 × 8 = 160. 160 × 9 = 1,440."
-              },
-              {
-                "option": "160",
-                "text": "That is the area of the base. Multiply it by 9. Base: 20 × 12 − 10 × 8 = 160. 160 × 9 = 1,440."
-              }
-            ],
-            "right": "1,440. Base: 20 × 12 − 10 × 8 = 160. 160 × 9 = 1,440."
-          },
-          {
-            "level": "hard",
-            "points": 6,
-            "question": "Along its length of 40 feet, the depth of a pool grows evenly from 3 to 4 feet. The pool is 5 feet wide. How many hours does a pump need to fill it, at 40 cubic feet per hour?",
-            "answer": "17.5",
-            "wrong": [
-              {
-                "option": "15",
-                "text": "It is 3 deep only at one end. The side of the pool is a trapezoid: (3 + 4) × 40 ÷ 2 = 140. 140 × 5 = 700 cubic feet. 700 ÷ 40 = 17.5."
-              },
-              {
-                "option": "16.5",
-                "text": "In 16.5 hours the pump gives 660 cubic feet. The side of the pool is a trapezoid: (3 + 4) × 40 ÷ 2 = 140. 140 × 5 = 700 cubic feet. 700 ÷ 40 = 17.5."
-              },
-              {
-                "option": "2.5",
-                "text": "That is only the part below the slope. The side of the pool is a trapezoid: (3 + 4) × 40 ÷ 2 = 140. 140 × 5 = 700 cubic feet. 700 ÷ 40 = 17.5."
-              }
-            ],
-            "right": "17.5. The side of the pool is a trapezoid: (3 + 4) × 40 ÷ 2 = 140. 140 × 5 = 700 cubic feet. 700 ÷ 40 = 17.5."
+            "right": "64. The side of the pool is a trapezoid: (1 + 7) × 32 ÷ 2 = 128. 128 × 15 = 1,920 cubic feet. 1,920 ÷ 30 = 64."
           }
         ]
       }

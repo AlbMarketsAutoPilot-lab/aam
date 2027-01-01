@@ -49,7 +49,7 @@ const st: Maker = (rnd) => {
 };
 /** 5.2.2: what is left after two fractions of the whole. */
 const sf: Maker = (rnd) => {
-  const [A] = who(rnd), { a, b, c, d, n, l } = re(() => { const b = pick(rnd, [2, 3, 4, 5, 6, 8]), d = pick(rnd, [3, 4, 5, 6, 8, 10]), a = int(rnd, 1, b - 1), c = int(rnd, 1, d - 1), n = 10 * int(rnd, 3, 40), l = n * (1 - a / b - c / d); return b !== d && gcd(a, b) === 1 && gcd(c, d) === 1 && a / b + c / d < 0.95 && isI(n * a / b) && isI(n * c / d) && isI(l) && l > 7 ? { a, b, c, d, n, l: clean(l) } : undefined; });
+  const A = who(rnd), { a, b, c, d, n, l } = re(() => { const b = pick(rnd, [2, 3, 4, 5, 6, 8]), d = pick(rnd, [3, 4, 5, 6, 8, 10]), a = int(rnd, 1, b - 1), c = int(rnd, 1, d - 1), n = 10 * int(rnd, 3, 40), l = n * (1 - a / b - c / d); return b !== d && gcd(a, b) === 1 && gcd(c, d) === 1 && a / b + c / d < 0.95 && isI(n * a / b) && isI(n * c / d) && isI(l) && l > 7 ? { a, b, c, d, n, l: clean(l) } : undefined; });
   const f = clean(a / b + c / d), g = clean(1 - f);
   return xn(rnd, `${A} spends ${a}/${b} of the money on a game and ${c}/${d} of the money on a gift. ${usd(l)} are left. How much money was it at first?`, n, [
     [l / f, `${usd(l)} are what is left, not what ${A} spends.`], [l / (1 - a / b), `The gift is missing: ${c}/${d} of the money is gone, too.`], [l / (1 - c / d), `The game is missing: ${a}/${b} of the money is gone, too.`], [l / ((1 - a / b) * (1 - c / d)), "Both fractions are taken from all the money, not one from the rest."], [l * (1 + f), `The fractions are taken from all the money, not from ${usd(l)}.`], [n - l, "That is what the game and the gift cost together."],
@@ -87,7 +87,7 @@ const wp: Maker = (rnd) => {
 };
 /** 5.3.4: a coupon, a part of the price, and shipping. */
 const pf: Maker = (rnd) => {
-  const A = who(rnd)[0], [t, lo, hi] = pick(rnd, [["jacket", 60, 240], ["tent", 90, 400], ["desk", 90, 500], ["guitar", 100, 600], ["backpack", 40, 110]] as const), { a, b, c, s, p } = re(() => { const b = pick(rnd, [3, 4, 5, 6, 8]), a = int(rnd, 1, b - 1), c = pick(rnd, [5, 8, 10, 12, 15, 20]), s = int(rnd, 4, 14), p = int(rnd, lo, hi); return gcd(a, b) === 1 && a / b >= 0.4 && isI(((p - c) * a) / b) && s !== c ? { a, b, c, s, p } : undefined; }), m = ((p - c) * a) / b, T = m + s;
+  const A = who(rnd), [t, lo, hi] = pick(rnd, [["jacket", 60, 240], ["tent", 90, 400], ["desk", 90, 500], ["guitar", 100, 600], ["backpack", 40, 110]] as const), { a, b, c, s, p } = re(() => { const b = pick(rnd, [3, 4, 5, 6, 8]), a = int(rnd, 1, b - 1), c = pick(rnd, [5, 8, 10, 12, 15, 20]), s = int(rnd, 4, 14), p = int(rnd, lo, hi); return gcd(a, b) === 1 && a / b >= 0.4 && isI(((p - c) * a) / b) && s !== c ? { a, b, c, s, p } : undefined; }), m = ((p - c) * a) / b, T = m + s;
   return xn(rnd, `A coupon takes ${usd(c)} off the price of a ${t}. Then ${A} pays only ${a}/${b} of this price, and ${usd(s)} for shipping. That is ${usd(T)} in all. How much did the ${t} cost at first?`, p, [
     [(m * b) / a, `The ${usd(c)} of the coupon are missing.`], [(T * b) / a + c, `The ${usd(s)} for shipping must be taken away first.`], [(m * b) / a - c, `The coupon took ${usd(c)} off. So add them to go back.`], [((T + s) * b) / a + c, `The shipping was added. So take ${usd(s)} away to go back.`], [(m * a) / b + c, `Multiply by the reciprocal, ${b}/${a}.`], [((m + c) * b) / a, `The coupon came first, so go back to it last.`],
   ], `${usd(T)} ${M} ${usd(s)} = ${usd(m)}. That is ${a}/${b} of the price after the coupon: ${usd(m)} ${X} ${b}/${a} = ${usd(p - c)}. ${usd(p - c)} + ${usd(c)} = ${usd(p)}.`, { f: usd, u: p >= 200 ? 10 : 5 });
@@ -173,7 +173,7 @@ const io: Maker = (rnd) => {
 };
 /** 5.6.1: how many guests, if money must be left? */
 const i2: Maker = (rnd) => {
-  const [A] = who(rnd), { m, f, g, l, r } = re(() => { const m = 10 * int(rnd, 12, 60), f = int(rnd, 20, 80), g = int(rnd, 6, 19), l = 5 * int(rnd, 2, 10), r = Math.floor((m - f - l) / g); return r >= 6 && r <= 40 && (m - f - l) % g ? { m, f, g, l, r } : undefined; }), F = (x: number) => Math.floor(x / g);
+  const A = who(rnd), { m, f, g, l, r } = re(() => { const m = 10 * int(rnd, 12, 60), f = int(rnd, 20, 80), g = int(rnd, 6, 19), l = 5 * int(rnd, 2, 10), r = Math.floor((m - f - l) / g); return r >= 6 && r <= 40 && (m - f - l) % g ? { m, f, g, l, r } : undefined; }), F = (x: number) => Math.floor(x / g);
   return xn(rnd, `${A} has ${usd(m)} for a party. The room costs ${usd(f)}, and each guest costs ${usd(g)}. At least ${usd(l)} must be left. What is the greatest number of guests?`, r, [
     [r + 1, `For ${r + 1} guests, only ${usd(m - f - (r + 1) * g)} are left.`], [F(m - f), `At least ${usd(l)} must be left.`], [F(m - l), `The room costs ${usd(f)}, too.`], [F(m), `The room and the ${usd(l)} are missing.`], [F(m - f + l), `The ${usd(l)} must be left. They cannot be spent.`], [r - 1, `${r} guests are possible, too: ${usd(m - f - r * g)} are left.`],
   ], `${m} ${M} ${f} ${M} ${g}n ≥ ${l}, so ${g}n ≤ ${m - f - l}. ${g} ${X} ${r} = ${g * r}, and ${g} ${X} ${r + 1} = ${g * (r + 1)} is too much. The greatest number is ${r}.`, { int: true });

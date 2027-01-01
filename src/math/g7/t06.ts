@@ -7,11 +7,14 @@
 // measured in interquartile ranges and in mean absolute deviations (MAD). Metric and US, each with its own numbers: 6.2.3, 6.3.1 and
 // 6.4.1. Pictures: `bplot`, `dplot` (with `two`: plots A and B over the same numbers), `bars`, `freq`. ====
 import { type GkChapter, int, pick, type Rnd, shuffled } from "../gk";
-import type { IntroPart, Level } from "../course";
+import type { Level } from "../course";
 import type { DPlot } from "../../render/art-stat";
-import { alt, cm, D, form, gcd, I, M, makers, NB, re, type TCand, who, X } from "./shared";
+import { alt, cm, D, form, gcd, M, NB, re, type TCand, who, X } from "./shared";
 import { and, big, type Box, bx, type Cx, dots, dp, five, J, list, mad, mean, meanW, med, medW, mix, mode, other, span, srt, sum, uniq, W5 } from "../g6/t08";
 import { cap, F, half, isInt, type NC, nu } from "../g6/t05";
+import { builder } from "./build";
+import { EXTRA6 } from "./extra06";
+import { INTRO6 } from "./intro06";
 import { type Ex, nd, pickQ, Q6, retry, some } from "./t02";
 
 type L = number[];
@@ -163,7 +166,7 @@ const BD: [string, string, string][] = [["bulbs", "do not work", "A store"], ["e
 const esF = retry((r, l) => {
   const [o, bad, W] = pick(r, BD), n = pick(r, [20, 25, 40, 50, 60, 80]), b = int(r, 1, 9), g = n - b, m = int(r, 6, 40), need = g * m, v = n * m;
   if (b / n > 0.25 || gcd(b, n) > 1 && b > 5) return undefined;
-  return nu(r, l, `In a random sample of ${n} ${o}, ${b} ${b === 1 ? bad.replace("do not", "does not").replace("are", "is").replace("have", "has") : bad}. ${W} needs ${cm(need)} good ${o}. ${form(r, `About how many ${o} should be ordered?`, `How many ${o} would you order?`)}`, v, [[need, `Then some of the ${cm(need)} ${o} would be bad.`], [need + b, `The sample has ${b} bad ones, but the order has more.`], [b * m, `Those are the bad ${o} only.`], [need - b * m, `Order more than ${cm(need)}, not fewer.`], [v + b * m, "That adds the bad ones twice."], [need + n, "Do not add the sample. Look at the part that is good."], [need * 2, "So many are not needed."]], `${g} of ${n} are good. ${cm(need)} ${D} ${g} = ${m}, and ${m} ${X} ${n} = ${cm(v)}.`);
+  return nu(r, l, `In a random sample of ${n} ${o}, ${b} ${b === 1 ? bad.replace("do not", "does not").replace("are", "is").replace("have", "has") : bad}. ${W} needs ${cm(need)} good ${o}. ${form(r, `About how many ${o} should be ordered?`, `How many ${o} would you order?`)}`, v, [[need, `Then some of the ${cm(need)} ${o} would be bad.`], [need + b, `The sample has ${b} bad ${b === 1 ? "one" : "ones"}, but the order has more.`], [b * m, `Those are the bad ${o} only.`], [need - b * m, `Order more than ${cm(need)}, not fewer.`], [v + b * m, "That adds the bad ones twice."], [need + n, "Do not add the sample. Look at the part that is good."], [need * 2, "So many are not needed."]], `${g} of ${n} are good. ${cm(need)} ${D} ${g} = ${m}, and ${m} ${X} ${n} = ${cm(v)}.`);
 });
 
 // ======================= 6.2.2: charts and graphs to find mean, median, mode, and range =======================
@@ -246,7 +249,7 @@ const bxF2 = retry((r, l) => {
 });
 
 // ======================= 6.2.4: inferences from multiple samples =======================
-const MS: [string, string][] = [["students", "books read in a year"], ["days", "visitors"], ["boxes", "good eggs"], ["games", "points"], ["trees", "nests"], ["classes", "students on time"]];
+const MS: [string, string][] = [["students", "emails in a week"], ["days", "visitors"], ["boxes", "good eggs"], ["games", "points"], ["trees", "apples"], ["classes", "students on time"]];
 const miA = retry((r, l) => {
   const [es, o] = pick(r, MS), k = pick(r, [3, 4, 4, 5]), lo = int(r, 9, 40), x = list(r, k, lo, lo + 8), m = mean(x), n = 5 * int(r, 3, 12);
   if (!ten(m) || uniq(x).length < 3 || abs(m - med(x)) < 0.3) return undefined;
@@ -412,18 +415,8 @@ const QZ = {
   cg: Q6(cgA, cgB, cgC, cgD, cgE, cgF), bx: Q6(bxA, bxB, bxC, bxD, bxE, alt(bxF1, bxF2)), mi: Q6(miA, miB, miC, miD, miE, alt(miF1, miF2)),
   ps: Q6(psA, psB, psC, psD, alt(psE1, psE2), psF), cb: Q6(cbA, cbB, cbC, cbD, cbE, cbF), cd: Q6(cdA, cdB, cdC, cdD, cdE, cdF),
 };
-const IM: Record<keyof typeof QZ, IntroPart[]> = {
-  pp: I("The whole and a part", "The population is the whole group that you want to know about. It can be people, but also books, trees or bulbs. A sample is a part of the population that you really ask, count or test. You use a sample when the population is very large, or when a test spoils the things. A small group you can ask as a whole. What you see in a sample is an estimate for the population, never a sure result. To see how large a sample is, divide it by the population and write a percent.", "A town has 90,000 people, and 450 of them are asked. The sample is 450 ÷ 90,000 = 0.005 of the population, or **0.5%**."),
-  rb: I("A fair picture", "A sample is representative if it looks like a small picture of the population: each group has the same part in it. The best way to get one is chance. In a random sample, everyone in the population has the same chance to be picked, by a computer or from a box with all names. A sample is biased if some have a better chance than others: only friends, only one place, only people who want to answer. A biased sample leads to one side, and it does not help to make it larger.", "If 900 of 1,500 people are adults, that is 60%. So a representative sample of 250 people has **150** adults."),
-  es: I("From the sample to all", "A random sample is like the population, only smaller. So the parts are about the same. Divide the population by the sample to see how many times larger it is, and multiply the number in the sample by it. Or find the percent in the sample, and take the same percent of the population. If the sample has a list of numbers, find the mean first, and multiply it by the number of all. Never add or subtract the difference between sample and population. The result is an estimate.", "18 of 200 people in a sample have a boat. The state has 500,000 people, 2,500 times as many: 2,500 × 18 = **45,000**."),
-  cg: I("Read first, then calculate", "A chart shows the data, and you find the numbers in it. Read each bar at the scale. In a dot plot, every dot is one number. In a frequency table, the second row tells how often each number comes. Then use the numbers: the mean is the sum divided by how many there are, the median is the middle one in order, the mode comes most often, and the range is the greatest minus the least. If a bar is missing and you know the mean, find the sum of all bars first.", "Four bars of 100, 120, 150, and 190 have the sum 560, so the mean is 560 ÷ 4 = **140**."),
-  bx: I("A sample in five numbers", "A box plot shows the least number, the first quartile, the median, the third quartile, and the greatest number of a sample. They cut the sample into four parts with about one quarter of the data each. If the sample is random, the same is true for the population: about one quarter of all lies in each part. The box is the middle half, and its length is the interquartile range. A box plot does not show how many numbers there are, and it does not show the mean.", "If the box of a sample goes from 300 to 437, the interquartile range is 437 − 300 = **137**, and about half of all lie between these numbers."),
-  mi: I("More samples, better estimates", "Two random samples of the same population are almost never the same: chance picks others each time. So one sample can be a little off. Take several, and see how far apart their results are. If they lie close together, you can trust them. For the best estimate, use all of them. If the samples are equally large, take the mean of their results. If they are not, put them together into one large sample first. Large samples vary less than small ones, but only if they are random.", "Samples of 4,000 people have 2,100, 2,300, and 2,500 yes answers. The mean is 6,900 ÷ 3 = **2,300**, so about 57.5% say yes."),
-  ps: I("Count what you cannot count", "How many fish live in a lake? Catch some, mark them, and let them go. When they have mixed with the others, catch some again. The part with a mark is about the same in the second catch and in the whole lake. That gives a proportion: marked over all in the lake equals marked over all in the catch. The same way works for beans in a jar. It is only a good estimate if the marks stay on, and if all have the same chance to be caught.", "150 fish are marked. Later, 5 of 200 have a mark, that is one of 40. So there are about 40 × 150 = **6,000** fish."),
-  cb: I("Two boxes, two populations", "Two box plots of random samples help you to compare two populations. Start with the center: the greater median tells which group usually has the greater numbers. Then look at the spread: a short box means that the numbers vary less. If the plots overlap, the sentence is not true for all, only usually. To see if a difference is large, divide the difference of the medians by the interquartile range. If the result is 2 or more, the two groups are clearly different.", "Medians 260 and 440, both boxes 120 long: 440 − 260 = 180, and 180 ÷ 120 = 1.5. The medians are 1.5 interquartile ranges apart."),
-  cd: I("Dots side by side", "Two dot plots over the same numbers show two samples at once. Compare the centers with the means or the medians, and the spread with the ranges. If one plot stands farther to the right, its population usually has the greater numbers. Dots over the same numbers are the overlap. The mean absolute deviation, MAD for short, tells how far the numbers are from their mean on average. Divide the difference of the means by the MAD: the more MADs, the clearer the difference.", "The means are 130 and 154, and both MADs are 15. 154 − 130 = 24, and 24 ÷ 15 = 1.6. The means are 1.6 MADs apart."),
-};
-const { CH, CU } = makers(QZ, IM);
+let JJ = 0;
+const { CH, CU } = builder({ T: QZ, ...INTRO6, extra: EXTRA6, stride: () => (JJ = (JJ % 10) + 1) });
 export const CHAPTERS: GkChapter[] = [
   CH("6.1.1", "pp"), CH("6.1.2", "rb"), CH("6.2.1", "es"), CH("6.2.2", "cg"), CU("6.2.3", "bx"), CH("6.2.4", "mi"), CH("6.2.5", "ps"), CU("6.3.1", "cb"), CU("6.4.1", "cd"),
 ];

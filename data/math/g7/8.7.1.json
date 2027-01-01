@@ -6,12 +6,63 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "What does the cut look like?",
-      "text": "If you cut a solid with one straight cut, you see a flat shape: the cross section. Parallel to the base, a prism or a cylinder shows its base again, in the same size. A pyramid or a cone shows its base, but smaller, the nearer to the tip the smaller. Straight down through the tip, a pyramid or a cone shows a triangle. Every cut through a sphere is a circle. A cut has one side for each flat face it goes through, so a solid with 6 faces has cuts with 6 sides at most."
+      "heading": "Look at the cut",
+      "text": "If you cut a solid with one straight cut, you see a flat shape: the **cross section**."
     },
     {
-      "heading": "Example",
-      "text": "Halfway up a pyramid whose base has sides of 1,800 units, the cut has sides of **900** units."
+      "heading": "Example 1: Parallel to the base",
+      "text": "- Prism or cylinder: the base again, in the same size\n- Pyramid or cone: the base again, but **smaller**",
+      "kind": "example",
+      "pic": {
+        "kind": "slice",
+        "s": "pyr4",
+        "cut": "flat"
+      }
+    },
+    {
+      "heading": "Example 2: Straight down through the tip",
+      "text": "A pyramid or a cone shows a triangle. A cylinder cut straight down through the middle shows a rectangle.",
+      "kind": "example",
+      "pic": {
+        "kind": "slice",
+        "s": "cone",
+        "cut": "up"
+      }
+    },
+    {
+      "heading": "Example 3: A sphere",
+      "text": "Every cut through a sphere is a circle. The cut through the center is the largest one.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: How many sides can it have?",
+      "text": "A cut has one side for each flat face it goes through. A cube has 6 faces. So its cuts have 3, 4, 5 or 6 sides, and never 7.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: How large is the cut?",
+      "text": "The sides of a pyramid's base are 1,800 units long. Halfway up, the cut has sides of half the length: **900** units. What counts is the distance from the **tip**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: The area of the cut",
+      "text": "A square pyramid is 100 units high, and the sides of its base are 70 units long. It is cut parallel to the base, 40 units above the base. What is the area of the cross section?\n1. From the tip to the cut: 100 − 40 = 60 units.\n2. 60/100 = 3/5 of the height. So each side of the cut is 3/5 of 70: 42 units.\n3. The cut is a square: 42 × 42 = **1,764** square units.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "40 units above the base is not 40 units from the tip. Always count from the tip.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Near the base, the cut is almost as large as the base. Near the tip, it is very small.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Prism, cylinder: all cuts parallel to the base are equal.\n- Pyramid, cone: they get smaller toward the tip.\n- Sphere: always a circle.\n- Each flat face gives the cut one side.",
+      "kind": "sum"
     }
   ],
   "sets": [

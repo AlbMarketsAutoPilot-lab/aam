@@ -6,12 +6,64 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Pi times radius squared",
-      "text": "The area of a circle is π times the radius times the radius. If the diameter is given, take half of it first. Only the radius is multiplied by itself, not π. The answer has square units. An exact answer keeps the sign π. To go back from the area, divide by π and look for the number that gives the result when it is multiplied by itself. For a ring, find both circles and subtract. For a circle in a square, the side of the square is the diameter."
+      "heading": "Inside the circle",
+      "text": "The **area** of a circle:\nπ × radius × radius"
     },
     {
-      "heading": "Example",
-      "text": "Radius 100 units: 3.14 × 100 × 100 = **31,400** square units."
+      "heading": "Example 1: From the radius",
+      "text": "Radius 100 meters: 3.14 × 100 × 100 = **31,400** square meters.",
+      "kind": "example",
+      "pic": {
+        "kind": "circ",
+        "s": "full",
+        "q": [
+          100
+        ],
+        "t": [
+          "r"
+        ],
+        "by": "r"
+      }
+    },
+    {
+      "heading": "Example 2: From the diameter",
+      "text": "Diameter 120 centimeters: take half first, 60. 3.14 × 60 × 60 = **11,304** square centimeters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Exact, with π",
+      "text": "Radius 50 meters: 50 × 50 = 2,500. So the area is exactly **2,500π** square meters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Back to the radius",
+      "text": "The area is 7,850 square meters. 7,850 ÷ 3.14 = 2,500. Which number times itself is 2,500? It is 50. So the radius is 50 meters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A ring",
+      "text": "The outer radius is 100 meters, and the inner one is 90 meters. 31,400 − 25,434 = **5,966** square meters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Four circles from a square",
+      "text": "From a square sheet of metal with sides of 80 centimeters, four equal circles are cut out, as large as possible. How many square centimeters of metal are left?\n1. Two circles fit next to each other. So each diameter is 80 ÷ 2 = 40 centimeters, and the radius is 20 centimeters.\n2. One circle: 3.14 × 20 × 20 = 1,256 square centimeters. Four: 5,024 square centimeters.\n3. The square: 80 × 80 = 6,400 square centimeters.\n4. 6,400 − 5,024 = **1,376** square centimeters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Only the **radius** is multiplied by itself, not π. And never use the diameter in place of the radius: the result is 4 times too large.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "The circle covers a little more than three quarters of the square around it.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Area = π × radius × radius, in square units.\n- Diameter given: take half first.\n- Ring: outer circle minus inner circle.\n- Back: divide by π, and look for the number times itself.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -104,20 +156,20 @@
         {
           "level": "medium",
           "points": 3,
-          "question": "The radius of a circle is 28 meters. What is its area, in square meters? Use 22/7 for π.",
+          "question": "The radius of a round mirror is 28 centimeters. What is its area, in square centimeters? Use 22/7 for π.",
           "answer": "2,464",
           "wrong": [
             {
-              "option": "17,248",
-              "text": "Divide by 7, too. 22/7 × 28 × 28 = 2,464."
+              "option": "784",
+              "text": "The factor π is missing. 22/7 × 28 × 28 = 2,464."
+            },
+            {
+              "option": "1,232",
+              "text": "That is only half of the circle. 22/7 × 28 × 28 = 2,464."
             },
             {
               "option": "4,928",
               "text": "That is twice the area. 22/7 × 28 × 28 = 2,464."
-            },
-            {
-              "option": "9,856",
-              "text": "Multiply the radius by itself, not the diameter. 22/7 × 28 × 28 = 2,464."
             }
           ],
           "right": "2,464. 22/7 × 28 × 28 = 2,464."
@@ -125,54 +177,54 @@
         {
           "level": "hard",
           "points": 6,
-          "question": "The area of a circle is 1,519.76 square meters. What is its radius, in meters? Use 3.14 for π.",
-          "answer": "22",
+          "question": "The area of a circle is 2,826 square centimeters. What is its diameter, in centimeters? Use 3.14 for π.",
+          "answer": "60",
           "wrong": [
             {
-              "option": "21",
-              "text": "Check: then the area is 1,384.74. 1,519.76 ÷ 3.14 = 484, and 22 × 22 = 484, so the radius is 22."
+              "option": "30",
+              "text": "That is the radius. 2,826 ÷ 3.14 = 900, and 30 × 30 = 900, so the radius is 30 and the diameter 60."
             },
             {
-              "option": "23",
-              "text": "Check: then the area is 1,661.06. 1,519.76 ÷ 3.14 = 484, and 22 × 22 = 484, so the radius is 22."
+              "option": "59",
+              "text": "Check: then the area is 2,732.585. 2,826 ÷ 3.14 = 900, and 30 × 30 = 900, so the radius is 30 and the diameter 60."
             },
             {
-              "option": "484",
-              "text": "Which number times itself is 484? 1,519.76 ÷ 3.14 = 484, and 22 × 22 = 484, so the radius is 22."
+              "option": "50",
+              "text": "That is 10 too little. 2,826 ÷ 3.14 = 900, and 30 × 30 = 900, so the radius is 30 and the diameter 60."
             }
           ],
-          "right": "22. 1,519.76 ÷ 3.14 = 484, and 22 × 22 = 484, so the radius is 22."
+          "right": "60. 2,826 ÷ 3.14 = 900, and 30 × 30 = 900, so the radius is 30 and the diameter 60."
         },
         {
           "level": "hard",
           "points": 6,
           "question": "Area of the blue ring, in square centimeters? Use 3.14 for π.",
-          "answer": "1,139.82",
+          "answer": "216.66",
           "wrong": [
             {
-              "option": "379.94",
-              "text": "That is only the white circle. Large circle: 3.14 × 22 × 22 = 1,519.76. White circle: 3.14 × 11 × 11 = 379.94. 1,519.76 − 379.94 = 1,139.82."
+              "option": "69",
+              "text": "The factor π is missing. Large circle: 3.14 × 13 × 13 = 530.66. White circle: 3.14 × 10 × 10 = 314. 530.66 − 314 = 216.66."
             },
             {
-              "option": "363",
-              "text": "The factor π is missing. Large circle: 3.14 × 22 × 22 = 1,519.76. White circle: 3.14 × 11 × 11 = 379.94. 1,519.76 − 379.94 = 1,139.82."
+              "option": "433.32",
+              "text": "That is twice as much. Large circle: 3.14 × 13 × 13 = 530.66. White circle: 3.14 × 10 × 10 = 314. 530.66 − 314 = 216.66."
             },
             {
-              "option": "69.08",
-              "text": "That is the difference of the two circumferences. Large circle: 3.14 × 22 × 22 = 1,519.76. White circle: 3.14 × 11 × 11 = 379.94. 1,519.76 − 379.94 = 1,139.82."
+              "option": "530.66",
+              "text": "The white circle is not part of the ring. Large circle: 3.14 × 13 × 13 = 530.66. White circle: 3.14 × 10 × 10 = 314. 530.66 − 314 = 216.66."
             }
           ],
-          "right": "1,139.82. Large circle: 3.14 × 22 × 22 = 1,519.76. White circle: 3.14 × 11 × 11 = 379.94. 1,519.76 − 379.94 = 1,139.82.",
+          "right": "216.66. Large circle: 3.14 × 13 × 13 = 530.66. White circle: 3.14 × 10 × 10 = 314. 530.66 − 314 = 216.66.",
           "pic": {
             "kind": "circ",
             "s": "ring",
             "q": [
-              22,
-              11
+              13,
+              10
             ],
             "t": [
-              "22 cm",
-              "11 cm"
+              "13 cm",
+              "10 cm"
             ]
           }
         }
@@ -182,12 +234,64 @@
   "us": {
     "intro": [
       {
-        "heading": "Pi times radius squared",
-        "text": "The area of a circle is π times the radius times the radius. If the diameter is given, take half of it first. Only the radius is multiplied by itself, not π. The answer has square units. An exact answer keeps the sign π. To go back from the area, divide by π and look for the number that gives the result when it is multiplied by itself. For a ring, find both circles and subtract. For a circle in a square, the side of the square is the diameter."
+        "heading": "Inside the circle",
+        "text": "The **area** of a circle:\nπ × radius × radius"
       },
       {
-        "heading": "Example",
-        "text": "Radius 100 units: 3.14 × 100 × 100 = **31,400** square units."
+        "heading": "Example 1: From the radius",
+        "text": "Radius 200 feet: 3.14 × 200 × 200 = **125,600** square feet.",
+        "kind": "example",
+        "pic": {
+          "kind": "circ",
+          "s": "full",
+          "q": [
+            100
+          ],
+          "t": [
+            "r"
+          ],
+          "by": "r"
+        }
+      },
+      {
+        "heading": "Example 2: From the diameter",
+        "text": "Diameter 140 inches: take half first, 70. 3.14 × 70 × 70 = **15,386** square inches.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: Exact, with π",
+        "text": "Radius 30 feet: 30 × 30 = 900. So the area is exactly **900π** square feet.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: Back to the radius",
+        "text": "The area is 11,304 square feet. 11,304 ÷ 3.14 = 3,600. Which number times itself is 3,600? It is 60. So the radius is 60 feet.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: A ring",
+        "text": "The outer radius is 100 feet, and the inner one is 80 feet. 31,400 − 20,096 = **11,304** square feet.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 6: Four circles from a square",
+        "text": "From a square sheet of metal with sides of 160 inches, four equal circles are cut out, as large as possible. How many square inches of metal are left?\n1. Two circles fit next to each other. So each diameter is 160 ÷ 2 = 80 inches, and the radius is 40 inches.\n2. One circle: 3.14 × 40 × 40 = 5,024 square inches. Four: 20,096 square inches.\n3. The square: 160 × 160 = 25,600 square inches.\n4. 25,600 − 20,096 = **5,504** square inches.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "Only the **radius** is multiplied by itself, not π. And never use the diameter in place of the radius: the result is 4 times too large.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "The circle covers a little more than three quarters of the square around it.",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Area = π × radius × radius, in square units.\n- Diameter given: take half first.\n- Ring: outer circle minus inner circle.\n- Back: divide by π, and look for the number times itself.",
+        "kind": "sum"
       }
     ],
     "sets": [
@@ -280,20 +384,20 @@
           {
             "level": "medium",
             "points": 3,
-            "question": "The diameter of a round window is 70 inches. What is its area, in square inches? Use 22/7 for π.",
+            "question": "The diameter of a round sign is 70 inches. What is its area, in square inches? Use 22/7 for π.",
             "answer": "3,850",
             "wrong": [
               {
-                "option": "1,225",
-                "text": "The factor π is missing. The radius is 35. 22/7 × 35 × 35 = 3,850."
+                "option": "7,700",
+                "text": "That is twice the area. The radius is 35. 22/7 × 35 × 35 = 3,850."
               },
               {
-                "option": "1,925",
-                "text": "That is only half of the circle. The radius is 35. 22/7 × 35 × 35 = 3,850."
+                "option": "26,950",
+                "text": "Divide by 7, too. The radius is 35. 22/7 × 35 × 35 = 3,850."
               },
               {
-                "option": "220",
-                "text": "That is the circumference. The radius is 35. 22/7 × 35 × 35 = 3,850."
+                "option": "15,400",
+                "text": "Multiply the radius by itself, not the diameter. The radius is 35. 22/7 × 35 × 35 = 3,850."
               }
             ],
             "right": "3,850. The radius is 35. 22/7 × 35 × 35 = 3,850."
@@ -301,41 +405,41 @@
           {
             "level": "hard",
             "points": 6,
-            "question": "The area of a circle is 78.5 square feet. How many feet long is its diameter? Use 3.14 for π.",
-            "answer": "10",
+            "question": "The area of a circle is 2,826 square feet. How many feet long is its radius? Use 3.14 for π.",
+            "answer": "30",
             "wrong": [
               {
-                "option": "11",
-                "text": "Check: then the area is 94.985. 78.5 ÷ 3.14 = 25, and 5 × 5 = 25, so the radius is 5 and the diameter 10."
+                "option": "29",
+                "text": "Check: then the area is 2,640.74. 2,826 ÷ 3.14 = 900, and 30 × 30 = 900, so the radius is 30."
               },
               {
-                "option": "25",
-                "text": "Which number times itself is 25? 78.5 ÷ 3.14 = 25, and 5 × 5 = 25, so the radius is 5 and the diameter 10."
+                "option": "60",
+                "text": "That is the diameter. 2,826 ÷ 3.14 = 900, and 30 × 30 = 900, so the radius is 30."
               },
               {
-                "option": "12.5",
-                "text": "Do not take half: look for the number that is multiplied by itself. 78.5 ÷ 3.14 = 25, and 5 × 5 = 25, so the radius is 5 and the diameter 10."
+                "option": "450",
+                "text": "Do not take half: look for the number that is multiplied by itself. 2,826 ÷ 3.14 = 900, and 30 × 30 = 900, so the radius is 30."
               }
             ],
-            "right": "10. 78.5 ÷ 3.14 = 25, and 5 × 5 = 25, so the radius is 5 and the diameter 10."
+            "right": "30. 2,826 ÷ 3.14 = 900, and 30 × 30 = 900, so the radius is 30."
           },
           {
             "level": "hard",
             "points": 6,
-            "question": "Area of the blue ring, in square feet? Use 3.14 for π.",
+            "question": "Area of the blue ring, in square inches? Use 3.14 for π.",
             "answer": "401.92",
             "wrong": [
               {
-                "option": "50.24",
-                "text": "Square each radius first, and then subtract. Large circle: 3.14 × 18 × 18 = 1,017.36. White circle: 3.14 × 14 × 14 = 615.44. 1,017.36 − 615.44 = 401.92."
+                "option": "1,017.36",
+                "text": "The white circle is not part of the ring. Large circle: 3.14 × 18 × 18 = 1,017.36. White circle: 3.14 × 14 × 14 = 615.44. 1,017.36 − 615.44 = 401.92."
               },
               {
-                "option": "128",
-                "text": "The factor π is missing. Large circle: 3.14 × 18 × 18 = 1,017.36. White circle: 3.14 × 14 × 14 = 615.44. 1,017.36 − 615.44 = 401.92."
+                "option": "803.84",
+                "text": "That is twice as much. Large circle: 3.14 × 18 × 18 = 1,017.36. White circle: 3.14 × 14 × 14 = 615.44. 1,017.36 − 615.44 = 401.92."
               },
               {
-                "option": "25.12",
-                "text": "That is the difference of the two circumferences. Large circle: 3.14 × 18 × 18 = 1,017.36. White circle: 3.14 × 14 × 14 = 615.44. 1,017.36 − 615.44 = 401.92."
+                "option": "1,632.8",
+                "text": "Subtract the white circle, do not add it. Large circle: 3.14 × 18 × 18 = 1,017.36. White circle: 3.14 × 14 × 14 = 615.44. 1,017.36 − 615.44 = 401.92."
               }
             ],
             "right": "401.92. Large circle: 3.14 × 18 × 18 = 1,017.36. White circle: 3.14 × 14 × 14 = 615.44. 1,017.36 − 615.44 = 401.92.",
@@ -347,8 +451,8 @@
                 14
               ],
               "t": [
-                "18 ft",
-                "14 ft"
+                "18 in.",
+                "14 in."
               ]
             }
           }

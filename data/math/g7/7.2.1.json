@@ -6,12 +6,53 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Good outcomes over all outcomes",
-      "text": "If all outcomes are equally likely, the probability of an event is the number of outcomes that fit, divided by the number of all outcomes. Do not divide by the outcomes that do not fit. Write the fraction in simplest form. For \"not\", count the outcomes that do not fit, or subtract from 1. The probabilities of all possible results add to 1, so you can find a missing one. If you know the probability, you can also find a missing number: think of equal parts."
+      "heading": "Count what fits",
+      "text": "If all **outcomes** are equally likely, the probability of an event is\noutcomes that fit ÷ all outcomes."
     },
     {
-      "heading": "Example",
-      "text": "A box has 34 pens, and 14 of them are black. The probability of black is 14/34 = **7/17**, and of another color 10/17."
+      "heading": "Example 1: Pens in a box",
+      "text": "A box has 34 pens, and 14 of them are black. The probability of black is 14/34 = **7/17**. Another color: 20/34 = 10/17.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Numbers on cards",
+      "text": "Cards show the numbers from 1 to 60. Which ones are multiples of 11? 11, 22, 33, 44 and 55: 5 cards. 5/60 = **1/12**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Letters",
+      "text": "In the word MISSISSIPPI, there are 11 letters, and 4 of them are S. The probability of an S is 4/11. Count a letter each time it comes.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: What is missing?",
+      "text": "All results together have the probability 1. Red 35% and green 1/4, and the rest is blue: 1/4 is 25%, so blue has 100% − 35% − 25% = 40%.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: From the probability to a number",
+      "text": "A bag has 60 red marbles, and the rest are blue. Blue has the probability 2/7. Then red has 5/7, and that is 60. 1/7 is 12, so there are 24 blue marbles.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Two probabilities and a number",
+      "text": "In a bag of red, green and blue marbles, red has the probability 1/4, and green has 2/5. There are 21 blue marbles. How many red marbles are there?\n1. Red and green: 1/4 + 2/5 = 5/20 + 8/20 = 13/20.\n2. Blue: 1 − 13/20 = 7/20. That is 21 marbles.\n3. 1/20 is 3 marbles, so there are 60 in all.\n4. Red: 1/4 of 60 is **15**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Divide by **all** outcomes, not by the ones that do not fit. 14 black and 20 other pens: 14/34, not 14/20.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Add all the probabilities. The sum must be 1.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Fits ÷ all, in simplest form.\n- \"Not\": 1 minus the probability.\n- All results together: 1.\n- If a probability and a number are known, find one equal part first.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -20,44 +61,44 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "A bag has 12 blue, 15 yellow, and 9 green marbles. You take one without looking. What is the probability of blue?",
-          "answer": "1/3",
+          "question": "A bag has 13 red, 6 green, and 11 yellow marbles. You take one without looking. What is the probability of red?",
+          "answer": "13/30",
           "wrong": [
             {
-              "option": "1/4",
-              "text": "That is the probability of green. 12 of 36 marbles are blue, so it is 12/36 = 1/3."
+              "option": "13/17",
+              "text": "Divide by all 30 marbles, not by the others. 13 of 30 marbles are red, so it is 13/30."
             },
             {
-              "option": "1/36",
-              "text": "There are 12 blue marbles, not only one. 12 of 36 marbles are blue, so it is 12/36 = 1/3."
+              "option": "17/30",
+              "text": "That is the probability that it is not red. 13 of 30 marbles are red, so it is 13/30."
             },
             {
-              "option": "5/12",
-              "text": "That is the probability of yellow. 12 of 36 marbles are blue, so it is 12/36 = 1/3."
+              "option": "7/15",
+              "text": "That is 1/30 too much. 13 of 30 marbles are red, so it is 13/30."
             }
           ],
-          "right": "1/3. 12 of 36 marbles are blue, so it is 12/36 = 1/3."
+          "right": "13/30. 13 of 30 marbles are red, so it is 13/30."
         },
         {
           "level": "easy",
           "points": 1,
-          "question": "How likely is a number greater than 7? Give the probability.",
+          "question": "How likely is a number less than 3? Give the probability.",
           "answer": "2/9",
           "wrong": [
             {
               "option": "1/9",
-              "text": "That is the probability of a single number. 9 equal parts, and 2 numbers: 8, 9. So it is 2/9."
+              "text": "That is the probability of a single number. 9 equal parts, and 2 numbers: 1, 2. So it is 2/9."
             },
             {
               "option": "2/7",
-              "text": "Divide by all 9 numbers, not only by the others. 9 equal parts, and 2 numbers: 8, 9. So it is 2/9."
+              "text": "Divide by all 9 numbers, not only by the others. 9 equal parts, and 2 numbers: 1, 2. So it is 2/9."
             },
             {
               "option": "1/3",
-              "text": "7 itself is not greater than 7. 9 equal parts, and 2 numbers: 8, 9. So it is 2/9."
+              "text": "3 itself is not less than 3. 9 equal parts, and 2 numbers: 1, 2. So it is 2/9."
             }
           ],
-          "right": "2/9. 9 equal parts, and 2 numbers: 8, 9. So it is 2/9.",
+          "right": "2/9. 9 equal parts, and 2 numbers: 1, 2. So it is 2/9.",
           "pic": {
             "kind": "spin",
             "s": [
@@ -78,86 +119,86 @@
         {
           "level": "medium",
           "points": 3,
-          "question": "Cards show the whole numbers from 1 to 29. One is picked by chance. How great is the probability that the number is not a multiple of 6?",
-          "answer": "25/29",
+          "question": "Cards show the whole numbers from 1 to 19. One is picked by chance. How great is the probability that the number is not a prime number?",
+          "answer": "11/19",
           "wrong": [
             {
-              "option": "1/29",
-              "text": "That is the probability of a single card. 4 of the 29 numbers fit \"a multiple of 6\": 6, 12, 18, 24. The other 25 do not: 25/29."
+              "option": "12/19",
+              "text": "Count again: 8 cards show a prime number. 8 of the 19 numbers fit \"a prime number\": 2, 3, 5, 7, 11, 13, 17, 19. The other 11 do not: 11/19."
             },
             {
-              "option": "4/29",
-              "text": "That is the probability of a multiple of 6. 4 of the 29 numbers fit \"a multiple of 6\": 6, 12, 18, 24. The other 25 do not: 25/29."
+              "option": "8/11",
+              "text": "Divide by all 19 cards. 8 of the 19 numbers fit \"a prime number\": 2, 3, 5, 7, 11, 13, 17, 19. The other 11 do not: 11/19."
             },
             {
-              "option": "26/29",
-              "text": "Count again: 4 cards show a multiple of 6. 4 of the 29 numbers fit \"a multiple of 6\": 6, 12, 18, 24. The other 25 do not: 25/29."
+              "option": "13/19",
+              "text": "That is 2/19 too much. 8 of the 19 numbers fit \"a prime number\": 2, 3, 5, 7, 11, 13, 17, 19. The other 11 do not: 11/19."
             }
           ],
-          "right": "25/29. 4 of the 29 numbers fit \"a multiple of 6\": 6, 12, 18, 24. The other 25 do not: 25/29."
+          "right": "11/19. 8 of the 19 numbers fit \"a prime number\": 2, 3, 5, 7, 11, 13, 17, 19. The other 11 do not: 11/19."
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "Each letter of the word ENGINEER is on a card. One card is picked by chance. What is the probability of a vowel (A, E, I, O, U)?",
-          "answer": "1/2",
+          "question": "Each letter of the word PARALLELOGRAM is on a card. One card is picked by chance. How great is the probability of a vowel (A, E, I, O, U)?",
+          "answer": "5/13",
           "wrong": [
             {
-              "option": "1/4",
-              "text": "The same letter is on more than one card. Count each of them. 4 of the 8 cards show a vowel: 4/8 = 1/2."
+              "option": "3/13",
+              "text": "The same letter is on more than one card. Count each of them. 5 of the 13 cards show a vowel: 5/13."
             },
             {
-              "option": "2/13",
-              "text": "Divide by the number of cards, not by the letters of the alphabet. 4 of the 8 cards show a vowel: 4/8 = 1/2."
+              "option": "3/8",
+              "text": "Count every card. The same letter is on more than one of the 13 cards. 5 of the 13 cards show a vowel: 5/13."
             },
             {
-              "option": "2/5",
-              "text": "Count every card. The same letter is on more than one of the 8 cards. 4 of the 8 cards show a vowel: 4/8 = 1/2."
+              "option": "5/8",
+              "text": "There are 13 cards, not only 8. 5 of the 13 cards show a vowel: 5/13."
             }
           ],
-          "right": "1/2. 4 of the 8 cards show a vowel: 4/8 = 1/2."
+          "right": "5/13. 5 of the 13 cards show a vowel: 5/13."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "In a bag of yellow, blue, and red marbles, the probability of yellow is 2/7 and of blue 4/9. How likely is red? Give the probability.",
-          "answer": "17/63",
+          "question": "In a bag of green, blue, and red marbles, the probability of green is 1/4 and of blue 1/5. What is the probability of red?",
+          "answer": "11/20",
           "wrong": [
             {
-              "option": "16/63",
-              "text": "That is 1/63 too little. All three add to 1: 2/7 + 4/9 = 46/63, and 1 − 46/63 = 17/63."
+              "option": "2/9",
+              "text": "Do not add the numerators and the denominators. Find a common denominator. All three add to 1: 1/4 + 1/5 = 9/20, and 1 − 9/20 = 11/20."
             },
             {
-              "option": "5/21",
-              "text": "That is 2/63 too little. All three add to 1: 2/7 + 4/9 = 46/63, and 1 − 46/63 = 17/63."
+              "option": "9/20",
+              "text": "That is the probability of green or blue. All three add to 1: 1/4 + 1/5 = 9/20, and 1 − 9/20 = 11/20."
             },
             {
               "option": "1/3",
-              "text": "The three colors do not have the same probability. All three add to 1: 2/7 + 4/9 = 46/63, and 1 − 46/63 = 17/63."
+              "text": "The three colors do not have the same probability. All three add to 1: 1/4 + 1/5 = 9/20, and 1 − 9/20 = 11/20."
             }
           ],
-          "right": "17/63. All three add to 1: 2/7 + 4/9 = 46/63, and 1 − 46/63 = 17/63."
+          "right": "11/20. All three add to 1: 1/4 + 1/5 = 9/20, and 1 − 9/20 = 11/20."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "A bag has 25 red marbles, and the rest are blue. The probability of blue is 3/8. How many blue marbles are in the bag?",
-          "answer": "15",
+          "question": "A bag has 20 red and 6 yellow marbles. Then 10 more red marbles are put in. What is the probability of red now?",
+          "answer": "5/6",
           "wrong": [
             {
-              "option": "12",
-              "text": "The red marbles are 5 equal parts. Find one part first. The 25 red marbles are 5/8 of all. One part is 25 ÷ 5 = 5, so 3 × 5 = 15."
+              "option": "5/9",
+              "text": "The 10 new marbles are red, too. Now 20 + 10 = 30 of 26 + 10 = 36 marbles are red: 30/36 = 5/6."
             },
             {
-              "option": "3",
-              "text": "That is right only for a bag of 8 marbles. The 25 red marbles are 5/8 of all. One part is 25 ÷ 5 = 5, so 3 × 5 = 15."
+              "option": "1/6",
+              "text": "That is the probability of yellow now. Now 20 + 10 = 30 of 26 + 10 = 36 marbles are red: 30/36 = 5/6."
             },
             {
-              "option": "14",
-              "text": "That is 1 too little. The 25 red marbles are 5/8 of all. One part is 25 ÷ 5 = 5, so 3 × 5 = 15."
+              "option": "10/13",
+              "text": "That was before the 10 marbles came. Now 20 + 10 = 30 of 26 + 10 = 36 marbles are red: 30/36 = 5/6."
             }
           ],
-          "right": "15. The 25 red marbles are 5/8 of all. One part is 25 ÷ 5 = 5, so 3 × 5 = 15."
+          "right": "5/6. Now 20 + 10 = 30 of 26 + 10 = 36 marbles are red: 30/36 = 5/6."
         }
       ]
     }

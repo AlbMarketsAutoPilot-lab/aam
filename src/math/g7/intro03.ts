@@ -73,7 +73,7 @@ Before: 7 boxes. Now: 3 boxes. There are 1,200 fewer now. The change is 4 boxes,
 #example Example 6: Draw the boxes yourself
 Mei has 30% more stickers than Kai. Together they have 1,150 stickers. How many does Mei have?
 1. Kai comes after "than", so Kai's row is 100%. Draw 10 boxes of 10% for Kai.
-2. Mei has 30% more, so her row has 13 boxes.
+2. Mei has 30% more, so Mei's row has 13 boxes.
 3. Together there are 23 boxes. One box is 1,150 ÷ 23 = 50.
 4. Mei has 13 × 50 = **650** stickers.
 #watch Watch out

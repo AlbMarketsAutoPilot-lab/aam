@@ -6,12 +6,53 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Around first, then over",
-      "text": "You can find the area of a circle from the distance around it. Go through the radius. First divide the circumference by π: that is the diameter. Take half of it: that is the radius. Then multiply π by the radius and again by the radius. If the circumference is written with π, just leave π out to see the diameter. You can also go back from the area to the circumference: divide by π, find the radius, double it, and multiply by π."
+      "heading": "From the way around to the area",
+      "text": "If you know only the circumference, go through the **radius**.\n1. Divide the circumference by π: the diameter.\n2. Take half: the radius.\n3. π × radius × radius: the area."
     },
     {
-      "heading": "Example",
-      "text": "Circumference 200π units: the diameter is 200, the radius 100, and the area **10,000π** square units."
+      "heading": "Example 1: With π",
+      "text": "The circumference is 200π meters. The diameter is 200 meters, the radius 100 meters, and the area **10,000π** square meters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: With 3.14",
+      "text": "The circumference is 314 meters. 314 ÷ 3.14 = 100, so the radius is 50 meters. 3.14 × 50 × 50 = **7,850** square meters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Back to the circumference",
+      "text": "The area is 2,500π square meters. 50 × 50 = 2,500, so the radius is 50 meters. The circumference is **100π** meters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Between two circles",
+      "text": "A round path: the inner edge is 314 meters long, and the outer edge 376.8 meters. The radii are 50 and 60 meters. 11,304 − 7,850 = **3,454** square meters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Twice as long around",
+      "text": "If the circumference is twice as long, the radius is twice as long, too. Then the area is 2 × 2 = 4 times as large.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: How many bags of grass seed?",
+      "text": "A fence of 219.8 meters stands around a round lawn. One bag of grass seed is enough for 400 square meters. How many bags are needed?\n1. The diameter: 219.8 ÷ 3.14 = 70 meters. The radius: 35 meters.\n2. The area: 3.14 × 35 × 35 = 3,846.5 square meters.\n3. 3,846.5 ÷ 400 is between 9 and 10. So **10** bags are needed.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not multiply the circumference by itself. The area needs the radius.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Go back from your radius: double it, and multiply by π. You must get the circumference again.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Circumference ÷ π = diameter. Half of it = radius.\n- Then π × radius × radius.\n- From the area back: ÷ π, the number times itself, double it, × π.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -149,12 +190,53 @@
   "us": {
     "intro": [
       {
-        "heading": "Around first, then over",
-        "text": "You can find the area of a circle from the distance around it. Go through the radius. First divide the circumference by π: that is the diameter. Take half of it: that is the radius. Then multiply π by the radius and again by the radius. If the circumference is written with π, just leave π out to see the diameter. You can also go back from the area to the circumference: divide by π, find the radius, double it, and multiply by π."
+        "heading": "From the way around to the area",
+        "text": "If you know only the circumference, go through the **radius**.\n1. Divide the circumference by π: the diameter.\n2. Take half: the radius.\n3. π × radius × radius: the area."
       },
       {
-        "heading": "Example",
-        "text": "Circumference 200π units: the diameter is 200, the radius 100, and the area **10,000π** square units."
+        "heading": "Example 1: With π",
+        "text": "The circumference is 120π feet. The diameter is 120 feet, the radius 60 feet, and the area **3,600π** square feet.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: With 3.14",
+        "text": "The circumference is 628 feet. 628 ÷ 3.14 = 200, so the radius is 100 feet. 3.14 × 100 × 100 = **31,400** square feet.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: Back to the circumference",
+        "text": "The area is 1,600π square feet. 40 × 40 = 1,600, so the radius is 40 feet. The circumference is **80π** feet.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: Between two circles",
+        "text": "A round path: the inner edge is 376.8 feet long, and the outer edge 439.6 feet. The radii are 60 and 70 feet. 15,386 − 11,304 = **4,082** square feet.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: Twice as long around",
+        "text": "If the circumference is twice as long, the radius is twice as long, too. Then the area is 2 × 2 = 4 times as large.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 6: How many bags of grass seed?",
+        "text": "A fence of 345.4 feet stands around a round lawn. One bag of grass seed is enough for 1,000 square feet. How many bags are needed?\n1. The diameter: 345.4 ÷ 3.14 = 110 feet. The radius: 55 feet.\n2. The area: 3.14 × 55 × 55 = 9,498.5 square feet.\n3. 9,498.5 ÷ 1,000 is between 9 and 10. So **10** bags are needed.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "Do not multiply the circumference by itself. The area needs the radius.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Go back from your radius: double it, and multiply by π. You must get the circumference again.",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Circumference ÷ π = diameter. Half of it = radius.\n- Then π × radius × radius.\n- From the area back: ÷ π, the number times itself, double it, × π.",
+        "kind": "sum"
       }
     ],
     "sets": [
