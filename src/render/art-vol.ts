@@ -135,7 +135,7 @@ export function tree(p: Tree): string {
 // ---- Math mode M9 (Grade 5 Topic 17): integers, four quadrants, parallelograms ----
 const card17 = (W: number, H: number, say: string, s: string) => `<svg class="art qz-count" viewBox="-2 -2 ${f1(W + 6)} ${f1(H + 9)}" role="img" aria-label="${say}"><rect class="bgc" x="2" y="5" width="${f1(W)}" height="${f1(H)}" rx="10" fill="#2b124826"/><rect class="bgc" x="0" y="0" width="${f1(W)}" height="${f1(H)}" rx="10" fill="#fffaf0" ${S}/>${s}</svg>`;
 const t17 = (x: number, y: number, t: string, a = "middle", f = 19, fill = INK) => `<text x="${f1(x)}" y="${f1(y)}" text-anchor="${a}" font-size="${f}" font-weight="700" fill="${fill}" stroke="#fffaf0" stroke-width="4" paint-order="stroke" stroke-linejoin="round">${t}</text>`;
-const z17 = (n: number) => (n < 0 ? `−${-n}` : String(n));
+const z17 = (n: number): string => (n < 0 ? `−${z17(-n)}` : n < 1000 ? String(n) : n.toLocaleString("en-US"));
 // A number line of integers from `lo` to `hi`, a mark every `st`, a number at every `lab`-th mark counted from 0; `up`: it
 // stands upright. `pts`: integers with a letter. `den` (Grade 6): all numbers count parts of 1 whole (den 4: 5 is 5/4), so `lab`
 // equal to `den` writes the whole numbers only. `jp` (Grade 7): arrows above a line going across, [start, end] each; an arrow that
@@ -154,7 +154,7 @@ export function iline(p: ILine): string {
   const jp = p.jp ?? [], row: number[] = []; jp.forEach(([a, b], i) => row.push(i === 0 ? 0 : row[i - 1] + ((b > a) === (jp[i - 1][1] > jp[i - 1][0]) ? 0 : 1)));
   const u = 420 / n, W = 472, up = jp.length ? row[row.length - 1] * 23 + 4 : 0, H = 82 + up, y = 40 + up, X = (v: number) => 26 + ((v - p.lo) / p.st) * u;
   s += `<path d="M7 ${y}H${W - 7}M14 ${y - 5}l-7 5l7 5M${W - 14} ${y - 5}l7 5l-7 5" fill="none" ${S2}/>`;
-  for (let i = 0; i <= n; i++) { const v = p.lo + i * p.st, big = (v / p.st) % p.lab === 0; s += `<path d="M${f1(X(v))} ${y - (big ? 9 : 6)}V${y + (big ? 9 : 6)}" stroke="${INK}" stroke-width="${v === 0 ? 3.4 : big ? 2.2 : 1.5}"/>`; if (big) s += t17(X(v), y + 31, z17(v / e), "middle", 21); }
+  for (let i = 0; i <= n; i++) { const v = p.lo + i * p.st, big = (v / p.st) % p.lab === 0; s += `<path d="M${f1(X(v))} ${y - (big ? 9 : 6)}V${y + (big ? 9 : 6)}" stroke="${INK}" stroke-width="${v === 0 ? 3.4 : big ? 2.2 : 1.5}"/>`; if (big) { const t = z17(v / e), k = t.length > 5 ? t.length * 5.4 + 6 : 0; s += t17(Math.min(W - k, Math.max(k, X(v))), y + 31, t, "middle", 21); } }
   jp.forEach(([a, b], i) => {
     const c = [C.deep, C.red][i % 2], h = y - 21 - row[i] * 23, d = b > a ? 1 : -1, e2 = X(b) - d * 2;
     s += `<path d="M${f1(X(a))} ${row[i] && row[i] !== row[i - 1] ? h + 23 : y - 7}V${h}" stroke="${INK}" stroke-width="1.5" stroke-dasharray="4 3"/><path d="M${f1(X(b))} ${h}V${y - 7}" stroke="${INK}" stroke-width="1.5" stroke-dasharray="4 3"/>`;

@@ -115,7 +115,7 @@ const im: Maker = (rnd) => {
 /** 5.4.2: the number that is added is missing; then a new inequality. */
 const ga: Maker = (rnd) => {
   const { w, at: n, a, c, d } = re(() => { const w = pick(rnd, ALL), at = z(rnd, 1, 15), a = z(rnd, 2, 15), c = at + a, d = c + z(rnd, 3, 20); return d && c ? { w, at, a, c, d } : undefined; }), cut = d - a, r = edge(w, cut);
-  return xn(rnd, `The graph shows the solutions of x + a ${w} ${Z(c)}. What is the ${up(w) ? "least" : "greatest"} integer that makes x + a ${w} ${Z(d)} true?`, r, [
+  return xn(rnd, `The graph shows the solutions of x + a ${w} ${Z(c)}. What is the ${up(w) ? "least" : "greatest"} integer that makes x + a ${w} ${Z(d)} true?`, r, [
     SIGN(r), [open(w) ? cut : cut + (up(w) ? 1 : -1), open(w) ? `${Z(cut)} itself does not fit, because ${Z(d)} ${w} ${Z(d)} is not true.` : `${Z(cut)} itself fits, because ${Z(d)} ${w} ${Z(d)} is true.`], [d + a + (r - cut), `To get x alone, subtract a = ${Z(a)}. Do not add it.`], [edge(w, n), "That is the integer for the graph. Now use the new inequality."], [a, "That is the number a. One more step is needed."], [d, `Take a = ${Z(a)} away.`],
   ], `At the circle, both sides are equal: ${Z(n)} + a = ${Z(c)}, so a = ${Z(a)}. Then x ${add(a)} ${w} ${Z(d)}, and x ${w} ${Z(cut)}. The ${up(w) ? "least" : "greatest"} integer is ${Z(r)}.`, { ...NEG, pic: ray(rnd, w, n) });
 };
@@ -153,7 +153,7 @@ const g2: Maker = (rnd) => {
 /** 5.5.5: two inequalities with the same graph, a number is missing in each. */
 const go: Maker = (rnd) => {
   const { q, k, n, w, a } = re(() => { const o = kx(rnd), a = z(rnd, 2, 15); return o.n + a && o.k + a && Math.abs(o.k) < 10 ? { ...o, a } : undefined; }), r = a + k;
-  return xn(rnd, `The graph shows the solutions of x + a ${q} ${Z(n + a)} and also of bx ${w} ${Z(k * n)}. What is a + b?`, r, [
+  return xn(rnd, `The graph shows the solutions of x + a ${q} ${Z(n + a)} and also of bx ${w} ${Z(k * n)}. What is a + b?`, r, [
     SIGN(r), [a, "That is only a. Find b, too."], [k, "That is only b. Find a, too."], [a - k, "The question asks for the sum. Look at the signs of a and b, too."], [n + n + a + k, `At the circle, ${Z(n)} + a = ${Z(n + a)}. So subtract ${Z(n)}, do not add it.`], [k * n - n + a, `b and x are multiplied. So divide ${Z(k * n)} by ${Z(n)}.`],
   ], `At the circle, both sides are equal. ${Z(n)} + a = ${Z(n + a)}, so a = ${Z(a)}. b ${X} ${P(n)} = ${Z(k * n)}, so b = ${Z(k)}. a + b = ${Z(a)} + ${P(k)} = ${Z(r)}.`, { ...NEG, pic: ray(rnd, q, n) });
 };
