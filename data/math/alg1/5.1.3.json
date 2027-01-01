@@ -7,11 +7,91 @@
   "intro": [
     {
       "heading": "How far does the graph go?",
-      "text": "The domain is the set of all x that have a point, and the range is the set of all y. For a V that goes on without end, the domain is all real numbers. The range starts at the height of the corner and goes up or down from there. If the graph has two ends, read the domain from left to right. For the range, look at the corner, too, not only at the ends. A dot belongs to the graph, and an open circle does not."
+      "text": "- The **domain** is the set of all x that have a point.\n- The **range** is the set of all y that have a point.\nFor a V that goes on without end, the domain is all real numbers. The range starts at the height of the corner."
     },
     {
-      "heading": "Example",
-      "text": "A V opens up from the corner (20, 50) and ends at a dot at the height 90. Its range is **50 ≤ y ≤ 90**."
+      "heading": "Example 1: A V without ends",
+      "text": "The corner is (1, −2), and the V opens up. Every x has a point. The least height is −2. So the domain is all real numbers, and the range is y ≥ −2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Two ends",
+      "text": "This graph stops at the dots (−3, 2) and (2, 1). The domain goes from left to right: −3 ≤ x ≤ 2. The lowest point is the corner (0, −1), and the highest one is the left dot: −1 ≤ y ≤ 2.",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 3,
+        "pts": [
+          [
+            -3,
+            2,
+            ""
+          ],
+          [
+            2,
+            1,
+            ""
+          ]
+        ],
+        "crv": [
+          [
+            [
+              -3,
+              2
+            ],
+            [
+              0,
+              -1
+            ],
+            [
+              2,
+              1
+            ]
+          ]
+        ],
+        "opn": []
+      }
+    },
+    {
+      "heading": "Example 3: An open circle",
+      "text": "If the end at x = 20 is an open circle, this x does not belong to the domain. Then write < and not ≤: 0 ≤ x < 20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Open at the top",
+      "text": "A V with the corner (0, 10) ends at a dot with the height 30 and at an open circle with the height 50. The range is 10 ≤ y < 50. The dot at 30 changes nothing, because the other arm passes this height.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The V opens down",
+      "text": "The corner (30, 70) is the highest point now. Without ends, the range is y ≤ 70.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A new function",
+      "text": "f has the range y ≥ 20. Which range has g(x) = −3f(x) + 10? At 20, g is −3 × 20 + 10 = −50. Larger values of f make g smaller. So the range is y ≤ −50.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Lines that meet the graph twice",
+      "text": "A V has the corner (1, −30). It ends at an open circle (−20, 12) and at a dot (40, 48). For how many integers k does the line y = k meet it exactly twice?\n1. At the corner, y = −30, there is one meeting point only.\n2. Above it, each line meets both arms, as long as both arms are there.\n3. The shorter arm ends at 12, and the open circle does not count. So k goes from −29 to 11.\n4. That is 29 + 1 + 11 = 41 integers. Do not forget 0.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "For the range, always look at the corner, too, not only at the two ends.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put your finger on the graph and move it from left to right. Then move it from the bottom to the top.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Domain: x, from left to right. Range: y, from the bottom to the top.\n- Dot: ≤. Open circle: <.",
+      "kind": "sum"
     }
   ],
   "sets": [

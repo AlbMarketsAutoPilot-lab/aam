@@ -7,11 +7,97 @@
   "intro": [
     {
       "heading": "Which rule counts?",
-      "text": "To find f(x), look at the conditions first. Only one of them is true for your x. Then put x into this rule, and forget the others. If x is a number where two parts meet, the sign decides: ≤ and ≥ take it in. On a graph, read the dot, not the open circle. To solve f(x) = a number, solve each rule, and keep only an x that fits the condition of its rule. Prices often work like this: one price up to a limit, another one after it."
+      "text": "To find f(x), look at the conditions first. Only **one** of them is true for your x. Then put x into this rule, and forget the others."
     },
     {
-      "heading": "Example",
-      "text": "f(x) = 2x for x < 500 and f(x) = x + 30,000 for x ≥ 500: 500 fits the second condition, so f(500) = **30,500**."
+      "heading": "Example 1: Choose the rule",
+      "text": "f(x) = 2x for x < 500 and f(x) = x + 30,000 for x ≥ 500. For x = 70, the first condition is true: f(70) = 140.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: At the limit",
+      "text": "f(500): x < 500 is false, and x ≥ 500 is true. So f(500) = 500 + 30,000 = 30,500.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Read a graph",
+      "text": "At x = 1, this graph has an open circle at the height −1 and a dot at the height 2. The dot counts: f(1) = 2.",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 3,
+        "pts": [
+          [
+            1,
+            2,
+            ""
+          ]
+        ],
+        "crv": [
+          [
+            [
+              -3,
+              -3
+            ],
+            [
+              1,
+              -1
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              5,
+              2
+            ]
+          ]
+        ],
+        "opn": [
+          [
+            1,
+            -1
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 4: Twice",
+      "text": "f(x) = x + 60 for x < 0 and f(x) = 3x for x ≥ 0. What is f(f(−20))? First f(−20) = 40. Now 40 fits the second condition: f(40) = 120.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Which x has this value?",
+      "text": "f(x) = 10x for x ≤ 5 and f(x) = 10x − 20 for x > 5. Solve f(x) = 70. The first rule gives x = 7, but 7 ≤ 5 is false. The second one gives x = 9, and that fits. So x = 9.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A price with a limit",
+      "text": "Prints cost $3 each up to 40, and $2 for each one past 40. 55 prints cost 40 × 3 + 15 × 2 = 120 + 30 = 150 dollars. The lower price counts only for the last 15.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Two shops, one price",
+      "text": "Shop A sells bags for $40 each up to 25 bags, and for $28 for each one past 25. Shop B always takes $30. When do both ask for the same?\n1. Up to 25 bags, shop A is more expensive.\n2. For x bags past 25, A takes 1,000 + 28(x − 25) = 28x + 300.\n3. B takes 30x. So 30x = 28x + 300, then 2x = 300 and x = 150.\n4. Check: A takes 4,200 + 300 = 4,500 dollars, and B takes 30 × 150 = 4,500.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "When you solve f(x) = a number, test the condition at the end. Not every x that you find is allowed.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Write \"true\" or \"false\" next to each condition.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Condition, then rule.\n- At a limit, ≤ and ≥ take the number in.",
+      "kind": "sum"
     }
   ],
   "sets": [

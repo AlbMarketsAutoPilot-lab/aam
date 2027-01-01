@@ -7,11 +7,163 @@
   "intro": [
     {
       "heading": "Flat pieces and jumps",
-      "text": "A step function stays the same for a while and then jumps. floor(x) is the greatest integer that is not greater than x, and ceiling(x) is the least integer that is not less than x. For integers, both change nothing. Be careful with negative numbers: down means farther from 0. Each step has a closed end and an open one. Prices work like steps, too: if a started hour counts in full, round the time up. One price then belongs to many times."
+      "text": "A **step function** stays the same for a while, and then it jumps.\n- **floor(x)** rounds down: the greatest integer that is not greater than x.\n- **ceiling(x)** rounds up: the least integer that is not less than x.\nFor an integer, both change nothing."
     },
     {
-      "heading": "Example",
-      "text": "floor(−70.3) is **−71**, and ceiling(−70.3) is **−70**. If 100 floor(x) = 5,000, then x is from 50 up to 51, without 51 itself."
+      "heading": "Example 1: Down and up",
+      "text": "floor(70.3) = 70 and ceiling(70.3) = 71. Even a small part is enough to go up.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Negative numbers",
+      "text": "floor(−70.3) is −71, because −71 is less than −70.3. And ceiling(−70.3) is −70. Down on the number line means farther away from 0.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Read the steps",
+      "text": "This is a part of the graph of floor(x). At x = 2, the dot has the height 2. The open circle at the height 1 does not count.",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 3,
+        "pts": [
+          [
+            -2,
+            -2,
+            ""
+          ],
+          [
+            -1,
+            -1,
+            ""
+          ],
+          [
+            0,
+            0,
+            ""
+          ],
+          [
+            1,
+            1,
+            ""
+          ],
+          [
+            2,
+            2,
+            ""
+          ]
+        ],
+        "crv": [
+          [
+            [
+              -2,
+              -2
+            ],
+            [
+              -1,
+              -2
+            ]
+          ],
+          [
+            [
+              -1,
+              -1
+            ],
+            [
+              0,
+              -1
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              2
+            ]
+          ]
+        ],
+        "opn": [
+          [
+            -1,
+            -2
+          ],
+          [
+            0,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 4: Started hours",
+      "text": "A hall costs $90 for each hour, and a started hour counts as a full one. 2 hours 10 minutes count as 3 hours: 3 × 90 = 270 dollars.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Backwards",
+      "text": "For which x is 100 floor(x) = 5,000? floor(x) = 50. So x is from 50 up to 51, without 51 itself: 50 ≤ x < 51.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A first hour and more",
+      "text": "A hall takes $80 for the first hour and $50 for each further started hour. You pay $230. 230 − 80 = 150, and that is 3 more hours. So you had it for more than 3 and at most 4 hours.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: How many trips?",
+      "text": "A cable car takes at most 40 riders on each trip. Each trip costs the owner $150, and each rider pays $11. 130 riders want to go, in as few trips as possible. How much is left?\n1. 130 ÷ 40 is more than 3. So ceiling(130/40) = 4 trips.\n2. The trips cost 4 × 150 = 600 dollars.\n3. The riders pay 130 × 11 = 1,430 dollars. Empty seats pay nothing.\n4. 1,430 − 600 = 830 dollars are left.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not round as usual. floor(8.9) is 8, and ceiling(8.1) is 9.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Test both ends of your answer: which one still belongs to the step?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- floor: down. ceiling: up.\n- A started hour or trip counts in full.",
+      "kind": "sum"
     }
   ],
   "sets": [

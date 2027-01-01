@@ -7,12 +7,15 @@
 // A V is an `Av` (text `aT`, value `vl`, worked steps `wA`, graph `vG`); a function in pieces is a list of `Pc` (`cT` the condition, `pT` one
 // rule, `pG` the graph with its circles). Pictures: no new kind; `quad4` with `crv`, `pts` (closed) and `opn` (open), `plane`, `rtab`. ====
 import { type GkChapter, int, pick, type Rnd } from "../gk";
-import type { IntroPart, Level, Question } from "../course";
+import type { Level, Question } from "../course";
 import type { CountPic } from "../../render/art-count";
-import { cm, form, type Gen, half, I, M, makers, nb, NB, nrm, nu, nv, pickQ, piece, Q6, type R, type RC, re, retry, rf, some, sq, sT as ivT, T, type TCand, txt, u, X, Z, z } from "./shared";
+import { cm, form, type Gen, half, M, nb, NB, nrm, nu, nv, pickQ, piece, Q6, type R, type RC, re, retry, rf, some, sq, sT as ivT, T, type TCand, txt, u, X, Z, z } from "./shared";
 import { pt, tab, uneven } from "../g8/t02";
 import { cq, diff } from "../g8/t03";
 import { picQ } from "../g7/t02";
+import { builder } from "./build";
+import { EXTRA5 } from "./extra05";
+import { INTRO5 } from "./intro05";
 
 type Ex = Partial<Question>;
 type XY = [number, number];
@@ -408,19 +411,8 @@ const gaf: Gen[] = [
 ];
 
 const QZ = { gsa: Q6(...gsa), tba: Q6(...tba), drg: Q6(...drg), dre: Q6(...dre), rcl: Q6(...rcl), gpw: Q6(...gpw), epw: Q6(...epw), stf: Q6(...stf), taf: Q6(...taf), gaf: Q6(...gaf) };
-const IM: Record<keyof typeof QZ, IntroPart[]> = {
-  gsa: I("The graph is a V", "The bars make every number positive, so f(x) = |x| has the same value for x and −x. Its graph is a V with the corner at (0, 0). A number after the bars moves the V up or down. A number between the bars moves it left or right: the corner is where the part between the bars is 0. The number in front of the bars tells how steep the arms are. If it is negative, the V opens down. To find a missing number, put a point of the graph into the rule.", "f(x) = −50|x| + 100: the corner is (0, 100), and the V opens down. For x = −2, the value is −50 × 2 + 100, which is 0. So the V meets the x-axis at **x = −2 and x = 2**."),
-  tba: I("First the bars", "To fill in a table, put x into the rule. Work out the part between the bars first, and make it positive. Then multiply by the number in front of the bars, and at the end add or subtract the number after them. The result can be negative: only the part between the bars turns positive. If x is missing, go backwards. Two values of x can have the same f(x), one on each side of the corner. The order of the table shows which one fits.", "f(x) = 20|x − 30| − 700 for x = 10: |10 − 30| = 20, then 20 × 20 is 400, and 400 − 700 = **−300**."),
-  drg: I("How far does the graph go?", "The domain is the set of all x that have a point, and the range is the set of all y. For a V that goes on without end, the domain is all real numbers. The range starts at the height of the corner and goes up or down from there. If the graph has two ends, read the domain from left to right. For the range, look at the corner, too, not only at the ends. A dot belongs to the graph, and an open circle does not.", "A V opens up from the corner (20, 50) and ends at a dot at the height 90. Its range is **50 ≤ y ≤ 90**."),
-  dre: I("Read the range from the rule", "In f(x) = a|x − h| + k, you can put in every x, so the domain is all real numbers. The part between the bars is never negative. If a is positive, k is the least value, and the range is y ≥ k. If a is negative, k is the greatest value, and the range is y ≤ k. The corner is at x = h. If only a part of the x-values is allowed, compare the value at the corner with the values at both ends.", "f(x) = −3|x − 40| + 200: the greatest value is 200, for x = 40. The range is **y ≤ 200**."),
-  rcl: I("Change per step", "The rate of change tells how much a value changes in one hour, one week or one step of x. Subtract the first value from the last one, and divide by the time between them. If the graph goes up, the rate is positive. If it goes down, it is negative. The steepest piece has the fastest change, even if a longer piece changes more in all. For an average rate over several pieces, only the start and the end count.", "A value goes from 900 at hour 10 to 300 at hour 30: the change is −600 in 20 hours. The average rate is **−30 per hour**."),
-  gpw: I("One function, several rules", "A piecewise function has a rule for each part of its domain. Draw each piece only where its condition is true. At the end of a piece, put the x into its rule to find the height. The sign tells the circle: ≤ and ≥ take the end in, so it is closed; < and > leave it out, so it is open. The graph has no jump if both rules give the same height there. The V of an absolute value function has two rules, too: without bars, one arm has the opposite slope.", "|x − 100| for x < 100: the part between the bars is negative, so its sign changes. The rule is **−x + 100**."),
-  epw: I("Which rule counts?", "To find f(x), look at the conditions first. Only one of them is true for your x. Then put x into this rule, and forget the others. If x is a number where two parts meet, the sign decides: ≤ and ≥ take it in. On a graph, read the dot, not the open circle. To solve f(x) = a number, solve each rule, and keep only an x that fits the condition of its rule. Prices often work like this: one price up to a limit, another one after it.", "f(x) = 2x for x < 500 and f(x) = x + 30,000 for x ≥ 500: 500 fits the second condition, so f(500) = **30,500**."),
-  stf: I("Flat pieces and jumps", "A step function stays the same for a while and then jumps. floor(x) is the greatest integer that is not greater than x, and ceiling(x) is the least integer that is not less than x. For integers, both change nothing. Be careful with negative numbers: down means farther from 0. Each step has a closed end and an open one. Prices work like steps, too: if a started hour counts in full, round the time up. One price then belongs to many times.", "floor(−70.3) is **−71**, and ceiling(−70.3) is **−70**. If 100 floor(x) = 5,000, then x is from 50 up to 51, without 51 itself."),
-  taf: I("Move, reflect, stretch", "In g(x) = a|x − h| + k, each number changes the V of |x|. h moves it left or right: x − 3 means 3 to the right, and x + 3 means 3 to the left. k moves it up or down. a multiplies every height: more than 1 stretches the V, between 0 and 1 shrinks it, and a minus sign reflects it over the x-axis. Do the same with any f: in g(x) = a f(x − h) + k, first multiply the height by a, and then add k.", "(10, 20) is on the graph of f. For g(x) = 5f(x − 100) + 7, x becomes 110, and the height becomes 5 × 20 + 7. The new point is **(110, 107)**."),
-  gaf: I("Vertex first, then the arms", "To graph f(x) = a|x − h| + k, mark the vertex (h, k) first: this is the corner of the V. Then go one step to the right and change the height by a. Do the same to the left, and draw both arms. If a is a fraction such as 1/2, go two steps and change the height by 1. To write a rule from a graph, read the vertex, and divide the change of y by the steps. The V crosses the x-axis where f(x) = 0.", "Vertex (50, −60), and the graph goes through (60, 40): y changes by 100 in 10 steps, so a is 10. **f(x) = 10|x − 50| − 60**."),
-};
-const { CH, CU } = makers(QZ, IM);
+let J = 0;
+const { CH, CU } = builder({ T: QZ, ...INTRO5, extra: EXTRA5, stride: () => (J = (J % 10) + 1) });
 export const CHAPTERS: GkChapter[] = [
   CH("5.1.1", "gsa"), CH("5.1.2", "tba"), CH("5.1.3", "drg"), CH("5.1.4", "dre"), CU("5.1.5", "rcl"),
   CH("5.2.1", "gpw"), CH("5.2.2", "epw"), CH("5.3.1", "stf"), CH("5.4.1", "taf"), CH("5.4.2", "gaf"),

@@ -7,11 +7,103 @@
   "intro": [
     {
       "heading": "The graph is a V",
-      "text": "The bars make every number positive, so f(x) = |x| has the same value for x and −x. Its graph is a V with the corner at (0, 0). A number after the bars moves the V up or down. A number between the bars moves it left or right: the corner is where the part between the bars is 0. The number in front of the bars tells how steep the arms are. If it is negative, the V opens down. To find a missing number, put a point of the graph into the rule."
+      "text": "The bars make every number positive. So f(x) = |x| has the same value for x and −x. Its graph is a **V** with the corner at (0, 0).\n- A number **after** the bars moves the V up or down.\n- A number **between** the bars moves it left or right.\n- The number **in front of** the bars tells how steep the arms are. If it is negative, the V opens down."
     },
     {
-      "heading": "Example",
-      "text": "f(x) = −50|x| + 100: the corner is (0, 100), and the V opens down. For x = −2, the value is −50 × 2 + 100, which is 0. So the V meets the x-axis at **x = −2 and x = 2**."
+      "heading": "Example 1: The simplest V",
+      "text": "For x = −3, |x| is 3, and for x = 3, it is 3, too. So both points, (−3, 3) and (3, 3), have the same height.",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 3,
+        "pts": [],
+        "crv": [
+          [
+            [
+              -3,
+              3
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              3,
+              3
+            ]
+          ]
+        ],
+        "opn": []
+      }
+    },
+    {
+      "heading": "Example 2: A number after the bars",
+      "text": "f(x) = |x| − 2. Every height is 2 less, so the corner is (0, −2).",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 3,
+        "pts": [],
+        "crv": [
+          [
+            [
+              -5,
+              3
+            ],
+            [
+              0,
+              -2
+            ],
+            [
+              5,
+              3
+            ]
+          ]
+        ],
+        "opn": []
+      }
+    },
+    {
+      "heading": "Example 3: A number between the bars",
+      "text": "f(x) = |x − 20|. The part between the bars is 0 for x = 20. So the corner is (20, 0), 20 to the **right**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A number in front of the bars",
+      "text": "f(x) = −50|x| + 100. The V opens down from (0, 100). One step to the side, it is 50 lower.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Find a missing number",
+      "text": "(−4, 90) is a point of f(x) = a|x| + 10. |−4| is 4, so 4a + 10 = 90. Then 4a = 80 and a = 20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: The triangle under the V",
+      "text": "f(x) = 20|x| − 60 meets the x-axis where 20|x| = 60, so at x = −3 and x = 3. The triangle between the graph and the x-axis has the base 6 and the height 60. Its area is 6 × 60 ÷ 2 = 180.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: From two points to a third one",
+      "text": "The graph of f(x) = a|x| + b goes through (−2, 45) and (6, 105). What is f(−10)?\n1. The bars: |−2| = 2 and |6| = 6.\n2. From 2 to 6, the value changes by 105 − 45 = 60. So 4a = 60 and a = 15.\n3. 15 × 2 + b = 45, so b = 15.\n4. f(−10) = 15 × 10 + 15 = 165.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Two points on different arms do not give the slope directly. First make both x-values positive.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put the x of your point into the rule. Do you get its y?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- f(x) = a|x| + b: corner (0, b).\n- a tells how much the height changes for one step to the side.",
+      "kind": "sum"
     }
   ],
   "sets": [

@@ -7,11 +7,106 @@
   "intro": [
     {
       "heading": "Change per step",
-      "text": "The rate of change tells how much a value changes in one hour, one week or one step of x. Subtract the first value from the last one, and divide by the time between them. If the graph goes up, the rate is positive. If it goes down, it is negative. The steepest piece has the fastest change, even if a longer piece changes more in all. For an average rate over several pieces, only the start and the end count."
+      "text": "The **rate of change** tells how much a value changes in one hour, one week or one step of x.\nrate = change of the value ÷ change of the time\nIf the graph goes up, the rate is positive. If it goes down, it is negative."
     },
     {
-      "heading": "Example",
-      "text": "A value goes from 900 at hour 10 to 300 at hour 30: the change is −600 in 20 hours. The average rate is **−30 per hour**."
+      "heading": "Example 1: One piece",
+      "text": "This graph shows the water in a tank. From hour 0 to hour 4, it goes up from 100 to 300 liters. So the rate is 200 ÷ 4 = 50 liters an hour.",
+      "kind": "example",
+      "pic": {
+        "kind": "plane",
+        "x": 6,
+        "y": 6,
+        "sy": 50,
+        "lns": [
+          {
+            "p": [
+              [
+                0,
+                100
+              ],
+              [
+                4,
+                300
+              ]
+            ],
+            "n": ""
+          },
+          {
+            "p": [
+              [
+                4,
+                300
+              ],
+              [
+                6,
+                300
+              ]
+            ],
+            "n": ""
+          },
+          {
+            "p": [
+              [
+                6,
+                300
+              ],
+              [
+                10,
+                100
+              ]
+            ],
+            "n": ""
+          }
+        ],
+        "xl": "hours",
+        "yl": "liters"
+      }
+    },
+    {
+      "heading": "Example 2: A piece that falls",
+      "text": "From hour 6 to hour 10, the water goes down from 300 to 100 liters. The change is −200 liters in 4 hours, so the rate is −50 liters an hour.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Nothing changes",
+      "text": "From hour 4 to hour 6, the line is flat. The rate is 0.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: The fastest change",
+      "text": "One piece gains 800 points in 40 minutes, another one 300 points in 10 minutes. The first one gains more **in all**. But the second one has the greater rate: 30 a minute, not 20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: An average over several pieces",
+      "text": "A value goes from 900 at hour 10 up to 1,200 and then down to 300 at hour 30. Only the start and the end count: −600 in 20 hours. The average rate is −30 per hour.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: The average rate is 0",
+      "text": "From hour 0 to hour 10, the tank in the graph goes up and comes back to 100 liters. Start and end are equal, so the average rate is 0.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: The average speed of a trip",
+      "text": "A train goes 360 km at 90 km an hour, and then 960 km at 160 km an hour. What is its average speed?\n1. The first part takes 360 ÷ 90 = 4 hours.\n2. The second part takes 960 ÷ 160 = 6 hours.\n3. The whole way is 1,320 km, and it takes 10 hours.\n4. The average speed is 132 km an hour. That is **not** the middle of the two speeds, 125, because the train is at the faster speed for a longer time.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Divide by the **change** of the time, not by the time at the end.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Does the sign fit the picture? Up is positive, down is negative.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Rate: last value minus first value, divided by the time between them.\n- For an average, only the start and the end count.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -342,11 +437,106 @@
     "intro": [
       {
         "heading": "Change per step",
-        "text": "The rate of change tells how much a value changes in one hour, one week or one step of x. Subtract the first value from the last one, and divide by the time between them. If the graph goes up, the rate is positive. If it goes down, it is negative. The steepest piece has the fastest change, even if a longer piece changes more in all. For an average rate over several pieces, only the start and the end count."
+        "text": "The **rate of change** tells how much a value changes in one hour, one week or one step of x.\nrate = change of the value ÷ change of the time\nIf the graph goes up, the rate is positive. If it goes down, it is negative."
       },
       {
-        "heading": "Example",
-        "text": "A value goes from 900 at hour 10 to 300 at hour 30: the change is −600 in 20 hours. The average rate is **−30 per hour**."
+        "heading": "Example 1: One piece",
+        "text": "This graph shows the water in a tank. From hour 0 to hour 4, it goes up from 20 to 60 gallons. So the rate is 40 ÷ 4 = 10 gallons an hour.",
+        "kind": "example",
+        "pic": {
+          "kind": "plane",
+          "x": 6,
+          "y": 6,
+          "sy": 10,
+          "lns": [
+            {
+              "p": [
+                [
+                  0,
+                  20
+                ],
+                [
+                  4,
+                  60
+                ]
+              ],
+              "n": ""
+            },
+            {
+              "p": [
+                [
+                  4,
+                  60
+                ],
+                [
+                  6,
+                  60
+                ]
+              ],
+              "n": ""
+            },
+            {
+              "p": [
+                [
+                  6,
+                  60
+                ],
+                [
+                  10,
+                  20
+                ]
+              ],
+              "n": ""
+            }
+          ],
+          "xl": "hours",
+          "yl": "gallons"
+        }
+      },
+      {
+        "heading": "Example 2: A piece that falls",
+        "text": "From hour 6 to hour 10, the water goes down from 60 to 20 gallons. The change is −40 gallons in 4 hours, so the rate is −10 gallons an hour.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: Nothing changes",
+        "text": "From hour 4 to hour 6, the line is flat. The rate is 0.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: The fastest change",
+        "text": "One piece gains 800 points in 40 minutes, another one 300 points in 10 minutes. The first one gains more **in all**. But the second one has the greater rate: 30 a minute, not 20.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: An average over several pieces",
+        "text": "A value goes from 900 at hour 10 up to 1,200 and then down to 300 at hour 30. Only the start and the end count: −600 in 20 hours. The average rate is −30 per hour.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 6: The average rate is 0",
+        "text": "From hour 0 to hour 10, the tank in the graph goes up and comes back to 20 gallons. Start and end are equal, so the average rate is 0.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 7: The average speed of a trip",
+        "text": "A train goes 210 miles at 70 miles an hour, and then 880 miles at 110 miles an hour. What is its average speed?\n1. The first part takes 210 ÷ 70 = 3 hours.\n2. The second part takes 880 ÷ 110 = 8 hours.\n3. The whole way is 1,090 miles, and it takes 11 hours.\n4. The average speed is about 99 miles an hour. That is **not** the middle of the two speeds, 90, because the faster part takes longer.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "Divide by the **change** of the time, not by the time at the end.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Does the sign fit the picture? Up is positive, down is negative.",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Rate: last value minus first value, divided by the time between them.\n- For an average, only the start and the end count.",
+        "kind": "sum"
       }
     ],
     "sets": [

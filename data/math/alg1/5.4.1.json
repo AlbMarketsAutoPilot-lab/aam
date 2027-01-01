@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "Move, reflect, stretch",
-      "text": "In g(x) = a|x − h| + k, each number changes the V of |x|. h moves it left or right: x − 3 means 3 to the right, and x + 3 means 3 to the left. k moves it up or down. a multiplies every height: more than 1 stretches the V, between 0 and 1 shrinks it, and a minus sign reflects it over the x-axis. Do the same with any f: in g(x) = a f(x − h) + k, first multiply the height by a, and then add k."
+      "text": "In g(x) = a|x − h| + k, each number changes the V of |x|:\n- **h** moves it left or right: x − 3 means 3 to the right, and x + 3 means 3 to the left.\n- **k** moves it up or down.\n- **a** multiplies every height. More than 1 stretches the V, and between 0 and 1 shrinks it. A minus sign **reflects** it over the x-axis."
     },
     {
-      "heading": "Example",
-      "text": "(10, 20) is on the graph of f. For g(x) = 5f(x − 100) + 7, x becomes 110, and the height becomes 5 × 20 + 7. The new point is **(110, 107)**."
+      "heading": "Example 1: A move",
+      "text": "g(x) = |x − 30| + 50. The corner moves from (0, 0) to (30, 50): 30 right and 50 up.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Write the rule",
+      "text": "Move |x| 70 to the left and 20 down: g(x) = |x + 70| − 20. Test the corner: x = −70 makes the bars 0.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Stretch and reflect",
+      "text": "g(x) = −4|x|. Every height is multiplied by 4, and then the minus sign turns the V over. The point (10, 10) becomes (10, −40).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Move a V that has moved already",
+      "text": "f(x) = 20|x − 30| + 50 moves 10 right and 60 down. The corner goes from (30, 50) to (40, −10). The 20 stays: g(x) = 20|x − 40| − 10.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Any function f",
+      "text": "(10, 20) is on the graph of f. Which point does g(x) = 5f(x − 100) + 7 have? x − 100 must be 10, so x = 110. The height is 5 × 20 + 7 = 107. The point is (110, 107).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: First multiply, then add",
+      "text": "In a f(x) + k, the height is multiplied first. So a height of 20 in 3f(x) − 50 becomes 60 − 50 = 10, not 3 × (20 − 50).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: The order of the steps",
+      "text": "The graph of f(x) = |x| is first moved 20 right and 30 up. Then it is stretched vertically by the factor 10, and at the end it is reflected over the x-axis. What is g(13)?\n1. After the move: |x − 20| + 30. For x = 13, this is 7 + 30 = 37.\n2. The stretch multiplies the **whole** height: 10 × 37 = 370.\n3. The reflection changes the sign: g(13) = −370.\n4. If the stretch came first, only the 7 would be multiplied: 70 + 30 = 100. So the order counts.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Left and right feel turned around: x + 3 moves to the **left**.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Follow the corner through all steps.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Between the bars: left or right. After them: up or down. In front: stretch and reflect.",
+      "kind": "sum"
     }
   ],
   "sets": [

@@ -7,11 +7,97 @@
   "intro": [
     {
       "heading": "One function, several rules",
-      "text": "A piecewise function has a rule for each part of its domain. Draw each piece only where its condition is true. At the end of a piece, put the x into its rule to find the height. The sign tells the circle: ≤ and ≥ take the end in, so it is closed; < and > leave it out, so it is open. The graph has no jump if both rules give the same height there. The V of an absolute value function has two rules, too: without bars, one arm has the opposite slope."
+      "text": "A **piecewise function** has a rule for each part of its domain. Draw each piece only where its condition is true.\nAt the end of a piece, look at the sign:\n- ≤ and ≥ take the end in: **closed** circle.\n- < and > leave it out: **open** circle."
     },
     {
-      "heading": "Example",
-      "text": "|x − 100| for x < 100: the part between the bars is negative, so its sign changes. The rule is **−x + 100**."
+      "heading": "Example 1: Two pieces",
+      "text": "f(x) = x + 1 for x < 1 and f(x) = −1 for x ≥ 1. The left piece ends at (1, 2) with an open circle. The right one is flat and starts at (1, −1) with a closed circle.",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 3,
+        "pts": [
+          [
+            1,
+            -1,
+            ""
+          ]
+        ],
+        "crv": [
+          [
+            [
+              -4,
+              -3
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            [
+              1,
+              -1
+            ],
+            [
+              5,
+              -1
+            ]
+          ]
+        ],
+        "opn": [
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: The height at the end",
+      "text": "f(x) = 20x − 50 for x ≤ 4. Put in the end: 20 × 4 − 50 = 30. So the piece ends at the closed circle (4, 30).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Read a rule from the graph",
+      "text": "A piece goes through (0, 30) and ends at the open circle (10, 80). Its slope is 50 ÷ 10 = 5. So the rule is f(x) = 5x + 30 for x < 10.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: No jump",
+      "text": "f(x) = 10x + 20 for x < 3 and f(x) = 4x + k for x ≥ 3. At x = 3, the first rule gives 50. So 12 + k = 50, and k = 38. Then the graph has no jump.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A V has two rules",
+      "text": "f(x) = |x − 100|. For x ≥ 100, the part between the bars is not negative: f(x) = x − 100. For x < 100, it is negative, so the sign changes: f(x) = −x + 100.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: With a number in front",
+      "text": "f(x) = 30|x + 2| + 7 for x < −2. There, x + 2 is negative, so the bars give −x − 2. Then 30 × (−x − 2) + 7 = −30x − 53.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Three pieces without a jump",
+      "text": "f(x) = 20x + a for x < 2, f(x) = 7x + 50 for 2 ≤ x ≤ 10, and f(x) = bx − 30 for x > 10. The graph has no jump. What is a + b?\n1. At x = 2, the middle rule gives 7 × 2 + 50 = 64. So 40 + a = 64, and a = 24.\n2. At x = 10, it gives 70 + 50 = 120. So 10b − 30 = 120, then 10b = 150 and b = 15.\n3. a + b = 24 + 15 = 39.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "One x has only one value. So two closed circles above each other are never possible.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put the x where two pieces meet into **both** rules, and compare the heights.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Condition first, then the rule.\n- No jump: both rules give the same height.",
+      "kind": "sum"
     }
   ],
   "sets": [

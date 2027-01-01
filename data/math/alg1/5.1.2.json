@@ -7,11 +7,77 @@
   "intro": [
     {
       "heading": "First the bars",
-      "text": "To fill in a table, put x into the rule. Work out the part between the bars first, and make it positive. Then multiply by the number in front of the bars, and at the end add or subtract the number after them. The result can be negative: only the part between the bars turns positive. If x is missing, go backwards. Two values of x can have the same f(x), one on each side of the corner. The order of the table shows which one fits."
+      "text": "To fill in a table, put x into the rule:\n1. Work out the part between the bars, and make it positive.\n2. Multiply by the number in front of the bars.\n3. Add or subtract the number after them.\nThe result can be negative. Only the part between the bars turns positive."
     },
     {
-      "heading": "Example",
-      "text": "f(x) = 20|x − 30| − 700 for x = 10: |10 − 30| = 20, then 20 × 20 is 400, and 400 − 700 = **−300**."
+      "heading": "Example 1: One value",
+      "text": "f(x) = 20|x − 30| − 700 for x = 10: |10 − 30| = 20. Then 20 × 20 = 400, and 400 − 700 = −300.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: The same value twice",
+      "text": "Take x = 50 in the same rule: |50 − 30| = 20, too. So f(50) is also −300. Both x-values are 20 steps away from 30.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A minus sign in front",
+      "text": "g(x) = −10|x + 2| + 5 for x = −6: |−6 + 2| = 4. Then −10 × 4 = −40, and −40 + 5 = −35.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Go backwards",
+      "text": "For which x is 10|x − 4| + 20 = 90? Then 10|x − 4| = 70, so |x − 4| = 7. So x is 11 or −3.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Which one stands in the table?",
+      "text": "The x-values of a table go up: 2, 6, ?, 15. In Example 4, only 11 fits between 6 and 15.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Find the rule",
+      "text": "A table has f(0) = 50, f(1) = 30, f(2) = 10, f(3) = 30. The least value is 10, for x = 2. Each step changes the value by 20. So f(x) = 20|x − 2| + 10.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: The corner is not in the table",
+      "text": "In this table of f(x) = 20|x − h| + k, one number is missing.\n1. f(−1) and f(9) are equal. So both are equally far from the corner. The middle of −1 and 9 is 4, so h = 4.\n2. From 4 to 9, there are 5 steps: 20 × 5 + k = 70, so k = −30.\n3. x = 11 is 7 steps away from 4. So f(11) = 20 × 7 − 30 = 110.",
+      "kind": "example",
+      "pic": {
+        "kind": "rtab",
+        "heads": [
+          "x",
+          "f(x)"
+        ],
+        "rows": [
+          [
+            "−1",
+            "9",
+            "11"
+          ],
+          [
+            "70",
+            "70",
+            "?"
+          ]
+        ],
+        "xy": true
+      }
+    },
+    {
+      "heading": "Watch out",
+      "text": "Count the steps from the **corner**, not from 0.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Are the values the same for two x with the same distance from h?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Bars first, then multiply, then add.\n- Equal values: the corner is in the middle.",
+      "kind": "sum"
     }
   ],
   "sets": [

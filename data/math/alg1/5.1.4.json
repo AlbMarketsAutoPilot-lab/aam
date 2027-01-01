@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "Read the range from the rule",
-      "text": "In f(x) = a|x − h| + k, you can put in every x, so the domain is all real numbers. The part between the bars is never negative. If a is positive, k is the least value, and the range is y ≥ k. If a is negative, k is the greatest value, and the range is y ≤ k. The corner is at x = h. If only a part of the x-values is allowed, compare the value at the corner with the values at both ends."
+      "text": "In f(x) = a|x − h| + k, the part between the bars is never negative. It is 0 for x = h.\n- a is positive: k is the **least** value, and the range is y ≥ k.\n- a is negative: k is the **greatest** value, and the range is y ≤ k.\nYou can put in every x. So the domain is all real numbers, if the question does not say something else."
     },
     {
-      "heading": "Example",
-      "text": "f(x) = −3|x − 40| + 200: the greatest value is 200, for x = 40. The range is **y ≤ 200**."
+      "heading": "Example 1: A least value",
+      "text": "f(x) = 20|x − 50| + 70. The least value is 70, for x = 50. The range is y ≥ 70.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A greatest value",
+      "text": "f(x) = −3|x + 40| + 200. Here x + 40 is 0 for x = −40. The greatest value is 200, and the range is y ≤ 200.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: From the range to the rule",
+      "text": "The range is y ≤ −60. Then the number after the bars is −60, and the number in front is negative, for example f(x) = −2|x − 1| − 60.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Only a part of the domain",
+      "text": "f(x) = 10|x − 2| + 40 for 0 ≤ x ≤ 7. The corner x = 2 is inside, with the value 40. The ends have f(0) = 60 and f(7) = 90. So the range is 40 ≤ y ≤ 90.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The corner is not inside",
+      "text": "Take the same rule for 5 ≤ x ≤ 7. Now the corner is outside. f(5) = 70 and f(7) = 90, so the range is 70 ≤ y ≤ 90.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Is this value possible?",
+      "text": "Does f(x) = −10|x| + 35 ever have the value 36? No, 35 is the greatest value. And −1,000? Yes, far enough from 0.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Find the other end",
+      "text": "f(x) = a|x − 20| + k opens up. Its domain is 9 ≤ x ≤ 24, and its range is 50 ≤ y ≤ 160. What is f(24)?\n1. The corner x = 20 is inside the domain. The V opens up, so k = 50.\n2. x = 9 is 11 steps away from 20, and x = 24 only 4 steps. So the greatest value, 160, belongs to x = 9.\n3. 11a + 50 = 160, so 11a = 110 and a = 10.\n4. f(24) = 10 × 4 + 50 = 90.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not put only the two ends into the rule. The least or greatest value is mostly at the corner.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Is the corner inside the domain? Which end is farther away from it?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- The number after the bars is the end of the range.\n- The sign in front tells: up or down.",
+      "kind": "sum"
     }
   ],
   "sets": [

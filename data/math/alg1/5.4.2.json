@@ -7,11 +7,103 @@
   "intro": [
     {
       "heading": "Vertex first, then the arms",
-      "text": "To graph f(x) = a|x − h| + k, mark the vertex (h, k) first: this is the corner of the V. Then go one step to the right and change the height by a. Do the same to the left, and draw both arms. If a is a fraction such as 1/2, go two steps and change the height by 1. To write a rule from a graph, read the vertex, and divide the change of y by the steps. The V crosses the x-axis where f(x) = 0."
+      "text": "To graph f(x) = a|x − h| + k:\n1. Mark the **vertex** (h, k). This is the corner of the V.\n2. Go one step to the right, and change the height by a.\n3. Do the same to the left, and draw both arms."
     },
     {
-      "heading": "Example",
-      "text": "Vertex (50, −60), and the graph goes through (60, 40): y changes by 100 in 10 steps, so a is 10. **f(x) = 10|x − 50| − 60**."
+      "heading": "Example 1: Draw a V",
+      "text": "f(x) = 2|x − 1| − 2. The vertex is (1, −2). One step to the right, the height is 0. One step to the left, it is 0, too.",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 3,
+        "pts": [],
+        "crv": [
+          [
+            [
+              -1.5,
+              3
+            ],
+            [
+              1,
+              -2
+            ],
+            [
+              3.5,
+              3
+            ]
+          ]
+        ],
+        "opn": []
+      }
+    },
+    {
+      "heading": "Example 2: A fraction",
+      "text": "f(x) = −1/2 |x| + 2. The vertex is (0, 2). Go **two** steps to the side and 1 down: (2, 1) and (−2, 1).",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 3,
+        "pts": [],
+        "crv": [
+          [
+            [
+              -5,
+              -0.5
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              5,
+              -0.5
+            ]
+          ]
+        ],
+        "opn": []
+      }
+    },
+    {
+      "heading": "Example 3: Read the vertex",
+      "text": "f(x) = 30|x + 40| − 70. x + 40 is 0 for x = −40. So the vertex is (−40, −70). Only the sign of the number between the bars changes.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: From a graph to the rule",
+      "text": "Vertex (50, −60), and the graph goes through (60, 40). y changes by 100 in 10 steps, so a is 10. The rule is f(x) = 10|x − 50| − 60.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Where does it cross the x-axis?",
+      "text": "10|x − 50| − 60 = 0 gives |x − 50| = 6. So x = 44 and x = 56, both 6 steps away from 50.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: It does not cross",
+      "text": "f(x) = 3|x − 5| + 80 opens up from the height 80. So it never comes down to the x-axis.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Find the vertex from other points",
+      "text": "The graph of f(x) = a|x − h| + k crosses the x-axis at 10 and 30, and it goes through (34, 48). What is the height of the vertex?\n1. The vertex is in the middle of 10 and 30: h = 20.\n2. From (30, 0) to (34, 48), there are 4 steps, and y changes by 48. So a = 12.\n3. From the vertex to 30, there are 10 steps: 12 × 10 + k = 0.\n4. So k = −120. The vertex is (20, −120).",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "a is the change for **one** step. If you have more steps, divide.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put the vertex and one more point into your rule.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Vertex (h, k), then a for each step to the side.\n- The V is the same on both sides of its vertex.",
+      "kind": "sum"
     }
   ],
   "sets": [
