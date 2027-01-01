@@ -1,0 +1,71 @@
+# Step 7: Algebra 2, then Geometry (owner, 1 Jan 2027)
+
+Read for every Topic: this file, `docs/STEP6.md` ("How Part A works", "The teaching rules, in short"), nothing longer without need.
+
+## How we work
+- **One Topic at a time.** Plan, the owner's OK, code, commit, push, a short report, then wait for the OK for the next Topic.
+- The plan of a Topic: one line per chapter (what it teaches, its kinds of question, its extra hard question, US version or not) and, at the end,
+  questions only if the decision is really the owner's. No code before the OK.
+- The owner sends the Topic list. Never invent or rename a Topic, lesson or chapter; short titles for the game are proposed with the plan.
+- No pull request and no merge unless the owner asks. Before a new session starts, the finished Topics must be in `main` (a new session
+  starts from there): tell the owner when that is needed.
+- No subagents, no web research. Show no introductions, questions or code in the chat.
+
+## Checks (owner, 1 Jan 2027: no long checks, never)
+- **After a Topic: no test.** Only the two steps the build needs, `npx tsc --noEmit` and `node tools/math/make-gk.mjs` (seconds). Read the new
+  texts once while writing them. The checker of the Topic (`test/<grade>/extraNN.ts` and the grade's test file) is written with the Topic, but
+  not run.
+- **At the end of the grade, once, the normal checks**, only this grade, side by side, each part under 10 minutes:
+  1. `npx tsc --noEmit`; the calculations in the introductions (a small script).
+  2. The grade's test file with 150 runs per chapter, in parts by Topic, and its "extra hard" test with 600 runs. Never 2,000 runs, never `MATH_ALL=1`.
+  3. `SANE_GRADE=<grade> SANE_RUNS=60` on `test/math-sane.test.ts`; `DISTINCT_GRADE=<grade>` on the distinct test; the ten, chapters, grammar, place and records tests.
+  4. The audit by reading (`docs/STEP6.md`, "Audit after each grade").
+  5. Screens: `tools/browser/check.cjs` (`errors []`), `walk.cjs` for every Topic, `labels.cjs <grade>- 60 all`. Look at every picture of the introductions.
+  Then fix everything together and run again only what the fixes touch.
+- Grades already finished are not tested again. If a shared picture or helper changed: only `SANE_GRADE=<grade> SANE_RUNS=60` of the grades that use it.
+- `npm test` only when **all** grades are done: Geometry and Kindergarten to Grade 4 included.
+
+## Content
+- The same as Grade 8 and Algebra 1: 10 questions (3 easy, 3 medium, 3 hard, 1 extra hard, 40 points), a long introduction with 7 worked examples (the
+  last one like the extra hard question), 200 to 620 words; a new kind of question where the 3rd one repeats. Ages 14 and up.
+- Each chapter goes past Algebra 1 (and Geometry past Grade 8): never the same exercise again, only in a harder form or with a new idea.
+- Corrections name the real mistake behind each wrong option. Amounts, prices, speeds and sizes must be possible, at the smallest and the greatest.
+- Commas over 999, also in pictures; money with two places ($2.50); no long decimals; whole names, never "she" or "he" for a name.
+- Metric and US versions, each with its own numbers, for every chapter with a unit. A chapter without a US version has no unit anywhere.
+- In pictures no label touches another; every point a text names is in its picture.
+
+## Technical start (with Topic 1 of each course)
+- Copy the base of Algebra 1: `src/math/alg1/{build,pics,shared}.ts`, the end of `t01.ts`, `extra01.ts`, `intro01.ts`, `test/math-alg1.test.ts`,
+  `test/alg1/extra01.ts`. Grade ids: `alg2` and `geo`.
+- Enter the course in `data/math/course.json` (Topics, lessons, chapters from the owner's list), `CODE` in `src/math/course.ts`, `tools/math/make-gk.mjs`, and
+  wherever `grep -rn "alg1" src tools test vite.config.ts` shows a list of grades.
+- Algebra 2 may need new signs in `src/ui/math-text.ts` (logarithms with a base, i, sums, matrices) and new pictures (circles, sine curves): see what the
+  list asks for before the first plan.
+
+## Prompts (the owner copies them)
+### 1. Start of a course (new session)
+```
+Step 7: we start Algebra 2, Topic by Topic.
+Read only CLAUDE.md, docs/PLAN.md, docs/STEP7.md, the parts of docs/STEP6.md it names, and git log --oneline -3.
+My Topic list for Algebra 2 is below. First send me the plan for the set-up and Topic 1, short. No code before my OK.
+Checks only as docs/STEP7.md says: no tests after a Topic, the normal checks once at the end of the grade, never a long check.
+
+[paste the list here]
+```
+### 2. Next Topic (same session, or a new one)
+```
+OK. Next: Algebra 2, Topic [number].
+Work as docs/STEP7.md says. First the short plan, no code before my OK. No tests after the Topic. Then commit, push, a short report, and wait.
+```
+### 3. End of the grade
+```
+All Topics of Algebra 2 are written. Do the normal checks at the end of the grade as docs/STEP7.md says, only Algebra 2, no long check.
+Fix everything together and run again only what the fixes touch. Then a report of at most 15 lines, and wait for my OK to merge.
+```
+For Geometry: the same three prompts with "Geometry" instead of "Algebra 2".
+
+## Progress
+| Topic | State |
+|---|---|
+| Algebra 2 | waits for the owner's Topic list |
+| Geometry | after Algebra 2; waits for the owner's Topic list |

@@ -30,7 +30,7 @@ Order: Grade 4, 3, 2, 1, Kindergarten. No sample Topic first.
 - **Every introduction is rewritten** as a lesson with a clear worked example. Words: Grades 3 and 4 about 250 to 350, Grade 2 about 150 to 250,
   Grade 1 and Kindergarten about 80 to 150 with more pictures (a parent reads them aloud; introductions have no voice).
 - **US version** of the introduction for the 113 chapters of Grades 2 to 4 that have US questions (these exist already).
-- **After each grade:** the long check, every screen at 4 sizes, and the audit by reading.
+- **After each grade:** the normal checks (`docs/STEP7.md`, "Checks"; no long check), every screen at 4 sizes, and the audit by reading.
 
 ## How much it is
 In step 6 only the rows g5 to alg1 count: 52 Topics, 939 chapters. The other rows are kept for information.

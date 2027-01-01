@@ -34,11 +34,12 @@
 - `data/math/<grade>/*.json` is written by `tools/math/make-gk.mjs` from `src/math/`: change the code, then run it again.
 
 ## Checks
-- `npm run typecheck`; while working, only the test files the change touches.
-- **After a full grade, test only that grade** (owner, 1 Jan 2027): `MATH_ALL=1 npx vitest run test/math-g8.test.ts` (here Grade 8), once, in
-  the background, about 45 minutes. A grade that is already tested is not tested again. If something shared changed (a picture, a
-  helper), run only quick checks of the grades that use it (`SANE_GRADE=g6 SANE_RUNS=60 npx vitest run test/math-sane.test.ts`).
+- `npm run typecheck` after a change.
+- **No long checks** (owner, 1 Jan 2027): no tests after a Topic, only `tsc` and `make-gk`. At the end of a grade, once, the **normal checks** of that
+  grade alone, each part under 10 minutes: `docs/STEP7.md`, "Checks". Never 2,000 runs, never `MATH_ALL=1`. A grade that is already tested is not tested
+  again. If something shared changed (a picture, a helper), run only quick checks of the grades that use it
+  (`SANE_GRADE=g6 SANE_RUNS=60 npx vitest run test/math-sane.test.ts`).
 - `npm test` and `MATH_ALL=1 npm test` test **every** grade (`MATH_ALL`: about 90 minutes): **never in between**, and never propose it
   (owner, 1 Jan 2027). Only once, when ALL grades are done: Algebra 2, Geometry and Kindergarten to Grade 4 included.
   If a prompt or a document asks for more, tell the owner first what would be tested twice.
-- After each full grade, beside the long check: the audit by reading (`docs/STEP6.md`, "Audit after each grade").
+- After each full grade, beside the normal checks: the audit by reading (`docs/STEP6.md`, "Audit after each grade").
