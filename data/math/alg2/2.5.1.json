@@ -1,0 +1,195 @@
+{
+  "id": "alg2-2.5.1",
+  "number": "2.5.1",
+  "name": "Complete the square",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Make a perfect square",
+      "text": "(x + d)² = x² + 2dx + d². So half of the number beside x is d, and d² belongs at the end. If another number stands there, add d² and take it away again. This is called **completing the square**."
+    },
+    {
+      "heading": "Example 1: The missing number",
+      "text": "x² + 60x + c: half of 60 is 30, and 30² = 900. So c = 900, and the square is (x + 30)².",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A number in front of x²",
+      "text": "400x² + 1,200x + c. The square is (20x + d)², and its middle part is 40dx. So d = 30, and c = 900.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Vertex form",
+      "text": "x² − 40x + 700 = (x² − 40x + 400) + 700 − 400 = (x − 20)² + 300. The vertex is (20, 300).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Take the number out first",
+      "text": "3x² − 120x + 2,000 = 3(x² − 40x) + 2,000. Add 400 in the parentheses. That is 3 × 400 = 1,200 in all, so take away 1,200: 3(x − 20)² + 800.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A minus sign in front",
+      "text": "−x² + 60x + 100 = −(x² − 60x) + 100. Add 900 in the parentheses. With the minus sign, that is −900, so add 900 at the end: −(x − 30)² + 1,000.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Two letters",
+      "text": "x² + 40xy + 500y². Half of 40y is 20y, and its square is 400y². So it is (x + 20y)² + 100y².",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Two squares",
+      "text": "What is the least value of x² + y² − 40x + 60y + 1,500?\n1. With x: x² − 40x + 400 = (x − 20)².\n2. With y: y² + 60y + 900 = (y + 30)².\n3. You added 400 and 900. So take them away: 1,500 − 1,300 = 200.\n4. (x − 20)² + (y + 30)² + 200. Squares are at least 0. So the least value is 200, for x = 20 and y = −30.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "What you add in parentheses counts as often as the number in front of them says.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put x = 0 into both forms. The values must be equal.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Take half, square it, add it and take it away.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "25x² − 90x + c is a perfect square. Find c.",
+          "answer": "81",
+          "wrong": [
+            {
+              "option": "9",
+              "text": "Square it: (5x − 9)² ends with (−9)². The square is (5x + d)² with the middle part 2 × 5dx = −90x. So d = −9, and c = (−9)²."
+            },
+            {
+              "option": "45",
+              "text": "Divide by 5, too, and square the result. The square is (5x + d)² with the middle part 2 × 5dx = −90x. So d = −9, and c = (−9)²."
+            },
+            {
+              "option": "2,025",
+              "text": "The square is (5x − 9)². Half of −90 is 5 × (−9). The square is (5x + d)² with the middle part 2 × 5dx = −90x. So d = −9, and c = (−9)²."
+            }
+          ],
+          "right": "81. The square is (5x + d)² with the middle part 2 × 5dx = −90x. So d = −9, and c = (−9)²."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Complete the square for f(x) = −x² − 16x − 89. Which vertex form do you get?",
+          "answer": "−(x + 8)² − 25",
+          "wrong": [
+            {
+              "option": "−(x + 8)² − 153",
+              "text": "Inside the parentheses you add 64. With the minus sign in front, you have subtracted it. So add it at the end. −(x² + 16x + 64) − 89 + 64. So the vertex is (−8, −25)."
+            },
+            {
+              "option": "−(x + 8)² − 89",
+              "text": "You have added 64 in the parentheses. Balance that at the end. −(x² + 16x + 64) − 89 + 64. So the vertex is (−8, −25)."
+            },
+            {
+              "option": "(x + 8)² − 25",
+              "text": "The number in front of x² is negative. −(x² + 16x + 64) − 89 + 64. So the vertex is (−8, −25)."
+            }
+          ],
+          "right": "−(x + 8)² − 25. −(x² + 16x + 64) − 89 + 64. So the vertex is (−8, −25)."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "What is f(x) = 2x² − 20x + 42 in vertex form?",
+          "answer": "2(x − 5)² − 8",
+          "wrong": [
+            {
+              "option": "2(x − 10)² − 8",
+              "text": "Take half of −10 into the parentheses. 2(x² − 10x) + 42. Add 25 in the parentheses. That is 2 × 25 = 50, so take it away at the end: 42 − 50 = −8."
+            },
+            {
+              "option": "2(x + 5)² − 8",
+              "text": "Half of −10 is −5. Its sign stays. 2(x² − 10x) + 42. Add 25 in the parentheses. That is 2 × 25 = 50, so take it away at the end: 42 − 50 = −8."
+            },
+            {
+              "option": "2(x − 5)² + 42",
+              "text": "You have added 25 in the parentheses. Balance that at the end. 2(x² − 10x) + 42. Add 25 in the parentheses. That is 2 × 25 = 50, so take it away at the end: 42 − 50 = −8."
+            }
+          ],
+          "right": "2(x − 5)² − 8. 2(x² − 10x) + 42. Add 25 in the parentheses. That is 2 × 25 = 50, so take it away at the end: 42 − 50 = −8."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "9x² + bx + 121 is the square of a sum or a difference, and b is negative. What is b?",
+          "answer": "−66",
+          "wrong": [
+            {
+              "option": "−33",
+              "text": "The middle part is twice the product of both parts. The roots are 3x and 11. The middle part is 2 × 3x × 11 = 66x, and b is negative."
+            },
+            {
+              "option": "66",
+              "text": "Here b is negative. The roots are 3x and 11. The middle part is 2 × 3x × 11 = 66x, and b is negative."
+            },
+            {
+              "option": "−28",
+              "text": "Multiply the two roots, do not add them. The roots are 3x and 11. The middle part is 2 × 3x × 11 = 66x, and b is negative."
+            }
+          ],
+          "right": "−66. The roots are 3x and 11. The middle part is 2 × 3x × 11 = 66x, and b is negative."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "What is f(x) = 3x² − 9x − 8 in vertex form?",
+          "answer": "3(x − 3/2)² − 59/4",
+          "wrong": [
+            {
+              "option": "3(x − 3/2)² − 41/4",
+              "text": "The 9/4 stands in the parentheses, so it counts 3 times. Half of −3 is −3/2, squared 9/4. It counts 3 times: 27/4. −8 − 27/4 = −59/4."
+            },
+            {
+              "option": "3(x + 3/2)² − 59/4",
+              "text": "Half of −3 is −3/2. Its sign stays. Half of −3 is −3/2, squared 9/4. It counts 3 times: 27/4. −8 − 27/4 = −59/4."
+            },
+            {
+              "option": "3(x − 3)² − 35",
+              "text": "Take half of −3, and square that. Half of −3 is −3/2, squared 9/4. It counts 3 times: 27/4. −8 − 27/4 = −59/4."
+            }
+          ],
+          "right": "3(x − 3/2)² − 59/4. Half of −3 is −3/2, squared 9/4. It counts 3 times: 27/4. −8 − 27/4 = −59/4."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Which expression is equal to x² + 12xy + 61y²?",
+          "answer": "(x + 6y)² + 25y²",
+          "wrong": [
+            {
+              "option": "(x + 6y)² + 61y²",
+              "text": "The square already has 36y² in it. Take it away. (x + 6y)² gives the first two parts and 36y². 61 − 36 = 25, so 25y² is left."
+            },
+            {
+              "option": "(x + 6y)² − 25y²",
+              "text": "61 is greater than 36, so something is left to add. (x + 6y)² gives the first two parts and 36y². 61 − 36 = 25, so 25y² is left."
+            },
+            {
+              "option": "(x − 6y)² + 25y²",
+              "text": "The middle part is 12xy. Look at the sign. (x + 6y)² gives the first two parts and 36y². 61 − 36 = 25, so 25y² is left."
+            }
+          ],
+          "right": "(x + 6y)² + 25y². (x + 6y)² gives the first two parts and 36y². 61 − 36 = 25, so 25y² is left."
+        }
+      ]
+    }
+  ]
+}

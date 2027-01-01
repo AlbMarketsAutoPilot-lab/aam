@@ -166,3 +166,51 @@ export const terms = (o: string): number[] => {
   const e = /^[ab]ₙ = (.+)$/.exec(o); expect(e, `a formula: ${o}`).not.toBeNull(); return Array.from({ length: 9 }, (_, i) => must(e![1], { n: i + 1 }));
 };
 export const isT = (f: F) => (o: string) => terms(o).every((x, i) => eq(x, f(i + 1)));
+
+// Quadratic functions
+/** ax² + bx + c as [a, b, c], from any form */
+export const abcOf = (f: F): [number, number, number] => { const c = f(0), a = (f(1) + f(-1)) / 2 - c, b = (f(1) - f(-1)) / 2; for (const x of [3, -4]) expect(eq(f(x), a * x * x + b * x + c), "a quadratic function").toBe(true); return [a, b, c]; };
+export type Par = { a: number; b: number; c: number; h: number; k: number; f: F };
+/** a parabola with its vertex */
+export const para = (f: F): Par => { const [a, b, c] = abcOf(f); expect(abs(a) > 1e-9, "a parabola").toBe(true); const h = -b / (2 * a); return { a, b, c, h, k: c - a * h * h, f }; };
+/** the parabola that a curve of a picture draws */
+export const fit = (c: P[]): Par => {
+  const [p, q, r] = [c[0], c[Math.floor(c.length / 2)], c[c.length - 1]], a = ((r[1] - p[1]) / (r[0] - p[0]) - (q[1] - p[1]) / (q[0] - p[0])) / (r[0] - q[0]), b = (q[1] - p[1]) / (q[0] - p[0]) - a * (p[0] + q[0]), R = (x: number) => Math.round(x * 24) / 24;
+  const g = para((x) => R(a) * x * x + R(b) * x + R(p[1] - a * p[0] ** 2 - b * p[0])); for (const [x, y] of c) expect(abs(g.f(x) - y) < 0.05, `a parabola through (${x}, ${y})`).toBe(true); return g;
+};
+
+// Numbers with i
+export type Z = [number, number];
+const UP2 = "⁰¹²³⁴⁵⁶⁷⁸⁹", TOK2 = /\d+(?:\.\d+)?|[⁰¹²³⁴-⁹]+|[a-z√()+−×÷/]/g;
+export const zx = (a: Z, b: Z): Z => [a[0] * b[0] - a[1] * b[1], a[0] * b[1] + a[1] * b[0]], zd = (a: Z, b: Z): Z => { const n = b[0] ** 2 + b[1] ** 2; return [(a[0] * b[0] + a[1] * b[1]) / n, (a[1] * b[0] - a[0] * b[1]) / n]; }, zs = (a: Z, b: Z): Z => [a[0] + b[0], a[1] + b[1]], zm = (a: Z, b: Z): Z => [a[0] - b[0], a[1] - b[1]];
+export const zeq = (a: Z, b: Z) => Math.hypot(a[0] - b[0], a[1] - b[1]) <= 1e-7 * Math.max(1, Math.hypot(...a), Math.hypot(...b));
+/** the value of an expression with i; other letters get their values from `v` */
+export const zval = (e: string, v: Record<string, Z> = {}): Z => {
+  const T = e.match(TOK2) ?? []; expect(T.join(""), `an expression: ${e}`).toBe(e.replace(/ /g, "")); let i = 0;
+  const atom = (): Z => {
+    const t = T[i++]; expect(t, `an expression: ${e}`).toBeDefined(); if (t === "(") { const x = sum(); expect(T[i++], e).toBe(")"); return x; }
+    if (t === "√") { const [x, y] = atom(); expect(y, `the root of a real number: ${e}`).toBe(0); return x < 0 ? [0, Math.sqrt(-x)] : [Math.sqrt(x), 0]; }
+    if (v[t]) return v[t]; if (t === "i") return [0, 1]; expect(t, `a number in ${e}`).toMatch(/^\d/); return [+t, 0];
+  };
+  const pw = (): Z => { let x = atom(); while (T[i] && UP2.includes(T[i][0])) { const n = Number([...T[i++]].map((c) => UP2.indexOf(c)).join("")); let y: Z = [1, 0]; for (let k = 0; k < n; k++) y = zx(y, x); x = y; } return x; };
+  const fac = (): Z => { let x = pw(); while (T[i] && !/^[)+−×÷]$/.test(T[i])) { if (T[i] === "/") { i++; x = zd(x, pw()); } else x = zx(x, pw()); } return x; };
+  const sg = (): Z => { if (T[i] === "−") { i++; const [a, b] = fac(); return [-a, -b]; } return fac(); };
+  const prod = (): Z => { let x = sg(); while (T[i] === "×" || T[i] === "÷") { const o = T[i++], y = sg(); x = o === "×" ? zx(x, y) : zd(x, y); } return x; };
+  const sum = (): Z => { let x = prod(); while (T[i] === "+" || T[i] === "−") { const o = T[i++], y = prod(); x = o === "+" ? zs(x, y) : zm(x, y); } return x; };
+  const x = sum(); expect(i, `the whole expression: ${e}`).toBe(T.length); return x;
+};
+export const isZ = (z: Z) => (o: string) => zeq(zval(o), z);
+/** the values of "3 ± 2i", "−1, 0 and 4", "Only 5", "x = (−5 ± √(25 − 24))/2"; "No solution" is the empty set */
+export const values = (o: string): Z[] => /^No solution/.test(o) ? [] : o.replace(/^Only /, "").replace(/^x = /, "").split(/, | and /).flatMap((t) => (t.includes("±") ? [t.replace(/(^|\()±/, "$1").replace(" ± ", " + "), t.replace("±", "−")] : [t])).map((t) => zval(t));
+/** the two or more different solutions of a polynomial equation with x, up to x⁴ */
+export const roots = (eqn: string): Z[] => {
+  const [l, r, ...z] = eqn.split(" = "); expect(r !== undefined && !z.length, `an equation: ${eqn}`).toBe(true); const f = (x: number) => must(l, { x }) - must(r, { x }), D = [0, 1, 2, 3, 4, 5].map(f);
+  // differences → the numbers in front, by Newton's form
+  const nw = [...D]; for (let j = 1; j < 6; j++) for (let i = 5; i >= j; i--) nw[i] = (nw[i] - nw[i - 1]) / j; let p = [0]; for (let j = 5; j >= 0; j--) { const q = Array<number>(p.length + 1).fill(0); p.forEach((c, i) => { q[i + 1] += c; q[i] -= c * j; }); q[0] += nw[j]; p = q; }
+  p = p.map((c) => (abs(c) < 1e-7 ? 0 : c)); while (p.length && p[p.length - 1] === 0) p.pop(); const n = p.length - 1; expect(n >= 1 && n <= 4, `an equation up to x⁴: ${eqn}`).toBe(true);
+  if (n === 1) return [[-p[0] / p[1], 0]]; if (n === 2) { const [c, b, a] = p, d = b * b - 4 * a * c, s = Math.sqrt(abs(d)) / (2 * a), m = -b / (2 * a); return abs(d) < 1e-7 ? [[m, 0]] : d > 0 ? [[m - s, 0], [m + s, 0]] : [[m, -s], [m, s]]; }
+  let w: Z[] = Array.from({ length: n }, (_, k) => { let y: Z = [1, 0]; for (let j = 0; j < k; j++) y = zx(y, [0.4, 0.9]); return y; }); const at0 = (x: Z) => p.reduceRight<Z>((s, c) => zs(zx(s, x), [c / p[n], 0]), [0, 0]);
+  for (let t = 0; t < 400; t++) w = w.map((x, k) => zm(x, zd(at0(x), w.reduce<Z>((s, y, j) => (j === k ? s : zx(s, zm(x, y))), [1, 0]))));
+  return w.filter((x, k) => !w.slice(0, k).some((y) => Math.hypot(x[0] - y[0], x[1] - y[1]) < 1e-3));
+};
+export const isV = (l: Z[]) => (o: string) => { const s = values(o), near = (a: Z, b: Z) => Math.hypot(a[0] - b[0], a[1] - b[1]) < 1e-3; return s.length === l.length && s.every((a) => l.some((b) => near(a, b))) && l.every((b) => s.some((a) => near(a, b))); };

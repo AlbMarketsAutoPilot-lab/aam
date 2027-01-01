@@ -1,0 +1,412 @@
+{
+  "id": "alg2-2.2.1",
+  "number": "2.2.1",
+  "name": "Characteristics of quadratic functions: equations",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "The vertex from the standard form",
+      "text": "f(x) = ax² + bx + c is the **standard form**. You can find all features without a graph:\n- The axis is x = −b/(2a).\n- Put this x into the rule. You get the height of the vertex: the least or the greatest value.\n- c is the height on the y-axis, because f(0) = c.\n- a positive: the parabola opens up. a negative: it opens down."
+    },
+    {
+      "heading": "Example 1: The axis",
+      "text": "f(x) = 2x² − 80x + 300. −b = 80 and 2a = 4, so the axis is x = 20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Least or greatest?",
+      "text": "f(x) = x² − 40x + 500. The axis is x = 20. f(20) = 400 − 800 + 500 = 100. a is positive, so 100 is the least value. The range is [100, ∞).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Rising and falling",
+      "text": "f(x) = −x² + 60x. The axis is x = 30, and the parabola opens down. It rises on (−∞, 30) and falls on (30, ∞).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A fraction",
+      "text": "f(x) = 50x² + 50x. The axis is x = −50/100 = −1/2. The least value is f(−1/2) = 50/4 − 25 = −25/2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Two functions",
+      "text": "The graph of f has the vertex (1, 3). g(x) = x² − 20x + 90 has its axis at x = 10, and g(10) = −10. So the least value of f is greater, by 13.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: The best price",
+      "text": "At a price of x dollars, a shop takes in f(x) = −10x² + 800x dollars. The axis is x = 40. f(40) = −16,000 + 32,000 = 16,000. At $40, it takes in $16,000.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: The price goes up",
+      "text": "A cinema sells 600 tickets at $20. For each $1 more, it sells 10 fewer. What is the most it can take in?\n1. After x steps, the price is 20 + x, and 600 − 10x tickets are sold.\n2. The product (20 + x)(600 − 10x) is 0 for x = −20 and x = 60.\n3. The vertex is in the middle: x = 20.\n4. The price is $40, and 400 tickets are sold: $16,000.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Divide by 2a, not by a. And watch the minus sign in front of b.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Take one x a little less and one a little greater than the axis. Both heights must be equal.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Axis: x = −b/(2a).\n- Least or greatest value: the height there.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "f(x) = 4x² + 3x − 7. Its axis of symmetry is the line x = h. What is h?",
+          "answer": "−3/8",
+          "wrong": [
+            {
+              "option": "−3/4",
+              "text": "Divide by 2a, not by a. x = −b/(2a). Here b = 3 and 2a = 8, so x = −3/8."
+            },
+            {
+              "option": "−3/2",
+              "text": "Divide by 2a = 8, not by 2. x = −b/(2a). Here b = 3 and 2a = 8, so x = −3/8."
+            },
+            {
+              "option": "7/8",
+              "text": "Here b is the number in front of x. Here it is 3. x = −b/(2a). Here b = 3 and 2a = 8, so x = −3/8."
+            }
+          ],
+          "right": "−3/8. x = −b/(2a). Here b = 3 and 2a = 8, so x = −3/8."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "f(x) = −2x² + 12x + 4. On which interval does f rise?",
+          "answer": "(−∞, 3)",
+          "wrong": [
+            {
+              "option": "(3, ∞)",
+              "text": "The number in front of x² is negative, so f rises first and then falls. The vertex is at x = −12 ÷ (−4) = 3. The parabola opens down."
+            },
+            {
+              "option": "(−∞, 4)",
+              "text": "4 is the height on the y-axis. It does not tell where f turns. The vertex is at x = −12 ÷ (−4) = 3. The parabola opens down."
+            },
+            {
+              "option": "(−∞, −3)",
+              "text": "The vertex is at x = −b/(2a). Look at the signs. The vertex is at x = −12 ÷ (−4) = 3. The parabola opens down."
+            }
+          ],
+          "right": "(−∞, 3). The vertex is at x = −12 ÷ (−4) = 3. The parabola opens down."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Which interval is the range of f(x) = −3x² + 36x − 103?",
+          "answer": "(−∞, 5]",
+          "wrong": [
+            {
+              "option": "[5, ∞)",
+              "text": "The parabola opens down, so 5 is its greatest value. The vertex is at x = 6, and f(6) = 5. The parabola opens down."
+            },
+            {
+              "option": "(−∞, 6]",
+              "text": "6 is the x-value of the vertex. The range holds the heights. The vertex is at x = 6, and f(6) = 5. The parabola opens down."
+            },
+            {
+              "option": "(−∞, −319]",
+              "text": "Put x = 6 into both parts with x. The vertex is at x = 6, and f(6) = 5. The parabola opens down."
+            }
+          ],
+          "right": "(−∞, 5]. The vertex is at x = 6, and f(6) = 5. The parabola opens down."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "What is the least value of f(x) = 2x² − 9x − 2?",
+          "answer": "−97/8",
+          "wrong": [
+            {
+              "option": "−89/4",
+              "text": "Add the square part, too: 2x². The vertex is at x = −b/(2a) = 9/4. Put it in: f(9/4) = −97/8."
+            },
+            {
+              "option": "65/8",
+              "text": "Look at the signs: at x = 9/4, the part with x is negative. The vertex is at x = −b/(2a) = 9/4. Put it in: f(9/4) = −97/8."
+            },
+            {
+              "option": "9/4",
+              "text": "That is the x-value of the vertex. Put it into the rule. The vertex is at x = −b/(2a) = 9/4. Put it in: f(9/4) = −97/8."
+            }
+          ],
+          "right": "−97/8. The vertex is at x = −b/(2a) = 9/4. Put it in: f(9/4) = −97/8."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "The graph shows f, and g(x) = 3x² + 30x + 76. What is the difference between the least values of f and g?",
+          "answer": "4",
+          "wrong": [
+            {
+              "option": "2",
+              "text": "That is the distance between the two axes. Compare the heights of the vertices. The vertex of f has the height −3. g has its vertex at x = −5, and g(−5) = 1. From −3 to 1, the difference is 4."
+            },
+            {
+              "option": "75",
+              "text": "Compare the vertex of g with the vertex of f. The vertex of f has the height −3. g has its vertex at x = −5, and g(−5) = 1. From −3 to 1, the difference is 4."
+            },
+            {
+              "option": "79",
+              "text": "76 is g(0), not the least value of g. The vertex of f has the height −3. g has its vertex at x = −5, and g(−5) = 1. From −3 to 1, the difference is 4."
+            }
+          ],
+          "right": "4. The vertex of f has the height −3. g has its vertex at x = −5, and g(−5) = 1. From −3 to 1, the difference is 4.",
+          "pic": {
+            "kind": "win",
+            "x": [
+              -6,
+              1
+            ],
+            "y": [
+              -4,
+              2
+            ],
+            "crv": [
+              [
+                [
+                  -5.236,
+                  2
+                ],
+                [
+                  -5.2,
+                  1.84
+                ],
+                [
+                  -5.1,
+                  1.41
+                ],
+                [
+                  -5,
+                  1
+                ],
+                [
+                  -4.9,
+                  0.61
+                ],
+                [
+                  -4.8,
+                  0.24
+                ],
+                [
+                  -4.7,
+                  -0.11
+                ],
+                [
+                  -4.6,
+                  -0.44
+                ],
+                [
+                  -4.5,
+                  -0.75
+                ],
+                [
+                  -4.4,
+                  -1.04
+                ],
+                [
+                  -4.3,
+                  -1.31
+                ],
+                [
+                  -4.2,
+                  -1.56
+                ],
+                [
+                  -4.1,
+                  -1.79
+                ],
+                [
+                  -4,
+                  -2
+                ],
+                [
+                  -3.9,
+                  -2.19
+                ],
+                [
+                  -3.8,
+                  -2.36
+                ],
+                [
+                  -3.7,
+                  -2.51
+                ],
+                [
+                  -3.6,
+                  -2.64
+                ],
+                [
+                  -3.5,
+                  -2.75
+                ],
+                [
+                  -3.4,
+                  -2.84
+                ],
+                [
+                  -3.3,
+                  -2.91
+                ],
+                [
+                  -3.2,
+                  -2.96
+                ],
+                [
+                  -3.1,
+                  -2.99
+                ],
+                [
+                  -3,
+                  -3
+                ],
+                [
+                  -2.9,
+                  -2.99
+                ],
+                [
+                  -2.8,
+                  -2.96
+                ],
+                [
+                  -2.7,
+                  -2.91
+                ],
+                [
+                  -2.6,
+                  -2.84
+                ],
+                [
+                  -2.5,
+                  -2.75
+                ],
+                [
+                  -2.4,
+                  -2.64
+                ],
+                [
+                  -2.3,
+                  -2.51
+                ],
+                [
+                  -2.2,
+                  -2.36
+                ],
+                [
+                  -2.1,
+                  -2.19
+                ],
+                [
+                  -2,
+                  -2
+                ],
+                [
+                  -1.9,
+                  -1.79
+                ],
+                [
+                  -1.8,
+                  -1.56
+                ],
+                [
+                  -1.7,
+                  -1.31
+                ],
+                [
+                  -1.6,
+                  -1.04
+                ],
+                [
+                  -1.5,
+                  -0.75
+                ],
+                [
+                  -1.4,
+                  -0.44
+                ],
+                [
+                  -1.3,
+                  -0.11
+                ],
+                [
+                  -1.2,
+                  0.24
+                ],
+                [
+                  -1.1,
+                  0.61
+                ],
+                [
+                  -1,
+                  1
+                ],
+                [
+                  -0.9,
+                  1.41
+                ],
+                [
+                  -0.8,
+                  1.84
+                ],
+                [
+                  -0.764,
+                  2
+                ]
+              ]
+            ],
+            "pts": [
+              [
+                -4,
+                -2
+              ],
+              [
+                -3,
+                -3
+              ],
+              [
+                -2,
+                -2
+              ]
+            ]
+          }
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "A small zoo sells tickets. At a price of x dollars per ticket, it takes in f(x) = −5x² + 170x dollars a day. What is the most it can take in on one day?",
+          "answer": "$1,445",
+          "wrong": [
+            {
+              "option": "$2,720",
+              "text": "Put the x-value of the vertex into both parts. The vertex is at x = 170 ÷ 10 = 17. f(17) = −5 × 289 + 170 × 17 = 1,445."
+            },
+            {
+              "option": "$2,890",
+              "text": "Take away the part with x², too: 5 × 17². The vertex is at x = 170 ÷ 10 = 17. f(17) = −5 × 289 + 170 × 17 = 1,445."
+            },
+            {
+              "option": "$1,446",
+              "text": "That is $1 too much: check your work. The vertex is at x = 170 ÷ 10 = 17. f(17) = −5 × 289 + 170 × 17 = 1,445."
+            }
+          ],
+          "right": "$1,445. The vertex is at x = 170 ÷ 10 = 17. f(17) = −5 × 289 + 170 × 17 = 1,445."
+        }
+      ]
+    }
+  ]
+}

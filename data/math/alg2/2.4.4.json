@@ -1,0 +1,195 @@
+{
+  "id": "alg2-2.4.4",
+  "number": "2.4.4",
+  "name": "Divide complex numbers",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "No i in the bottom",
+      "text": "A quotient such as 1,000/(10 + 20i) is not finished: there is still an i in the bottom. Multiply the top and the bottom by the same number, so that the bottom becomes real.\n(a + bi)(a − bi) = a² + b²: the parts with i add up to 0. So take the number of the bottom, and turn the sign of its part with i around. a − bi is called the **conjugate** of a + bi."
+    },
+    {
+      "heading": "Example 1: Divide by a real number",
+      "text": "(200 + 300i)/10 = 20 + 30i. Divide both parts.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Only i in the bottom",
+      "text": "(200 + 300i)/(10i). Multiply the top and the bottom by i: (200i − 300)/(−10) = 30 − 20i.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A real number on top",
+      "text": "1,000/(10 + 20i). Multiply by 10 − 20i: the bottom is 100 + 400 = 500. So you get 2(10 − 20i) = 20 − 40i.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Two complex numbers",
+      "text": "(−400 + 700i)/(10 + 20i). The top times 10 − 20i is −4,000 + 8,000i + 7,000i + 14,000 = 10,000 + 15,000i. The bottom is 500. The result is 20 + 30i.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A fraction stays",
+      "text": "(10 + 10i)/(20 + 10i). Top: (10 + 10i)(20 − 10i) = 200 − 100i + 200i + 100 = 300 + 100i. Bottom: 500. The result is (3 + i)/5.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: An equation",
+      "text": "(10 + 20i)z − 300 = 200. Add 300: (10 + 20i)z = 500. So z = 500/(10 + 20i) = 10 − 20i.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: z on both sides",
+      "text": "(30 + 50i)z + 100 = (20 + 30i)z + 600. Find z.\n1. Bring z to one side: (30 + 50i) − (20 + 30i) = 10 + 20i. So (10 + 20i)z = 500.\n2. Divide, with the conjugate 10 − 20i: the top is 5,000 − 10,000i, and the bottom is 500.\n3. z = 10 − 20i.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The bottom becomes a² plus b², because i² brings another minus sign.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Multiply your result by the bottom. You must get the top.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Multiply the top and the bottom by the conjugate of the bottom.\n- Then divide both parts by the real number.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "What is (45 + 20i)/(5i)?",
+          "answer": "4 − 9i",
+          "wrong": [
+            {
+              "option": "−9 + 4i",
+              "text": "The two parts have changed places. Multiply the top and the bottom by i: 5i × i = −5, and the top becomes −20 + 45i. Divide both parts by −5."
+            },
+            {
+              "option": "4 + 9i",
+              "text": "Check: 5i × (4 + 9i) is not 45 + 20i. Multiply the top and the bottom by i: 5i × i = −5, and the top becomes −20 + 45i. Divide both parts by −5."
+            },
+            {
+              "option": "9 + 4i",
+              "text": "Divide by i, too, not only by 5. Multiply the top and the bottom by i: 5i × i = −5, and the top becomes −20 + 45i. Divide both parts by −5."
+            }
+          ],
+          "right": "4 − 9i. Multiply the top and the bottom by i: 5i × i = −5, and the top becomes −20 + 45i. Divide both parts by −5."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Write 130/(5 + i) in the form a + bi. What do you get?",
+          "answer": "25 − 5i",
+          "wrong": [
+            {
+              "option": "650 − 130i",
+              "text": "The bottom becomes 26. Divide by it. Multiply the top and the bottom by 5 − i. The bottom becomes 25 + 1 = 26, and 130/26 is 5."
+            },
+            {
+              "option": "25 + 5i",
+              "text": "Multiply by 5 − i: the sign of the part with i turns around. Multiply the top and the bottom by 5 − i. The bottom becomes 25 + 1 = 26, and 130/26 is 5."
+            },
+            {
+              "option": "(325 − 65i)/12",
+              "text": "(5 + i)(5 − i) = 25 + 1, because i² = −1. Multiply the top and the bottom by 5 − i. The bottom becomes 25 + 1 = 26, and 130/26 is 5."
+            }
+          ],
+          "right": "25 − 5i. Multiply the top and the bottom by 5 − i. The bottom becomes 25 + 1 = 26, and 130/26 is 5."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Write (21 + 20i)/(2 − 5i) in the form a + bi. What do you get?",
+          "answer": "−2 + 5i",
+          "wrong": [
+            {
+              "option": "2 + 5i",
+              "text": "Look at the sign of the part without i. Multiply the top and the bottom by 2 + 5i. The bottom becomes 29, and the top −58 + 145i. Divide both parts by 29."
+            },
+            {
+              "option": "(42 + 100i)/29",
+              "text": "Multiply each part of the top by each part of the conjugate: four products. Multiply the top and the bottom by 2 + 5i. The bottom becomes 29, and the top −58 + 145i. Divide both parts by 29."
+            },
+            {
+              "option": "−58 + 145i",
+              "text": "The bottom is 29. Divide by it. Multiply the top and the bottom by 2 + 5i. The bottom becomes 29, and the top −58 + 145i. Divide both parts by 29."
+            }
+          ],
+          "right": "−2 + 5i. Multiply the top and the bottom by 2 + 5i. The bottom becomes 29, and the top −58 + 145i. Divide both parts by 29."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "What is (−2 + 5i)/(−3 − i)?",
+          "answer": "(1 − 17i)/10",
+          "wrong": [
+            {
+              "option": "(1 − 17i)/8",
+              "text": "(−3 − i)(−3 + i) = 9 + 1, because i² = −1. Multiply the top and the bottom by −3 + i. The top becomes 1 − 17i, and the bottom 9 + 1 = 10."
+            },
+            {
+              "option": "(11 − 13i)/10",
+              "text": "Multiply the top by −3 + i, not by −3 − i. Multiply the top and the bottom by −3 + i. The top becomes 1 − 17i, and the bottom 9 + 1 = 10."
+            },
+            {
+              "option": "(1 + 17i)/10",
+              "text": "Look at the sign of the part with i. Multiply the top and the bottom by −3 + i. The top becomes 1 − 17i, and the bottom 9 + 1 = 10."
+            }
+          ],
+          "right": "(1 − 17i)/10. Multiply the top and the bottom by −3 + i. The top becomes 1 − 17i, and the bottom 9 + 1 = 10."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Which number z solves (4 − i)z − (−4 − 9i) = −14 + 5i?",
+          "answer": "−4 − 2i",
+          "wrong": [
+            {
+              "option": "(−76 + 2i)/17",
+              "text": "To divide, multiply the top by the conjugate 4 + i. Add (−4 − 9i): (4 − i)z = −18 − 4i. Then divide: multiply the top and the bottom by 4 + i. The bottom becomes 17."
+            },
+            {
+              "option": "−4 + 2i",
+              "text": "Look at the sign of the part with i. Add (−4 − 9i): (4 − i)z = −18 − 4i. Then divide: multiply the top and the bottom by 4 + i. The bottom becomes 17."
+            },
+            {
+              "option": "4 − 2i",
+              "text": "Look at the sign of the part without i. Add (−4 − 9i): (4 − i)z = −18 − 4i. Then divide: multiply the top and the bottom by 4 + i. The bottom becomes 17."
+            }
+          ],
+          "right": "−4 − 2i. Add (−4 − 9i): (4 − i)z = −18 − 4i. Then divide: multiply the top and the bottom by 4 + i. The bottom becomes 17."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "k is a real number, and (k + 8i)/(1 − 4i) is a real number, too. What is k?",
+          "answer": "−2",
+          "wrong": [
+            {
+              "option": "−32",
+              "text": "Divide the other way around: compare the same parts of the top and the bottom. The quotient is a real number, so the top is that number times 1 − 4i. From the other part, the number is 8 ÷ (−4) = −2. So k = −2."
+            },
+            {
+              "option": "8",
+              "text": "That is the other part of the top. The quotient is a real number, so the top is that number times 1 − 4i. From the other part, the number is 8 ÷ (−4) = −2. So k = −2."
+            },
+            {
+              "option": "2",
+              "text": "The top must be a real number times 1 − 4i. Look at the signs. The quotient is a real number, so the top is that number times 1 − 4i. From the other part, the number is 8 ÷ (−4) = −2. So k = −2."
+            }
+          ],
+          "right": "−2. The quotient is a real number, so the top is that number times 1 − 4i. From the other part, the number is 8 ÷ (−4) = −2. So k = −2."
+        }
+      ]
+    }
+  ]
+}

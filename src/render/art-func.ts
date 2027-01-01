@@ -79,3 +79,15 @@ export function win(p: Win): string {
   const say = (p.one ? [p.crv[0]] : p.crv).map((_, i) => `${i ? "; a second curve" : "a curve"} ${p.n?.[i] ?? ""} through ${((i ? p.pt2 : p.pts) ?? []).map(([x, y]) => `(${sgn(x)}, ${sgn(y)})`).join(", ")}`).join("") + (p.opn?.length ? `, open circle at ${p.opn.map(([x, y]) => `(${sgn(x)}, ${sgn(y)})`).join(", ")}` : "") + (p.crv.length ? "" : `dots at ${(p.pts ?? []).map(([x, y]) => `(${sgn(x)}, ${sgn(y)})`).join(", ")}`);
   return card([14, 8, R + 14, B + (y0 < 0 ? 4 : 16)], `A coordinate plane with ${say}.`, s);
 }
+
+/** Algebra 2: an arch or the path of water, a parabola with its width and its height; `load`: the width of a load under its middle */
+export type Arch = { kind: "arch"; w: string; h: string; load?: string };
+export function arch(p: Arch): string {
+  const X0 = 40, X1 = 320, top = 30, B = 180, mx = (X0 + X1) / 2, at = (x: number) => top + ((B - top) * (x - mx) ** 2) / (X1 - mx) ** 2, c = Array.from({ length: 57 }, (_, i) => X0 + i * 5).map((x) => `${x} ${f1(at(x))}`).join("L");
+  let s = `<path d="M${X0 - 16} ${B}H${X1 + 16}" stroke="${INK}" stroke-width="2.6"/><path d="M${c}" fill="${p.load ? "none" : "#d5e8f8"}" stroke="${C.deep}" stroke-width="4" stroke-linecap="round"/>`;
+  const ar = (x: number, y: number, dx: number, dy: number) => `M${x + dx * 7 - dy * 5} ${y + dy * 7 - dx * 5}L${x} ${y}L${x + dx * 7 + dy * 5} ${y + dy * 7 + dx * 5}`;
+  if (p.load) { const d = 62, y = at(mx + d); s += `<rect x="${mx - d}" y="${f1(y)}" width="${2 * d}" height="${f1(B - y)}" fill="#f6dfb5" ${S}/>` + txt(mx, B - 34, p.load) + txt(mx, B - 84, "?", "middle", 24, C.red); }
+  else s += `<path d="M${mx} ${top + 4}V${B - 2}" stroke="${C.red}" stroke-width="2.6" stroke-dasharray="7 5"/>` + txt(mx + 10, (top + B) / 2 + 20, p.h, "start");
+  s += `<path d="M${X0} ${B + 16}H${X1}${ar(X0, B + 16, 1, 0)}${ar(X1, B + 16, -1, 0)}" stroke="${INK}" stroke-width="2.2" fill="none"/>` + txt(mx, B + 41, p.w);
+  return card([14, 12, X1 + 26, B + 52], `An arch, ${p.w} wide at the bottom${p.load ? `, over a load ${p.load} wide` : ` and ${p.h} high in the middle`}.`, s);
+}

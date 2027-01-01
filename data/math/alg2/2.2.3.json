@@ -1,0 +1,195 @@
+{
+  "id": "alg2-2.2.3",
+  "number": "2.2.3",
+  "name": "Write a quadratic function from three points",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Three points, one parabola",
+      "text": "y = ax² + bx + c has three unknown numbers: a, b and c. Each point of the graph gives one equation. So three points give a system of three equations.\nIt works if all x-values are different and the points do not lie on one line."
+    },
+    {
+      "heading": "Example 1: One equation",
+      "text": "The point (20, 900) gives 400a + 20b + c = 900.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A point on the y-axis",
+      "text": "(0, 70) gives c = 70 at once. Look for such a point first.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Opposite x-values",
+      "text": "(−10, 500), (0, 100) and (10, 300). c = 100. Then 100a − 10b = 400 and 100a + 10b = 200. Add: 200a = 600, so a = 3 and b = −10. The rule is y = 3x² − 10x + 100.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Two points at the same height",
+      "text": "(20, 50), (40, 50) and (50, 650). Both heights are 50, so y = a(x − 20)(x − 40) + 50. Put x = 50 in: a × 30 × 10 = 600, so a = 2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The system",
+      "text": "The equations are a + b + c = 60, 4a + 2b + c = 110 and 9a + 3b + c = 180. Subtract the first from the second, and the second from the third: 3a + b = 50 and 5a + b = 70. Subtract again: 2a = 20, so a = 10, b = 20 and c = 30.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: No parabola",
+      "text": "(10, 100), (20, 200) and (30, 300) lie on one line. A parabola meets a line at most twice. So no quadratic function goes through them.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Find the vertex",
+      "text": "f(10) = 30, f(11) = 51 and f(12) = 74. What is the least value of f?\n1. The heights change by 21, then by 23. These two changes differ by 2, so 2a = 2 and a = 1.\n2. From 10 to 11, x² changes by 21. So b = 0.\n3. f(10) = 100 + c = 30, so c = −70.\n4. f(x) = x² − 70. Its least value is −70, far away from the three points.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The square of a negative number is positive: (−20)² = 400.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put all three points into your rule, not only one.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Three points give three equations.\n- Subtract them, so that c disappears.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "(2, 8) lies on the graph of y = ax² + bx + c. Which equation do you get from this point?",
+          "answer": "4a + 2b + c = 8",
+          "wrong": [
+            {
+              "option": "4a − 2b + c = 8",
+              "text": "Here b is multiplied by x = 2. Put x = 2 and y = 8 in: 2² = 4."
+            },
+            {
+              "option": "2a + 4b + c = 8",
+              "text": "The number with a is the square of x. Put x = 2 and y = 8 in: 2² = 4."
+            },
+            {
+              "option": "4a + 2b + c = −8",
+              "text": "The height is 8. Put x = 2 and y = 8 in: 2² = 4."
+            }
+          ],
+          "right": "4a + 2b + c = 8. Put x = 2 and y = 8 in: 2² = 4."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "The graph of y = ax² + bx + c goes through (−3, 27), (0, 12) and (3, 15). What is b?",
+          "answer": "−2",
+          "wrong": [
+            {
+              "option": "2",
+              "text": "Subtract in the right order: the height on the right minus the one on the left. Subtract the equations of the first and the last point. a and c disappear: 6b = 15 − 27 = −12. So b = −2."
+            },
+            {
+              "option": "1",
+              "text": "That is a. Subtract the equations of the first and the last point. a and c disappear: 6b = 15 − 27 = −12. So b = −2."
+            },
+            {
+              "option": "7",
+              "text": "Subtract the two heights, so that a and c disappear. Subtract the equations of the first and the last point. a and c disappear: 6b = 15 − 27 = −12. So b = −2."
+            }
+          ],
+          "right": "−2. Subtract the equations of the first and the last point. a and c disappear: 6b = 15 − 27 = −12. So b = −2."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Which quadratic function goes through (−2, 29), (−1, 10) and (0, −1)?",
+          "answer": "4x² − 7x − 1",
+          "wrong": [
+            {
+              "option": "−4x² − 7x − 1",
+              "text": "Put one of the points in. The sign in front of x² is wrong. x = 0 gives c = −1. The other two points give 4a − 2b = 30 and a − b = 11. So a = 4 and b = −7."
+            },
+            {
+              "option": "4x² + 7x − 1",
+              "text": "Put one of the points in. The sign of the part with x is wrong. x = 0 gives c = −1. The other two points give 4a − 2b = 30 and a − b = 11. So a = 4 and b = −7."
+            },
+            {
+              "option": "4x² − 8x − 1",
+              "text": "This graph goes through only one of the points. Put the others in, too. x = 0 gives c = −1. The other two points give 4a − 2b = 30 and a − b = 11. So a = 4 and b = −7."
+            }
+          ],
+          "right": "4x² − 7x − 1. x = 0 gives c = −1. The other two points give 4a − 2b = 30 and a − b = 11. So a = 4 and b = −7."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "A parabola goes through (3, 3), (9, 3) and (2, 10). What is its rule?",
+          "answer": "y = (x − 3)(x − 9) + 3",
+          "wrong": [
+            {
+              "option": "y = (x − 3)(x − 9) − 3",
+              "text": "Put x = 3 in. The height must be 3. The first two points have the same height 3, so y = a(x − 3)(x − 9) + 3. At x = 2, the product in parentheses is 7: 7a + 3 = 10, so a = 1."
+            },
+            {
+              "option": "y = −(x − 3)(x − 9) + 3",
+              "text": "Put x = 2 in. The height must be 10. The first two points have the same height 3, so y = a(x − 3)(x − 9) + 3. At x = 2, the product in parentheses is 7: 7a + 3 = 10, so a = 1."
+            },
+            {
+              "option": "y = (x + 3)(x + 9) + 3",
+              "text": "Look at the signs in the parentheses: x minus the x-value of each point. The first two points have the same height 3, so y = a(x − 3)(x − 9) + 3. At x = 2, the product in parentheses is 7: 7a + 3 = 10, so a = 1."
+            }
+          ],
+          "right": "y = (x − 3)(x − 9) + 3. The first two points have the same height 3, so y = a(x − 3)(x − 9) + 3. At x = 2, the product in parentheses is 7: 7a + 3 = 10, so a = 1."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "The graph of which function goes through (−2, −4), (1, −1) and (5, −81)?",
+          "answer": "−3x² − 2x + 4",
+          "wrong": [
+            {
+              "option": "−3x² − x + 4",
+              "text": "This graph goes through only one of the points. Put the others in, too. Each point gives one equation. Subtract them, so that c disappears, and solve for a and b: a = −3, b = −2. Then c = 4."
+            },
+            {
+              "option": "−2x² − 3x + 4",
+              "text": "The numbers in front of x² and x have changed places. Each point gives one equation. Subtract them, so that c disappears, and solve for a and b: a = −3, b = −2. Then c = 4."
+            },
+            {
+              "option": "−3x² + 2x + 4",
+              "text": "Put one of the points in. The sign of the part with x is wrong. Each point gives one equation. Subtract them, so that c disappears, and solve for a and b: a = −3, b = −2. Then c = 4."
+            }
+          ],
+          "right": "−3x² − 2x + 4. Each point gives one equation. Subtract them, so that c disappears, and solve for a and b: a = −3, b = −2. Then c = 4."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "One of these sets of three points fits no quadratic function. Which one?",
+          "answer": "(−3, 0), (2, −15) and (3, −18)",
+          "wrong": [
+            {
+              "option": "(−3, 11), (2, −15) and (4, −25)",
+              "text": "These three points do not lie on one line, and their x-values are different. So one quadratic function goes through them. These three points lie on one line: the slope is −3 between all of them. A parabola meets a line at most twice."
+            },
+            {
+              "option": "(−4, 15), (1, 7) and (6, −3)",
+              "text": "These three points do not lie on one line, and their x-values are different. So one quadratic function goes through them. These three points lie on one line: the slope is −3 between all of them. A parabola meets a line at most twice."
+            },
+            {
+              "option": "(−4, 8), (1, −9) and (6, −32)",
+              "text": "These three points do not lie on one line, and their x-values are different. So one quadratic function goes through them. These three points lie on one line: the slope is −3 between all of them. A parabola meets a line at most twice."
+            }
+          ],
+          "right": "(−3, 0), (2, −15) and (3, −18). These three points lie on one line: the slope is −3 between all of them. A parabola meets a line at most twice."
+        }
+      ]
+    }
+  ]
+}

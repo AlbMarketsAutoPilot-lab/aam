@@ -1,0 +1,195 @@
+{
+  "id": "alg2-2.5.2",
+  "number": "2.5.2",
+  "name": "Solve a quadratic equation by completing the square",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Solve with a square",
+      "text": "Every quadratic equation can be solved in this way:\n1. Divide by the number in front of x².\n2. Bring the number without x to the other side.\n3. Add the square of half of the number beside x, on both sides.\n4. Write the left side as a square and take the root, with ±.\nIf the right side is negative, the solutions have an i."
+    },
+    {
+      "heading": "Example 1: Real solutions",
+      "text": "x² − 60x + 500 = 0. x² − 60x + 900 = −500 + 900 = 400. So (x − 30)² = 400, x − 30 = ±20, and x is 10 or 50.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Solutions with i",
+      "text": "x² − 40x + 1,300 = 0. x² − 40x + 400 = −1,300 + 400 = −900. So (x − 20)² = −900, and x = 20 ± 30i.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A root that stays",
+      "text": "x² + 40x + 420 = 0. (x + 20)² = −420 + 400 = −20. So x = −20 ± 2i√5.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Divide first",
+      "text": "5x² − 200x + 2,500 = 0. Divide by 5: x² − 40x + 500 = 0. Then (x − 20)² = −100, and x = 20 ± 10i.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: An odd number",
+      "text": "x² + 21x + 200 = 0. Half of 21 is 21/2, and its square is 441/4. (x + 21/2)² = 441/4 − 800/4 = −359/4. So x = (−21 ± i√359)/2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Fractions after dividing",
+      "text": "20x² − 20x + 25 = 0. Divide by 20: x² − x + 5/4 = 0. Half of 1 is 1/2, and its square is 1/4. (x − 1/2)² = −5/4 + 1/4 = −1. So x = 1/2 ± i.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Find b",
+      "text": "x² + bx + 1,000 = 0 has the solutions p ± 10i, and b is positive. Find b.\n1. (x − p)² = (10i)² = −100.\n2. Multiplied out: x² − 2px + p² + 100 = 0.\n3. p² + 100 = 1,000, so p² = 900. p is 30 or −30.\n4. b = −2p is positive, so p = −30 and b = 60.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Add the square on both sides, not only on the left.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "The two solutions add up to the number beside x with the other sign (if x² stands alone).",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Half, square, add on both sides, root with ±.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Complete the square. Solve x² + 14x + 130 = 0.",
+          "answer": "−7 ± 9i",
+          "wrong": [
+            {
+              "option": "−7 ± 81i",
+              "text": "Take the root of 81: 9. x² + 14x + 49 = −130 + 49, so (x + 7)² = −81 and x + 7 = ±9i."
+            },
+            {
+              "option": "−14 ± 9i",
+              "text": "Take half of 14 into the parentheses. x² + 14x + 49 = −130 + 49, so (x + 7)² = −81 and x + 7 = ±9i."
+            },
+            {
+              "option": "7 ± 9i",
+              "text": "From (x + 7)², x is −7 plus or minus the root. x² + 14x + 49 = −130 + 49, so (x + 7)² = −81 and x + 7 = ±9i."
+            }
+          ],
+          "right": "−7 ± 9i. x² + 14x + 49 = −130 + 49, so (x + 7)² = −81 and x + 7 = ±9i."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "You solve x² − 24x + 146 = 0 by completing the square. Which equation do you get?",
+          "answer": "(x − 12)² = −2",
+          "wrong": [
+            {
+              "option": "(x − 12)² = −290",
+              "text": "Add 144 on both sides, do not subtract it. Take 146 to the other side and add 144: x² − 24x + 144 = −146 + 144."
+            },
+            {
+              "option": "(x − 12)² = −146",
+              "text": "You have to add 144 on the right side, too. Take 146 to the other side and add 144: x² − 24x + 144 = −146 + 144."
+            },
+            {
+              "option": "(x − 12)² = 2",
+              "text": "144 − 146 = −2. Look at the sign. Take 146 to the other side and add 144: x² − 24x + 144 = −146 + 144."
+            }
+          ],
+          "right": "(x − 12)² = −2. Take 146 to the other side and add 144: x² − 24x + 144 = −146 + 144."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Complete the square. What are the solutions of x² + 18x + 86 = 0?",
+          "answer": "−9 ± i√5",
+          "wrong": [
+            {
+              "option": "−18 ± i√5",
+              "text": "Take half of 18 into the parentheses. (x + 9)² = −86 + 81 = −5, so x + 9 = ±i√5."
+            },
+            {
+              "option": "−9 ± 5i",
+              "text": "Take the root of 5. It is no whole number. (x + 9)² = −86 + 81 = −5, so x + 9 = ±i√5."
+            },
+            {
+              "option": "−9 ± i√86",
+              "text": "Add 81 on both sides before you take the root. (x + 9)² = −86 + 81 = −5, so x + 9 = ±i√5."
+            }
+          ],
+          "right": "−9 ± i√5. (x + 9)² = −86 + 81 = −5, so x + 9 = ±i√5."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Complete the square. Solve 5x² − 70x + 370 = 0.",
+          "answer": "7 ± 5i",
+          "wrong": [
+            {
+              "option": "35 ± 5i",
+              "text": "Divide the part with x by 5, too. Divide by 5: x² − 14x + 74 = 0. Then (x − 7)² = −74 + 49 = −25."
+            },
+            {
+              "option": "7 ± 5i√5",
+              "text": "Divide the whole equation by 5 first. Divide by 5: x² − 14x + 74 = 0. Then (x − 7)² = −74 + 49 = −25."
+            },
+            {
+              "option": "7 ± 25i",
+              "text": "Take the root of 25. Divide by 5: x² − 14x + 74 = 0. Then (x − 7)² = −74 + 49 = −25."
+            }
+          ],
+          "right": "7 ± 5i. Divide by 5: x² − 14x + 74 = 0. Then (x − 7)² = −74 + 49 = −25."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Complete the square. Solve x² + 3x + 10 = 0.",
+          "answer": "(−3 ± i√31)/2",
+          "wrong": [
+            {
+              "option": "(−3 ± √31)/2",
+              "text": "The square is negative, so the root needs i. Half of 3, squared, is 9/4. So (x + 3/2)² = 9/4 − 10 = −31/4. Take the root of both sides."
+            },
+            {
+              "option": "(3 ± i√31)/2",
+              "text": "From (x + 3/2)², the sign turns around. Half of 3, squared, is 9/4. So (x + 3/2)² = 9/4 − 10 = −31/4. Take the root of both sides."
+            },
+            {
+              "option": "(−3 ± 7i)/2",
+              "text": "Add 9/4 on both sides: 9/4 − 10. Half of 3, squared, is 9/4. So (x + 3/2)² = 9/4 − 10 = −31/4. Take the root of both sides."
+            }
+          ],
+          "right": "(−3 ± i√31)/2. Half of 3, squared, is 9/4. So (x + 3/2)² = 9/4 − 10 = −31/4. Take the root of both sides."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Complete the square. Solve 2x² + 4x + 11 = 0.",
+          "answer": "(−2 ± 3i√2)/2",
+          "wrong": [
+            {
+              "option": "−2 ± 3i√2",
+              "text": "Divide the whole equation by 2 first. Divide by 2. Half of 2 is 1, squared 1. So (x + 1)² = −9/2."
+            },
+            {
+              "option": "(2 ± 3i√2)/2",
+              "text": "From (x + 1)², the sign turns around. Divide by 2. Half of 2 is 1, squared 1. So (x + 1)² = −9/2."
+            },
+            {
+              "option": "(−2 ± 3√2)/2",
+              "text": "The square is negative, so the root needs i. Divide by 2. Half of 2 is 1, squared 1. So (x + 1)² = −9/2."
+            }
+          ],
+          "right": "(−2 ± 3i√2)/2. Divide by 2. Half of 2 is 1, squared 1. So (x + 1)² = −9/2."
+        }
+      ]
+    }
+  ]
+}

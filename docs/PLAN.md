@@ -67,7 +67,7 @@ A very full profile may need two codes. dgm's first design: `docs/prompts/MathMo
 | 4 | The 10-question system (9 now, the extra hard one per grade in step 6); unfinished quizzes are saved | done, approved 31 Dec 2026: `docs/STEP4.md` |
 | 5 | Celebrations and encouragement | done, approved 31 Dec 2026 |
 | 6 | Content, Grades 5 to 8 and Algebra 1, grade by grade: 4 more questions per chapter (a 3rd one per level and the extra hard one), new types where the 3rd question repeats, every text rechecked and every introduction rewritten long, in one pass | done: Grades 5 to 8 and Algebra 1 audited and merged (1 Jan 2027); next step 7; `docs/STEP6.md` |
-| 7 | Algebra 2 and Geometry, with 10 questions per chapter, too, and the audit (the owner sends the Topic lists); Topic by Topic, each with plan and OK; no long checks | Algebra 2: Topic 1 written, next Topic 2; `docs/STEP7.md` |
+| 7 | Algebra 2 and Geometry, with 10 questions per chapter, too, and the audit (the owner sends the Topic lists); Topic by Topic, each with plan and OK; no long checks | Algebra 2: Topics 1 and 2 written, next Topic 3; `docs/STEP7.md` |
 | 7b | Kindergarten to Grade 4: new introductions and the audit; 9 questions, no extra hard one. Order: Grade 4, 3, 2, 1, Kindergarten | |
 | 8 | Pet | |
 | 9 | Settings and transfer | |

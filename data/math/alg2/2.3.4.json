@@ -1,0 +1,195 @@
+{
+  "id": "alg2-2.3.4",
+  "number": "2.3.4",
+  "name": "Write a quadratic function from its zeros",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "From the zeros back to the rule",
+      "text": "A quadratic function with the zeros p and q is f(x) = a(x − p)(x − q). One more value of f gives a.\nMultiplied out with a = 1, you get x² − (p + q)x + pq. So:\n- the number beside x is the sum of the zeros, with the other sign,\n- the last number is their product."
+    },
+    {
+      "heading": "Example 1: Two zeros",
+      "text": "The zeros are 20 and −50. f(x) = (x − 20)(x + 50) = x² + 30x − 1,000.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A fraction as a zero",
+      "text": "The zeros are 1/20 and 30. 20x − 1 is 0 at x = 1/20. So f(x) = (20x − 1)(x − 30) has only whole numbers in its rule.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: It only touches",
+      "text": "The graph touches the x-axis at x = 20 and meets the y-axis at 800. A double zero: f(x) = a(x − 20)². At x = 0, 400a = 800, so a = 2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Sum and product",
+      "text": "The zeros have the sum 90 and the product 700. So f(x) = x² − 90x + 700.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Zeros with roots",
+      "text": "The zeros are 20 + √30 and 20 − √30. From x − 20 = ±√30, you get (x − 20)² = 30. So f(x) = x² − 40x + 370.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Three zeros",
+      "text": "The zeros are 10, 20 and −30, and f(0) = 12,000. f(x) = a(x − 10)(x − 20)(x + 30). At x = 0, the product is (−10) × (−20) × 30 = 6,000, so a = 2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: New zeros",
+      "text": "f(x) = x² − 50x + 30. Each zero of g is 10 greater than a zero of f, and g also starts with x². What is g(x)?\n1. The zeros of f are no nice numbers. You do not need them.\n2. Zeros that are 10 greater mean: the whole graph moves 10 to the right.\n3. g(x) = (x − 10)² − 50(x − 10) + 30.\n4. Multiplied out: x² − 20x + 100 − 50x + 500 + 30 = x² − 70x + 630.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The zero −30 belongs to the factor (x + 30).",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put one zero into your rule. The result must be 0.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- f(x) = a(x − p)(x − q), and another value gives a.\n- Sum with the other sign, product at the end.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Which function has the zeros 5/4 and 5/3?",
+          "answer": "f(x) = 12x² − 35x + 25",
+          "wrong": [
+            {
+              "option": "f(x) = x² − 10x + 25",
+              "text": "The denominators belong in front of x. The factors are (4x − 5) and (3x − 5). Multiplied out, they give 12x² − 35x + 25."
+            },
+            {
+              "option": "f(x) = 25x² − 35x + 12",
+              "text": "The first and the last number have changed places. The factors are (4x − 5) and (3x − 5). Multiplied out, they give 12x² − 35x + 25."
+            },
+            {
+              "option": "f(x) = 12x² + 5x − 25",
+              "text": "Only one sign is turned around. Put x = 5/3 in. The factors are (4x − 5) and (3x − 5). Multiplied out, they give 12x² − 35x + 25."
+            }
+          ],
+          "right": "f(x) = 12x² − 35x + 25. The factors are (4x − 5) and (3x − 5). Multiplied out, they give 12x² − 35x + 25."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "The graph of a quadratic function only touches the x-axis, at x = 4. It meets the y-axis at 8. Which rule does it have?",
+          "answer": "f(x) = (1/2)(x − 4)²",
+          "wrong": [
+            {
+              "option": "f(x) = (x − 4)²",
+              "text": "Put x = 0 in. The height must be 8. It touches the axis, so 4 is a double zero: f(x) = a(x − 4)². At x = 0: 16a = 8, so a = 1/2."
+            },
+            {
+              "option": "f(x) = (−1/2)(x − 4)²",
+              "text": "At x = 0, the height must be 8. It touches the axis, so 4 is a double zero: f(x) = a(x − 4)². At x = 0: 16a = 8, so a = 1/2."
+            },
+            {
+              "option": "f(x) = 8(x − 4)²",
+              "text": "At x = 0, the square is 16. Divide 8 by it. It touches the axis, so 4 is a double zero: f(x) = a(x − 4)². At x = 0: 16a = 8, so a = 1/2."
+            }
+          ],
+          "right": "f(x) = (1/2)(x − 4)². It touches the axis, so 4 is a double zero: f(x) = a(x − 4)². At x = 0: 16a = 8, so a = 1/2."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "The zeros of a function are given. Which one has the zeros −3 + √3 and −3 − √3?",
+          "answer": "f(x) = x² + 6x + 6",
+          "wrong": [
+            {
+              "option": "f(x) = x² − 3",
+              "text": "That function has the zeros √3 and −√3. From x + 3 = ±√3 you get (x + 3)² = 3. Multiplied out: x² + 6x + 6 = 0."
+            },
+            {
+              "option": "f(x) = x² + 6x + 12",
+              "text": "(−3 + √3)(−3 − √3) = 9 − 3. From x + 3 = ±√3 you get (x + 3)² = 3. Multiplied out: x² + 6x + 6 = 0."
+            },
+            {
+              "option": "f(x) = x² − 6x + 6",
+              "text": "The sum of the zeros is −6. In the rule, its sign turns around. From x + 3 = ±√3 you get (x + 3)² = 3. Multiplied out: x² + 6x + 6 = 0."
+            }
+          ],
+          "right": "f(x) = x² + 6x + 6. From x + 3 = ±√3 you get (x + 3)² = 3. Multiplied out: x² + 6x + 6 = 0."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "f(x) = x² + bx + c. The sum of its zeros is 12, and their product is −8. What is f(x)?",
+          "answer": "x² − 12x − 8",
+          "wrong": [
+            {
+              "option": "x² + 8x + 12",
+              "text": "The product stands at the end, and the sum stands beside x. (x − p)(x − q) = x² − (p + q)x + pq. So b = −12 and c = −8."
+            },
+            {
+              "option": "x² − 12x + 8",
+              "text": "The product keeps its sign. (x − p)(x − q) = x² − (p + q)x + pq. So b = −12 and c = −8."
+            },
+            {
+              "option": "x² − 8x + 12",
+              "text": "The product stands at the end, and the sum stands beside x, with a minus sign. (x − p)(x − q) = x² − (p + q)x + pq. So b = −12 and c = −8."
+            }
+          ],
+          "right": "x² − 12x − 8. (x − p)(x − q) = x² − (p + q)x + pq. So b = −12 and c = −8."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "f(x) = a(x − p)(x − q)(x − r) has the zeros −3, 1 and 2, and f(0) = 6. What is f(x)?",
+          "answer": "(x + 3)(x − 1)(x − 2)",
+          "wrong": [
+            {
+              "option": "2(x + 3)(x − 1)(x − 2)",
+              "text": "Put x = 0 in. The value must be 6. At x = 0, the product of the three parentheses is 3 × (−1) × (−2) = 6. a = 6 ÷ 6 = 1."
+            },
+            {
+              "option": "(x − 3)(x + 1)(x + 2)",
+              "text": "Look at the signs: x minus each zero. At x = 0, the product of the three parentheses is 3 × (−1) × (−2) = 6. a = 6 ÷ 6 = 1."
+            },
+            {
+              "option": "−(x + 3)(x − 1)(x − 2)",
+              "text": "Put x = 0 in. The value must be 6. At x = 0, the product of the three parentheses is 3 × (−1) × (−2) = 6. a = 6 ÷ 6 = 1."
+            }
+          ],
+          "right": "(x + 3)(x − 1)(x − 2). At x = 0, the product of the three parentheses is 3 × (−1) × (−2) = 6. a = 6 ÷ 6 = 1."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "A quadratic function f has the zeros −3 + √3 and −3 − √3, and f(0) = −12. Find f(−7).",
+          "answer": "−26",
+          "wrong": [
+            {
+              "option": "13",
+              "text": "Use f(0) = −12 to find the number in front. f(x) = a((x + 3)² − 3). f(0) = 6a = −12, so a = −2. Then f(−7) = −2 × (16 − 3) = −26."
+            },
+            {
+              "option": "26",
+              "text": "Look at the sign of the number in front. f(x) = a((x + 3)² − 3). f(0) = 6a = −12, so a = −2. Then f(−7) = −2 × (16 − 3) = −26."
+            },
+            {
+              "option": "−25",
+              "text": "That is 1 too much: check your work. f(x) = a((x + 3)² − 3). f(0) = 6a = −12, so a = −2. Then f(−7) = −2 × (16 − 3) = −26."
+            }
+          ],
+          "right": "−26. f(x) = a((x + 3)² − 3). f(0) = 6a = −12, so a = −2. Then f(−7) = −2 × (16 − 3) = −26."
+        }
+      ]
+    }
+  ]
+}

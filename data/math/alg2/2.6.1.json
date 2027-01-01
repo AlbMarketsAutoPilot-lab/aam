@@ -1,0 +1,195 @@
+{
+  "id": "alg2-2.6.1",
+  "number": "2.6.1",
+  "name": "Solve a quadratic equation using the quadratic formula",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "One formula for all",
+      "text": "Complete the square in ax² + bx + c = 0 with letters, and you get the **quadratic formula**:\nx = (−b ± √(b² − 4ac))/(2a)\nIt always works. First bring everything to one side. Then read a, b and c with their signs."
+    },
+    {
+      "heading": "Example 1: Put the numbers in",
+      "text": "2x² − 50x + 300 = 0: a = 2, b = −50, c = 300. So x = (50 ± √(2,500 − 2,400))/4 = (50 ± 10)/4. That is 15 or 10.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A negative number under the root",
+      "text": "x² − 40x + 500 = 0. 1,600 − 2,000 = −400, and its root is 20i. x = (40 ± 20i)/2 = 20 ± 10i.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A root that stays",
+      "text": "x² + 20x + 130 = 0. 400 − 520 = −120, and its root is 2i√30. x = (−20 ± 2i√30)/2 = −10 ± i√30.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Bring all to one side",
+      "text": "20x² = 20x − 10 becomes 20x² − 20x + 10 = 0. So b = −20 and c = 10. 400 − 800 = −400. x = (20 ± 20i)/40 = (1 ± i)/2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Sum and product",
+      "text": "The two roots in the formula have different signs. So they disappear in the sum:\n- Sum of the solutions: −b/a.\n- Product of the solutions: c/a.\nFor 20x² − 600x + 800 = 0, the sum is 30, and the product is 40. You do not need the solutions.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Back to the equation",
+      "text": "The solutions are (30 ± 10i)/2, that is 15 ± 5i. Sum: 30. Product: 225 + 25 = 250. The equation is x² − 30x + 250 = 0.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: The sum of the squares",
+      "text": "p and q are the solutions of x² − 50x + 300 = 0. What is p² + q²?\n1. p + q = 50, and pq = 300.\n2. (p + q)² = p² + 2pq + q². So p² + q² is the square of the sum minus 2pq.\n3. 2,500 − 600 = 1,900.\nIt works without a single root.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The whole top is divided by 2a, also the −b.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Add your two solutions. Do you get −b/a?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Everything on one side, then a, b and c with their signs.\n- Sum −b/a, product c/a.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "6x² − 7x + 8 = 0. Which line is the quadratic formula with these numbers?",
+          "answer": "x = (7 ± √(49 − 192))/12",
+          "wrong": [
+            {
+              "option": "x = (−7 ± √(49 − 192))/12",
+              "text": "The formula starts with −b. Here that is 7. a = 6, b = −7, c = 8: −b = 7, b² = 49, 4ac = 192 and 2a = 12."
+            },
+            {
+              "option": "x = (7 ± √(49 − 192))/2",
+              "text": "Divide by 2a = 12, not by 2. a = 6, b = −7, c = 8: −b = 7, b² = 49, 4ac = 192 and 2a = 12."
+            },
+            {
+              "option": "x = (7 ± √(49 − 192))/6",
+              "text": "Divide by 2a = 12. a = 6, b = −7, c = 8: −b = 7, b² = 49, 4ac = 192 and 2a = 12."
+            }
+          ],
+          "right": "x = (7 ± √(49 − 192))/12. a = 6, b = −7, c = 8: −b = 7, b² = 49, 4ac = 192 and 2a = 12."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Use the quadratic formula. Solve 8x² + 4x + 5 = 0.",
+          "answer": "(−1 ± 3i)/4",
+          "wrong": [
+            {
+              "option": "(−1 ± 3i)/2",
+              "text": "Divide by 2a = 16. b² − 4ac = 16 − 160 = −144. Its root is 12i. x = (−4 ± 12i)/16, in simplest form."
+            },
+            {
+              "option": "−4 ± 12i",
+              "text": "Then divide both parts by 2a = 16. b² − 4ac = 16 − 160 = −144. Its root is 12i. x = (−4 ± 12i)/16, in simplest form."
+            },
+            {
+              "option": "(−1 ± 36i)/4",
+              "text": "Take the root of 144: 12. b² − 4ac = 16 − 160 = −144. Its root is 12i. x = (−4 ± 12i)/16, in simplest form."
+            }
+          ],
+          "right": "(−1 ± 3i)/4. b² − 4ac = 16 − 160 = −144. Its root is 12i. x = (−4 ± 12i)/16, in simplest form."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Use the quadratic formula. Solve x² + 5x + 9 = 0.",
+          "answer": "(−5 ± i√11)/2",
+          "wrong": [
+            {
+              "option": "(5 ± i√11)/2",
+              "text": "The formula starts with −b. b² − 4ac = 25 − 36 = −11. Its root is i√11. Divide by 2a = 2."
+            },
+            {
+              "option": "(−5 ± √11)/2",
+              "text": "Here b² − 4ac = −11 is negative, so the root needs i. b² − 4ac = 25 − 36 = −11. Its root is i√11. Divide by 2a = 2."
+            },
+            {
+              "option": "(−5 ± √61)/2",
+              "text": "Under the root stands b² − 4ac, not b² + 4ac. b² − 4ac = 25 − 36 = −11. Its root is i√11. Divide by 2a = 2."
+            }
+          ],
+          "right": "(−5 ± i√11)/2. b² − 4ac = 25 − 36 = −11. Its root is i√11. Divide by 2a = 2."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Solve x² + 12 = x.",
+          "answer": "(1 ± i√47)/2",
+          "wrong": [
+            {
+              "option": "1 ± i√47",
+              "text": "Divide by 2a = 2. Everything on one side: x² − x + 12 = 0. b² − 4ac = 1 − 48 = −47, and its root is i√47."
+            },
+            {
+              "option": "(1 ± √47)/2",
+              "text": "Here b² − 4ac = −47 is negative, so the root needs i. Everything on one side: x² − x + 12 = 0. b² − 4ac = 1 − 48 = −47, and its root is i√47."
+            },
+            {
+              "option": "(−1 ± i√47)/2",
+              "text": "Bring everything to one side first: x² − x + 12 = 0. So b = −1. Everything on one side: x² − x + 12 = 0. b² − 4ac = 1 − 48 = −47, and its root is i√47."
+            }
+          ],
+          "right": "(1 ± i√47)/2. Everything on one side: x² − x + 12 = 0. b² − 4ac = 1 − 48 = −47, and its root is i√47."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Do not solve the equation 2x² + 11x + 1 = 0. What is the sum of its two solutions?",
+          "answer": "−11/2",
+          "wrong": [
+            {
+              "option": "−11/4",
+              "text": "Each solution is divided by 2a, but there are two of them. In the formula, the two roots add up to 0. What is left is −2b/(2a) = −b/a: −11 ÷ 2 = −11/2."
+            },
+            {
+              "option": "11/2",
+              "text": "The sum is −b/a, with a minus sign. In the formula, the two roots add up to 0. What is left is −2b/(2a) = −b/a: −11 ÷ 2 = −11/2."
+            },
+            {
+              "option": "1/2",
+              "text": "That is the product of the solutions. In the formula, the two roots add up to 0. What is left is −2b/(2a) = −b/a: −11 ÷ 2 = −11/2."
+            }
+          ],
+          "right": "−11/2. In the formula, the two roots add up to 0. What is left is −2b/(2a) = −b/a: −11 ÷ 2 = −11/2."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Which equation has the solutions (−3 ± i√39)/4?",
+          "answer": "2x² + 3x + 6 = 0",
+          "wrong": [
+            {
+              "option": "2x² + 3x − 6 = 0",
+              "text": "With this c, b² − 4ac is positive, and there is no i. b² − 4ac = 9 − 48 = −39, −b = −3 and 2a = 4 give these solutions."
+            },
+            {
+              "option": "2x² − 3x + 6 = 0",
+              "text": "The formula starts with −b. Look at the sign. b² − 4ac = 9 − 48 = −39, −b = −3 and 2a = 4 give these solutions."
+            },
+            {
+              "option": "6x² + 3x + 2 = 0",
+              "text": "Here a stands in the denominator. Here a and c have changed places. b² − 4ac = 9 − 48 = −39, −b = −3 and 2a = 4 give these solutions."
+            }
+          ],
+          "right": "2x² + 3x + 6 = 0. b² − 4ac = 9 − 48 = −39, −b = −3 and 2a = 4 give these solutions."
+        }
+      ]
+    }
+  ]
+}

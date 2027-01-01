@@ -1,0 +1,195 @@
+{
+  "id": "alg2-2.3.1",
+  "number": "2.3.1",
+  "name": "Factor quadratics",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Products from sums",
+      "text": "To factor means to write a sum as a product. Go in this order:\n1. Take out a common factor.\n2. Look for a difference of two squares: a² − b² = (a + b)(a − b).\n3. Look for two numbers with the right product and the right sum.\n4. Look at each factor again. Can you factor it once more?"
+    },
+    {
+      "heading": "Example 1: A common factor first",
+      "text": "20x² − 2,000 = 20(x² − 100) = 20(x + 10)(x − 10).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A number in front",
+      "text": "2x² + 70x + 600 = 2(x² + 35x + 300). Two numbers with the product 300 and the sum 35: 20 and 15. So it is 2(x + 20)(x + 15).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Two letters",
+      "text": "x² − 50xy + 600y² = (x − 20y)(x − 30y). Multiply out to check the middle part: −20xy − 30xy = −50xy.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A square with a sum in it",
+      "text": "(x + 30)² − 400. That is a difference of squares, with x + 30 in place of a: (x + 30 + 20)(x + 30 − 20) = (x + 50)(x + 10).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Use another letter",
+      "text": "(x − 40)² + 30(x − 40) + 200. Write u for x − 40: u² + 30u + 200 = (u + 10)(u + 20). Put x − 40 back in: (x − 30)(x − 20).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: x⁴",
+      "text": "x⁴ − 500x² + 40,000. Write u for x²: (u − 100)(u − 400). So you get (x² − 100)(x² − 400), and both are differences of squares: (x + 10)(x − 10)(x + 20)(x − 20).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Four factors",
+      "text": "(x² + 50x)² + 1,000(x² + 50x) + 240,000 is the product of (x + a), (x + b), (x + c) and (x + d). Which is the greatest of these numbers?\n1. Write u for x² + 50x: u² + 1,000u + 240,000 = (u + 400)(u + 600).\n2. x² + 50x + 400 = (x + 10)(x + 40).\n3. x² + 50x + 600 = (x + 20)(x + 30).\n4. The numbers are 10, 20, 30 and 40. The greatest is 40.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "x² + 100 is a sum of squares. You cannot factor it with real numbers.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Multiply your factors out. Do you get every part back, also the middle one?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- First the common factor, and at the end look at every factor again.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Which product is 25x² + 130x − 120, factored completely?",
+          "answer": "5(5x − 4)(x + 6)",
+          "wrong": [
+            {
+              "option": "5(5x − 3)(x + 8)",
+              "text": "The first and the last term fit, but the middle term would be 37x. First take out the common factor 5: 5(5x² + 26x − 24). Then factor what is left."
+            },
+            {
+              "option": "5(5x − 24)(x + 1)",
+              "text": "The first and the last term fit, but the middle term would be −19x. First take out the common factor 5: 5(5x² + 26x − 24). Then factor what is left."
+            },
+            {
+              "option": "5(5x + 4)(x − 6)",
+              "text": "The first and the last term fit, but the middle term would be −26x. First take out the common factor 5: 5(5x² + 26x − 24). Then factor what is left."
+            }
+          ],
+          "right": "5(5x − 4)(x + 6). First take out the common factor 5: 5(5x² + 26x − 24). Then factor what is left."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Factor (x − 11)² − 36.",
+          "answer": "(x − 5)(x − 17)",
+          "wrong": [
+            {
+              "option": "(x + 25)(x − 47)",
+              "text": "Take the square root of 36: 6. This is a difference of two squares: (x − 11 + 6)(x − 11 − 6)."
+            },
+            {
+              "option": "(x + 5)(x + 17)",
+              "text": "Both signs are wrong: one factor is (x − 11) + 6. This is a difference of two squares: (x − 11 + 6)(x − 11 − 6)."
+            },
+            {
+              "option": "(x − 5)(x + 17)",
+              "text": "Look at the sign in the second factor. This is a difference of two squares: (x − 11 + 6)(x − 11 − 6)."
+            }
+          ],
+          "right": "(x − 5)(x − 17). This is a difference of two squares: (x − 11 + 6)(x − 11 − 6)."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Factor 2x⁴ − 160x² + 2,048 completely.",
+          "answer": "2(x + 4)(x − 4)(x + 8)(x − 8)",
+          "wrong": [
+            {
+              "option": "2(x² − 16)(x² + 64)",
+              "text": "The last term is positive, so both factors have the same sign. Two numbers with the product 1,024 and the sum 80: 16 and 64. So you get (x² − 16)(x² − 64), two differences of squares."
+            },
+            {
+              "option": "2(x − 4)²(x − 8)²",
+              "text": "Here x² − 16 is a difference of squares, not a squared difference. Two numbers with the product 1,024 and the sum 80: 16 and 64. So you get (x² − 16)(x² − 64), two differences of squares."
+            },
+            {
+              "option": "2(x + 16)(x − 16)(x + 64)(x − 64)",
+              "text": "Take the square roots: 16 = 4² and 64 = 8². Two numbers with the product 1,024 and the sum 80: 16 and 64. So you get (x² − 16)(x² − 64), two differences of squares."
+            }
+          ],
+          "right": "2(x + 4)(x − 4)(x + 8)(x − 8). Two numbers with the product 1,024 and the sum 80: 16 and 64. So you get (x² − 16)(x² − 64), two differences of squares."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Which product is 8a² − 10ab + 2b², factored completely?",
+          "answer": "2(4a − b)(a − b)",
+          "wrong": [
+            {
+              "option": "2(4a + b)(a + b)",
+              "text": "The first and the last term fit, but the middle term would be 5ab. Multiplied out, the middle terms are −4ab and −ab. Together they give −5ab."
+            },
+            {
+              "option": "2(4a + b)(a − b)",
+              "text": "Multiplied out, that is 4a² − 3ab − b². Multiplied out, the middle terms are −4ab and −ab. Together they give −5ab."
+            },
+            {
+              "option": "2(4a − b)(a + b)",
+              "text": "Multiplied out, that is 4a² + 3ab − b². Multiplied out, the middle terms are −4ab and −ab. Together they give −5ab."
+            }
+          ],
+          "right": "2(4a − b)(a − b). Multiplied out, the middle terms are −4ab and −ab. Together they give −5ab."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Which product is equal to 2(n − 4)² − 7(n − 4) − 15?",
+          "answer": "(2n − 5)(n − 9)",
+          "wrong": [
+            {
+              "option": "(2n − 13)(n − 1)",
+              "text": "With u, the factors are (2u + 3)(u − 5). Write u for n − 4: 2u² − 7u − 15 = (2u + 3)(u − 5). Then put n − 4 back in."
+            },
+            {
+              "option": "(2n − 1)(n − 9)",
+              "text": "The 2 multiplies both parts of n − 4. Write u for n − 4: 2u² − 7u − 15 = (2u + 3)(u − 5). Then put n − 4 back in."
+            },
+            {
+              "option": "(2n − 11)(n + 1)",
+              "text": "Look at the signs of the two numbers. Write u for n − 4: 2u² − 7u − 15 = (2u + 3)(u − 5). Then put n − 4 back in."
+            }
+          ],
+          "right": "(2n − 5)(n − 9). Write u for n − 4: 2u² − 7u − 15 = (2u + 3)(u − 5). Then put n − 4 back in."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Which product is 4t⁴ − 80t² − 500, factored completely with whole numbers?",
+          "answer": "4(t + 5)(t − 5)(t² + 5)",
+          "wrong": [
+            {
+              "option": "4(t − 5)²(t² + 5)",
+              "text": "Here t² − 25 is a difference of squares: one factor with +, one with −. Take out 4 first. Two numbers with the product −125 and the sum −20: −25 and 5. t² − 25 can be factored again, but t² + 5 cannot."
+            },
+            {
+              "option": "4(t + 5)(t − 5)(t² − 5)",
+              "text": "The last term is negative, so the two factors have different signs. Take out 4 first. Two numbers with the product −125 and the sum −20: −25 and 5. t² − 25 can be factored again, but t² + 5 cannot."
+            },
+            {
+              "option": "4(t + 25)(t − 25)(t² + 5)",
+              "text": "Take the square root of 25: 5. Take out 4 first. Two numbers with the product −125 and the sum −20: −25 and 5. t² − 25 can be factored again, but t² + 5 cannot."
+            }
+          ],
+          "right": "4(t + 5)(t − 5)(t² + 5). Take out 4 first. Two numbers with the product −125 and the sum −20: −25 and 5. t² − 25 can be factored again, but t² + 5 cannot."
+        }
+      ]
+    }
+  ]
+}

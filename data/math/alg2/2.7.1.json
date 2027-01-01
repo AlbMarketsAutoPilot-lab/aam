@@ -1,0 +1,786 @@
+{
+  "id": "alg2-2.7.1",
+  "number": "2.7.1",
+  "name": "Solve a linear-quadratic system of equations: lines and parabolas",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "A line meets a parabola",
+      "text": "At a common point, both rules give the same y. So set the right sides equal. You get a quadratic equation for x:\n- two real solutions: the line cuts the parabola twice,\n- one solution: the line only touches it,\n- no real solution: they do not meet."
+    },
+    {
+      "heading": "Example 1: Two points",
+      "text": "y = x² − 20x + 300 and y = 30x − 300. Equal: x² − 50x + 600 = 0. So x is 20 or 30. The line gives the heights: (20, 300) and (30, 600).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: See it",
+      "text": "y = x² − 2x − 2 and y = x − 2. Equal: x² − 3x = 0, so x is 0 or 3. The points are (0, −2) and (3, 1).",
+      "kind": "example",
+      "pic": {
+        "kind": "win",
+        "x": [
+          -5,
+          5
+        ],
+        "y": [
+          -5,
+          5
+        ],
+        "crv": [
+          [
+            [
+              -1.828,
+              5
+            ],
+            [
+              -1.8,
+              4.84
+            ],
+            [
+              -1.7,
+              4.29
+            ],
+            [
+              -1.6,
+              3.76
+            ],
+            [
+              -1.5,
+              3.25
+            ],
+            [
+              -1.4,
+              2.76
+            ],
+            [
+              -1.3,
+              2.29
+            ],
+            [
+              -1.2,
+              1.84
+            ],
+            [
+              -1.1,
+              1.41
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              -0.9,
+              0.61
+            ],
+            [
+              -0.8,
+              0.24
+            ],
+            [
+              -0.7,
+              -0.11
+            ],
+            [
+              -0.6,
+              -0.44
+            ],
+            [
+              -0.5,
+              -0.75
+            ],
+            [
+              -0.4,
+              -1.04
+            ],
+            [
+              -0.3,
+              -1.31
+            ],
+            [
+              -0.2,
+              -1.56
+            ],
+            [
+              -0.1,
+              -1.79
+            ],
+            [
+              0,
+              -2
+            ],
+            [
+              0.1,
+              -2.19
+            ],
+            [
+              0.2,
+              -2.36
+            ],
+            [
+              0.3,
+              -2.51
+            ],
+            [
+              0.4,
+              -2.64
+            ],
+            [
+              0.5,
+              -2.75
+            ],
+            [
+              0.6,
+              -2.84
+            ],
+            [
+              0.7,
+              -2.91
+            ],
+            [
+              0.8,
+              -2.96
+            ],
+            [
+              0.9,
+              -2.99
+            ],
+            [
+              1,
+              -3
+            ],
+            [
+              1.1,
+              -2.99
+            ],
+            [
+              1.2,
+              -2.96
+            ],
+            [
+              1.3,
+              -2.91
+            ],
+            [
+              1.4,
+              -2.84
+            ],
+            [
+              1.5,
+              -2.75
+            ],
+            [
+              1.6,
+              -2.64
+            ],
+            [
+              1.7,
+              -2.51
+            ],
+            [
+              1.8,
+              -2.36
+            ],
+            [
+              1.9,
+              -2.19
+            ],
+            [
+              2,
+              -2
+            ],
+            [
+              2.1,
+              -1.79
+            ],
+            [
+              2.2,
+              -1.56
+            ],
+            [
+              2.3,
+              -1.31
+            ],
+            [
+              2.4,
+              -1.04
+            ],
+            [
+              2.5,
+              -0.75
+            ],
+            [
+              2.6,
+              -0.44
+            ],
+            [
+              2.7,
+              -0.11
+            ],
+            [
+              2.8,
+              0.24
+            ],
+            [
+              2.9,
+              0.61
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              3.1,
+              1.41
+            ],
+            [
+              3.2,
+              1.84
+            ],
+            [
+              3.3,
+              2.29
+            ],
+            [
+              3.4,
+              2.76
+            ],
+            [
+              3.5,
+              3.25
+            ],
+            [
+              3.6,
+              3.76
+            ],
+            [
+              3.7,
+              4.29
+            ],
+            [
+              3.8,
+              4.84
+            ],
+            [
+              3.828,
+              5
+            ]
+          ],
+          [
+            [
+              -3,
+              -5
+            ],
+            [
+              -3,
+              -5
+            ],
+            [
+              -2.9,
+              -4.9
+            ],
+            [
+              -2.8,
+              -4.8
+            ],
+            [
+              -2.7,
+              -4.7
+            ],
+            [
+              -2.6,
+              -4.6
+            ],
+            [
+              -2.5,
+              -4.5
+            ],
+            [
+              -2.4,
+              -4.4
+            ],
+            [
+              -2.3,
+              -4.3
+            ],
+            [
+              -2.2,
+              -4.2
+            ],
+            [
+              -2.1,
+              -4.1
+            ],
+            [
+              -2,
+              -4
+            ],
+            [
+              -1.9,
+              -3.9
+            ],
+            [
+              -1.8,
+              -3.8
+            ],
+            [
+              -1.7,
+              -3.7
+            ],
+            [
+              -1.6,
+              -3.6
+            ],
+            [
+              -1.5,
+              -3.5
+            ],
+            [
+              -1.4,
+              -3.4
+            ],
+            [
+              -1.3,
+              -3.3
+            ],
+            [
+              -1.2,
+              -3.2
+            ],
+            [
+              -1.1,
+              -3.1
+            ],
+            [
+              -1,
+              -3
+            ],
+            [
+              -0.9,
+              -2.9
+            ],
+            [
+              -0.8,
+              -2.8
+            ],
+            [
+              -0.7,
+              -2.7
+            ],
+            [
+              -0.6,
+              -2.6
+            ],
+            [
+              -0.5,
+              -2.5
+            ],
+            [
+              -0.4,
+              -2.4
+            ],
+            [
+              -0.3,
+              -2.3
+            ],
+            [
+              -0.2,
+              -2.2
+            ],
+            [
+              -0.1,
+              -2.1
+            ],
+            [
+              0,
+              -2
+            ],
+            [
+              0.1,
+              -1.9
+            ],
+            [
+              0.2,
+              -1.8
+            ],
+            [
+              0.3,
+              -1.7
+            ],
+            [
+              0.4,
+              -1.6
+            ],
+            [
+              0.5,
+              -1.5
+            ],
+            [
+              0.6,
+              -1.4
+            ],
+            [
+              0.7,
+              -1.3
+            ],
+            [
+              0.8,
+              -1.2
+            ],
+            [
+              0.9,
+              -1.1
+            ],
+            [
+              1,
+              -1
+            ],
+            [
+              1.1,
+              -0.9
+            ],
+            [
+              1.2,
+              -0.8
+            ],
+            [
+              1.3,
+              -0.7
+            ],
+            [
+              1.4,
+              -0.6
+            ],
+            [
+              1.5,
+              -0.5
+            ],
+            [
+              1.6,
+              -0.4
+            ],
+            [
+              1.7,
+              -0.3
+            ],
+            [
+              1.8,
+              -0.2
+            ],
+            [
+              1.9,
+              -0.1
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2.1,
+              0.1
+            ],
+            [
+              2.2,
+              0.2
+            ],
+            [
+              2.3,
+              0.3
+            ],
+            [
+              2.4,
+              0.4
+            ],
+            [
+              2.5,
+              0.5
+            ],
+            [
+              2.6,
+              0.6
+            ],
+            [
+              2.7,
+              0.7
+            ],
+            [
+              2.8,
+              0.8
+            ],
+            [
+              2.9,
+              0.9
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              3.1,
+              1.1
+            ],
+            [
+              3.2,
+              1.2
+            ],
+            [
+              3.3,
+              1.3
+            ],
+            [
+              3.4,
+              1.4
+            ],
+            [
+              3.5,
+              1.5
+            ],
+            [
+              3.6,
+              1.6
+            ],
+            [
+              3.7,
+              1.7
+            ],
+            [
+              3.8,
+              1.8
+            ],
+            [
+              3.9,
+              1.9
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              4.1,
+              2.1
+            ],
+            [
+              4.2,
+              2.2
+            ],
+            [
+              4.3,
+              2.3
+            ],
+            [
+              4.4,
+              2.4
+            ],
+            [
+              4.5,
+              2.5
+            ],
+            [
+              4.6,
+              2.6
+            ],
+            [
+              4.7,
+              2.7
+            ],
+            [
+              4.8,
+              2.8
+            ],
+            [
+              4.9,
+              2.9
+            ],
+            [
+              5,
+              3
+            ]
+          ]
+        ],
+        "pts": [
+          [
+            0,
+            -2
+          ],
+          [
+            3,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 3: How many points?",
+      "text": "y = x² + 500 and y = 40x. Equal: x² − 40x + 500 = 0. The discriminant is 1,600 − 2,000 = −400. They do not meet.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Two parabolas",
+      "text": "y = 2x² − 20x and y = x² + 30x − 400. Equal: x² − 50x + 400 = 0, so x is 10 or 40.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A whole family of lines",
+      "text": "y = x² and y = 40x + k. x² − 40x − k = 0 has the discriminant 1,600 + 4k. They do not meet if it is negative: k < −400.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Above or below?",
+      "text": "y = x² and y = 50x − 600 meet at x = 20 and x = 30. The parabola opens up. So it is below the line between them, on (20, 30), and above the line outside.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: A line that touches",
+      "text": "The line y = mx + 100 only touches the parabola y = x² + 10x + 500, and m is positive. Where does it touch?\n1. Equal: x² + (10 − m)x + 400 = 0.\n2. One solution, so the discriminant is 0: (10 − m)² = 1,600.\n3. 10 − m is 40 or −40, so m is −30 or 50. Only 50 is positive.\n4. x² − 40x + 400 = (x − 20)², so x = 20. The height is 50 × 20 + 100 = 1,100.\nThe point is (20, 1,100).",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "x alone is not the whole answer if you look for points. Find y, too.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put x into both rules. The heights must be equal.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Set the right sides equal, and solve for x.\n- The discriminant tells how many points there are.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Here are a parabola and a line.\nA: y = x² + 11x + 13\nB: y = 3x + 1\nWhich points lie on both?",
+          "answer": "(−6, −17) and (−2, −5)",
+          "wrong": [
+            {
+              "option": "(−6, −18) and (−2, −6)",
+              "text": "Put x into y = 3x + 1, with the 1, too. Both right sides are equal: x² + 8x + 12 = 0. So x = −6 or x = −2. The line gives the heights."
+            },
+            {
+              "option": "(−6, 0) and (−2, 0)",
+              "text": "Put x into the line to find y. It is not 0. Both right sides are equal: x² + 8x + 12 = 0. So x = −6 or x = −2. The line gives the heights."
+            },
+            {
+              "option": "(−6, −5) and (−2, −17)",
+              "text": "Each x has its own y. The two heights have changed places. Both right sides are equal: x² + 8x + 12 = 0. So x = −6 or x = −2. The line gives the heights."
+            }
+          ],
+          "right": "(−6, −17) and (−2, −5). Both right sides are equal: x² + 8x + 12 = 0. So x = −6 or x = −2. The line gives the heights."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Here are a parabola and a line.\nA: y = 2x² − 5x + 13\nB: y = −2x + 9\nAt how many points do they meet?",
+          "answer": "0",
+          "wrong": [
+            {
+              "option": "3",
+              "text": "A line meets a parabola at most twice. Both right sides are equal: 2x² − 3x + 4 = 0. Its discriminant is −23, so there is no real solution."
+            },
+            {
+              "option": "2",
+              "text": "The discriminant of 2x² − 3x + 4 = 0 is −23. Both right sides are equal: 2x² − 3x + 4 = 0. Its discriminant is −23, so there is no real solution."
+            },
+            {
+              "option": "1",
+              "text": "The discriminant of 2x² − 3x + 4 = 0 is −23. Both right sides are equal: 2x² − 3x + 4 = 0. Its discriminant is −23, so there is no real solution."
+            }
+          ],
+          "right": "0. Both right sides are equal: 2x² − 3x + 4 = 0. Its discriminant is −23, so there is no real solution."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Here are two parabolas.\nA: y = 3x² + 11x + 5\nB: y = 4x² + 6x + 9\nAt which x do they meet?",
+          "answer": "1 and 4",
+          "wrong": [
+            {
+              "option": "−4 and 1",
+              "text": "Put x = −4 into both rules. The heights are different. Both right sides are equal: −x² + 5x − 4 = 0. That is −(x − 1)(x − 4) = 0."
+            },
+            {
+              "option": "Only 1",
+              "text": "The second factor can be 0, too. Both right sides are equal: −x² + 5x − 4 = 0. That is −(x − 1)(x − 4) = 0."
+            },
+            {
+              "option": "−4 and −1",
+              "text": "Look at the signs when you factor. Both right sides are equal: −x² + 5x − 4 = 0. That is −(x − 1)(x − 4) = 0."
+            }
+          ],
+          "right": "1 and 4. Both right sides are equal: −x² + 5x − 4 = 0. That is −(x − 1)(x − 4) = 0."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Here are a parabola and a line.\nA: y = 3x² + 2x − 16\nB: y = −2x − 7\nAt which x do they meet?",
+          "answer": "(−2 ± √31)/3",
+          "wrong": [
+            {
+              "option": "(−2 ± i√23)/3",
+              "text": "Look at the signs: the equation is 3x² + 4x − 9 = 0. Both right sides are equal: 3x² + 4x − 9 = 0. b² − 4ac = 124. Then use the quadratic formula."
+            },
+            {
+              "option": "(2 ± √31)/3",
+              "text": "The formula starts with −b. Both right sides are equal: 3x² + 4x − 9 = 0. b² − 4ac = 124. Then use the quadratic formula."
+            },
+            {
+              "option": "(−4 ± 2√31)/3",
+              "text": "Divide by 2a = 6. Both right sides are equal: 3x² + 4x − 9 = 0. b² − 4ac = 124. Then use the quadratic formula."
+            }
+          ],
+          "right": "(−2 ± √31)/3. Both right sides are equal: 3x² + 4x − 9 = 0. b² − 4ac = 124. Then use the quadratic formula."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Here are a parabola and a line.\nA: y = 2x² + 3x + 3\nB: y = −5x + k\nFor which k do they meet at two points?",
+          "answer": "k > −5",
+          "wrong": [
+            {
+              "option": "k > 3",
+              "text": "3 is the height of the parabola on the y-axis. Use the discriminant. Both right sides are equal: 2x² + 8x + 3 − k = 0. The discriminant 64 − 8(3 − k) is positive for k > −5."
+            },
+            {
+              "option": "k > 11",
+              "text": "Look at the signs when you solve for k. Both right sides are equal: 2x² + 8x + 3 − k = 0. The discriminant 64 − 8(3 − k) is positive for k > −5."
+            },
+            {
+              "option": "k ≥ −5",
+              "text": "For k = −5, the line touches the parabola at one point. Both right sides are equal: 2x² + 8x + 3 − k = 0. The discriminant 64 − 8(3 − k) is positive for k > −5."
+            }
+          ],
+          "right": "k > −5. Both right sides are equal: 2x² + 8x + 3 − k = 0. The discriminant 64 − 8(3 − k) is positive for k > −5."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Here are a parabola and a line.\nA: y = −2x² − 9x + 12\nB: y = −5x + 6\nWhere does the graph of A lie above the line?",
+          "answer": "(−3, 1)",
+          "wrong": [
+            {
+              "option": "(−∞, −3) or (1, ∞)",
+              "text": "There the parabola is below the line. They meet where −2x² − 4x + 6 = 0: at x = −3 and x = 1. The parabola opens down, so it is above the line between them."
+            },
+            {
+              "option": "(−∞, 1)",
+              "text": "The line cuts the parabola twice. Look at both sides. They meet where −2x² − 4x + 6 = 0: at x = −3 and x = 1. The parabola opens down, so it is above the line between them."
+            },
+            {
+              "option": "[−3, 1]",
+              "text": "At the two common points, the heights are equal. They meet where −2x² − 4x + 6 = 0: at x = −3 and x = 1. The parabola opens down, so it is above the line between them."
+            }
+          ],
+          "right": "(−3, 1). They meet where −2x² − 4x + 6 = 0: at x = −3 and x = 1. The parabola opens down, so it is above the line between them."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "id": "alg2-2.4.3",
+  "number": "2.4.3",
+  "name": "Multiply complex numbers",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Multiply with i",
+      "text": "Multiply as you do with x: each part by each part. Then one rule is new: in place of i², write −1. So a product of two parts with i becomes a real number."
+    },
+    {
+      "heading": "Example 1: One part",
+      "text": "20i(30 + 40i) = 600i + 800i². Now 800i² is −800. In the form a + bi: −800 + 600i.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Four products",
+      "text": "(20 + 30i)(40 + 50i) = 800 + 1,000i + 1,200i + 1,500i². The last part is −1,500. Together: −700 + 2,200i.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A square",
+      "text": "(20 + 30i)² has a middle part, as always: 400 + 1,200i + 900i² = 400 − 900 + 1,200i = −500 + 1,200i.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Powers of i",
+      "text": "i¹ = i, i² = −1, i³ = −i, i⁴ = 1. Then it starts again: i⁵ = i. So divide the power by 4 and look at the remainder. i¹⁰³: 103 ÷ 4 leaves the remainder 3. So it is −i.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Two steps",
+      "text": "(10 + 20i)(30 − 10i) + 20i(50 − i).\n- First product: 300 − 100i + 600i + 200 = 500 + 500i.\n- Second product: 1,000i + 20.\n- Together: 520 + 1,500i.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Find a number",
+      "text": "k is real, and (20 + 30i)(40 + ki) is a real number. Find k. The parts with i are 20ki and 1,200i. They must add up to 0: 20k = −1,200, so k = −60.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Back from the square",
+      "text": "a and b are whole numbers, a is positive, and (a + bi)² = 500 − 1,200i. What is a + b?\n1. Multiplied out: a² − b² + 2abi.\n2. The parts with i: 2ab = −1,200, so ab = −600.\n3. The other parts: a² − b² = 500.\n4. a is positive, so b is negative. Try the factors of 600: 30 and −20 fit, because 900 − 400 = 500.\n5. a + b = 30 − 20 = 10.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "30i² is −30. The sign changes.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Count your products: two numbers with two parts give four of them.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Multiply each part by each part, and replace i² by −1.\n- The powers of i repeat after 4 steps.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Write −9i(7 − 5i) in the form a + bi. What do you get?",
+          "answer": "−45 − 63i",
+          "wrong": [
+            {
+              "option": "−45 + 7i",
+              "text": "Multiply both parts by −9i. −9i × 7 = −63i, and −9i × (−5i) = 45i² = −45."
+            },
+            {
+              "option": "45 − 63i",
+              "text": "Here i² = −1. So 45i² is −45. −9i × 7 = −63i, and −9i × (−5i) = 45i² = −45."
+            },
+            {
+              "option": "−45 + 63i",
+              "text": "Look at the sign of the part with i. −9i × 7 = −63i, and −9i × (−5i) = 45i² = −45."
+            }
+          ],
+          "right": "−45 − 63i. −9i × 7 = −63i, and −9i × (−5i) = 45i² = −45."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Which number is equal to i⁹²?",
+          "answer": "1",
+          "wrong": [
+            {
+              "option": "i",
+              "text": "That is i¹. 92 ÷ 4 leaves the remainder 0. The powers of i repeat after 4 steps: i, −1, −i, 1. 92 ÷ 4 leaves the remainder 0, so it is equal to i⁴."
+            },
+            {
+              "option": "−1",
+              "text": "That is i². 92 ÷ 4 leaves the remainder 0. The powers of i repeat after 4 steps: i, −1, −i, 1. 92 ÷ 4 leaves the remainder 0, so it is equal to i⁴."
+            },
+            {
+              "option": "−i",
+              "text": "That is i³. 92 ÷ 4 leaves the remainder 0. The powers of i repeat after 4 steps: i, −1, −i, 1. 92 ÷ 4 leaves the remainder 0, so it is equal to i⁴."
+            }
+          ],
+          "right": "1. The powers of i repeat after 4 steps: i, −1, −i, 1. 92 ÷ 4 leaves the remainder 0, so it is equal to i⁴."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Write (8 − 3i)(−2 − 3i) in the form a + bi. What do you get?",
+          "answer": "−25 − 18i",
+          "wrong": [
+            {
+              "option": "−25 − 30i",
+              "text": "Add the two middle products: −24 + 6 = −18. −16 − 24i + 6i + 9i². With i² = −1: −16 − 9 = −25. With i: −24 + 6 = −18."
+            },
+            {
+              "option": "−16 − 18i",
+              "text": "The product of the two parts with i is missing: 9i² = −9. −16 − 24i + 6i + 9i². With i² = −1: −16 − 9 = −25. With i: −24 + 6 = −18."
+            },
+            {
+              "option": "−18 − 25i",
+              "text": "The two parts have changed places. −16 − 24i + 6i + 9i². With i² = −1: −16 − 9 = −25. With i: −24 + 6 = −18."
+            }
+          ],
+          "right": "−25 − 18i. −16 − 24i + 6i + 9i². With i² = −1: −16 − 9 = −25. With i: −24 + 6 = −18."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "What is (4 − 8i)²?",
+          "answer": "−48 − 64i",
+          "wrong": [
+            {
+              "option": "−48 − 32i",
+              "text": "The middle product is there twice: −64i. 16 − 64i + 64i², and 16 − 64 = −48."
+            },
+            {
+              "option": "−48",
+              "text": "The middle part is missing: 2 × 4 × (−8i). 16 − 64i + 64i², and 16 − 64 = −48."
+            },
+            {
+              "option": "−48 + 64i",
+              "text": "Look at the sign of the middle part. 16 − 64i + 64i², and 16 − 64 = −48."
+            }
+          ],
+          "right": "−48 − 64i. 16 − 64i + 64i², and 16 − 64 = −48."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "What is (−4 + 4i)(4 − 5i) + 2i(−3 − i)?",
+          "answer": "6 + 30i",
+          "wrong": [
+            {
+              "option": "−34 + 30i",
+              "text": "−20i² is 20. The first product is 4 + 36i, and 2i(−3 − i) = 2 − 6i. Add both."
+            },
+            {
+              "option": "2 + 42i",
+              "text": "Look at the sign in front of 2i. The first product is 4 + 36i, and 2i(−3 − i) = 2 − 6i. Add both."
+            },
+            {
+              "option": "2 + 30i",
+              "text": "The last product has an i², too: −2i² = 2. The first product is 4 + 36i, and 2i(−3 − i) = 2 − 6i. Add both."
+            }
+          ],
+          "right": "6 + 30i. The first product is 4 + 36i, and 2i(−3 − i) = 2 − 6i. Add both."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "k is a real number, and (−3 + 2i)(−6 + ki) has no part with i. Find k.",
+          "answer": "−4",
+          "wrong": [
+            {
+              "option": "−6",
+              "text": "Multiply out, and look at the part with i. The part with i is −3k − 12. It must be 0, so k = −4."
+            },
+            {
+              "option": "0",
+              "text": "Then both parts are still there. Multiply it out. The part with i is −3k − 12. It must be 0, so k = −4."
+            },
+            {
+              "option": "4",
+              "text": "The two products with i must add up to 0: −3k − 12 = 0. The part with i is −3k − 12. It must be 0, so k = −4."
+            }
+          ],
+          "right": "−4. The part with i is −3k − 12. It must be 0, so k = −4."
+        }
+      ]
+    }
+  ]
+}

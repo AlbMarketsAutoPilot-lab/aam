@@ -3,6 +3,7 @@
 // src/math/alg2/tNN.ts; what several Topics use is in alg2/shared.ts. data/math/alg2/ is written by tools/math/make-gk.mjs.
 import type { GkChapter } from "./gk";
 import { CHAPTERS as T1 } from "./alg2/t01";
+import { CHAPTERS as T2 } from "./alg2/t02";
 import { polish } from "./grammar";
 
-export const ALG2: GkChapter[] = polish([...T1]);
+export const ALG2: GkChapter[] = polish([...T1, ...T2]);

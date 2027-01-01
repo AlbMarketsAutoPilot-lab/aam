@@ -1,0 +1,195 @@
+{
+  "id": "alg2-2.4.5",
+  "number": "2.4.5",
+  "name": "Complex conjugates",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Two numbers that belong together",
+      "text": "a + bi and a − bi are **complex conjugates**. Only the part with i has another sign. They have two special results:\n- Their sum is 2a, a real number.\n- Their product is a² + b², also a real number.\nIf a quadratic equation has only real numbers in it and one solution is a + bi, then the other solution is a − bi."
+    },
+    {
+      "heading": "Example 1: The conjugate",
+      "text": "The conjugate of 20 − 30i is 20 + 30i. The conjugate of 40i + 50 is 50 − 40i. The real part keeps its sign.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: The product",
+      "text": "(20 + 30i)(20 − 30i) = 400 + 900 = 1,300. The middle parts 600i and −600i add up to 0.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A sum of squares",
+      "text": "Now you can factor x² + 400: it is (x + 20i)(x − 20i). With real numbers, that was not possible.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: From a solution to the equation",
+      "text": "One solution is 20 + 30i. The other one is 20 − 30i. Their sum is 40, and their product is 1,300. So the equation is x² − 40x + 1,300 = 0.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Find z",
+      "text": "z and its conjugate have the sum 60 and the product 2,500. So a = 30, and 900 + b² = 2,500. Then b² = 1,600, and b is 40 or −40. With a positive b, z = 30 + 40i.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A number in front",
+      "text": "2x² + bx + c = 0 has the solution 10 + 20i. Sum: 20. Product: 500. So the left side is 2(x² − 20x + 500) = 2x² − 40x + 1,000.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: One zero and one value",
+      "text": "A quadratic function f with real numbers in its rule has the zero 20 + 10i, and f(0) = 1,500. What is f(30)?\n1. The other zero is 20 − 10i. Sum: 40. Product: 500.\n2. f(x) = a(x² − 40x + 500).\n3. f(0) = 500a = 1,500, so a = 3.\n4. f(30) = 3(900 − 1,200 + 500) = 600.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The conjugate of 20 − 30i is not −20 + 30i. That is the opposite number.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Multiply the two conjugates. Is there still an i? Then look for a mistake.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Conjugates: the same real part, the other sign beside i.\n- Solutions with i come in pairs.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "What is the complex conjugate of −7 + 4i?",
+          "answer": "−7 − 4i",
+          "wrong": [
+            {
+              "option": "7 − 4i",
+              "text": "That is the opposite number. Only the part with i changes its sign. Only the part with i changes its sign: 4i becomes −4i."
+            },
+            {
+              "option": "7 + 4i",
+              "text": "Only the part with i changes its sign. Only the part with i changes its sign: 4i becomes −4i."
+            },
+            {
+              "option": "4 + 7i",
+              "text": "The two parts do not change places. Only the part with i changes its sign. Only the part with i changes its sign: 4i becomes −4i."
+            }
+          ],
+          "right": "−7 − 4i. Only the part with i changes its sign: 4i becomes −4i."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "What is (−5 + 4i)(−5 − 4i)?",
+          "answer": "41",
+          "wrong": [
+            {
+              "option": "−10",
+              "text": "That is the sum of both numbers, not the product. The middle parts add up to 0: 25 − 16i² = 25 + 16 = 41."
+            },
+            {
+              "option": "1",
+              "text": "There is no middle part: −20i and 20i add up to 0. The middle parts add up to 0: 25 − 16i² = 25 + 16 = 41."
+            },
+            {
+              "option": "−41",
+              "text": "(−5)² is positive. The middle parts add up to 0: 25 − 16i² = 25 + 16 = 41."
+            }
+          ],
+          "right": "41. The middle parts add up to 0: 25 − 16i² = 25 + 16 = 41."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Factor 25x² + 36 with complex numbers.",
+          "answer": "(5x + 6i)(5x − 6i)",
+          "wrong": [
+            {
+              "option": "(5x + 6i)²",
+              "text": "A square has a middle part: 60xi. (5x + 6i)(5x − 6i) = 25x² − 36i², and i² = −1."
+            },
+            {
+              "option": "(5x + 6)(5x − 6)",
+              "text": "That is 25x² − 36. With i, the sign turns around. (5x + 6i)(5x − 6i) = 25x² − 36i², and i² = −1."
+            },
+            {
+              "option": "(5x + 6)²",
+              "text": "A square has a middle part: 60x. (5x + 6i)(5x − 6i) = 25x² − 36i², and i² = −1."
+            }
+          ],
+          "right": "(5x + 6i)(5x − 6i). (5x + 6i)(5x − 6i) = 25x² − 36i², and i² = −1."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "A quadratic equation with real numbers in front has the solution 3 − 2i. Which equation is it?",
+          "answer": "x² − 6x + 13 = 0",
+          "wrong": [
+            {
+              "option": "x² − 6x − 13 = 0",
+              "text": "This equation has two real solutions. The other solution is the conjugate 3 + 2i. Their sum is 6, and their product is 9 + 4 = 13."
+            },
+            {
+              "option": "x² − 6x + 5 = 0",
+              "text": "The product is 9 + 4, because i² = −1. The other solution is the conjugate 3 + 2i. Their sum is 6, and their product is 9 + 4 = 13."
+            },
+            {
+              "option": "x² + 6x + 13 = 0",
+              "text": "The sum of 3 − 2i and its conjugate is 6. In the equation, its sign turns around. The other solution is the conjugate 3 + 2i. Their sum is 6, and their product is 9 + 4 = 13."
+            }
+          ],
+          "right": "x² − 6x + 13 = 0. The other solution is the conjugate 3 + 2i. Their sum is 6, and their product is 9 + 4 = 13."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "z and its conjugate have the sum 16 and the product 100. The part of z with i is greater than 0. What is z?",
+          "answer": "8 + 6i",
+          "wrong": [
+            {
+              "option": "6 + 8i",
+              "text": "The two parts have changed places. The sum is 2a = 16, so a = 8. The product is a² + b² = 100, so b² = 100 − 64 = 36, and b is positive."
+            },
+            {
+              "option": "−8 + 6i",
+              "text": "The sum is 16, so the part without i is 8. The sum is 2a = 16, so a = 8. The product is a² + b² = 100, so b² = 100 − 64 = 36, and b is positive."
+            },
+            {
+              "option": "8 − 6i",
+              "text": "That is the conjugate of z. The sum is 2a = 16, so a = 8. The product is a² + b² = 100, so b² = 100 − 64 = 36, and b is positive."
+            }
+          ],
+          "right": "8 + 6i. The sum is 2a = 16, so a = 8. The product is a² + b² = 100, so b² = 100 − 64 = 36, and b is positive."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "2x² + bx + c = 0 has the solution 5 + 3i, and b and c are real numbers. Find b.",
+          "answer": "−20",
+          "wrong": [
+            {
+              "option": "−10",
+              "text": "Multiply by 2, too. The other solution is the conjugate. Sum: 10, product: 34. So the left side is 2(x² − 10x + 34), and b = −20."
+            },
+            {
+              "option": "68",
+              "text": "That is c. The other solution is the conjugate. Sum: 10, product: 34. So the left side is 2(x² − 10x + 34), and b = −20."
+            },
+            {
+              "option": "10",
+              "text": "That is the sum of the two solutions. In the equation it gets a minus sign and the factor 2. The other solution is the conjugate. Sum: 10, product: 34. So the left side is 2(x² − 10x + 34), and b = −20."
+            }
+          ],
+          "right": "−20. The other solution is the conjugate. Sum: 10, product: 34. So the left side is 2(x² − 10x + 34), and b = −20."
+        }
+      ]
+    }
+  ]
+}

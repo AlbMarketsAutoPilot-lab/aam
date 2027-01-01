@@ -13,6 +13,7 @@ import { climbs, kindOf, kindsOfGrade, LEVELS, questionKind, repeatsBelow } from
 import type { Checks } from "./g5/kit";
 import { sumsRight as sums6 } from "./g6/sums";
 import { checkT1 } from "./alg2/check01";
+import { checkT2 } from "./alg2/check02";
 
 /** the extra hard questions, by Topic: test/alg2/extraNN.ts */
 const EXTRA = Object.fromEntries(Object.entries(import.meta.glob<{ X: Checks }>("./alg2/extra*.ts", { eager: true })).map(([f, m]) => [String(Number(/extra(\d+)/.exec(f)![1])), m.X])) as Record<string, Checks | undefined>;
@@ -28,6 +29,7 @@ const plain = (q: Question): Question => ({ ...q, question: dc(q.question), answ
 
 function checkA2(q: Question, id: string): boolean {
   if (id.startsWith("alg2-1.")) { const t1 = checkT1(q, id); expect(t1, `a Topic 1 question this test does not know: ${q.question}`).not.toBeNull(); return t1!; }
+  if (id.startsWith("alg2-2.")) { const t2 = checkT2(q, id); expect(t2, `a Topic 2 question this test does not know: ${q.question}`).not.toBeNull(); return t2!; }
   return false;
 }
 

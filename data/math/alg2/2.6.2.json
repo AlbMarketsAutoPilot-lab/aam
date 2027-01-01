@@ -1,0 +1,385 @@
+{
+  "id": "alg2-2.6.2",
+  "number": "2.6.2",
+  "name": "Using the discriminant",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "What is under the root?",
+      "text": "In the quadratic formula, b² − 4ac stands under the root. It is called the **discriminant**. It tells what kind of solutions there are, before you solve:\n- Positive: two real solutions. If it is a square, such as 400, they are rational. If not, they are irrational.\n- 0: one real solution.\n- Negative: two solutions with i."
+    },
+    {
+      "heading": "Example 1: Three equations",
+      "text": "- x² − 30x + 200 = 0: 900 − 800 = 100. Two rational solutions.\n- x² − 40x + 400 = 0: 1,600 − 1,600 = 0. One solution.\n- x² − 20x + 300 = 0: 400 − 1,200 = −800. Two solutions with i.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: First one side",
+      "text": "20x² = 50x − 30. Bring all to one side: 20x² − 50x + 30 = 0. The discriminant is 2,500 − 2,400 = 100.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A missing number c",
+      "text": "For which k does x² − 60x + k = 0 have no real solution? 3,600 − 4k < 0, so k > 900.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A missing number b",
+      "text": "For which k does x² + kx + 400 = 0 have two real solutions? k² − 1,600 > 0. So k is less than −40 or greater than 40: (−∞, −40) or (40, ∞).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Does the ball get so high?",
+      "text": "A ball has the height −5t² + 40t in meters after t seconds. Does it reach 100 meters? −5t² + 40t − 100 = 0 has the discriminant 1,600 − 2,000 = −400. There is no real solution, so it does not get there.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: k in front of x²",
+      "text": "kx² − 40x + 10 = 0 has two different real solutions. 1,600 − 40k > 0, so k < 40. But k = 0 leaves no x², so k is not 0.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Count the numbers",
+      "text": "For how many whole numbers k does x² + kx + 20k + 500 = 0 have no real solution?\n1. The discriminant is k² − 4(20k + 500) = k² − 80k − 2,000. It must be negative.\n2. Its zeros are −20 and 100, because (k + 20)(k − 100) = k² − 80k − 2,000.\n3. It is negative between them: from −19 to 99.\n4. Those are 119 whole numbers.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "At the ends, the discriminant is 0. Then there is one real solution.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put one k from your answer into the equation. Is the discriminant right?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Positive: two real. 0: one. Negative: two with i.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Use the discriminant of −4x² + 2x + 1 = 0. What kind of solutions are there?",
+          "answer": "Two real solutions, both irrational",
+          "wrong": [
+            {
+              "option": "Two solutions with i",
+              "text": "For solutions with i, b² − 4ac must be negative. Here it is 20. b² − 4ac = 4 + 16 = 20. That is positive, but no square."
+            },
+            {
+              "option": "Two real solutions, both rational",
+              "text": "For rational solutions, b² − 4ac must be a square such as 25. Here it is 20. b² − 4ac = 4 + 16 = 20. That is positive, but no square."
+            },
+            {
+              "option": "One real solution",
+              "text": "For one solution, b² − 4ac must be 0. Here it is 20. b² − 4ac = 4 + 16 = 20. That is positive, but no square."
+            }
+          ],
+          "right": "Two real solutions, both irrational. b² − 4ac = 4 + 16 = 20. That is positive, but no square."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Bring 4x² = 3x + 3 to the form ax² + bx + c = 0 with a = 4. What is its discriminant?",
+          "answer": "57",
+          "wrong": [
+            {
+              "option": "58",
+              "text": "That is 1 too much: check your work. 4x² − 3x − 3 = 0. b² − 4ac = 9 − 4 × 4 × (−3) = 57."
+            },
+            {
+              "option": "59",
+              "text": "That is 2 too much: check your work. 4x² − 3x − 3 = 0. b² − 4ac = 9 − 4 × 4 × (−3) = 57."
+            },
+            {
+              "option": "60",
+              "text": "That is 3 too much: check your work. 4x² − 3x − 3 = 0. b² − 4ac = 9 − 4 × 4 × (−3) = 57."
+            }
+          ],
+          "right": "57. 4x² − 3x − 3 = 0. b² − 4ac = 9 − 4 × 4 × (−3) = 57."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "x² + 16x + k = 0 has two different real solutions. What is true for k?",
+          "answer": "k < 64",
+          "wrong": [
+            {
+              "option": "k < −64",
+              "text": "256 − 4k: look at the sign. The discriminant is 256 − 4k. It is positive for k < 64."
+            },
+            {
+              "option": "k ≤ 64",
+              "text": "For k = 64, the discriminant is 0, and there is one solution. The discriminant is 256 − 4k. It is positive for k < 64."
+            },
+            {
+              "option": "k < 256",
+              "text": "Divide by 4, too. The discriminant is 256 − 4k. It is positive for k < 64."
+            }
+          ],
+          "right": "k < 64. The discriminant is 256 − 4k. It is positive for k < 64."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "x² + kx + 25 = 0 has two solutions with i. What is true for the real number k?",
+          "answer": "(−10, 10)",
+          "wrong": [
+            {
+              "option": "(−∞, −10) or (10, ∞)",
+              "text": "There the discriminant is positive. The discriminant is k² − 100. It is negative between its zeros −10 and 10."
+            },
+            {
+              "option": "(−5, 5)",
+              "text": "4ac = 100, and its root is 10. The discriminant is k² − 100. It is negative between its zeros −10 and 10."
+            },
+            {
+              "option": "(−100, 100)",
+              "text": "Here k² is compared with 100. Take the root. The discriminant is k² − 100. It is negative between its zeros −10 and 10."
+            }
+          ],
+          "right": "(−10, 10). The discriminant is k² − 100. It is negative between its zeros −10 and 10."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "A player throws a ball up. After t seconds, its height in meters is h(t) = −5t² + 20t + 7. Which of these heights does it not reach?",
+          "answer": "28 meters",
+          "wrong": [
+            {
+              "option": "26 meters",
+              "text": "For this height, the discriminant is 20. That is positive, so it gets there. −5t² + 20t + 7 = 28 gives −5t² + 20t − 21 = 0. Its discriminant is 400 − 420 = −20, so there is no real solution."
+            },
+            {
+              "option": "23 meters",
+              "text": "For this height, the discriminant is 80. That is positive, so it gets there. −5t² + 20t + 7 = 28 gives −5t² + 20t − 21 = 0. Its discriminant is 400 − 420 = −20, so there is no real solution."
+            },
+            {
+              "option": "24 meters",
+              "text": "For this height, the discriminant is 60. That is positive, so it gets there. −5t² + 20t + 7 = 28 gives −5t² + 20t − 21 = 0. Its discriminant is 400 − 420 = −20, so there is no real solution."
+            }
+          ],
+          "right": "28 meters. −5t² + 20t + 7 = 28 gives −5t² + 20t − 21 = 0. Its discriminant is 400 − 420 = −20, so there is no real solution."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "kx² + 2x + 1 = 0 has two different real solutions. What is true for k?",
+          "answer": "k < 1, but not k = 0",
+          "wrong": [
+            {
+              "option": "k ≤ 1",
+              "text": "For k = 1, there is only one solution. The discriminant is 4 − 4k. It is positive for k < 1. And k = 0 would leave no x²."
+            },
+            {
+              "option": "0 < k < 1",
+              "text": "Here k can be negative, too. Then the discriminant is positive. The discriminant is 4 − 4k. It is positive for k < 1. And k = 0 would leave no x²."
+            },
+            {
+              "option": "k < 1",
+              "text": "For k = 0, this is no quadratic equation. Then it has only one solution. The discriminant is 4 − 4k. It is positive for k < 1. And k = 0 would leave no x²."
+            }
+          ],
+          "right": "k < 1, but not k = 0. The discriminant is 4 − 4k. It is positive for k < 1. And k = 0 would leave no x²."
+        }
+      ]
+    }
+  ],
+  "us": {
+    "intro": [
+      {
+        "heading": "What is under the root?",
+        "text": "In the quadratic formula, b² − 4ac stands under the root. It is called the **discriminant**. It tells what kind of solutions there are, before you solve:\n- Positive: two real solutions. If it is a square, such as 400, they are rational. If not, they are irrational.\n- 0: one real solution.\n- Negative: two solutions with i."
+      },
+      {
+        "heading": "Example 1: Three equations",
+        "text": "- x² − 30x + 200 = 0: 900 − 800 = 100. Two rational solutions.\n- x² − 40x + 400 = 0: 1,600 − 1,600 = 0. One solution.\n- x² − 20x + 300 = 0: 400 − 1,200 = −800. Two solutions with i.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: First one side",
+        "text": "20x² = 50x − 30. Bring all to one side: 20x² − 50x + 30 = 0. The discriminant is 2,500 − 2,400 = 100.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: A missing number c",
+        "text": "For which k does x² − 60x + k = 0 have no real solution? 3,600 − 4k < 0, so k > 900.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: A missing number b",
+        "text": "For which k does x² + kx + 400 = 0 have two real solutions? k² − 1,600 > 0. So k is less than −40 or greater than 40: (−∞, −40) or (40, ∞).",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: Does the ball get so high?",
+        "text": "A ball has the height −16t² + 160t in feet after t seconds. Does it reach 500 feet? −16t² + 160t − 500 = 0 has the discriminant 25,600 − 32,000 = −6,400. There is no real solution, so it does not get there.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 6: k in front of x²",
+        "text": "kx² − 40x + 10 = 0 has two different real solutions. 1,600 − 40k > 0, so k < 40. But k = 0 leaves no x², so k is not 0.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 7: Count the numbers",
+        "text": "For how many whole numbers k does x² + kx + 20k + 500 = 0 have no real solution?\n1. The discriminant is k² − 4(20k + 500) = k² − 80k − 2,000. It must be negative.\n2. Its zeros are −20 and 100, because (k + 20)(k − 100) = k² − 80k − 2,000.\n3. It is negative between them: from −19 to 99.\n4. Those are 119 whole numbers.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "At the ends, the discriminant is 0. Then there is one real solution.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Put one k from your answer into the equation. Is the discriminant right?",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Positive: two real. 0: one. Negative: two with i.",
+        "kind": "sum"
+      }
+    ],
+    "sets": [
+      {
+        "questions": [
+          {
+            "level": "easy",
+            "points": 1,
+            "question": "Use the discriminant of x² + 5x + 3 = 0. What kind of solutions are there?",
+            "answer": "Two real solutions, both irrational",
+            "wrong": [
+              {
+                "option": "One real solution",
+                "text": "For one solution, b² − 4ac must be 0. Here it is 13. b² − 4ac = 25 − 12 = 13. That is positive, but no square."
+              },
+              {
+                "option": "Two solutions with i",
+                "text": "For solutions with i, b² − 4ac must be negative. Here it is 13. b² − 4ac = 25 − 12 = 13. That is positive, but no square."
+              },
+              {
+                "option": "Two real solutions, both rational",
+                "text": "For rational solutions, b² − 4ac must be a square such as 25. Here it is 13. b² − 4ac = 25 − 12 = 13. That is positive, but no square."
+              }
+            ],
+            "right": "Two real solutions, both irrational. b² − 4ac = 25 − 12 = 13. That is positive, but no square."
+          },
+          {
+            "level": "easy",
+            "points": 1,
+            "question": "What is the discriminant of 6x² = −x − 2?",
+            "answer": "−47",
+            "wrong": [
+              {
+                "option": "−49",
+                "text": "Here b² is never negative. 6x² + x + 2 = 0. b² − 4ac = 1 − 4 × 6 × 2 = −47."
+              },
+              {
+                "option": "49",
+                "text": "With everything on one side, c is 2. 6x² + x + 2 = 0. b² − 4ac = 1 − 4 × 6 × 2 = −47."
+              },
+              {
+                "option": "−11",
+                "text": "Multiply ac by 4. 6x² + x + 2 = 0. b² − 4ac = 1 − 4 × 6 × 2 = −47."
+              }
+            ],
+            "right": "−47. 6x² + x + 2 = 0. b² − 4ac = 1 − 4 × 6 × 2 = −47."
+          },
+          {
+            "level": "medium",
+            "points": 3,
+            "question": "x² + 18x + k = 0 has no real solution. What is true for k?",
+            "answer": "k > 81",
+            "wrong": [
+              {
+                "option": "k > −81",
+                "text": "324 − 4k: look at the sign. The discriminant is 324 − 4k. It is negative for k > 81."
+              },
+              {
+                "option": "k > 324",
+                "text": "Divide by 4, too. The discriminant is 324 − 4k. It is negative for k > 81."
+              },
+              {
+                "option": "k < 81",
+                "text": "For k less than 81, the discriminant is positive. The discriminant is 324 − 4k. It is negative for k > 81."
+              }
+            ],
+            "right": "k > 81. The discriminant is 324 − 4k. It is negative for k > 81."
+          },
+          {
+            "level": "medium",
+            "points": 3,
+            "question": "For which real k does x² + kx + 81 = 0 have two different real solutions?",
+            "answer": "(−∞, −18) or (18, ∞)",
+            "wrong": [
+              {
+                "option": "(−∞, −9) or (9, ∞)",
+                "text": "4ac = 324, and its root is 18. The discriminant is k² − 324. It is positive outside of its zeros −18 and 18."
+              },
+              {
+                "option": "(−18, 18)",
+                "text": "There the discriminant is negative. The discriminant is k² − 324. It is positive outside of its zeros −18 and 18."
+              },
+              {
+                "option": "(−∞, −324) or (324, ∞)",
+                "text": "Here k² is compared with 324. Take the root. The discriminant is k² − 324. It is positive outside of its zeros −18 and 18."
+              }
+            ],
+            "right": "(−∞, −18) or (18, ∞). The discriminant is k² − 324. It is positive outside of its zeros −18 and 18."
+          },
+          {
+            "level": "hard",
+            "points": 6,
+            "question": "A toy rocket flies up. After t seconds, its height in feet is h(t) = −16t² + 32t + 1. One of these heights is too high for it. Which one?",
+            "answer": "20 feet",
+            "wrong": [
+              {
+                "option": "2 feet",
+                "text": "For this height, the discriminant is 960. That is positive, so it gets there. −16t² + 32t + 1 = 20 gives −16t² + 32t − 19 = 0. Its discriminant is 1,024 − 1,216 = −192, so there is no real solution."
+              },
+              {
+                "option": "5 feet",
+                "text": "For this height, the discriminant is 768. That is positive, so it gets there. −16t² + 32t + 1 = 20 gives −16t² + 32t − 19 = 0. Its discriminant is 1,024 − 1,216 = −192, so there is no real solution."
+              },
+              {
+                "option": "8 feet",
+                "text": "For this height, the discriminant is 576. That is positive, so it gets there. −16t² + 32t + 1 = 20 gives −16t² + 32t − 19 = 0. Its discriminant is 1,024 − 1,216 = −192, so there is no real solution."
+              }
+            ],
+            "right": "20 feet. −16t² + 32t + 1 = 20 gives −16t² + 32t − 19 = 0. Its discriminant is 1,024 − 1,216 = −192, so there is no real solution."
+          },
+          {
+            "level": "hard",
+            "points": 6,
+            "question": "A toy rocket flies up. After t seconds, its height in feet is h(t) = −16t² + 96t + 2. For one height H, the equation h(t) = H has exactly one solution. What is H?",
+            "answer": "146 feet",
+            "wrong": [
+              {
+                "option": "2 feet",
+                "text": "At this height, the ball is twice: at the start and on its way down. The discriminant of −16t² + 96t + 2 − H = 0 must be 0: 9,216 + 64(2 − H) = 0. So H = 146, the greatest height."
+              },
+              {
+                "option": "144 feet",
+                "text": "The start height 2 must be added, too. The discriminant of −16t² + 96t + 2 − H = 0 must be 0: 9,216 + 64(2 − H) = 0. So H = 146, the greatest height."
+              },
+              {
+                "option": "274 feet",
+                "text": "Set the discriminant equal to 0. The discriminant of −16t² + 96t + 2 − H = 0 must be 0: 9,216 + 64(2 − H) = 0. So H = 146, the greatest height."
+              }
+            ],
+            "right": "146 feet. The discriminant of −16t² + 96t + 2 − H = 0 must be 0: 9,216 + 64(2 − H) = 0. So H = 146, the greatest height."
+          }
+        ]
+      }
+    ]
+  }
+}

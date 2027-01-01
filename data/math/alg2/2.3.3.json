@@ -1,0 +1,195 @@
+{
+  "id": "alg2-2.3.3",
+  "number": "2.3.3",
+  "name": "Solve a quadratic equation by factoring",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Solve by factoring",
+      "text": "1. Bring everything to one side, so that the other side is 0.\n2. Factor.\n3. Set each factor equal to 0."
+    },
+    {
+      "heading": "Example 1: Everything to one side",
+      "text": "3x² − 20x = 2x² + 30x − 600. Subtract the right side: x² − 50x + 600 = 0. So (x − 20)(x − 30) = 0, and x is 20 or 30.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: x is a common factor",
+      "text": "x³ − 50x² + 400x = 0. Take out x: x(x² − 50x + 400) = x(x − 10)(x − 40). The solutions are 0, 10 and 40.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Fractions",
+      "text": "x²/100 − x/2 + 4 = 0. Multiply everything by 100: x² − 50x + 400 = 0. Again, x is 10 or 40.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: x⁴",
+      "text": "x⁴ − 1,300x² + 360,000 = 0. Write u for x²: (u − 400)(u − 900) = 0. So x² is 400 or 900. There are four solutions: −30, −20, 20 and 30.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: An inequality",
+      "text": "x² − 50x + 400 ≥ 0. The zeros are 10 and 40, and the parabola opens up. So it is above the x-axis outside of them: (−∞, 10] or [40, ∞).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A story with numbers",
+      "text": "Two positive numbers have the product 1,000. One is 30 less than the other. x(x − 30) = 1,000 gives (x − 50)(x + 20) = 0. Only 50 is positive, so the numbers are 50 and 20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: A shared solution",
+      "text": "The positive solution of x² − 10x − 600 = 0 is also a solution of x² − 70x + k = 0. Find the other solution of the second equation.\n1. (x − 30)(x + 20) = 0, so the positive solution is 30.\n2. Put it in: 900 − 2,100 + k = 0. So k = 1,200.\n3. x² − 70x + 1,200 = (x − 30)(x − 40).\n4. The other solution is 40.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Never divide by x. You would lose the solution x = 0.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put each solution into the first equation, before you changed it.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Make one side 0, then factor.\n- For an inequality, look where the parabola is above or below the axis.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Solve 5x² − 15x − 72 = 3x² − 6x + 9.",
+          "answer": "−9/2 and 9",
+          "wrong": [
+            {
+              "option": "Only 9",
+              "text": "The other factor can be 0, too. Bring everything to one side: 2x² − 9x − 81 = 0. Factored, that is (2x + 9)(x − 9) = 0."
+            },
+            {
+              "option": "−9 and 9/2",
+              "text": "Look at the signs: each factor must become 0. Bring everything to one side: 2x² − 9x − 81 = 0. Factored, that is (2x + 9)(x − 9) = 0."
+            },
+            {
+              "option": "9/2 and 9",
+              "text": "Check x = 9/2: the two sides are not equal. Bring everything to one side: 2x² − 9x − 81 = 0. Factored, that is (2x + 9)(x − 9) = 0."
+            }
+          ],
+          "right": "−9/2 and 9. Bring everything to one side: 2x² − 9x − 81 = 0. Factored, that is (2x + 9)(x − 9) = 0."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "What are the solutions of 3x³ − 30x² + 27x = 0?",
+          "answer": "0, 1 and 9",
+          "wrong": [
+            {
+              "option": "−9, −1 and 0",
+              "text": "Look at the signs: each factor must become 0. Take out 3x: 3x(x² − 10x + 9) = 0. The parentheses are (x − 9)(x − 1)."
+            },
+            {
+              "option": "1 and 9",
+              "text": "Here x is a common factor. So x = 0 is a solution, too. Take out 3x: 3x(x² − 10x + 9) = 0. The parentheses are (x − 9)(x − 1)."
+            },
+            {
+              "option": "−1, 0 and 9",
+              "text": "Check x = −1: the left side is not 0. Take out 3x: 3x(x² − 10x + 9) = 0. The parentheses are (x − 9)(x − 1)."
+            }
+          ],
+          "right": "0, 1 and 9. Take out 3x: 3x(x² − 10x + 9) = 0. The parentheses are (x − 9)(x − 1)."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "What are the solutions of x⁴ − 29x² + 100 = 0?",
+          "answer": "−5, −2, 2 and 5",
+          "wrong": [
+            {
+              "option": "−25, −4, 4 and 25",
+              "text": "Here x² is 4 or 25. Take the square roots. With u = x²: u² − 29u + 100 = 0, so u = 4 or u = 25. Then x² = 4 or x² = 25."
+            },
+            {
+              "option": "−5 and −2",
+              "text": "The positive numbers have the same squares. With u = x²: u² − 29u + 100 = 0, so u = 4 or u = 25. Then x² = 4 or x² = 25."
+            },
+            {
+              "option": "2 and 5",
+              "text": "Each square has two roots, one of them negative. With u = x²: u² − 29u + 100 = 0, so u = 4 or u = 25. Then x² = 4 or x² = 25."
+            }
+          ],
+          "right": "−5, −2, 2 and 5. With u = x²: u² − 29u + 100 = 0, so u = 4 or u = 25. Then x² = 4 or x² = 25."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "What is the solution of x² + 8x + 15 < 0?",
+          "answer": "(−5, −3)",
+          "wrong": [
+            {
+              "option": "(−∞, −5) or (−3, ∞)",
+              "text": "Outside of the zeros, this parabola is above the x-axis. Factored: (x + 5)(x + 3). The zeros are −5 and −3, and the parabola opens up. So it is below the x-axis between them."
+            },
+            {
+              "option": "[−5, −3]",
+              "text": "The sign is <, so the zeros do not belong to the solution. Factored: (x + 5)(x + 3). The zeros are −5 and −3, and the parabola opens up. So it is below the x-axis between them."
+            },
+            {
+              "option": "(−∞, −3)",
+              "text": "Look at the parabola: it crosses the x-axis twice. Factored: (x + 5)(x + 3). The zeros are −5 and −3, and the parabola opens up. So it is below the x-axis between them."
+            }
+          ],
+          "right": "(−5, −3). Factored: (x + 5)(x + 3). The zeros are −5 and −3, and the parabola opens up. So it is below the x-axis between them."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Two positive numbers have the product 36. One of them is 3 less than three times the other. What is the greater one?",
+          "answer": "9",
+          "wrong": [
+            {
+              "option": "1",
+              "text": "It is 3 less than three times the other number. x is the first number: x(3x − 3) = 36, so 3x² − 3x − 36 = 0. Its positive solution is x = 4. The other number is 3 × 4 − 3 = 9."
+            },
+            {
+              "option": "13",
+              "text": "That is the sum of both numbers. x is the first number: x(3x − 3) = 36, so 3x² − 3x − 36 = 0. Its positive solution is x = 4. The other number is 3 × 4 − 3 = 9."
+            },
+            {
+              "option": "12",
+              "text": "Then subtract 3. x is the first number: x(3x − 3) = 36, so 3x² − 3x − 36 = 0. Its positive solution is x = 4. The other number is 3 × 4 − 3 = 9."
+            }
+          ],
+          "right": "9. x is the first number: x(3x − 3) = 36, so 3x² − 3x − 36 = 0. Its positive solution is x = 4. The other number is 3 × 4 − 3 = 9."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "What are the solutions of x²/18 − x/18 = 5?",
+          "answer": "−9 and 10",
+          "wrong": [
+            {
+              "option": "9 and 10",
+              "text": "Check x = 9: it does not fit. Multiply everything by 18: x² − x = 90. Bring all to one side and factor: (x + 9)(x − 10) = 0."
+            },
+            {
+              "option": "Only 10",
+              "text": "There is a negative solution, too. The second factor can be 0. Multiply everything by 18: x² − x = 90. Bring all to one side and factor: (x + 9)(x − 10) = 0."
+            },
+            {
+              "option": "−10 and 9",
+              "text": "Both signs are wrong: each factor must become 0. Multiply everything by 18: x² − x = 90. Bring all to one side and factor: (x + 9)(x − 10) = 0."
+            }
+          ],
+          "right": "−9 and 10. Multiply everything by 18: x² − x = 90. Bring all to one side and factor: (x + 9)(x − 10) = 0."
+        }
+      ]
+    }
+  ]
+}
