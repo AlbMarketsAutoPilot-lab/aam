@@ -6,12 +6,72 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "From the rule to the line",
-      "text": "To graph an equation with two letters, first make a table. Choose small values of x, such as 0, 1 and 2, and work out y for each one. Every column gives a point: go across to x, and then up to y. The points lie on a straight line; join them. A point is on the graph if its two numbers make the equation true, so you can test any point without drawing. On the y-axis, x is always 0. Be careful with the order: in a pair, x comes first."
+      "heading": "From the equation to the line",
+      "text": "To draw y = 20x + 30, make a small table. Choose easy numbers for x, such as 0, 1 and 2, and work out y. Each column is a point. All the points lie on one line."
     },
     {
-      "heading": "Example",
-      "text": "y = 400x + 500: (0, 500), (1, 900) and (2, 1,300) are points of the graph."
+      "heading": "Example 1: Three points",
+      "text": "x = 0: y = 30. x = 1: y = 20 + 30 = 50. x = 2: y = 40 + 30 = 70. The points are (0, 30), (1, 50) and (2, 70).",
+      "kind": "example",
+      "pic": {
+        "kind": "plane",
+        "x": 5,
+        "y": 7,
+        "sy": 10,
+        "lns": [
+          {
+            "p": [
+              [
+                0,
+                30
+              ],
+              [
+                1,
+                50
+              ],
+              [
+                2,
+                70
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: Is a point on the line?",
+      "text": "Is (5, 130) on the graph of y = 20x + 30? 20 × 5 + 30 = **130**. Yes. Is (6, 140) on it? 20 × 6 + 30 = 150. No.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Where it meets the y-axis",
+      "text": "On the y-axis x is 0. So y is the number that is added: **(0, 30)**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: The x is missing",
+      "text": "The point (?, 630) is on the graph. 630 − 30 = 600, and 600 ÷ 20 = **30**. So it is (30, 630).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Two graphs meet",
+      "text": "The graphs of y = 50x and y = 30x + 80 have one point in common. Which one?\n1. At x = 0 the second one is 80 ahead.\n2. For each step the first one goes up 50 and the second one 30. So the first one gets 20 nearer.\n3. 80 ÷ 20 = 4, so x = 4. y = 50 × 4 = 200: the point **(4, 200)**.\n4. Test it: 30 × 4 + 80 = 200.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "x goes first and across. (1, 50) is not (50, 1).",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Are your points on one straight line? If one is not, work it out again.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Small table, points, line.\n- A point is on the line if its numbers make the equation true.\n- On the y-axis x is 0.",
+      "kind": "sum"
     }
   ],
   "sets": [

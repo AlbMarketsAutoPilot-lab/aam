@@ -6,12 +6,72 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Points, table, equation",
-      "text": "The points of a line are pairs of x and y. To find its equation, choose points that lie exactly on the grid, and write them in a table: x first, then y. Look at the numbers on both axes, because one space can stand for more than 1. Then find the rule of the table. How much does y grow when x grows by 1? That is the number in front of x. Where does the line meet the y-axis? There x is 0, and you see what is added. Check the equation with another point."
+      "heading": "From the line to the equation",
+      "text": "Every point of a graph is a pair: first x, then y. Write some points into a table. Then look for the rule, as you do with every table.\nIn the picture the line goes through (0, 20), (1, 50) and (2, 80). For each step to the right it goes up by 30. At x = 0 it is at 20. So the equation is **y = 30x + 20**.",
+      "pic": {
+        "kind": "plane",
+        "x": 5,
+        "y": 8,
+        "sy": 10,
+        "lns": [
+          {
+            "p": [
+              [
+                0,
+                20
+              ],
+              [
+                1,
+                50
+              ],
+              [
+                2,
+                80
+              ]
+            ]
+          }
+        ]
+      }
     },
     {
-      "heading": "Example",
-      "text": "Points (0, 400), (1, 700), (2, 1,000): y grows by 300 and starts at 400, so y = 300x + 400."
+      "heading": "Example 1: Through (0, 0)",
+      "text": "A line goes through (0, 0), (1, 45) and (2, 90). y is always 45 times x: **y = 45x**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Mind the steps of the axis",
+      "text": "One space up can stand for 10, 20 or 50. Count by these steps. Three spaces up with 50 in each are **150**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Use only clear points",
+      "text": "Take points where the line meets a corner of the grid. Between the corners you can only guess.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: The line goes on",
+      "text": "What is y for x = 20 on the line in the picture? 30 × 20 + 20 = **620**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Go back",
+      "text": "For which x is y = 1,220 on the same line?\n1. Put it into the equation: 30x + 20 = 1,220.\n2. 1,220 − 20 = 1,200.\n3. 1,200 ÷ 30 = **40**. So x = 40.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not take the number at x = 0 for the change. The line starts at 20, but it grows by 30.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put a second point into your equation. Does it fit, too?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Read points, write a table, find the rule.\n- Change for 1 step: the number with x.\n- Value at x = 0: the number that is added.",
+      "kind": "sum"
     }
   ],
   "sets": [

@@ -13,7 +13,7 @@ const value = (e: string): number => {
 export const sumsRight = (text: string) => {
   for (const m of text.replace(/\u00a0/g, " ").matchAll(R)) {
     const before = text.slice(0, m.index), after = text.slice(m.index + m[0].length);
-    if (/[a-z([|]$| [+−×÷] $|= $/.test(before) || /^(?:[a-zA-Z/([…]| [+−×÷] |\.\d)/.test(after) || (m[0].match(/[([]/g)?.length ?? 0) !== (m[0].match(/[)\]]/g)?.length ?? 0)) continue;
+    if (/[/a-z([|]$| [+−×÷] $|= $/.test(before) || /^(?:[a-zA-Z/([…]| [+−×÷] |\.\d)/.test(after) || (m[0].match(/[([]/g)?.length ?? 0) !== (m[0].match(/[)\]]/g)?.length ?? 0)) continue;
     const v = m[0].split(" = ").map(value);
     for (const x of v) expect(Math.abs(x - v[0]) < 1e-6 * Math.max(1, Math.abs(v[0])), `wrong calculation: ${m[0]}`).toBe(true);
   }

@@ -6,12 +6,52 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "One whole, two parts",
-      "text": "Two bars of the same length show one equation. The upper bar is the whole. The lower bar shows its parts, and together they are just as long. Put a letter in the place that you do not know. If a part is unknown, add: the letter plus the other part is the whole. To find it, subtract. If the whole is unknown, take one part away from it: the letter minus this part is the other part. To find the whole, add the parts. A bar can also compare two amounts: the shorter one and the difference make the longer one."
+      "heading": "Two bars of the same length",
+      "text": "A diagram shows an equation without words. The upper bar is the whole. The lower bar has the same length and is cut into its parts. So the parts together are the whole.\nIn the picture the whole is 900. One part is 350, the other one is n. That is n + 350 = 900, and n = 900 − 350 = **550**.",
+      "pic": {
+        "kind": "ebar",
+        "top": "900",
+        "parts": [
+          "350",
+          "n"
+        ],
+        "cut": 0.39
+      }
     },
     {
-      "heading": "Example",
-      "text": "Whole 9,000, parts z and 4,000: z + 4,000 = 9,000, so z = 5,000."
+      "heading": "Example 1: The whole is missing",
+      "text": "The upper bar is p, and the parts are 450 and 600. If you take 450 away, 600 is left: p − 450 = 600. So p = 600 + 450 = **1,050**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A story as a diagram",
+      "text": "A choir has 800 singers. 530 of them are adults, and c are children. The whole is 800. The parts are 530 and c. c = 800 − 530 = **270**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Compare two amounts",
+      "text": "Team A has 700 points, 80 fewer than team B. The bar of team B is the longer one. It is as long as 700 and 80 together: **780**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A part with a hint",
+      "text": "The upper bar is w. The lower parts are 650 and n, and n is 200 less than 650. How long is w?\n1. n = 650 − 200 = 450.\n2. The parts together: 650 + 450 = **1,100**. So w = 1,100.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The longest bar is always the whole. Do not write the letter at the top only because it is a letter.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put your number into the diagram. Are both bars equally long now?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Upper bar: the whole. Lower bar: the parts.\n- Part missing: subtract. Whole missing: add.\n- Ask of a story: what is the whole?",
+      "kind": "sum"
     }
   ],
   "sets": [

@@ -6,12 +6,67 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Keep the balance",
-      "text": "Think of an equation as a balance. Both sides are equally heavy. If you change only one side, the balance tips. If you do exactly the same to both sides, it stays level. This is what the properties of equality say: you may add the same number to both sides, subtract the same number, multiply both sides by the same number, or divide both by the same number, as long as it is not 0. Each property has the name of its operation. The number must be the same on both sides. If a side is a sum, multiply all of it."
+      "heading": "A balance that stays level",
+      "text": "An equation is like a balance. Both sides weigh the same. In the picture x and 3 small boxes are as heavy as 8 small boxes. Take 3 small boxes from both sides, and the balance stays level: x is as heavy as 5 boxes.\nThe same change on both sides keeps an equation true. This gives four properties of equality: for addition, subtraction, multiplication and division.",
+      "pic": {
+        "kind": "bal",
+        "left": [
+          "x",
+          "1",
+          "1",
+          "1"
+        ],
+        "right": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ]
+      }
     },
     {
-      "heading": "Example",
-      "text": "If z + 600 = 1,500, then z = 900. The number 600 was taken from both sides: this is the subtraction property of equality."
+      "heading": "Example 1: Name the property",
+      "text": "From n − 700 = 50 follows n − 700 + 700 = 50 + 700. The same number is added on both sides: the **addition property of equality**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: It works also without solving",
+      "text": "w/30 = 40 is true. Then w/30 + 11 = 40 + 11 is true, too. That is **51**. It does not help to find w, but it is not wrong.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Something is broken",
+      "text": "n + 300 = 500. Kai subtracts 300 on the left and 30 on the right. The two sides were changed by different numbers, so the balance is broken.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Two letters",
+      "text": "a = b + 20. Multiply both sides by 30: 30a = 30(b + 20) = **30b + 600**. The whole right side is multiplied, not only the b.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Two changes",
+      "text": "p = q + 40. What is 20p + 15?\n1. Both sides times 20: 20p = 20q + 800.\n2. Both sides plus 15: 20p + 15 = **20q + 815**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Doing the same does not mean doing it to every number. You change each side as a whole.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put in easy numbers. With q = 1, p is 41: 20 × 41 + 15 = 835 and 20 + 815 = 835.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Do the same on both sides.\n- The name of the property is the name of the step.\n- Multiply a whole side: every term of it.",
+      "kind": "sum"
     }
   ],
   "sets": [

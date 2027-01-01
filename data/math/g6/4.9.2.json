@@ -6,12 +6,48 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Find the rule across the rows",
-      "text": "To find the equation of a table, compare each x with its y. Is y always the same amount greater or less? Then you add or subtract. Is y always the same number of times x? Then you multiply, or divide. If neither fits, there may be two steps: look how much y grows when x grows by 1. That is the number in front of x. Then see what must still be added. One column is not enough, because many rules fit a single pair. Test your equation in all the columns."
+      "heading": "Find the rule",
+      "text": "A table shows pairs, and you look for the equation that fits all of them. Compare the upper number with the lower one in the same column. What happens to it?"
     },
     {
-      "heading": "Example",
-      "text": "x: 1, 2, 3 and y: 500, 700, 900. y grows by 200 each time, so y = 200x + 300."
+      "heading": "Example 1: Always the same difference",
+      "text": "1 → 51, 4 → 54, 9 → 59. The lower number is always 50 greater: **y = x + 50**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Always the same factor",
+      "text": "2 → 50, 3 → 75, 10 → 250. 50 is 25 times 2, and 75 is 25 times 3: **y = 25x**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: One pair is not enough",
+      "text": "From 2 → 50 alone it could be y = x + 48, too. The second pair decides: 3 + 48 = 51, but the table says 75.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Two steps",
+      "text": "1 → 50, 2 → 70, 3 → 90. When x grows by 1, y grows by 20. So 20x is in the rule. For x = 1 that is only 20, and 30 is missing: **y = 20x + 30**. Test it: 20 × 3 + 30 = 90.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Use the rule backward",
+      "text": "The same table goes on. For which x is y = 630?\n1. The rule is y = 20x + 30.\n2. 630 − 30 = 600.\n3. 600 ÷ 20 = **30**. So x = 30.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "If the upper numbers jump by 3, divide the change below by 3, too. The factor is the change for one step.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Test your equation with every column, not only with the first one.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Same difference: y = x + … or y = x − …\n- Same factor: y = …x\n- Otherwise: change for 1 step first, then what is missing.",
+      "kind": "sum"
     }
   ],
   "sets": [

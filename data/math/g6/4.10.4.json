@@ -6,12 +6,48 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Test a few points",
-      "text": "You need not draw to find the graph of an equation. Put x = 0 in: this tells you where the line meets the y-axis. Then put another x in, and check the point above it. If both points are on the line, you have found the graph. The number in front of x tells how fast the line climbs. The number that is added tells where it starts. Look at the numbers on the axes, because the spaces may not count by 1. A line through (0, 0) belongs to an equation in which nothing is added."
+      "heading": "Which line is it?",
+      "text": "Several lines look alike. You do not have to read all the points. Test two of them."
     },
     {
-      "heading": "Example",
-      "text": "y = 300x + 100: the graph starts at (0, 100) and goes through (1, 400)."
+      "heading": "Example 1: The start",
+      "text": "y = 30x + 40 must go through (0, 40), because 30 × 0 + 40 = 40. Every line that starts somewhere else is out.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: The next step",
+      "text": "For x = 1 it is 30 + 40 = 70. So the line goes through **(1, 70)**. Now only one line is left.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Look at the axes",
+      "text": "Two graphs can look the same and have different numbers on the axes. A line through the corners of the grid is y = x only if both axes count by the same steps.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: From two points to the equation",
+      "text": "A line goes through (2, 90) and (5, 180). Is it y = 30x + 30? 30 × 2 + 30 = 90 and 30 × 5 + 30 = 180. Both fit. One point would not be enough.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Another point of the line",
+      "text": "The same line goes through (2, 90) and (5, 180). What is y for x = 20?\n1. From x = 2 to x = 5 there are 3 steps, and y grows by 90. That is 30 for each step.\n2. From x = 5 to x = 20 there are 15 steps: 15 × 30 = 450.\n3. 180 + 450 = **630**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not divide y by x if the line does not start at (0, 0). 90 ÷ 2 = 45 is not the change for one step here.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put both points into your equation. Both must fit.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- x = 0 shows where the line starts.\n- x = 1 shows how it goes on.\n- Two points are enough for a line.",
+      "kind": "sum"
     }
   ],
   "sets": [

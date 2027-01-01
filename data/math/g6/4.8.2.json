@@ -6,12 +6,68 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "First row, first number, across",
-      "text": "In a table of two variables, each column is a pair. The independent variable usually stands in the first row, and the dependent one below it. Do not rely on that: ask which one depends on the other. In a graph, the independent variable goes across, on the horizontal axis, and the dependent variable goes up, on the vertical axis. So in an ordered pair, the independent value comes first. To see how one variable changes with the other, compare two columns, or two points of the line."
+      "heading": "Where to find them",
+      "text": "In a table with two rows the independent variable usually stands in the upper row, and the dependent one below it. In a graph the independent variable goes across, on the horizontal axis. The dependent one goes up, on the vertical axis.\nThe names tell you which is which: ask what depends on what."
     },
     {
-      "heading": "Example",
-      "text": "A lamp uses 600 units in 1 hour and 1,200 in 2 hours: the points are (1, 600) and (2, 1,200)."
+      "heading": "Example 1: Read a table",
+      "text": "Look at the table. Tickets are chosen, and the cost follows. For 5 tickets the dependent variable is **175**.",
+      "kind": "example",
+      "pic": {
+        "kind": "rtab",
+        "heads": [
+          "Tickets",
+          "Cost ($)"
+        ],
+        "rows": [
+          [
+            2,
+            3,
+            5
+          ],
+          [
+            70,
+            105,
+            175
+          ]
+        ],
+        "xy": true
+      }
+    },
+    {
+      "heading": "Example 2: From a table to points",
+      "text": "Each column is a point: first the independent, then the dependent number. So the points are (2, 70), (3, 105) and (5, 175).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: How much does it change?",
+      "text": "From 2 tickets to 3 tickets the cost grows by 35. So for 4 tickets more it grows by 4 × 35 = **140**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Read a graph",
+      "text": "The point (6, 210) is on the graph. Across stands 6: the tickets. Up stands 210: the cost.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Go back",
+      "text": "In the same table: for which number of tickets is the cost $700?\n1. One ticket costs 70 ÷ 2 = 35 dollars.\n2. 35t = 700.\n3. t = 700 ÷ 35 = **20**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not mix up the two numbers of a point. (5, 175) is not (175, 5).",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Which number did somebody choose, and which one was worked out? The chosen one goes across.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Independent: across, and first in the pair.\n- Dependent: up, and second in the pair.\n- Change for 1 more × number of steps = change in all.",
+      "kind": "sum"
     }
   ],
   "sets": [

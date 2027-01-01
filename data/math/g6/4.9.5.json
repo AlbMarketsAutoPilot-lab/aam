@@ -6,12 +6,48 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "How they change together",
-      "text": "An equation shows how two quantities belong together. The number in front of the letter tells how much the result changes for each 1 more. A number that is added is there at the start and does not change. If you know one pair, such as the price of several equal things, first find the number for 1. With it, you can find every other pair. If two offers cost the same somewhere, look at the difference: what one costs more at the start, the other must catch up step by step."
+      "heading": "First one, then many",
+      "text": "If equal things belong together, first find out what one of them has. Then you can write an equation for every number of them."
     },
     {
-      "heading": "Example",
-      "text": "30 equal boxes weigh as much as 6,000 books. For 1 box that is 200 books, so b = 200x."
+      "heading": "Example 1: One unit",
+      "text": "20 equal tickets cost $700. One costs 700 ÷ 20 = 35 dollars. So **c = 35t**, and 50 tickets cost 35 × 50 = **1,750** dollars.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A start amount",
+      "text": "Kai has $120 and saves $40 every week: s = 40w + 120. After 10 weeks it is 40 × 10 + 120 = **520**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: How does it change?",
+      "text": "When w grows by 5, s grows by 5 × 40 = **200**. The 120 dollars do not count here. They are there from the beginning.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Going down",
+      "text": "A book has 900 pages, and Lea reads 45 a day: p = 900 − 45d. When are 450 left? 900 − 450 = 450 are read, and 450 ÷ 45 = **10** days.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Equal boxes and some single ones",
+      "text": "6 equal boxes and 20 single nails are 500 nails together. How many nails are 15 such boxes and 20 single nails?\n1. The boxes alone: 500 − 20 = 480.\n2. One box: 480 ÷ 6 = 80.\n3. 15 boxes: 15 × 80 = 1,200. With the single ones: **1,220**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Take away what is there only once before you divide. 500 ÷ 6 is not the number in a box.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Does your equation give the numbers of the story back?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Divide to find one. Multiply to find many.\n- Start amount: + at the end.\n- It grows or falls by the same number for each step.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -20,131 +56,131 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "Entry to a fair costs $7, and every ride costs $4. Let r be the number of rides and c the total cost. How large is c if r = 9?",
-          "answer": "43",
+          "question": "Lea has $41 and saves $10 every week. Let w be the number of weeks and s the savings. What is s for w = 13?",
+          "answer": "171",
           "wrong": [
             {
-              "option": "20",
-              "text": "The 4 is there for each one, so multiply. c = 4r + 7, and 4 × 9 + 7 = 43."
+              "option": "64",
+              "text": "The 10 is there for each one, so multiply. s = 10w + 41, and 10 × 13 + 41 = 171."
             },
             {
-              "option": "36",
-              "text": "The 7 at the start is missing. c = 4r + 7, and 4 × 9 + 7 = 43."
+              "option": "130",
+              "text": "The 41 at the start is missing. s = 10w + 41, and 10 × 13 + 41 = 171."
             },
             {
-              "option": "42",
-              "text": "That is 1 too little. c = 4r + 7, and 4 × 9 + 7 = 43."
+              "option": "543",
+              "text": "The two numbers are switched. s = 10w + 41, and 10 × 13 + 41 = 171."
             }
           ],
-          "right": "43. c = 4r + 7, and 4 × 9 + 7 = 43.",
+          "right": "171. s = 10w + 41, and 10 × 13 + 41 = 171.",
           "shuffle": true
         },
         {
           "level": "easy",
           "points": 1,
-          "question": "5 equal pages have 215 lines. Let n be the number of lines for p pages. Which equation is right?",
-          "answer": "n = 43p",
+          "question": "4 equal rows have 84 seats. Let s be the number of seats for r rows. Which equation is right?",
+          "answer": "s = 21r",
           "wrong": [
             {
-              "option": "p = 43n",
-              "text": "The two variables are switched. For 1 it is 215 ÷ 5 = 43."
+              "option": "s = r + 80",
+              "text": "That fits this one pair only. For 1 it is 84 ÷ 4 = 21."
             },
             {
-              "option": "n = p + 210",
-              "text": "That fits this one pair only. For 1 it is 215 ÷ 5 = 43."
+              "option": "r = 21s",
+              "text": "The two variables are switched. For 1 it is 84 ÷ 4 = 21."
             },
             {
-              "option": "n = 215p",
-              "text": "The 215 belongs to 5, not to 1. For 1 it is 215 ÷ 5 = 43."
+              "option": "s = 84r",
+              "text": "The 84 belongs to 4, not to 1. For 1 it is 84 ÷ 4 = 21."
             }
           ],
-          "right": "n = 43p. For 1 it is 215 ÷ 5 = 43."
+          "right": "s = 21r. For 1 it is 84 ÷ 4 = 21."
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "9 equal tickets cost $63. Find the cost in dollars for 21 tickets.",
-          "answer": "147",
+          "question": "7 equal tickets cost $91. What is the cost in dollars for 8 tickets?",
+          "answer": "104",
           "wrong": [
             {
-              "option": "7",
-              "text": "That is for 1 only. For 1 it is 63 ÷ 9 = 7, and 21 × 7 = 147."
+              "option": "91",
+              "text": "That is for 7. For 1 it is 91 ÷ 7 = 13, and 8 × 13 = 104."
             },
             {
-              "option": "140",
-              "text": "That is for 20. For 1 it is 63 ÷ 9 = 7, and 21 × 7 = 147."
+              "option": "13",
+              "text": "That is for 1 only. For 1 it is 91 ÷ 7 = 13, and 8 × 13 = 104."
             },
             {
-              "option": "75",
-              "text": "Adding the difference does not work here: every one counts the same. For 1 it is 63 ÷ 9 = 7, and 21 × 7 = 147."
+              "option": "56",
+              "text": "First find the number for 1: 91 ÷ 7. For 1 it is 91 ÷ 7 = 13, and 8 × 13 = 104."
             }
           ],
-          "right": "147. For 1 it is 63 ÷ 9 = 7, and 21 × 7 = 147.",
+          "right": "104. For 1 it is 91 ÷ 7 = 13, and 8 × 13 = 104.",
           "shuffle": true
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "There are $50 on a gift card, and every snack costs $4. Let n be the number of snacks and m the money left on the card. What happens to m if n grows by 6?",
-          "answer": "It falls by 24",
+          "question": "Entry to a fair costs $18, and every ride costs $4. Let r be the number of rides and c the total cost. How does c change when r grows by 4?",
+          "answer": "It grows by 16",
           "wrong": [
             {
-              "option": "It falls by 74",
-              "text": "The 50 is there from the start and does not change. Each step of 1 changes m by 4, and 6 × 4 = 24."
+              "option": "It falls by 16",
+              "text": "It becomes more. Each step of 1 changes c by 4, and 4 × 4 = 16."
             },
             {
-              "option": "It grows by 24",
-              "text": "It becomes less. Each step of 1 changes m by 4, and 6 × 4 = 24."
+              "option": "It grows by 34",
+              "text": "The 18 is there from the start and does not change. Each step of 1 changes c by 4, and 4 × 4 = 16."
             },
             {
-              "option": "It falls by 4",
-              "text": "That is for a change of 1. Each step of 1 changes m by 4, and 6 × 4 = 24."
+              "option": "It grows by 4",
+              "text": "Each step of 1 changes c by 4. Each step of 1 changes c by 4, and 4 × 4 = 16."
             }
           ],
-          "right": "It falls by 24. Each step of 1 changes m by 4, and 6 × 4 = 24."
+          "right": "It grows by 16. Each step of 1 changes c by 4, and 4 × 4 = 16."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "One video game club takes $20 for entry and $5 for every game. Another one has no entry fee and takes $9 for every game. For how many games is the cost the same?",
+          "question": "One video game club takes $12 for entry and $6 for every game. Another one has no entry fee and takes $10 for every game. After how many games have both cost the same?",
+          "answer": "3",
+          "wrong": [
+            {
+              "option": "1",
+              "text": "The first one also takes $6 for every game. Every game, the second one costs $4 more. 12 ÷ 4 = 3."
+            },
+            {
+              "option": "2",
+              "text": "Compare the two prices for one game. Every game, the second one costs $4 more. 12 ÷ 4 = 3."
+            },
+            {
+              "option": "12",
+              "text": "That is the entry fee. Every game, the second one costs $4 more. 12 ÷ 4 = 3."
+            }
+          ],
+          "right": "3. Every game, the second one costs $4 more. 12 ÷ 4 = 3.",
+          "shuffle": true
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "A book has 320 pages, and Sam reads 13 pages every day. Let d be the number of days and p the pages that are left. What is d when p is 255?",
           "answer": "5",
           "wrong": [
             {
-              "option": "20",
-              "text": "That is the entry fee. Every game, the second one costs $4 more. 20 ÷ 4 = 5."
+              "option": "4",
+              "text": "That is 1 too little. 320 − 255 = 65, and 65 ÷ 13 = 5."
             },
             {
-              "option": "6",
-              "text": "That is 1 too much. Every game, the second one costs $4 more. 20 ÷ 4 = 5."
+              "option": "3",
+              "text": "That is 2 too little. 320 − 255 = 65, and 65 ÷ 13 = 5."
             },
-            {
-              "option": "7",
-              "text": "That is 2 too much. Every game, the second one costs $4 more. 20 ÷ 4 = 5."
-            }
-          ],
-          "right": "5. Every game, the second one costs $4 more. 20 ÷ 4 = 5.",
-          "shuffle": true
-        },
-        {
-          "level": "hard",
-          "points": 6,
-          "question": "A printer has 60 sheets of paper and uses 5 sheets every minute. Let m be the number of minutes and s the sheets that are left. What is m when s is 10?",
-          "answer": "10",
-          "wrong": [
             {
               "option": "2",
-              "text": "10 is what is left, not what was used. 60 − 10 = 50, and 50 ÷ 5 = 10."
-            },
-            {
-              "option": "9",
-              "text": "That is 1 too little. 60 − 10 = 50, and 50 ÷ 5 = 10."
-            },
-            {
-              "option": "8",
-              "text": "That is 2 too little. 60 − 10 = 50, and 50 ÷ 5 = 10."
+              "text": "That is 3 too little. 320 − 255 = 65, and 65 ÷ 13 = 5."
             }
           ],
-          "right": "10. 60 − 10 = 50, and 50 ÷ 5 = 10.",
+          "right": "5. 320 − 255 = 65, and 65 ÷ 13 = 5.",
           "shuffle": true
         }
       ]

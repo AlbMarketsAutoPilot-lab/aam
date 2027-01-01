@@ -185,4 +185,5 @@ only what the fixes touch, then report briefly: what was read, what was found, w
 | Grade 6, Topic 1 | written 1 Jan 2027 (tests and audit after Topic 8) |
 | Grade 6, Topic 2 | written 1 Jan 2027 (tests and audit after Topic 8) |
 | Grade 6, Topic 3 | written 1 Jan 2027 (tests and audit after Topic 8) |
-| Grade 6, Topic 4 | next |
+| Grade 6, Topic 4 | written 1 Jan 2027 (tests and audit after Topic 8) |
+| Grade 6, Topic 5 | next |

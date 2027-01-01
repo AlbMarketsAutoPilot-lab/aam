@@ -6,12 +6,56 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "A circle and an arrow",
-      "text": "The solutions of an inequality fill a part of the number line. First draw a circle at the number in the inequality. With > or <, this number is not a solution, so the circle stays open. With ≥ or ≤, it is a solution, so the circle is filled: a closed circle. Then draw an arrow over all the other solutions. Greater numbers lie on the right, and smaller numbers lie on the left. If the letter stands on the right side, read the inequality from the letter: 500 < z means that z is greater than 500."
+      "heading": "A picture of all solutions",
+      "text": "You cannot write down all solutions of x ≥ −2, but you can draw them. Put a circle at −2. Draw a thick arrow over all the numbers that fit. In the picture the circle is closed, because −2 is a solution, and the arrow goes to the right.\n- Closed circle: ≤ or ≥. The number belongs to the solutions.\n- Open circle: < or >. The number is left out.",
+      "pic": {
+        "kind": "ray",
+        "lo": -5,
+        "hi": 3,
+        "at": -2,
+        "open": false,
+        "dir": 1
+      }
     },
     {
-      "heading": "Example",
-      "text": "z ≤ 500: a closed circle at 500, and an arrow to the left."
+      "heading": "Example 1: Greater",
+      "text": "x > 50: an open circle at 50, and the arrow goes **to the right**, because greater numbers are on the right.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Less",
+      "text": "y ≤ −30: a closed circle at −30, and the arrow goes **to the left**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The letter on the right side",
+      "text": "−40 > n says: −40 is greater than n. So n is less than −40: n < −40. An open circle at −40, arrow to the left. Turn such an inequality around first.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Between the marks",
+      "text": "w < 20.5: the circle stands halfway between 20 and 21. It is open, and the arrow goes to the left. 20.4 is covered, 20.5 is not.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The opposites",
+      "text": "Take all solutions of x ≥ −40 and write down their opposites. Which inequality do the opposites fit?\n1. −40 becomes 40. It is still the border, and it still belongs to them.\n2. Greater numbers such as −10 and 100 become 10 and −100. These are less than 40.\n3. So the opposites fit **n ≤ 40**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The arrow never ends. It covers also the numbers outside the picture.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Pick one number under the arrow and put it in. Is the inequality true?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Closed: with the number. Open: without it.\n- Greater: right. Less: left.\n- Letter on the right side: turn it around first.",
+      "kind": "sum"
     }
   ],
   "sets": [

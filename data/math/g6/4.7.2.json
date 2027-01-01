@@ -6,12 +6,56 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Read the graph",
-      "text": "A graph tells you an inequality in two steps. Look at the circle first: it shows the number. If it is open, this number is left out, and the sign is > or <. If it is closed, the number belongs to the solutions, and the sign is ≥ or ≤. Then look at the arrow. If it goes to the right, the letter is greater than the number. If it goes to the left, it is less. You can also write the number first; then the sign turns around, and its open side still points to the greater value."
+      "heading": "From the picture to the sign",
+      "text": "Read a graph in two steps. First the circle: where is it, and is it open or closed? Then the arrow: does it go to the right or to the left?\nThe picture shows an open circle at −1 and an arrow to the left. So it is n < −1.",
+      "pic": {
+        "kind": "ray",
+        "lo": -5,
+        "hi": 3,
+        "at": -1,
+        "open": true,
+        "dir": -1
+      }
     },
     {
-      "heading": "Example",
-      "text": "An open circle at 800 and an arrow to the left: z < 800, or 800 > z."
+      "heading": "Example 1: Choose the sign",
+      "text": "Closed circle at 60, arrow to the right: the numbers are greater, and 60 belongs to them. **n ≥ 60**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: In words",
+      "text": "Open circle at 45, arrow to the right: \"n is **more than 45**.\" Closed circle: \"n is at least 45\", or \"no less than 45\".",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Between whole numbers",
+      "text": "The line is cut into quarters. The circle is one mark to the left of 30. That is 29 3/4, or 29.75. With an open circle and the arrow to the left: **x < 29.75**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Turned around",
+      "text": "n ≥ 60 can also be written as 60 ≤ n. The sign still opens toward n. Both say the same.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Two ends",
+      "text": "A thick line goes from an open circle at −20 to a closed circle at 15. How many integers does it cover?\n1. −20 is left out. Below 0 there are −19 to −1: 19 integers.\n2. 0 is covered, too.\n3. 1 to 15 with 15: 15 integers.\n4. 19 + 1 + 15 = **35**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The arrow looks like a sign: an arrow to the left looks like <, and to the right like >. That works only if the letter stands on the left side.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Take one number under the arrow and one that is not covered. Your inequality must be true for the first and false for the second.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Open: < or >. Closed: ≤ or ≥.\n- Right: greater. Left: less.\n- The number at the circle stands in the inequality.",
+      "kind": "sum"
     }
   ],
   "sets": [

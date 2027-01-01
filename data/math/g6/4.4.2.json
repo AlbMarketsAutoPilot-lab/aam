@@ -6,12 +6,54 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Equal parts of a whole",
-      "text": "If all the parts of a bar are equal, the diagram shows multiplication or division. The upper bar is the whole. Count the parts below. If the letter stands in every part, the number of parts times the letter is the whole. Divide the whole by the number of parts to find one part. If the letter is the whole, then the letter divided by the number of parts gives one part. Multiply to find the whole. So first ask: does the letter stand for the whole, or for one of the equal parts?"
+      "heading": "Equal parts in a bar",
+      "text": "The upper bar is the whole. The lower bar is cut into equal parts. In the picture 5 equal parts with n in each are 600 together. That is 5n = 600, and n = 600 ÷ 5 = **120**.",
+      "pic": {
+        "kind": "ebar",
+        "top": "600",
+        "parts": [
+          "n",
+          "n",
+          "n",
+          "n",
+          "n"
+        ]
+      }
     },
     {
-      "heading": "Example",
-      "text": "20 equal parts z make 6,000: 20z = 6,000, so z = 300."
+      "heading": "Example 1: The whole is missing",
+      "text": "The lower bar has 4 parts with 150 in each, and the upper bar is w. One part is the whole divided by 4: w/4 = 150. So w = 150 × 4 = **600**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A story",
+      "text": "Six friends share the price of a tent. Each one pays $75. The whole price p is the upper bar. There are 6 parts with 75 in each: p/6 = 75, and p = 75 × 6 = **450**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Which number goes where?",
+      "text": "8 tables seat 400 guests. 400 is the whole, so it stands at the top. Each of the 8 parts is one table, t. 8t = 400, and t = **50**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Cut the same bar again",
+      "text": "A bar has 9 parts with 80 in each. A second bar is equally long and has 6 equal parts. How great is one part of the second bar?\n1. The whole: 9 × 80 = 720.\n2. 6p = 720, so p = 720 ÷ 6 = **120**.\nFewer parts are greater parts.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The number of parts does not stand in the diagram. Count the boxes of the lower bar.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Add all the parts of the lower bar. Do you get the number at the top?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Whole = number of parts × one part.\n- One part missing: divide. Whole missing: multiply.\n- Count the boxes.",
+      "kind": "sum"
     }
   ],
   "sets": [
