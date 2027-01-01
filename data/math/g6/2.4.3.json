@@ -6,12 +6,65 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "A mirror on an axis",
-      "text": "When you reflect a point across an axis, its image is just as far behind the mirror. Across the x-axis, the point goes up or down to the other side: only the y-coordinate changes its sign. Across the y-axis it goes left or right: only the x-coordinate changes its sign. After both reflections, both signs have changed. A point on the mirror stays where it is. From a point to its image it is twice as far as to the mirror. A reflection across an axis never switches the two numbers."
+      "heading": "A mirror on the plane",
+      "text": "Reflect a point across an axis, and its image lies on the other side, equally far from the axis. Look at the picture: A is reflected across the y-axis.\n- Across the x-axis: the point jumps up or down. Only y changes its sign.\n- Across the y-axis: the point jumps left or right. Only x changes its sign.",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 3,
+        "pts": [
+          [
+            3,
+            2,
+            "A"
+          ],
+          [
+            -3,
+            2,
+            "B"
+          ]
+        ]
+      }
     },
     {
-      "heading": "Example",
-      "text": "(100, −1/7) goes to (100, 1/7) across the x-axis."
+      "heading": "Example 1: One reflection",
+      "text": "(−50, 30) across the x-axis lands on (−50, −30). Across the y-axis it lands on (50, 30).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Two reflections",
+      "text": "Reflect (−50, 30) across the y-axis and the image across the x-axis: first (50, 30), then **(50, −30)**. Both signs have changed.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: How far is the image?",
+      "text": "(−50, 30) is 30 from the x-axis. Its image is 30 behind it. So the two points are 60 units apart.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Points that stay",
+      "text": "A point on the mirror does not move. (0, 30) lies on the y-axis, so a reflection across the y-axis leaves it there.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Go back to the start",
+      "text": "A point is reflected across the x-axis. Then it moves 20 right and 5 up and stops at (35, −40). Where was it at first?\n1. Undo the last move: 20 left and 5 down: (15, −45).\n2. Undo the reflection: reflect once more across the x-axis: **(15, 45)**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "\"Across the x-axis\" changes y, not x. The axis is the mirror, and the point jumps over it.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Imagine that you fold the paper along the mirror. The point and its image must meet.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- x-axis: y changes its sign.\n- y-axis: x changes its sign.\n- To undo a reflection, do it again.",
+      "kind": "sum"
     }
   ],
   "sets": [

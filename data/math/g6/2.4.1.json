@@ -6,12 +6,65 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "A map with numbers",
-      "text": "A coordinate plane is like a map. The first number of an ordered pair tells how far to go left or right from the origin; the second one tells how far to go down or up. Negative means left or down. First look at the axes: one space can be more or less than 1. To describe the way from one place to another, count the spaces across and then the spaces up or down. If another place becomes the new origin, only the ways from this place count, and every ordered pair on the map changes."
+      "heading": "Two numbers for one place",
+      "text": "A coordinate plane has two number lines that cross at 0. The horizontal one is the x-axis, and the vertical one is the y-axis. They cross at the origin, (0, 0).\nEvery place has an ordered pair. The first number says how far to go left or right, and the second one how far down or up.",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 3,
+        "pts": [
+          [
+            -4,
+            2,
+            "A"
+          ],
+          [
+            2,
+            -1,
+            "B"
+          ]
+        ]
+      }
     },
     {
-      "heading": "Example",
-      "text": "On a map with spaces of 100, two spaces left and one up is (−200, 100)."
+      "heading": "Example 1: Read a place",
+      "text": "In the picture, A is 4 spaces to the left and 2 up. If one space is 1, A is at (−4, 2). If one space is 100, it is at **(−400, 200)**. So look at the numbers on the axes first.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Walk on the map",
+      "text": "From A go 6 right and 3 down. The first number changes from −4 to 2, the second one from 2 to −1. You are at (2, −1): point B.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Say the way",
+      "text": "From B to A it is the opposite way: 6 left and 3 up.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A new origin",
+      "text": "A new map has its origin at B. Where is A on the new map? Go from B to A: 6 left and 3 up. So A is at (−6, 3) there. Each place gets new coordinates, but the ways between the places stay the same.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Two maps of one town",
+      "text": "On the old map, the farm is at (−200, 300). On the new map it is at (100, 400), and the lake is at (150, 100). Where is the lake on the old map?\n1. From the farm to the lake on the new map: 50 right and 300 down.\n2. The same way on the old map: −200 + 50 = −150, and 300 − 300 = 0.\n3. The lake is at **(−150, 0)** on the old map.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The order counts. (−4, 2) and (2, −4) are two different places.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Left and down are negative. Does each sign fit the side you see?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Across first, then up or down.\n- Read the scale of the axes.\n- A way between two places is the same on every map.",
+      "kind": "sum"
     }
   ],
   "sets": [

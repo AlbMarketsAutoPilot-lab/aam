@@ -6,12 +6,72 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Corners and sides",
-      "text": "To draw a quadrilateral, graph its four corners and connect them in order. Two points with the same x-coordinate make a vertical side, and two with the same y-coordinate a horizontal side. Sides that go the same steps across and up are parallel and equal. A parallelogram has two pairs of parallel sides, a trapezoid only one. With four right angles it is a rectangle; if all sides are also equal, it is a square. Equal sides without right angles make a rhombus. Use the most exact name."
+      "heading": "A figure from its corners",
+      "text": "Graph the corners in the given order, connect them, and join the last one with the first. Then look at the sides.\n- Square: 4 equal sides and 4 right angles.\n- Rectangle: 4 right angles, two different lengths.\n- Rhombus: 4 equal sides, but no right angles.\n- Parallelogram: 2 pairs of parallel sides, but no right angles.\n- Trapezoid: only 1 pair of parallel sides."
     },
     {
-      "heading": "Example",
-      "text": "A rectangle from (0, 0) to (100, 50) also has the corners (100, 0) and (0, 50)."
+      "heading": "Example 1: Parallel sides",
+      "text": "Go from one corner to the next and write down the way. \"5 right, 2 up\" and \"5 left, 2 down\" are parallel and equally long. So these two sides belong to a parallelogram.",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 3,
+        "pts": [],
+        "loop": [
+          [
+            -4,
+            -1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            -1,
+            -1
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: Another corner of a rectangle",
+      "text": "Two opposite corners are (−30, 15) and (25, −20), and the sides go along grid lines. Mix the coordinates: the other corners are **(−30, −20)** and **(25, 15)**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A square",
+      "text": "A side goes from (−30, 20) to (−10, 20). It is 20 units long. The square lies below it, so go 20 down: (−30, 0) and (−10, 0).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: The fourth corner",
+      "text": "ABCD is a parallelogram with A (−20, 10), B (15, 10) and C (25, −30). From B to C it is 10 right and 40 down. Go the same way from A: D is at **(−10, −30)**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The center",
+      "text": "A rectangle has its center at (5, −10), and one corner is (−30, 15). Which corner is opposite to it?\n1. From the corner to the center: 35 right and 25 down.\n2. Go the same way once more: **(40, −35)**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The corners are named in order around the figure. So D comes after C and is next to A.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Opposite sides of a parallelogram have the same way. Check both pairs.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Compare the ways from corner to corner.\n- Rectangle along grid lines: mix the coordinates.\n- The center is halfway between opposite corners.",
+      "kind": "sum"
     }
   ],
   "sets": [

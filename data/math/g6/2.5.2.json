@@ -6,12 +6,48 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Use absolute values",
-      "text": "Two points with the same x-coordinate lie on a vertical line, and two points with the same y-coordinate on a horizontal one. The equal coordinate does not matter for the distance: look at the other one. If its signs are different, an axis lies between the points: add the two absolute values. If the signs are the same, subtract the lesser absolute value from the greater one. This also works with fractions and decimals. If you know the distance and one point, count from this point in the right direction."
+      "heading": "The distance between two points",
+      "text": "If two points have the same x or the same y, they lie on one grid line. Then only the other coordinate counts. Use its absolute values.\n- On different sides of the axis: add the absolute values.\n- On the same side: subtract them."
     },
     {
-      "heading": "Example",
-      "text": "From (−100, 7) to (1,000, 7) it is 1,100 units."
+      "heading": "Example 1: Different sides",
+      "text": "(7, −110) and (7, 95): x is the same. |−110| + |95| = 110 + 95 = **205** units.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Same side",
+      "text": "(−120, 4) and (−95, 4): both are left of the y-axis. |−120| − |−95| = 120 − 95 = **25** units.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Decimals",
+      "text": "(−10.5, 3) and (2.25, 3) are on different sides: 10.5 + 2.25 = **12.75** units.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Find a coordinate",
+      "text": "From (−30, 5) to (x, 5) it is 100 units to the right. 30 units bring you to the y-axis. 70 are left. So x = **70**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Around a corner",
+      "text": "You go straight from (−60, −50) to (−60, 40), and then straight to the right to (x, 40). The whole way is 200 units. Find x.\n1. First part: 50 + 40 = 90 units.\n2. Second part: 200 − 90 = 110 units.\n3. From −60 go 110 to the right: 60 to the axis and 50 more. x = **50**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not add when both numbers are on the same side. And do not use the coordinate that stays the same.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Count from the smaller number to the greater one. Do you need as many steps as your answer says?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- One coordinate is the same: compare the other one.\n- Different sides add, same side subtract.\n- Going over an axis has two pieces.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -20,130 +56,130 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "How many units apart are the points (−60, −23) and (47, −23)?",
-          "answer": "107",
+          "question": "What is the distance between (2, 42) and (2, −60), in units?",
+          "answer": "102",
           "wrong": [
             {
-              "option": "130",
-              "text": "The coordinate −23 is the same in both points. |−60| + |47| = 60 + 47 = 107."
+              "option": "104",
+              "text": "The coordinate 2 is the same in both points. |−60| + |42| = 60 + 42 = 102."
             },
             {
-              "option": "108",
-              "text": "That is 1 too much. |−60| + |47| = 60 + 47 = 107."
+              "option": "103",
+              "text": "That is 1 too much. |−60| + |42| = 60 + 42 = 102."
             },
             {
-              "option": "109",
-              "text": "That is 2 too much. |−60| + |47| = 60 + 47 = 107."
+              "option": "105",
+              "text": "That is 3 too much. |−60| + |42| = 60 + 42 = 102."
             }
           ],
-          "right": "107. |−60| + |47| = 60 + 47 = 107.",
+          "right": "102. |−60| + |42| = 60 + 42 = 102.",
           "shuffle": true
         },
         {
           "level": "easy",
           "points": 1,
-          "question": "Find the distance between (38, −68) and (38, −18), in units.",
-          "answer": "50",
+          "question": "The points (−12, −57) and (−12, −39) are on one line. How long is the way between them, in units?",
+          "answer": "18",
           "wrong": [
             {
-              "option": "86",
-              "text": "Both points are on the same side of the axis: subtract. |−68| − |−18| = 68 − 18 = 50."
+              "option": "17",
+              "text": "That is 1 too little. |−57| − |−39| = 57 − 39 = 18."
             },
             {
-              "option": "68",
-              "text": "That is only the distance of one point from the axis. |−68| − |−18| = 68 − 18 = 50."
+              "option": "16",
+              "text": "That is 2 too little. |−57| − |−39| = 57 − 39 = 18."
             },
             {
-              "option": "88",
-              "text": "The coordinate 38 is the same in both points. |−68| − |−18| = 68 − 18 = 50."
+              "option": "96",
+              "text": "Both points are on the same side of the axis: subtract. |−57| − |−39| = 57 − 39 = 18."
             }
           ],
-          "right": "50. |−68| − |−18| = 68 − 18 = 50.",
+          "right": "18. |−57| − |−39| = 57 − 39 = 18.",
           "shuffle": true
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "How many units is it from (−19, 4.22) to (−19, 6.5)?",
-          "answer": "2.28",
+          "question": "Two points are at (−4, 4 3/8) and (−4, −5/8). What is their distance in units?",
+          "answer": "5",
           "wrong": [
             {
-              "option": "4.22",
-              "text": "That is only the distance of one point from the axis. |6.5| − |4.22| = 2.28."
+              "option": "5/8",
+              "text": "That is only the distance of one point from the axis. |4 3/8| + |−5/8| = 5."
             },
             {
-              "option": "3.28",
-              "text": "That is 1 too much. |6.5| − |4.22| = 2.28."
+              "option": "3 3/4",
+              "text": "The points are on different sides of an axis: add. |4 3/8| + |−5/8| = 5."
             },
             {
-              "option": "10.72",
-              "text": "Both points are on the same side of an axis: subtract. |6.5| − |4.22| = 2.28."
+              "option": "4 3/8",
+              "text": "That is only the distance of one point from the axis. |4 3/8| + |−5/8| = 5."
             }
           ],
-          "right": "2.28. |6.5| − |4.22| = 2.28."
+          "right": "5. |4 3/8| + |−5/8| = 5."
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "Which point is exactly 6 units from (−10, −5)?",
-          "answer": "(−10, −11)",
+          "question": "From (−16, −19) you go 26 units straight along a grid line. Which point can you reach?",
+          "answer": "(−16, −45)",
           "wrong": [
             {
-              "option": "(−16, −11)",
-              "text": "Only one of the coordinates may change. One coordinate is the same, and the other one changes by 6."
+              "option": "(16, 19)",
+              "text": "Count the units on a straight line. One coordinate is the same, and the other one changes by 26."
             },
             {
-              "option": "(−10, 6)",
-              "text": "Count 6 units from the point, not from the axis. One coordinate is the same, and the other one changes by 6."
+              "option": "(10, 7)",
+              "text": "Only one of the coordinates may change. One coordinate is the same, and the other one changes by 26."
             },
             {
-              "option": "(−4, 1)",
-              "text": "Only one of the coordinates may change. One coordinate is the same, and the other one changes by 6."
+              "option": "(26, −19)",
+              "text": "Count 26 units from the point, not from the axis. One coordinate is the same, and the other one changes by 26."
             }
           ],
-          "right": "(−10, −11). One coordinate is the same, and the other one changes by 6."
+          "right": "(−16, −45). One coordinate is the same, and the other one changes by 26."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "From (−14, −20) to (−14, y) it is 37 units up. Find y.",
-          "answer": "17",
+          "question": "From (−19, 4) to (−19, y) it is 25 units down. Find y.",
+          "answer": "−21",
           "wrong": [
             {
-              "option": "−57",
-              "text": "That is 37 units in the other direction. 20 units bring you to 0, and 17 are left."
+              "option": "29",
+              "text": "That is 25 units in the other direction. 4 units bring you to 0, and 21 are left."
             },
             {
-              "option": "−17",
-              "text": "The sign is wrong. 20 units bring you to 0, and 17 are left."
+              "option": "21",
+              "text": "The sign is wrong. 4 units bring you to 0, and 21 are left."
             },
             {
-              "option": "37",
-              "text": "Start at −20, not at 0. 20 units bring you to 0, and 17 are left."
+              "option": "−25",
+              "text": "Start at 4, not at 0. 4 units bring you to 0, and 21 are left."
             }
           ],
-          "right": "17. 20 units bring you to 0, and 17 are left."
+          "right": "−21. 4 units bring you to 0, and 21 are left."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "Which expression gives the distance between (52, 44) and (52, −14)?",
-          "answer": "|44| + |−14|",
+          "question": "Which expression gives the distance between (−25, −27) and (−25, 10)?",
+          "answer": "|−27| + |10|",
           "wrong": [
             {
-              "option": "|52| + |−14|",
-              "text": "52 is the same in both points, so it does not matter. Only 44 and −14 differ, and they are on different sides of 0."
+              "option": "|−27| − |10|",
+              "text": "The points are on different sides of an axis: add. Only −27 and 10 differ, and they are on different sides of 0."
             },
             {
-              "option": "|44| − |−14|",
-              "text": "The points are on different sides of an axis: add. Only 44 and −14 differ, and they are on different sides of 0."
+              "option": "|−25| + |10|",
+              "text": "−25 is the same in both points, so it does not matter. Only −27 and 10 differ, and they are on different sides of 0."
             },
             {
-              "option": "|44| + |52|",
-              "text": "52 is the same in both points, so it does not matter. Only 44 and −14 differ, and they are on different sides of 0."
+              "option": "|−27| + |−25|",
+              "text": "−25 is the same in both points, so it does not matter. Only −27 and 10 differ, and they are on different sides of 0."
             }
           ],
-          "right": "|44| + |−14|. Only 44 and −14 differ, and they are on different sides of 0."
+          "right": "|−27| + |10|. Only −27 and 10 differ, and they are on different sides of 0."
         }
       ]
     }

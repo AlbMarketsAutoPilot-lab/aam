@@ -7,11 +7,47 @@
   "intro": [
     {
       "heading": "North is up",
-      "text": "On most maps north is up, south is down, east is to the right, and west is to the left. East and west change the x-coordinate: east makes it greater, west makes it less. North and south change the y-coordinate: north makes it greater, south makes it less. To find the start of a way, go back in the opposite directions. Two opposite ways cancel each other out, so subtract them. If you look north and turn right, you look east; turn right again, and you look south."
+      "text": "On a plane with north at the top, east is right, south is down, and west is left.\n- East and west change the first number: east adds, west takes away.\n- North and south change the second number: north adds, south takes away."
     },
     {
-      "heading": "Example",
-      "text": "From (0, 0), 100 units west and 1 unit south lead to (−100, −1)."
+      "heading": "Example 1: One way",
+      "text": "A ship sails 50 units south from (20, 15). It comes to (20, −35).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Go back to the start",
+      "text": "After 60 units west and 10 units north you are at (−20, 30). Where did you start? Go the opposite way: 60 east and 10 south. You started at **(40, 20)**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The way home",
+      "text": "You go 50 east, 20 north and 80 west. East and west work against each other: 80 − 50 = 30. You are 30 west and 20 north of the start. The way home is **30 east, 20 south**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Turn left, turn right",
+      "text": "Turn your body, or this page, with the robot.\n- From north: right is east, left is west.\n- From east: right is south, left is north.\n- From south: right is west, left is east.\n- From west: right is north, left is south.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Three pieces",
+      "text": "A robot at (−40, 10) faces north. It goes 50 forward, turns right, goes 60 forward, turns right again and goes 75 forward. Where does it stop?\n1. North: (−40, 60).\n2. Right of north is east: (20, 60).\n3. Right of east is south: **(20, −15)**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "\"Turn right\" does not always mean east. It depends on where the robot looks.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Draw a small sketch with arrows. Does the last arrow end where you say?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- East and north: plus. West and south: minus.\n- The way back is the opposite way.\n- After each turn, say the new direction first.",
+      "kind": "sum"
     }
   ],
   "sets": [

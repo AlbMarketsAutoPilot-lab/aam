@@ -6,12 +6,43 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Right is greater",
-      "text": "On a horizontal number line, the number farther to the right is greater. So every negative integer is less than 0 and less than every positive one. Of two negative integers, the one nearer to 0 is greater, even if its digits look smaller. Never compare only the digits without the signs. To order integers, first put the negative ones in order, starting with the one farthest from 0, then 0, then the positive ones. If you count the integers between two numbers, do not count the two ends, but do count 0. Opposites turn the order around."
+      "heading": "Farther right is greater",
+      "text": "On a number line the numbers become greater from left to right. So every positive integer is greater than every negative one. Of two negative integers, the one nearer to 0 is greater: −200 > −300.\nThink of a cold day. −2 degrees is warmer than −30 degrees."
     },
     {
-      "heading": "Example",
-      "text": "−1,002 < −1,001 < 0 < 1,000"
+      "heading": "Example 1: Order integers",
+      "text": "Order 210, −300, −220 and 0 from least to greatest. The farthest to the left comes first: −300, −220, 0, 210.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Count the integers between",
+      "text": "How many integers n fit −300 < n < 200? The ends do not count. So n goes from −299 to 199.\n- Negative: 299 integers.\n- Zero: 1 integer.\n- Positive: 199 integers.\nTogether 299 + 1 + 199 = **499**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Digits of a negative number",
+      "text": "A number between −300 and −290 is greater than −296. Nearer to 0 is greater, so −295, −294, … −291 fit. The ones digit is 1 to 5: for negative numbers it must be smaller, not greater.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: How many more?",
+      "text": "An integer n fits −200 < n < 320. How many more positive than negative integers can n be?\n1. Positive: from 1 to 319, that is 319 integers.\n2. Negative: from −199 to −1, that is 199 integers.\n3. 319 − 199 = **120**. Zero is in neither group.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "300 is greater than 200, but −300 is less than −200. With a minus sign the order turns around.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Picture the number line. Is the number you call greater really farther to the right?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Right is greater, left is less.\n- Negative numbers: near 0 is greater.\n- \"Between\" leaves out both ends, and 0 counts as an integer.",
+      "kind": "sum"
     }
   ],
   "sets": [

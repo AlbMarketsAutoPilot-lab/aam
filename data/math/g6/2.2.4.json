@@ -6,12 +6,65 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Read, then compare",
-      "text": "First count the parts of one whole, and then read each point from 0. On the number line, the numbers become greater from left to right. So you can compare without any rule: the point farther to the left shows the lesser number. All numbers between two points are greater than the left one and less than the right one. Decimals help to see if a number lies between two fractions. If you take the opposite of every number, the whole line turns around: the point farthest to the left has the greatest opposite."
+      "heading": "Read the points, then compare",
+      "text": "A number line does the comparing for you. Read each point, and then look: the point farther to the right has the greater number.\nLook at the picture. Each whole has 11 parts. A is at −1 3/11, B at −6/11, and C at 9/11. So −1 3/11 < −6/11 < 9/11.",
+      "pic": {
+        "kind": "iline",
+        "lo": -22,
+        "hi": 22,
+        "st": 1,
+        "lab": 11,
+        "den": 11,
+        "pts": [
+          [
+            -14,
+            "A"
+          ],
+          [
+            -6,
+            "B"
+          ],
+          [
+            9,
+            "C"
+          ]
+        ]
+      }
     },
     {
-      "heading": "Example",
-      "text": "−1 5/7 is to the left of −1 4/7, so it is less."
+      "heading": "Example 1: Between two numbers",
+      "text": "Which of the points lie between −1 and 1? B and C. A is left of −1.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A decimal between two points",
+      "text": "A point C lies between −1 3/11 and −1 1/11. Can it be at −1.2? As decimals the ends are about **−1.27** and **−1.09**. −1.2 is between them, so yes.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Opposites turn the order around",
+      "text": "Move each point to its opposite. A goes to 1 3/11, B to 6/11, and C to −9/11. Now A is farthest to the right. So the least number has the greatest opposite.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: The nearest two",
+      "text": "Four points are at −2 1/11, −0.9, 1/2 and 1 9/11. Which two are closest to each other? Look at the points side by side and find each distance, in decimals.\n1. From −2.09 to −0.9: about 1.19.\n2. From −0.9 to 0.5: 0.9 + 0.5 = 1.4, because 0 lies between them.\n3. From 0.5 to 1.82: about 1.32.\nThe first distance is the shortest. So −2 1/11 and −0.9 are the closest two.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "On the two sides of 0, add the two distances to 0. On the same side, subtract them.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Point with your finger from left to right. The numbers you read must become greater.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Right is greater.\n- Equal parts tell the denominator.\n- Opposites turn the order around.",
+      "kind": "sum"
     }
   ],
   "sets": [

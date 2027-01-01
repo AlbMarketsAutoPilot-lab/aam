@@ -7,11 +7,59 @@
   "intro": [
     {
       "heading": "How far from 0?",
-      "text": "The absolute value of a number is its distance from 0 on the number line. We write it with two bars: |x|. A distance is never negative, so an absolute value is never less than 0. The number 0 is the only one with the absolute value 0. Two opposite numbers have the same absolute value, because they are equally far from 0. So if you only know the absolute value, there are two possible numbers. A number far to the left is small, but its absolute value is large. The distance between two points is something else."
+      "text": "The absolute value of a number is its distance from 0 on the number line. A distance has no direction, so it is never negative. We write two bars: |−300| = 300 and |300| = 300.\nLook at the picture. A and B are on different sides of 0, but equally far from it. They have the same absolute value.",
+      "pic": {
+        "kind": "iline",
+        "lo": -5,
+        "hi": 5,
+        "st": 1,
+        "lab": 1,
+        "pts": [
+          [
+            -4,
+            "A"
+          ],
+          [
+            4,
+            "B"
+          ]
+        ]
+      }
     },
     {
-      "heading": "Example",
-      "text": "|−1,000| = 1,000 and |1,000| = 1,000"
+      "heading": "Example 1: Two numbers",
+      "text": "Which numbers have the absolute value 210? 210 is one of them. −210 is the other one. Only 0 has an absolute value that belongs to just one number: |0| = 0.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Compare distances",
+      "text": "−1 7/11 and 1 2/11: the first number is less, but its absolute value is greater, because −1 7/11 is farther from 0.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The difference of two absolute values",
+      "text": "A is at −500 and B is at 200. |−500| is 500 and |200| is 200. The absolute value of A is **300** greater. That is not how far A is from B: that distance is 700.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Find the points",
+      "text": "A and B are on different sides of 0, and they are 480 units apart. A is left of 0, and its absolute value is 3 times the absolute value of B. Where is A?\n1. The distance has two pieces: from A to 0 and from 0 to B.\n2. Together they are 3 + 1 = 4 equal parts: 480 ÷ 4 = 120.\n3. B is 120 from 0, and A is 3 × 120 = 360 from 0, on the left: **−360**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The absolute value of a negative number is its opposite. The absolute value of a positive number is the number itself. So do not always change the sign.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "An absolute value can never be negative. If you get a minus sign, look again.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- |x| is the distance of x from 0.\n- Two numbers share each absolute value, except 0.\n- Farther from 0 means a greater absolute value.",
+      "kind": "sum"
     }
   ],
   "sets": [

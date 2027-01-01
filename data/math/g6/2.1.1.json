@@ -6,12 +6,61 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Find the step first",
-      "text": "Integers are 0, the counting numbers and their opposites. On a horizontal number line, negative integers are to the left of 0. On a vertical one, they are below 0. First find the step from mark to mark: look at two written numbers and count the spaces between them. Then count the steps from 0 to the point. A point in the middle between two marks is half a step farther. If you draw a line yourself, choose a step that goes evenly into all your numbers, so that each one gets its own mark. A greater step makes the line shorter."
+      "heading": "Numbers on both sides of 0",
+      "text": "The integers are 0, the counting numbers 1, 2, 3 … and their opposites −1, −2, −3 … On a number line the positive integers are to the right of 0 and the negative ones to the left. On a vertical line positive is up and negative is down.\nThe marks of a line do not always stand for 1. So first find the step from one mark to the next."
     },
     {
-      "heading": "Example",
-      "text": "With a step of 7, the third mark to the left of 0 is −21."
+      "heading": "Example 1: Find the step, then count",
+      "text": "In the picture, 400 is two marks to the right of 0. So one mark is 400 ÷ 2 = 200. Point A is 3 marks to the left of 0. It is at **−600**.",
+      "kind": "example",
+      "pic": {
+        "kind": "iline",
+        "lo": -1000,
+        "hi": 1000,
+        "st": 200,
+        "lab": 2,
+        "pts": [
+          [
+            -600,
+            "A"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: Between two marks",
+      "text": "A point lies in the middle between −400 and −200. Half of the step 200 is 100. Go 100 from −400 toward 0: **−300**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Twice as far, on the other side",
+      "text": "Point C is at −700. Point D is twice as far from 0, on the other side. 700 units from 0, two times, are 1,400 units. D is at **1,400**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A step that fits all numbers",
+      "text": "You want to graph −400, 600 and 1,000, each one on a mark. The step must go into all of them without a rest. 200 goes into 400, 600 and 1,000. No greater number does. So 200 is the greatest step.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Marks between two points",
+      "text": "A is at −700 and B is at 1,100. Exactly 5 marks lie between them. Where is the second mark to the right of A?\n1. From A to B it is 700 + 1,100 = 1,800 units.\n2. 5 marks cut this way into 6 equal steps, not 5: 1,800 ÷ 6 = 300.\n3. Two steps from −700: −700, −400, −100. The second mark is at **−100**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Count the steps, not the marks. Between two points there is always one step more than marks in between.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Is your point on the right side of 0? Left or below means a minus sign.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Step first, then count from 0.\n- Left and down: negative. Right and up: positive.\n- A number line can go across or up.",
+      "kind": "sum"
     }
   ],
   "sets": [

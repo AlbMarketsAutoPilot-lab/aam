@@ -6,12 +6,48 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "The bars come first",
-      "text": "Work out what is between the bars first: write the distance from 0 without a minus sign. Then go on as usual, with products before sums. A minus sign inside the bars disappears, but a minus sign in front of the bars stays: it takes the opposite of the result. Fractions and decimals have absolute values, too: they are not rounded. In an equation with |x|, find the value of |x| first, using the opposite operation. Then remember that x can be on both sides of 0, so there are two numbers."
+      "heading": "Work out the bars first",
+      "text": "Two bars around a number ask for its distance from 0. Treat them like parentheses: first find the value inside the bars, and then go on."
     },
     {
-      "heading": "Example",
-      "text": "−|−1,000| = −1,000, but |−1,000| = 1,000."
+      "heading": "Example 1: Signs inside and outside",
+      "text": "- |−200| = 200: the distance is 200.\n- −|200| = −200: the minus sign stands in front of the bars, so it stays.\n- |−(−200)| = 200: inside is 200.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Calculate",
+      "text": "2 × |−110| − |−20|. The bars give 110 and 20. 2 × 110 = 220, and 220 − 20 = **200**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Decimals",
+      "text": "|−20.5| + |−10.25| = 20.5 + 10.25 = **30.75**. Both bars make positive numbers, so the sum is greater than each of them.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Find x",
+      "text": "|x| + 20 = 220. What can x be? First find |x|: 220 − 20 = 200. The distance from 0 is 200. So x is **200 or −200**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The greatest distance",
+      "text": "|a| + 50 = 250 and |b| − 10 = 90. How far apart can a and b be at most?\n1. |a| = 200, and |b| = 100.\n2. a is 200 or −200, and b is 100 or −100.\n3. On different sides of 0 they are farthest apart: 200 + 100 = **300**. On the same side it is only 100.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "|x| = 200 has two answers. And |−20| − |−110| is not the same as |−20 − 110|. Work out each pair of bars alone.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put both values of x into the equation. Both must make it true.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Bars first, like parentheses.\n- A minus sign in front of the bars stays.\n- Every distance greater than 0 belongs to two numbers.",
+      "kind": "sum"
     }
   ],
   "sets": [

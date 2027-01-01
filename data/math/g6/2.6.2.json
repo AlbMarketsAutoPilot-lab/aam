@@ -6,12 +6,48 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Find the two sides first",
-      "text": "The sides of the rectangle are distances between corners. If two corners are on different sides of an axis, add their distances from it; on the same side, subtract. Look at the scale: a space can be more than 1 unit. For the perimeter add all four sides, or take 2 times the sum of length and width. For the area multiply length and width. If the area and one side are known, divide to find the other side. In a story, find the real lengths first, and then the price."
+      "heading": "Sides from coordinates",
+      "text": "A rectangle has its sides along the grid lines. So every side is a distance between two points with one equal coordinate. Find both sides first.\n- Perimeter: all the way around, 2 × (length + width).\n- Area: length × width, in square units."
     },
     {
-      "heading": "Example",
-      "text": "With corners at −100 and 100 across, and 0 and 7 up, the area is 1,400."
+      "heading": "Example 1: Four corners",
+      "text": "The corners are (−30, −10), (20, −10), (20, 15) and (−30, 15). The sides are 30 + 20 = 50 and 10 + 15 = 25 units long.\nPerimeter: 2 × (50 + 25) = **150** units. Area: 50 × 25 = **1,250** square units.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Only two corners",
+      "text": "Two opposite corners are enough. From −30 to 20 it is 50, and from −10 to 15 it is 25.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Go backward",
+      "text": "The top side goes from (−30, 20) to (20, 20). The area is 1,500 square units. The top is 50 units long, so the other side is 1,500 ÷ 50 = 30. 30 down from 20 is −10: the y-coordinate of the lower corners is **−10**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A price",
+      "text": "A yard is 20 by 30 meters. A floor costs $11 for each square meter. The area counts: 20 × 30 = 600, and 600 × $11 = **$6,600**. For a fence, the perimeter counts.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: One unit is more than one meter",
+      "text": "A plan has the opposite corners (−11, −5) and (9, 6). Each unit of the plan is 2 meters. What is the real area?\n1. On the plan: 20 by 11 units.\n2. In real life: 20 × 2 = 40 and 11 × 2 = 22 meters.\n3. 40 × 22 = **880** square meters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "In Example 5 both sides must be made longer. Do not multiply the area of the plan only once.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Square units for an area, units of length for a way around. Which one does the question ask for?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Both sides first.\n- Different sides of an axis: add.\n- Scale: change the sides, and then multiply.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -228,12 +264,48 @@
   "us": {
     "intro": [
       {
-        "heading": "Find the two sides first",
-        "text": "The sides of the rectangle are distances between corners. If two corners are on different sides of an axis, add their distances from it; on the same side, subtract. Look at the scale: a space can be more than 1 unit. For the perimeter add all four sides, or take 2 times the sum of length and width. For the area multiply length and width. If the area and one side are known, divide to find the other side. In a story, find the real lengths first, and then the price."
+        "heading": "Sides from coordinates",
+        "text": "A rectangle has its sides along the grid lines. So every side is a distance between two points with one equal coordinate. Find both sides first.\n- Perimeter: all the way around, 2 × (length + width).\n- Area: length × width, in square units."
       },
       {
-        "heading": "Example",
-        "text": "With corners at −100 and 100 across, and 0 and 7 up, the area is 1,400."
+        "heading": "Example 1: Four corners",
+        "text": "The corners are (−30, −10), (20, −10), (20, 15) and (−30, 15). The sides are 30 + 20 = 50 and 10 + 15 = 25 units long.\nPerimeter: 2 × (50 + 25) = **150** units. Area: 50 × 25 = **1,250** square units.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: Only two corners",
+        "text": "Two opposite corners are enough. From −30 to 20 it is 50, and from −10 to 15 it is 25.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: Go backward",
+        "text": "The top side goes from (−30, 20) to (20, 20). The area is 1,500 square units. The top is 50 units long, so the other side is 1,500 ÷ 50 = 30. 30 down from 20 is −10: the y-coordinate of the lower corners is **−10**.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: A price",
+        "text": "A yard is 25 by 40 feet. A floor costs $9 for each square foot. The area counts: 25 × 40 = 1,000, and 1,000 × $9 = **$9,000**. For a fence, the perimeter counts.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: One unit is more than one foot",
+        "text": "A plan has the opposite corners (−11, −5) and (9, 6). Each unit of the plan is 3 feet. What is the real area?\n1. On the plan: 20 by 11 units.\n2. In real life: 20 × 3 = 60 and 11 × 3 = 33 feet.\n3. 60 × 33 = **1,980** square feet.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "In Example 5 both sides must be made longer. Do not multiply the area of the plan only once.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Square units for an area, units of length for a way around. Which one does the question ask for?",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Both sides first.\n- Different sides of an axis: add.\n- Scale: change the sides, and then multiply.",
+        "kind": "sum"
       }
     ],
     "sets": [

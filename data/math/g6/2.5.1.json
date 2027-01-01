@@ -6,12 +6,48 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "From spaces to the real way",
-      "text": "On a map with a grid, count the spaces between two places, not the lines. If the places are on different sides of an axis, add their distances from the axis. Then look at the scale: multiply the number of spaces by the length of one space. A way with a corner has two parts: add them. If streets run only along the grid lines, the shortest way is the way across plus the way up or down. For the time, divide the length of the way by what is walked in one minute."
+      "heading": "A plane as a map",
+      "text": "On a map the grid lines are the streets, and one space stands for a real distance. So do two things: count the spaces, and multiply by the scale."
     },
     {
-      "heading": "Example",
-      "text": "11 spaces on a map with 100 for each space are 1,100 in real life."
+      "heading": "Example 1: Straight along a line",
+      "text": "The school is at (−11, 2), and the park is at (4, 2). Both are on one horizontal line. From −11 to 0 it is 11 spaces, and from 0 to 4 it is 4 more: 15 spaces. If one space is 2 kilometers, the way is 15 × 2 = **30** kilometers.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Around a corner",
+      "text": "From (−11, 2) to (4, −3) there is no straight street. Go 15 spaces across and 5 down. That is 20 spaces. Every way without a detour has the same length.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Go a known distance",
+      "text": "24 kilometers at 2 kilometers a space are 12 spaces. Count them along the grid line to find the place.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Compare two ways",
+      "text": "Find each way in spaces first, subtract, and multiply by the scale at the end. That is less work.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: How long does it take?",
+      "text": "A courier rides along the grid lines from (−11, 2) to (4, −3) and on to (4, 7). One space is 2 kilometers, and the courier needs 3 minutes for each kilometer. How many minutes is that?\n1. First part: 15 + 5 = 20 spaces. Second part: 3 + 7 = 10 spaces.\n2. 30 spaces are 60 kilometers.\n3. 60 × 3 = **180** minutes.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Count the spaces between the lines, not the lines. And do not forget the scale.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Count once more from the other place. The way back has the same length.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Different sides of an axis: add. Same side: subtract.\n- Spaces × scale = distance.\n- Along streets: across plus up or down.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -302,12 +338,48 @@
   "us": {
     "intro": [
       {
-        "heading": "From spaces to the real way",
-        "text": "On a map with a grid, count the spaces between two places, not the lines. If the places are on different sides of an axis, add their distances from the axis. Then look at the scale: multiply the number of spaces by the length of one space. A way with a corner has two parts: add them. If streets run only along the grid lines, the shortest way is the way across plus the way up or down. For the time, divide the length of the way by what is walked in one minute."
+        "heading": "A plane as a map",
+        "text": "On a map the grid lines are the streets, and one space stands for a real distance. So do two things: count the spaces, and multiply by the scale."
       },
       {
-        "heading": "Example",
-        "text": "11 spaces on a map with 100 for each space are 1,100 in real life."
+        "heading": "Example 1: Straight along a line",
+        "text": "The school is at (−11, 2), and the park is at (4, 2). Both are on one horizontal line. From −11 to 0 it is 11 spaces, and from 0 to 4 it is 4 more: 15 spaces. If one space is 3 miles, the way is 15 × 3 = **45** miles.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: Around a corner",
+        "text": "From (−11, 2) to (4, −3) there is no straight street. Go 15 spaces across and 5 down. That is 20 spaces. Every way without a detour has the same length.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: Go a known distance",
+        "text": "36 miles at 3 miles a space are 12 spaces. Count them along the grid line to find the place.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: Compare two ways",
+        "text": "Find each way in spaces first, subtract, and multiply by the scale at the end. That is less work.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: How long does it take?",
+        "text": "A courier rides along the grid lines from (−11, 2) to (4, −3) and on to (4, 7). One space is 3 miles, and the courier needs 5 minutes for each mile. How many minutes is that?\n1. First part: 15 + 5 = 20 spaces. Second part: 3 + 7 = 10 spaces.\n2. 30 spaces are 90 miles.\n3. 90 × 5 = **450** minutes.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "Count the spaces between the lines, not the lines. And do not forget the scale.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Count once more from the other place. The way back has the same length.",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Different sides of an axis: add. Same side: subtract.\n- Spaces × scale = distance.\n- Along streets: across plus up or down.",
+        "kind": "sum"
       }
     ],
     "sets": [

@@ -7,11 +7,47 @@
   "intro": [
     {
       "heading": "Near 0 or far from 0",
-      "text": "|x| < 100 means that x is less than 100 units from 0. So x lies between −100 and 100. |x| > 100 means that x is more than 100 units from 0: it is either to the left of −100 or to the right of 100. The numbers with exactly this distance fit neither of them. When you compare, first work out all bars. A minus sign in front of the bars makes the value negative. A number can be less than another one and still have the greater absolute value. When you count integers around 0, count both sides, and 0 itself."
+      "text": "|x| is the distance of x from 0. So |x| < 200 means: x is nearer to 0 than 200. All these numbers lie between −200 and 200. And |x| > 200 means: x is farther from 0 than 200, on the left or on the right."
     },
     {
-      "heading": "Example",
-      "text": "−200 < 100, but |−200| > |100|"
+      "heading": "Example 1: Test a number",
+      "text": "Does −210 fit |x| < 200? |−210| = 210, and that is not less than 200. No.\nDoes −210 fit |x| > 200? Yes, even if −210 itself is less than 200.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Compare with bars",
+      "text": "|−300| > |−250| is true, because −300 is farther from 0. But −300 < −250. The bars turn the order of negative numbers around.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Order",
+      "text": "Order |−220|, 30, −|40| and −50. Work out the bars first: 220, 30, −40, −50. From least to greatest: −50, −|40|, 30, |−220|.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Count integers",
+      "text": "How many integers make |x| < 200 true? From −199 to 199: 199 negative ones, 0, and 199 positive ones. That is **399**.\nBetween two distances, as in 200 < |x| < 203, x can be 201 or 202, and also −201 or −202.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Two rules at once",
+      "text": "How many integers x fit both |x| > 110 and −115 < x < 120?\n1. From the second rule: x is from −114 to 119.\n2. Left side, farther than 110 from 0: −114, −113, −112, −111. That is 4.\n3. Right side: 111 to 119. That is 9.\n4. Together **13**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not forget the negative side, and do not forget 0 when it fits.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Test one number that fits and one that does not.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Less than: between the two ends.\n- Greater than: outside, on both sides.\n- Bars first, then compare.",
+      "kind": "sum"
     }
   ],
   "sets": [
