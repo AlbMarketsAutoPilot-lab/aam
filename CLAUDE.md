@@ -38,3 +38,4 @@
   background, in step 6 only after a full grade; while working, run only the test files the change touches).
 - `MATH_ALL=1 npm test`: every chapter; about 100 minutes, in the background: when question makers or
   chapters changed, after a full grade.
+- After each full grade, beside the long check: the audit by reading (`docs/STEP6.md`, "Audit after each grade").

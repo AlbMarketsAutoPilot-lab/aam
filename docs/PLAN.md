@@ -15,6 +15,8 @@ imported from commit `272ba37`. No sign-in, no server, no ads, no real-money pur
   introductions, questions and word problems either; they must fit the age and be strongly based on pedagogy.
 - **Way of working in step 6** (owner, 31 Dec 2026): a whole Topic alone, then a short report, no texts shown in the chat; merge only
   whole Topics on the owner's word; the long tests only after a full grade.
+- **Audit after each grade** (owner, 1 Jan 2027): beside the long check, the whole grade is read once more for what no test covers: grammar,
+  language that fits the grade, a clear worked example in every introduction, logic, stories, pedagogy. The list: `docs/STEP6.md`, "Audit after each grade".
 - **No Mr. Lin** or other instructor, no board game, robots, Bonus cards or areas.
 - **Pet instead of Gifts.**
 - **Kept:** the numbering (Topic 1, Lesson 1.1, Chapter 1.1.1), the lanterns (word and pictures), nickname and age, the

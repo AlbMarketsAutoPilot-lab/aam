@@ -132,6 +132,22 @@ npx vitest run test/math-ten.test.ts test/math-chapters.test.ts test/math-gramma
 - Browser: start `npx vite --port 5199`, then `node tools/browser/check.cjs <folder>` (320 x 568, 360 x 700, 844 x 390, 1280 x 800); it must end with
   `errors []`. Needed when the lesson page changes or a new kind of picture comes. Look at the introduction and extra hard question on 320 and 1280.
 
+## Audit after each grade (owner, 1 Jan 2027)
+Beside the long check, when a grade is written: read the whole grade once more, every chapter, Metric and US: its introduction, one lesson
+(easy, medium, hard), the extra hard question, the third questions and all corrections. Only what no test covers:
+1. **Grammar and style:** correct, natural US English; the same word for the same thing in question, options and correction.
+2. **Language fits the grade:** plain words, short sentences; every math word is known from a lower grade or explained in the introduction.
+3. **The introduction teaches:** it has at least one clear worked example, step by step, of exactly what the chapter introduces, and it prepares for
+   every kind of question in the chapter, the extra hard one too. "Watch out", "Check yourself" and "Remember" are true and useful.
+4. **Mathematical logic:** each step follows from the one before; every correction is true and names the mistake that leads to that option; the
+   question has all it needs and can be read in one way only.
+5. **Stories make sense:** possible amounts, prices, speeds and sizes; the question is one a person would ask.
+6. **Pedagogy:** the chapter's own idea, the climb from easy to extra hard, pictures that help: "The teaching rules, in short" above; the full
+   standards with their sources are in `docs/prompts/MathMode.md` ("Pedagogical rules for every exercise").
+
+Right answers, one right option, broken text, repeated questions and lower-grade questions are left to the tests. Fix everything together, run again
+only what the fixes touch, then report briefly: what was read, what was found, what was fixed.
+
 ## Progress
 | Topic | State |
 |---|---|
