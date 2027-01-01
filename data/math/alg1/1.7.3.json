@@ -7,11 +7,99 @@
   "intro": [
     {
       "heading": "Two points on the number line",
-      "text": "|x − 3| = 2 asks for the numbers that are 2 away from 3. Go 2 to the left and 2 to the right: 1 and 5. So the graph has two points, and the number in the middle is the one that is subtracted from x. |x + 3| is |x − (−3)|, so the middle is −3. To find the equation of a graph, take the middle of the two points and their distance from it. If something else is added or multiplied, get the absolute value alone first."
+      "text": "|x − 3| = 2 asks: which numbers are exactly 2 away from 3? Go 2 to the left and 2 to the right: 1 and 5. So the graph has just two points. The **middle** is 3, and the **distance** is 2."
     },
     {
-      "heading": "Example",
-      "text": "The points 100 and 700: the middle is 400, and both are 300 away from it. The equation is **|x − 400| = 300**."
+      "heading": "Example 1: Around 0",
+      "text": "|x| + 7 = 12. Subtract 7: |x| = 5. Points at −5 and 5.",
+      "kind": "example",
+      "pic": {
+        "kind": "ray",
+        "lo": -6,
+        "hi": 6,
+        "lab": 2,
+        "at": -5,
+        "open": false,
+        "dir": 0,
+        "or": {
+          "at": 5,
+          "open": false,
+          "dir": 0
+        }
+      }
+    },
+    {
+      "heading": "Example 2: A sum in the bars",
+      "text": "|x + 1| = 5. Read x + 1 as x − (−1). The middle is −1. Go 5 to both sides: points at −6 and 4.",
+      "kind": "example",
+      "pic": {
+        "kind": "ray",
+        "lo": -7,
+        "hi": 5,
+        "lab": 2,
+        "at": -6,
+        "open": false,
+        "dir": 0,
+        "or": {
+          "at": 4,
+          "open": false,
+          "dir": 0
+        }
+      }
+    },
+    {
+      "heading": "Example 3: Get it alone first",
+      "text": "−2|x − 1| + 13 = 3. Subtract 13: −2|x − 1| = −10. Divide by −2: |x − 1| = 5. Points at −4 and 6.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: From the graph to the equation",
+      "text": "Points at −4 and 6. The middle is (−4 + 6) ÷ 2 = 1. The distance from the middle to each point is 5. So |x − 1| = 5.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A factor of x",
+      "text": "|3x − 3| = 15. That means 3x − 3 = 15 or 3x − 3 = −15. So 3x = 18 and x = 6, or 3x = −12 and x = −4. Points at −4 and 6 again.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: The missing number",
+      "text": "Points at −6 and 4 belong to |x + 1| = a. The middle is −1, and the distance is 5. So a = 5. It is not 10: that is the distance between the two points.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Two missing numbers",
+      "text": "Points at −4 and 6 show all solutions of |5x + a| = b. What is a + b?\n1. The middle of −4 and 6 is 1. There the part in the bars is 0: 5 × 1 + a = 0. So a = −5.\n2. At a point, the absolute value is b. Put x = 6 in: 5 × 6 − 5 = 25. So b = 25.\n3. Check with the other point: 5 × (−4) − 5 = −25, and its absolute value is 25, too.\n4. a + b = −5 + 25 = **20**.",
+      "kind": "example",
+      "pic": {
+        "kind": "ray",
+        "lo": -6,
+        "hi": 8,
+        "lab": 2,
+        "at": -4,
+        "open": false,
+        "dir": 0,
+        "or": {
+          "at": 6,
+          "open": false,
+          "dir": 0
+        }
+      }
+    },
+    {
+      "heading": "Watch out",
+      "text": "The sign in the bars is the opposite of the middle: |x + 1| has its middle at −1.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Are both points equally far from the middle? If not, one of them is wrong.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- |x − m| = d: points at m − d and m + d.\n- The middle makes the part in the bars 0.",
+      "kind": "sum"
     }
   ],
   "sets": [

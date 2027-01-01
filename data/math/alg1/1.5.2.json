@@ -7,11 +7,81 @@
   "intro": [
     {
       "heading": "From the steps to the graph",
-      "text": "Solve the inequality first, until x stands alone on the left. The number on the other side gets a circle: open for < and >, because this number is no solution, and closed for ≤ and ≥. The arrow goes to the right for greater numbers and to the left for less. To check a graph, take one number under the arrow and put it into the inequality: it must be true. If the solution is a fraction, look at how many parts lie between two integers."
+      "text": "First solve the inequality until x stands alone on the left. Then draw the graph:\n- The **circle** is at the number. It is open for < and >, because the number itself is no solution. It is closed for ≤ and ≥.\n- The **arrow** points to the right for > and ≥, and to the left for < and ≤."
     },
     {
-      "heading": "Example",
-      "text": "5x − 100 > 3x + 300: 2x > 400, so x > 200. Open circle at **200**, arrow to the right. Check with 1,000: 4,900 > 3,300 is true."
+      "heading": "Example 1: Solve and draw",
+      "text": "11x − 4 > 2x + 14. Subtract 2x and add 4: 9x > 18, so x > 2. The circle at 2 is open, and the arrow points to the right.",
+      "kind": "example",
+      "pic": {
+        "kind": "ray",
+        "lo": -2,
+        "hi": 6,
+        "at": 2,
+        "open": true,
+        "dir": 1
+      }
+    },
+    {
+      "heading": "Example 2: The sign turns",
+      "text": "5x + 1 ≥ 16x + 34. Subtract 16x and 1: −11x ≥ 33. Divide by −11, and turn the sign: x ≤ −3. The circle is closed, and the arrow points to the left.",
+      "kind": "example",
+      "pic": {
+        "kind": "ray",
+        "lo": -7,
+        "hi": 1,
+        "at": -3,
+        "open": false,
+        "dir": -1
+      }
+    },
+    {
+      "heading": "Example 3: Read it from x",
+      "text": "−4 < x is the same as x > −4. If x stands on the right, read the line from x. Then the sign and the arrow point the same way.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: From the graph back",
+      "text": "Which inequality belongs to \"open circle at −1, arrow to the right\"? Solve each one, and compare: 13x + 20 > 7 gives 13x > −13, so x > −1. It fits. 13x + 20 ≥ 7 has a closed circle.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Is the graph right?",
+      "text": "For 14x < 10x − 20, a graph shows an open circle at −5 and an arrow to the right. Solve: 4x < −20, so x < −5. You divide by +4, so the sign does not turn. The arrow must point to the left.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A missing number",
+      "text": "A graph belongs to 12x + a ≤ 2x + 25, and its circle is at 2. At the circle, both sides are **equal**: 24 + a = 4 + 25. So a = 5.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: The factor of x is missing",
+      "text": "The graph of kx + 20 > 3x + 65 has an open circle at −5 and an arrow to the left. Which number is k?\n1. At the circle, both sides are equal. Put −5 in: the right side is −15 + 65 = 50.\n2. So k × (−5) + 20 = 50, and k × (−5) = 30. That gives k = **−6**.\n3. Does the arrow fit? Subtract 3x: −9x + 20 > 65, so −9x > 45 and x < −5. Yes: the sign turns, and the arrow points to the left.",
+      "kind": "example",
+      "pic": {
+        "kind": "ray",
+        "lo": -9,
+        "hi": 0,
+        "at": -5,
+        "open": true,
+        "dir": -1
+      }
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not look at the sign in the first line to draw the arrow. Look at the last line, where x stands alone.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Choose a number under the arrow, and put it into the first line. It must make it true. 0 is often the easiest one.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- < and >: open circle. ≤ and ≥: closed circle.\n- At the circle, both sides are equal.",
+      "kind": "sum"
     }
   ],
   "sets": [

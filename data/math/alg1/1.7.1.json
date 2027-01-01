@@ -7,11 +7,61 @@
   "intro": [
     {
       "heading": "Two numbers with one distance",
-      "text": "The absolute value |x| is the distance from 0, and |x − 3| is the distance between x and 3. A distance is never negative. First get the absolute value alone: undo what is added, and then what is multiplied. Then there are three cases. If the other side is positive, the part in the bars can be this number or its opposite: two equations, two solutions. If it is 0, there is one solution. If it is negative, there is none."
+      "text": "The **absolute value** |x| is the distance between x and 0. |x − 3| is the distance between x and 3. A distance can never be negative.\nSo |x| = 5 has two solutions: 5 and −5. Both are 5 away from 0."
     },
     {
-      "heading": "Example",
-      "text": "2|x − 100| + 50 = 650: 2|x − 100| = 600, so |x − 100| = 300. Then x − 100 = 300 or x − 100 = −300: **x = −200 or x = 400**."
+      "heading": "The plan",
+      "text": "1. Get the absolute value alone on one side.\n2. Write two equations: the part in the bars is the number, or it is the opposite number.\n3. Solve both."
+    },
+    {
+      "heading": "Example 1: Get it alone",
+      "text": "|x| + 20 = 33. Subtract 20: |x| = 13. So x = −13 or x = 13.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A sum in the bars",
+      "text": "|x + 20| = 3. That means x + 20 = 3 or x + 20 = −3. So x = −17 or x = −23. These two are **not** opposite numbers: their middle is −20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A factor in front",
+      "text": "−6|x − 20| + 10 = −8. Subtract 10: −6|x − 20| = −18. Divide by −6: |x − 20| = 3. So x = 17 or x = 23.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: How many solutions?",
+      "text": "|x + 1| + 20 = 20 leads to |x + 1| = 0. Only 0 has the distance 0, so there is one solution: x = −1. But |x + 1| + 20 = 12 leads to |x + 1| = −8. A distance is never negative, so there is no solution.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A factor of x in the bars",
+      "text": "|6x − 3| = 15. That means 6x − 3 = 15 or 6x − 3 = −15. So 6x = 18 and x = 3, or 6x = −12 and x = −2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: From the solutions back",
+      "text": "|x − 20| = a has the solutions 11 and 29. Their middle is 20, and both are 9 away from it. So a = 9.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Bars on both sides",
+      "text": "Solve |7x − 5| = |x + 13|.\n1. Two numbers have the same absolute value if they are **equal** or **opposite**.\n2. Equal: 7x − 5 = x + 13. So 6x = 18 and x = 3.\n3. Opposite: 7x − 5 = −(x + 13) = −x − 13. So 8x = −8 and x = −1.\n4. Check: for x = 3, both sides are 16. For x = −1, both sides are |−12| = 12 and |12| = 12.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not make two equations too early. First the absolute value must stand alone: no number may be added to it, and no factor may be in front.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put both solutions into the first line. And look at the number on the other side: if it is negative, there is no solution.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Alone first, then two equations.\n- A positive number: two solutions. 0: one. A negative number: none.\n- |A| = |B|: equal or opposite.",
+      "kind": "sum"
     }
   ],
   "sets": [

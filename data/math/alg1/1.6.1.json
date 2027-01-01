@@ -6,12 +6,98 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Read two circles",
-      "text": "A graph with two circles belongs to a compound inequality. If the line is between the circles, both parts are true at the same time: x > 1 and x < 6, or shorter 1 < x < 6. If two arrows go outward, one part is enough: x < 1 or x > 6. There is no short form for \"or\". An open circle means < or >, a closed one ≤ or ≥. Look at each circle on its own, and write the lesser number on the left."
+      "heading": "Two inequalities in one graph",
+      "text": "A **compound inequality** joins two inequalities.\n- With **and**, both parts must be true. The graph is a line between two circles.\n- With **or**, one true part is enough. The graph has two arrows that go outward."
     },
     {
-      "heading": "Example",
-      "text": "Closed circle at −200, open circle at 500, line between them: **−200 ≤ x < 500**. The number −200 belongs to it, and 500 does not."
+      "heading": "Example 1: Between",
+      "text": "Open circle at −2, closed circle at 3, and a line between them. x is greater than −2 **and** at most 3. Shorter: −2 < x ≤ 3.",
+      "kind": "example",
+      "pic": {
+        "kind": "ray",
+        "lo": -5,
+        "hi": 6,
+        "lab": 2,
+        "at": -2,
+        "open": true,
+        "dir": 1,
+        "to": [
+          3,
+          false
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: Outside",
+      "text": "Closed circle at −2 with an arrow to the left, open circle at 3 with an arrow to the right. No number can be in both arrows, so it is **or**: x ≤ −2 or x > 3.",
+      "kind": "example",
+      "pic": {
+        "kind": "ray",
+        "lo": -5,
+        "hi": 6,
+        "lab": 2,
+        "at": -2,
+        "open": false,
+        "dir": -1,
+        "or": {
+          "at": 3,
+          "open": true,
+          "dir": 1
+        }
+      }
+    },
+    {
+      "heading": "Example 3: Each circle has its own sign",
+      "text": "An open circle means < or >. A closed one means ≤ or ≥. In Example 1, −2 is not in the graph, so it is −2 < x. But 3 is in the graph, so it is x ≤ 3.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Two inequalities for one line",
+      "text": "−2 < x ≤ 3 is short for: x > −2 and x ≤ 3. \"x < −2 and x > 3\" would be empty: no number is less than −2 and greater than 3 at the same time.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Solve first",
+      "text": "Which graph has 4 < 10x + 24 ≤ 54? Subtract 24 in all three parts: −20 < 10x ≤ 30. Divide by 10: −2 < x ≤ 3. It is the graph of Example 1.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Solve both parts",
+      "text": "x − 11 ≤ −13 or 10x > 30. The first part gives x ≤ −2, the second x > 3. It is the graph of Example 2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Two missing numbers",
+      "text": "This graph goes from −2 to 3, with two closed circles. It is the graph of a ≤ −7x + 2 ≤ b. What is b?\n1. Put the two ends into the middle part. For x = −2: −7 × (−2) + 2 = 16. For x = 3: −7 × 3 + 2 = −19.\n2. The middle goes from −19 to 16. So a = −19 and b = **16**.\nThe factor −7 is negative. So the greatest value belongs to the **least** x.",
+      "kind": "example",
+      "pic": {
+        "kind": "ray",
+        "lo": -5,
+        "hi": 6,
+        "lab": 2,
+        "at": -2,
+        "open": false,
+        "dir": 1,
+        "to": [
+          3,
+          false
+        ]
+      }
+    },
+    {
+      "heading": "Watch out",
+      "text": "Never write 3 < x < −2 for two arrows. That would mean: greater than 3 and less than −2.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Test three numbers: one to the left of both circles, one between them, one to the right. Each must give the same result in the graph and in the inequality.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Line between: and. Two arrows: or.\n- Open: < or >. Closed: ≤ or ≥.\n- Write the lesser number on the left.",
+      "kind": "sum"
     }
   ],
   "sets": [

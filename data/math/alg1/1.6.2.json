@@ -7,11 +7,70 @@
   "intro": [
     {
       "heading": "Three parts at once",
-      "text": "In 3 < 2x + 1 ≤ 9, do each step in all three parts: subtract 1, and then divide by 2. If you divide by a negative number, both signs turn around. Then write the solution with the lesser number on the left. With \"or\", solve each part on its own. A number is a solution if at least one part is true. With \"and\", both must be true: take the numbers that the two solutions have in common. There may be none, and with \"or\" it may be every number."
+      "text": "In 3 < 2x + 1 ≤ 9 there are three parts. Do each step in **all three** parts, until x stands alone in the middle."
     },
     {
-      "heading": "Example",
-      "text": "−700 < 2x + 100 < 900: subtract 100, so −800 < 2x < 800. Divide by 2: **−400 < x < 400**."
+      "heading": "Example 1: One step",
+      "text": "−30 ≤ x − 12 < −5. Add 12 in all three parts: −18 ≤ x < 7.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Two steps",
+      "text": "−19 < 11x + 3 ≤ 47. Subtract 3: −22 < 11x ≤ 44. Divide by 11: −2 < x ≤ 4.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A negative factor",
+      "text": "−23 ≤ −11x − 1 < 32. Add 1: −22 ≤ −11x < 33. Divide by −11, and turn **both** signs: 2 ≥ x > −3. Now write the lesser number on the left: −3 < x ≤ 2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Or",
+      "text": "12x < −24 or x + 20 ≥ 21. Solve each part alone: x < −2 or x ≥ 1. One part is enough, so both stay.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: And with two inequalities",
+      "text": "12x > −36 and 13x ≤ 26. Solve: x > −3 and x ≤ 2. Both must be true: −3 < x ≤ 2. But 12x > 36 and 13x ≤ 26 gives x > 3 and x ≤ 2. No number fits both.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Count the integers",
+      "text": "How many integers satisfy −3 < x ≤ 2? −2, −1, 0, 1 and 2: that makes 5. The open end does not count, but 0 does.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: x in all three parts",
+      "text": "Solve 2x − 11 < 5x + 10 ≤ 3x + 12.\n1. You cannot do all three parts at once, because x is everywhere. Split it into two inequalities.\n2. Left: 2x − 11 < 5x + 10. Subtract 2x and 10: −21 < 3x, so x > −7.\n3. Right: 5x + 10 ≤ 3x + 12. Subtract 3x and 10: 2x ≤ 2, so x ≤ 1.\n4. Both must be true: −7 < x ≤ 1.",
+      "kind": "example",
+      "pic": {
+        "kind": "ray",
+        "lo": -9,
+        "hi": 3,
+        "lab": 2,
+        "at": -7,
+        "open": true,
+        "dir": 1,
+        "to": [
+          1,
+          false
+        ]
+      }
+    },
+    {
+      "heading": "Watch out",
+      "text": "A chain with < always means **and**. Do not change only two of the three parts.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put a number from the middle of your solution into the first line, and a number outside. The first must fit, and the second must not.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Same step in all three parts.\n- A negative number turns both signs.\n- And: what both have in common. Or: all numbers of both.",
+      "kind": "sum"
     }
   ],
   "sets": [

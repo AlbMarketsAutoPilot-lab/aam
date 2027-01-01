@@ -7,11 +7,95 @@
   "intro": [
     {
       "heading": "Solve, then draw",
-      "text": "Solve the compound inequality first. Then mark the two numbers: open circles for < and >, closed ones for ≤ and ≥. For \"and\", draw the line between the circles. For \"or\", draw two arrows that go outward. If two inequalities are joined with \"and\", imagine both graphs above each other: the solution is where both have a line. With \"or\", it is where at least one has a line. So two arrows in the same direction give only one arrow in the end."
+      "text": "Solve the compound inequality first. Then mark the two numbers on the number line: open circles for < and >, closed ones for ≤ and ≥. For **and**, draw the line between them. For **or**, draw two arrows outward."
     },
     {
-      "heading": "Example",
-      "text": "300 ≤ −x + 100 ≤ 900: subtract 100, 200 ≤ −x ≤ 800. The signs turn: −800 ≤ x ≤ −200. Two closed circles, at −800 and **−200**, line between."
+      "heading": "Example 1: Three parts",
+      "text": "−27 ≤ 11x + 6 < 39. Subtract 6: −33 ≤ 11x < 33. Divide by 11: −3 ≤ x < 3. Closed circle at −3, open circle at 3, a line between them.",
+      "kind": "example",
+      "pic": {
+        "kind": "ray",
+        "lo": -5,
+        "hi": 5,
+        "lab": 2,
+        "at": -3,
+        "open": false,
+        "dir": 1,
+        "to": [
+          3,
+          true
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: Or",
+      "text": "12x + 1 < −35 or 12x − 1 ≥ 23. Solve: 12x < −36, so x < −3. And 12x ≥ 24, so x ≥ 2. Open circle at −3 with an arrow to the left, closed circle at 2 with an arrow to the right.",
+      "kind": "example",
+      "pic": {
+        "kind": "ray",
+        "lo": -5,
+        "hi": 4,
+        "at": -3,
+        "open": true,
+        "dir": -1,
+        "or": {
+          "at": 2,
+          "open": false,
+          "dir": 1
+        }
+      }
+    },
+    {
+      "heading": "Example 3: A negative factor",
+      "text": "−20 < −12x + 4 ≤ 40. Subtract 4: −24 < −12x ≤ 36. Divide by −12, and turn both signs: 2 > x ≥ −3. So −3 ≤ x < 2. The closed circle is at −3.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: And",
+      "text": "x + 20 > 17 and 13x < 26. Solve: x > −3 and x < 2. Both must be true. The graph is the part that both arrows cover: the line from −3 to 2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: From the graph back",
+      "text": "The graph has a closed circle at −3, an open one at 2, and a line between them. 7 ≤ x + 10 < 12 fits: subtract 10, and you get −3 ≤ x < 2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: One arrow is enough",
+      "text": "12x > 24 or 13x > 65. That is x > 2 or x > 5. Every number greater than 5 is greater than 2, too. So all solutions together are x > 2: one arrow.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: The numbers that do not fit",
+      "text": "Which graph shows all numbers that are **not** solutions of 11x < −33 or 10x + 5 ≥ 25?\n1. Solve: x < −3 or x ≥ 2. These are two arrows.\n2. The other numbers lie between −3 and 2.\n3. Look at each end. −3 is not a solution (<), so it belongs to our graph: closed circle. 2 is a solution (≥), so it does not belong to it: open circle.\n4. The graph is −3 ≤ x < 2. All circles are the other way around.",
+      "kind": "example",
+      "pic": {
+        "kind": "ray",
+        "lo": -5,
+        "hi": 4,
+        "at": -3,
+        "open": false,
+        "dir": 1,
+        "to": [
+          2,
+          true
+        ]
+      }
+    },
+    {
+      "heading": "Watch out",
+      "text": "Draw the circles from the last line, not from the first one. A negative factor changes which end is open.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Test a number between the circles in the first line. For \"and\" it must fit. For \"or\" with two outward arrows it must not.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Solve first, draw second.\n- And: a line between. Or: two arrows.\n- \"Not a solution\" turns everything around.",
+      "kind": "sum"
     }
   ],
   "sets": [

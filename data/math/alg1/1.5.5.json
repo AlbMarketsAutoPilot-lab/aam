@@ -7,11 +7,81 @@
   "intro": [
     {
       "heading": "Circle and arrow",
-      "text": "The graph of an inequality is a circle and an arrow. The circle stands at the number where both sides are equal. It is closed if this number is a solution, and open if it is not. The arrow covers all other solutions. Solve in two steps, and turn the sign if you divide by a negative number. From a graph you can go back: read the number, look at the circle, and look at the direction. Many different inequalities have the same graph."
+      "text": "The graph of an inequality has a circle and an arrow. The circle is at the **border**, the number where both sides are equal. It is closed if this number is a solution (≤, ≥), and open if it is not (<, >). The arrow covers all the other solutions."
     },
     {
-      "heading": "Example",
-      "text": "−4x + 100 ≥ −1,100: −4x ≥ −1,200, so x ≤ 300. Closed circle at **300**, arrow to the left."
+      "heading": "Example 1: Solve and draw",
+      "text": "11x + 8 ≤ 30. Subtract 8: 11x ≤ 22. So x ≤ 2. Closed circle at 2, arrow to the left.",
+      "kind": "example",
+      "pic": {
+        "kind": "ray",
+        "lo": -3,
+        "hi": 5,
+        "at": 2,
+        "open": false,
+        "dir": -1
+      }
+    },
+    {
+      "heading": "Example 2: The sign turns",
+      "text": "−11x + 8 ≤ 30. Subtract 8: −11x ≤ 22. Divide by −11: x ≥ −2. Closed circle at −2, arrow to the right.",
+      "kind": "example",
+      "pic": {
+        "kind": "ray",
+        "lo": -5,
+        "hi": 3,
+        "at": -2,
+        "open": false,
+        "dir": 1
+      }
+    },
+    {
+      "heading": "Example 3: A fraction at the border",
+      "text": "12x − 7 > 11. Add 7: 12x > 18. So x > 3/2. On the number line, 3/2 is in the middle between 1 and 2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Which inequality fits?",
+      "text": "The graph has an open circle at 4 and an arrow to the left: x < 4. −11x + 50 > 6 fits: −11x > −44, so x < 4. But 11x − 50 > −6 gives x > 4.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: What is wrong?",
+      "text": "For −13x < 26, a graph shows an open circle at −2 and an arrow to the left. Divide by −13: x > −2. The circle is right, but the arrow must point to the right.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A missing number",
+      "text": "The graph of 11x + a < 40 has its circle at 3. At the circle, both sides are equal: 33 + a = 40. So a = 7.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: The right side changes",
+      "text": "The graph of −8x + 11 ≥ c has its circle at 3. Now the right side gets 32 greater: −8x + 11 ≥ c + 32. Where is the circle now?\n1. At the old circle, both sides are equal: c = −24 + 11 = −13.\n2. The new right side is −13 + 32 = 19.\n3. −8x + 11 = 19 gives −8x = 8, so x = −1. The circle is now at **−1**.\nShorter: 32 ÷ (−8) = −4, so the circle moves 4 to the left, from 3 to −1.",
+      "kind": "example",
+      "pic": {
+        "kind": "ray",
+        "lo": -2,
+        "hi": 6,
+        "at": 3,
+        "open": false,
+        "dir": -1
+      }
+    },
+    {
+      "heading": "Watch out",
+      "text": "The circle does not move by 32. x is multiplied by −8, so a small step of x changes the left side a lot.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put the number at the circle into the inequality. Both sides must have exactly the same value.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Border: both sides are equal.\n- Open for < and >, closed for ≤ and ≥.\n- Draw the arrow from the last line.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -172,7 +242,7 @@
             },
             {
               "option": "The circle must be closed",
-              "text": "The circle is right: with <, the number itself is no solution. Add 2: −6k < −6. Divide by −6 and turn the sign around: k > 1. Graph: open circle at 1, arrow to the right."
+              "text": "The circle is right: with <, the number itself is not a solution. Add 2: −6k < −6. Divide by −6 and turn the sign around: k > 1. Graph: open circle at 1, arrow to the right."
             },
             {
               "option": "Nothing, the graph is right",

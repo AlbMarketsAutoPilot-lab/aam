@@ -6,12 +6,62 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Rational or irrational result?",
-      "text": "The sum and the product of two rational numbers are rational: a fraction plus or times a fraction is a fraction again. A rational plus an irrational number is always irrational. If it were rational, you could subtract the rational number, and the irrational one would be rational. A rational number that is not 0 times an irrational one is irrational, too. With two irrational numbers, anything can happen: the roots can cancel or multiply to a whole number. One example that does not fit shows that a claim is false."
+      "heading": "Two kinds of real numbers",
+      "text": "A **rational** number can be written as a fraction of two integers. An **irrational** number cannot: √2, √3 and π are examples. What happens when you add or multiply them?"
     },
     {
-      "heading": "Example",
-      "text": "√1,000 × √10 = √10,000 = **100**: two irrational numbers have a rational product here. But √1,000 + √10 is irrational."
+      "heading": "The rules",
+      "text": "- Rational plus, minus or times rational is always rational.\n- Rational plus or minus irrational is always irrational.\n- A rational number that is not 0 times an irrational number is always irrational.\n- Irrational with irrational can be either one: you must look at the numbers."
+    },
+    {
+      "heading": "Example 1: Why is the sum irrational?",
+      "text": "Suppose 5 + √2 were a rational number r. Then √2 would be r − 5, a difference of two rational numbers. So √2 would be rational. But it is not! So 5 + √2 must be irrational.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Roots that cancel",
+      "text": "(11 + √13) + (12 − √13) = 23. One root is added and the same root is subtracted. They cancel, and the sum is rational.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A product of two roots",
+      "text": "√11 × √11 = 11 is rational. √11 × √2 = √22 is irrational, because 22 is not a square number. Multiply the numbers under the roots, and then look for a square number.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Factors in front of the roots",
+      "text": "4√11 × 3√11: multiply the numbers in front, and then the roots. 4 × 3 = 12 and √11 × √11 = 11. The product is 12 × 11 = 132, a rational number.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A counterexample",
+      "text": "\"The sum of two irrational numbers is always irrational.\" Is this true? No: √17 and −√17 are irrational, but their sum is 0. One counterexample is enough. It must use two irrational numbers, and the result must be rational.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A root in a simpler form",
+      "text": "√44 = √4 × √11 = 2√11, because 44 = 4 × 11 and 4 is a square number. In the same way √99 = √9 × √11 = 3√11. So √44 and √99 are both multiples of the same root.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Which number makes it rational?",
+      "text": "For which number k is 5√44 + k√11 a rational number?\n1. Write the larger root in a simpler form: √44 = 2√11. So 5√44 is 5 × 2√11 = 10√11.\n2. Now both terms have the same root: 10√11 + k√11.\n3. A multiple of √11 is irrational, unless it is 0 times √11. So the terms must cancel: k = **−10**.\n4. Check: 10√11 − 10√11 = 0, and 0 is rational.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "0 is a rational number. So \"rational times irrational\" has one exception: 0 × √2 = 0.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Not sure about a rule? Try numbers that you know, such as √2 and −√2, or √2 and √8. Two different results show: it can be either one.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- One irrational number in a sum with rational numbers makes the sum irrational.\n- Two irrational numbers can cancel, or make a square number.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -133,7 +183,7 @@
               "text": "Suppose that this is true, and then work out x or the result. If y were rational, x would be the difference of two rational numbers, and so rational."
             },
             {
-              "option": "y is no real number",
+              "option": "y is not a real number",
               "text": "Both x and y are real numbers here. If y were rational, x would be the difference of two rational numbers, and so rational."
             },
             {

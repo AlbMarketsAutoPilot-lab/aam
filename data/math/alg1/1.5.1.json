@@ -6,12 +6,70 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Solve it like an equation",
-      "text": "An inequality is solved with the same steps as an equation: multiply out, combine like terms, bring x to one side, and divide. Only one thing is new: if you multiply or divide both sides by a negative number, the sign turns around. If you read an inequality from right to left, the sign turns, too: 5 < x is x > 5. When x cancels, look at what is left. If it is true, every number is a solution; if it is false, there is none."
+      "heading": "An inequality with more steps",
+      "text": "An inequality such as 3x + 5 > 20 has many solutions, often a whole part of the number line. You solve it with the same steps as an equation. Only **one** thing is new: if you multiply or divide both sides by a **negative** number, turn the sign around."
     },
     {
-      "heading": "Example",
-      "text": "300 − 2x ≤ x − 600: subtract x and 300, so −3x ≤ −900. Divide by −3 and turn the sign: x ≥ **300**."
+      "heading": "Why does the sign turn?",
+      "text": "2 < 5 is true. Multiply both sides by −1: −2 and −5. On the number line, −2 is to the right of −5. So −2 > −5."
+    },
+    {
+      "heading": "Example 1: x on both sides",
+      "text": "11x − 7 > 2x + 20. Subtract 2x: 9x − 7 > 20. Add 7: 9x > 27. Divide by 9: x > 3. The sign stays.",
+      "kind": "example",
+      "pic": {
+        "kind": "ray",
+        "lo": -1,
+        "hi": 7,
+        "at": 3,
+        "open": true,
+        "dir": 1
+      }
+    },
+    {
+      "heading": "Example 2: Divide by a negative number",
+      "text": "2x + 9 ≤ 11x + 36. Subtract 11x: −9x + 9 ≤ 36. Subtract 9: −9x ≤ 27. Divide by −9, and turn the sign: x ≥ −3.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Parentheses",
+      "text": "10(x − 2) − 5 < −45. Multiply out: 10x − 20 − 5 < −45. Combine: 10x − 25 < −45. Add 25: 10x < −20. So x < −2. The −45 is negative, but you divide by +10. So the sign does not turn.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Fractions",
+      "text": "1/10 x + 1 ≥ 1/5 x + 4. Multiply every term by 10: x + 10 ≥ 2x + 40. Subtract 2x: −x + 10 ≥ 40. So −x ≥ 30 and x ≤ −30.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The least or the greatest integer",
+      "text": "What is the least integer with 20x > 110? Divide: x > 5.5. The least integer that fits is 6. For x > 5, it would be 6, too, because 5 itself does not fit.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: x cancels",
+      "text": "10(x + 1) > 10x + 3. Multiply out: 10x + 10 > 10x + 3. Subtract 10x: 10 > 3. That is always true, so every number is a solution. With \"10 < 3\", no number would be a solution.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: How many do not fit?",
+      "text": "How many positive integers x are **not** solutions of 12(x − 2) ≥ 10x + 30?\n1. Multiply out: 12x − 24 ≥ 10x + 30.\n2. Subtract 10x and add 24: 2x ≥ 54, so x ≥ 27.\n3. 27 is a solution, because the sign is ≥. So the positive integers that do not fit are 1, 2, …, 26.\n4. That makes **26** numbers.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Only multiplying or dividing by a negative number turns the sign. Subtracting a number does not.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Test two numbers in the first line: one that should fit, and one that should not.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- The same steps as in an equation.\n- Divide by a negative number: turn the sign.\n- x cancels: every number, or none.",
+      "kind": "sum"
     }
   ],
   "sets": [

@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "Distance = rate × time",
-      "text": "The formula d = rt can be turned around: t = d/r and r = d/t. In stories with two parts, write one expression for each part. Driving apart or toward each other: the distances add up. Catching up: both have come equally far, and the one who left later has less time. Wind or current is added in one direction and subtracted in the other. The average speed is the whole distance divided by the whole time, not the mean of the two speeds."
+      "text": "The **rate** is the speed. With the same speed all the time, d = rt. From this you get t = d/r and r = d/t. In stories with two parts, write one expression for each part."
     },
     {
-      "heading": "Example",
-      "text": "d = 7,500 and r = 600 per hour: t = d/r = 7,500 ÷ 600 = **12.5** hours. The other way around, a speed of 600 per hour gives 600 × 12.5 = 7,500 in that time."
+      "heading": "Example 1: Toward each other",
+      "text": "Two drivers are 594 km apart and drive toward each other, at 95 and 103 km/h. The distances add up: 95t + 103t = 594. So 198t = 594 and t = 3 hours.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Catching up",
+      "text": "A jogger runs at 12 km/h. A cyclist is 27 km behind and rides at 21 km/h. Both end at the same place: 21t = 12t + 27. So 9t = 27 and t = 3 hours.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A later start",
+      "text": "A truck leaves at 65 km/h. Two hours later, a car follows at 91 km/h. If the car drives t hours, the truck drives t + 2 hours. 91t = 65(t + 2), so 26t = 130 and t = 5 hours.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Two speeds on one trip",
+      "text": "A trip of 500 km takes 6 hours: t hours at 100 km/h, and the rest at 50 km/h. The rest is 6 − t hours: 100t + 50(6 − t) = 500. So 50t + 300 = 500 and t = 4 hours.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: With and against the wind",
+      "text": "A plane flies s km/h without wind. The wind has 60 km/h. With it, the plane needs 4 hours, and back against it 5 hours. The way is the same: 4(s + 60) = 5(s − 60). So 4s + 240 = 5s − 300 and s = 540.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Average speed",
+      "text": "You drive 240 km at 120 km/h and back at 80 km/h. That takes 2 hours there and 3 hours back. The average speed is the whole distance divided by the whole time: 480 ÷ 5 = 96 km/h. It is not the number in the middle, because you drive longer at the slower speed.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: At what time do they meet?",
+      "text": "Two towns are 415 km apart. Ida leaves one town at 8:15 at 70 km/h. Max leaves the other town at 9:45 and comes toward Ida at 85 km/h.\n1. From 8:15 to 9:45 are 1.5 hours. Ida drives alone: 70 × 1.5 = 105 km.\n2. So 415 − 105 = 310 km are left.\n3. From now on both drive: 70 + 85 = 155 km each hour.\n4. 310 ÷ 155 = 2 hours. 2 hours after 9:45, they meet at **11:45**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Count the time from the right moment. In Example 7, the 2 hours start when both are on the road, and not when Ida leaves.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Work out both distances with your time. Do they give the whole distance, or the same place?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Toward each other: add the distances.\n- Catching up: the distances are equal.\n- A later start means less time.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -130,11 +176,11 @@
           "wrong": [
             {
               "option": "105",
-              "text": "The average is greater than the lower speed. For 840 km one way it takes 7 hours there and 8 hours back: 1,680 ÷ 15 = 112."
+              "text": "That is only the speed on the way back. For 840 km one way it takes 7 hours there and 8 hours back: 1,680 ÷ 15 = 112."
             },
             {
               "option": "15",
-              "text": "The average lies between the two speeds. For 840 km one way it takes 7 hours there and 8 hours back: 1,680 ÷ 15 = 112."
+              "text": "That is the difference of the two speeds. The average lies between them. For 840 km one way it takes 7 hours there and 8 hours back: 1,680 ÷ 15 = 112."
             },
             {
               "option": "102",
@@ -150,11 +196,57 @@
     "intro": [
       {
         "heading": "Distance = rate × time",
-        "text": "The formula d = rt can be turned around: t = d/r and r = d/t. In stories with two parts, write one expression for each part. Driving apart or toward each other: the distances add up. Catching up: both have come equally far, and the one who left later has less time. Wind or current is added in one direction and subtracted in the other. The average speed is the whole distance divided by the whole time, not the mean of the two speeds."
+        "text": "The **rate** is the speed. With the same speed all the time, d = rt. From this you get t = d/r and r = d/t. In stories with two parts, write one expression for each part."
       },
       {
-        "heading": "Example",
-        "text": "d = 7,500 and r = 600 per hour: t = d/r = 7,500 ÷ 600 = **12.5** hours. The other way around, a speed of 600 per hour gives 600 × 12.5 = 7,500 in that time."
+        "heading": "Example 1: Toward each other",
+        "text": "Two drivers are 417 miles apart and drive toward each other, at 67 and 72 mph. The distances add up: 67t + 72t = 417. So 139t = 417 and t = 3 hours.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: Catching up",
+        "text": "A jogger runs at 6 mph. A cyclist is 24 miles behind and rides at 14 mph. Both end at the same place: 14t = 6t + 24. So 8t = 24 and t = 3 hours.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: A later start",
+        "text": "A truck leaves at 45 mph. Two hours later, a car follows at 63 mph. If the car drives t hours, the truck drives t + 2 hours. 63t = 45(t + 2), so 18t = 90 and t = 5 hours.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: Two speeds on one trip",
+        "text": "A trip of 345 miles takes 6 hours: t hours at 65 mph, and the rest at 35 mph. The rest is 6 − t hours: 65t + 35(6 − t) = 345. So 30t + 210 = 345 and t = 4.5 hours.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: With and against the wind",
+        "text": "A plane flies s mph without wind. The wind has 40 mph. With it, the plane needs 4 hours, and back against it 5 hours. The way is the same: 4(s + 40) = 5(s − 40). So 4s + 160 = 5s − 200 and s = 360.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 6: Average speed",
+        "text": "You drive 120 miles at 60 mph and back at 40 mph. That takes 2 hours there and 3 hours back. The average speed is the whole distance divided by the whole time: 240 ÷ 5 = 48 mph. It is not the number in the middle, because you drive longer at the slower speed.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 7: At what time do they meet?",
+        "text": "Two towns are 295 miles apart. Ida leaves one town at 8:15 at 50 mph. Max leaves the other town at 9:45 and comes toward Ida at 60 mph.\n1. From 8:15 to 9:45 are 1.5 hours. Ida drives alone: 50 × 1.5 = 75 miles.\n2. So 295 − 75 = 220 miles are left.\n3. From now on both drive: 50 + 60 = 110 miles each hour.\n4. 220 ÷ 110 = 2 hours. 2 hours after 9:45, they meet at **11:45**.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "Count the time from the right moment. In Example 7, the 2 hours start when both are on the road, and not when Ida leaves.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Work out both distances with your time. Do they give the whole distance, or the same place?",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Toward each other: add the distances.\n- Catching up: the distances are equal.\n- A later start means less time.",
+        "kind": "sum"
       }
     ],
     "sets": [

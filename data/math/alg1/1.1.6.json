@@ -6,12 +6,58 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Sort by what you can write",
-      "text": "A number is rational if you can write it as a fraction of two integers. That includes integers, decimals that end and decimals that repeat. The square root of a whole number is rational only if it is a perfect square; the root of a fraction only if numerator and denominator are squares after reducing. π is irrational, and so are most sums and products with it. Work out an expression first: roots or π can cancel, and what looks irrational may be rational. A calculator shows only a part of the digits."
+      "heading": "Which numbers are rational?",
+      "text": "A number is **rational** if you can write it as a fraction of two integers. These are rational:\n- integers and fractions,\n- decimals that end, such as 0.45,\n- decimals that repeat, such as 0.1̅ = 0.111…,\n- roots of square numbers, such as √4 = 2.\nThese are **irrational**: roots of numbers that are not square numbers, multiples of π (but not 0), and decimals that never end and never repeat."
     },
     {
-      "heading": "Example",
-      "text": "√(200/2) = √100 = **10** is rational. √200 is irrational, because 200 lies between 14² = 196 and 15² = 225."
+      "heading": "Example 1: Roots",
+      "text": "√400 = 20, because 20 × 20 = 400. So √400 is rational. 401 is not a square number, so √401 is irrational.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Roots of fractions and decimals",
+      "text": "√(4/441) = 2/21, because both 4 and 441 are square numbers. And √0.0001 = 0.01, because 0.01 × 0.01 = 0.0001. Both are rational.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A pattern is not enough",
+      "text": "0.505005000… has a pattern: one more 0 each time. But no group of digits repeats, so it is irrational. 0.505050… repeats the group 50, so it is rational.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Simplify first",
+      "text": "60/12 looks like a fraction, but 60 ÷ 12 = 5. It is an integer. Always work out fractions and roots before you sort.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Sums of roots",
+      "text": "√400 + √441: take each root first. 20 + 21 = 41, a rational number. It is not √841, for √841 is only 29.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: How many of them?",
+      "text": "How many of the roots √1, √2, √3, …, √30 are irrational? The square numbers up to 30 are 1, 4, 9, 16 and 25. So 5 roots are rational, and 30 − 5 = 25 are irrational.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Only multiples",
+      "text": "Look at √10, √20, √30, …, √1,000. Under the roots are the multiples of 10. How many of these numbers are rational?\n1. The number under the root must be a square number **and** a multiple of 10.\n2. If the square of a whole number is a multiple of 10, the whole number itself is a multiple of 10: 10² = 100, 20² = 400, 30² = 900.\n3. 40² = 1,600 is too large. So exactly **three** numbers of the list are rational.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "√ does not always mean irrational. Look under the root first!",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Can you write the number as a fraction of two integers? If you can, it is rational. 2.75 = 275/100, so it is rational.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Ends or repeats: rational.\n- Root of a square number: rational.\n- π and roots of other whole numbers: irrational.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -25,18 +71,18 @@
           "wrong": [
             {
               "option": "9 − √125, 0.3̅6̅, 6.303003000…",
-              "text": "A decimal with digits that repeat is a fraction. Roots of numbers that are no squares, multiples of π and decimals that never repeat are irrational."
+              "text": "A decimal with digits that repeat is a fraction. Roots of numbers that are not square numbers, multiples of π and decimals that never repeat are irrational."
             },
             {
               "option": "−√104, 9.646446444…, √(100/289)",
-              "text": "√(100/289) = 10/17 is a fraction. Roots of numbers that are no squares, multiples of π and decimals that never repeat are irrational."
+              "text": "√(100/289) = 10/17 is a fraction. Roots of numbers that are not square numbers, multiples of π and decimals that never repeat are irrational."
             },
             {
               "option": "2π, −√99, 4.8̅1̅",
-              "text": "A decimal with digits that repeat is a fraction. Roots of numbers that are no squares, multiples of π and decimals that never repeat are irrational."
+              "text": "A decimal with digits that repeat is a fraction. Roots of numbers that are not square numbers, multiples of π and decimals that never repeat are irrational."
             }
           ],
-          "right": "9.141441444…, −√47, 3 − √22. Roots of numbers that are no squares, multiples of π and decimals that never repeat are irrational."
+          "right": "9.141441444…, −√47, 3 − √22. Roots of numbers that are not square numbers, multiples of π and decimals that never repeat are irrational."
         },
         {
           "level": "easy",
@@ -83,7 +129,7 @@
         {
           "level": "medium",
           "points": 3,
-          "question": "Which list has these three numbers in this order: an integer, a rational number that is no integer, an irrational number?",
+          "question": "Which list has these three numbers in this order: an integer, a rational number that is not an integer, an irrational number?",
           "answer": "−38, √1.44, √78",
           "wrong": [
             {

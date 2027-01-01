@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "One solution, none, or all numbers",
-      "text": "Multiply out and compare both sides. If the numbers in front of x are different, there is exactly one solution. If they are equal, x cancels, and only two numbers are left. Two different numbers, such as 0 = 7, are never equal: no solution. Two equal numbers, such as 7 = 7, are always equal: every number is a solution. Careful: x = 0 is one solution, not \"no solution\". If a square appears on both sides with the same factor, it cancels, too."
+      "text": "Not every equation with x has exactly one solution. Multiply out, and compare the two sides.\n- The numbers in front of x are **different**: exactly one solution.\n- They are equal, but the numbers without x are different: **no solution**.\n- Everything is equal: **infinitely many solutions**. Every number x makes it true."
     },
     {
-      "heading": "Example",
-      "text": "500(2x + 3) = 1,000x + 1,500: both sides are 1,000x + 1,500. What is left is **1,500 = 1,500**, so every number is a solution."
+      "heading": "Example 1: Exactly one solution",
+      "text": "20x + 5 = 11x + 5. The factors 20 and 11 are different. Subtract 11x and 5: 9x = 0, so x = 0. Zero is a solution like every other number!",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: No solution",
+      "text": "20(x + 1) = 20x + 7. Multiply out: 20x + 20 = 20x + 7. Subtract 20x: 20 = 7. That is never true, so no number solves the equation.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Infinitely many solutions",
+      "text": "20(x + 1) − 5 = 20x + 15. Multiply out and combine: 20x + 15 = 20x + 15. Both sides are the same. Every number is a solution.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Combine before you compare",
+      "text": "15x − 4 + 6x = 21x − 4. On the left, 15x + 6x = 21x. So the left side is 21x − 4, the same as the right side: infinitely many solutions.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Letters for numbers",
+      "text": "ax + 30 = 20x + 30, and a is not 20. The factors of x are different, so there is exactly one solution: x = 0.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A square that cancels",
+      "text": "x(x + 20) = x² + 18x + 40. Multiply out: x² + 20x = x² + 18x + 40. The x² is on both sides and cancels. 20x = 18x + 40 is left, so 2x = 40 and x = 20. There is exactly one solution.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: One letter in two places",
+      "text": "k stands for a fixed number in kx + 200 = 20x + 10k. Which numbers x solve it?\n1. Ask first: when are the factors of x equal? For k = 20.\n2. For k = 20 the equation is 20x + 200 = 20x + 200. Every number x solves it.\n3. For every other k the factors are different, so there is exactly one solution.\nNow change one number: kx + 201 = 20x + 10k. For k = 20, 201 = 200 is left. That is never true, so then no number x solves it. For every other k there is still exactly one solution.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "\"0 = 0\" does not mean that x is 0. It means that the equation is true for every x. And \"x = 0\" is **one** solution, not none.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Try two numbers, for example x = 0 and x = 1. If both make the equation true, every number does.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Different factors of x: one solution.\n- Equal factors, different numbers: none.\n- Both sides the same: infinitely many.",
+      "kind": "sum"
     }
   ],
   "sets": [

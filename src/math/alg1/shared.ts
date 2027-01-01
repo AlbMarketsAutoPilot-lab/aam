@@ -20,7 +20,7 @@ export { abs as aR, aS, aW, df, pn, same, sW, Z } from "../g7/shared";
 export { EDGE, holds, isOpen, it, type Rel, rel, SAY, TURN, up, up1 } from "../g7/t05";
 export { B, bend, chk, type E, eO, eQ, et, fin, frac, gap, gapL, join2, lcm, lv, mist, mkN, near, num, open, R1, rf, slips, sol, solT, T, txt, why, work, z } from "../g8/t02";
 
-const C = (id: string, intro: GkChapter["intro"], quiz: GkChapter["quiz"]): GkChapter => ({ ...C6(id, intro, quiz), id: `alg1-${id}` });
+export const C = (id: string, intro: GkChapter["intro"], quiz: GkChapter["quiz"]): GkChapter => ({ ...C6(id, intro, quiz), id: `alg1-${id}` });
 export const makers = <K extends string>(quiz: Record<K, GkChapter["quiz"]>, intro: Record<K, IntroPart[]>) => makers6(quiz, intro, C);
 
 // ---- the value of a text with letters ----

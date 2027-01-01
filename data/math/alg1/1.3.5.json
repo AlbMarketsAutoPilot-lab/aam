@@ -6,12 +6,58 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Choose the numbers",
-      "text": "You can decide how many solutions an equation gets. Multiply out both sides first. For exactly one solution, the numbers in front of x must be different. For no solution, make them equal and the numbers without x different. For infinitely many solutions, make both equal, so that the two sides are the same expression. If a letter k is missing, write down which numbers must be equal, and solve for k. Watch whether k stands in parentheses and is multiplied, too."
+      "heading": "You choose the number of solutions",
+      "text": "Now you make the equations yourself. Multiply out both sides, and look at two things: the factors of x, and the numbers without x.\n- For **infinitely many** solutions, both must be equal.\n- For **no** solution, the factors of x are equal, but the numbers are different.\n- For **exactly one** solution, the factors of x must be different."
     },
     {
-      "heading": "Example",
-      "text": "100(x + 5) = kx + 700 has no solution for k = **100**: then 500 = 700 is left, and that is never true."
+      "heading": "Example 1: Infinitely many solutions",
+      "text": "13(x + 2) = 13x + k is true for every x. Multiply out: 13x + 26 = 13x + k. So k = 26.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: No solution",
+      "text": "kx + 5 = 13(x + 2) has no solution. The right side is 13x + 26. The factors must be equal: k = 13. And 5 = 26 is never true, so it fits.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Fill the parentheses",
+      "text": "26x + 39 = 13(___) is true for every x. Divide each term by 13: 26x ÷ 13 = 2x and 39 ÷ 13 = 3. So 2x + 3 belongs in the parentheses. With 2x + 4 there would be no solution.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Change one number",
+      "text": "13(x + 2) = 13x + 26 is always true. If you change 26 to 27, there is no solution. If you change 13x to 14x, there is exactly one.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: k with parentheses",
+      "text": "k(x + 3) = 13x + 39. For k = 13, the left side is 13x + 39, too. So for k = 13 every number is a solution.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: k and a number",
+      "text": "(k + 4)x + 1 = 13x + 2 has one solution for every k except one. Without a solution, the factors are equal: k + 4 = 13. So the exception is k = 9.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Two missing numbers",
+      "text": "a(3x − 5) + 2x = 35x + b is true for every number x. What is a + b?\n1. Multiply out: 3ax − 5a + 2x. On the left, the factor of x is 3a + 2.\n2. It must be 35: 3a + 2 = 35, so 3a = 33 and a = 11.\n3. The numbers without x must be equal, too: b = −5 × 11 = −55.\n4. So a + b = 11 − 55 = **−44**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not compare the number in the parentheses with the number on the other side before you multiply out.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put your numbers in, and try x = 0 and x = 1. For \"every x\", both must work. For \"no solution\", none may work.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- First multiply out, then compare.\n- Same factor of x: none or infinitely many.\n- Two missing numbers need two comparisons.",
+      "kind": "sum"
     }
   ],
   "sets": [

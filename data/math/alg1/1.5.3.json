@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "Say it with an inequality",
-      "text": "Words like \"at least\", \"at most\", \"more than\", \"cheaper\" or \"less\" call for an inequality. \"At least 50\" means 50 or more: ≥. \"At most 50\" means 50 or less: ≤. Say what x is, write an expression for each amount, and choose the sign. Often only whole numbers make sense. Then look at which whole number is the first or the last one that fits; do not just round. Check it, and check the number next to it."
+      "text": "Some words call for an inequality:\n- \"At least 50\" means 50 or more: ≥ 50.\n- \"At most 50\" means 50 or less: ≤ 50.\n- \"More than\", \"over\", \"cheaper\", \"less than\": > or <.\nSay what x is, write the expression, and solve. Then read the question again: often only whole numbers make sense."
     },
     {
-      "heading": "Example",
-      "text": "A band pays $2,000 for a hall and gets $15 a ticket. It wants at least $1,900 profit: 15x − 2,000 ≥ 1,900, so x ≥ **260** tickets."
+      "heading": "Example 1: Which offer is cheaper?",
+      "text": "Park A costs $10 a year and $9 a visit. Park B costs $60 a year and $2 a visit. When is B cheaper? 60 + 2x < 10 + 9x, so 50 < 7x and x > 50/7. That is a little more than 7. So B is cheaper from 8 visits on.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: An average",
+      "text": "Three test scores are 90, 84 and 91. What must the fourth be for an average of at least 90? (265 + x)/4 ≥ 90. Multiply by 4: 265 + x ≥ 360, so x ≥ 95.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Money that must be left",
+      "text": "Noah has $100, pays $30 for a ticket, and buys x snacks for $6 each. At least $20 must be left. 100 − 30 − 6x ≥ 20. The ticket is paid once, so it has no x.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A profit",
+      "text": "A club spends $90 on a stand and $3 on each cake. It sells each cake for $8 and wants a profit of at least $100. Sales minus costs: 8x − 3x − 90 ≥ 100. So 5x ≥ 190 and x ≥ 38 cakes.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Included in the price",
+      "text": "A garden party costs $300 for up to 40 guests, and $6 for each guest after that. How many guests can come for $450? The extra guests are x − 40: 300 + 6(x − 40) ≤ 450. So 6(x − 40) ≤ 150, x − 40 ≤ 25 and x ≤ 65.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: The sign turns",
+      "text": "Ivy has 300 coins in a game and spends 40 a day. Max has 210 coins and spends 20 a day. When does Ivy have less than Max? 300 − 40x < 210 − 20x. Add 20x and subtract 300: −20x < −90. Divide by −20, and turn the sign: x > 4.5. So after 5 full days Ivy has less.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Two shops, one budget",
+      "text": "Shop A sells lamps at $21 each. Shop B takes $44 for delivery and $17 for each lamp. You have $380. How many more lamps do you get at shop B?\n1. Shop A: 21x ≤ 380, so x ≤ 18.09…. That makes 18 lamps.\n2. Shop B: 44 + 17x ≤ 380, so 17x ≤ 336 and x ≤ 19.76…. That makes 19 lamps, not 20.\n3. 19 − 18 = **1 lamp** more.\nRound down in each shop first, and subtract at the end.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "\"At least\" sounds small, but it means ≥. And for whole things, do not round as usual: ask whether the next number still fits.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Test your number and its neighbor in the story. 19 lamps cost $44 + $323 = $367. 20 lamps cost $384: too much.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- At least: ≥. At most: ≤.\n- Paid once: no x.\n- Whole things need a whole number.",
+      "kind": "sum"
     }
   ],
   "sets": [

@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "Solve for a letter",
-      "text": "A formula can be solved for any of its letters. Treat the other letters like numbers, and undo the steps in the opposite order: first what is added or subtracted, then what is multiplied. Do the same on both sides, and divide the whole side, so set parentheses. A factor 1/2 goes away when you multiply by 2. If the letter stands in two terms, bring both to one side and factor it out. Then divide by the parentheses. Solving for the letter first saves time if you need it for many numbers."
+      "text": "A formula such as A = lw can be solved for any of its letters. The other letters are just numbers that you do not know yet. Use the same steps as in an equation with numbers."
     },
     {
-      "heading": "Example",
-      "text": "w = x/k − 9n for x: add 9n, so w + 9n = x/k. Multiply by k: **x = k(w + 9n)**."
+      "heading": "Example 1: A product",
+      "text": "V = lwh, solve for w. w is multiplied by lh. Divide both sides by lh: w = V/(lh).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A fraction in front",
+      "text": "T = 1/5 ab, solve for a. First multiply by 5: 5T = ab. Then divide by b: a = 5T/b.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Two steps",
+      "text": "W = C + nr, solve for r. Undo the addition first: W − C = nr. Then divide the **whole** side by n: r = (W − C)/n.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: An equation with x and y",
+      "text": "20x + 4y = 28, solve for y. Subtract 20x: 4y = −20x + 28. Divide every term by 4: y = −5x + 7.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Parentheses",
+      "text": "B = 5(c + d), solve for c. Divide by 5: B/5 = c + d. Subtract d: c = B/5 − d. You may also multiply out first. Then you get c = (B − 5d)/5, and that has the same value.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: The letter is there twice",
+      "text": "ax + b = cx, solve for x. Bring both terms with x to one side: ax − cx = −b. Now **factor out** x: x(a − c) = −b. Divide by the parentheses: x = −b/(a − c), or x = b/(c − a).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: In the numerator and in the denominator",
+      "text": "Solve y = (10x + 3)/(x − 11) for x.\n1. Multiply both sides by x − 11: y(x − 11) = 10x + 3.\n2. Multiply out: xy − 11y = 10x + 3.\n3. Bring all terms with x to the left, and all others to the right: xy − 10x = 11y + 3.\n4. Factor out x: x(y − 10) = 11y + 3.\n5. Divide: x = (11y + 3)/(y − 10).\nTest it with numbers: for x = 12, y is 123/1 = 123. And (11 × 123 + 3)/(123 − 10) = 1,356/113 = 12. It fits.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "x may stand only on one side at the end. \"x = (b + cx)/a\" is not solved for x, because there is still an x on the right.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Choose easy numbers for the letters. Work out the formula, and then your new one. You must get back the number you started with.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Treat letters like numbers.\n- Undo in the opposite order.\n- x in two terms: bring them together, and factor out.",
+      "kind": "sum"
     }
   ],
   "sets": [

@@ -6,12 +6,119 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Tiles on both sides",
-      "text": "A long tile stands for x, a small one for 1. Tiles with a minus stand for −x and −1. The two sides have the same value, and you may put the same tiles on both sides or take them away. A tile and its opposite together are 0: a zero pair, which you can take away. First get rid of the single tiles next to the x tiles, and then share the rest into equal groups, one for each x. The picture and the equation always say the same."
+      "heading": "Tiles for an equation",
+      "text": "A long blue tile stands for x, and a small yellow one for 1. Red tiles are their opposites: −x and −1. Two rows with the same value show an equation. You may put the same tiles into both rows, or take the same tiles out of both."
     },
     {
-      "heading": "Example",
-      "text": "Two x tiles and 100 single tiles are as much as 700 single tiles: 2x + 100 = 700. Take away 100, and share 600 into 2 groups: x = **300**."
+      "heading": "Example 1: Read the rows",
+      "text": "On the left are two x tiles and one 1. On the right are five 1 tile. So the rows show 2x + 1 = 5.",
+      "kind": "example",
+      "pic": {
+        "kind": "xbar",
+        "rows": [
+          [
+            "x",
+            "x",
+            "1"
+          ],
+          [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ]
+        ],
+        "names": [
+          "Left",
+          "Right"
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: Take away",
+      "text": "Take one 1 out of each row: 2x = 4. Two x tiles are as long as four 1 tile. So one x tile is as long as two of them: x = 2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Red tiles",
+      "text": "Three x tiles and two red −1 tiles show 3x − 2. A red tile counts less than 0, so it is a \"minus\".",
+      "kind": "example",
+      "pic": {
+        "kind": "xbar",
+        "rows": [
+          [
+            "x",
+            "x",
+            "x",
+            "−1",
+            "−1"
+          ]
+        ],
+        "names": [
+          "3x − 2"
+        ]
+      }
+    },
+    {
+      "heading": "Example 4: Zero pairs",
+      "text": "x and −x together are 0, and 1 and −1 together are 0, too. Such a **zero pair** may be taken away or put in. A row with four x tiles, one −x and three 1 tile is the same as 3x + 3.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Clear a tile",
+      "text": "In 3x + 1 = −x + 9, there is a red x tile on the right. Put one blue x tile into both rows. On the right, it makes a zero pair: 4x + 1 = 9. Then take away a 1: 4x = 8, so x = 2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Equal groups",
+      "text": "Three x tiles and six 1 tile can be put into 3 equal groups: x + 2 in each. So 3x + 6 is the same as 3(x + 2).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: The value of a row",
+      "text": "The rows show 4x − 1 = 2x + 5. What is the value of each row?\n1. Take two x tiles out of both rows: 2x − 1 = 5.\n2. Put a 1 into both rows: 2x = 6. So x = 3.\n3. Now put 3 into a row: 4 × 3 − 1 = 11. The other row: 2 × 3 + 5 = 11.\nEach row has the value **11**. Both must be equal, so you can check your work.",
+      "kind": "example",
+      "pic": {
+        "kind": "xbar",
+        "rows": [
+          [
+            "x",
+            "x",
+            "x",
+            "x",
+            "−1"
+          ],
+          [
+            "x",
+            "x",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ]
+        ],
+        "names": [
+          "Left",
+          "Right"
+        ]
+      }
+    },
+    {
+      "heading": "Watch out",
+      "text": "Whatever you do in one row, do it in the other one, too. And never mix the tiles: an x tile and a 1 tile do not make a pair.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put your number in for every x tile. Then count both rows. They must have the same value.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Blue and yellow count plus, red counts minus.\n- A zero pair is 0.\n- Take away or add the same tiles on both sides.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -170,7 +277,7 @@
             },
             {
               "option": "x − 2 = −4",
-              "text": "More small tiles on the left are yellow: 1. 1 pair of x and −x and 1 pair of 1 and −1 make 0."
+              "text": "On the left, there are more yellow small tiles (1) than red ones. 1 pair of x and −x and 1 pair of 1 and −1 make 0."
             }
           ],
           "right": "x + 2 = −4. 1 pair of x and −x and 1 pair of 1 and −1 make 0.",

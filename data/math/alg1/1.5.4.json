@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "Two steps, and watch the sign",
-      "text": "Undo the addition or subtraction first, then the multiplication. In (x + 3)/(−2), the bar comes last: multiply by −2 first. When you multiply or divide by a negative number, turn the sign around, because the order of two numbers changes when both become their opposites: 1 < 2, but −1 > −2. A negative number on the right side alone does not turn the sign. Test your result: a number that fits must make the inequality true."
+      "text": "Undo what was done to x, the last step first. If you multiply or divide by a **negative** number, turn the sign around."
     },
     {
-      "heading": "Example",
-      "text": "−3x + 200 < −700: subtract 200, so −3x < −900. Divide by −3 and turn the sign: x > **300**. Test 1,000: −2,800 < −700 is true."
+      "heading": "Example 1: Minus and divide",
+      "text": "12x + 5 < 53. Subtract 5: 12x < 48. Divide by 12: x < 4.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: The sign turns",
+      "text": "−12x + 5 < 53. Subtract 5: −12x < 48. Divide by −12, and turn the sign: x > −4.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A fraction bar",
+      "text": "(x − 4)/12 ≥ 2. The bar comes last, so undo it first. Multiply by 12: x − 4 ≥ 24. Add 4: x ≥ 28. You multiply by a positive number, so the sign stays.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: The solution is a fraction",
+      "text": "12x − 1 ≤ 8. Add 1: 12x ≤ 9. Divide by 12: x ≤ 3/4. An inequality can have a fraction at its border.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The factor is a fraction",
+      "text": "−1/12 x + 3 > 5. Multiply every term by 12: −x + 36 > 60. Subtract 36: −x > 24. Multiply by −1, and turn the sign: x < −24.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: From the solutions back",
+      "text": "12x + a ≥ 50 has the solutions x ≥ 3. Which number is a? At the border x = 3, both sides are equal: 36 + a = 50. So a = 14.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Exactly so many solutions",
+      "text": "Exactly 4 positive integers are solutions of −10x + a ≥ 7. What is the greatest integer a for which this is true?\n1. The sign turns here, so the solutions are the numbers up to a border. The 4 positive integers are 1, 2, 3 and 4.\n2. 4 must fit: −40 + a ≥ 7, so a ≥ 47.\n3. 5 must **not** fit: −50 + a < 7, so a < 57.\n4. So a goes from 47 to 56. The greatest one is **56**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "\"−12x < 48\" has a minus sign on the left side. Divide by −12, and not by 12. Then the sign turns.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Test one number from your solution in the first line. For x > −4 try x = 0: 0 + 5 < 53 is true.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Undo + and − first. They never turn the sign.\n- Then × and ÷. A negative number turns the sign.\n- At the border, both sides are equal.",
+      "kind": "sum"
     }
   ],
   "sets": [

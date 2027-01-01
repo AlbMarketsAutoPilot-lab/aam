@@ -166,7 +166,7 @@ export function checkT1(q0: Question, id: string): boolean | null {
     if (/^In which list|^Which list has only/.test(s)) { const w = /all numbers rational|only rational/.test(s); return pred((o) => o.split(", ").every((x) => rational(x) === w)); }
     if (/wrong group/.test(s)) { const m = /Rational: (.*)\nIrrational: (.*)$/.exec(s)!; return pred((o) => { const a = m[1].split(", ").includes(o), b = m[2].split(", ").includes(o); expect(a !== b, o).toBe(true); return rational(o) !== a; }); }
     if (G(/^Where does (.+) belong, and why|^Is (.+) rational or irrational/)) { const x = ev(g[0]); return pred((o) => { const m = /^(Rational|Irrational), it is (.+)$/.exec(o)!; return (m[1] === "Rational") === rat(x) && eq(ev(m[2]), x); }); }
-    if (/^Find the list with|^Which list has these three/.test(s)) { const T = (x: string) => (!rational(x) ? "an irrational number" : cls(ev(x)) < 3 ? "an integer" : "a rational number that is no integer"), w = s.replace(/^.*?(?:list with |order: )/, "").replace(/[.?]$/, "").split(/, (?:then )?/); expect(w.length).toBe(3); return pred((o) => o.split(", ").every((x, i) => T(x) === w[i])); }
+    if (/^Find the list with|^Which list has these three/.test(s)) { const T = (x: string) => (!rational(x) ? "an irrational number" : cls(ev(x)) < 3 ? "an integer" : "a rational number that is not an integer"), w = s.replace(/^.*?(?:list with |order: )/, "").replace(/[.?]$/, "").split(/, (?:then )?/); expect(w.length).toBe(3); return pred((o) => o.split(", ").every((x, i) => T(x) === w[i])); }
     if (G(/√1, √2, √3, …, √(\d+)/)) return val(+g[0] - Math.floor(Math.sqrt(+g[0])));
     if (/^(How many of these numbers are|Count the)/.test(s)) { const l = s.replace(/^.*?[?.] /, "").split("; "), i = /rational/.test(s); return val(l.filter((x) => rational(x) && (cls(ev(x)) < 3) !== i).length); }
     return null;
@@ -268,7 +268,7 @@ export function checkT1(q0: Question, id: string): boolean | null {
     const put = (x: string) => { const a = ev(x), t = `${a < 0 ? "−" : ""}${abs(a)}`; return e.replace(/ax/, `${t}x`).replace(/(?<![a-z])a(?![a-z])/, a < 0 ? `(${t})` : t); };
     return pred((x) => { if (!isE(x) || !Number.isInteger(ev(x))) return false; return sameSet(put(x), S0); });
   }
-  if (/How many integers/.test(s)) { const t = pic ? ofPic(pic) : asX(setIn()), l = ints(t), out = /no solutions|leave out/.test(s); if (out) { const z = setOf(t); expect(z.f(-300) && z.f(300)).toBe(true); return val(401 - l.length); } expect(l[0] > -190 && l[l.length - 1] < 190).toBe(true); return val(l.length); }
+  if (/How many integers/.test(s)) { const t = pic ? ofPic(pic) : asX(setIn()), l = ints(t), out = /no solutions|not solutions|leave out/.test(s); if (out) { const z = setOf(t); expect(z.f(-300) && z.f(300)).toBe(true); return val(401 - l.length); } expect(l[0] > -190 && l[l.length - 1] < 190).toBe(true); return val(l.length); }
   if (G(/(least|greatest) integer/)) { const w = g[0], t = asX(setIn()), z = setOf(t), l = ints(t); setSteps(rest0, t); expect(w === "least" ? z.f(500) && !z.f(-500) : z.f(-500) && !z.f(500)).toBe(true); return val(w === "least" ? l[0] : l[l.length - 1]); }
   if (/What is wrong\?$/.test(s)) {
     const t = asX(setIn()), p = ofPic(pic), ok = sameSet(p, t); return pred((o) => { if (o === "Nothing, the graph is right") return ok; let m = /^The circle must be (open|closed)$/.exec(o); if (m) return !ok && sameSet(ofPic({ ...pic, open: m[1] === "open" }), t); m = /^The arrow must point to the (left|right)$/.exec(o); if (m) return !ok && sameSet(ofPic({ ...pic, dir: m[1] === "left" ? -1 : 1 }), t); m = /^The circle must be at (\S+)$/.exec(o); expect(m, o).not.toBeNull(); return !ok && sameSet(ofPic({ ...pic, at: ev(m![1]), lo: -99, hi: 99 }), t); });
@@ -289,3 +289,4 @@ export function checkT1(q0: Question, id: string): boolean | null {
 function sameTerms(o: string, v: string, n: number, p: number, t: number): boolean { const [l, r] = o.split(" = "), b = ev(l, { [v]: 0 }) - ev(r, { [v]: 0 }), a = ev(l, { [v]: 1 }) - ev(r, { [v]: 1 }) - b; return eq(abs(a), n) && eq(abs(b), t - p); }
 /** every inequality of a correction has the solutions t */
 function setSteps(raw: string, t: string) { for (const e of rels(raw)) if (letterOf(e) && REL.test(e)) { const p = asX(e); expect(sameSet(p, t), `${e} is not equivalent to ${t}: ${raw}`).toBe(true); } }
+export { asX, clean, ev, gcd, ints, letterOf, ofPic, ofWords, rels, same, sameSet, setOf, simple, solve };

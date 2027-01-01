@@ -7,11 +7,61 @@
   "intro": [
     {
       "heading": "What is in a set?",
-      "text": "A set is a collection of things, its elements, written in braces: {2, 4, 6}. The order does not matter, and each element counts once. The sign ∈ means \"is an element of\". A is a subset of B if every element of A is in B, too. A set with n elements has 2 × 2 × … × 2 subsets, with n factors, because each element is either in or out: this counts the empty set and the whole set, too. The number sets lie inside each other: natural numbers, whole numbers, integers, rational numbers, real numbers. The irrational numbers are the real numbers that are not rational."
+      "text": "A **set** is a collection of things. They are called its **elements**, and they stand in braces: {2, 4, 6}. The order does not matter, and each element counts only once. The **empty set** { } has no elements.\nB is a **subset** of A if every element of B is an element of A, too."
     },
     {
-      "heading": "Example",
-      "text": "The set {10, 20, 30, 40, 50, 60, 70, 80, 90, 100} has 10 elements, so it has 2¹⁰ = **1,024** subsets."
+      "heading": "Sets of numbers",
+      "text": "Each set of numbers in this list is a subset of the next one:\n- Natural numbers: 1, 2, 3, …\n- Whole numbers: 0, 1, 2, 3, …\n- Integers: …, −2, −1, 0, 1, 2, …\n- Rational numbers: all fractions of two integers, so also 0.5 and −2/3.\n- Real numbers: the rational and the irrational ones, such as √2 and π."
+    },
+    {
+      "heading": "Example 1: Is it a subset?",
+      "text": "A = {−60, 61, 75, 90}. Is {−60, 90} a subset of A? Check each element: −60 is in A, and 90 is in A. So it is a subset. {60, 90} is not, because 60 is not in A. One wrong element is enough.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: The smallest set of numbers",
+      "text": "Which is the smallest set with −28/7 in it? First simplify: −28/7 = −4. That is negative, so it is not a whole number. But it is an integer. The smallest set is the integers.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Every or some?",
+      "text": "\"Every integer is a rational number\" is true: −4 = −4/1. \"Every rational number is an integer\" is false: 1/2 is a counterexample. But \"some rational numbers are integers\" is true. One example is enough for \"some\".",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Count all subsets",
+      "text": "How many subsets does {70, 80, 90} have? For each element there are 2 choices: it is in the subset, or it is not. So the 2 comes once for each of the three elements: 2 × 2 × 2 = 8 subsets. The empty set and {70, 80, 90} itself are two of them.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Subsets with two elements",
+      "text": "How many subsets of {70, 80, 90} have exactly 2 elements? Each element makes a pair with 2 others: 3 × 2 = 6. But now every pair is counted twice, because {70, 80} and {80, 70} are the same set. So there are 6 ÷ 2 = 3 subsets.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Sets by a rule",
+      "text": "A is the set of all multiples of 50, and B is the set of all multiples of 100. Every multiple of 100 is a multiple of 50, too. So B is a subset of A. But 50 is in A and not in B, so A is not a subset of B.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: In, but not in",
+      "text": "How many subsets of {60, 70, 80, 90} contain 60, but not 90?\n1. For 60 there is no choice: it is in. For 90 there is no choice: it is out.\n2. Only 70 and 80 are free. Each of them is in or not: 2 × 2 = 4 subsets.\n3. Check by writing them down: {60}, {60, 70}, {60, 80} and {60, 70, 80}.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not forget the two special subsets: the empty set and the whole set itself are always subsets.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "To show that a set is **not** a subset, find one element that is missing in the other set. To show that a sentence with \"every\" is false, find one counterexample.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Subset: every element must be in the other set.\n- A set with n elements has 2ⁿ subsets: the factor 2 comes once for each element.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -88,18 +138,18 @@
           "wrong": [
             {
               "option": "Every real number is a rational number",
-              "text": "√2 is a real number, but it is irrational. The natural numbers are part of the whole numbers, these of the integers, and these of the rational numbers. The real numbers are the rational and the irrational ones."
+              "text": "√2 is a real number, but it is irrational. Each natural number is a whole number, each whole number is an integer, and each integer is a rational number. The real numbers are the rational and the irrational ones."
             },
             {
               "option": "No integer is a rational number",
-              "text": "5 is 5/1, so the integer 5 is a rational number. The natural numbers are part of the whole numbers, these of the integers, and these of the rational numbers. The real numbers are the rational and the irrational ones."
+              "text": "5 is 5/1, so the integer 5 is a rational number. Each natural number is a whole number, each whole number is an integer, and each integer is a rational number. The real numbers are the rational and the irrational ones."
             },
             {
               "option": "Some irrational numbers are integers",
-              "text": "Every integer is a fraction over 1, so it is rational. The natural numbers are part of the whole numbers, these of the integers, and these of the rational numbers. The real numbers are the rational and the irrational ones."
+              "text": "Every integer is a fraction over 1, so it is rational. Each natural number is a whole number, each whole number is an integer, and each integer is a rational number. The real numbers are the rational and the irrational ones."
             }
           ],
-          "right": "Every irrational number is a real number. The natural numbers are part of the whole numbers, these of the integers, and these of the rational numbers. The real numbers are the rational and the irrational ones."
+          "right": "Every irrational number is a real number. Each natural number is a whole number, each whole number is an integer, and each integer is a rational number. The real numbers are the rational and the irrational ones."
         },
         {
           "level": "hard",

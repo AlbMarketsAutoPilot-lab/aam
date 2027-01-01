@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "Multiply and divide with signs",
-      "text": "Two numbers with the same sign have a positive product and a positive quotient, two numbers with different signs a negative one. With more factors, count the negative ones: an odd number of them makes the product negative. Write mixed numbers as fractions, and cancel common factors before you multiply. To divide by a fraction, multiply by its reciprocal. A power of a negative number is negative if the exponent is odd. In a complex fraction, the long bar means a division."
+      "text": "First find the sign, and then the number.\n- Same signs: the product or the quotient is positive.\n- Different signs: it is negative.\n- More than two factors: count the negative ones. An odd number of them gives a negative product, an even number a positive one."
     },
     {
-      "heading": "Example",
-      "text": "−120 ÷ 3/7 × (−2) = −120 × 7/3 × (−2) = −280 × (−2) = **560**: two negative factors make the product positive."
+      "heading": "Example 1: Multiply fractions",
+      "text": "−5/13 × 26/35: the signs are different, so the product is negative. Simplify before you multiply: 5 and 35 by 5, 26 and 13 by 13. 1/1 × 2/7 is left. The product is −2/7.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Divide fractions",
+      "text": "−3/13 ÷ (−9/26): the signs are equal, so the quotient is positive. Multiply by the reciprocal: 3/13 × 26/9 = 78/117 = 2/3.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Mixed numbers",
+      "text": "−2 1/13 × 1/27: write the mixed number as a fraction first. 2 1/13 = 27/13. Then 27/13 × 1/27 = 1/13, so the product is −1/13.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Three factors",
+      "text": "−2/13 × (−1/2) × (−13): three negative factors, so the product is negative. 2/13 × 1/2 = 1/13, and 1/13 × 13 = 1. So the product is −1.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Find a missing factor",
+      "text": "−4/13 × ___ = 8/39. Undo the multiplication with a division: 8/39 ÷ (−4/13). Different signs: negative. 8/39 × 13/4 = 104/156 = 2/3. The missing number is −2/3.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Letters",
+      "text": "x = −2/13, y = 13 and z = −5. What is x × y − z? Multiply first: −2/13 × 13 = −2. Then −2 − (−5) = −2 + 5 = 3.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Go back from the end",
+      "text": "A number is multiplied by −2/13. Then the product is divided by 4/5. The result is −5/26. What was the number?\n1. Start at the end. The last step was a division by 4/5. Undo it: −5/26 × 4/5 = −20/130 = −2/13.\n2. The first step was a multiplication by −2/13. Undo it: −2/13 ÷ (−2/13) = 1.\n3. The number was **1**. Check: 1 × (−2/13) = −2/13, and −2/13 ÷ 4/5 = −2/13 × 5/4 = −5/26.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "For a division, turn around only the second number. And do not mix up the rules: two minus signs make a positive **product**, but the **sum** of two negative numbers is negative.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Multiply the quotient by the divisor. You must get the first number again.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Sign first, then the number.\n- Dividing is multiplying by the reciprocal.\n- Undo the last step first.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -92,7 +138,7 @@
             },
             {
               "option": "−8/5",
-              "text": "The exponent 2 is no factor: multiply the fraction by itself. The minus sign stands before the power, so it stays: −16/25."
+              "text": "The exponent 2 is not a factor: multiply the fraction by itself. The minus sign stands before the power, so it stays: −16/25."
             },
             {
               "option": "−3/5",

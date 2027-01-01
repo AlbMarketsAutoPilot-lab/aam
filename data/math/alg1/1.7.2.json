@@ -7,11 +7,84 @@
   "intro": [
     {
       "heading": "Near or far away",
-      "text": "|x| < 5 means: x is less than 5 away from 0, so x lies between −5 and 5. |x| > 5 means: x is more than 5 away from 0, so x < −5 or x > 5. It is the same with an expression in the bars: write −5 < … < 5, or two inequalities with \"or\", and solve. Before that, get the absolute value alone. If you divide by a negative number, the sign turns around. An absolute value is never negative: |x| < −1 has no solution, and |x| > −1 is true for every number."
+      "text": "|x| is the distance between x and 0.\n- |x| < 5: **less** than 5 away from 0. Then x lies between: −5 < x < 5.\n- |x| > 5: **more** than 5 away from 0. Then x lies outside: x < −5 or x > 5.\nIt is the same when a longer expression stands in the bars."
     },
     {
-      "heading": "Example",
-      "text": "|x + 100| ≤ 700: −700 ≤ x + 100 ≤ 700. Subtract 100 in all parts: **−800 ≤ x ≤ 600**."
+      "heading": "Example 1: Between",
+      "text": "|x| + 20 ≤ 45. Subtract 20: |x| ≤ 25. So −25 ≤ x ≤ 25.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Outside",
+      "text": "|x + 20| > 4. That means x + 20 < −4 or x + 20 > 4. So x < −24 or x > −16.",
+      "kind": "example",
+      "pic": {
+        "kind": "ray",
+        "lo": -25,
+        "hi": -15,
+        "lab": 2,
+        "at": -24,
+        "open": true,
+        "dir": -1,
+        "or": {
+          "at": -16,
+          "open": true,
+          "dir": 1
+        }
+      }
+    },
+    {
+      "heading": "Example 3: Three parts",
+      "text": "|x − 20| < 4. That means −4 < x − 20 < 4. Add 20 in all three parts: 16 < x < 24.",
+      "kind": "example",
+      "pic": {
+        "kind": "ray",
+        "lo": 14,
+        "hi": 26,
+        "lab": 2,
+        "at": 16,
+        "open": true,
+        "dir": 1,
+        "to": [
+          24,
+          true
+        ]
+      }
+    },
+    {
+      "heading": "Example 4: A negative factor in front",
+      "text": "−6|x − 20| + 1 > −23. Subtract 1: −6|x − 20| > −24. Divide by −6, and turn the sign: |x − 20| < 4. So 16 < x < 24.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Words",
+      "text": "\"x is at most 30 away from 100.\" The distance between x and 100 is |x − 100|. So |x − 100| ≤ 30, and that is 70 ≤ x ≤ 130.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: No number, or every number",
+      "text": "|x + 20| < −1: a distance is never negative, so no number fits. |x + 20| > −1: a distance is always greater than −1, so every number fits.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Two conditions at once",
+      "text": "How many integers x satisfy 2 < |x − 20| ≤ 6?\n1. The distance between x and 20 must be greater than 2, and at most 6. For integers, that is 3, 4, 5 or 6.\n2. To the right of 20: 23, 24, 25 and 26. That makes 4.\n3. To the left of 20: 17, 16, 15 and 14. That makes 4, too.\n4. Together there are 2 × 4 = **8 integers**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "For \"greater than\", never write one chain such as −4 > x > 4. Two separate parts need **or**.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Test the middle number. For |x − 20|, that is x = 20, with the distance 0. It must fit for < and must not fit for > a positive number.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Less: between, one chain.\n- Greater: outside, two parts with \"or\".\n- The middle of |x − a| is a.",
+      "kind": "sum"
     }
   ],
   "sets": [

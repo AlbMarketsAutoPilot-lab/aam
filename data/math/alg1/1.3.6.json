@@ -6,12 +6,58 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Every step has a reason",
-      "text": "Each line of a solution follows from the line before it. The distributive property multiplies out parentheses. The addition and subtraction properties of equality let you add or subtract the same amount on both sides, and the multiplication and division properties let you multiply or divide both sides by the same number that is not 0. If a number is missing, look at the line above and do the step yourself. If a line does not follow, the mistake is there, even when all later steps are right."
+      "heading": "Every line has a reason",
+      "text": "Each line of a solution follows from the line before it. The reasons have names:\n- **Distributive property:** multiply out parentheses, a(b + c) = ab + ac.\n- **Addition, Subtraction, Multiplication, Division property of equality:** do the same on both sides.\n- Combining like terms makes one side shorter, but changes nothing else."
     },
     {
-      "heading": "Example",
-      "text": "From 200x + 300 = 900 to 200x = **600**: 300 was subtracted on both sides. That is the subtraction property of equality."
+      "heading": "Example 1: Name the step",
+      "text": "From 12(x + 1) = 60 to 12x + 12 = 60: the parentheses are multiplied out. That is the distributive property.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Name the next step",
+      "text": "From 12x + 12 = 60 to 12x = 48: 12 is subtracted on both sides. That is the subtraction property of equality.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A hidden number",
+      "text": "Line 1 is 13x + 20 − 2x = 75, and line 2 is ?x + 20 = 75. Like terms were combined: 13 − 2 = 11. The hidden number is 11.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A hidden line",
+      "text": "Line 1 is 11(x − 2) = 7x + 10, and line 3 is 4x − 22 = 10. What was line 2? Multiply out: 11x − 22 = 7x + 10. Now line 3 fits: 7x was subtracted on both sides.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Find the first mistake",
+      "text": "Line 1: −11(x − 3) = 55. Line 2: −11x − 33 = 55. Line 3: −11x = 88. Line 4: x = −8. Lines 3 and 4 follow from the line before. But −11 × (−3) is +33, so the first mistake is in line 2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Clear the fractions",
+      "text": "Line 1 is 1/10 x + 3 = 1/5 x, and line 2 is x + 30 = ?x. Every term was multiplied by 10: 10 × 1/5 = 2. The hidden number is 2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Only the first and the last line",
+      "text": "Line 1: 11(x − ?) + 6 = 10x + 4. Last line: x = 20. Which number is hidden?\n1. x = 20 is the solution, so it must make line 1 true. Put it in.\n2. The right side: 10 × 20 + 4 = 204.\n3. So 11(20 − ?) + 6 = 204. Subtract 6: 11(20 − ?) = 198.\n4. Divide by 11: 198 ÷ 11 = 18. So 20 − ? = 18, and the hidden number is **2**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A line can be false and still follow from the line before it. Always compare a line with the one right before it.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put the last line's solution into every line. The first line where it does not fit shows you where a mistake was made.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- What happened on both sides? That is the name of the property.\n- All correct lines have the same solution.",
+      "kind": "sum"
     }
   ],
   "sets": [
