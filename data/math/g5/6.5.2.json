@@ -7,11 +7,50 @@
   "intro": [
     {
       "heading": "Make the divisor whole",
-      "text": "Multiplying both numbers by 10 or by 100 does not change the quotient. So make the divisor a whole number first. For 2.53 divided by 1.1, multiply both by 10: 25.3 divided by 11 is 2.3. For 0.253 divided by 0.11, multiply both by 100: it is 25.3 divided by 11 again. Always change both numbers. If the divisor is less than 1, the quotient is greater than the dividend. If it is greater than 1, the quotient is less."
+      "text": "It is easy to divide by 11, but not by 1.1. Good news: you may change the question without changing the answer. If you multiply both numbers by 10, the quotient stays the same.\nWhy? Think of 6 cookies for 2 children and of 60 cookies for 20 children. Everybody gets 3 in both cases."
     },
     {
-      "heading": "Example",
-      "text": "Check: 1.1 times 2.3 is 2.53."
+      "heading": "The two steps",
+      "text": "1. Count the decimal places of the divisor. One place: multiply by 10. Two places: multiply by 100.\n2. Multiply both numbers, the divisor and the dividend. Then divide as usual."
+    },
+    {
+      "heading": "Example 1: One decimal place",
+      "text": "What is 2.53 ÷ 1.1?\n1. 1.1 has one place. Multiply both by 10: 25.3 ÷ 11.\n2. 25.3 ÷ 11 = **2.3**.\nThe dividend may still have a decimal point. That does not matter. Only the divisor must be whole.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Two decimal places",
+      "text": "What is 0.253 ÷ 0.11?\nMultiply both by 100: 25.3 ÷ 11. That is the same question as before, so the quotient is 2.3 again.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Use a fact",
+      "text": "You know that 253 ÷ 11 = 23. What is 2.53 ÷ 0.11?\nMultiply both by 100: 253 ÷ 11. So the quotient is **23**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: First find the number",
+      "text": "A number times 1.1 is 24.2. What is the number divided by 0.11?\n1. Go back with division: 24.2 ÷ 1.1 = 242 ÷ 11 = 22. The number is 22.\n2. Now 22 ÷ 0.11. Multiply both by 100: 2,200 ÷ 11 = **200**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Is the answer greater or smaller?",
+      "text": "- Divisor greater than 1: the quotient is less than the dividend.\n- Divisor less than 1: the quotient is greater than the dividend."
+    },
+    {
+      "heading": "Watch out",
+      "text": "- Multiply both numbers by the same power of ten. If you change only the divisor, the answer is wrong.\n- Look at the places of the divisor, not of the dividend.\n- At the end, do not move the point back. The quotient is already right.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Multiply the quotient by the first divisor: 1.1 × 2.3 = 2.53. It fits.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Times 10 or 100 on both numbers: the quotient stays the same.\n- Go on until the divisor is a whole number.\n- Divisor less than 1: the quotient is greater than the dividend.",
+      "kind": "sum"
     }
   ],
   "sets": [

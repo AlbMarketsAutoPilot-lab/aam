@@ -6,12 +6,47 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Divide by powers of ten",
-      "text": "Dividing by 10 makes every digit worth one tenth as much, so the decimal point moves one place to the left. The exponent tells how many times to divide by 10: divided by 10 to the third, 1,204 becomes 1.204. If there are not enough digits, write zeros in front. You can divide in steps: first by 10 to the first, then by 10 to the second. Multiplying moves the point to the right, so times 10 to the fourth and then divided by 10 to the third moves it one place to the right in all."
+      "heading": "Ten times smaller, again and again",
+      "text": "Look at the number 1,204. Divide it by 10, and every digit is worth one tenth as much as before. The 1 stood for a thousand, now it stands for a hundred. We write 120.4. The digits are the same, only the decimal point has a new place: it is one place farther to the left.\nDivide by 10 once more, and it moves again. This is why dividing by 10, 100 or 1,000 is so easy: you never have to calculate. You only move the point."
     },
     {
-      "heading": "Example",
-      "text": "1,204 divided by 10 to the second is 12.04."
+      "heading": "What the exponent tells",
+      "text": "10³ means 10 × 10 × 10, and that is 1,000. To divide by 10³ is the same as dividing by 10 three times. So the exponent tells you how many places the point moves:\n- 1,204 ÷ 10¹ = 120.4, one place to the left\n- 1,204 ÷ 10² = 12.04, two places to the left\n- 1,204 ÷ 10³ = 1.204, three places to the left\nA whole number has its point at the end, even if you do not see it: 1,204 is 1,204.0."
+    },
+    {
+      "heading": "Example 1: Not enough digits",
+      "text": "What is 6.1 ÷ 10³?\n1. The exponent is 3, so the point moves three places to the left.\n2. There is only one digit in front of the point. Write zeros in front: 0006.1.\n3. Now move the point: **0.0061**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: First times, then divided",
+      "text": "What is (2.04 × 10⁴) ÷ 10³?\n1. Times 10⁴ moves the point 4 places to the right: 2.04 becomes 20,400.\n2. Divided by 10³ moves it 3 places to the left: 20,400 becomes **20.4**.\nIn all, the point moves only 1 place to the right. Right and left work against each other.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Dividing in steps",
+      "text": "Is 1,204 ÷ 10³ the same as 120.4 ÷ 10²? Yes! In 120.4 one of the three divisions by 10 is done already, so two are left. When the dividend has already become 10 times smaller, the exponent is 1 less.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: The number is a secret",
+      "text": "A number divided by 10³ is 0.204. What is the same number divided by 10²?\nDividing by 10² is one division by 10 less. So the answer is 10 times as great as 0.204. It is 2.04. If you like it better, find the secret number first: 0.204 × 10³ = 204. Then 204 ÷ 10² = **2.04**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- Dividing makes a number smaller. If your answer became greater, the point moved the wrong way.\n- 10³ is not 10 × 3. Count three places, do not divide by 30.\n- Count places, not digits. Use a finger or a small arrow for every place.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Go back with multiplication: 1.204 × 10³ must be 1,204 again.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Divide by a power of ten: the point moves to the left.\n- The exponent tells how many places.\n- Not enough digits? Write zeros in front.",
+      "kind": "sum"
     }
   ],
   "sets": [

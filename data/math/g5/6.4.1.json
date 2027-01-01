@@ -6,12 +6,55 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Two-digit divisors on a model",
-      "text": "The model works the same way with a two-digit divisor. For 25.3 divided by 11, 2 groups of 11 are 22, and 3.3 is left. 33 tenths divided by 11 is 3 tenths, 0.3. The top makes 2 and 0.3 together, 2.3. A missing number on top is the part below it divided by the side. A missing part inside is the side times the number on top. A missing side is a part divided by the number on top of it."
+      "heading": "The same model, a greater divisor",
+      "text": "You know the area model: the divisor is at the side, the parts of the dividend are inside, and the quotient is on top. With a divisor like 11 it works in exactly the same way. You only need good parts: numbers that are easy to divide by 11."
     },
     {
-      "heading": "Example",
-      "text": "22 and 3.3 inside, 11 at the side: 25.3 divided by 11 is 2.3."
+      "heading": "Example 1: Find good parts",
+      "text": "What is 25.3 ÷ 11?\n1. How many whole groups of 11 are in 25.3? Two, and they use 22.\n2. What is left? 25.3 − 22 = 3.3.\n3. 3.3 is 33 tenths, and 33 tenths ÷ 11 = 3 tenths, so this part has 0.3 on top.\n4. Add the top: 2 + 0.3 = **2.3**.\nThe picture shows it.",
+      "kind": "example",
+      "pic": {
+        "kind": "amodel",
+        "top": [
+          2,
+          0.3
+        ],
+        "side": 11,
+        "show": [
+          22,
+          3.3
+        ],
+        "wide": true
+      }
+    },
+    {
+      "heading": "Every missing number has its rule",
+      "text": "- On top: divide the part inside by the side.\n- Inside: multiply the number on top by the side.\n- At the side: divide a part inside by the number on top of it.\nThe side is the same for all parts. So one complete part is enough to find it."
+    },
+    {
+      "heading": "Example 2: Find a part first",
+      "text": "On a model with 11 at the side, the top shows 3, 0.4 and 0.02. One part inside is hidden, the others show 33 and 0.22. What is the dividend?\n1. The hidden part is under 0.4: 11 × 0.4 = 4.4.\n2. Add all the parts: 33 + 4.4 + 0.22 = **37.62**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The side is a secret",
+      "text": "A model has two parts. The left one has 30 on top and 330 inside. The right one has 0.5 on top. What is the whole dividend?\n1. First the side: 330 ÷ 30 = 11.\n2. Now the right part: 11 × 0.5 = 5.5.\n3. The dividend: 330 + 5.5 = **335.5**.\nNobody told you to find the side. But without it you cannot go on. When you are stuck, ask: what can I find with the numbers that I have?",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- Multiply the whole side, both digits of it: 11 × 0.4 is 4.4, not 0.4.\n- The tenths part is small. 3.3 ÷ 11 is 0.3, not 3.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Estimate. 25.3 is a little more than 2 groups of 11, so 2.3 makes sense and 23 does not.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Choose parts that the divisor divides easily.\n- One complete part tells you the side.\n- Add the top for the quotient, add the inside for the dividend.",
+      "kind": "sum"
     }
   ],
   "sets": [

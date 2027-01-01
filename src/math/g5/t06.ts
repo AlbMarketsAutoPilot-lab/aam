@@ -7,13 +7,14 @@
 // hundredths, both multiplied by 10 or 100, a quotient greater than the dividend) and word problems. 6.6.1 has length,
 // distance and liquid volume: Metric (meters, kilometers, liters) and US (feet, miles, quarts, gallons), each with its
 // own numbers. Every quotient is exact: the divisor and the quotient are chosen first. "Without adding zeros": the
-// dividend has all the places the quotient needs. Introductions write the operations in words; no decimal and no whole
-// number of 100 or more in one is an answer. Decimals are [n, p] as in Topic 4.
+// dividend has all the places the quotient needs. Decimals are [n, p] as in Topic 4.
 import { type GkChapter, int, pick, type Rnd, shuffled } from "../gk";
-import type { IntroPart } from "../course";
 import type { CountPic } from "../../render/art-count";
-import { by, C, cm, D, form, type Gen, I, nq, P as E, Q6, re, type TCand, tq, who, X } from "./shared";
-import { add, ban, cat, type Dn, type DC, dd, dq, F, fl, M, md, mq, mul, nm, pl, sh, sub, W } from "./t04";
+import { builder } from "./build";
+import { EXTRA6, THIRD6 } from "./extra06";
+import { INTRO6, INTRO6_US } from "./intro06";
+import { cm, D, form, type Gen, nq, P as E, Q6, re, type TCand, tq, who, X } from "./shared";
+import { add, cat, type Dn, type DC, dd, dq, F, fl, M, md, mq, mul, nm, pl, sh, sub, W } from "./t04";
 
 let US = false;
 const dx = (a: Dn, b: Dn) => `${F(a)} ${D} ${F(b)}`;
@@ -509,25 +510,9 @@ const T6 = {
   dw: Q6(dwOne, dwSame, dwMiss, dwMore, dwHund, dwPoint),
   wp: Q6(wEach, wCost, wFill, wRate, wShop, wRest),
 };
-const IM: Record<keyof typeof T6, IntroPart[]> = {
-  de: I("Divide by powers of ten", "Dividing by 10 makes every digit worth one tenth as much, so the decimal point moves one place to the left. The exponent tells how many times to divide by 10: divided by 10 to the third, 1,204 becomes 1.204. If there are not enough digits, write zeros in front. You can divide in steps: first by 10 to the first, then by 10 to the second. Multiplying moves the point to the right, so times 10 to the fourth and then divided by 10 to the third moves it one place to the right in all.", "1,204 divided by 10 to the second is 12.04."),
-  dp: I("Patterns in quotients", "Start with a fact you know: 16 divided by 2 is 8. If the dividend gets 10 times smaller, so does the quotient: 1.6 divided by 2 is 0.8. If the divisor gets 10 times as great, the quotient is divided by 10: 1.6 divided by 20 is 0.08. If both numbers get 10 times as great, the quotient stays the same. Going down a pattern, look at which number changes and how. Then move the point of the quotient one place for each step of 10.", "0.16 divided by 2 is 0.08, and 0.16 divided by 20 is 0.008."),
-  dm: I("Find the missing number", "Division and multiplication undo each other. To find a missing dividend, multiply the quotient by the divisor: if a number divided by 100 is 1.204, the number is 120.4. To find a missing divisor, count how many places the point moved to the left: one place for 10, two for 100, three for 1,000. When both sides have an operation, work out the side you know first. Then find the number that makes the other side equal to it.", "120.4 divided by 100 is 1.204: two places to the left."),
-  pd: I("Divide by 10, 100 and 1,000", "Count the zeros of the divisor and move the decimal point that many places to the left: 1,204 divided by 100 is 12.04. Dividing by 100 is the same as finding one hundredth, so it is also the same as multiplying by 0.01. Two divisions, first by 10 and then by 100, move the point three places in all. To find the price of one thing, divide the price of the pack by how many are in it. To compare, find both prices, then subtract.", "100 pins for $1 are $0.01 each."),
-  es: I("Estimate decimal quotients", "Compatible numbers are easy to divide. For 24.3 divided by 8.1, 24 divided by 8 is a basic fact. Round the divisor first, to a whole number or to a ten, then change the dividend to the closest number that makes a basic fact. To find the two whole numbers a quotient is between, multiply the divisor by whole numbers. If the dividend is less than the divisor, the quotient is less than 1. An estimate also shows where the decimal point goes.", "61.5 divided by 29 is about 60 divided by 30, which is 2."),
-  a1: I("Decimals on an area model", "The divisor is at the side, the dividend is split into parts inside, and the quotient is on top. For 2.6 divided by 2, split 2.6 into 2 and 0.6. 2 ones divided by 2 is 1, and 6 tenths divided by 2 is 3 tenths, 0.3. The top makes 1 and 0.3 together, 1.3. Each part inside is the side times the number on top. Add the parts inside to find the dividend. If one part is missing, take the parts you know away from the dividend.", "2.68 divided by 2: 1, 0.3 and 0.04 make 1.34."),
-  bk: I("Share the blocks", "Blocks show decimals: a flat is one whole, a rod is one tenth and a small cube is one hundredth. Share the greatest blocks first. If there are not enough for every group, trade: 1 flat for 10 rods, 1 rod for 10 small cubes. 1.1 divided by 2: 1 flat and 1 rod are 11 rods. Each group gets 5 rods, and 1 rod is left. Trade it for 10 small cubes: 5 for each group. Each group shows 0.55. To go back, multiply one group by the number of groups.", "2 groups of 0.55 make 1.1."),
-  a2: I("Two-digit divisors on a model", "The model works the same way with a two-digit divisor. For 25.3 divided by 11, 2 groups of 11 are 22, and 3.3 is left. 33 tenths divided by 11 is 3 tenths, 0.3. The top makes 2 and 0.3 together, 2.3. A missing number on top is the part below it divided by the side. A missing part inside is the side times the number on top. A missing side is a part divided by the number on top of it.", "22 and 3.3 inside, 11 at the side: 25.3 divided by 11 is 2.3."),
-  dq: I("Keep dividing", "A remainder can be divided too. 13 divided by 10 is 1, and 3 is left. Write 3 as 30 tenths: 30 tenths divided by 10 is 3 tenths, so the quotient is 1.3. If something is still left, trade it for hundredths and go on, writing a zero in the dividend each time. A remainder is not simply written after the point: 5 divided by 4 is 1 with 1 left, but the quotient is 1.25. When the dividend is less than the divisor, the quotient is less than 1.", "11 divided by 44 is 0.25, because 44 times 0.25 is 11."),
-  nz: I("Divide decimals by two digits", "Divide as with whole numbers, and put the decimal point of the quotient right above the point of the dividend. 25.3 divided by 11: 253 tenths divided by 11 is 23 tenths, 2.3. If a place gets nothing, write a 0 there: 11.33 divided by 11 is 1.03, not 1.3. If the dividend is less than the divisor, the quotient starts with 0. To find a missing dividend, multiply the quotient by the divisor. Always check with multiplication or an estimate.", "0.33 divided by 11 is 0.03: 33 hundredths shared by 11."),
-  pv: I("Divide by a decimal", "Dividing by a decimal asks how many times it fits. Write both numbers in the same unit. 1.1 divided by 0.1: 11 tenths divided by 1 tenth is 11. For 2.2 divided by 0.11, use hundredths: 220 hundredths divided by 11 hundredths is 20. When the units are the same, only the whole numbers are divided. The smaller the divisor, the greater the quotient: if the divisor becomes one tenth as great, the quotient becomes 10 times as great.", "1 divided by 0.01 is 100: a whole has 100 hundredths."),
-  dw: I("Make the divisor whole", "Multiplying both numbers by 10 or by 100 does not change the quotient. So make the divisor a whole number first. For 2.53 divided by 1.1, multiply both by 10: 25.3 divided by 11 is 2.3. For 0.253 divided by 0.11, multiply both by 100: it is 25.3 divided by 11 again. Always change both numbers. If the divisor is less than 1, the quotient is greater than the dividend. If it is greater than 1, the quotient is less.", "Check: 1.1 times 2.3 is 2.53."),
-  wp: I("Stories with decimal quotients", "Ask what is divided and by how much. Equal parts: the whole amount divided by the number of parts. How many parts fit: the whole amount divided by the size of one part, which can be a decimal. For one hour, divide by the number of hours. Some stories have two steps. If something is used first, subtract it, then divide the rest. To compare two offers, find the price of one thing in each place, then subtract.", "$13 for 10 pens is $1.30 for each pen."),
-};
-const usQuiz = (quiz: GkChapter["quiz"]): GkChapter["quiz"] => (rnd) => { US = true; try { return quiz(rnd); } finally { US = false; } };
+// the introductions are in intro06.ts, the extra hard and the levels' own third questions in extra06.ts
 let J = 95;
-const CH = (id: string, k: keyof typeof T6): GkChapter => { J++; return C(id, IM[k], ban(IM[k], by(J, T6[k]))); };
-const CU = (id: string, k: keyof typeof T6): GkChapter => { const c = CH(id, k); return { ...c, us: { intro: c.intro, quiz: C(id, c.intro, usQuiz(ban(c.intro, by(J + 3, T6[k])))).quiz } }; };
+const { CH, CU } = builder({ T: T6, intro: INTRO6, introUS: INTRO6_US, extra: EXTRA6, third: THIRD6, stride: () => ++J, setUS: (on) => { US = on; } });
 export const CHAPTERS: GkChapter[] = [
   CH("6.1.1", "de"), CH("6.1.2", "dp"), CH("6.1.3", "dm"), CH("6.1.4", "pd"),
   CH("6.2.1", "es"),

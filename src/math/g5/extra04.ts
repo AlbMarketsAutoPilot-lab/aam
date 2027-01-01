@@ -14,7 +14,7 @@ const D$ = (d: Dn) => `$${cm(nm(d)[0])}`;
 const whole = (d: Dn) => pl(d) === 0;
 /** Decimals, money or counts as options. The answer is equally often the smallest, second, third or greatest: k slips are taken from
  * below it, the others from above; a plain "too much" or "too little" fills in where a side has too few. */
-const xq = (rnd: Rnd, level: Level, question: string, ans: Dn, cands: DC[], why: string, f: (d: Dn) => string = F): Question => {
+export const xq = (rnd: Rnd, level: Level, question: string, ans: Dn, cands: DC[], why: string, f: (d: Dn) => string = F): Question => {
   const good = f === M ? cents : f === F ? () => true : whole, a = v(ans), seen = new Set([f(ans)]);
   const ok = shuf(rnd, cands.map(([d, t]): [Dn, string] => [nm(d as Dn), t]).filter(([d]) => d[0] > 0 && good(d) && !seen.has(f(d)) && !!seen.add(f(d))));
   const lo = ok.filter(([d]) => v(d) < a), hi = ok.filter(([d]) => v(d) > a), e = Math.floor(Math.log10(a) + 1e-9) - 1;
@@ -28,7 +28,7 @@ const xq = (rnd: Rnd, level: Level, question: string, ans: Dn, cands: DC[], why:
   return vq(level, question, f(ans), [...lo.slice(0, k), ...hi.slice(0, 3 - k)].map(([d, t]): TCand => [f(d), t]), why);
 };
 /** which power of ten, from 10 on: the options are neighbors, k of them smaller than the answer */
-const tenQ = (level: Level, question: string, d: number, k0: number, say: (e: number) => string, why: string): Question => {
+export const tenQ = (level: Level, question: string, d: number, k0: number, say: (e: number) => string, why: string): Question => {
   const lo = d - k0;
   return tq(level, question, cm(10 ** d), [0, 1, 2, 3].map((k) => lo + k).filter((e) => e !== d).map((e): TCand => [cm(10 ** e), say(e)]), why);
 };

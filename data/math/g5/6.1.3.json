@@ -6,12 +6,51 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Find the missing number",
-      "text": "Division and multiplication undo each other. To find a missing dividend, multiply the quotient by the divisor: if a number divided by 100 is 1.204, the number is 120.4. To find a missing divisor, count how many places the point moved to the left: one place for 10, two for 100, three for 1,000. When both sides have an operation, work out the side you know first. Then find the number that makes the other side equal to it."
+      "heading": "A number is missing",
+      "text": "Sometimes the answer is there, but another number is hidden: ___ ÷ 100 = 0.204. You become a detective. First ask: which number is hidden? Is it the dividend, the divisor or the quotient? Each one is found in its own way."
     },
     {
-      "heading": "Example",
-      "text": "120.4 divided by 100 is 1.204: two places to the left."
+      "heading": "The dividend is hidden",
+      "text": "Multiplication undoes division. If a number was divided by 100, multiply by 100 to get it back. The decimal point goes back to the right, the same number of places."
+    },
+    {
+      "heading": "Example 1: Find the dividend",
+      "text": "___ ÷ 100 = 0.204\nGo back: 0.204 × 100 = **20.4**. Check it: 20.4 ÷ 100 = 0.204. It fits.",
+      "kind": "example"
+    },
+    {
+      "heading": "The divisor is hidden",
+      "text": "Compare the number at the start with the number at the end, and count how many places the point moved. The divisor has one zero for every place."
+    },
+    {
+      "heading": "Example 2: Find the divisor",
+      "text": "204 ÷ ___ = 2.04\nThe point moved from behind the 4 to behind the 2. That is two places, so the divisor has two zeros: 100.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Something on both sides",
+      "text": "20.4 ÷ 10³ = ___ ÷ 10²\nThe sign = says that both sides have the same value. So find the side that you can work out first.\n1. Left side: 20.4 ÷ 10³ = 0.0204.\n2. Now it is the old question: ___ ÷ 10² = 0.0204. Go back: 0.0204 × 10² = **2.04**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Undo two steps",
+      "text": "(___ ÷ 10²) + 0.3 = 2.34\nSomething was done last: 0.3 was added. Undo the last step first.\n1. 2.34 − 0.3 = 2.04, so ___ ÷ 10² = 2.04.\n2. 2.04 × 10² = **204**.\nIt is like taking off your shoes and socks: what you put on last comes off first.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- The missing dividend is greater than the quotient. If yours is smaller, you divided again, but you must go back.\n- Count the places of the point, not the digits of the number.\n- A power like 10² is 100. It is not 10 × 2.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put your number into the blank and read the whole line again. Both sides must have the same value.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Dividend missing: multiply the quotient by the divisor.\n- Divisor missing: count how many places the point moved.\n- Two steps: undo the last one first.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -20,130 +59,130 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "What number makes this true? ___ ÷ 100 = 0.748",
-          "answer": "74.8",
+          "question": "What number makes this true? ___ ÷ 10 = 5.79",
+          "answer": "57.9",
           "wrong": [
             {
-              "option": "0.00748",
-              "text": "That divides 0.748 again: the missing number is greater than the quotient. Multiply to go back: 0.748 × 100 = 74.8, so 74.8 ÷ 100 = 0.748."
+              "option": "0.579",
+              "text": "That divides 5.79 again: the missing number is greater than the quotient. Multiply to go back: 5.79 × 10 = 57.9, so 57.9 ÷ 10 = 5.79."
             },
             {
-              "option": "7.48",
-              "text": "The decimal point is one place too far to the left. Multiply to go back: 0.748 × 100 = 74.8, so 74.8 ÷ 100 = 0.748."
+              "option": "5.79",
+              "text": "The decimal point is one place too far to the left. Multiply to go back: 5.79 × 10 = 57.9, so 57.9 ÷ 10 = 5.79."
             },
             {
-              "option": "0.748",
-              "text": "0.748 is the quotient; the missing number is 100 times as great. Multiply to go back: 0.748 × 100 = 74.8, so 74.8 ÷ 100 = 0.748."
+              "option": "579",
+              "text": "The decimal point is one place too far to the right. Multiply to go back: 5.79 × 10 = 57.9, so 57.9 ÷ 10 = 5.79."
             }
           ],
-          "right": "74.8. Multiply to go back: 0.748 × 100 = 74.8, so 74.8 ÷ 100 = 0.748."
+          "right": "57.9. Multiply to go back: 5.79 × 10 = 57.9, so 57.9 ÷ 10 = 5.79."
         },
         {
           "level": "easy",
           "points": 1,
-          "question": "Find the missing number: 62.3 ÷ ___ = 6.23",
-          "answer": "10",
+          "question": "What number makes this true? 632.2 ÷ ___ = 6.322",
+          "answer": "100",
           "wrong": [
             {
-              "option": "100",
-              "text": "That moves the point one place too many. From 62.3 to 6.23, the point moves 1 place to the left, so the divisor is 10."
+              "option": "10",
+              "text": "That moves the point one place too few. From 632.2 to 6.322, the point moves 2 places to the left, so the divisor is 100."
+            },
+            {
+              "option": "1",
+              "text": "That moves the point two places too few. From 632.2 to 6.322, the point moves 2 places to the left, so the divisor is 100."
             },
             {
               "option": "1,000",
-              "text": "That moves the point two places too many. From 62.3 to 6.23, the point moves 1 place to the left, so the divisor is 10."
-            },
-            {
-              "option": "10,000",
-              "text": "That moves the point three places too many. From 62.3 to 6.23, the point moves 1 place to the left, so the divisor is 10."
+              "text": "That moves the point one place too many. From 632.2 to 6.322, the point moves 2 places to the left, so the divisor is 100."
             }
           ],
-          "right": "10. From 62.3 to 6.23, the point moves 1 place to the left, so the divisor is 10.",
+          "right": "100. From 632.2 to 6.322, the point moves 2 places to the left, so the divisor is 100.",
           "shuffle": true
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "What number makes this true? ___ ÷ 10² = 8.877",
-          "answer": "887.7",
+          "question": "Find the missing number: ___ ÷ 10³ = 9.33",
+          "answer": "9,330",
           "wrong": [
             {
-              "option": "0.08877",
-              "text": "That divides again: the missing number is greater than the quotient. Multiply to go back: 8.877 × 10² = 887.7."
+              "option": "0.00933",
+              "text": "That divides again: the missing number is greater than the quotient. Multiply to go back: 9.33 × 10³ = 9,330."
             },
             {
-              "option": "88.77",
-              "text": "The decimal point is one place too far to the left. Multiply to go back: 8.877 × 10² = 887.7."
+              "option": "93,300",
+              "text": "The decimal point is one place too far to the right. Multiply to go back: 9.33 × 10³ = 9,330."
             },
             {
-              "option": "887.6",
-              "text": "That is 0.1 too little. Multiply to go back: 8.877 × 10² = 887.7."
+              "option": "9,331",
+              "text": "That is 1 too much. Multiply to go back: 9.33 × 10³ = 9,330."
             }
           ],
-          "right": "887.7. Multiply to go back: 8.877 × 10² = 887.7."
+          "right": "9,330. Multiply to go back: 9.33 × 10³ = 9,330."
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "Find the missing number: 504 ÷ 10³ = ___ ÷ 10²",
-          "answer": "50.4",
+          "question": "Find the missing number: 90.2 ÷ 10² = ___ ÷ 10¹",
+          "answer": "9.02",
           "wrong": [
             {
-              "option": "0.504",
-              "text": "That is 504 ÷ 10³ itself; the blank divided by 10² must make it. 504 ÷ 10³ = 0.504, and 50.4 ÷ 10² = 0.504."
+              "option": "902",
+              "text": "The point moved the wrong way. 90.2 ÷ 10² = 0.902, and 9.02 ÷ 10¹ = 0.902."
             },
             {
-              "option": "0.00504",
-              "text": "That divides by 10² again. 504 ÷ 10³ = 0.504, and 50.4 ÷ 10² = 0.504."
+              "option": "90.2",
+              "text": "The decimal point is one place too far to the right. 90.2 ÷ 10² = 0.902, and 9.02 ÷ 10¹ = 0.902."
             },
             {
-              "option": "5.04",
-              "text": "The decimal point is one place too far to the left. 504 ÷ 10³ = 0.504, and 50.4 ÷ 10² = 0.504."
+              "option": "9.03",
+              "text": "That is 0.01 too much. 90.2 ÷ 10² = 0.902, and 9.02 ÷ 10¹ = 0.902."
             }
           ],
-          "right": "50.4. 504 ÷ 10³ = 0.504, and 50.4 ÷ 10² = 0.504."
+          "right": "9.02. 90.2 ÷ 10² = 0.902, and 9.02 ÷ 10¹ = 0.902."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "Find the missing number: 598.3 ÷ 10 ÷ ___ = 5.983",
-          "answer": "10",
+          "question": "What number makes this true? 518.9 ÷ 100 ÷ ___ = 0.005189",
+          "answer": "1,000",
           "wrong": [
             {
               "option": "100",
-              "text": "That is the whole change; 10 already moved the point 1 place. 598.3 ÷ 10 = 59.83, and 59.83 ÷ 10 = 5.983."
+              "text": "That moves the point one place too few. 518.9 ÷ 100 = 5.189, and 5.189 ÷ 1,000 = 0.005189."
             },
             {
-              "option": "1,000",
-              "text": "That moves the point two places too many. 598.3 ÷ 10 = 59.83, and 59.83 ÷ 10 = 5.983."
+              "option": "100,000",
+              "text": "That is the whole change; 100 already moved the point 2 places. 518.9 ÷ 100 = 5.189, and 5.189 ÷ 1,000 = 0.005189."
             },
             {
               "option": "10,000",
-              "text": "That moves the point three places too many. 598.3 ÷ 10 = 59.83, and 59.83 ÷ 10 = 5.983."
+              "text": "That moves the point one place too many. 518.9 ÷ 100 = 5.189, and 5.189 ÷ 1,000 = 0.005189."
             }
           ],
-          "right": "10. 598.3 ÷ 10 = 59.83, and 59.83 ÷ 10 = 5.983.",
+          "right": "1,000. 518.9 ÷ 100 = 5.189, and 5.189 ÷ 1,000 = 0.005189.",
           "shuffle": true
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "Find the missing number: 2.55 × 10² = ___ ÷ 10²",
-          "answer": "25,500",
+          "question": "What number makes this true? 0.51 × 10¹ = ___ ÷ 10¹",
+          "answer": "51",
           "wrong": [
             {
-              "option": "255",
-              "text": "That is 2.55 × 10² itself; the blank divided by 10² must make it. 2.55 × 10² = 255, and 25,500 ÷ 10² = 255."
+              "option": "510",
+              "text": "The decimal point is one place too far to the right. 0.51 × 10¹ = 5.1, and 51 ÷ 10¹ = 5.1."
             },
             {
-              "option": "2.55",
-              "text": "The blank is divided by 10², so it is greater than 255. 2.55 × 10² = 255, and 25,500 ÷ 10² = 255."
+              "option": "52",
+              "text": "That is 1 too much. 0.51 × 10¹ = 5.1, and 51 ÷ 10¹ = 5.1."
             },
             {
-              "option": "2,550",
-              "text": "The decimal point is one place too far to the left. 2.55 × 10² = 255, and 25,500 ÷ 10² = 255."
+              "option": "53",
+              "text": "That is 2 too much. 0.51 × 10¹ = 5.1, and 51 ÷ 10¹ = 5.1."
             }
           ],
-          "right": "25,500. 2.55 × 10² = 255, and 25,500 ÷ 10² = 255."
+          "right": "51. 0.51 × 10¹ = 5.1, and 51 ÷ 10¹ = 5.1."
         }
       ]
     }
