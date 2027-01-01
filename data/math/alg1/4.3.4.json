@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "Choose your way",
-      "text": "First bring the equations to a simple form: get rid of parentheses and fractions. If a letter stands alone, use substitution. If the numbers in front of a letter are equal or opposite, use elimination. If the numbers in a system are letters, such as a and b, work in the same way, and treat them like numbers. If two fractions are equal, such as x/3 = y/5, then x is 3 times and y is 5 times the same number. Test your result in both equations."
+      "text": "First bring the equations to a simple form: get rid of parentheses and fractions. Then choose:\n- A letter stands alone: **substitution**.\n- The numbers in front of a letter are equal or opposite, or easy to make equal: **elimination**.\nBoth ways give the same solution."
     },
     {
-      "heading": "Example",
-      "text": "x/10 = y/30 and x + y = 800: x is 10k and y is 30k, so 40k = 800 and k is 20. **x = 200, y = 600**."
+      "heading": "Example 1: Parentheses first",
+      "text": "10(x + 2) − 20y = 50 and x + 2y = 13. The first one is 10x − 20y = 30, or x − 2y = 3. Add the second one: 2x = 16, so x = 8 and y = 5/2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Two equal fractions",
+      "text": "x/11 = y/20 and x + y = 93. Call the value of both fractions k. Then x = 11k and y = 20k. So 31k = 93 and k = 3. That gives x = 33 and y = 60.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A product of the solution",
+      "text": "x = 20 and y = −3 is the solution. What is xy? Two letters side by side are multiplied: 20 × (−3) = −60.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Find a and b",
+      "text": "The line ax + by = 10 goes through (3, 1) and (2, −6). So 3a + b = 10 and 2a − 6b = 10. From the first one, b = 10 − 3a. Then 2a − 60 + 18a = 10, so 20a = 70 and a = 7/2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Letters as numbers",
+      "text": "y = px + 30 and y = qx. Set them equal: qx = px + 30. So qx − px = 30, and (q − p)x = 30. If p and q are different, x = 30/(q − p).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A condition for the solution",
+      "text": "For which k does the solution of 30x + 20y = 100 and 15x − 11y = k have x = y? Put in x for y: 50x = 100, so x = 2. Then k = 30 − 22 = 8.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: The digits of a number",
+      "text": "A number has two digits, and their sum is 12. If you switch the digits, the new number is 54 greater. What is the number?\n1. Call the digits t and o. The number is 10t + o, and the new one is 10o + t.\n2. The difference: 10o + t − (10t + o) = 9o − 9t = 54. So o − t = 6.\n3. Together with t + o = 12: add, and 2o = 18. So o = 9 and t = 3.\n4. The number is 39. Check: 93 − 39 = 54.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The digit in front stands for tens. The number with the digits t and o is 10t + o, not t + o.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Test your result in the story or in both equations of the beginning.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Simplify first, then choose a method.\n- Letters such as a, b and k are treated like numbers.",
+      "kind": "sum"
     }
   ],
   "sets": [

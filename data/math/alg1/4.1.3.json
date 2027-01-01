@@ -7,11 +7,94 @@
   "intro": [
     {
       "heading": "Two stories, two lines",
-      "text": "Each line tells a story: where it starts and how much it changes for each step. Where the lines cross, both are equal. Before and after that, the gap between them tells how much more one has. The gap changes by the same amount in each step: the difference of the two rates. So you can also work out the gap past the edge of the picture. Always read on the axes what one space stands for."
+      "text": "Each line tells a story: where it starts, and how much it changes for each step. Where the lines cross, both are equal.\nThe **gap** between the lines tells how much more one has than the other. It changes by the same amount in each step."
     },
     {
-      "heading": "Example",
-      "text": "A gains 70 dollars a day, and B gains 30. They are equal on day 100. Ten days later, the gap is 10 times 40 dollars: **$400**."
+      "heading": "Example 1: Read the gap",
+      "text": "Water tank A and water tank B are in this graph. After 2 hours, A has 500 liters and B has 200 liters. The gap is 300 liters.",
+      "kind": "example",
+      "pic": {
+        "kind": "plane",
+        "x": 6,
+        "y": 6,
+        "sx": 2,
+        "sy": 100,
+        "lns": [
+          {
+            "p": [
+              [
+                0,
+                600
+              ],
+              [
+                12,
+                0
+              ]
+            ],
+            "n": "A"
+          },
+          {
+            "p": [
+              [
+                0,
+                150
+              ],
+              [
+                12,
+                450
+              ]
+            ],
+            "n": "B"
+          }
+        ],
+        "xl": "hours",
+        "yl": "liters"
+      }
+    },
+    {
+      "heading": "Example 2: Where are they equal?",
+      "text": "The lines cross after 6 hours. Then both tanks have the same amount, 300 liters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: How fast does the gap change?",
+      "text": "Tank A loses 50 liters an hour, and tank B gains 25 liters an hour. So the gap gets 75 liters smaller in each hour. Add the two changes, because they go against each other.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Both grow",
+      "text": "Club A gains $70 a day, and club B gains $30. Both go up, so subtract: the gap changes by 70 − 30 = 40 dollars a day.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: After the crossing point",
+      "text": "The clubs are equal on day 100. On day 110, club A is 10 × 40 = 400 dollars ahead. Count only the days after the crossing point, because the gap was 0 there.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Who has more, and when?",
+      "text": "Before the crossing point, the line that is higher on the left has more. After it, the other one has more. At the crossing point, they change places.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Wait for a new gap",
+      "text": "At the start, kite A is 42 m higher than kite B. After 7 minutes, they are at the same height. Their speeds stay the same. After how many minutes is B 78 m higher than A?\n1. In 7 minutes the gap falls from 42 m to 0. So it changes by 42 ÷ 7 = 6 m a minute.\n2. After that it grows at the same rate, but now B is higher.\n3. 78 ÷ 6 = 13, so it takes 13 more minutes.\n4. Together: 7 + 13 = 20 minutes.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "One space on an axis can stand for 2, 25 or 100. Read the numbers before you subtract.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Calculate both values for your time. Is the difference the gap that you need?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Crossing point: gap 0.\n- The gap changes by the difference of the two rates.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -531,11 +614,94 @@
     "intro": [
       {
         "heading": "Two stories, two lines",
-        "text": "Each line tells a story: where it starts and how much it changes for each step. Where the lines cross, both are equal. Before and after that, the gap between them tells how much more one has. The gap changes by the same amount in each step: the difference of the two rates. So you can also work out the gap past the edge of the picture. Always read on the axes what one space stands for."
+        "text": "Each line tells a story: where it starts, and how much it changes for each step. Where the lines cross, both are equal.\nThe **gap** between the lines tells how much more one has than the other. It changes by the same amount in each step."
       },
       {
-        "heading": "Example",
-        "text": "A gains 70 dollars a day, and B gains 30. They are equal on day 100. Ten days later, the gap is 10 times 40 dollars: **$400**."
+        "heading": "Example 1: Read the gap",
+        "text": "Water tank A and water tank B are in this graph. After 2 hours, A has 100 gallons and B has 40 gallons. The gap is 60 gallons.",
+        "kind": "example",
+        "pic": {
+          "kind": "plane",
+          "x": 6,
+          "y": 6,
+          "sx": 2,
+          "sy": 20,
+          "lns": [
+            {
+              "p": [
+                [
+                  0,
+                  120
+                ],
+                [
+                  12,
+                  0
+                ]
+              ],
+              "n": "A"
+            },
+            {
+              "p": [
+                [
+                  0,
+                  30
+                ],
+                [
+                  12,
+                  90
+                ]
+              ],
+              "n": "B"
+            }
+          ],
+          "xl": "hours",
+          "yl": "gallons"
+        }
+      },
+      {
+        "heading": "Example 2: Where are they equal?",
+        "text": "The lines cross after 6 hours. Then both tanks have the same amount, 60 gallons.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: How fast does the gap change?",
+        "text": "Tank A loses 10 gallons an hour, and tank B gains 5 gallons an hour. So the gap gets 15 gallons smaller in each hour. Add the two changes, because they go against each other.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: Both grow",
+        "text": "Club A gains $70 a day, and club B gains $30. Both go up, so subtract: the gap changes by 70 − 30 = 40 dollars a day.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: After the crossing point",
+        "text": "The clubs are equal on day 100. On day 110, club A is 10 × 40 = 400 dollars ahead. Count only the days after the crossing point, because the gap was 0 there.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 6: Who has more, and when?",
+        "text": "Before the crossing point, the line that is higher on the left has more. After it, the other one has more. At the crossing point, they change places.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 7: Wait for a new gap",
+        "text": "At the start, kite A is 140 ft higher than kite B. After 7 minutes, they are at the same height. Their speeds stay the same. After how many minutes is B 260 ft higher than A?\n1. In 7 minutes the gap falls from 140 ft to 0. So it changes by 140 ÷ 7 = 20 ft a minute.\n2. After that it grows at the same rate, but now B is higher.\n3. 260 ÷ 20 = 13, so it takes 13 more minutes.\n4. Together: 7 + 13 = 20 minutes.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "One space on an axis can stand for 2, 25 or 100. Read the numbers before you subtract.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Calculate both values for your time. Is the difference the gap that you need?",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Crossing point: gap 0.\n- The gap changes by the difference of the two rates.",
+        "kind": "sum"
       }
     ],
     "sets": [

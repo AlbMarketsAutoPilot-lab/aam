@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "What is left at the end?",
-      "text": "Solve a system, and look at what is left. If the letters are gone and the rest is true, such as 700 = 700, every point of the line is a solution. If the rest is false, such as 700 = 900, there is no solution. You can see this without solving, too. If one equation is a multiple of the other one on both sides, they are the same line. If only the left side is a multiple, the lines are parallel. In all other cases there is one solution."
+      "text": "Solve a system and look at what is left:\n- A number for a letter, such as x = 4: **one solution**.\n- The letters are gone, and the rest is **false**, such as 70 = 90: **no solution**.\n- The letters are gone, and the rest is **true**, such as 70 = 70: **infinitely many solutions**."
     },
     {
-      "heading": "Example",
-      "text": "2x + 3y = 100 and 20x + 30y = 700: the left side is 10 times as large, the right side is not. **No solution**."
+      "heading": "Example 1: No solution",
+      "text": "y = 20x + 30 and 20x − y = 50. Put the first into the second: 20x − (20x + 30) = 50. That leaves −30 = 50, and this is false. The lines are parallel.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Infinitely many",
+      "text": "y = 20x + 30 and 20x − y = −30. Now −30 = −30 is left. This is always true. Every point of the line is a solution.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: 0 is a number",
+      "text": "If you get 15y = 0, the letter is not gone. y = 0 is one number, so there is exactly one solution.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: See it without solving",
+      "text": "20x + 30y = 10 and 40x + 60y = 20. The second equation is 2 times the first one, on **both** sides. So it is the same line. With 70 on the right side instead of 20, only the left side fits: the lines are parallel.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Two orders",
+      "text": "3 pens and 2 pads cost $11. 6 pens and 4 pads cost $22. The second order is 2 times the first one. So it tells nothing new, and many pairs of prices fit.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Choose a number",
+      "text": "For which c are 12x − 18y = 30 and 20x − 30y = c the same line? From 12 to 20, the factor is 5/3. So c = 30 × 5/3 = 50.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: The letter is in both equations",
+      "text": "For which k does the system A: 20x + ky = 10 and B: kx + 45y = 15 have infinitely many solutions?\n1. B must be a multiple of A. The right sides give the factor: 15 ÷ 10 = 3/2.\n2. For x: k = 3/2 × 20 = 30.\n3. For y: 3/2 × 30 = 45. It fits, too.\n4. With k = −30, the left sides would also be multiples, but the factor would be −3/2. Then the right side would have to be −15, so there is no solution.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "If only the left side is a multiple, the lines are parallel, not equal.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Compare all three numbers: in front of x, in front of y, and on the right side.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- False at the end: none. True at the end: infinitely many.",
+      "kind": "sum"
     }
   ],
   "sets": [

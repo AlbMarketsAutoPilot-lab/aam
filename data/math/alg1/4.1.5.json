@@ -7,11 +7,125 @@
   "intro": [
     {
       "heading": "From the picture to the equations",
-      "text": "For each line, find two points on the grid. The slope is the change of y divided by the change of x. The y-intercept is where the line crosses the y-axis. This gives y = mx + b. For the form ax + by = c, bring x to the left side. A vertical line is x = a number, and a horizontal line is y = a number. Test your equations with the crossing point: it must fit both."
+      "text": "For each line in the picture:\n1. Read the y-intercept b.\n2. Find a second point on the grid, and calculate the slope m.\n3. Write y = mx + b.\nA vertical line is x = a number, and a horizontal line is y = a number."
     },
     {
-      "heading": "Example",
-      "text": "A line goes through (0, 100) and (10, 400): the slope is 300/10, which is 30. **y = 30x + 100**, or 30x − y = −100."
+      "heading": "Example 1: Two lines",
+      "text": "Line A goes through (0, 2) and (2, −2). Its slope is −4/2 = −2, so A is y = −2x + 2. Line B goes through (0, −1) and (2, 3). Its slope is 4/2 = 2, so B is y = 2x − 1.",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 3,
+        "pts": [],
+        "lns": [
+          {
+            "p": [
+              [
+                0,
+                2
+              ],
+              [
+                2,
+                -2
+              ]
+            ],
+            "n": "A"
+          },
+          {
+            "p": [
+              [
+                0,
+                -1
+              ],
+              [
+                2,
+                3
+              ]
+            ],
+            "n": "B"
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: The form ax + by = c",
+      "text": "Write y = −2x + 2 with x on the left side: 2x + y = 2. And y = 3/4 x − 2 becomes 4y = 3x − 8, so 3x − 4y = 8.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A vertical line",
+      "text": "All points of a line have the x-coordinate −4. So its equation is x = −4. It has no y-intercept.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: The y-intercept is a fraction",
+      "text": "A line goes through (1, 3) and (4, 1). The slope is −2/3. Put in the first point: 3 = −2/3 + b, so b = 11/3. The line is y = −2/3 x + 11/3, or 2x + 3y = 11.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Test an equation",
+      "text": "Does 5x − 2y = 1 belong to a line through (1, 2) and (3, 7)? 5 − 4 = 1 and 15 − 14 = 1. Yes, both points fit.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Another system, the same solution",
+      "text": "Two lines cross at (20, 30). Every other line through (20, 30) makes a system with the same solution, for example x + y = 50 or y = x + 10.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Use the crossing point",
+      "text": "In this picture, line A is ax + 20y = 70 and line B is 20x + by = 10. What is a + b?\n1. Both lines go through (3, 2), so this point fits both equations.\n2. In A: 3a + 40 = 70, so a = 10.\n3. In B: 60 + 2b = 10, so b = −25.\n4. a + b = 10 − 25 = −15.",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 3,
+        "pts": [],
+        "lns": [
+          {
+            "p": [
+              [
+                1,
+                3
+              ],
+              [
+                5,
+                1
+              ]
+            ],
+            "n": "A"
+          },
+          {
+            "p": [
+              [
+                -2,
+                -2
+              ],
+              [
+                3,
+                2
+              ]
+            ],
+            "n": "B"
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Watch out",
+      "text": "One point is enough only if there is **one** unknown number. To find a whole line, you need two points.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put the crossing point into both of your equations.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- y-intercept and slope give y = mx + b.\n- The crossing point fits both equations.",
+      "kind": "sum"
     }
   ],
   "sets": [

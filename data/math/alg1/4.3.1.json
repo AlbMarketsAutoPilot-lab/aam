@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "Make a letter disappear",
-      "text": "First write both equations in the same order: x, y, then the number. If a letter has the same number in front in both, subtract. If the numbers are opposites, add. If they are different, multiply the equations by whole numbers first, so that you reach their least common multiple. Multiply every part, also the right side. Decimals disappear if you multiply by 10 or 100. The answer can be a fraction."
+      "text": "**Elimination** means: add or subtract the two equations so that one letter disappears.\n1. Write both equations in the same order: x, y, number.\n2. If a letter has the same number in front in both, subtract. If the numbers are opposites, add.\n3. If not, multiply one or both equations first. Multiply **every** part."
     },
     {
-      "heading": "Example",
-      "text": "x + 2y = 900 and x + y = 500: subtract, and y = 400 is left. Then x is **100**."
+      "heading": "Example 1: Subtract",
+      "text": "50x + 20y = 190 and 50x + 10y = 170. Subtract: 10y = 20, so y = 2. Then 50x = 150 and x = 3.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Add",
+      "text": "30x + 11y = 82 and 20x − 11y = 18. Add: 50x = 100, so x = 2. Then 11y = 22, and y = 2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Put them in order first",
+      "text": "30x = 10y + 50 and 20y = 140 − 30x. In order: 30x − 10y = 50 and 30x + 20y = 140. Subtract the first from the second: 30y = 90, so y = 3.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Multiply one equation",
+      "text": "10x + 3y = 46 and 15x + y = 62. Multiply the second one by 3: 45x + 3y = 186. Subtract the first one: 35x = 140, so x = 4. Then y = 2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The least common multiple",
+      "text": "12x + 14y = 50 and 18x − 10y = 44. The least common multiple of 12 and 18 is 36. So multiply the first equation by 3 and the second one by 2. Then x disappears when you subtract.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Decimals",
+      "text": "0.3x + 0.7y = 4.4. Multiply everything by 10 first: 3x + 7y = 44. Now go on as before.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: The sum at once",
+      "text": "What is x + y? A: 12x + 13y = 88 and B: 13x + 12y = 87.\n1. Look at the numbers in front: 12 and 13 in A, 13 and 12 in B.\n2. Add both equations: 25x + 25y = 175.\n3. Divide by 25: x + y = 7. You do not need x and y alone.\n4. If you subtract A from B, you get x − y = −1. So x = 3 and y = 4, and the sum is 7.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "When you subtract, subtract the **whole** equation. −10y − 20y is −30y, and −10y − (−20y) is 10y.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put your pair into both equations of the beginning, not only into the last line.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Equal numbers: subtract. Opposite numbers: add.\n- Multiply every part, also the right side.",
+      "kind": "sum"
     }
   ],
   "sets": [

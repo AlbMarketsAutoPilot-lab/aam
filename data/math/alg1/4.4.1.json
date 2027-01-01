@@ -7,11 +7,121 @@
   "intro": [
     {
       "heading": "Half of the plane",
-      "text": "The solutions of an inequality with x and y are all points on one side of a line. First draw the boundary line, as if the sign were =. For < and >, the line is dashed, because its points do not count. For ≤ and ≥, it is solid. Then solve for y: y > … is above the line, and y < … is below it. Or test a point beside the line, such as (0, 0): if it fits, shade its side."
+      "text": "The solutions of an inequality with x and y are all the points on **one side** of a line.\n1. Draw the boundary line, as if the sign were =.\n2. For < and >, the line is **dashed**: its points do not count. For ≤ and ≥, it is **solid**.\n3. Shade one side. y > … is above the line, and y < … is below it."
     },
     {
-      "heading": "Example",
-      "text": "y ≥ 20x − 100: for (0, 0) this is 0 ≥ −100, which is true. So the line is **solid**, and the side of (0, 0) is shaded."
+      "heading": "Example 1: Above a dashed line",
+      "text": "y > x − 2. The boundary line goes through (0, −2) and (2, 0). It is dashed. y is greater, so shade above it.",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 3,
+        "pts": [],
+        "hp": [
+          {
+            "p": [
+              [
+                0,
+                -2
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "s": 1,
+            "d": 1
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: Below a solid line",
+      "text": "y ≤ −1/2 x + 1. The line goes through (0, 1) and (2, 0). It is solid, and the part below is shaded.",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 3,
+        "pts": [],
+        "hp": [
+          {
+            "p": [
+              [
+                0,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "s": -1
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Example 3: Use a test point",
+      "text": "Which side of 20x + 30y < 60 is shaded? Test (0, 0), because it is easy: 0 + 0 < 60 is true. So shade the side of (0, 0).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Solve for y first",
+      "text": "30x − 10y < 70. Subtract 30x: −10y < −30x + 70. Divide by −10 and turn the sign around: y > 3x − 7. So shade above the dashed line.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Only one letter",
+      "text": "−20x + 10 ≥ 50. So −20x ≥ 40, and x ≤ −2. The line is vertical and solid, and the left side is shaded.",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 3,
+        "pts": [],
+        "hp": [
+          {
+            "p": [
+              [
+                -2,
+                0
+              ],
+              [
+                -2,
+                1
+              ]
+            ],
+            "s": -1
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Example 6: A number on the boundary",
+      "text": "(10, −4) is on the boundary line of 7x + ky ≤ 30. There, both sides are equal: 70 − 4k = 30. So 4k = 40, and k = 10.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: The line goes through two points",
+      "text": "The boundary line of ax − 20y > c goes through (4, 3) and (6, 8). What is a + c?\n1. On the boundary line, both sides are equal. So 4a − 60 = c and 6a − 160 = c.\n2. Set them equal: 4a − 60 = 6a − 160. So 100 = 2a and a = 50.\n3. c = 200 − 60 = 140. Check: 300 − 160 = 140.\n4. a + c = 50 + 140 = 190.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "\"Greater\" is above only if **y** stands alone on the left side. In ax + by > c, test a point.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Take a point of the shaded side and put it into the inequality.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Dashed: < and >. Solid: ≤ and ≥.\n- Test (0, 0), if it is not on the line.",
+      "kind": "sum"
     }
   ],
   "sets": [

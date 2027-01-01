@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "Cross, parallel or the same",
-      "text": "Two lines can cross once, never, or be the same line. So a system has one solution, no solution or infinitely many. Look at the slopes. If they are different, the lines cross, maybe far outside of the picture. If they are equal, look at the y-intercepts: different ones mean parallel lines, equal ones mean one line. Solve each equation for y to see both numbers. For three lines, a solution must lie on all three."
+      "text": "Two lines can lie to each other in three ways:\n- They **cross once**: one solution. Their slopes are different.\n- They are **parallel**: no solution. The slopes are equal, but the y-intercepts are not.\n- They are **the same line**: infinitely many solutions. Slopes and y-intercepts are equal.\nSo solve each equation for y, and compare both numbers."
     },
     {
-      "heading": "Example",
-      "text": "y = 50x + 100 and 2y = 100x + 700: the second one is y = 50x + 350. **Same slope, other y-intercept: no solution**."
+      "heading": "Example 1: One solution",
+      "text": "y = 50x + 10 and y = −20x + 80. The slopes 50 and −20 are different. So the lines cross exactly once, maybe outside of your picture.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: No solution",
+      "text": "y = 50x + 10 and 2y = 100x + 70. The second one is y = 50x + 35. Same slope, other y-intercept: the lines are parallel, and there is no solution.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Infinitely many",
+      "text": "y = 50x + 10 and 3y = 150x + 30. The second one is y = 50x + 10, too. It is the same line, so every point of it is a solution.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Lines through points",
+      "text": "A goes through (10, 20) and (30, 80), and B through (10, 50) and (20, 80). The slopes are 60/20 = 3 and 30/10 = 3. For x = 10, A has the height 20 and B has 50. So the lines are parallel.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Three lines",
+      "text": "For three lines, a solution must lie on **all three**. If the lines cross in three different points, there is no solution for all of them.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Past the picture",
+      "text": "y = 1/10 x + 5 and y = 1/5 x + 1 do not cross in a small picture. But the slopes are different. 1/10 x + 5 = 1/5 x + 1 gives x = 40. So there is one solution, far on the right.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Make two lines parallel",
+      "text": "Line A is 30x − 10y = 70. Line B goes through (4, 11) and (9, k). For which k is there no solution?\n1. Solve A for y: y = 3x − 7. Its slope is 3.\n2. There is no solution if B has the same slope and is another line.\n3. From (4, 11) to (9, k), x changes by 5. So y must change by 15, and k = 26.\n4. Is (4, 11) on A? 3 × 4 − 7 = 5, not 11. So they are two lines.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "\"Exactly two solutions\" is never possible. Two straight lines cannot cross twice.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "If you find equal slopes, always look at the y-intercepts, too.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Different slopes: one solution.\n- Equal slopes: none or infinitely many.",
+      "kind": "sum"
     }
   ],
   "sets": [

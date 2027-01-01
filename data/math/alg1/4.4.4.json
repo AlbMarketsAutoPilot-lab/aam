@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "True or false?",
-      "text": "To test a point, put its x and y into the inequality, and compare the two sides. If the statement is true, the point is a solution. If both sides are equal, the point is on the boundary line: then ≤ and ≥ are true, but < and > are false. A test point also shows which side to shade. It must not lie on the line itself. If a coordinate is missing, put in the other one and solve the inequality."
+      "text": "To test a point, put its x and y into the inequality and compare both sides.\n- The statement is true: the point **is a solution**.\n- Both sides are equal: the point is **on the boundary line**. Then ≤ and ≥ are true, but < and > are false."
     },
     {
-      "heading": "Example",
-      "text": "Test (100, 20) in x − 3y > 40: the left side is 100 − 60, which is 40. 40 > 40 is **false**, so the point is no solution."
+      "heading": "Example 1: Test a point",
+      "text": "Is (20, −3) a solution of 2x + 5y > 11? 40 − 15 = 25, and 25 > 11 is true. Yes.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: On the line",
+      "text": "Is (10, 2) a solution of x − 3y > 4? 10 − 6 = 4, and 4 > 4 is false. No. But it would be a solution of x − 3y ≥ 4.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: y stands alone",
+      "text": "Is (−30, 50) a solution of y < −2x − 10? The right side is 60 − 10 = 50. 50 < 50 is false. So it is not a solution.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A good test point",
+      "text": "(0, 0) is the easiest test point. But for 30x − 70y < 0, the boundary line goes through (0, 0). Then you need another point, such as (1, 0): 30 < 0 is false, so its side is not shaded.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A coordinate is missing",
+      "text": "(k, 20) satisfies 3x − y ≤ 40. So 3k − 20 ≤ 40, then 3k ≤ 60 and k ≤ 20. The greatest k is 20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Count the pairs",
+      "text": "How many pairs of positive whole numbers satisfy 10x + 20y < 70? For y = 1, x can be 1, 2, 3, 4: that is 4 pairs. For y = 2, x can be 1 or 2. For y = 3, no x is left. Together there are 6 pairs.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: The letter is in both coordinates",
+      "text": "(k, 3k − 10) satisfies 20x − 10y > −45. What is the greatest integer that k can be?\n1. Put the point in: 20k − 10(3k − 10) > −45.\n2. Multiply out: 20k − 30k + 100 > −45, so −10k > −145.\n3. Divide by −10 and turn the sign around: k < 14.5.\n4. The greatest integer is 14. Check: −140 > −145 is true, but for 15, −150 > −145 is false.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Two negative numbers: −7 is greater than −9. Use a number line if you are not sure.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Test the next integer, too. It must not fit.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Put in both numbers, and compare.\n- On the line: ≤ and ≥ yes, < and > no.",
+      "kind": "sum"
     }
   ],
   "sets": [

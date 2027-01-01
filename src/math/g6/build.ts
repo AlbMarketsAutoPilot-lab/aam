@@ -13,7 +13,9 @@ export const builder = <K extends string>(p: Omit<Parameters<typeof b5<K>>[0], "
 
 /** A text for both unit systems: "{12|15} {meters|yards}" is the Metric and the US text. */
 export const side2 = (t: string, us: boolean) => t.replace(/\{([^{}|]*)\|([^{}|]*)\}/g, (_, m: string, u: string) => (us ? u : m));
-export const duo = (t: string, pics: Record<string, CountPic> = {}): [IntroPart[], IntroPart[]] => [lesson(side2(t, false), pics), lesson(side2(t, true), pics)];
+export const duo = (t: string, pics: Record<string, CountPic> = {}): [IntroPart[], IntroPart[]] => [lesson(side2(t, false), only(pics, "M: ", "US: ")), lesson(side2(t, true), only(pics, "US: ", "M: "))];
+/** a picture with a heading "M: …" or "US: …" is only for this version */
+const only = (pics: Record<string, CountPic>, own: string, other: string) => Object.fromEntries(Object.entries(pics).filter(([k]) => !k.startsWith(other)).map(([k, p]) => [k.startsWith(own) ? k.slice(own.length) : k, p]));
 /** the same inside a question, by the version made now */
 export const su = (t: string) => side2(t, sys.us);
 

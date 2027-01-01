@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "Put an expression in",
-      "text": "Substitution means: replace a letter by an expression with the same value. If no letter stands alone, solve one equation for a letter first. Choose one with 1 or −1 in front. Write the expression in parentheses, because the number in front multiplies all of it. Then solve for the letter that is left, and use it to find the other one. You can also put in a whole piece, such as 3y, if both equations have it."
+      "text": "**Substitution** means: replace a letter by an expression with the same value.\n1. Solve one equation for a letter. Choose one with 1 or −1 in front of it.\n2. Put the expression, in parentheses, into the other equation.\n3. Solve for the letter that is left.\n4. Use it to find the other letter."
     },
     {
-      "heading": "Example",
-      "text": "x + y = 700 and 3x + 2y = 1,600: y = 700 − x, so 3x + 2(700 − x) = 1,600. This gives **x = 200, y = 500**."
+      "heading": "Example 1: y stands alone",
+      "text": "y = x + 20 and 3x + y = 100. Put x + 20 in place of y: 3x + (x + 20) = 100. So 4x = 80, x = 20 and y = 40.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Solve for a letter first",
+      "text": "x + y = 70 and 3x + 2y = 160. From the first one, y = 70 − x. Then 3x + 2(70 − x) = 160. So x + 140 = 160, x = 20 and y = 50.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Why parentheses?",
+      "text": "In Example 2, the 2 multiplies all of 70 − x: 2 × 70 and 2 × (−x). Without parentheses, you would write 2 × 70 − x, and that is wrong.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Put in a whole piece",
+      "text": "4y = 7x − 10 and 2x + 4y = 80. Both have 4y. So write 2x + (7x − 10) = 80. Then 9x = 90 and x = 10. And 4y = 60, so y = 15.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The answer is a fraction",
+      "text": "y = 4x + 1 and 2x + 3y = 20. 2x + 12x + 3 = 20, so 14x = 17 and x = 17/14. That is fine. Not every solution is a whole number.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Three letters",
+      "text": "y = 2x, z = y + 5 and x + y + z = 55. Write everything with x: z = 2x + 5. So x + 2x + 2x + 5 = 55, then 5x = 50. So x = 10, y = 20 and z = 25.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: A fact instead of a number",
+      "text": "In the solution of y = 11x − 46 and 10x + 20y = k, y is 4 greater than x. Which number is k?\n1. The fact says y = x + 4.\n2. Put it into the first equation: x + 4 = 11x − 46. So 50 = 10x and x = 5.\n3. Then y = 9. Check: 55 − 46 = 9.\n4. In the second equation: k = 10 × 5 + 20 × 9 = 50 + 180 = 230.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Put the expression into the **other** equation. If you put it into the same one, you only get something like 20 = 20.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put x and y into both equations at the end.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Solve for a letter, put it in with parentheses, solve, go back.",
+      "kind": "sum"
     }
   ],
   "sets": [

@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "Every condition counts",
-      "text": "A point solves a system of inequalities only if every inequality is true for it. Put x and y into each one. If a point lies on a boundary line, look at the sign: ≤ and ≥ allow it, < and > do not. One dashed line is enough to leave out the corner of a region. In a story, each condition is one inequality, such as a limit of time and a goal for money. A good plan fits both."
+      "text": "A point solves a system of inequalities only if **every** inequality is true for it. Put x and y into each one.\nIf a point lies on a boundary line, look at the sign: ≤ and ≥ allow it, < and > do not."
     },
     {
-      "heading": "Example",
-      "text": "x + y ≤ 100 and y > 60: for (40, 60), the sum is 100, which is allowed. But 60 > 60 is false: **(40, 60) is no solution**."
+      "heading": "Example 1: Both are true",
+      "text": "Test (30, 20) in x + y ≤ 60 and y > 10. 30 + 20 = 50, and 50 ≤ 60 is true. 20 > 10 is true. So it is a solution.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: One is false",
+      "text": "Test (40, 10) in the same system. 50 ≤ 60 is true, but 10 > 10 is false. So it is not a solution.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: On a solid line",
+      "text": "Test (30, 30). 60 ≤ 60 is true, and 30 > 10 is true. The point lies on the solid line, and that is allowed.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: The corner",
+      "text": "The corner of this system is (50, 10). It lies on the dashed line y = 10. So it is not a solution. One dashed line is enough to leave out the corner.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A story",
+      "text": "You work x hours for $15 and y hours for $20 an hour. You have at most 16 hours and want at least $260: x + y ≤ 16 and 15x + 20y ≥ 260. Is 8 and 7 a good plan? 15 hours are fine, and 120 + 140 = 260 dollars are enough. Yes.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A letter",
+      "text": "(k, 50) solves x + y < 90 and x > 15. So k < 40 and k > 15. The integers from 16 to 39 fit.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Count the points",
+      "text": "How many points with two integer coordinates solve A: x > 20, B: y ≥ 30 and C: x + y ≤ 53?\n1. The least x is 21, because 20 itself is not allowed. The least y is 30.\n2. For x = 21, y can be 30, 31 or 32: 3 points.\n3. For x = 22, y can be 30 or 31: 2 points. For x = 23, only y = 30: 1 point.\n4. For x = 24, no y is left. Together there are 3 + 2 + 1 = 6 points.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A point that solves one inequality is not a solution of the system yet.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Write \"true\" or \"false\" behind each inequality. You need only \"true\".",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- All inequalities must be true.\n- On a line: look at its sign.",
+      "kind": "sum"
     }
   ],
   "sets": [

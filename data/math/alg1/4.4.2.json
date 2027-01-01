@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "Limits in words",
-      "text": "\"At most\" and \"no more than\" mean ≤. \"At least\" means ≥. \"Less than\" and \"more than\" leave the limit itself out. Multiply each number of things by its price, weight or time, and add. If a part of the limit is already used, subtract it. All parts must have the same unit, for example minutes. For \"at least 5 times as many x as y\", test with small numbers: x is the larger one, so x ≥ 5y."
+      "text": "Some words tell which sign you need:\n- \"at most\", \"no more than\": **≤**\n- \"at least\": **≥**\n- \"less than\", \"under\": **<**\n- \"more than\", \"over\": **>**\nMultiply each number of things by its price, weight or time, and add."
     },
     {
-      "heading": "Example",
-      "text": "x tickets for $70 and y tickets for $90 bring at least $8,000: **70x + 90y ≥ 8,000**."
+      "heading": "Example 1: A goal",
+      "text": "Tickets cost $70 and $90. The income should be at least $8,000: 70x + 90y ≥ 8,000.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A part is used already",
+      "text": "A van can carry at most 900 kg. The driver weighs 80 kg. Boxes weigh 20 kg and crates 35 kg. So 20x + 35y + 80 ≤ 900, and 20x + 35y ≤ 820.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The same unit everywhere",
+      "text": "A lap takes 4 minutes, and a break takes 90 seconds. All of it takes at most half an hour. In seconds: 240x + 90y ≤ 1,800.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: How many times as many?",
+      "text": "There must be at least 9 times as many glasses as jugs. Glasses are g and jugs are j: g ≥ 9j. Test it with 1 jug: then at least 9 glasses.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Is this plan possible?",
+      "text": "A wall of 12 m holds shelves of 1.5 m and tables of 2 m: 1.5x + 2y ≤ 12. 4 shelves and 3 tables: 6 + 6 = 12. That is exactly the limit, so it is possible.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: The greatest number",
+      "text": "You have $95. A book costs $14, and a pen costs $4. You buy 5 books for $70. How many pens can you add? 4y ≤ 25, so y ≤ 6.25. Pens come in whole numbers: 6.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: One thing brings others with it",
+      "text": "A lift can carry at most 1,000 kg. 110 kg are on it already. Motors weigh 75 kg each, and for every motor, 5 batteries of 9 kg must come along. How many motors fit?\n1. One motor with its batteries weighs 75 + 45 = 120 kg.\n2. 1,000 − 110 = 890 kg are left.\n3. 120x ≤ 890. 7 × 120 = 840 fits, and 8 × 120 = 960 does not.\n4. So 7 motors fit.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "\"At least\" does not mean \"less\". It means: this number or more, so ≥.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put small numbers into your inequality. Does it say the same as the story?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Price × number for each kind, then add.\n- Subtract what is used already, and use only one unit.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -150,11 +196,57 @@
     "intro": [
       {
         "heading": "Limits in words",
-        "text": "\"At most\" and \"no more than\" mean ≤. \"At least\" means ≥. \"Less than\" and \"more than\" leave the limit itself out. Multiply each number of things by its price, weight or time, and add. If a part of the limit is already used, subtract it. All parts must have the same unit, for example minutes. For \"at least 5 times as many x as y\", test with small numbers: x is the larger one, so x ≥ 5y."
+        "text": "Some words tell which sign you need:\n- \"at most\", \"no more than\": **≤**\n- \"at least\": **≥**\n- \"less than\", \"under\": **<**\n- \"more than\", \"over\": **>**\nMultiply each number of things by its price, weight or time, and add."
       },
       {
-        "heading": "Example",
-        "text": "x tickets for $70 and y tickets for $90 bring at least $8,000: **70x + 90y ≥ 8,000**."
+        "heading": "Example 1: A goal",
+        "text": "Tickets cost $70 and $90. The income should be at least $8,000: 70x + 90y ≥ 8,000.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: A part is used already",
+        "text": "A van can carry at most 2,100 lb. The driver weighs 170 lb. Boxes weigh 45 lb and crates 80 lb. So 45x + 80y + 170 ≤ 2,100, and 45x + 80y ≤ 1,930.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: The same unit everywhere",
+        "text": "A lap takes 4 minutes, and a break takes 90 seconds. All of it takes at most half an hour. In seconds: 240x + 90y ≤ 1,800.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: How many times as many?",
+        "text": "There must be at least 9 times as many glasses as jugs. Glasses are g and jugs are j: g ≥ 9j. Test it with 1 jug: then at least 9 glasses.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: Is this plan possible?",
+        "text": "A wall of 40 ft holds shelves of 5 ft and tables of 7 ft: 5x + 7y ≤ 40. 4 shelves and 3 tables: 20 + 21 = 41. That is 1 ft too much, so it is not possible.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 6: The greatest number",
+        "text": "You have $95. A book costs $14, and a pen costs $4. You buy 5 books for $70. How many pens can you add? 4y ≤ 25, so y ≤ 6.25. Pens come in whole numbers: 6.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 7: One thing brings others with it",
+        "text": "A lift can carry at most 2,300 lb. 260 lb are on it already. Motors weigh 160 lb each, and for every motor, 5 batteries of 20 lb must come along. How many motors fit?\n1. One motor with its batteries weighs 160 + 100 = 260 lb.\n2. 2,300 − 260 = 2,040 lb are left.\n3. 260x ≤ 2,040. 7 × 260 = 1,820 fits, and 8 × 260 = 2,080 does not.\n4. So 7 motors fit.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "\"At least\" does not mean \"less\". It means: this number or more, so ≥.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Put small numbers into your inequality. Does it say the same as the story?",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Price × number for each kind, then add.\n- Subtract what is used already, and use only one unit.",
+        "kind": "sum"
       }
     ],
     "sets": [

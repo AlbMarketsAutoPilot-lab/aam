@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "It must fit everywhere",
-      "text": "A pair (x, y) solves a system only if it makes every equation true. Put x and y into each equation, with parentheses around negative numbers. One equation that fails is enough to say no. If a pair has a letter, such as (k, k + 2), put it in the same way, and solve for the letter. A pair that solves A and B also solves their sum. And if two different pairs solve both linear equations, both belong to the same line."
+      "text": "A pair (x, y) is a solution of a system only if it makes **every** equation true. Put x and y into each equation. One equation that fails is enough to say no."
     },
     {
-      "heading": "Example",
-      "text": "x + y = 500 and x − y = 100: for (300, 200) both are true. For (400, 100), only the first one is. **(300, 200) is the solution**."
+      "heading": "Example 1: It fits",
+      "text": "Is (30, 20) a solution of x + y = 50 and x − y = 10? 30 + 20 = 50 is true, and 30 − 20 = 10 is true. Yes.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: It does not fit",
+      "text": "Is (40, 10) a solution of the same system? 40 + 10 = 50 is true, but 40 − 10 = 30, not 10. No. It solves only the first equation.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Negative numbers",
+      "text": "Test (−20, 11) in 2x + 3y = −7. Use parentheses: 2 × (−20) + 3 × 11 = −40 + 33 = −7. It is true.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A letter in the pair",
+      "text": "(k, k + 5) solves 20x − 10y = 60. Put it in: 20k − 10(k + 5) = 60. So 10k − 50 = 60, and k = 11. The pair is (11, 16).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Two pairs",
+      "text": "Two different pairs solve both equations of a system. Then both lines go through the same two points. So they are one line, and there are infinitely many solutions.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Add two equations",
+      "text": "(30, 20) solves x + y = 50 and x − y = 10. Then it also solves their sum, 2x = 60. And it solves 3 times the first one plus the second one: 4x + 2y = 160.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: The numbers of the system are missing",
+      "text": "(10, −3) is the solution of A: ax + 12y = 74 and B: 15x + by = 129. What is a + b?\n1. Put the pair into A: 10a + 12 × (−3) = 74. So 10a − 36 = 74, then 10a = 110 and a = 11.\n2. Put the pair into B: 150 − 3b = 129. So −3b = −21 and b = 7.\n3. a + b = 11 + 7 = 18.\n4. Check B: 15 × 10 + 7 × (−3) = 150 − 21 = 129.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not stop after the first equation. Also, x comes first in a pair.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Write the calculation with parentheses around every negative number.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- All equations must be true.\n- A pair with a letter: put it in, and solve for the letter.",
+      "kind": "sum"
     }
   ],
   "sets": [

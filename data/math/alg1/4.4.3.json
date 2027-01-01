@@ -7,11 +7,121 @@
   "intro": [
     {
       "heading": "Read the shaded side",
-      "text": "Find the equation of the boundary line first, from its y-intercept and its slope. Then look at the line: dashed means < or >, solid means ≤ or ≥. The shaded side tells the direction. If the part above the line is shaded, y is greater. For the form ax + by, test a point of the shaded side to find the sign, because the sign can be the other way around there. For a vertical line, right means that x is greater."
+      "text": "1. Find the equation of the boundary line: the y-intercept and the slope.\n2. Is the line dashed or solid? Dashed means < or >, and solid means ≤ or ≥.\n3. Which side is shaded? Above means that y is greater. Below means that y is less."
     },
     {
-      "heading": "Example",
-      "text": "The boundary line is y = 10x + 50, it is solid, and the part below is shaded: **y ≤ 10x + 50**."
+      "heading": "Example 1: Below a solid line",
+      "text": "The line goes through (0, 2) and (3, 1). Its slope is −1/3. It is solid, and the part below is shaded: y ≤ −1/3 x + 2.",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 3,
+        "pts": [],
+        "hp": [
+          {
+            "p": [
+              [
+                0,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            "s": -1
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: Above a dashed line",
+      "text": "The line goes through (0, −3) and (1, 1). Its slope is 4. It is dashed, and the part above is shaded: y > 4x − 3.",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 3,
+        "pts": [],
+        "hp": [
+          {
+            "p": [
+              [
+                0,
+                -3
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "s": 1,
+            "d": 1
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Example 3: A vertical line",
+      "text": "A dashed vertical line goes through (4, 0), and the left part is shaded. All those points have an x less than 4: x < 4.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: The form ax + by",
+      "text": "The line is 50x − 20y = 30, it is solid, and (0, 0) is shaded. Test the point: 0 − 0 = 0, and 0 is less than 30. So the inequality is 50x − 20y ≤ 30.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The rest of the plane",
+      "text": "A graph shows y ≥ 7x + 20. Which points do **not** belong to it? The other side, without the line, because the solid line belongs to the graph. So y < 7x + 20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Only words",
+      "text": "A dashed line goes through (0, 50) and (10, 90), and (20, 30) is shaded. The slope is 4. On the line, x = 20 has the height 130. The point is at 30, so it is below: y < 4x + 50.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Move the whole graph",
+      "text": "This graph is moved 2 to the right. Which inequality does it show then?\n1. Read it first: the line goes through (0, −1) with the slope 3/2. It is solid, and the part above is shaded. So y ≥ 3/2 x − 1.\n2. The point (0, −1) moves to (2, −1). The slope, the line and the shading stay as they are.\n3. Put in the new point: −1 = 3/2 × 2 + b, so b = −4.\n4. The new inequality is y ≥ 3/2 x − 4.",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 3,
+        "pts": [],
+        "hp": [
+          {
+            "p": [
+              [
+                0,
+                -1
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            "s": 1
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Watch out",
+      "text": "In the form ax + by, \"greater\" is not always above. If b is negative, it is the other way around.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Choose a point of the shaded part and one of the other part. Only the first one may fit.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Line, kind of line, side: three things to read.",
+      "kind": "sum"
     }
   ],
   "sets": [

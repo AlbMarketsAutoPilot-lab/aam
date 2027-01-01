@@ -2,7 +2,8 @@
 // chapter has its file, set 1 is its generator with seed 1, and thousands of quizzes per chapter have 4 different
 // options with one right answer, worked out again here from the question's words and picture (one check file per
 // Topic in test/g8/).
-import { appendFileSync } from "node:fs";
+import { createHash } from "node:crypto";
+import { appendFileSync, existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { COURSE, loadChapter, questionsFor, type Question } from "../src/math/course";
 import { seeded } from "../src/math/gk";
@@ -69,6 +70,18 @@ const RUNS = Number(process.env.ALG1_RUNS ?? 2000);
 
 const kinds = (g: typeof G7) => kindsOfGrade(g.map((c) => ({ quiz: (r: () => number) => c.quiz(r).map(plain) })), seeded);
 
+/** The questions of Grades 7 and 8. Building them takes over a minute and never depends on Algebra 1, so KINDS_CACHE=<folder> keeps
+ * them in a file named after the code they come from (every file of src/math but Algebra 1's, and the helpers of the tests). */
+const belowKinds = (): Map<string, Set<string>> => {
+  const build = () => { const m = kinds(G8); for (const [k, v] of kinds(G7)) { if (!m.has(k)) m.set(k, new Set()); for (const x of v) m.get(k)!.add(x); } return m; };
+  const dir = process.env.KINDS_CACHE; if (!dir) return build();
+  const h = createHash("sha1");
+  for (const d of ["src/math", "test"]) for (const f of (readdirSync(d, { recursive: true }) as string[]).sort()) if (f.endsWith(".ts") && !/alg1|^zz-/.test(f)) h.update(f).update(readFileSync(`${d}/${f}`));
+  const file = `${dir}/kinds-${h.digest("hex")}.json`;
+  if (existsSync(file)) return new Map((JSON.parse(readFileSync(file, "utf8")) as [string, string[]][]).map(([k, v]) => [k, new Set(v)]));
+  const m = build(); writeFileSync(file, JSON.stringify([...m].map(([k, v]) => [k, [...v]]))); return m;
+};
+
 describe("Algebra 1 chapters", () => {
   it("every chapter has its file, set 1 is its generator with seed 1", () => {
     const a1 = COURSE.filter((e) => e.grade.id === "alg1");
@@ -85,8 +98,7 @@ describe("Algebra 1 chapters", () => {
   });
 
   it("thousands of quizzes per chapter: 4 different answers, one right (worked out again), no voice", () => {
-    const below = kinds(G8), g7 = kinds(G7), repeats = new Set<string>(), rules = new Set<string>();
-    for (const [k, v] of g7) { if (!below.has(k)) below.set(k, new Set()); for (const x of v) below.get(k)!.add(x); }
+    const below = belowKinds(), repeats = new Set<string>(), rules = new Set<string>();
     for (const c of CHECKED) {
       const all: Question[][] = [];
       const rnd = seeded(2026);

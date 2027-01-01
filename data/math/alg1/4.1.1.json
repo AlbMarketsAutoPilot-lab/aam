@@ -7,11 +7,91 @@
   "intro": [
     {
       "heading": "Where two graphs meet",
-      "text": "The solution of a system is the point that lies on both lines. If an equation has the form ax + by = c, solve it for y first, or find where the line crosses the axes. The crossing point can also lie between the lines of the grid: then test it in both equations. An equation such as 2x + 1 = x + 4 can be solved with a graph, too. Draw each side as a line. Where the lines cross, f(x) and g(x) are equal, and x is the solution."
+      "text": "A **system** of two linear equations has two lines. Its solution is the point that lies on **both** lines. So draw both lines and read the point where they cross.\nIf an equation has the form ax + by = c, solve it for y first, or find its two intercepts."
     },
     {
-      "heading": "Example",
-      "text": "x + y = 300 and y = 2x: the lines cross at (100, 200), because 100 and 200 together are 300. **x = 100, y = 200**."
+      "heading": "Example 1: Read the solution",
+      "text": "Line A is y = x − 1, and line B is y = −x + 3. In the graph they cross at (2, 1). Test it: 2 − 1 = 1 and −2 + 3 = 1. So the solution is x = 2, y = 1.",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 3,
+        "pts": [],
+        "lns": [
+          {
+            "p": [
+              [
+                -1,
+                -2
+              ],
+              [
+                4,
+                3
+              ]
+            ],
+            "n": "A"
+          },
+          {
+            "p": [
+              [
+                0,
+                3
+              ],
+              [
+                5,
+                -2
+              ]
+            ],
+            "n": "B"
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: Solve for y first",
+      "text": "20x + 10y = 50 and y = x + 2. The first line is y = −2x + 5. Draw both lines: they cross at (1, 3).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: An equation with x on both sides",
+      "text": "Solve 30x + 10 = 10x + 50 with a graph. Draw each side as a line: y = 30x + 10 and y = 10x + 50. They cross at x = 2, where both have the height 70. So x = 2 is the solution.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Between the lines of the grid",
+      "text": "y = 4x and y = −2x + 9 cross between two lines of the grid. Set both equal: 4x = −2x + 9, so 6x = 9 and x = 1.5. Then y = 6.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: f(x) and g(x)",
+      "text": "Where two graphs cross, f(x) = g(x). If you look for f(x) = g(x) + 20, find the x where f is 20 **higher** than g.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: An area",
+      "text": "The lines y = 2x and y = −2x + 40 and the x-axis make a triangle. The lines cross at (10, 20). The base goes from 0 to 20. The area is 20 × 20 ÷ 2 = 200.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: One height is a multiple of the other",
+      "text": "f(x) = 10x + 20 and g(x) = 3x − 6. For which x is f(x) = 5g(x)?\n1. Write 5g(x) as 5(3x − 6) = 15x − 30.\n2. Set them equal: 10x + 20 = 15x − 30.\n3. So 50 = 5x, and x = 10.\n4. Check: f(10) = 120 and g(10) = 24, and 5 × 24 = 120.\nIn a graph, first read both equations from the lines.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "For a point, x comes first. If the question asks for x only, do not give the height.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put the point into **both** equations. Reading a graph is never perfectly exact.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Solution = crossing point.\n- f(x) = g(x) is true at the x of the crossing point.",
+      "kind": "sum"
     }
   ],
   "sets": [

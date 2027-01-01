@@ -7,11 +7,128 @@
   "intro": [
     {
       "heading": "Where both parts meet",
-      "text": "Each inequality has its own half plane. A solution of the system must lie in both, so look for the part where the two shadings lie on each other. The boundary lines cross at the corner of this region. If the lines are parallel, there can be a strip between them, no solution at all, or simply one of the half planes. Three inequalities can enclose a triangle. For its area, find the three corners first."
+      "text": "Each inequality has its own half plane. A solution of the **system** must lie in both. So draw both, and look for the part where the two shadings lie on each other.\nThe point where the boundary lines cross is the **corner** of this region."
     },
     {
-      "heading": "Example",
-      "text": "y > 100 and y < 50 have parallel lines: no number is above 100 and below 50. **No solution**."
+      "heading": "Example 1: Two half planes",
+      "text": "y ≥ x − 1 and y < −x + 3. Shade above the solid line and below the dashed line. The solutions are in the green part, on the left of the corner (2, 1).",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 3,
+        "pts": [],
+        "hp": [
+          {
+            "p": [
+              [
+                2,
+                1
+              ],
+              [
+                0,
+                -1
+              ]
+            ],
+            "s": 1
+          },
+          {
+            "p": [
+              [
+                2,
+                1
+              ],
+              [
+                0,
+                3
+              ]
+            ],
+            "s": -1,
+            "d": 1
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: Does the corner count?",
+      "text": "In Example 1, the corner (2, 1) lies on the dashed line. So it is not a solution. If both lines were solid, it would be one.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Find the corner",
+      "text": "Where is the corner of y ≤ 10x − 20 and 30x + 10y ≥ 60? Put the first line into the second: 30x + 100x − 200 = 60. So 130x = 260, x = 2 and y = 0. The corner is (2, 0).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Parallel lines with a strip",
+      "text": "y > 20x − 30 and y < 20x + 50. The lines are parallel. The solutions are in the strip between them.",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 3,
+        "pts": [],
+        "hp": [
+          {
+            "p": [
+              [
+                0,
+                -1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "s": 1,
+            "d": 1
+          },
+          {
+            "p": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                4
+              ]
+            ],
+            "s": -1,
+            "d": 1
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Example 5: Parallel lines without a solution",
+      "text": "y > 20x + 50 and y < 20x − 30. Now y must be above the upper line and below the lower line. No point can do that.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A triangle",
+      "text": "x ≥ 0, y ≥ 0 and 30x + 20y ≤ 120. The corners are (0, 0), (4, 0) and (0, 6). The area is 4 × 6 ÷ 2 = 12.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: A triangle with two slanted sides",
+      "text": "A: y ≤ 5x + 40, B: y ≤ −10x + 100 and C: y ≥ −20. How large is the area of the triangle?\n1. A and B cross where 5x + 40 = −10x + 100. So 15x = 60, x = 4 and y = 60.\n2. On y = −20, A has 5x = −60, so x = −12. B has −10x = −120, so x = 12.\n3. The base is 12 − (−12) = 24. The height is 60 − (−20) = 80.\n4. The area is 24 × 80 ÷ 2 = 960.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Check the side of **every** line with a test point, not only the first one.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Take a point of the region that you found, and put it into all inequalities.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Solutions: where all the shadings meet.\n- Corners: where two boundary lines cross.",
+      "kind": "sum"
     }
   ],
   "sets": [
