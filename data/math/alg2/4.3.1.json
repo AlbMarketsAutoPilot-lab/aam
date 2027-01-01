@@ -1,0 +1,195 @@
+{
+  "id": "alg2-4.3.1",
+  "number": "4.3.1",
+  "name": "Simplify rational expressions",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Only factors cancel",
+      "text": "60/140 is 3/7, because 60 = 20 × 3 and 140 = 20 × 7. The common factor 20 cancels. A **rational expression** is a fraction of polynomials, and it works in the same way:\n1. Factor the numerator and the denominator completely.\n2. Cancel every factor that stands above and below the line."
+    },
+    {
+      "heading": "Example 1: Two quadratics",
+      "text": "(x² − 50x + 600)/(x² − 400) = ((x − 20)(x − 30))/((x − 20)(x + 20)) = (x − 30)/(x + 20)",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Common factors with x",
+      "text": "(60x³ + 1,200x²)/(90x²)\n1. Take out the common factor: 60x³ + 1,200x² = 60x²(x + 20).\n2. Cancel 30 and x²: (2(x + 20))/3.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Opposite factors",
+      "text": "(900 − x²)/(x² − 50x + 600). The numerator begins with a number, so take out −1 first: 900 − x² = −(x² − 900) = −(x − 30)(x + 30).\nThe denominator is (x − 20)(x − 30). So the result is −(x + 30)/(x − 20). Opposite factors such as 30 − x and x − 30 cancel, too, but they leave the factor −1.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Cubes",
+      "text": "(x³ − 1,000)/(x² − 100) = ((x − 10)(x² + 10x + 100))/((x − 10)(x + 10)) = (x² + 10x + 100)/(x + 10). The second factor of the cubes cannot be factored again.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Numbers in front of x²",
+      "text": "(3x² − 50x − 800)/(2x² − 15x − 350) = ((3x − 80)(x + 10))/((2x − 35)(x + 10)) = (3x − 80)/(2x − 35)",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: The excluded values stay",
+      "text": "In Example 1, x cannot be 20 or −20. The simplified (x − 30)/(x + 20) has a value at x = 20, but the first expression has none. So write the excluded values of the first expression next to the result: (x − 30)/(x + 20), x ≠ −20 and x ≠ 20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: A missing number",
+      "text": "For one number k, (x³ + kx² + 200x − 5,000)/(x − 10) can be simplified to a polynomial. Which one?\n1. The factor (x − 10) must cancel. By the factor theorem, the numerator is 0 at x = 10.\n2. 1,000 + 100k + 2,000 − 5,000 = 0, so k = 20.\n3. Divide x³ + 20x² + 200x − 5,000 by x − 10: the result is x² + 30x + 500.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "In (x² + 50)/(x² + 70), nothing cancels. x² is a term here, a part of a sum. Only factors of the whole numerator and of the whole denominator cancel.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put the same number for x into the first expression and into your result. Both values must be equal.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- First factor, then cancel.\n- Find the excluded values before you cancel.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Which expression is equal to (x² − 2x − 15)/(x² + 2x − 3) in simplest form?",
+          "answer": "(x − 5)/(x − 1)",
+          "wrong": [
+            {
+              "option": "(x + 3)/(x − 1)",
+              "text": "The factor (x + 3) is above and below the line. It cancels. Factor both: ((x + 3)(x − 5))/((x + 3)(x − 1)). The common factor (x + 3) cancels."
+            },
+            {
+              "option": "(x + 5)/(x + 1)",
+              "text": "Look at the signs when you factor. Factor both: ((x + 3)(x − 5))/((x + 3)(x − 1)). The common factor (x + 3) cancels."
+            },
+            {
+              "option": "−(2x + 15)/(2x − 3)",
+              "text": "Here x² is a term, not a factor. Only common factors cancel. Factor both: ((x + 3)(x − 5))/((x + 3)(x − 1)). The common factor (x + 3) cancels."
+            }
+          ],
+          "right": "(x − 5)/(x − 1). Factor both: ((x + 3)(x − 5))/((x + 3)(x − 1)). The common factor (x + 3) cancels."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Which expression is equal to (10x⁴ + 40x³)/(6x³) in simplest form?",
+          "answer": "(5(x + 4))/3",
+          "wrong": [
+            {
+              "option": "25/3",
+              "text": "Here x + 4 is a sum. It cannot become one term. The numerator is 10x³(x + 4). Cancel the common factor 2 and every x that is above and below the line."
+            },
+            {
+              "option": "(5x(x + 4))/3",
+              "text": "Count the factors x above and below the line once more. The numerator is 10x³(x + 4). Cancel the common factor 2 and every x that is above and below the line."
+            },
+            {
+              "option": "(3(x + 4))/5",
+              "text": "The numbers are upside down. The numerator is 10x³(x + 4). Cancel the common factor 2 and every x that is above and below the line."
+            }
+          ],
+          "right": "(5(x + 4))/3. The numerator is 10x³(x + 4). Cancel the common factor 2 and every x that is above and below the line."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Which expression is equal to (81 − x²)/(x² − 7x − 18) in simplest form?",
+          "answer": "−(x + 9)/(x + 2)",
+          "wrong": [
+            {
+              "option": "−(x + 2)/(x + 9)",
+              "text": "That is upside down: look at what stands above the line. 81 − x² = −(x² − 81) = −(x − 9)(x + 9), and the denominator is (x − 9)(x + 2). The factor (x − 9) cancels."
+            },
+            {
+              "option": "−(x − 9)/(x + 2)",
+              "text": "The factor (x − 9) cancels. The other factor stays. 81 − x² = −(x² − 81) = −(x − 9)(x + 9), and the denominator is (x − 9)(x + 2)."
+            },
+            {
+              "option": "−(x + 9)/(x − 2)",
+              "text": "Look at the signs when you factor the denominator. 81 − x² = −(x² − 81) = −(x − 9)(x + 9), and the denominator is (x − 9)(x + 2). The factor (x − 9) cancels."
+            }
+          ],
+          "right": "−(x + 9)/(x + 2). 81 − x² = −(x² − 81) = −(x − 9)(x + 9), and the denominator is (x − 9)(x + 2). The factor (x − 9) cancels."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Simplify (x³ − 216)/(x² − 3x − 18).",
+          "answer": "(x² + 6x + 36)/(x + 3)",
+          "wrong": [
+            {
+              "option": "(x² + 6x + 36)/(x − 3)",
+              "text": "Look at the sign in the denominator. Use the pattern for cubes: x³ − 216 = (x − 6)(x² + 6x + 36). The denominator is (x − 6)(x + 3). The factor (x − 6) cancels."
+            },
+            {
+              "option": "(x² − 6x + 36)/(x + 3)",
+              "text": "Look at the sign of the middle term in the pattern for cubes. Use the pattern for cubes: x³ − 216 = (x − 6)(x² + 6x + 36). The denominator is (x − 6)(x + 3). The factor (x − 6) cancels."
+            },
+            {
+              "option": "(x² + 36)/(x + 3)",
+              "text": "The second factor of the pattern has three terms. Use the pattern for cubes: x³ − 216 = (x − 6)(x² + 6x + 36). The denominator is (x − 6)(x + 3). The factor (x − 6) cancels."
+            }
+          ],
+          "right": "(x² + 6x + 36)/(x + 3). Use the pattern for cubes: x³ − 216 = (x − 6)(x² + 6x + 36). The denominator is (x − 6)(x + 3). The factor (x − 6) cancels."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Simplify (6x² − 31x + 35)/(6x² − 17x − 14).",
+          "answer": "(3x − 5)/(3x + 2)",
+          "wrong": [
+            {
+              "option": "(2x − 7)/(3x + 2)",
+              "text": "The factor (2x − 7) is above and below the line. It cancels. Factor both: ((2x − 7)(3x − 5))/((2x − 7)(3x + 2)). The common factor (2x − 7) cancels."
+            },
+            {
+              "option": "(3x + 2)/(3x − 5)",
+              "text": "That is upside down: look at what stands above the line. Factor both: ((2x − 7)(3x − 5))/((2x − 7)(3x + 2)). The common factor (2x − 7) cancels."
+            },
+            {
+              "option": "(31x − 35)/(17x + 14)",
+              "text": "Here x² is a term, not a factor. Only common factors cancel. Factor both: ((2x − 7)(3x − 5))/((2x − 7)(3x + 2)). The common factor (2x − 7) cancels."
+            }
+          ],
+          "right": "(3x − 5)/(3x + 2). Factor both: ((2x − 7)(3x − 5))/((2x − 7)(3x + 2)). The common factor (2x − 7) cancels."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Simplify (x² + 5x − 14)/(x² + 6x − 7). Which numbers can x not be?",
+          "answer": "(x − 2)/(x − 1), x ≠ −7 and x ≠ 1",
+          "wrong": [
+            {
+              "option": "(x − 2)/(x − 1), x ≠ 1",
+              "text": "The first expression is not defined at x = −7 either. The simplified one must say so. Factor: ((x + 7)(x − 2))/((x + 7)(x − 1)). The denominator is 0 at −7 and 1. Both stay forbidden after you cancel (x + 7)."
+            },
+            {
+              "option": "(x + 2)/(x + 1), x ≠ −7 and x ≠ 1",
+              "text": "Look at the signs when you factor. Factor: ((x + 7)(x − 2))/((x + 7)(x − 1)). The denominator is 0 at −7 and 1. Both stay forbidden after you cancel (x + 7)."
+            },
+            {
+              "option": "(x − 2)/(x − 1), x ≠ 1 and x ≠ 2",
+              "text": "At x = 2, only the numerator is 0. That is allowed. Factor: ((x + 7)(x − 2))/((x + 7)(x − 1)). The denominator is 0 at −7 and 1. Both stay forbidden after you cancel (x + 7)."
+            }
+          ],
+          "right": "(x − 2)/(x − 1), x ≠ −7 and x ≠ 1. Factor: ((x + 7)(x − 2))/((x + 7)(x − 1)). The denominator is 0 at −7 and 1. Both stay forbidden after you cancel (x + 7)."
+        }
+      ]
+    }
+  ]
+}

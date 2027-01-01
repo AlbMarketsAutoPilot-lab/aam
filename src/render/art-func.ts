@@ -54,13 +54,14 @@ export function sketch(p: Sketch): string {
   return card([8, 8, W - 8, H - 8], `A graph of the ${p.yl} over the ${p.xl}: it ${say.join(", then it ")}.`, s);
 }
 
-export type Win = { kind: "win"; x: XY; y: XY; sy?: number; crv: XY[][]; n?: string[]; pts?: XY[]; pt2?: XY[]; opn?: XY[]; sm?: true; low?: true; one?: true }; // `one` (Algebra 2): pieces of one function, all drawn alike
+export type Win = { kind: "win"; x: XY; y: XY; sy?: number; crv: XY[][]; n?: string[]; pts?: XY[]; pt2?: XY[]; opn?: XY[]; sm?: true; low?: true; one?: true; asy?: { x: number[]; y?: number } }; // `one` (Algebra 2): pieces of one function, all drawn alike; `asy`: dashed asymptotes
 const sgn = (n: number) => (n < 0 ? `−${-n}` : String(n));
 export function win(p: Win): string {
   const [x0, x1] = p.x, sy = p.sy ?? 1, [y0, y1] = [p.y[0] / sy, p.y[1] / sy], cw = p.sm ? 30 : p.low ? 50 : x1 - x0 > 12 ? 25 : 38, ch = Math.min(p.sm ? 26 : 25, (p.sm ? 190 : p.low ? 108 : 164) / (y1 - y0)), wl = Math.max(...Array.from({ length: y1 - y0 + 1 }, (_, i) => y0 + i).filter((i) => i && i % (ch < 13 ? 4 : 2) === 0).map((i) => sgn(i * sy).length), 0) * (p.sm ? 11.8 : 10.7) + 9, L = Math.max(p.low ? 38 : 30, wl + x0 * cw), top = 24, X = (v: number) => L + (v - x0) * cw, Y = (v: number) => top + (y1 - v / sy) * ch, ox = X(0), oy = Y(0), R = X(x1), B = Y(p.y[0]);
   let g = ""; for (let i = x0; i <= x1; i++) if (i) g += `M${f1(X(i))} ${top}V${f1(B)}`; for (let i = y0; i <= y1; i++) if (i) g += `M${L} ${f1(Y(i * sy))}H${f1(R)}`;
   let s = `<rect x="${L}" y="${top}" width="${f1(R - L)}" height="${f1(B - top)}" fill="#ffffff"/><path d="${g}" stroke="#b7c6dc" stroke-width="1.3" fill="none"/>`;
   s += `<path d="M${L - 8} ${f1(oy)}H${f1(R + 11)}m-6 -5l6 5l-6 5M${f1(ox)} ${f1(B + (y0 < 0 ? 6 : 0))}V${top - 11}m-5 6l5 -6l5 6" fill="none" stroke="${INK}" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>`;
+  if (p.asy) s += `<path d="${p.asy.x.map((v) => `M${f1(X(v))} ${top}V${f1(B)}`).join("")}${p.asy.y === undefined ? "" : `M${L} ${f1(Y(p.asy.y))}H${f1(R)}`}" fill="none" stroke="${C.red}" stroke-width="${p.sm ? 3.6 : 2.8}" stroke-dasharray="9 6"/>`;
   const ink = (i: number) => (i && !p.one ? C.red : C.deep), FS = p.sm ? 21 : 19, nums: Box[] = [];
   p.crv.forEach((c, i) => { s += `<path d="M${c.map(([x, y]) => `${f1(X(x))} ${f1(Y(y))}`).join("L")}" fill="none" stroke="${ink(i)}" stroke-width="${p.sm ? 4.6 : 3.4}" stroke-linecap="round" stroke-linejoin="round"${i && !p.one ? ` stroke-dasharray="8 6"` : ""}/>`; });
   // numbers: every second one where the spaces are narrow; a number that a curve crosses keeps its light edge
@@ -77,7 +78,8 @@ export function win(p: Win): string {
     const [nx, ny] = [x + d, Y(e[1]) + (up ? 15 : -3)], [fx, fy] = fit([[nx, ny - 7], [nx - 14, ny - 7], [nx, ny + 9], [nx - 14, ny + 9], [nx + 26, ny - 26], [nx, ny - 28], ...along], 12, 16, nums); nm.push([fx, fy]); nums.push([fx - 7, fy - 8, fx + 7, fy + 8]); s += txt(fx, fy + 7, n, "middle", 22, ink(i)); });
   s += txt(ox + ([13, -13, 28].find((d) => nm.every(([x, y]) => Math.abs(x - ox - d) > 13 || Math.abs(y + 10 - top) > 14)) ?? 13), top - 3, "y", "middle", 18);
   const say = (p.one ? [p.crv[0]] : p.crv).map((_, i) => `${i ? "; a second curve" : "a curve"} ${p.n?.[i] ?? ""} through ${((i ? p.pt2 : p.pts) ?? []).map(([x, y]) => `(${sgn(x)}, ${sgn(y)})`).join(", ")}`).join("") + (p.opn?.length ? `, open circle at ${p.opn.map(([x, y]) => `(${sgn(x)}, ${sgn(y)})`).join(", ")}` : "") + (p.crv.length ? "" : `dots at ${(p.pts ?? []).map(([x, y]) => `(${sgn(x)}, ${sgn(y)})`).join(", ")}`);
-  return card([14, 8, R + 14, B + (y0 < 0 ? 4 : 16)], `A coordinate plane with ${say}.`, s);
+  const asy = p.asy ? `; dashed asymptotes ${[...p.asy.x.map((v) => `x = ${sgn(v)}`), ...(p.asy.y === undefined ? [] : [`y = ${sgn(p.asy.y)}`])].join(", ")}` : "";
+  return card([14, 8, R + 14, B + (y0 < 0 ? 4 : 16)], `A coordinate plane with ${say}${asy}.`, s);
 }
 
 /** Algebra 2: an arch or the path of water, a parabola with its width and its height; `load`: the width of a load under its middle */

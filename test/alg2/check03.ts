@@ -37,7 +37,7 @@ export const isPol = (p: Pol, std = true) => (o: string) => { if (std) expect(bo
 const cm = (a: Z, b: Z): Z => [a[0] * b[0] - a[1] * b[1], a[0] * b[1] + a[1] * b[0]], cd = (a: Z, b: Z): Z => { const n = b[0] ** 2 + b[1] ** 2; return [(a[0] * b[0] + a[1] * b[1]) / n, (a[1] * b[0] - a[0] * b[1]) / n]; };
 const deriv = (p: Pol): Pol => (p.length < 2 ? [0] : cut(p.slice(1).map((c, i) => c * (i + 1))));
 const monic = (p: Pol) => { const q = p.map((c) => (abs(c) < 1e-6 * Math.max(...p.map(abs)) ? 0 : c)); while (q.length > 1 && q[q.length - 1] === 0) q.pop(); const a = q[q.length - 1]; return q.map((c) => c / a); };
-const gcdP = (a: Pol, b: Pol): Pol => { let x = monic(a), y = b; for (let i = 0; i < 20 && Math.max(...y.map(abs)) > 1e-6 * Math.max(...x.map(abs)); i++) { const r = divide(x, monic(y))[1]; x = monic(y); y = r; } return x; };
+export const gcdP = (a: Pol, b: Pol): Pol => { let x = monic(a), y = b; for (let i = 0; i < 20 && Math.max(...y.map(abs)) > 1e-6 * Math.max(...x.map(abs)); i++) { const r = divide(x, monic(y))[1]; x = monic(y); y = r; } return x; };
 /** the different zeros of a polynomial without double zeros (Durand and Kerner) */
 const simple = (p0: Pol): Z[] => {
   const p = monic(p0), n = deg(p); if (n < 1) return []; const big = 1 + Math.max(...p.slice(0, -1).map((c, i) => abs(c) ** (1 / (n - i))));

@@ -1,0 +1,385 @@
+{
+  "id": "alg2-4.5.1",
+  "number": "4.5.1",
+  "name": "Solve rational equations",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Get rid of the fractions",
+      "text": "A **rational equation** has x below a fraction line. Three steps solve it:\n1. Multiply both sides by the common denominator. All fractions are gone.\n2. Solve the equation that is left.\n3. Check: a number that makes a denominator 0 is never a solution. It is a **false solution**."
+    },
+    {
+      "heading": "Example 1: One fraction on each side",
+      "text": "50/(x − 20) = 30/(x − 40)\n1. Multiply by both denominators: 50(x − 40) = 30(x − 20).\n2. 50x − 2,000 = 30x − 600, so 20x = 1,400 and x = 70.\n3. At x = 70, no denominator is 0.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Add first",
+      "text": "20/x − 30/(7x) = 11/14. The left side is 140/(7x) − 30/(7x) = 110/(7x). So 110 × 14 = 77x, and x = 20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A false solution",
+      "text": "(x² + 10x)/(x − 20) = 600/(x − 20)\n1. Multiply by (x − 20): x² + 10x = 600.\n2. (x − 20)(x + 30) = 0 gives 20 and −30.\n3. At x = 20, both denominators are 0. So only −30 is a solution.\nIt can also happen that no solution is left. (20x)/(x − 30) + 10 = 600/(x − 30) gives only x = 30, and there the denominators are 0.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Work together",
+      "text": "One pump fills a pool in 30 hours, another one in 45 hours. How long do both need together? Add what they do in one hour: 1/30 + 1/45 = 5/90 = 1/18. So together they need 18 hours. If you know the time for both and for one pump, subtract in the same way.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: It becomes quadratic",
+      "text": "60/x − 40/(x + 10) = 1\n1. Multiply by x(x + 10): 60(x + 10) − 40x = x(x + 10).\n2. Bring everything to one side: x² − 10x − 600 = 0.\n3. (x − 30)(x + 20) = 0, so x is 30 or −20. No denominator is 0 there. Both are solutions.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: The same time",
+      "text": "One train travels 450 kilometers in the same time in which another one travels 350 kilometers. It is 20 km/h faster. Time is distance divided by speed. With x for the slower speed, 450/(x + 20) = 350/x.\nSo 450x = 350x + 7,000, and x = 70. The speeds are 70 km/h and 90 km/h.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Up the river and back",
+      "text": "A boat goes 60 kilometers up a river and the same way back. That takes 5 hours in all. The current has a speed of 5 km/h. How fast is the boat in still water?\n1. Up the river, the boat has the speed x − 5. Down the river, it has x + 5.\n2. 60/(x − 5) + 60/(x + 5) = 5.\n3. Multiply by both denominators: 60(x + 5) + 60(x − 5) = 5(x² − 25), so 120x = 5x² − 125.\n4. Divide by 5: x² − 24x − 25 = 0, that is (x − 25)(x + 1) = 0.\n5. A speed is positive, so it is 25 km/h. The times are 3 hours and 2 hours.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The mean of two times or two speeds is not the answer. Write one fraction for each part.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put your solution into the first equation, the one with the fractions.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Multiply by the common denominator.\n- Leave out every number that makes a denominator 0.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Which number solves −3/(x + 2) = 6/(x + 8)?",
+          "answer": "−4",
+          "wrong": [
+            {
+              "option": "−6",
+              "text": "Multiply each numerator by the denominator of the other fraction, not by its own one. Multiply by both denominators: −3(x + 8) = 6(x + 2). So −3x − 24 = 6x + 12, and x = −4. No denominator is 0 there."
+            },
+            {
+              "option": "−5",
+              "text": "That is 1 too little: check your work. Multiply by both denominators: −3(x + 8) = 6(x + 2). So −3x − 24 = 6x + 12, and x = −4. No denominator is 0 there."
+            },
+            {
+              "option": "12",
+              "text": "Collect the terms with x: subtract, do not add. Multiply by both denominators: −3(x + 8) = 6(x + 2). So −3x − 24 = 6x + 12, and x = −4. No denominator is 0 there."
+            }
+          ],
+          "right": "−4. Multiply by both denominators: −3(x + 8) = 6(x + 2). So −3x − 24 = 6x + 12, and x = −4. No denominator is 0 there."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Solve 10/x + 1/(2x) = 7/8.",
+          "answer": "12",
+          "wrong": [
+            {
+              "option": "−12",
+              "text": "The number is right, but its sign is wrong. The left side is (20 + 1)/(2x) = 21/(2x). So 21 = 7/8 × 2x, and x = 12."
+            },
+            {
+              "option": "11",
+              "text": "That is 1 too little: check your work. The left side is (20 + 1)/(2x) = 21/(2x). So 21 = 7/8 × 2x, and x = 12."
+            },
+            {
+              "option": "24",
+              "text": "Divide by 2 at the end, too. The left side is (20 + 1)/(2x) = 21/(2x). So 21 = 7/8 × 2x, and x = 12."
+            }
+          ],
+          "right": "12. The left side is (20 + 1)/(2x) = 21/(2x). So 21 = 7/8 × 2x, and x = 12."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "What are the solutions of 7x/(x − 4) + 9 = 28/(x − 4)?",
+          "answer": "No solution",
+          "wrong": [
+            {
+              "option": "Only 0",
+              "text": "For x = 0, the left side is 9, but the right side is −7. Multiply by (x − 4): 7x + 9(x − 4) = 28. This gives only x = 4. But there the denominators are 0, so the equation has no solution."
+            },
+            {
+              "option": "Every number",
+              "text": "The equation is not true for x = 5, for example. Multiply by (x − 4): 7x + 9(x − 4) = 28. This gives only x = 4. But there the denominators are 0, so the equation has no solution."
+            },
+            {
+              "option": "Only 4",
+              "text": "Here x = 4 makes the denominators 0, so it does not count. Multiply by (x − 4): 7x + 9(x − 4) = 28. This gives only x = 4. But there the denominators are 0, so the equation has no solution."
+            }
+          ],
+          "right": "No solution. Multiply by (x − 4): 7x + 9(x − 4) = 28. This gives only x = 4. But there the denominators are 0, so the equation has no solution."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "One pump can fill a swimming pool in 36 hours, and a second pump can do it in 12 hours. How long does it take when both work at the same time?",
+          "answer": "9 hours",
+          "wrong": [
+            {
+              "option": "8 hours",
+              "text": "That is 1 hour too little: check your work. In one hour, they do 1/36 and 1/12 of the work. So 1/36 + 1/12 = 1/t, and t = 9."
+            },
+            {
+              "option": "48 hours",
+              "text": "Two together are faster than each one alone. In one hour, they do 1/36 and 1/12 of the work. So 1/36 + 1/12 = 1/t, and t = 9."
+            },
+            {
+              "option": "216 hours",
+              "text": "The two parts per hour are not equal. Add 1/12 and 1/36. In one hour, they do 1/36 and 1/12 of the work. So 1/36 + 1/12 = 1/t, and t = 9."
+            }
+          ],
+          "right": "9 hours. In one hour, they do 1/36 and 1/12 of the work. So 1/36 + 1/12 = 1/t, and t = 9."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Solve −4/x − 2/(x + 4) = 1.",
+          "answer": "−8 and −2",
+          "wrong": [
+            {
+              "option": "−4 and 0",
+              "text": "For these numbers, a denominator is 0. They are never solutions. Multiply by x(x + 4): −4(x + 4) − 2x = x(x + 4). So x² + 10x + 16 = 0, that is (x + 8)(x + 2) = 0. No denominator is 0 there."
+            },
+            {
+              "option": "−8 and 2",
+              "text": "Put x = 2 into the equation: the two sides are not equal. Multiply by x(x + 4): −4(x + 4) − 2x = x(x + 4). So x² + 10x + 16 = 0, that is (x + 8)(x + 2) = 0. No denominator is 0 there."
+            },
+            {
+              "option": "−2 and 8",
+              "text": "Put x = 8 into the equation: the two sides are not equal. Multiply by x(x + 4): −4(x + 4) − 2x = x(x + 4). So x² + 10x + 16 = 0, that is (x + 8)(x + 2) = 0. No denominator is 0 there."
+            }
+          ],
+          "right": "−8 and −2. Multiply by x(x + 4): −4(x + 4) − 2x = x(x + 4). So x² + 10x + 16 = 0, that is (x + 8)(x + 2) = 0. No denominator is 0 there."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "One cyclist travels 60 kilometers in the same time in which another cyclist travels 52 kilometers. The first one is 4 km/h faster. How fast is the first one?",
+          "answer": "30 km/h",
+          "wrong": [
+            {
+              "option": "26 km/h",
+              "text": "That is the speed of the second one. The times are equal. With x for the slower speed, 60/(x + 4) = 52/x. So 60x = 52x + 208, and x = 26. The first one has 26 + 4 = 30."
+            },
+            {
+              "option": "8 km/h",
+              "text": "That is how many kilometers more the first one travels. The times are equal. With x for the slower speed, 60/(x + 4) = 52/x. So 60x = 52x + 208, and x = 26. The first one has 26 + 4 = 30."
+            },
+            {
+              "option": "34 km/h",
+              "text": "The difference of the speeds is 4. Use it only once. The times are equal. With x for the slower speed, 60/(x + 4) = 52/x. So 60x = 52x + 208, and x = 26. The first one has 26 + 4 = 30."
+            }
+          ],
+          "right": "30 km/h. The times are equal. With x for the slower speed, 60/(x + 4) = 52/x. So 60x = 52x + 208, and x = 26. The first one has 26 + 4 = 30."
+        }
+      ]
+    }
+  ],
+  "us": {
+    "intro": [
+      {
+        "heading": "Get rid of the fractions",
+        "text": "A **rational equation** has x below a fraction line. Three steps solve it:\n1. Multiply both sides by the common denominator. All fractions are gone.\n2. Solve the equation that is left.\n3. Check: a number that makes a denominator 0 is never a solution. It is a **false solution**."
+      },
+      {
+        "heading": "Example 1: One fraction on each side",
+        "text": "50/(x − 20) = 30/(x − 40)\n1. Multiply by both denominators: 50(x − 40) = 30(x − 20).\n2. 50x − 2,000 = 30x − 600, so 20x = 1,400 and x = 70.\n3. At x = 70, no denominator is 0.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: Add first",
+        "text": "20/x − 30/(7x) = 11/14. The left side is 140/(7x) − 30/(7x) = 110/(7x). So 110 × 14 = 77x, and x = 20.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: A false solution",
+        "text": "(x² + 10x)/(x − 20) = 600/(x − 20)\n1. Multiply by (x − 20): x² + 10x = 600.\n2. (x − 20)(x + 30) = 0 gives 20 and −30.\n3. At x = 20, both denominators are 0. So only −30 is a solution.\nIt can also happen that no solution is left. (20x)/(x − 30) + 10 = 600/(x − 30) gives only x = 30, and there the denominators are 0.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: Work together",
+        "text": "One pump fills a pool in 30 hours, another one in 45 hours. How long do both need together? Add what they do in one hour: 1/30 + 1/45 = 5/90 = 1/18. So together they need 18 hours. If you know the time for both and for one pump, subtract in the same way.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: It becomes quadratic",
+        "text": "60/x − 40/(x + 10) = 1\n1. Multiply by x(x + 10): 60(x + 10) − 40x = x(x + 10).\n2. Bring everything to one side: x² − 10x − 600 = 0.\n3. (x − 30)(x + 20) = 0, so x is 30 or −20. No denominator is 0 there. Both are solutions.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 6: The same time",
+        "text": "One train travels 450 miles in the same time in which another one travels 350 miles. It is 20 mph faster. Time is distance divided by speed. With x for the slower speed, 450/(x + 20) = 350/x.\nSo 450x = 350x + 7,000, and x = 70. The speeds are 70 mph and 90 mph.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 7: Up the river and back",
+        "text": "A boat goes 60 miles up a river and the same way back. That takes 5 hours in all. The current has a speed of 5 mph. How fast is the boat in still water?\n1. Up the river, the boat has the speed x − 5. Down the river, it has x + 5.\n2. 60/(x − 5) + 60/(x + 5) = 5.\n3. Multiply by both denominators: 60(x + 5) + 60(x − 5) = 5(x² − 25), so 120x = 5x² − 125.\n4. Divide by 5: x² − 24x − 25 = 0, that is (x − 25)(x + 1) = 0.\n5. A speed is positive, so it is 25 mph. The times are 3 hours and 2 hours.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "The mean of two times or two speeds is not the answer. Write one fraction for each part.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Put your solution into the first equation, the one with the fractions.",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Multiply by the common denominator.\n- Leave out every number that makes a denominator 0.",
+        "kind": "sum"
+      }
+    ],
+    "sets": [
+      {
+        "questions": [
+          {
+            "level": "easy",
+            "points": 1,
+            "question": "Solve 5/(x + 2) = 4/(x − 3).",
+            "answer": "23",
+            "wrong": [
+              {
+                "option": "5",
+                "text": "Multiply the numerators by both terms of the other denominator. Multiply by both denominators: 5(x − 3) = 4(x + 2). So 5x − 15 = 4x + 8, and x = 23. No denominator is 0 there."
+              },
+              {
+                "option": "−23",
+                "text": "The number is right, but its sign is wrong. Multiply by both denominators: 5(x − 3) = 4(x + 2). So 5x − 15 = 4x + 8, and x = 23. No denominator is 0 there."
+              },
+              {
+                "option": "−22",
+                "text": "Multiply each numerator by the denominator of the other fraction, not by its own one. Multiply by both denominators: 5(x − 3) = 4(x + 2). So 5x − 15 = 4x + 8, and x = 23. No denominator is 0 there."
+              }
+            ],
+            "right": "23. Multiply by both denominators: 5(x − 3) = 4(x + 2). So 5x − 15 = 4x + 8, and x = 23. No denominator is 0 there."
+          },
+          {
+            "level": "easy",
+            "points": 1,
+            "question": "Solve 2/x − 10/(3x) = 1/9.",
+            "answer": "−12",
+            "wrong": [
+              {
+                "option": "−24",
+                "text": "2/x is 6/(3x). Multiply the numerator, too. The left side is (6 − 10)/(3x) = −4/(3x). So −4 = 1/9 × 3x, and x = −12."
+              },
+              {
+                "option": "−72",
+                "text": "First write 2/x with the denominator 3x. The left side is (6 − 10)/(3x) = −4/(3x). So −4 = 1/9 × 3x, and x = −12."
+              },
+              {
+                "option": "12",
+                "text": "The number is right, but its sign is wrong. The left side is (6 − 10)/(3x) = −4/(3x). So −4 = 1/9 × 3x, and x = −12."
+              }
+            ],
+            "right": "−12. The left side is (6 − 10)/(3x) = −4/(3x). So −4 = 1/9 × 3x, and x = −12."
+          },
+          {
+            "level": "medium",
+            "points": 3,
+            "question": "Solve (x² − 6x)/(x − 9) = 27/(x − 9).",
+            "answer": "Only −3",
+            "wrong": [
+              {
+                "option": "No solution",
+                "text": "Put x = −3 into the equation: both sides are equal. Multiply by (x − 9): x² − 6x − 27 = 0, that is (x − 9)(x + 3) = 0. But for x = 9, the denominators are 0, so only −3 is left."
+              },
+              {
+                "option": "−3 and 9",
+                "text": "For x = 9, both denominators are 0. This number does not count. Multiply by (x − 9): x² − 6x − 27 = 0, that is (x − 9)(x + 3) = 0. But for x = 9, the denominators are 0, so only −3 is left."
+              },
+              {
+                "option": "Only 9",
+                "text": "For x = 9, both denominators are 0. The other number is the solution. Multiply by (x − 9): x² − 6x − 27 = 0, that is (x − 9)(x + 3) = 0. But for x = 9, the denominators are 0, so only −3 is left."
+              }
+            ],
+            "right": "Only −3. Multiply by (x − 9): x² − 6x − 27 = 0, that is (x − 9)(x + 3) = 0. But for x = 9, the denominators are 0, so only −3 is left."
+          },
+          {
+            "level": "medium",
+            "points": 3,
+            "question": "One printer can print a large order in 60 hours, and a second printer can do it in 40 hours. How long do both printers need together?",
+            "answer": "24 hours",
+            "wrong": [
+              {
+                "option": "100 hours",
+                "text": "Two together are faster than each one alone. In one hour, they do 1/60 and 1/40 of the work. So 1/60 + 1/40 = 1/t, and t = 24."
+              },
+              {
+                "option": "1,200 hours",
+                "text": "The two parts per hour are not equal. Add 1/40 and 1/60. In one hour, they do 1/60 and 1/40 of the work. So 1/60 + 1/40 = 1/t, and t = 24."
+              },
+              {
+                "option": "50 hours",
+                "text": "That is the mean. Two together are faster than each one alone. In one hour, they do 1/60 and 1/40 of the work. So 1/60 + 1/40 = 1/t, and t = 24."
+              }
+            ],
+            "right": "24 hours. In one hour, they do 1/60 and 1/40 of the work. So 1/60 + 1/40 = 1/t, and t = 24."
+          },
+          {
+            "level": "hard",
+            "points": 6,
+            "question": "Solve 8/x + 12/(x + 4) = 2.",
+            "answer": "−2 and 8",
+            "wrong": [
+              {
+                "option": "−8 and 2",
+                "text": "Look at the signs: where are the factors 0? Multiply by x(x + 4): 8(x + 4) + 12x = 2x(x + 4). So 2x² − 12x − 32 = 0, that is 2(x − 8)(x + 2) = 0. No denominator is 0 there."
+              },
+              {
+                "option": "2 and 8",
+                "text": "Put x = 2 into the equation: the two sides are not equal. Multiply by x(x + 4): 8(x + 4) + 12x = 2x(x + 4). So 2x² − 12x − 32 = 0, that is 2(x − 8)(x + 2) = 0. No denominator is 0 there."
+              },
+              {
+                "option": "−4 and 0",
+                "text": "For these numbers, a denominator is 0. They are never solutions. Multiply by x(x + 4): 8(x + 4) + 12x = 2x(x + 4). So 2x² − 12x − 32 = 0, that is 2(x − 8)(x + 2) = 0. No denominator is 0 there."
+              }
+            ],
+            "right": "−2 and 8. Multiply by x(x + 4): 8(x + 4) + 12x = 2x(x + 4). So 2x² − 12x − 32 = 0, that is 2(x − 8)(x + 2) = 0. No denominator is 0 there."
+          },
+          {
+            "level": "hard",
+            "points": 6,
+            "question": "One cyclist travels 95 miles in the same time in which another cyclist travels 80 miles. The first one is 3 mph faster. How fast is the second one?",
+            "answer": "16 mph",
+            "wrong": [
+              {
+                "option": "13 mph",
+                "text": "The difference of the speeds is 3. Use it only once. The times are equal. With x for the slower speed, 95/(x + 3) = 80/x. So 95x = 80x + 240, and x = 16."
+              },
+              {
+                "option": "19 mph",
+                "text": "That is the speed of the first one. The times are equal. With x for the slower speed, 95/(x + 3) = 80/x. So 95x = 80x + 240, and x = 16."
+              },
+              {
+                "option": "53 mph",
+                "text": "Write both times as distance divided by speed, and set them equal. The times are equal. With x for the slower speed, 95/(x + 3) = 80/x. So 95x = 80x + 240, and x = 16."
+              }
+            ],
+            "right": "16 mph. The times are equal. With x for the slower speed, 95/(x + 3) = 80/x. So 95x = 80x + 240, and x = 16."
+          }
+        ]
+      }
+    ]
+  }
+}

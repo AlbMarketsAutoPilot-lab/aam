@@ -1,0 +1,195 @@
+{
+  "id": "alg2-4.3.2",
+  "number": "4.3.2",
+  "name": "Multiply and divide rational expressions",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "The same rules as for numbers",
+      "text": "- Multiply: numerator times numerator, denominator times denominator.\n- Divide: multiply by the second fraction turned upside down, its **reciprocal**.\nDo not multiply out. Factor everything first, and cancel across the fractions. Then little is left to multiply."
+    },
+    {
+      "heading": "Example 1: Multiply",
+      "text": "(x − 20)/(x + 30) × (5x + 150)/(x − 40)\n1. Factor: 5x + 150 = 5(x + 30).\n2. (x + 30) is below the line in the first fraction and above it in the second one. It cancels.\n3. The result is (5(x − 20))/(x − 40).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Divide",
+      "text": "(40x²)/(x − 20) ÷ (30x)/(7x − 140)\n1. Turn the second fraction upside down: (40x²)/(x − 20) × (7(x − 20))/(30x).\n2. Cancel (x − 20), 10 and x: 28x/3.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Four polynomials to factor",
+      "text": "(x² − 400)/(x² + 30x) × (x² − 900)/(x² − 20x) = ((x − 20)(x + 20))/(x(x + 30)) × ((x − 30)(x + 30))/(x(x − 20))\nCancel (x − 20) and (x + 30): ((x + 20)(x − 30))/x².",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Opposite factors",
+      "text": "(x² − 900)/(x − 50) ÷ (120 − 4x)/(x + 20)\n1. 120 − 4x = −4(x − 30).\n2. Turn it upside down: ((x − 30)(x + 30))/(x − 50) × (x + 20)/(−4(x − 30)).\n3. The factor −4 stays below the line: −((x + 30)(x + 20))/(4(x − 50)).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Three fractions",
+      "text": "(x² − 400)/(x − 50) × (3x − 150)/(x + 20) ÷ (x − 20)/(x + 40)\n1. Work from left to right. The first product is 3(x − 20).\n2. Only the last fraction is turned: 3(x − 20) × (x + 40)/(x − 20) = 3(x + 40).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Excluded values of a quotient",
+      "text": "(x − 20)/(x − 30) ÷ (x − 40)/(x − 50). Three numbers are excluded:\n- 30 and 50, because there a denominator is 0.\n- 40, because there the second fraction is 0, and you cannot divide by 0.\nAt x = 20, the first fraction is 0. That is allowed.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Go back to the beginning",
+      "text": "You divide an expression by (x − 20)/(x − 30). Then you multiply by (x + 40)/(x − 50) and get (x + 40)/(x + 10). Which expression was it?\n1. Go back, the last step first. Divide by (x + 40)/(x − 50): (x + 40)/(x + 10) × (x − 50)/(x + 40) = (x − 50)/(x + 10).\n2. Then multiply by (x − 20)/(x − 30): ((x − 50)(x − 20))/((x + 10)(x − 30)).",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Turn only the fraction after the sign ÷, never the one before it.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put in an easy number for x, such as 0 or 1. Are both sides equal?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Factor, turn what you divide by, cancel, and multiply at the end.\n- In a quotient, the second fraction must not be 0.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Which expression is equal to (x + 7)/(x − 2) × (3x − 6)/(x + 4) in simplest form?",
+          "answer": "(3(x + 7))/(x + 4)",
+          "wrong": [
+            {
+              "option": "((x + 7)(x + 4))/(3(x − 2)²)",
+              "text": "Here you multiply. Do not turn the second fraction upside down. 3x − 6 = 3(x − 2). The factor (x − 2) cancels across the two fractions."
+            },
+            {
+              "option": "(3(x + 7)(x − 2))/(x + 4)",
+              "text": "The factor (x − 2) is also below the line. It cancels. 3x − 6 = 3(x − 2). The factor (x − 2) cancels across the two fractions."
+            },
+            {
+              "option": "(x + 7)/(x + 4)",
+              "text": "3x − 6 = 3(x − 2). The factor 3 stays. The factor (x − 2) cancels across the two fractions."
+            }
+          ],
+          "right": "(3(x + 7))/(x + 4). 3x − 6 = 3(x − 2). The factor (x − 2) cancels across the two fractions."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Which expression is equal to 3x²/(x + 7) ÷ 4x/(2x + 14) in simplest form?",
+          "answer": "3x/2",
+          "wrong": [
+            {
+              "option": "6x³",
+              "text": "To divide, multiply by the second fraction turned upside down. Turn the second fraction upside down: 3x²/(x + 7) × (2x + 14)/(4x). Now (x + 7) and one x cancel, and 2 stays above the line."
+            },
+            {
+              "option": "3x²/2",
+              "text": "Here x² divided by x is x. Turn the second fraction upside down: 3x²/(x + 7) × (2x + 14)/(4x). Now (x + 7) and one x cancel, and 2 stays above the line."
+            },
+            {
+              "option": "2/(3x)",
+              "text": "You turned the first fraction upside down. Turn the second one. Turn the second fraction upside down: 3x²/(x + 7) × (2x + 14)/(4x). Now (x + 7) and one x cancel, and 2 stays above the line."
+            }
+          ],
+          "right": "3x/2. Turn the second fraction upside down: 3x²/(x + 7) × (2x + 14)/(4x). Now (x + 7) and one x cancel, and 2 stays above the line."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Simplify (x² + x − 6)/(x² − x − 2) × (x² − 5x − 6)/(x² − 2x − 15).",
+          "answer": "(x − 6)/(x − 5)",
+          "wrong": [
+            {
+              "option": "(x + 3)/(x − 5)",
+              "text": "The factor (x + 3) cancels, and (x − 6) stays. Factor all four parts: ((x − 2)(x + 3))/((x − 2)(x + 1)) × ((x + 1)(x − 6))/((x + 3)(x − 5)). Three factors stand above and below the line."
+            },
+            {
+              "option": "(x + 6)/(x + 5)",
+              "text": "Look at the signs when you factor. Factor all four parts: ((x − 2)(x + 3))/((x − 2)(x + 1)) × ((x + 1)(x − 6))/((x + 3)(x − 5)). Three factors stand above and below the line."
+            },
+            {
+              "option": "(x − 5)/(x − 6)",
+              "text": "That is upside down: look at what stands above the line. Factor all four parts: ((x − 2)(x + 3))/((x − 2)(x + 1)) × ((x + 1)(x − 6))/((x + 3)(x − 5)). Three factors stand above and below the line."
+            }
+          ],
+          "right": "(x − 6)/(x − 5). Factor all four parts: ((x − 2)(x + 3))/((x − 2)(x + 1)) × ((x + 1)(x − 6))/((x + 3)(x − 5)). Three factors stand above and below the line."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Simplify (x² − 4)/(x² + 9x + 20) ÷ (8 − 4x)/(x + 5).",
+          "answer": "−(x + 2)/(4(x + 4))",
+          "wrong": [
+            {
+              "option": "−(x − 2)/(4(x + 4))",
+              "text": "The factor (x − 2) cancels, and (x + 2) stays. 8 − 4x = −4(x − 2). Turn the second fraction upside down. Then (x − 2) and (x + 5) cancel, and −4 stays below the line."
+            },
+            {
+              "option": "−(4(x + 2))/(x + 4)",
+              "text": "The factor 4 belongs to the second numerator. After you turn that fraction, it stands below the line. 8 − 4x = −4(x − 2). Turn the second fraction upside down. Then (x − 2) and (x + 5) cancel, and −4 stays below the line."
+            },
+            {
+              "option": "−(4(x − 2)²(x + 2))/((x + 5)²(x + 4))",
+              "text": "To divide, multiply by the second fraction turned upside down. 8 − 4x = −4(x − 2). Turn the second fraction upside down. Then (x − 2) and (x + 5) cancel, and −4 stays below the line."
+            }
+          ],
+          "right": "−(x + 2)/(4(x + 4)). 8 − 4x = −4(x − 2). Turn the second fraction upside down. Then (x − 2) and (x + 5) cancel, and −4 stays below the line."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Which expression is equal to (x² + 8x + 15)/(x + 1) × (2x + 2)/(x + 5) ÷ (x² + x − 6)/(x − 3) in simplest form?",
+          "answer": "(2(x − 3))/(x − 2)",
+          "wrong": [
+            {
+              "option": "(2(x + 3))/(x + 2)",
+              "text": "Look at the signs when you factor. The product of the first two is 2(x + 3). Now multiply by the last fraction turned upside down: (x − 3)/((x + 3)(x − 2)). The factor (x + 3) cancels."
+            },
+            {
+              "option": "(x − 2)/(2(x − 3))",
+              "text": "You turned the wrong fractions upside down. Only the last one is divided. The product of the first two is 2(x + 3). Now multiply by the last fraction turned upside down: (x − 3)/((x + 3)(x − 2)). The factor (x + 3) cancels."
+            },
+            {
+              "option": "(2(x − 2))/(x − 3)",
+              "text": "Turn the last fraction upside down. Its denominator comes above the line. The product of the first two is 2(x + 3). Now multiply by the last fraction turned upside down: (x − 3)/((x + 3)(x − 2)). The factor (x + 3) cancels."
+            }
+          ],
+          "right": "(2(x − 3))/(x − 2). The product of the first two is 2(x + 3). Now multiply by the last fraction turned upside down: (x − 3)/((x + 3)(x − 2)). The factor (x + 3) cancels."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "(x + 1)/(x + 7) ÷ (x − 3)/(x − 9). For which x is this not defined?",
+          "answer": "−7, 3 and 9",
+          "wrong": [
+            {
+              "option": "−7 and 9",
+              "text": "At x = 3, the second fraction is 0, and you cannot divide by 0. Neither denominator can be 0, so x is not −7 and not 9. The second fraction must not be 0 either, because you divide by it. So x is not 3."
+            },
+            {
+              "option": "−7, −1, 3 and 9",
+              "text": "At x = −1, the first fraction is 0. That is allowed. Neither denominator can be 0, so x is not −7 and not 9. The second fraction must not be 0 either, because you divide by it. So x is not 3."
+            },
+            {
+              "option": "−9, −3 and 7",
+              "text": "Look at the signs: where are the factors 0? Neither denominator can be 0, so x is not −7 and not 9. The second fraction must not be 0 either, because you divide by it. So x is not 3."
+            }
+          ],
+          "right": "−7, 3 and 9. Neither denominator can be 0, so x is not −7 and not 9. The second fraction must not be 0 either, because you divide by it. So x is not 3."
+        }
+      ]
+    }
+  ]
+}

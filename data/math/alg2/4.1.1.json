@@ -1,0 +1,1989 @@
+{
+  "id": "alg2-4.1.1",
+  "number": "4.1.1",
+  "name": "Write and solve inverse variation equations",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "When one grows, the other one shrinks",
+      "text": "Drive twice as fast, and you need half the time. Distance = speed × time stays the same. This is **inverse variation**:\n- The product of x and y is always the same number k.\n- The equation is y = k/x.\nIn direct variation, y = kx, it is the quotient that stays the same. There, y grows when x grows."
+    },
+    {
+      "heading": "Example 1: Write the equation, then use it",
+      "text": "y varies inversely with x. y is 50 when x is 20.\n1. Multiply to find k: 20 × 50 = 1,000.\n2. Write the equation: y = 1,000/x.\n3. Use it. For x = 40, y is 1,000 ÷ 40 = 25.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Look at a table",
+      "text": "x is 10, 20, 40 and 50, and y is 100, 50, 25 and 20. Every product of x and y is 1,000. So this is inverse variation. It is not enough that y falls while x grows: check all products.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: See it",
+      "text": "The graph of y = k/x has two parts, called **branches**. They come closer and closer to the axes but never touch them. Here the point (3, 3) is marked, so k is 9. With a negative k, the branches lie in the other two corners.",
+      "kind": "example",
+      "pic": {
+        "kind": "win",
+        "x": [
+          -5,
+          5
+        ],
+        "y": [
+          -5,
+          5
+        ],
+        "crv": [
+          [
+            [
+              -5,
+              -1.8
+            ],
+            [
+              -4.9,
+              -1.837
+            ],
+            [
+              -4.8,
+              -1.875
+            ],
+            [
+              -4.7,
+              -1.915
+            ],
+            [
+              -4.6,
+              -1.957
+            ],
+            [
+              -4.5,
+              -2
+            ],
+            [
+              -4.4,
+              -2.045
+            ],
+            [
+              -4.3,
+              -2.093
+            ],
+            [
+              -4.2,
+              -2.143
+            ],
+            [
+              -4.1,
+              -2.195
+            ],
+            [
+              -4,
+              -2.25
+            ],
+            [
+              -3.9,
+              -2.308
+            ],
+            [
+              -3.8,
+              -2.368
+            ],
+            [
+              -3.7,
+              -2.432
+            ],
+            [
+              -3.6,
+              -2.5
+            ],
+            [
+              -3.5,
+              -2.571
+            ],
+            [
+              -3.4,
+              -2.647
+            ],
+            [
+              -3.3,
+              -2.727
+            ],
+            [
+              -3.2,
+              -2.812
+            ],
+            [
+              -3.1,
+              -2.903
+            ],
+            [
+              -3,
+              -3
+            ],
+            [
+              -2.9,
+              -3.103
+            ],
+            [
+              -2.8,
+              -3.214
+            ],
+            [
+              -2.7,
+              -3.333
+            ],
+            [
+              -2.6,
+              -3.462
+            ],
+            [
+              -2.5,
+              -3.6
+            ],
+            [
+              -2.4,
+              -3.75
+            ],
+            [
+              -2.3,
+              -3.913
+            ],
+            [
+              -2.2,
+              -4.091
+            ],
+            [
+              -2.1,
+              -4.286
+            ],
+            [
+              -2,
+              -4.5
+            ],
+            [
+              -1.9,
+              -4.737
+            ],
+            [
+              -1.8,
+              -5
+            ]
+          ],
+          [
+            [
+              1.8,
+              5
+            ],
+            [
+              1.9,
+              4.737
+            ],
+            [
+              2,
+              4.5
+            ],
+            [
+              2.1,
+              4.286
+            ],
+            [
+              2.2,
+              4.091
+            ],
+            [
+              2.3,
+              3.913
+            ],
+            [
+              2.4,
+              3.75
+            ],
+            [
+              2.5,
+              3.6
+            ],
+            [
+              2.6,
+              3.462
+            ],
+            [
+              2.7,
+              3.333
+            ],
+            [
+              2.8,
+              3.214
+            ],
+            [
+              2.9,
+              3.103
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3.1,
+              2.903
+            ],
+            [
+              3.2,
+              2.813
+            ],
+            [
+              3.3,
+              2.727
+            ],
+            [
+              3.4,
+              2.647
+            ],
+            [
+              3.5,
+              2.571
+            ],
+            [
+              3.6,
+              2.5
+            ],
+            [
+              3.7,
+              2.432
+            ],
+            [
+              3.8,
+              2.368
+            ],
+            [
+              3.9,
+              2.308
+            ],
+            [
+              4,
+              2.25
+            ],
+            [
+              4.1,
+              2.195
+            ],
+            [
+              4.2,
+              2.143
+            ],
+            [
+              4.3,
+              2.093
+            ],
+            [
+              4.4,
+              2.045
+            ],
+            [
+              4.5,
+              2
+            ],
+            [
+              4.6,
+              1.957
+            ],
+            [
+              4.7,
+              1.915
+            ],
+            [
+              4.8,
+              1.875
+            ],
+            [
+              4.9,
+              1.837
+            ],
+            [
+              5,
+              1.8
+            ]
+          ]
+        ],
+        "pts": [
+          [
+            3,
+            3
+          ],
+          [
+            -3,
+            -3
+          ]
+        ],
+        "one": true
+      }
+    },
+    {
+      "heading": "Example 4: Two problems",
+      "text": "- At 50 km/h, a trip takes 6 hours. The distance is 300 kilometers. At 75 km/h, it takes 300 ÷ 75 = 4 hours.\n- A seesaw is in balance when weight times distance from the middle is the same on both sides. A child of 45 kilograms sits 200 centimeters from the middle. A person of 90 kilograms weighs twice as much. So that person sits at half the distance: 100 centimeters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The square of x",
+      "text": "y varies inversely with the square of x. Now the product of y and x² stays the same. y is 50 when x is 20.\n1. Square x first: 20² = 400.\n2. k = 400 × 50 = 20,000.\n3. For x = 10, y is 20,000 ÷ 100 = 200. Half of x gives four times y.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Percents",
+      "text": "y varies inversely with x, and x grows by 60%. So x is multiplied by 8/5. To keep the product, y is multiplied by 5/8. That is 62.5% of the old value: y falls by 37.5%, not by 60%.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: The number of machines changes",
+      "text": "20 equal machines finish an order in 30 hours. Today, 5 of them stop after 12 hours. How long does the order take?\n1. The whole order takes 20 × 30 = 600 hours of one machine.\n2. In 12 hours, 20 machines do 240 of them. So 360 are left.\n3. Now 15 machines work: 360 ÷ 15 = 24 hours.\n4. In all: 12 + 24 = 36 hours.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "For inverse variation, never use a proportion like y₁/x₁ = y₂/x₂. That is direct variation.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Multiply x and y in your answer. Do you get the same k as at the beginning?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Inverse variation: x times y is always k, so y = k/x.\n- When x is multiplied by a number, y is divided by it.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "y varies inversely with x. y is 5 when x is 6. Which equation fits?",
+          "answer": "y = 30/x",
+          "wrong": [
+            {
+              "option": "y = 11/x",
+              "text": "Multiply x and y to find k, do not add them. For inverse variation, the product of x and y is always k. Here k = 6 × 5 = 30."
+            },
+            {
+              "option": "y = −30/x",
+              "text": "The product is 6 × 5 = 30. Look at its sign. For inverse variation, the product of x and y is always k. Here k = 6 × 5 = 30."
+            },
+            {
+              "option": "y = 30x",
+              "text": "Then y would grow with x. Divide the product by x. For inverse variation, the product of x and y is always k. Here k = 6 × 5 = 30."
+            }
+          ],
+          "right": "y = 30/x. For inverse variation, the product of x and y is always k. Here k = 6 × 5 = 30."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "In which table does y vary inversely with x?",
+          "answer": "x: 1, 2, 3, 5; y: 30, 15, 10, 6",
+          "wrong": [
+            {
+              "option": "x: 1, 2, 3, 5; y: 2, 4, 6, 10",
+              "text": "Here y is always 2 times x. That is direct variation. The product of x and y is always 30."
+            },
+            {
+              "option": "x: 1, 2, 3, 5; y: 30, 15, 11, 8",
+              "text": "The first two products are 30, but the other ones are not. The product of x and y is always 30."
+            },
+            {
+              "option": "x: 1, 2, 3, 5; y: 30, 25, 20, 15",
+              "text": "Here y falls, but the products x × y are not equal. The product of x and y is always 30."
+            }
+          ],
+          "right": "x: 1, 2, 3, 5; y: 30, 15, 10, 6. The product of x and y is always 30.",
+          "optionPics": {
+            "x: 1, 2, 3, 5; y: 30, 15, 10, 6": {
+              "kind": "rtab",
+              "heads": [
+                "x",
+                "y"
+              ],
+              "rows": [
+                [
+                  1,
+                  2,
+                  3,
+                  5
+                ],
+                [
+                  30,
+                  15,
+                  10,
+                  6
+                ]
+              ],
+              "xy": true
+            },
+            "x: 1, 2, 3, 5; y: 2, 4, 6, 10": {
+              "kind": "rtab",
+              "heads": [
+                "x",
+                "y"
+              ],
+              "rows": [
+                [
+                  1,
+                  2,
+                  3,
+                  5
+                ],
+                [
+                  2,
+                  4,
+                  6,
+                  10
+                ]
+              ],
+              "xy": true
+            },
+            "x: 1, 2, 3, 5; y: 30, 15, 11, 8": {
+              "kind": "rtab",
+              "heads": [
+                "x",
+                "y"
+              ],
+              "rows": [
+                [
+                  1,
+                  2,
+                  3,
+                  5
+                ],
+                [
+                  30,
+                  15,
+                  11,
+                  8
+                ]
+              ],
+              "xy": true
+            },
+            "x: 1, 2, 3, 5; y: 30, 25, 20, 15": {
+              "kind": "rtab",
+              "heads": [
+                "x",
+                "y"
+              ],
+              "rows": [
+                [
+                  1,
+                  2,
+                  3,
+                  5
+                ],
+                [
+                  30,
+                  25,
+                  20,
+                  15
+                ]
+              ],
+              "xy": true
+            }
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Which equation has this graph?",
+          "answer": "y = 2/x",
+          "wrong": [
+            {
+              "option": "y = 2x",
+              "text": "That is a straight line through the origin. The graph has two branches, so it shows an inverse variation. For the marked point (2, 1), the product is 2 × 1 = 2."
+            },
+            {
+              "option": "y = −2/x",
+              "text": "At x = 2, this gives −1, but the graph has the height 1. The graph has two branches, so it shows an inverse variation. For the marked point (2, 1), the product is 2 × 1 = 2."
+            },
+            {
+              "option": "y = x/3",
+              "text": "That is a straight line. This graph has two branches. The graph has two branches, so it shows an inverse variation. For the marked point (2, 1), the product is 2 × 1 = 2."
+            }
+          ],
+          "right": "y = 2/x. The graph has two branches, so it shows an inverse variation. For the marked point (2, 1), the product is 2 × 1 = 2.",
+          "pic": {
+            "kind": "win",
+            "x": [
+              -5,
+              5
+            ],
+            "y": [
+              -5,
+              5
+            ],
+            "crv": [
+              [
+                [
+                  -5,
+                  -0.4
+                ],
+                [
+                  -4.9,
+                  -0.408
+                ],
+                [
+                  -4.8,
+                  -0.417
+                ],
+                [
+                  -4.7,
+                  -0.426
+                ],
+                [
+                  -4.6,
+                  -0.435
+                ],
+                [
+                  -4.5,
+                  -0.444
+                ],
+                [
+                  -4.4,
+                  -0.455
+                ],
+                [
+                  -4.3,
+                  -0.465
+                ],
+                [
+                  -4.2,
+                  -0.476
+                ],
+                [
+                  -4.1,
+                  -0.488
+                ],
+                [
+                  -4,
+                  -0.5
+                ],
+                [
+                  -3.9,
+                  -0.513
+                ],
+                [
+                  -3.8,
+                  -0.526
+                ],
+                [
+                  -3.7,
+                  -0.541
+                ],
+                [
+                  -3.6,
+                  -0.556
+                ],
+                [
+                  -3.5,
+                  -0.571
+                ],
+                [
+                  -3.4,
+                  -0.588
+                ],
+                [
+                  -3.3,
+                  -0.606
+                ],
+                [
+                  -3.2,
+                  -0.625
+                ],
+                [
+                  -3.1,
+                  -0.645
+                ],
+                [
+                  -3,
+                  -0.667
+                ],
+                [
+                  -2.9,
+                  -0.69
+                ],
+                [
+                  -2.8,
+                  -0.714
+                ],
+                [
+                  -2.7,
+                  -0.741
+                ],
+                [
+                  -2.6,
+                  -0.769
+                ],
+                [
+                  -2.5,
+                  -0.8
+                ],
+                [
+                  -2.4,
+                  -0.833
+                ],
+                [
+                  -2.3,
+                  -0.87
+                ],
+                [
+                  -2.2,
+                  -0.909
+                ],
+                [
+                  -2.1,
+                  -0.952
+                ],
+                [
+                  -2,
+                  -1
+                ],
+                [
+                  -1.9,
+                  -1.053
+                ],
+                [
+                  -1.8,
+                  -1.111
+                ],
+                [
+                  -1.7,
+                  -1.176
+                ],
+                [
+                  -1.6,
+                  -1.25
+                ],
+                [
+                  -1.5,
+                  -1.333
+                ],
+                [
+                  -1.4,
+                  -1.429
+                ],
+                [
+                  -1.3,
+                  -1.538
+                ],
+                [
+                  -1.2,
+                  -1.667
+                ],
+                [
+                  -1.1,
+                  -1.818
+                ],
+                [
+                  -1,
+                  -2
+                ],
+                [
+                  -0.9,
+                  -2.222
+                ],
+                [
+                  -0.8,
+                  -2.5
+                ],
+                [
+                  -0.7,
+                  -2.857
+                ],
+                [
+                  -0.6,
+                  -3.333
+                ],
+                [
+                  -0.5,
+                  -4
+                ],
+                [
+                  -0.4,
+                  -5
+                ],
+                [
+                  -0.4,
+                  -5
+                ]
+              ],
+              [
+                [
+                  0.4,
+                  5
+                ],
+                [
+                  0.4,
+                  5
+                ],
+                [
+                  0.5,
+                  4
+                ],
+                [
+                  0.6,
+                  3.333
+                ],
+                [
+                  0.7,
+                  2.857
+                ],
+                [
+                  0.8,
+                  2.5
+                ],
+                [
+                  0.9,
+                  2.222
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  1.1,
+                  1.818
+                ],
+                [
+                  1.2,
+                  1.667
+                ],
+                [
+                  1.3,
+                  1.538
+                ],
+                [
+                  1.4,
+                  1.429
+                ],
+                [
+                  1.5,
+                  1.333
+                ],
+                [
+                  1.6,
+                  1.25
+                ],
+                [
+                  1.7,
+                  1.176
+                ],
+                [
+                  1.8,
+                  1.111
+                ],
+                [
+                  1.9,
+                  1.053
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  2.1,
+                  0.952
+                ],
+                [
+                  2.2,
+                  0.909
+                ],
+                [
+                  2.3,
+                  0.87
+                ],
+                [
+                  2.4,
+                  0.833
+                ],
+                [
+                  2.5,
+                  0.8
+                ],
+                [
+                  2.6,
+                  0.769
+                ],
+                [
+                  2.7,
+                  0.741
+                ],
+                [
+                  2.8,
+                  0.714
+                ],
+                [
+                  2.9,
+                  0.69
+                ],
+                [
+                  3,
+                  0.667
+                ],
+                [
+                  3.1,
+                  0.645
+                ],
+                [
+                  3.2,
+                  0.625
+                ],
+                [
+                  3.3,
+                  0.606
+                ],
+                [
+                  3.4,
+                  0.588
+                ],
+                [
+                  3.5,
+                  0.571
+                ],
+                [
+                  3.6,
+                  0.556
+                ],
+                [
+                  3.7,
+                  0.541
+                ],
+                [
+                  3.8,
+                  0.526
+                ],
+                [
+                  3.9,
+                  0.513
+                ],
+                [
+                  4,
+                  0.5
+                ],
+                [
+                  4.1,
+                  0.488
+                ],
+                [
+                  4.2,
+                  0.476
+                ],
+                [
+                  4.3,
+                  0.465
+                ],
+                [
+                  4.4,
+                  0.455
+                ],
+                [
+                  4.5,
+                  0.444
+                ],
+                [
+                  4.6,
+                  0.435
+                ],
+                [
+                  4.7,
+                  0.426
+                ],
+                [
+                  4.8,
+                  0.417
+                ],
+                [
+                  4.9,
+                  0.408
+                ],
+                [
+                  5,
+                  0.4
+                ]
+              ]
+            ],
+            "pts": [
+              [
+                -2,
+                -1
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            "one": true
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "At 120 km/h, a drive takes 5 hours. How long does the same drive take at 100 km/h?",
+          "answer": "6 hours",
+          "wrong": [
+            {
+              "option": "5 hours",
+              "text": "With another speed, the time changes, too. The product of speed and time stays the same: 600 kilometers. Divide it by the new speed: 600 ÷ 100 = 6."
+            },
+            {
+              "option": "4 hours",
+              "text": "That is 2 hours too little: check your work. The product of speed and time stays the same: 600 kilometers. Divide it by the new speed: 600 ÷ 100 = 6."
+            },
+            {
+              "option": "3 hours",
+              "text": "That is 3 hours too little: check your work. The product of speed and time stays the same: 600 kilometers. Divide it by the new speed: 600 ÷ 100 = 6."
+            }
+          ],
+          "right": "6 hours. The product of speed and time stays the same: 600 kilometers. Divide it by the new speed: 600 ÷ 100 = 6."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "y varies inversely with the square of x. y is 98 when x is 1. Find y for x = 7.",
+          "answer": "2",
+          "wrong": [
+            {
+              "option": "1",
+              "text": "That is 1 too little: check your work. The product of y and x² is always 98 × 1 = 98. Divide it by 7² = 49."
+            },
+            {
+              "option": "4,802",
+              "text": "Here y gets smaller when x gets greater, and the other way around. The product of y and x² is always 98 × 1 = 98. Divide it by 7² = 49."
+            },
+            {
+              "option": "14",
+              "text": "Square x first. The product of y and x² stays the same, not that of y and x. The product of y and x² is always 98 × 1 = 98. Divide it by 7² = 49."
+            }
+          ],
+          "right": "2. The product of y and x² is always 98 × 1 = 98. Divide it by 7² = 49."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "y varies inversely with x. x falls by 90%. What happens to y?",
+          "answer": "It grows by 900%",
+          "wrong": [
+            {
+              "option": "It grows by 1,000%",
+              "text": "Here y is then 1,000% of the old value. That is a change of 900%. x is multiplied by 1/10. So y is divided by 1/10: it becomes 1,000% of the old value."
+            },
+            {
+              "option": "It grows by 890%",
+              "text": "Divide 100 by the new factor and compare with 100%. x is multiplied by 1/10. So y is divided by 1/10: it becomes 1,000% of the old value."
+            },
+            {
+              "option": "It falls by 90%",
+              "text": "When x falls, y grows. x is multiplied by 1/10. So y is divided by 1/10: it becomes 1,000% of the old value."
+            }
+          ],
+          "right": "It grows by 900%. x is multiplied by 1/10. So y is divided by 1/10: it becomes 1,000% of the old value."
+        }
+      ]
+    }
+  ],
+  "us": {
+    "intro": [
+      {
+        "heading": "When one grows, the other one shrinks",
+        "text": "Drive twice as fast, and you need half the time. Distance = speed × time stays the same. This is **inverse variation**:\n- The product of x and y is always the same number k.\n- The equation is y = k/x.\nIn direct variation, y = kx, it is the quotient that stays the same. There, y grows when x grows."
+      },
+      {
+        "heading": "Example 1: Write the equation, then use it",
+        "text": "y varies inversely with x. y is 50 when x is 20.\n1. Multiply to find k: 20 × 50 = 1,000.\n2. Write the equation: y = 1,000/x.\n3. Use it. For x = 40, y is 1,000 ÷ 40 = 25.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: Look at a table",
+        "text": "x is 10, 20, 40 and 50, and y is 100, 50, 25 and 20. Every product of x and y is 1,000. So this is inverse variation. It is not enough that y falls while x grows: check all products.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: See it",
+        "text": "The graph of y = k/x has two parts, called **branches**. They come closer and closer to the axes but never touch them. Here the point (3, 3) is marked, so k is 9. With a negative k, the branches lie in the other two corners.",
+        "kind": "example",
+        "pic": {
+          "kind": "win",
+          "x": [
+            -5,
+            5
+          ],
+          "y": [
+            -5,
+            5
+          ],
+          "crv": [
+            [
+              [
+                -5,
+                -1.8
+              ],
+              [
+                -4.9,
+                -1.837
+              ],
+              [
+                -4.8,
+                -1.875
+              ],
+              [
+                -4.7,
+                -1.915
+              ],
+              [
+                -4.6,
+                -1.957
+              ],
+              [
+                -4.5,
+                -2
+              ],
+              [
+                -4.4,
+                -2.045
+              ],
+              [
+                -4.3,
+                -2.093
+              ],
+              [
+                -4.2,
+                -2.143
+              ],
+              [
+                -4.1,
+                -2.195
+              ],
+              [
+                -4,
+                -2.25
+              ],
+              [
+                -3.9,
+                -2.308
+              ],
+              [
+                -3.8,
+                -2.368
+              ],
+              [
+                -3.7,
+                -2.432
+              ],
+              [
+                -3.6,
+                -2.5
+              ],
+              [
+                -3.5,
+                -2.571
+              ],
+              [
+                -3.4,
+                -2.647
+              ],
+              [
+                -3.3,
+                -2.727
+              ],
+              [
+                -3.2,
+                -2.812
+              ],
+              [
+                -3.1,
+                -2.903
+              ],
+              [
+                -3,
+                -3
+              ],
+              [
+                -2.9,
+                -3.103
+              ],
+              [
+                -2.8,
+                -3.214
+              ],
+              [
+                -2.7,
+                -3.333
+              ],
+              [
+                -2.6,
+                -3.462
+              ],
+              [
+                -2.5,
+                -3.6
+              ],
+              [
+                -2.4,
+                -3.75
+              ],
+              [
+                -2.3,
+                -3.913
+              ],
+              [
+                -2.2,
+                -4.091
+              ],
+              [
+                -2.1,
+                -4.286
+              ],
+              [
+                -2,
+                -4.5
+              ],
+              [
+                -1.9,
+                -4.737
+              ],
+              [
+                -1.8,
+                -5
+              ]
+            ],
+            [
+              [
+                1.8,
+                5
+              ],
+              [
+                1.9,
+                4.737
+              ],
+              [
+                2,
+                4.5
+              ],
+              [
+                2.1,
+                4.286
+              ],
+              [
+                2.2,
+                4.091
+              ],
+              [
+                2.3,
+                3.913
+              ],
+              [
+                2.4,
+                3.75
+              ],
+              [
+                2.5,
+                3.6
+              ],
+              [
+                2.6,
+                3.462
+              ],
+              [
+                2.7,
+                3.333
+              ],
+              [
+                2.8,
+                3.214
+              ],
+              [
+                2.9,
+                3.103
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                3.1,
+                2.903
+              ],
+              [
+                3.2,
+                2.813
+              ],
+              [
+                3.3,
+                2.727
+              ],
+              [
+                3.4,
+                2.647
+              ],
+              [
+                3.5,
+                2.571
+              ],
+              [
+                3.6,
+                2.5
+              ],
+              [
+                3.7,
+                2.432
+              ],
+              [
+                3.8,
+                2.368
+              ],
+              [
+                3.9,
+                2.308
+              ],
+              [
+                4,
+                2.25
+              ],
+              [
+                4.1,
+                2.195
+              ],
+              [
+                4.2,
+                2.143
+              ],
+              [
+                4.3,
+                2.093
+              ],
+              [
+                4.4,
+                2.045
+              ],
+              [
+                4.5,
+                2
+              ],
+              [
+                4.6,
+                1.957
+              ],
+              [
+                4.7,
+                1.915
+              ],
+              [
+                4.8,
+                1.875
+              ],
+              [
+                4.9,
+                1.837
+              ],
+              [
+                5,
+                1.8
+              ]
+            ]
+          ],
+          "pts": [
+            [
+              3,
+              3
+            ],
+            [
+              -3,
+              -3
+            ]
+          ],
+          "one": true
+        }
+      },
+      {
+        "heading": "Example 4: Two problems",
+        "text": "- At 50 mph, a trip takes 6 hours. The distance is 300 miles. At 75 mph, it takes 300 ÷ 75 = 4 hours.\n- A seesaw is in balance when weight times distance from the middle is the same on both sides. A child of 45 pounds sits 80 inches from the middle. A person of 90 pounds weighs twice as much. So that person sits at half the distance: 40 inches.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: The square of x",
+        "text": "y varies inversely with the square of x. Now the product of y and x² stays the same. y is 50 when x is 20.\n1. Square x first: 20² = 400.\n2. k = 400 × 50 = 20,000.\n3. For x = 10, y is 20,000 ÷ 100 = 200. Half of x gives four times y.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 6: Percents",
+        "text": "y varies inversely with x, and x grows by 60%. So x is multiplied by 8/5. To keep the product, y is multiplied by 5/8. That is 62.5% of the old value: y falls by 37.5%, not by 60%.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 7: The number of machines changes",
+        "text": "20 equal machines finish an order in 30 hours. Today, 5 of them stop after 12 hours. How long does the order take?\n1. The whole order takes 20 × 30 = 600 hours of one machine.\n2. In 12 hours, 20 machines do 240 of them. So 360 are left.\n3. Now 15 machines work: 360 ÷ 15 = 24 hours.\n4. In all: 12 + 24 = 36 hours.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "For inverse variation, never use a proportion like y₁/x₁ = y₂/x₂. That is direct variation.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Multiply x and y in your answer. Do you get the same k as at the beginning?",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Inverse variation: x times y is always k, so y = k/x.\n- When x is multiplied by a number, y is divided by it.",
+        "kind": "sum"
+      }
+    ],
+    "sets": [
+      {
+        "questions": [
+          {
+            "level": "easy",
+            "points": 1,
+            "question": "y varies inversely with x. y is 8 when x is −9. What is the equation?",
+            "answer": "y = −72/x",
+            "wrong": [
+              {
+                "option": "y = −1/x",
+                "text": "Multiply x and y to find k, do not add them. For inverse variation, the product of x and y is always k. Here k = −9 × 8 = −72."
+              },
+              {
+                "option": "y = 72/x",
+                "text": "The product is −9 × 8 = −72. Look at its sign. For inverse variation, the product of x and y is always k. Here k = −9 × 8 = −72."
+              },
+              {
+                "option": "y = 8x/(−9)",
+                "text": "That is direct variation: y is a number times x. Here the product of x and y stays the same. For inverse variation, the product of x and y is always k. Here k = −9 × 8 = −72."
+              }
+            ],
+            "right": "y = −72/x. For inverse variation, the product of x and y is always k. Here k = −9 × 8 = −72."
+          },
+          {
+            "level": "easy",
+            "points": 1,
+            "question": "In which table does y vary inversely with x?",
+            "answer": "x: 2, 3, 4, 6; y: 36, 24, 18, 12",
+            "wrong": [
+              {
+                "option": "x: 2, 3, 4, 6; y: 10, 15, 20, 30",
+                "text": "Here y is always 5 times x. That is direct variation. The product of x and y is always 72."
+              },
+              {
+                "option": "x: 2, 3, 4, 6; y: 36, 30, 24, 18",
+                "text": "Here y falls, but the products x × y are not equal. The product of x and y is always 72."
+              },
+              {
+                "option": "x: 2, 3, 4, 6; y: 36, 24, 19, 14",
+                "text": "The first two products are 72, but the other ones are not. The product of x and y is always 72."
+              }
+            ],
+            "right": "x: 2, 3, 4, 6; y: 36, 24, 18, 12. The product of x and y is always 72.",
+            "optionPics": {
+              "x: 2, 3, 4, 6; y: 36, 24, 18, 12": {
+                "kind": "rtab",
+                "heads": [
+                  "x",
+                  "y"
+                ],
+                "rows": [
+                  [
+                    2,
+                    3,
+                    4,
+                    6
+                  ],
+                  [
+                    36,
+                    24,
+                    18,
+                    12
+                  ]
+                ],
+                "xy": true
+              },
+              "x: 2, 3, 4, 6; y: 10, 15, 20, 30": {
+                "kind": "rtab",
+                "heads": [
+                  "x",
+                  "y"
+                ],
+                "rows": [
+                  [
+                    2,
+                    3,
+                    4,
+                    6
+                  ],
+                  [
+                    10,
+                    15,
+                    20,
+                    30
+                  ]
+                ],
+                "xy": true
+              },
+              "x: 2, 3, 4, 6; y: 36, 30, 24, 18": {
+                "kind": "rtab",
+                "heads": [
+                  "x",
+                  "y"
+                ],
+                "rows": [
+                  [
+                    2,
+                    3,
+                    4,
+                    6
+                  ],
+                  [
+                    36,
+                    30,
+                    24,
+                    18
+                  ]
+                ],
+                "xy": true
+              },
+              "x: 2, 3, 4, 6; y: 36, 24, 19, 14": {
+                "kind": "rtab",
+                "heads": [
+                  "x",
+                  "y"
+                ],
+                "rows": [
+                  [
+                    2,
+                    3,
+                    4,
+                    6
+                  ],
+                  [
+                    36,
+                    24,
+                    19,
+                    14
+                  ]
+                ],
+                "xy": true
+              }
+            }
+          },
+          {
+            "level": "medium",
+            "points": 3,
+            "question": "Which equation has this graph?",
+            "answer": "y = −1/x",
+            "wrong": [
+              {
+                "option": "y = −x",
+                "text": "That is a straight line through the origin. The graph has two branches, so it shows an inverse variation. For the marked point (1, −1), the product is 1 × (−1) = −1."
+              },
+              {
+                "option": "y = −x/2",
+                "text": "That is a straight line. This graph has two branches. The graph has two branches, so it shows an inverse variation. For the marked point (1, −1), the product is 1 × (−1) = −1."
+              },
+              {
+                "option": "y = 1/x",
+                "text": "At x = 1, this gives 1, but the graph has the height −1. The graph has two branches, so it shows an inverse variation. For the marked point (1, −1), the product is 1 × (−1) = −1."
+              }
+            ],
+            "right": "y = −1/x. The graph has two branches, so it shows an inverse variation. For the marked point (1, −1), the product is 1 × (−1) = −1.",
+            "pic": {
+              "kind": "win",
+              "x": [
+                -5,
+                5
+              ],
+              "y": [
+                -5,
+                5
+              ],
+              "crv": [
+                [
+                  [
+                    -5,
+                    0.2
+                  ],
+                  [
+                    -4.9,
+                    0.204
+                  ],
+                  [
+                    -4.8,
+                    0.208
+                  ],
+                  [
+                    -4.7,
+                    0.213
+                  ],
+                  [
+                    -4.6,
+                    0.217
+                  ],
+                  [
+                    -4.5,
+                    0.222
+                  ],
+                  [
+                    -4.4,
+                    0.227
+                  ],
+                  [
+                    -4.3,
+                    0.233
+                  ],
+                  [
+                    -4.2,
+                    0.238
+                  ],
+                  [
+                    -4.1,
+                    0.244
+                  ],
+                  [
+                    -4,
+                    0.25
+                  ],
+                  [
+                    -3.9,
+                    0.256
+                  ],
+                  [
+                    -3.8,
+                    0.263
+                  ],
+                  [
+                    -3.7,
+                    0.27
+                  ],
+                  [
+                    -3.6,
+                    0.278
+                  ],
+                  [
+                    -3.5,
+                    0.286
+                  ],
+                  [
+                    -3.4,
+                    0.294
+                  ],
+                  [
+                    -3.3,
+                    0.303
+                  ],
+                  [
+                    -3.2,
+                    0.313
+                  ],
+                  [
+                    -3.1,
+                    0.323
+                  ],
+                  [
+                    -3,
+                    0.333
+                  ],
+                  [
+                    -2.9,
+                    0.345
+                  ],
+                  [
+                    -2.8,
+                    0.357
+                  ],
+                  [
+                    -2.7,
+                    0.37
+                  ],
+                  [
+                    -2.6,
+                    0.385
+                  ],
+                  [
+                    -2.5,
+                    0.4
+                  ],
+                  [
+                    -2.4,
+                    0.417
+                  ],
+                  [
+                    -2.3,
+                    0.435
+                  ],
+                  [
+                    -2.2,
+                    0.455
+                  ],
+                  [
+                    -2.1,
+                    0.476
+                  ],
+                  [
+                    -2,
+                    0.5
+                  ],
+                  [
+                    -1.9,
+                    0.526
+                  ],
+                  [
+                    -1.8,
+                    0.556
+                  ],
+                  [
+                    -1.7,
+                    0.588
+                  ],
+                  [
+                    -1.6,
+                    0.625
+                  ],
+                  [
+                    -1.5,
+                    0.667
+                  ],
+                  [
+                    -1.4,
+                    0.714
+                  ],
+                  [
+                    -1.3,
+                    0.769
+                  ],
+                  [
+                    -1.2,
+                    0.833
+                  ],
+                  [
+                    -1.1,
+                    0.909
+                  ],
+                  [
+                    -1,
+                    1
+                  ],
+                  [
+                    -0.9,
+                    1.111
+                  ],
+                  [
+                    -0.8,
+                    1.25
+                  ],
+                  [
+                    -0.7,
+                    1.429
+                  ],
+                  [
+                    -0.6,
+                    1.667
+                  ],
+                  [
+                    -0.5,
+                    2
+                  ],
+                  [
+                    -0.4,
+                    2.5
+                  ],
+                  [
+                    -0.3,
+                    3.333
+                  ],
+                  [
+                    -0.2,
+                    5
+                  ],
+                  [
+                    -0.2,
+                    5
+                  ]
+                ],
+                [
+                  [
+                    0.2,
+                    -5
+                  ],
+                  [
+                    0.2,
+                    -5
+                  ],
+                  [
+                    0.3,
+                    -3.333
+                  ],
+                  [
+                    0.4,
+                    -2.5
+                  ],
+                  [
+                    0.5,
+                    -2
+                  ],
+                  [
+                    0.6,
+                    -1.667
+                  ],
+                  [
+                    0.7,
+                    -1.429
+                  ],
+                  [
+                    0.8,
+                    -1.25
+                  ],
+                  [
+                    0.9,
+                    -1.111
+                  ],
+                  [
+                    1,
+                    -1
+                  ],
+                  [
+                    1.1,
+                    -0.909
+                  ],
+                  [
+                    1.2,
+                    -0.833
+                  ],
+                  [
+                    1.3,
+                    -0.769
+                  ],
+                  [
+                    1.4,
+                    -0.714
+                  ],
+                  [
+                    1.5,
+                    -0.667
+                  ],
+                  [
+                    1.6,
+                    -0.625
+                  ],
+                  [
+                    1.7,
+                    -0.588
+                  ],
+                  [
+                    1.8,
+                    -0.556
+                  ],
+                  [
+                    1.9,
+                    -0.526
+                  ],
+                  [
+                    2,
+                    -0.5
+                  ],
+                  [
+                    2.1,
+                    -0.476
+                  ],
+                  [
+                    2.2,
+                    -0.455
+                  ],
+                  [
+                    2.3,
+                    -0.435
+                  ],
+                  [
+                    2.4,
+                    -0.417
+                  ],
+                  [
+                    2.5,
+                    -0.4
+                  ],
+                  [
+                    2.6,
+                    -0.385
+                  ],
+                  [
+                    2.7,
+                    -0.37
+                  ],
+                  [
+                    2.8,
+                    -0.357
+                  ],
+                  [
+                    2.9,
+                    -0.345
+                  ],
+                  [
+                    3,
+                    -0.333
+                  ],
+                  [
+                    3.1,
+                    -0.323
+                  ],
+                  [
+                    3.2,
+                    -0.313
+                  ],
+                  [
+                    3.3,
+                    -0.303
+                  ],
+                  [
+                    3.4,
+                    -0.294
+                  ],
+                  [
+                    3.5,
+                    -0.286
+                  ],
+                  [
+                    3.6,
+                    -0.278
+                  ],
+                  [
+                    3.7,
+                    -0.27
+                  ],
+                  [
+                    3.8,
+                    -0.263
+                  ],
+                  [
+                    3.9,
+                    -0.256
+                  ],
+                  [
+                    4,
+                    -0.25
+                  ],
+                  [
+                    4.1,
+                    -0.244
+                  ],
+                  [
+                    4.2,
+                    -0.238
+                  ],
+                  [
+                    4.3,
+                    -0.233
+                  ],
+                  [
+                    4.4,
+                    -0.227
+                  ],
+                  [
+                    4.5,
+                    -0.222
+                  ],
+                  [
+                    4.6,
+                    -0.217
+                  ],
+                  [
+                    4.7,
+                    -0.213
+                  ],
+                  [
+                    4.8,
+                    -0.208
+                  ],
+                  [
+                    4.9,
+                    -0.204
+                  ],
+                  [
+                    5,
+                    -0.2
+                  ]
+                ]
+              ],
+              "pts": [
+                [
+                  -1,
+                  1
+                ],
+                [
+                  1,
+                  -1
+                ]
+              ],
+              "one": true
+            }
+          },
+          {
+            "level": "medium",
+            "points": 3,
+            "question": "8 people need 15 hours to pack all the boxes for a move. All of them work equally fast. How many hours do 4 people need?",
+            "answer": "30 hours",
+            "wrong": [
+              {
+                "option": "19 hours",
+                "text": "The product of people and hours stays the same, not the sum. The product of people and hours stays the same: 8 × 15 = 120. So 4 people need 120 ÷ 4 = 30 hours."
+              },
+              {
+                "option": "120 hours",
+                "text": "That is how long one person needs. Divide by 4. The product of people and hours stays the same: 8 × 15 = 120. So 4 people need 120 ÷ 4 = 30 hours."
+              },
+              {
+                "option": "31 hours",
+                "text": "That is 1 hour too much: check your work. The product of people and hours stays the same: 8 × 15 = 120. So 4 people need 120 ÷ 4 = 30 hours."
+              }
+            ],
+            "right": "30 hours. The product of people and hours stays the same: 8 × 15 = 120. So 4 people need 120 ÷ 4 = 30 hours."
+          },
+          {
+            "level": "hard",
+            "points": 6,
+            "question": "y varies inversely with the square of x. y is 2 when x is 1. What is y when x is 2?",
+            "answer": "1/2",
+            "wrong": [
+              {
+                "option": "1",
+                "text": "Square x first. The product of y and x² stays the same, not that of y and x. The product of y and x² is always 2 × 1 = 2. Divide it by 2² = 4."
+              },
+              {
+                "option": "8",
+                "text": "Here y gets smaller when x gets greater, and the other way around. The product of y and x² is always 2 × 1 = 2. Divide it by 2² = 4."
+              },
+              {
+                "option": "2",
+                "text": "That is the product k. Divide it by 2². The product of y and x² is always 2 × 1 = 2. Divide it by 2² = 4."
+              }
+            ],
+            "right": "1/2. The product of y and x² is always 2 × 1 = 2. Divide it by 2² = 4."
+          },
+          {
+            "level": "hard",
+            "points": 6,
+            "question": "The product of x and y is always the same. x falls by 60%. How does y change?",
+            "answer": "It grows by 150%",
+            "wrong": [
+              {
+                "option": "It falls by 60%",
+                "text": "When x falls, y grows. x is multiplied by 2/5. So y is divided by 2/5: it becomes 250% of the old value."
+              },
+              {
+                "option": "It grows by 250%",
+                "text": "Here y is then 250% of the old value. That is a change of 150%. x is multiplied by 2/5. So y is divided by 2/5: it becomes 250% of the old value."
+              },
+              {
+                "option": "It grows by 140%",
+                "text": "Divide 100 by the new factor and compare with 100%. x is multiplied by 2/5. So y is divided by 2/5: it becomes 250% of the old value."
+              }
+            ],
+            "right": "It grows by 150%. x is multiplied by 2/5. So y is divided by 2/5: it becomes 250% of the old value."
+          }
+        ]
+      }
+    ]
+  }
+}

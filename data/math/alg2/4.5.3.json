@@ -1,0 +1,195 @@
+{
+  "id": "alg2-4.5.3",
+  "number": "4.5.3",
+  "name": "Evaluate rational expressions II",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "More letters, the same way",
+      "text": "An expression can have two or three letters. Put in the number for each of them, always in parentheses when it is negative. Often it pays to change the expression first."
+    },
+    {
+      "heading": "Example 1: Two letters",
+      "text": "(20x + 30y)/(x − y) for x = −4 and y = 6\n1. The numerator is −80 + 180 = 100.\n2. The denominator is −4 − 6 = −10.\n3. The value is −10.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A sum of fractions",
+      "text": "20/x + 30/y for x = −50 and y = 40. That is −2/5 + 3/4. With the denominator 20: −8/20 + 15/20 = 7/20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Fractions inside a fraction",
+      "text": "(1/x − 1/y)/(1/x + 1/y) for x = 20 and y = 50. Multiply above and below the long line by xy: 1/x becomes y, and 1/y becomes x. You get (y − x)/(y + x) = 30/70 = 3/7.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Simplify first",
+      "text": "(x² − y²)/(x² + 2xy + y²) for x = 640 and y = 360\n1. Factor: ((x + y)(x − y))/(x + y)² = (x − y)/(x + y).\n2. Now it is easy: 280/1,000 = 7/25.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Three letters",
+      "text": "- 1/(1/a + 1/b − 1/c) for a = 20, b = 30 and c = 60. Below the line stands 3/60 + 2/60 − 1/60 = 4/60 = 1/15. So the value is 15.\n- (a/b − c)/(a − b/c) for a = 30, b = 20 and c = 10. The numerator is 3/2 − 10 = −17/2, and the denominator is 30 − 2 = 28. The value is −17/56.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Only the ratio is known",
+      "text": "x/y = 11/10. What is (2x + 3y)/(x − y)? Divide every term by y. So x becomes 11/10, and y becomes 1. The numerator is 22/10 + 3 = 52/10, and the denominator is 1/10. The value is 52.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Only the sum and the product are known",
+      "text": "x + y = 20 and xy = 30. What is x/y + y/x?\n1. With the common denominator, it is (x² + y²)/(xy).\n2. (x + y)² = x² + 2xy + y². So x² + y² = 400 − 60 = 340.\n3. The value is 340/30 = 34/3.\nIn the same way, 1/x² + 1/y² = (x² + y²)/(x²y²) = 340/900 = 17/45.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "1 divided by a sum is not the sum of the single quotients: 1/(1/20 + 1/30) is 12, not 50.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Did you put each number in for the right letter, and every minus sign, too?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Look first: can you factor, cancel or multiply by a common denominator?\n- Then put in the numbers.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "What is the value of (5x + 3y)/(2x + y) for x = −1 and y = −3?",
+          "answer": "14/5",
+          "wrong": [
+            {
+              "option": "18/7",
+              "text": "You put x and y into each other's places. The numerator is −5 − 9 = −14, and the denominator is −2 − 3 = −5."
+            },
+            {
+              "option": "5/14",
+              "text": "That is upside down. The numerator is −5 − 9 = −14, and the denominator is −2 − 3 = −5."
+            },
+            {
+              "option": "13/5",
+              "text": "That is 1/5 too little: check your work. The numerator is −5 − 9 = −14, and the denominator is −2 − 3 = −5."
+            }
+          ],
+          "right": "14/5. The numerator is −5 − 9 = −14, and the denominator is −2 − 3 = −5."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Find the value of 3/x + 4/y for x = −8 and y = −6.",
+          "answer": "−25/24",
+          "wrong": [
+            {
+              "option": "7/24",
+              "text": "Look at the signs: 4/y = −2/3. The fractions are −3/8 and −2/3. So the value is −3/8 + (−2/3) = −25/24."
+            },
+            {
+              "option": "7/48",
+              "text": "With a common denominator, the numerators change, too. The fractions are −3/8 and −2/3. So the value is −3/8 + (−2/3) = −25/24."
+            },
+            {
+              "option": "25/24",
+              "text": "The number is right, but its sign is wrong. The fractions are −3/8 and −2/3. So the value is −3/8 + (−2/3) = −25/24."
+            }
+          ],
+          "right": "−25/24. The fractions are −3/8 and −2/3. So the value is −3/8 + (−2/3) = −25/24."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "What is the value of (1/x − 1/y)/(1/x + 1/y) for x = 5 and y = 12?",
+          "answer": "7/17",
+          "wrong": [
+            {
+              "option": "−7/17",
+              "text": "Multiply by xy: 1/x becomes y, and 1/y becomes x. So y comes first. Multiply above and below the line by xy: (y − x)/(y + x). That is 7 ÷ 17."
+            },
+            {
+              "option": "−7",
+              "text": "Work out the fraction above and below the line first. Multiply above and below the line by xy: (y − x)/(y + x). That is 7 ÷ 17."
+            },
+            {
+              "option": "17/7",
+              "text": "That is upside down. Multiply above and below the line by xy: (y − x)/(y + x). That is 7 ÷ 17."
+            }
+          ],
+          "right": "7/17. Multiply above and below the line by xy: (y − x)/(y + x). That is 7 ÷ 17."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "What is the value of (x² − xy)/(x² − y²) for x = 28 and y = 22? It helps to simplify first.",
+          "answer": "14/25",
+          "wrong": [
+            {
+              "option": "11/25",
+              "text": "The factor x stays above the line, not y. Factor: (x(x − y))/((x + y)(x − y)) = x/(x + y). That is 28/50 = 14/25."
+            },
+            {
+              "option": "25/14",
+              "text": "That is upside down. Factor: (x(x − y))/((x + y)(x − y)) = x/(x + y). That is 28/50 = 14/25."
+            },
+            {
+              "option": "14/3",
+              "text": "Here x² − y² = (x + y)(x − y). Look at which factor cancels. Factor: (x(x − y))/((x + y)(x − y)) = x/(x + y). That is 28/50 = 14/25."
+            }
+          ],
+          "right": "14/25. Factor: (x(x − y))/((x + y)(x − y)) = x/(x + y). That is 28/50 = 14/25."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Find the value of (a/b − c)/(a − b/c) for a = −3, b = −2 and c = 8.",
+          "answer": "26/11",
+          "wrong": [
+            {
+              "option": "11/26",
+              "text": "That is upside down. The numerator is 3/2 − 8 = −13/2, and the denominator is −3 − (−1/4) = −11/4."
+            },
+            {
+              "option": "−26/11",
+              "text": "The number is right, but its sign is wrong. The numerator is 3/2 − 8 = −13/2, and the denominator is −3 − (−1/4) = −11/4."
+            },
+            {
+              "option": "143/8",
+              "text": "Divide the numerator by the denominator. Do not multiply them. The numerator is 3/2 − 8 = −13/2, and the denominator is −3 − (−1/4) = −11/4."
+            }
+          ],
+          "right": "26/11. The numerator is 3/2 − 8 = −13/2, and the denominator is −3 − (−1/4) = −11/4."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "x/y = 3/2. What is the value of (x − 4y)/(2x + 5y)?",
+          "answer": "−5/16",
+          "wrong": [
+            {
+              "option": "−3/7",
+              "text": "Here x and y are not equal. Use their ratio. Divide every term by y: ((x/y) − 4)/(2(x/y) + 5). With x/y = 3/2, the numerator is −5/2 and the denominator is 8."
+            },
+            {
+              "option": "−10/19",
+              "text": "Here x/y = 3/2 means that x goes with 3 and y with 2. Divide every term by y: ((x/y) − 4)/(2(x/y) + 5). With x/y = 3/2, the numerator is −5/2 and the denominator is 8."
+            },
+            {
+              "option": "−16/5",
+              "text": "That is upside down. Divide every term by y: ((x/y) − 4)/(2(x/y) + 5). With x/y = 3/2, the numerator is −5/2 and the denominator is 8."
+            }
+          ],
+          "right": "−5/16. Divide every term by y: ((x/y) − 4)/(2(x/y) + 5). With x/y = 3/2, the numerator is −5/2 and the denominator is 8."
+        }
+      ]
+    }
+  ]
+}

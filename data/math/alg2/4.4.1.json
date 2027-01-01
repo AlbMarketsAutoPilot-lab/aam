@@ -1,0 +1,195 @@
+{
+  "id": "alg2-4.4.1",
+  "number": "4.4.1",
+  "name": "Add and subtract rational expressions",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "A common denominator",
+      "text": "You can add fractions only when their denominators are equal. Then add the numerators, and the denominator stays. This is true for polynomials, too. If the denominators are different, make them equal first. The **least common denominator** has every factor as often as it stands in one of the denominators at most."
+    },
+    {
+      "heading": "Example 1: Equal denominators",
+      "text": "(50x + 20)/(x − 30) − (20x − 40)/(x − 30)\n1. Put the second numerator in parentheses: 50x + 20 − (20x − 40).\n2. The minus sign changes both signs: 50x + 20 − 20x + 40 = 30x + 60.\n3. The result is (30(x + 2))/(x − 30).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: One term below the line",
+      "text": "7/(20x) + 3/(50x²). The least common denominator is 100x². Multiply the first fraction by 5x above and below the line, and the second one by 2: (35x + 6)/(100x²).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Different factors",
+      "text": "20/(x − 30) + 10/(x + 50)\n1. The common denominator is (x − 30)(x + 50).\n2. Each numerator gets the factor that its denominator lacks: 20(x + 50) + 10(x − 30) = 30x + 700.\n3. The result is (10(3x + 70))/((x − 30)(x + 50)).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: The least common denominator",
+      "text": "The denominators are x² − 400 and x² − 40x + 400. Factor them: (x − 20)(x + 20) and (x − 20)². The factor (x − 20) stands twice in the second one. So the least common denominator is (x − 20)²(x + 20).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Factor first",
+      "text": "30/(x² − 10x − 200) − 20/(x² − 20x)\n1. The denominators are (x − 20)(x + 10) and x(x − 20). The common one is x(x − 20)(x + 10).\n2. The numerator is 30x − 20(x + 10) = 10x − 200 = 10(x − 20).\n3. Now (x − 20) cancels: 10/(x(x + 10)).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Fractions inside a fraction",
+      "text": "Multiply above and below the long line by the common denominator of all the small fractions.\n- (1 − 50/x + 600/x²)/(1 − 400/x²): multiply by x². You get (x² − 50x + 600)/(x² − 400) = (x − 30)/(x + 20).\n- (1/x + 1/20)/(1/x² − 1/400): multiply by 400x². You get (400x + 20x²)/(400 − x²) = (20x(20 + x))/((20 − x)(20 + x)). Cancel, and take out −1 below the line: −20x/(x − 20).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: One fraction becomes two",
+      "text": "(50x + 100)/(x² + 10x − 200) = A/(x − 10) + B/(x + 20). What are A and B?\n1. Write the right side with the common denominator. Its numerator is A(x + 20) + B(x − 10), and this must be 50x + 100 for every x.\n2. Put in x = 10, and B is gone: 600 = 30A, so A = 20.\n3. Put in x = −20, and A is gone: −900 = −30B, so B = 30.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A minus sign before a fraction belongs to its whole numerator. Write parentheses.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put in a number for x. Do your result and the first expression have the same value?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Factor the denominators, then take every factor as often as needed.\n- At the end, look if something cancels.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Simplify (6x − 1)/(x + 9) − (x − 7)/(x + 9).",
+          "answer": "(5x + 6)/(x + 9)",
+          "wrong": [
+            {
+              "option": "(5x − 8)/(x + 9)",
+              "text": "The minus sign belongs to the whole second numerator, also to −7. The denominators are equal, so subtract the numerators: 6x − 1 − (x − 7) = 5x + 6."
+            },
+            {
+              "option": "(5x − 6)/(x + 9)",
+              "text": "Check the numbers without x. The denominators are equal, so subtract the numerators: 6x − 1 − (x − 7) = 5x + 6."
+            },
+            {
+              "option": "(5x + 6)/(2(x + 9))",
+              "text": "The denominator stays as it is. Do not double it. The denominators are equal, so subtract the numerators: 6x − 1 − (x − 7) = 5x + 6."
+            }
+          ],
+          "right": "(5x + 6)/(x + 9). The denominators are equal, so subtract the numerators: 6x − 1 − (x − 7) = 5x + 6."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Which expression is equal to 3/(4x) + 3/(2x²) in simplest form?",
+          "answer": "(3(x + 2))/(4x²)",
+          "wrong": [
+            {
+              "option": "3/(x(x + 2))",
+              "text": "Do not add or subtract the denominators. First write both fractions with the same one. The least common denominator is 4x². So multiply the first fraction by x above and below the line, and the second one by 2."
+            },
+            {
+              "option": "(3(2x + 1))/(4x²)",
+              "text": "The first denominator lacks an x, not the second one. The least common denominator is 4x². So multiply the first fraction by x above and below the line, and the second one by 2."
+            },
+            {
+              "option": "(3(x + 1))/(4x²)",
+              "text": "Multiply each numerator by the same number as its denominator. The least common denominator is 4x². So multiply the first fraction by x above and below the line, and the second one by 2."
+            }
+          ],
+          "right": "(3(x + 2))/(4x²). The least common denominator is 4x². So multiply the first fraction by x above and below the line, and the second one by 2."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Simplify 1/(x − 2) + 3/(x − 3).",
+          "answer": "(4x − 9)/((x − 2)(x − 3))",
+          "wrong": [
+            {
+              "option": "(4x + 9)/((x − 2)(x − 3))",
+              "text": "Look at the signs of the numbers without x. The common denominator is (x − 2)(x − 3). The numerator is (x − 3) + 3(x − 2) = 4x − 9."
+            },
+            {
+              "option": "4/((x − 2)(x − 3))",
+              "text": "Each numerator must be multiplied by the other denominator. The common denominator is (x − 2)(x − 3). The numerator is (x − 3) + 3(x − 2) = 4x − 9."
+            },
+            {
+              "option": "(4x − 11)/((x − 2)(x − 3))",
+              "text": "Multiply each numerator by the other denominator, not by its own one. The common denominator is (x − 2)(x − 3). The numerator is (x − 3) + 3(x − 2) = 4x − 9."
+            }
+          ],
+          "right": "(4x − 9)/((x − 2)(x − 3)). The common denominator is (x − 2)(x − 3). The numerator is (x − 3) + 3(x − 2) = 4x − 9."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Which expression is the least common denominator of 6/(x² + 8x + 16) and 4/(x² + 3x − 4)?",
+          "answer": "(x + 4)²(x − 1)",
+          "wrong": [
+            {
+              "option": "x + 4",
+              "text": "That is only the factor that both have. Each denominator must divide the common one. Factor: (x + 4)² and (x + 4)(x − 1). Take every factor as often as it stands in one of them at most."
+            },
+            {
+              "option": "(x + 4)³(x − 1)",
+              "text": "That is a common denominator, but not the least one. (x + 4) is in both of them. Factor: (x + 4)² and (x + 4)(x − 1). Take every factor as often as it stands in one of them at most."
+            },
+            {
+              "option": "(x − 4)²(x + 1)",
+              "text": "Look at the signs when you factor. Factor: (x + 4)² and (x + 4)(x − 1). Take every factor as often as it stands in one of them at most."
+            }
+          ],
+          "right": "(x + 4)²(x − 1). Factor: (x + 4)² and (x + 4)(x − 1). Take every factor as often as it stands in one of them at most."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Which expression is equal to 3/(x² − 8x + 15) − 4/(x² − 7x + 10) in simplest form?",
+          "answer": "−(x − 6)/((x − 5)(x − 3)(x − 2))",
+          "wrong": [
+            {
+              "option": "−(x + 18)/((x − 5)(x − 3)(x − 2))",
+              "text": "The sign of the second fraction belongs to both terms of its product. The common denominator is (x − 5)(x − 3)(x − 2). The numerator is 3(x − 2) − 4(x − 3) = −x + 6."
+            },
+            {
+              "option": "−1/((x − 5)(x − 3)(x − 2))",
+              "text": "Each numerator must be multiplied by the factor that its denominator lacks. The common denominator is (x − 5)(x − 3)(x − 2). The numerator is 3(x − 2) − 4(x − 3) = −x + 6."
+            },
+            {
+              "option": "−(x + 1)/((x − 5)(x − 3)(x − 2))",
+              "text": "Multiply each numerator by the factor that its denominator lacks, not by one that it has. The common denominator is (x − 5)(x − 3)(x − 2). The numerator is 3(x − 2) − 4(x − 3) = −x + 6."
+            }
+          ],
+          "right": "−(x − 6)/((x − 5)(x − 3)(x − 2)). The common denominator is (x − 5)(x − 3)(x − 2). The numerator is 3(x − 2) − 4(x − 3) = −x + 6."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Simplify (1 + 1/x − 12/x²)/(1 − 16/x²).",
+          "answer": "(x − 3)/(x − 4)",
+          "wrong": [
+            {
+              "option": "(x − 4)/(x − 3)",
+              "text": "That is upside down: look at what stands above the line. Multiply above and below the line by x²: (x² + x − 12)/(x² − 16). Factor both, and (x + 4) cancels."
+            },
+            {
+              "option": "(x + 3)/(x + 4)",
+              "text": "Look at the signs when you factor. Multiply above and below the line by x²: (x² + x − 12)/(x² − 16). Factor both, and (x + 4) cancels."
+            },
+            {
+              "option": "(x − 3)/(x + 4)",
+              "text": "The factor (x + 4) cancels. The other one stays. Multiply above and below the line by x²: (x² + x − 12)/(x² − 16). Factor both, and (x + 4) cancels."
+            }
+          ],
+          "right": "(x − 3)/(x − 4). Multiply above and below the line by x²: (x² + x − 12)/(x² − 16). Factor both, and (x + 4) cancels."
+        }
+      ]
+    }
+  ]
+}
