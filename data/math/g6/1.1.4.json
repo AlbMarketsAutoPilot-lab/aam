@@ -6,12 +6,51 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Tenths of tenths",
-      "text": "One big square is 1 whole. It has 10 columns and 10 rows, and each small square is one hundredth. For 1.1 times 1.1, go one whole and 1 column to the right, and one whole and 1 row down. The rectangle has four parts: the whole square, 1 column, 1 row, and 1 small square in the corner. Together that is 1.21. Do not forget the parts beside and below the whole square. A part that is tenths wide and tenths tall is made of hundredths."
+      "heading": "One whole is 100 small squares",
+      "text": "On a decimal grid one big square is 1 whole. It has 10 columns and 10 rows. One column is one tenth, one row is one tenth, and one small square is one hundredth.\nTo show a product, go to the right for the first factor and down for the second one. The rectangle in between is the product."
     },
     {
-      "heading": "Example",
-      "text": "2 columns wide and 1 row tall is 0.02."
+      "heading": "Example 1: 1.1 × 1.1",
+      "text": "The rectangle is 11 columns wide and 11 rows tall. That is 11 × 11 = 121 small squares, and 121 hundredths are **1.21**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: The four parts",
+      "text": "Look at the colors of the same rectangle.\n- Blue: the whole square, 1 × 1.\n- Orange: the column beside it, 0.1 wide and 1 tall.\n- Yellow: the row below it, 1 wide and 0.1 tall.\n- Green: the corner, 0.1 wide and 0.1 tall, one hundredth.\nTogether: 1 + 0.1 + 0.1 + 0.01.",
+      "kind": "example",
+      "pic": {
+        "kind": "fgrid",
+        "a": 11,
+        "n": 10,
+        "b": 11,
+        "m": 10,
+        "mode": "parts"
+      }
+    },
+    {
+      "heading": "Example 3: From squares back to a side",
+      "text": "A rectangle covers 253 small squares and is 1.1 wide. 1.1 means 11 columns. 253 squares in 11 columns make 23 rows, so it is **2.3** tall.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: The rectangle grows",
+      "text": "The same rectangle is made 0.3 taller. That is 3 more rows, and each row has 11 small squares: 33 more. Now it covers 253 + 33 = **286** small squares.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The corner is tenths by tenths. 0.3 by 0.4 is 12 small squares, and that is 0.12, not 1.2. And do not forget the parts beside and below the whole squares.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Count the whole squares first. A rectangle of 1.1 by 1.1 is a little more than 1 whole, so 1.21 is possible and 12.1 is not.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Columns times rows gives the small squares.\n- 100 small squares make 1 whole.\n- Four parts make the product.",
+      "kind": "sum"
     }
   ],
   "sets": [

@@ -7,11 +7,49 @@
   "intro": [
     {
       "heading": "How many fit?",
-      "text": "A division by a fraction asks how many times it fits. On a number line, every hop is one divisor: count the hops, not the small parts. If the last hop does not end at the right place, the rest is a part of a hop, so compare it with one hop and not with 1 whole. A fraction divided by a whole number is a fair share: cut the fraction into equal rows or equal hops, and look at one of them. Its denominator counts the parts of the whole."
+      "text": "A division by a fraction asks: how many times does it fit? Look at the picture. The line is 2 long, and every hop is 2/5. Count the hops: 5. So 2 ÷ 2/5 = **5**.",
+      "pic": {
+        "kind": "fline",
+        "n": 5,
+        "to": 2,
+        "hops": 5,
+        "step": 2
+      }
     },
     {
-      "heading": "Example",
-      "text": "2 wholes and hops of 2/11: 22 parts, 2 in each hop, so 11 hops."
+      "heading": "Example 1: Small parts and hops",
+      "text": "How many hops of 2/11 make 2 wholes? 2 wholes are 22 parts of 1/11. Each hop takes 2 parts. 22 ÷ 2 = **11** hops.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: The last hop is too long",
+      "text": "Hops of 4/5 go toward 2. That is 10 parts, and each hop takes 4. Two hops take 8 parts, and 2 parts are left. They are 2 of the 4 parts of a hop: 2/4, or one half. So 2 ÷ 4/5 is **2 1/2**.\nAs a length, the rest is 2/5 of a whole. As a part of a hop, it is one half.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Share a fraction",
+      "text": "4/5 of a square is shared by 3 friends. Cut it into 3 equal rows. The whole square now has 5 × 3 = 15 small parts, and one row has 4 of them. Each friend gets **4/15**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: How far is it still?",
+      "text": "Hops of 2/11 start at 0 and go toward 3. After 13 hops, how far is it still?\n1. 13 hops of 2/11 are 26/11, or 2 4/11.\n2. 3 − 2 4/11 = **7/11**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "\"How many hops?\" and \"how far?\" are two questions. Say whether you count hops or measure a length. For full shares, the rest is a part of a loaf, not a part of a share.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Small hops, many of them: if the hop is shorter than 1, the number of hops is greater than the length of the way.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Count hops, not small parts.\n- Compare the rest with one hop.\n- A fraction shared by a whole number gets smaller.",
+      "kind": "sum"
     }
   ],
   "sets": [

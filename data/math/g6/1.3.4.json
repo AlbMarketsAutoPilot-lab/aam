@@ -7,11 +7,50 @@
   "intro": [
     {
       "heading": "Columns and rows",
-      "text": "Draw a square that is 1 whole. Cut it into columns for the first fraction and into rows for the second one, and shade both. Where the two colors meet, the square is green: that is the product. The denominator counts all small parts of one whole, columns times rows. The numerator counts the green parts. The other colors have a meaning, too: blue belongs only to the first fraction, yellow only to the second, and white to none. If a fraction is greater than 1, it goes on into the next square."
+      "text": "Draw a square. It is 1 whole. Cut it into columns for the first fraction and into rows for the second one. Shade both. Where the two colors meet, the square turns green. The green part is the product.\n- Blue and green columns: the first fraction.\n- Yellow and green rows: the second fraction.\n- White: in neither of them."
     },
     {
-      "heading": "Example",
-      "text": "10/11 times 3/13 is 30 parts of 143."
+      "heading": "Example 1: 2/3 × 1/2",
+      "text": "3 columns and 2 rows make 6 small parts. 2 columns and 1 row meet in 2 green parts. The product is 2 of 6 parts, and that is **1/3**.",
+      "kind": "example",
+      "pic": {
+        "kind": "fgrid",
+        "a": 2,
+        "n": 3,
+        "b": 1,
+        "m": 2,
+        "mode": "mix"
+      }
+    },
+    {
+      "heading": "Example 2: The other colors",
+      "text": "In the picture, the blue part is 2 columns wide and the other row tall: 2/3 × 1/2 again. The white part is 1 column and 1 row: 1/3 × 1/2 = **1/6**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Count the small parts",
+      "text": "A square is cut into 22 columns and 26 rows. 10/11 of the columns are blue, and 3/13 of the rows are yellow.\n1. Blue columns: 10/11 of 22 is 20.\n2. Yellow rows: 3/13 of 26 is 6.\n3. Both colors: 20 × 6 = **120** small parts.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Exactly one color",
+      "text": "How many small parts of this square have only one color?\n1. Only blue: 20 columns, and 20 rows without yellow: 20 × 20 = 400.\n2. Only yellow: 6 rows, and 2 columns without blue: 6 × 2 = 12.\n3. Together **412** small parts.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "One small part is a part of one whole square. If a fraction is greater than 1, the picture goes on into the next square, but the denominator stays the same.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "All colors together make the whole: green, only blue, only yellow and white.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Columns times rows gives all small parts.\n- Green is the product.\n- Simplify at the end.",
+      "kind": "sum"
     }
   ],
   "sets": [

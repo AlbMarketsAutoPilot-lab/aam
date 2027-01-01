@@ -18,6 +18,7 @@ export { C6 as C };
 
 // ---- Metric and US ----
 let US = false;
+export const setUS = (on: boolean) => { US = on; };
 /** the Metric text or number, or the US one in a US quiz */
 export const u = <T>(metric: T, us: T): T => (US ? us : metric);
 const usQuiz = (quiz: GkChapter["quiz"]): GkChapter["quiz"] => (rnd) => { US = true; try { return quiz(rnd); } finally { US = false; } };

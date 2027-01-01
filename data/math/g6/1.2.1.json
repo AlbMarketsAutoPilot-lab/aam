@@ -7,11 +7,42 @@
   "intro": [
     {
       "heading": "Go on after the point",
-      "text": "If a division leaves a remainder, you can go on. Write a decimal point and zeros after the dividend, and divide the remainder, too: first in tenths, then in hundredths. The remainder is never just written after the point. A fraction is also a division: the numerator divided by the denominator. If the first number is less than the second, the quotient is less than 1. Some divisions never end. Then find one more digit than you need and round."
+      "text": "If a division leaves a remainder, you can go on. Write a decimal point and zeros after the dividend. The remainder is changed into tenths, then into hundredths, and so on.\nA fraction is a division, too: 3/200 means 3 ÷ 200."
     },
     {
-      "heading": "Example",
-      "text": "3 divided by 200 is 0.015, and 1 divided by 3 is 0.333…, about 0.33."
+      "heading": "Example 1: A remainder becomes a decimal",
+      "text": "What is 1,003 ÷ 200?\n1. 200 goes into 1,003 five times, remainder 3.\n2. 3 are 30 tenths: 0 each. 300 hundredths: 1 each, remainder 100.\n3. 100 hundredths are 1,000 thousandths: 5 each.\nSo the quotient is **5.015**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: The first number is smaller",
+      "text": "3 ÷ 200 = **0.015**. Each of 200 people gets less than one cake if there are only 3 cakes. So the quotient must be less than 1.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: It never ends",
+      "text": "1 ÷ 3 = 0.333… goes on forever. To round to hundredths, find three places. The third one is 3, so round down: **0.33**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A wrong way",
+      "text": "Someone divides 1,003 by 200, gets 5, remainder 3, and writes 5.3. How far is that from the right quotient? 5.3 − 5.015 = **0.285**.\nThe remainder 3 does not mean 3 tenths. It means 3 things that must still be shared by 200.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The remainder is never just written after the point. Divide it by the divisor: remainder 9 and divisor 200 give 9 ÷ 200 = 0.045.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Multiply back: 5.015 × 200 = 1,003.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Write zeros and go on dividing.\n- A fraction is numerator divided by denominator.\n- For rounding, find one place more than you need.",
+      "kind": "sum"
     }
   ],
   "sets": [

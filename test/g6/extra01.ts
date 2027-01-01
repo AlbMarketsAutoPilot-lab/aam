@@ -1,0 +1,32 @@
+// Grade 6 Topic 1: the extra hard questions (src/math/g6/extra01.ts), worked out again from their text.
+import { type Checks, ev, exprs, only } from "../g5/kit";
+
+export const X: Checks = {
+  "1.1.1": (q, t, [x, got]) => only(q, /must add/.test(t) ? got + x + x : got - x - x),
+  "1.1.2": (q, _, [a, b, , c]) => only(q, Math.abs(c * b - a * b)),
+  "1.1.3": (q, _, [l, w, g, p, G]) => only(q, (l + w + l + w - g) * p + G),
+  "1.1.4": (q, _, [, w, n, k]) => only(q, 100 * w * (n / 100 / w + k)),
+  "1.1.5": (q, t) => only(q, ev(exprs(t)[1])),
+  "1.1.6": (q, t, [a, b]) => { const r = (v: number, hi: boolean) => { let x = v * 100; while (Math.floor((x + (hi ? 1 : -1)) / 100 + 0.5) === v) x += hi ? 1 : -1; return x / 100; }, g = /greatest/.test(t); return only(q, /sum/.test(t) ? r(a, g) + r(b, g) : r(a, g) - r(b, !g)); },
+  "1.2.1": (q, t, [n, d, , , bad]) => only(q, /small/.test(t) ? n / d - bad : bad - n / d),
+  "1.2.2": (q, _, [a, x, b]) => only(q, (x * a) / b),
+  "1.2.3": (q, _, [a, A, b, B, n]) => only(q, (B / b) * n - (A / a) * n),
+  "1.3.1": (q, _, [a, b, r]) => only(q, r / a / b),
+  "1.3.2": (q, _, [a, d]) => only(q, 2 * a * d + d * d),
+  "1.3.3": (q, _, [n, a, b]) => only(q, n - n * a - (n - n * a) * b),
+  "1.3.4": (q, _, [c, r, a, b]) => { let n = 0; for (let i = 0; i < c; i++) for (let j = 0; j < r; j++) if (i < Math.round(a * c) !== j < Math.round(b * r)) n++; return only(q, n); },
+  "1.3.5": (q, _, [a, b]) => only(q, Math.ceil(a) * Math.ceil(b) - Math.floor(a) * Math.floor(b)),
+  "1.3.6": (q, _, [, blue, o, , y]) => only(q, (o * y) / blue),
+  "1.4.1": (q, _, [h, , w, k]) => only(q, w - k * h),
+  "1.4.2": (q, _, [a, b]) => only(q, 1 / (a * b)),
+  "1.4.3": (q, _, [a, b]) => only(q, (a * b) / (a + b)),
+  "1.5.1": (q, _, [k, h, , j]) => only(q, (k * h) / j),
+  "1.5.2": (q, _, [a, rest]) => only(q, rest / (1 - a)),
+  "1.5.3": (q, _, [a, , got]) => only(q, got / a / a),
+  "1.5.4": (q, _, [W, a, x, b, y]) => only(q, W / (a / x + b / y)),
+  "1.6.1": (q, _, [a, k]) => only(q, (a * a) / k),
+  "1.6.2": (q, _, [W, x, d]) => only(q, W / (W / x - d)),
+  "1.6.3": (q, _, [a, b, m]) => only(q, m / (Math.round(a) / Math.round(b))),
+  "1.7.1": (q, _, [a, b, c, e]) => only(q, (e + c) / (1 - b) / (1 - a)),
+  "1.7.2": (q, _, [n, c, k, g]) => only(q, (n * c + g) / (n - k)),
+};

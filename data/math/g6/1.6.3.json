@@ -6,12 +6,48 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Estimate a quotient",
-      "text": "Round the dividend and the divisor to whole numbers that are easy to divide. If the divisor is close to one half, the quotient is about 2 times the dividend. Think about the mistake you make: a greater dividend makes the quotient too great, but a greater divisor makes it too small. To find the whole numbers on both sides of a quotient, multiply back: which multiple of the divisor is just below the dividend? So you can find the one answer that is possible."
+      "heading": "Easy numbers for a division",
+      "text": "Round the dividend and the divisor to the nearest whole numbers. Then divide in your head."
     },
     {
-      "heading": "Example",
-      "text": "200 9/10 divided by 99 9/10 is about 201 divided by 100, near 2."
+      "heading": "Example 1: Nearest whole numbers",
+      "text": "200 1/10 ÷ 99 9/10 is about 200 ÷ 100 = **2**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A divisor close to one half",
+      "text": "11/21 is close to one half. 100 1/5 ÷ 11/21 is about 100 ÷ 1/2. Two halves are in every whole, so it is about **200**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Too great or too small?",
+      "text": "Think about what each change does.\n- A greater dividend makes the quotient greater.\n- A greater divisor makes the quotient smaller, because you share by more.\nIn Example 1 the dividend went down and the divisor went up. Both make the quotient smaller. So 2 is less than the exact answer.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Between which whole numbers?",
+      "text": "How many times does 10 1/2 fit into 120? 11 × 10 1/2 = 115 1/2, and 12 × 10 1/2 = 126. So the quotient is between 11 and 12.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: How long does it take?",
+      "text": "A robot packs 109 4/5 boxes in 10 1/6 hours. With the nearest whole numbers, about how many hours does it need for 143 boxes?\n1. In one hour: 110 ÷ 10 = 11 boxes.\n2. For 143 boxes: 143 ÷ 11 = **13** hours.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Dividing by a number close to one half is not the same as taking half. It makes the number twice as great.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Multiply the estimate by the rounded divisor. You should get back to the rounded dividend.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Round first, then divide.\n- More shared by less: the quotient grows.\n- Multiply back to find the whole numbers on both sides.",
+      "kind": "sum"
     }
   ],
   "sets": [
