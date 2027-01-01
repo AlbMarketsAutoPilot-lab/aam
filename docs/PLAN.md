@@ -60,7 +60,7 @@ A very full profile may need two codes. dgm's first design: `docs/prompts/MathMo
 | 3 | Header, three tabs, profiles, everything open, latest lesson | done, approved by the owner (31 Dec 2026) |
 | 4 | The 10-question system (9 now, the extra hard one per grade in step 6); unfinished quizzes are saved | done, approved 31 Dec 2026: `docs/STEP4.md` |
 | 5 | Celebrations and encouragement | done, approved 31 Dec 2026 |
-| 6 | Content, grade by grade: the extra hard question of each chapter, new types where the 3rd question repeats (mostly Kindergarten to Grade 4), every text rechecked and every introduction rewritten long, in one pass | in work: Grade 5 Topics 1 to 5 approved (31 Dec 2026), Topics 6 to 10 written, Topic 11 next; `docs/STEP6.md` |
+| 6 | Content, grade by grade: the extra hard question of each chapter, new types where the 3rd question repeats (mostly Kindergarten to Grade 4), every text rechecked and every introduction rewritten long, in one pass | in work: Grade 5 Topics 1 to 5 approved (31 Dec 2026), Topics 6 to 11 written, Topic 12 next; `docs/STEP6.md` |
 | 7 | Algebra 2 and Geometry (the owner sends the Topic lists) | |
 | 8 | Pet | |
 | 9 | Settings and transfer | |
