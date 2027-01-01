@@ -6,12 +6,58 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Steps between the terms",
-      "text": "In a geometric sequence, each step multiplies by the ratio r. From the first to the 10th term, there are only 9 steps. To find a term, multiply the first one by r for each step. To go back, divide. If terms are missing, count the steps between the terms you know: their quotient has one factor r for each step. In a story, ask when the first change happens: does the start have the place 1, or does the first step come before it?"
+      "heading": "Use the ratio",
+      "text": "From one term to the next, multiply by the ratio. To go back, divide by it.\nFrom a₁ to aₙ, there are n − 1 steps: aₙ = a₁ × r^(n − 1)."
     },
     {
-      "heading": "Example",
-      "text": "The first term is 7, and the ratio is 10. The 6th term has 5 factors 10, so it is **700,000**."
+      "heading": "Example 1: The next term",
+      "text": "11, −110, 1,100, … The ratio is −10. The next term is −11,000.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A far term",
+      "text": "The first term is 7, and each term is 10 times the one before it. a₆ = 7 × 10⁵ = 700,000.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Missing terms",
+      "text": "7, ?, ?, 7,000. There are 3 steps, and 7,000 ÷ 7 = 1,000 = 10³. So the ratio is 10. The missing terms are 70 and 700.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Which place?",
+      "text": "Which term of 11, 110, 1,100, … is 11,000,000? 11,000,000 ÷ 11 = 1,000,000 = 10⁶. 6 steps after the first term is the 7th place.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Go back",
+      "text": "a₂ = 700 and a₃ = 140. The ratio is 140 ÷ 700 = 1/5. So a₁ = 700 ÷ 1/5 = 3,500.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A story",
+      "text": "A contest starts with 6,400 players. After each round, only a quarter of them stay. After 3 rounds: 6,400 ÷ 4³ = 6,400 ÷ 64 = 100 players.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: A sum is known",
+      "text": "The ratio of a geometric sequence is 10, and the sum of its first three terms is 777. What is a₅?\n1. The first three terms are a₁, 10a₁ and 100a₁.\n2. Their sum is 111a₁ = 777. So a₁ = 7.\n3. a₅ = 7 × 10⁴ = 70,000.\n4. Check the sum: 7 + 70 + 700 = 777.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Count the **steps**, not the terms. From a₁ to a₅, there are 4 steps.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Write all terms from the first one to yours.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Forward: times the ratio. Back: divided by the ratio.",
+      "kind": "sum"
     }
   ],
   "sets": [

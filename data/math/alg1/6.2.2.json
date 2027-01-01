@@ -6,12 +6,78 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Differences or quotients?",
-      "text": "Look at x first: does it grow by the same number each time? If the values then grow by the same number, the function is linear: f(x) = mx + b. If they are multiplied by the same number, it is exponential: f(x) = a × b^(x). The value at x = 0 is a. If the table starts at another place, go back or on to x = 0. If x grows by 2, the quotient belongs to two steps, so find the number that gives it when you multiply it by itself."
+      "heading": "Add or multiply?",
+      "text": "Look at a table in which x grows by 1 each time:\n- The values grow by the **same number**: the function is linear, f(x) = mx + b.\n- The values are multiplied by the **same factor**: the function is exponential, f(x) = a × b^(x).\nIn both cases, the value at x = 0 tells the start."
     },
     {
-      "heading": "Example",
-      "text": "x = 0, 2, 4 with the values 3, 300, 30,000: two steps multiply by 100, so one step multiplies by 10. The rule is **f(x) = 3 × 10^(x)**."
+      "heading": "Example 1: Linear",
+      "text": "x = 0, 1, 2, 3 and f(x) = 70, 81, 92, 103. Each step adds 11. So f(x) = 11x + 70.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Exponential",
+      "text": "x = 0, 1, 2, 3 and f(x) = 7, 70, 700, 7,000. Each step multiplies by 10. So f(x) = 7 × 10^(x).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The values get smaller",
+      "text": "f(x) = 900, 90, 9 for x = 0, 1, 2. Each step multiplies by 1/10. So f(x) = 900 × (1/10)^(x).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: x = 0 is missing",
+      "text": "f(2) = 400 and f(3) = 4,000. The factor is 10. Go back two steps: f(1) = 40 and f(0) = 4. So f(x) = 4 × 10^(x).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: x grows by 2",
+      "text": "f(0) = 6 and f(2) = 600. Two steps multiply by 100 = 10². So one step multiplies by 10: f(x) = 6 × 10^(x).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Two values are enough",
+      "text": "f(1) = 30 and f(3) = 1,470 with b > 0. 1,470 ÷ 30 = 49 = 7². So b = 7, and a = 30 ÷ 7 = 30/7.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Unequal steps in the table",
+      "text": "f is exponential. Which number is missing in this table?\n1. From x = 1 to x = 3, the value is multiplied by 80 ÷ 20 = 4 = 2². So one step multiplies by 2.\n2. From x = 3 to x = 8, there are 5 steps.\n3. 5 steps multiply by 2⁵ = 32.\n4. f(8) = 80 × 32 = 2,560.",
+      "kind": "example",
+      "pic": {
+        "kind": "rtab",
+        "heads": [
+          "x",
+          "f(x)"
+        ],
+        "rows": [
+          [
+            "1",
+            "3",
+            "8"
+          ],
+          [
+            "20",
+            "80",
+            "?"
+          ]
+        ],
+        "xy": true
+      }
+    },
+    {
+      "heading": "Watch out",
+      "text": "Look at the x-values, too. They do not always grow by 1.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put two x-values of the table into your rule.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Same difference: linear. Same quotient: exponential.",
+      "kind": "sum"
     }
   ],
   "sets": [

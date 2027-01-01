@@ -36,3 +36,7 @@ export const nb2 = (t: string) => t.replace(/ /g, "\u00a0");
 export const xq = (r: Rnd, q: string, answer: string, cands: [string, string][], why: string, extra: Partial<Question> = {}): Question | undefined => {
   const seen = new Set([answer]), c = cands.filter(([t]) => t && !seen.has(t) && !!seen.add(t)); return c.length < 3 ? undefined : xt(r, q, answer, c, why, extra);
 };
+/** a fraction [n, d] as a text: "−3/2", "4" */
+export const fT = ([n, d]: [number, number]): string => { const g = (a: number, b: number): number => (b ? g(b, a % b) : a), k = (Math.abs(g(n, d)) || 1) * (d < 0 ? -1 : 1); return d / k === 1 ? sZ(n / k) : `${sZ(n / k)}/${fx(d / k)}`; };
+/** the extra hard question with a fraction as its answer */
+export const xr = (r: Rnd, q: string, a: [number, number], cands: [[number, number], string][], why: string, extra: Partial<Question> = {}) => xq(r, q, fT(a), cands.filter(([[n, d]]) => d && Number.isFinite(n / d)).map(([v, t]) => [fT(v), t]), why, extra);

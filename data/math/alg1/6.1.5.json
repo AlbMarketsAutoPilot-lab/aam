@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "A power of a power: multiply",
-      "text": "In (x^(2/5))³, the power x^(2/5) stands there three times, so its exponent is multiplied by 3. The same law holds for fractions and negative numbers. In a product or a quotient, the outer exponent belongs to every part: to the number, to each letter, and to what stands under the line. For the number, take the root and then the power. If an exponent is missing, divide the result by the exponent you know."
+      "text": "In (x^(2/5))³, the power x^(2/5) stands there three times. So its exponent is **multiplied** by 3: x^(6/5).\nIn a product or a quotient, the outer exponent belongs to **every** part: the number, each letter, and what stands under the line."
     },
     {
-      "heading": "Example",
-      "text": "(1,024x^(170))^(3/10): the 10th root of 1,024 is 2, and 2³ is 8. For x, 170 × 3/10 is 51. The result is **8x⁵¹**."
+      "heading": "Example 1: A whole number outside",
+      "text": "(x^(3/11))⁷ = x^(21/11).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Two fractions",
+      "text": "(a^(4/9))^(3/8): 4/9 × 3/8 = 12/72 = 1/6. So it is a^(1/6).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A minus sign",
+      "text": "(a^(−5/9))^(3/10) = a^(−15/90) = a^(−1/6).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A number in the parentheses",
+      "text": "(1,024x¹⁷⁰)^(3/10): the 10th root of 1,024 is 2, and 2³ = 8. For x: 170 × 3/10 = 51. The result is 8x⁵¹.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A quotient",
+      "text": "(a²⁰/10,000)^(3/4): a²⁰ becomes a¹⁵. 10,000 becomes 10³ = 1,000. The result is a¹⁵/1,000.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A missing exponent",
+      "text": "(x^(k))^(7/9) = x^(14/9). So k × 7/9 = 14/9, and k = 2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Two missing numbers",
+      "text": "k is positive, and (kx^(m))^(2/3) = 121x²⁰. What is k + m?\n1. The outer exponent belongs to k and to x^(m).\n2. For x: m × 2/3 = 20, so m = 30.\n3. For the number: k^(2/3) = 121 = 11². So the cube root of k is 11, and k = 11³ = 1,331.\n4. k + m = 1,331 + 30 = 1,361.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Add exponents for a product of two powers. Multiply them for a power of a power.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Did every part get the outer exponent, also the number?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- (x^(a))^(b): multiply a by b.\n- Numbers: take the root, then the power.",
+      "kind": "sum"
     }
   ],
   "sets": [

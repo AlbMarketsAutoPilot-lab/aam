@@ -21,3 +21,13 @@ export const scat = (o: { nx: number; ny: number; sx: number; sy: number; x0?: n
 export const pieces = (crv: [number, number][][], closed: [number, number][], opn: [number, number][], x = 5, y = 3): CountPic => ({ kind: "quad4", x, y, pts: closed.map(([a, b]) => [a, b, ""]), crv, opn }) as CountPic;
 /** half planes: the boundary line through two points, `s` 1 shaded above (or on the right), `d` dashed */
 export const half2 = (hp: { p: [[number, number], [number, number]]; s: 1 | -1; d?: 1 }[], x = 5, y = 3, more: object = {}): CountPic => ({ kind: "quad4", x, y, pts: [], hp, ...more }) as CountPic;
+type P2 = [number, number];
+/** curves in a window whose grid has the steps 1 and `sy`; `pts` are marked */
+export const curves = (fs: ((x: number) => number)[], wx: P2, wy: P2, o: { sy?: number; pts?: P2[]; n?: string[]; sm?: true } = {}): CountPic => {
+  const r3 = (v: number) => Math.round(v * 1000) / 1000 + 0, one = (f: (x: number) => number): P2[] => {
+    const l: P2[] = [], N = Math.round((wx[1] - wx[0]) * 20), inn = (y: number) => y >= wy[0] && y <= wy[1]; let p: P2 | undefined;
+    for (let i = 0; i <= N; i++) { const x = wx[0] + i / 20, c: P2 = [x, f(x)]; if (p && inn(p[1]) !== inn(c[1])) { const [lo, hi] = [p, c], e = (inn(p[1]) ? c[1] : p[1]) > wy[1] ? wy[1] : wy[0], t = (e - lo[1]) / (hi[1] - lo[1]); l.push([r3(lo[0] + t * (hi[0] - lo[0])), e]); } if (inn(c[1]) && i % 2 === 0) l.push([r3(c[0]), r3(c[1])]); p = c; }
+    return l;
+  };
+  return { kind: "win", x: wx, y: wy, ...(o.sy ? { sy: o.sy } : {}), crv: fs.map(one), ...(o.n ? { n: o.n } : {}), ...(o.pts ? { pts: o.pts } : {}), ...(o.sm ? { sm: true } : {}) } as CountPic;
+};

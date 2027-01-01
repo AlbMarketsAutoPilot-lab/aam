@@ -6,12 +6,58 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "A number or a percent?",
-      "text": "Read the change first. \"300 more each year\" is linear: write start + 300t. \"3% more each year\" is exponential: write start × 1.03^(t). A loss is a minus sign in a linear function, but a factor less than 1 in an exponential one. If two values are given, the words tell you what to do: subtract them for the same number, and divide them for the same percent. If two things grow, write a rule for each and add them."
+      "heading": "Choose the right rule",
+      "text": "- The same **number** each time: f(t) = start + change × t.\n- The same **percent** each time: f(t) = start × factor^(t).\nIf the values get smaller, subtract the change, or take a factor less than 1."
     },
     {
-      "heading": "Example",
-      "text": "A tree is worth 100 dollars and gains 1% each year. After t years, it is worth **100 × 1.01^(t)** dollars."
+      "heading": "Example 1: Linear",
+      "text": "A school has 900 students and gains 11 each year: f(t) = 900 + 11t.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Exponential",
+      "text": "A school has 900 students and gains 11% each year: f(t) = 900 × 1.11^(t).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Smaller each year",
+      "text": "900 students, and 11% fewer each year: f(t) = 900 × 0.89^(t). 89% are left each time.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Find the change",
+      "text": "A team has 70 fans, and a year later 91. If it gains the same number each year: 70 + 21t. If it gains the same percent: 91 ÷ 70 = 1.3, so 70 × 1.3^(t).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A part is lost",
+      "text": "Each year, 3/11 of the last number go away. Then 8/11 are left: f(t) = start × (8/11)^(t).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Two parts together",
+      "text": "Shop A: 7,000 + 90t customers. Shop B: 2,000 × 1.07^(t). Both together: 7,000 + 90t + 2,000 × 1.07^(t). Do not mix the two rules.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: The same first year",
+      "text": "Two bands both have 7,000 fans, and one year later both have 9,100. Band A gains the same number each year, and band B the same percent. How many more fans does B have after 2 years?\n1. A gains 2,100 each year: 7,000 + 4,200 = 11,200.\n2. B: 9,100 ÷ 7,000 = 1.3. So B has 9,100 × 1.3 = 11,830.\n3. 11,830 − 11,200 = 630.\n4. That is 30% of 2,100: B also gains on what it gained in the first year.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not write 0.11 as the factor for \"11% fewer\". That would leave only 11%.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put in t = 0 and t = 1.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Number: + or −. Percent: × a factor.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -117,7 +163,7 @@
             },
             {
               "option": "f(t) = 1,650 + 95t + 1,250 + 162.5t",
-              "text": "A percent of a growing number is no fixed number. B is exponential. A: 1,650 + 95t. B: 1,250 × 1.13^(t). Add the two."
+              "text": "A percent of a growing number is not a fixed number. B is exponential. A: 1,650 + 95t. B: 1,250 × 1.13^(t). Add the two."
             }
           ],
           "right": "f(t) = 1,650 + 95t + 1,250 × 1.13^(t). A: 1,650 + 95t. B: 1,250 × 1.13^(t). Add the two."

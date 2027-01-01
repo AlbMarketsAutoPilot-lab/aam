@@ -6,12 +6,58 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "The same two numbers",
-      "text": "Both formulas need the first term and the ratio. In aₙ = a₁ × r^(n − 1), they stand in front and as the base. In the recursive formula, they stand in its two parts. If the exponent is only n, put in n = 1 to find the first term: it already has one factor r. To find a far term, the explicit formula is faster, because you need no terms between. If the known term is not the first one, count the steps from its place."
+      "heading": "Two formulas, one sequence",
+      "text": "Both formulas hold the same two numbers: the first term and the ratio.\n- Recursive: a₁ = 7, aₙ = 10 × aₙ₋₁.\n- Explicit: aₙ = 7 × 10^(n − 1).\nThe recursive one goes step by step. The explicit one jumps to any place."
     },
     {
-      "heading": "Example",
-      "text": "aₙ = 7 × 10^(n): for n = 1, the term is 70. So the recursive formula is **a₁ = 70, aₙ = 10 × aₙ₋₁**."
+      "heading": "Example 1: To the explicit formula",
+      "text": "a₁ = 11, aₙ = 20 × aₙ₋₁. The first term is 11, and the ratio is 20: aₙ = 11 × 20^(n − 1).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: To the recursive formula",
+      "text": "aₙ = 900 × (1/10)^(n − 1). So a₁ = 900, aₙ = 1/10 × aₙ₋₁.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The exponent is not n − 1",
+      "text": "aₙ = 7 × 10^(n + 1). For n = 1, the exponent is 2, so a₁ = 700. The ratio is still 10: a₁ = 700, aₙ = 10 × aₙ₋₁.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Without a number in front",
+      "text": "a₁ = 1, aₙ = 11 × aₙ₋₁ is aₙ = 11^(n − 1).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A far term",
+      "text": "a₁ = 7, aₙ = −10 × aₙ₋₁. What is a₆? aₙ = 7 × (−10)^(n − 1), so a₆ = 7 × (−100,000) = −700,000.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A term in the middle is known",
+      "text": "a₃ = 7,000 and aₙ = 10 × aₙ₋₁. Two steps back, a₁ = 70. So aₙ = 70 × 10^(n − 1).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Where are they equal?",
+      "text": "One sequence has a₁ = 100,000 and aₙ = 10 × aₙ₋₁. Another one is bₙ = 10 × 100^(n − 1). For which n are aₙ and bₙ equal?\n1. Write the first one explicitly: aₙ = 100,000 × 10^(n − 1).\n2. Use powers of 10. With m for n − 1, the exponents are 5 + m and 1 + 2m.\n3. 5 + m = 1 + 2m, so m = 4.\n4. n = m + 1 = 5. Check: both terms are 10⁹.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The number in front is a₁ only if the exponent is n − 1.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Write the first two terms from both formulas.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- First term and ratio: take them from one formula, and put them into the other one.",
+      "kind": "sum"
     }
   ],
   "sets": [

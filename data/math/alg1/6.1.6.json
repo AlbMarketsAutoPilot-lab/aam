@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "Use the laws one after the other",
-      "text": "Do the outer exponents first: multiply the exponents inside the parentheses, and do not forget the number. Then add the exponents where equal bases are multiplied, and subtract them where they are divided. At the end, look at the signs. A negative exponent means 1 divided by the power, so x^(−1/2) is 1/x^(1/2). It does not make the value negative. Each letter keeps its own exponent."
+      "text": "1. Outer exponents first: **multiply**. Do not forget the number in the parentheses.\n2. Then **add** the exponents where equal bases are multiplied.\n3. **Subtract** them where they are divided.\n4. A negative exponent at the end means 1 divided by the power."
     },
     {
-      "heading": "Example",
-      "text": "(100x)^(1/2) × x^(1/10) is 10 times x^(1/2) times x^(1/10). The exponents add up to 6/10, so the result is **10x^(3/5)**."
+      "heading": "Example 1: Add and subtract",
+      "text": "x^(3/11) × x^(6/11) ÷ x^(2/11): 3 + 6 − 2 = 7, so the result is x^(7/11).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Multiply first",
+      "text": "(x^(1/9))⁴ × x^(3/9) = x^(4/9) × x^(3/9) = x^(7/9).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A number in the parentheses",
+      "text": "(100x)^(1/2) × x^(1/10) = 10x^(1/2) × x^(1/10). 5/10 + 1/10 = 6/10, so the result is 10x^(3/5).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Only positive exponents",
+      "text": "a^(1/10) × a^(−7/10) = a^(−6/10) = 1/a^(3/5). The result is not negative. It is 1 divided by a power.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Two letters",
+      "text": "(x^(3/10)y^(1/20))¹⁰ ÷ x = x³y^(1/2) ÷ x = x²y^(1/2). Only x is divided.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A negative outer exponent",
+      "text": "(1,000n⁻¹⁵)^(−2/3): for n, −15 × (−2/3) = 10. For 1,000: 1,000^(2/3) = 100, and the minus sign puts it under the line. The result is n¹⁰/100.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Find the outer exponent",
+      "text": "(x^(2/9))^(k) × x^(1/3) = x^(7/3). What is k?\n1. Multiply for the power of a power: 2/9 × k.\n2. Add for the product: 2/9 × k + 1/3 = 7/3.\n3. So 2/9 × k = 6/3 = 2.\n4. k = 2 ÷ 2/9 = 9. Check: 18/9 + 1/3 = 2 1/3 = 7/3.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "An exponent after the parentheses does not belong to what stands in front of them.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put 1 in for every letter. Only the numbers are left, and they must fit.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Power of a power: multiply. Product: add. Quotient: subtract.",
+      "kind": "sum"
     }
   ],
   "sets": [

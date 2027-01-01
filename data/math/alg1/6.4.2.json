@@ -6,12 +6,58 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "One factor less than the place",
-      "text": "The first term a₁ has no factor yet. The second term has one, the third term has two, and the term at the place n has n − 1 factors r. So aₙ = a₁ × r^(n − 1). Write a negative ratio or a fraction in parentheses. If the first term is missing, go back by dividing by the ratio. If you know two terms three places apart, their quotient is r × r × r. The same sequence can have two formulas, because one factor r can move into the exponent."
+      "heading": "A formula with n",
+      "text": "The **explicit formula** of a geometric sequence is aₙ = a₁ × r^(n − 1).\na₁ is the first term, and r is the ratio. From the first term to the nth one, there are n − 1 steps. So the exponent is n − 1."
     },
     {
-      "heading": "Example",
-      "text": "7, 70, 700: the first term is 7, and the ratio is 10. The formula is **aₙ = 7 × 10^(n − 1)**."
+      "heading": "Example 1: Write the formula",
+      "text": "7, 70, 700, … a₁ = 7 and r = 10. So aₙ = 7 × 10^(n − 1).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Test it",
+      "text": "For n = 3: 7 × 10² = 700. That is the third term.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A fraction",
+      "text": "900, 90, 9, … r = 1/10. So aₙ = 900 × (1/10)^(n − 1).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A negative ratio",
+      "text": "11, −110, 1,100, … r = −10. So aₙ = 11 × (−10)^(n − 1). Use parentheses.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Two terms in the middle",
+      "text": "a₃ = 1,100 and a₅ = 110,000, and all terms are positive. Two steps multiply by 100, so r = 10. Two steps back: a₁ = 11.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Another exponent",
+      "text": "aₙ = 70 × 10^(n − 2) is the same as 7 × 10^(n − 1). One factor 10 moves from the number in front to the power.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: When is a limit passed?",
+      "text": "A geometric sequence has a₂ = 77 and a₃ = 847. What is the least n for which aₙ is greater than 100,000?\n1. The ratio is 847 ÷ 77 = 11. So a₁ = 7.\n2. aₙ = 7 × 11^(n − 1).\n3. a₅ = 7 × 14,641 = 102,487. And a₄ = 7 × 1,331 = 9,317.\n4. So n = 5 is the first place past the limit.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "7 × 10^(n − 1) is not 70^(n − 1).",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put in n = 1 and n = 2.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- aₙ = first term × ratio^(n − 1).",
+      "kind": "sum"
     }
   ],
   "sets": [

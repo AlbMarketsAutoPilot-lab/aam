@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "From one term to the next",
-      "text": "A recursive formula has two parts: the first term a₁, and a rule that makes each term from the one before it. In aₙ = r × aₙ₋₁, the term before is called aₙ₋₁, and r is the ratio. To find r, divide a term by the one before it. Without the first term, the rule fits many sequences, so you always need both parts. If a₁ is missing, go back: divide by the ratio for each step."
+      "text": "A **recursive formula** has two parts:\n1. The first term, a₁.\n2. The rule that makes the next term: aₙ = r × aₙ₋₁. Here aₙ₋₁ is the term **before** aₙ."
     },
     {
-      "heading": "Example",
-      "text": "7, 70, 700: the first term is 7, and each term is 10 times the one before it. The formula is **a₁ = 7, aₙ = 10 × aₙ₋₁**."
+      "heading": "Example 1: Write it",
+      "text": "7, 70, 700, … is a₁ = 7, aₙ = 10 × aₙ₋₁.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Read it",
+      "text": "a₁ = 11, aₙ = 20 × aₙ₋₁. The second term is 220, and the third one is 4,400.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Smaller terms",
+      "text": "900, 90, 9, … is a₁ = 900, aₙ = 1/10 × aₙ₋₁.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A negative ratio",
+      "text": "11, −110, 1,100, … is a₁ = 11, aₙ = −10 × aₙ₋₁.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A story",
+      "text": "On day 1, 70 people read a page. Each day, 10 times as many read it as on the day before: a₁ = 70, aₙ = 10 × aₙ₋₁.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: The first term is missing",
+      "text": "a₃ = 1,100 and the ratio is 10. Go back two steps: 110, then 11. So a₁ = 11.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Times and plus in one rule",
+      "text": "aₙ = k × aₙ₋₁ − 50, with a₁ = 20 and a₂ = 90. What is a₄?\n1. Put in the first two terms: 20k − 50 = 90. So 20k = 140 and k = 7.\n2. a₃ = 7 × 90 − 50 = 580.\n3. a₄ = 7 × 580 − 50 = 4,010.\n4. This sequence is neither arithmetic nor geometric, but the rule still gives every term.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A recursive formula without a₁ is not complete.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Write the first three terms with your formula.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- a₁ first, then the rule with aₙ₋₁.",
+      "kind": "sum"
     }
   ],
   "sets": [

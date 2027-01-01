@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "Multiply powers: add the exponents",
-      "text": "The law of exponents also holds for fractions: if the bases are equal, keep the base and add the exponents. Find a common denominator first. Numbers in front are multiplied as usual, and each letter has its own sum. Roots become powers first: √x is x^(1/2). If an exponent is missing, subtract the one you know from the total. If the sum gives a root you know, work out the value."
+      "text": "If the bases are equal, keep the base and **add** the exponents. This is true for fractions, too.\n- Find a common denominator first.\n- Multiply the numbers in front as usual.\n- Write roots as powers: √x is x^(1/2)."
     },
     {
-      "heading": "Example",
-      "text": "x^(1/20) × x^(7/20): the sum is 8/20, which is 2/5. The result is **x^(2/5)**, the 5th root of x²."
+      "heading": "Example 1: The same denominator",
+      "text": "x^(2/11) × x^(5/11) = x^(7/11).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Different denominators",
+      "text": "x^(1/20) × x^(7/10). In twentieths: 1/20 + 14/20 = 15/20, and that is 3/4. So the result is x^(3/4).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Numbers in front",
+      "text": "10a^(1/9) × 7a^(4/9) = 70a^(5/9). Multiply 10 by 7, but add the exponents.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Two letters",
+      "text": "a^(1/8)b × a^(3/8)b² = a^(1/2)b³. Each letter has its own sum, and b alone has the exponent 1.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The sum gives a root that you know",
+      "text": "1,000^(1/9) × 1,000^(5/9) = 1,000^(6/9) = 1,000^(2/3). The cube root of 1,000 is 10, and 10² = 100.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A missing exponent",
+      "text": "x^(1/10) × x^(k) = x^(7/10). Then 1/10 + k = 7/10, so k = 6/10 = 3/5.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: The same factor twice",
+      "text": "√x × x^(k) × x^(k) = x⁷. What is k?\n1. √x is x^(1/2).\n2. Add all exponents: 1/2 + k + k = 7.\n3. 2k = 7 − 1/2 = 13/2.\n4. Divide by 2: k = 13/4. Check: 1/2 + 26/4 = 28/4 = 7.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not add the numbers under the line. 1/20 + 7/10 is not 8/30.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put 1 in for the letter to test the number in front.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Same base: add the exponents.\n- Roots become powers first.",
+      "kind": "sum"
     }
   ],
   "sets": [

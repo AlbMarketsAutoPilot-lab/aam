@@ -6,12 +6,58 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Interest on interest",
-      "text": "With compound interest, the bank adds the interest to the account, and it earns interest, too. At 7% a year, each year multiplies the money by 1.07, so after t years it is P × 1.07^(t). If interest is added n times a year, each time brings only a part of the yearly rate, but it happens more often: P(1 + r/n)^(nt), with r as a decimal. Simple interest is always taken from the first amount, so it brings less."
+      "heading": "Interest earns interest",
+      "text": "With **compound interest**, the interest stays in the account and earns interest, too. So the amount is multiplied by the same factor each year.\namount = start × (1 + rate)^(years)\nIf interest is added twice a year, each half year brings half of the rate, and there are two steps in each year."
     },
     {
-      "heading": "Example",
-      "text": "$100,000 at 1% for 2 years: simple interest brings $2,000. Compound interest brings $1,000 and then $1,010, so **$2,010**."
+      "heading": "Example 1: Two years",
+      "text": "$7,000 at 10%: after 1 year $7,700, and after 2 years 7,700 × 1.1 = 8,470 dollars.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: The expression",
+      "text": "$7,000 at 9% for 11 years: 7,000 × 1.09¹¹. The 11 is an exponent, not a factor.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Simple interest is less",
+      "text": "Simple interest always takes the rate of the start: $7,000 at 10% for 2 years gives 7,000 + 1,400 = 8,400 dollars. Compound interest gives $70 more.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Twice a year",
+      "text": "$7,000 at 20%, compounded twice a year. Each half year brings 10%. After 1 year: 7,000 × 1.1 × 1.1 = 8,470 dollars. With one step of 20%, it is only $8,400.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: More steps",
+      "text": "$7,000 at 12%, compounded 4 times a year, for 5 years: 7,000(1 + 0.12/4)²⁰. There are 4 × 5 = 20 steps.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: The true percent",
+      "text": "A debt grows by 7% every half year. 1.07 × 1.07 = 1.1449. So in one year, it grows by 14.49%, not by 14%.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Find the start",
+      "text": "After 1 year, an account holds $7,490, and after 2 years $8,014.30. How much was saved at the start?\n1. The second year brings 8,014.30 − 7,490 = 524.30 dollars.\n2. 524.30 ÷ 7,490 = 0.07. So the rate is 7%.\n3. The first year has the same rate. So the start times 1.07 is 7,490.\n4. 7,490 ÷ 1.07 = 7,000 dollars.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Going back is not \"minus 7%\". Divide by 1.07.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Go forward again from your start.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- One year: × (1 + rate).\n- n steps in a year: rate ÷ n, and n times as many steps.",
+      "kind": "sum"
     }
   ],
   "sets": [

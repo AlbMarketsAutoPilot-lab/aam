@@ -6,12 +6,58 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Start and factor",
-      "text": "In f(t) = a × b^(t), a is the number at the start, when t is 0, and b is the factor for each step of time. \"Doubles\" means the factor 2, and \"is halved\" means 1/2. If the change happens only every 3 hours, there are t/3 steps in t hours, so the exponent is t/3. If you know two values, divide them: the quotient is the product of all factors between them. If the first value is not from the start, go back."
+      "heading": "Write the rule from a story",
+      "text": "For f(t) = a × b^(t), look for two things:\n- The **start**: a.\n- The **factor** for each step of time: b. \"Doubles\" is 2, \"triples\" is 3, \"falls to a third\" is 1/3."
     },
     {
-      "heading": "Example",
-      "text": "7 bacteria become 10 times as many every 20 hours. After t hours, there are **7 × 10^(t/20)**."
+      "heading": "Example 1: Each hour",
+      "text": "There are 700 cells, and their number becomes 10 times as large every hour: f(t) = 700 × 10^(t).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: It gets smaller",
+      "text": "1,100 users, and each month their number falls to a quarter: f(t) = 1,100 × (1/4)^(t).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A step takes longer",
+      "text": "700 cells, and their number doubles every 20 minutes. In t minutes, there are t/20 steps: f(t) = 700 × 2^(t/20). Test it with t = 20: the exponent is 1.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Find the factor",
+      "text": "A page has 30 visitors, and 2 days later 3,000. The factor is the same each day. 3,000 ÷ 30 = 100 = 10². So f(t) = 30 × 10^(t).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Go back to the start",
+      "text": "After 3 days, there are 7,000 ants, and their number became 10 times as large each day. At the start, there were 7,000 ÷ 1,000 = 7. So f(t) = 7 × 10^(t).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Read a rule",
+      "text": "f(t) = 900 × (1/2)^(t/5) with t in years. It starts with 900, and it is halved every 5 years.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Two groups",
+      "text": "Group A starts with 11 bees and doubles every 20 days. Group B starts with 88 bees and doubles every 50 days. When are they equal?\n1. A: 11 × 2^(t/20). B: 88 × 2^(t/50).\n2. 88 = 11 × 2³. So the exponents must fit: t/20 = 3 + t/50.\n3. Multiply by 100: 5t = 300 + 2t, so 3t = 300 and t = 100.\n4. Check: after 100 days, A has 11 × 2⁵ = 352, and B has 88 × 2² = 352.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "\"Every 20 minutes\" means t **divided** by 20, not t times 20.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put in t = 0 and the time of one step.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Start × factor^(number of steps).",
+      "kind": "sum"
     }
   ],
   "sets": [

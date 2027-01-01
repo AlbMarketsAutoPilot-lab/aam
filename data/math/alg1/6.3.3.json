@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "Read the factor",
-      "text": "In f(t) = a × b^(t), compare b with 1. If b is greater than 1, the value grows, and if b is less than 1, it decays. The difference between b and 1 is the rate as a decimal: move the point two places to get the percent. The factor for two steps is b × b, so to find the rate for one step, look for the number that gives the whole factor when it is multiplied by itself. Never divide the percent by the number of steps."
+      "text": "In f(t) = a × b^(t), the factor b tells the change in each step:\n- b is greater than 1: **growth**. The percent is b − 1.\n- b is less than 1: **decay**. The percent is 1 − b."
     },
     {
-      "heading": "Example",
-      "text": "A value is multiplied by 1.0201 in 2 steps. 1.01 multiplied by itself gives 1.0201, so the growth is **1%** in each step."
+      "heading": "Example 1: Growth",
+      "text": "f(t) = 90 × 1.07^(t). 1.07 − 1 = 0.07, so it grows by 7% in each step.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Decay",
+      "text": "f(t) = 90 × 0.93^(t). 1 − 0.93 = 0.07, so it falls by 7% in each step. 93% are left.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: More than double",
+      "text": "f(t) = 90 × 2.5^(t). 2.5 − 1 = 1.5, so it grows by 150% in each step.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A fraction",
+      "text": "f(t) = 90 × (10/11)^(t). 1 − 10/11 = 1/11. It loses 1/11 of its value in each step.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: From two values",
+      "text": "f(0) = 700 and f(2) = 847. 847 ÷ 700 = 1.21 = 1.1 × 1.1. So each step grows by 10%, not by 10.5%.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Another step of time",
+      "text": "A value is 90 × 1.331^(t) after t years. 1.331 = 1.1³. So every 4 months, it grows by 10%.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Up and then down",
+      "text": "A price first rises by 70% and then falls by 30%. By how many percent is it greater than at the start?\n1. The factors are 1.7 and 0.7.\n2. Together: 1.7 × 0.7 = 1.19.\n3. 1.19 is 119% of the start. So it is 19% greater.\n4. The answer is not 70 − 30 = 40, because the 30% are taken from the higher price.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "0.07 as a factor is not a decay of 7%. It means that only 7% are left.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Take 100 as the start, and make one step.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Percent of change: the difference between the factor and 1.",
+      "kind": "sum"
     }
   ],
   "sets": [

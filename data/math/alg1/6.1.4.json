@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "Divide powers: subtract the exponents",
-      "text": "If the bases are equal, keep the base and subtract the second exponent from the first one. Find a common denominator first. The result can be negative: then the power belongs under the line. Numbers in front are divided as usual, and each letter has its own difference. Roots become powers first. If the first exponent is missing, add. If the second one is missing, subtract the result from the first one."
+      "text": "If the bases are equal, keep the base and **subtract** the second exponent from the first one. The result can be negative. Then the power belongs under the line."
     },
     {
-      "heading": "Example",
-      "text": "50x^(9/10) ÷ (2x^(3/10)): divide 50 by 2, and subtract the exponents. 9/10 − 3/10 is 6/10, so the result is **25x^(3/5)**."
+      "heading": "Example 1: The same denominator",
+      "text": "x^(9/11) ÷ x^(2/11) = x^(7/11).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Different denominators",
+      "text": "x^(3/4) ÷ x^(1/20). In twentieths: 15/20 − 1/20 = 14/20 = 7/10. So the result is x^(7/10).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Numbers in front",
+      "text": "50x^(9/10) ÷ (2x^(3/10)) = 25x^(6/10) = 25x^(3/5). Divide 50 by 2, and subtract the exponents.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A negative result",
+      "text": "a^(1/9) ÷ a^(5/9) = a^(−4/9), and that is 1/a^(4/9).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The difference gives a root that you know",
+      "text": "1,000^(8/9) ÷ 1,000^(2/9) = 1,000^(6/9) = 1,000^(2/3). That is 10² = 100.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A missing exponent",
+      "text": "x^(k) ÷ x^(3/20) = x^(1/2). So k − 3/20 = 1/2, and k = 10/20 + 3/20 = 13/20. If the second exponent is missing, subtract the result from the first one.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: The result is another number",
+      "text": "1,000^(k) ÷ 1,000^(1/7) = 100. What is k?\n1. Subtract the exponents: 1,000^(k − 1/7) = 100.\n2. Use the base 10: 1,000 = 10³ and 100 = 10². So 1,000^(2/3) = 100.\n3. The exponents are equal: k − 1/7 = 2/3.\n4. k = 2/3 + 1/7 = 14/21 + 3/21 = 17/21.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not divide the exponents, and do not turn the order around.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Multiply your result by the second power. Do you get the first one?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Same base: first exponent minus second exponent.",
+      "kind": "sum"
     }
   ],
   "sets": [

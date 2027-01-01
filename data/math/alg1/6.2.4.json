@@ -6,12 +6,58 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Adding against multiplying",
-      "text": "A linear function adds the same number in each step. An exponential function multiplies by the same number. At the start, the linear one can be far ahead. But a factor greater than 1 makes the steps larger and larger, so in the end the exponential function always wins. To find the place where it passes, work out both values step by step. The average rate of change of a line never changes. For an exponential function, it is multiplied by the base in each step."
+      "heading": "Adding loses against multiplying",
+      "text": "A linear function **adds** the same number in each step. An exponential function **multiplies** by the same number.\nEven if the exponential one starts far below, it gets greater some day, if its factor is greater than 1."
     },
     {
-      "heading": "Example",
-      "text": "f(x) = 1,000x and g(x) = 10^(x): at x = 3, they are 3,000 and 1,000. At x = 4, they are 4,000 and **10,000**."
+      "heading": "Example 1: Step by step",
+      "text": "f(x) = 700x and g(x) = 10^(x). For x = 1, 2, 3, f is 700, 1,400, 2,100, and g is 10, 100, 1,000. For x = 4, g is 10,000. Now g is greater.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: What does a step do?",
+      "text": "f(x) = 7x + 90: each step adds 7. g(x) = 90 × 7^(x): each step multiplies by 7. Both start with 90.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: How much greater?",
+      "text": "f(x) = 700x and g(x) = 10^(x). At x = 3: 2,100 − 1,000 = 1,100.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Average rate of change",
+      "text": "For g(x) = 10^(x), from x = 1 to x = 2: 100 − 10 = 90. From x = 2 to x = 3: 900. The rate itself is multiplied by 10. For a line, it always stays the same.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Continue a table",
+      "text": "f is linear with f(0) = 11 and f(1) = 31. g is exponential with g(0) = 11 and g(1) = 33. f(4) = 11 + 80 = 91, and g(4) = 11 × 81 = 891.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Two plans",
+      "text": "Plan A pays $500 each week. Plan B pays $5 in week 1 and 3 times as much in each week after it. Week 5: B pays 5 × 81 = 405. Week 6: 1,215. So B pays more from week 6 on.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: They meet two times",
+      "text": "f is linear, and g is exponential. f(0) = g(0) = 11 and f(2) = g(2) = 539. How much greater is g(3) than f(3)?\n1. f grows by 539 − 11 = 528 in two steps, so by 264 in one step. f(3) = 539 + 264 = 803.\n2. g: 539 ÷ 11 = 49 = 7². So the factor is 7. g(3) = 539 × 7 = 3,773.\n3. 3,773 − 803 = 2,970.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Test whole numbers one after the other. Do not guess the place where g gets greater.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Write both values for the step before, too.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Line: the rate stays. Exponential: the rate grows by the same factor.",
+      "kind": "sum"
     }
   ],
   "sets": [

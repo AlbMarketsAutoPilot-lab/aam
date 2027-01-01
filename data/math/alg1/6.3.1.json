@@ -6,12 +6,58 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "A percent of the last number",
-      "text": "If a number grows by 7% each year, 107% of the old number are there after one year. So multiply by 1.07 each year. If it falls by 7%, 93% are left, so multiply by 0.93. The percent is always taken from the last number, not from the first one. A half-life is the time in which half of something goes away. Divide the whole time by the half-life to find how many times you halve. To go back to the start, divide by the factors."
+      "heading": "A percent in each step",
+      "text": "- **Growth** by 7% in each step: multiply by 1.07.\n- **Decay** by 7% in each step: 93% are left, so multiply by 0.93.\nThe percent is taken from the **new** number each time.\nA **half-life** is the time in which half of something goes away."
     },
     {
-      "heading": "Example",
-      "text": "1,000,000 falls by 1% each year: after one year it is 990,000, and after two years **980,100**."
+      "heading": "Example 1: Growth",
+      "text": "9,000 fans, and 10% more each year. After 1 year: 9,900. After 2 years: 9,900 × 1.1 = 10,890. That is more than 9,000 + 2 × 900.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Decay",
+      "text": "A van is worth $20,000 and loses 20% each year. 20,000 × 0.8 = 16,000, and 16,000 × 0.8 = 12,800. After 2 years, it is worth $12,800.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The function",
+      "text": "9,000 fans with 7% growth: f(t) = 9,000 × 1.07^(t). With 7% decay: f(t) = 9,000 × 0.93^(t).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Half-life",
+      "text": "960 grams of a substance have a half-life of 11 days. After 33 days, 3 half-lives have passed: 960 ÷ 8 = 120 grams.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: How long?",
+      "text": "How long does it take from 960 to 60 grams? 960 ÷ 60 = 16 = 2⁴. So 4 half-lives: 44 days.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Back to the start",
+      "text": "Now there are 10,890 fans, after two years with 10% growth each. 1.1 × 1.1 = 1.21, and 10,890 ÷ 1.21 = 9,000.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: What is gone first?",
+      "text": "Half of a substance breaks down every 7 days. After 42 days, 11 grams are left. How much broke down in the first 14 days?\n1. 42 ÷ 7 = 6 half-lives.\n2. Go back by doubling: 11 × 2⁶ = 704 grams at the start.\n3. After 14 days, a quarter is left: 176 grams.\n4. So 704 − 176 = 528 grams broke down.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Two times 50% is not 100%. After two half-lives, a quarter is still there.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Is the factor greater than 1 for growth, and less than 1 for decay?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- New = old × (1 + percent) or old × (1 − percent).",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -149,12 +195,58 @@
   "us": {
     "intro": [
       {
-        "heading": "A percent of the last number",
-        "text": "If a number grows by 7% each year, 107% of the old number are there after one year. So multiply by 1.07 each year. If it falls by 7%, 93% are left, so multiply by 0.93. The percent is always taken from the last number, not from the first one. A half-life is the time in which half of something goes away. Divide the whole time by the half-life to find how many times you halve. To go back to the start, divide by the factors."
+        "heading": "A percent in each step",
+        "text": "- **Growth** by 7% in each step: multiply by 1.07.\n- **Decay** by 7% in each step: 93% are left, so multiply by 0.93.\nThe percent is taken from the **new** number each time.\nA **half-life** is the time in which half of something goes away."
       },
       {
-        "heading": "Example",
-        "text": "1,000,000 falls by 1% each year: after one year it is 990,000, and after two years **980,100**."
+        "heading": "Example 1: Growth",
+        "text": "9,000 fans, and 10% more each year. After 1 year: 9,900. After 2 years: 9,900 × 1.1 = 10,890. That is more than 9,000 + 2 × 900.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: Decay",
+        "text": "A van is worth $20,000 and loses 20% each year. 20,000 × 0.8 = 16,000, and 16,000 × 0.8 = 12,800. After 2 years, it is worth $12,800.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: The function",
+        "text": "9,000 fans with 7% growth: f(t) = 9,000 × 1.07^(t). With 7% decay: f(t) = 9,000 × 0.93^(t).",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: Half-life",
+        "text": "96 ounces of a substance have a half-life of 11 days. After 33 days, 3 half-lives have passed: 96 ÷ 8 = 12 ounces.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: How long?",
+        "text": "How long does it take from 96 to 6 ounces? 96 ÷ 6 = 16 = 2⁴. So 4 half-lives: 44 days.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 6: Back to the start",
+        "text": "Now there are 10,890 fans, after two years with 10% growth each. 1.1 × 1.1 = 1.21, and 10,890 ÷ 1.21 = 9,000.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 7: What is gone first?",
+        "text": "Half of a substance breaks down every 7 days. After 42 days, 3 ounces are left. How much broke down in the first 14 days?\n1. 42 ÷ 7 = 6 half-lives.\n2. Go back by doubling: 3 × 2⁶ = 192 ounces at the start.\n3. After 14 days, a quarter is left: 48 ounces.\n4. So 192 − 48 = 144 ounces broke down.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "Two times 50% is not 100%. After two half-lives, a quarter is still there.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Is the factor greater than 1 for growth, and less than 1 for decay?",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- New = old × (1 + percent) or old × (1 − percent).",
+        "kind": "sum"
       }
     ],
     "sets": [

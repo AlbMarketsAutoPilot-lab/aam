@@ -6,12 +6,363 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Move, reflect, stretch",
-      "text": "In f(x) = a × b^(x − h) + k, each number changes the graph of b^(x). k moves it up or down, and the graph then comes close to the line y = k instead of the x-axis. h moves it left or right: x − 3 means 3 to the right, and x + 3 means 3 to the left. At x = h, the exponent is 0, so the height is a + k. If a is negative, the graph is upside down and stays below its level. b^(x + 2) is also b² times b^(x)."
+      "heading": "Move the curve",
+      "text": "Start with the graph of b^(x). It goes through (0, 1) and comes close to the x-axis.\n- **+ k at the end** moves it up or down. The level it comes close to is then y = k.\n- **x − h in the exponent** moves it to the right by h. x + h moves it to the left.\n- A **number in front** stretches it. A minus sign turns it over."
     },
     {
-      "heading": "Example",
-      "text": "f(x) = −10^(x) + 50 comes close to y = 50 and stays below it. Its y-values are **y < 50**."
+      "heading": "Example 1: Down",
+      "text": "This is f(x) = 2^(x) − 1. It comes close to the level y = −1. At x = 0, the height is 1 − 1 = 0.",
+      "kind": "example",
+      "pic": {
+        "kind": "win",
+        "x": [
+          -4,
+          3
+        ],
+        "y": [
+          -2,
+          6
+        ],
+        "crv": [
+          [
+            [
+              -4,
+              -0.937
+            ],
+            [
+              -3.9,
+              -0.933
+            ],
+            [
+              -3.8,
+              -0.928
+            ],
+            [
+              -3.7,
+              -0.923
+            ],
+            [
+              -3.6,
+              -0.918
+            ],
+            [
+              -3.5,
+              -0.912
+            ],
+            [
+              -3.4,
+              -0.905
+            ],
+            [
+              -3.3,
+              -0.898
+            ],
+            [
+              -3.2,
+              -0.891
+            ],
+            [
+              -3.1,
+              -0.883
+            ],
+            [
+              -3,
+              -0.875
+            ],
+            [
+              -2.9,
+              -0.866
+            ],
+            [
+              -2.8,
+              -0.856
+            ],
+            [
+              -2.7,
+              -0.846
+            ],
+            [
+              -2.6,
+              -0.835
+            ],
+            [
+              -2.5,
+              -0.823
+            ],
+            [
+              -2.4,
+              -0.811
+            ],
+            [
+              -2.3,
+              -0.797
+            ],
+            [
+              -2.2,
+              -0.782
+            ],
+            [
+              -2.1,
+              -0.767
+            ],
+            [
+              -2,
+              -0.75
+            ],
+            [
+              -1.9,
+              -0.732
+            ],
+            [
+              -1.8,
+              -0.713
+            ],
+            [
+              -1.7,
+              -0.692
+            ],
+            [
+              -1.6,
+              -0.67
+            ],
+            [
+              -1.5,
+              -0.646
+            ],
+            [
+              -1.4,
+              -0.621
+            ],
+            [
+              -1.3,
+              -0.594
+            ],
+            [
+              -1.2,
+              -0.565
+            ],
+            [
+              -1.1,
+              -0.533
+            ],
+            [
+              -1,
+              -0.5
+            ],
+            [
+              -0.9,
+              -0.464
+            ],
+            [
+              -0.8,
+              -0.426
+            ],
+            [
+              -0.7,
+              -0.384
+            ],
+            [
+              -0.6,
+              -0.34
+            ],
+            [
+              -0.5,
+              -0.293
+            ],
+            [
+              -0.4,
+              -0.242
+            ],
+            [
+              -0.3,
+              -0.188
+            ],
+            [
+              -0.2,
+              -0.129
+            ],
+            [
+              -0.1,
+              -0.067
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0.1,
+              0.072
+            ],
+            [
+              0.2,
+              0.149
+            ],
+            [
+              0.3,
+              0.231
+            ],
+            [
+              0.4,
+              0.32
+            ],
+            [
+              0.5,
+              0.414
+            ],
+            [
+              0.6,
+              0.516
+            ],
+            [
+              0.7,
+              0.625
+            ],
+            [
+              0.8,
+              0.741
+            ],
+            [
+              0.9,
+              0.866
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1.1,
+              1.144
+            ],
+            [
+              1.2,
+              1.297
+            ],
+            [
+              1.3,
+              1.462
+            ],
+            [
+              1.4,
+              1.639
+            ],
+            [
+              1.5,
+              1.828
+            ],
+            [
+              1.6,
+              2.031
+            ],
+            [
+              1.7,
+              2.249
+            ],
+            [
+              1.8,
+              2.482
+            ],
+            [
+              1.9,
+              2.732
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              2.1,
+              3.287
+            ],
+            [
+              2.2,
+              3.595
+            ],
+            [
+              2.3,
+              3.925
+            ],
+            [
+              2.4,
+              4.278
+            ],
+            [
+              2.5,
+              4.657
+            ],
+            [
+              2.6,
+              5.063
+            ],
+            [
+              2.7,
+              5.498
+            ],
+            [
+              2.8,
+              5.964
+            ],
+            [
+              2.807,
+              6
+            ]
+          ]
+        ],
+        "pts": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: To the right",
+      "text": "g(x) = 2^(x − 20). The height is 1 at x = 20, because the exponent is 0 there. So the graph moves 20 to the right.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Up, and the range",
+      "text": "h(x) = 10^(x) + 70. A power is always positive. So all values are greater than 70: the range is y > 70.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Turned over",
+      "text": "f(x) = −10^(x) + 70. Now the power is subtracted. All values are less than 70: y < 70.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Falling",
+      "text": "f(x) = (1/10)^(x) − 20. The base is less than 1, so the graph falls. It comes close to y = −20 on the **right**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Read all numbers",
+      "text": "A graph comes close to y = 30 on the left. At x = 7, it is 1 above this level, and at x = 8, it is 10 above it. So f(x) = 10^(x − 7) + 30.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Measure from the level",
+      "text": "The graph of f(x) = a × b^(x) + k comes close to y = −20 on the left. It goes through (0, −13) and (1, 50). What is f(2)?\n1. The level gives k = −20.\n2. At x = 0, the graph is 7 above the level. So a = 7.\n3. At x = 1, it is 70 above it. So b = 10.\n4. f(2) = 7 × 100 − 20 = 680.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Divide the heights above the **level**, not the heights above the x-axis.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put x = 0 into your rule.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- End: up or down, and the level. Exponent: left or right.",
+      "kind": "sum"
     }
   ],
   "sets": [

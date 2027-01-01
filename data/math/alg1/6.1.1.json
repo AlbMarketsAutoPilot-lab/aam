@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "A fraction as an exponent is a root",
-      "text": "The number under the line tells which root: x^(1/2) is √x, and x^(1/3) is ∛x. The number above the line is an ordinary power, so x^(2/3) is ∛(x²). You can take the root first and then the power. That keeps the numbers small. A minus sign means 1 divided by the power. In front of a root, a number has its own exponent 1, but under the root it belongs to the power. For a root of a root, multiply the numbers of the two roots."
+      "text": "The number **under** the line tells which root: x^(1/2) is √x, and x^(1/3) is ∛x.\nThe number **above** the line is an ordinary power: x^(2/3) is ∛(x²).\nYou can take the root first and then the power. That keeps the numbers small."
     },
     {
-      "heading": "Example",
-      "text": "1,024^(3/10): the 10th root of 1,024 is 2, and 2³ is 8. For 10,000^(−3/4), the 4th root is 10, so the value is **1/1,000**."
+      "heading": "Example 1: Only a root",
+      "text": "900^(1/2) is √900 = 30. And 1,024^(1/10) is the 10th root of 1,024. That is 2, because 2¹⁰ = 1,024.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Root and power",
+      "text": "1,024^(3/10): the 10th root is 2, and 2³ = 8.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A minus sign",
+      "text": "A minus sign means 1 divided by the power. 10,000^(−3/4): the 4th root of 10,000 is 10, and 10³ = 1,000. So the value is 1/1,000.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: From a root to an exponent",
+      "text": "The 9th root of x² is x^(2/9). The number of the root goes under the line.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: What stands under the root?",
+      "text": "√(11x) is (11x)^(1/2), with parentheses: the root covers both. But 11√x is 11x^(1/2).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A root of a root",
+      "text": "√(⁵√x): the inner root is x^(1/5), and the outer one halves the exponent: x^(1/10). So it is the 10th root of x.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: From one power to another one",
+      "text": "n is a positive number, and n^(3/2) = 1,728. What is n^(1/2)? And what is n^(5/2)?\n1. n^(3/2) is the square root of n, raised to the power 3.\n2. 1,728 = 12³, so the square root of n is 12. That is n^(1/2).\n3. n itself is 144.\n4. n^(5/2) is 12⁵ = 248,832.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "900^(1/2) is not half of 900. The exponent asks for a root.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Go back: 30 × 30 must be 900.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Under the line: the root. Above the line: the power.\n- Minus: 1 divided by the power.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -20,128 +66,128 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "How do you write n^(1/7) without an exponent?",
-          "answer": "⁷√n",
+          "question": "How do you write a^(1/6) without an exponent?",
+          "answer": "⁶√a",
           "wrong": [
             {
-              "option": "1/n⁷",
-              "text": "That is the exponent −7, not 1/7. The exponent 1/7 means the 7th root."
+              "option": "a/6",
+              "text": "The exponent 1/6 asks for a root. It does not divide by 6. The exponent 1/6 means the 6th root."
             },
             {
-              "option": "7√n",
-              "text": "The 7 is the small number at the root. It does not multiply. The exponent 1/7 means the 7th root."
+              "option": "√a/6",
+              "text": "1/6 is one root, the 6th root, with no division after it. The exponent 1/6 means the 6th root."
             },
             {
-              "option": "n/7",
-              "text": "The exponent 1/7 asks for a root. It does not divide by 7. The exponent 1/7 means the 7th root."
+              "option": "⁵√a",
+              "text": "Read the number under the line of 1/6 again. The exponent 1/6 means the 6th root."
             }
           ],
-          "right": "⁷√n. The exponent 1/7 means the 7th root."
+          "right": "⁶√a. The exponent 1/6 means the 6th root."
         },
         {
           "level": "easy",
           "points": 1,
-          "question": "How do you write ⁴√(y³) with one exponent?",
-          "answer": "y^(3/4)",
+          "question": "Which power is the same as ∛(n⁴)?",
+          "answer": "n^(4/3)",
           "wrong": [
             {
-              "option": "y¹²",
-              "text": "A root divides the exponent by 4. It does not multiply it. The exponent 3 stands above the line, and the number at the root, 4, under it."
+              "option": "n^(−4/3)",
+              "text": "A minus sign would mean 1 divided by the root. The exponent 4 stands above the line, and the number at the root, 3, under it."
             },
             {
-              "option": "y⁻¹",
-              "text": "A root divides the exponent by 4. It does not subtract. The exponent 3 stands above the line, and the number at the root, 4, under it."
+              "option": "n",
+              "text": "A root divides the exponent by 3. It does not subtract. The exponent 4 stands above the line, and the number at the root, 3, under it."
             },
             {
-              "option": "y^(−3/4)",
-              "text": "A minus sign would mean 1 divided by the root. The exponent 3 stands above the line, and the number at the root, 4, under it."
+              "option": "n¹²",
+              "text": "A root divides the exponent by 3. It does not multiply it. The exponent 4 stands above the line, and the number at the root, 3, under it."
             }
           ],
-          "right": "y^(3/4). The exponent 3 stands above the line, and the number at the root, 4, under it."
+          "right": "n^(4/3). The exponent 4 stands above the line, and the number at the root, 3, under it."
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "What is the value of 4^(5/2)?",
-          "answer": "32",
+          "question": "Work out 1,000^(2/3) without a calculator. What do you get?",
+          "answer": "100",
           "wrong": [
             {
-              "option": "20",
-              "text": "4 is not multiplied by 5. Take the square root first. The square root of 4 is 2, and 2⁵ = 32."
+              "option": "2,000",
+              "text": "1,000 is not multiplied by 2. Take the cube root first. The cube root of 1,000 is 10, and 10² = 100."
             },
             {
-              "option": "10",
-              "text": "Raise 2 to the power 5. Do not multiply by 5. The square root of 4 is 2, and 2⁵ = 32."
+              "option": "110",
+              "text": "That is 10 too much. The cube root of 1,000 is 10, and 10² = 100."
             },
             {
-              "option": "2",
-              "text": "That is only the square root. Now raise it to the power 5. The square root of 4 is 2, and 2⁵ = 32."
+              "option": "120",
+              "text": "That is 20 too much. The cube root of 1,000 is 10, and 10² = 100."
             }
           ],
-          "right": "32. The square root of 4 is 2, and 2⁵ = 32."
+          "right": "100. The cube root of 1,000 is 10, and 10² = 100."
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "Work out (64/27)^(1/3). Which fraction is it?",
-          "answer": "4/3",
+          "question": "Write 81^(−1/4) as a fraction. Which one is it?",
+          "answer": "1/3",
           "wrong": [
             {
-              "option": "64/81",
-              "text": "The exponent is not multiplied with the fraction. It asks for a root and a power. The cube root of 64 is 4, and that of 27 is 3."
+              "option": "−1/3",
+              "text": "The number is right, but its sign is wrong. The 4th root of 81 is 3. The minus sign means 1 divided by it."
             },
             {
-              "option": "1",
-              "text": "Raise both numbers to the power 1. The cube root of 64 is 4, and that of 27 is 3."
+              "option": "−3",
+              "text": "A negative exponent does not make the number negative. It gives 1 divided by the power. The 4th root of 81 is 3. The minus sign means 1 divided by it."
             },
             {
-              "option": "3/4",
-              "text": "Only a negative exponent turns the fraction over. The cube root of 64 is 4, and that of 27 is 3."
+              "option": "1/81",
+              "text": "Take the 4th root of 81 first. The 4th root of 81 is 3. The minus sign means 1 divided by it."
             }
           ],
-          "right": "4/3. The cube root of 64 is 4, and that of 27 is 3."
+          "right": "1/3. The 4th root of 81 is 3. The minus sign means 1 divided by it."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "Which expression is the same as 5√(n³)?",
-          "answer": "5n^(3/2)",
+          "question": "How do you write 9∛(a⁷) with a fraction as the exponent?",
+          "answer": "9a^(7/3)",
           "wrong": [
             {
-              "option": "(5n)^(3/2)",
-              "text": "The 5 stands in front of the root, so the exponent does not belong to it. The exponent is 3/2, and the root covers only n."
+              "option": "(9a)^(7/3)",
+              "text": "The 9 stands in front of the root, so the exponent does not belong to it. The exponent is 7/3, and the root covers only a."
             },
             {
-              "option": "(5n)^(2/3)",
-              "text": "The number at the root, 2, goes under the line of the exponent. The exponent is 3/2, and the root covers only n."
+              "option": "9a^(3/7)",
+              "text": "The number at the root, 3, goes under the line of the exponent. The exponent is 7/3, and the root covers only a."
             },
             {
-              "option": "5n⁶",
-              "text": "A root divides the exponent. It does not multiply it. The exponent is 3/2, and the root covers only n."
+              "option": "(9a)^(3/7)",
+              "text": "The number at the root, 3, goes under the line of the exponent. The exponent is 7/3, and the root covers only a."
             }
           ],
-          "right": "5n^(3/2). The exponent is 3/2, and the root covers only n."
+          "right": "9a^(7/3). The exponent is 7/3, and the root covers only a."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "∛(⁵√(a³)) is a root of a root. Which exponent of a means the same?",
-          "answer": "1/5",
+          "question": "Write 1/∛(x⁷) as one power of x. What is the exponent?",
+          "answer": "−7/3",
           "wrong": [
             {
-              "option": "3/8",
-              "text": "The two roots divide one after the other: divide by 3 × 5, not by 3 + 5. The inner root gives 3/5, and the outer one divides that by 3: 3/5 × 1/3 = 1/5."
+              "option": "7/3",
+              "text": "The root stands under the line, so the exponent is negative. The root is x^(7/3), and 1 divided by it turns the sign of the exponent."
             },
             {
-              "option": "1",
-              "text": "That is only the outer root. The inner one divides, too. The inner root gives 3/5, and the outer one divides that by 3: 3/5 × 1/3 = 1/5."
+              "option": "−21",
+              "text": "A root divides the exponent. It does not multiply it. The root is x^(7/3), and 1 divided by it turns the sign of the exponent."
             },
             {
-              "option": "45",
-              "text": "Roots divide the exponent. They do not multiply it. The inner root gives 3/5, and the outer one divides that by 3: 3/5 × 1/3 = 1/5."
+              "option": "−3/7",
+              "text": "The number at the root goes under the line of the exponent. The root is x^(7/3), and 1 divided by it turns the sign of the exponent."
             }
           ],
-          "right": "1/5. The inner root gives 3/5, and the outer one divides that by 3: 3/5 × 1/3 = 1/5."
+          "right": "−7/3. The root is x^(7/3), and 1 divided by it turns the sign of the exponent."
         }
       ]
     }

@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "Make the bases equal",
-      "text": "If two powers with the same base are equal, their exponents are equal, too. So write both sides with the same base first. For example, 8 and 32 are both powers of 2. A number under the line gives a negative exponent. When you change the base, multiply the whole exponent, also the number after x. If a number stands in front of the power, divide by it first. Then solve the equation of the two exponents. The answer can be a fraction."
+      "text": "If two powers with the same base are equal, their exponents are equal, too. So:\n1. Divide by a number in front of the power, if there is one.\n2. Write both sides with the **same base**.\n3. Solve the equation of the two exponents."
     },
     {
-      "heading": "Example",
-      "text": "100^(x + 30) = 1,000^(x): with the base 10, the exponents are 2x + 60 and 3x. They are equal for **x = 60**."
+      "heading": "Example 1: A power that you know",
+      "text": "10^(x) = 100,000. 100,000 = 10⁵, so x = 5.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A number in front",
+      "text": "7 × 10^(x) = 7,000. Divide by 7 first: 10^(x) = 1,000, so x = 3.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Equal bases",
+      "text": "11^(5x − 40) = 11^(3x). The bases are equal, so 5x − 40 = 3x. Then 2x = 40 and x = 20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Different bases",
+      "text": "100^(x + 30) = 1,000^(x). With the base 10: 2(x + 30) = 3x. So 2x + 60 = 3x, and x = 60. Multiply the **whole** exponent, also the 30.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The answer is a fraction",
+      "text": "1,000^(x) = 10. With the base 10, 3x = 1. So x = 1/3.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A fraction as the base",
+      "text": "(1/10)^(x) = 1,000. 1/10 is 10⁻¹. So −x = 3, and x = −3.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: A product of powers",
+      "text": "Solve 100^(x − 7) = 10,000 × 10^(x). What is x?\n1. Everything is a power of 10: 100 = 10², and 10,000 = 10⁴.\n2. Left side: 2(x − 7) = 2x − 14.\n3. Right side: for a product, add the exponents: 4 + x.\n4. 2x − 14 = 4 + x, so x = 18. Check: 100¹¹ = 10²² and 10⁴ × 10¹⁸ = 10²².",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "10^(x) = 1,000 does not mean x = 100. Do not divide by the base.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put your x into both sides, and compare the exponents.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Same base, then equal exponents.\n- The whole exponent is multiplied when you change the base.",
+      "kind": "sum"
     }
   ],
   "sets": [

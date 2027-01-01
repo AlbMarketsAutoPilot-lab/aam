@@ -6,12 +6,58 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Test the steps",
-      "text": "For steps of 1 in x, compare neighboring values. Equal differences mean a linear function, and its graph is a straight line. Equal quotients mean an exponential function, and its graph is a curve that never turns. Some tables are neither of the two. One step is not enough, because it always fits both. If x grows by 2 or 3, share the change among the steps: a line adds it in equal parts, and an exponential function multiplies by equal factors."
+      "heading": "Difference or quotient?",
+      "text": "If x grows by 1 each time:\n1. Subtract neighbors. All differences are equal: **linear**.\n2. Divide neighbors. All quotients are equal: **exponential**.\n3. Neither of them: it is another kind of function.\nAlways test **all** steps, not only the first one."
     },
     {
-      "heading": "Example",
-      "text": "x = 0, 1, 3 with the values 1, 10, 1,000: from 1 to 3, there are two steps with the factor 10. It is **exponential, with the factor 10**."
+      "heading": "Example 1: Linear",
+      "text": "70, 110, 150, 190: each step adds 40.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Exponential",
+      "text": "7, 70, 700, 7,000: each step multiplies by 10.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Both start in the same way",
+      "text": "20, 40, 60, 80 and 20, 40, 80, 160. The first step is the same. Only the next steps show that the first one is linear and the second one exponential.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Neither",
+      "text": "1, 8, 27, 64. Differences: 7, 19, 37. Quotients: 8, then less than 4. So it is neither of the two.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The steps of x are not equal",
+      "text": "x = 0, 1, 3 and f(x) = 50, 70, 110. From 1 to 3, the value grows by 40 in **two** steps, so by 20 in one. It is linear with the rate 20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Look at a graph",
+      "text": "A straight line is linear. A curve can be exponential, if each height divided by the one before it gives the same number: 90, 30, 10 gives 1/3 each time.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: One table, two functions",
+      "text": "The table says f(0) = 11, f(1) = k and f(2) = 1,331. k is positive. What is the difference of k for a linear and for an exponential function?\n1. Linear: k is in the middle. (11 + 1,331) ÷ 2 = 671.\n2. Exponential: 1,331 ÷ 11 = 121 = 11². So each step multiplies by 11, and k = 121.\n3. The difference is 671 − 121 = 550.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "\"Times 2\" and \"plus 7\" can both fit the step from 7 to 14. One step proves nothing.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Continue the table with your rule. Do all numbers fit?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Equal differences: linear. Equal quotients: exponential.",
+      "kind": "sum"
     }
   ],
   "sets": [

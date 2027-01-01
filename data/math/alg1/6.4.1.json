@@ -6,12 +6,58 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Differences and quotients",
-      "text": "In an arithmetic sequence, the difference of two neighboring terms is always the same. In a geometric sequence, the quotient is always the same. It is called the ratio. To find it, divide a term by the one before it. If the signs change from term to term, the ratio is negative. If the terms shrink, it is a fraction. Test more than one step. A sequence can also be neither of the two. In a formula, look at n: as a factor, it adds; as an exponent, it multiplies."
+      "heading": "Plus or times?",
+      "text": "- **Arithmetic** sequence: each term is the one before it **plus** the same number, the difference.\n- **Geometric** sequence: each term is the one before it **times** the same number, the ratio.\nTo find the ratio, divide a term by the one before it."
     },
     {
-      "heading": "Example",
-      "text": "100, −1,000, 10,000: divide −1,000 by 100. The sequence is **geometric with the ratio −10**."
+      "heading": "Example 1: Geometric",
+      "text": "7, 70, 700, 7,000, … 70 ÷ 7 = 10, and 700 ÷ 70 = 10. The ratio is 10.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Arithmetic",
+      "text": "7, 70, 133, 196, … Each step adds 63. The difference is 63.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A ratio less than 1",
+      "text": "800, 400, 200, 100, … 400 ÷ 800 = 1/2. The terms get smaller, and the ratio is 1/2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A negative ratio",
+      "text": "11, −22, 44, −88, … −22 ÷ 11 = −2. The signs take turns.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Neither",
+      "text": "1, 2, 6, 24, … First times 2, then times 3, then times 4. There is no fixed ratio and no fixed difference.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Always the same number",
+      "text": "70, 70, 70, … is both: the difference is 0, and the ratio is 1.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Only the changes are known",
+      "text": "k, k + 90, k + 990 are the first three terms of a geometric sequence. What is k?\n1. The first step adds 90. The second one adds 990 − 90 = 900.\n2. Each term is multiplied by the ratio. So each **change** is multiplied by it, too: 900 ÷ 90 = 10.\n3. The second term is 10k, so 10k = k + 90. Then 9k = 90, and k = 10.\n4. Check: 10, 100, 1,000.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Test at least two steps. From 7 to 70, \"plus 63\" and \"times 10\" both fit.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Write the next term with your rule.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Differences equal: arithmetic. Quotients equal: geometric.",
+      "kind": "sum"
     }
   ],
   "sets": [

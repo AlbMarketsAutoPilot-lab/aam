@@ -6,12 +6,58 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Two questions: how and where to?",
-      "text": "First ask how the value changes. If the same number is added or taken away in each step, the change is linear. If it is the same percent, the same part or the same factor, the change is exponential. Then ask where it goes: larger values mean growth, and smaller values mean decay. In a table, test the differences and the quotients. In a graph, a straight line is linear. Look at the time, too: a change can take several years."
+      "heading": "Four kinds of change",
+      "text": "The same **number** each time:\n- It goes up: linear growth.\n- It goes down: linear decay.\nThe same **percent** or factor each time:\n- It goes up: exponential growth.\n- It goes down: exponential decay."
     },
     {
-      "heading": "Example",
-      "text": "1,000 falls to 900, 810 and 729: each value is 90% of the one before it. That is a decay by **10% in each step**."
+      "heading": "Example 1: The same number",
+      "text": "A fan buys 11 cards each week. The collection grows by the same number. That is linear growth.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: The same percent",
+      "text": "A town loses 7% of its people each year. That is exponential decay.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Words that tell it",
+      "text": "\"$70 more each week\" is linear. \"70% more each week\" is exponential. \"Three times as many\" is exponential, too.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Look at the values",
+      "text": "900, 810, 729: the differences are −90 and −81, so it is not linear. The quotients are both 0.9. It is exponential decay, 10% in each step.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Look at the rule",
+      "text": "f(t) = 900 − 7t is linear decay. f(t) = 900 × 0.7^(t) is exponential decay. In the second one, t is an **exponent**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Look at the graph",
+      "text": "A straight line is linear. An exponential graph is a curve: growth gets steeper and steeper, and decay gets flatter and flatter.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Compare the two kinds",
+      "text": "City A has 70,000 trees and loses 10% each year. City B has 50,000 trees and gains 1,100 each year. How many more trees does A have after 2 years?\n1. A: 70,000 × 0.9 × 0.9 = 56,700.\n2. B: 50,000 + 2 × 1,100 = 52,200.\n3. 56,700 − 52,200 = 4,500.\n4. For A, the loss was 7,000 in the first year and 6,300 in the second one.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "\"Loses 10% each year\" is not the same number each year. The number gets smaller.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Write the values of three steps. Are the differences or the quotients equal?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Same number: linear. Same percent: exponential.",
+      "kind": "sum"
     }
   ],
   "sets": [
