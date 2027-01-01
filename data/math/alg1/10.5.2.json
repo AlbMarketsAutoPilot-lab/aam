@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "In front of f or next to x",
-      "text": "In g(x) = 3f(x), the number stands in front, so every height is multiplied by 3. This is a vertical stretch, and every part of the rule is multiplied. In g(x) = f(3x), the number stands next to x. Now g reaches the same height three times as early, so the x-values are divided by 3: a horizontal shrink. With x/3, the graph becomes three times as wide. For some functions, both look the same, because a number can come out of a root, a square or an absolute value."
+      "text": "- g(x) = a × f(x): every **height** is multiplied by a. a > 1 is a vertical stretch, and 0 < a < 1 is a vertical shrink.\n- g(x) = f(bx): every **x-value** is divided by b. b > 1 makes the graph narrower. g(x) = f(x/b) makes it b times as wide."
     },
     {
-      "heading": "Example",
-      "text": "The point (60, 70) is on the graph of f. The graph of g(x) = 2f(3x) goes through **(20, 140)**."
+      "heading": "Example 1: A vertical stretch",
+      "text": "f(x) = |x + 20| − 30. 7f(x) = 7|x + 20| − 210. Both parts are multiplied.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A point",
+      "text": "(20, 30) is on the graph of f. On 7f(x) it is (20, 210).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Next to x",
+      "text": "(20, 30) is on the graph of f. On f(10x) it is (2, 30), because 10 × 2 = 20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Wider",
+      "text": "On f(x/10), the point (20, 30) becomes (200, 30).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Both",
+      "text": "On 7f(x/10), it becomes (200, 210).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: The same graph in two ways",
+      "text": "f(x) = |x|. f(20x) = |20x| = 20 × |x|. So it is narrower, and also 20 times as high.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: What happens to an area?",
+      "text": "Three points of the graph of f make a triangle with the area 50. Its base is horizontal. What is the area on the graph of g(x) = 21f(7x)?\n1. The heights are multiplied by 21. So the height of the triangle is 21 times as great.\n2. The x-values are divided by 7. So the base is 7 times shorter.\n3. 50 × 21 ÷ 7 = 150.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A number next to x works the other way around: f(10x) makes the graph **narrower**.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Follow one point. Put its new x into g.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- In front: heights × a. Next to x: x-values ÷ b.",
+      "kind": "sum"
     }
   ],
   "sets": [

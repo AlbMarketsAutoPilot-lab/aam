@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "One step after the other",
-      "text": "In a rule such as a × f(x − h) + k, each number is one step. The number next to x moves the graph left or right. The number in front stretches it, and a minus sign there turns it over the x-axis. A minus sign next to x turns it over the y-axis. The last number moves it up or down. The order matters: if you move up first and stretch then, the move is stretched, too. For a point, solve for x first. Then multiply its height, and add the last number at the end."
+      "text": "g(x) = a × f(x − h) + k puts several steps together. A good order is:\n1. Move left or right (h).\n2. Stretch, shrink or reflect (a).\n3. Move up or down (k).\nEach step works on the result of the step before."
     },
     {
-      "heading": "Example",
-      "text": "First move the graph of f 20 up, then stretch it by 30. That is 30(f(x) + 20), so g(x) = **30f(x) + 600**."
+      "heading": "Example 1: Read the steps",
+      "text": "g(x) = −20∛(x + 30) + 7: 30 left, reflect over the x-axis, stretch by 20, 7 up.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Write the rule",
+      "text": "√x is stretched by 20 and then moved 7 down: 20√x − 7.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The order counts",
+      "text": "√x is first moved 7 down and then stretched by 20: 20(√x − 7) = 20√x − 140.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A point",
+      "text": "(20, 30) is on the graph of f. On g(x) = 4f(x − 50) + 11, it becomes (70, 131).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: With a number next to x",
+      "text": "(20, 30) on g(x) = 4f(10x) + 11: 10x = 20, so x = 2. The height is 131.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Find the rule from values",
+      "text": "f(1) = 20, f(2) = 50, g(1) = 207 and g(2) = 507. f changes by 30, and g by 300. So the factor is 10. 10 × 20 + 7 = 207. So g(x) = 10f(x) + 7.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Go back",
+      "text": "The graph of f is moved 20 up, then stretched vertically by 10, then reflected over the x-axis and at last moved 50 up. Now it goes through (3, −370). What is f(3)?\n1. Undo the last step first: −370 − 50 = −420.\n2. Undo the reflection: 420.\n3. Undo the stretch: 420 ÷ 10 = 42.\n4. Undo the first move: 42 − 20 = 22. So f(3) = 22.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A stretch also changes a move that came **before** it.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Do all steps with your answer. Do you get the point?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Forward in the given order, back in the other order.",
+      "kind": "sum"
     }
   ],
   "sets": [

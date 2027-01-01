@@ -7,11 +7,450 @@
   "intro": [
     {
       "heading": "From the first point to the last",
-      "text": "The average rate of change tells how much y changes for each unit of x, from one point to another. Read both heights, subtract the first from the second, and divide by the change of x. The way between the two points does not matter. If a point lies between two grid lines, estimate its height. A curve is not equally steep everywhere: where it is steep, the rate is far from 0. Where it is flat, the rate is close to 0. A falling graph has a negative rate."
+      "text": "The **average rate of change** from x = a to x = b is\n**(f(b) − f(a)) ÷ (b − a)**.\nIt tells how much the height changes on average when x grows by 1."
     },
     {
-      "heading": "Example",
-      "text": "The height is 20 at x = 10 and about 63 at x = 50. The change is about 43 over 40 units, so the rate is **about 1.1**."
+      "heading": "Example 1: Two points of a graph",
+      "text": "From (20, 30) to (25, 80): the height changes by 50, and x by 5. The rate is 10.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A falling graph",
+      "text": "From (20, 80) to (30, 20): −60 ÷ 10 = −6.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: From the curve",
+      "text": "This graph goes through (0, 0), (1, 2) and (4, 4). From x = 0 to x = 1, the rate is 2. From x = 1 to x = 4, it is 2/3. The curve becomes less and less steep.",
+      "kind": "example",
+      "pic": {
+        "kind": "win",
+        "x": [
+          -1,
+          9
+        ],
+        "y": [
+          -1,
+          7
+        ],
+        "crv": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0.1,
+              0.632
+            ],
+            [
+              0.2,
+              0.894
+            ],
+            [
+              0.3,
+              1.095
+            ],
+            [
+              0.4,
+              1.265
+            ],
+            [
+              0.5,
+              1.414
+            ],
+            [
+              0.6,
+              1.549
+            ],
+            [
+              0.7,
+              1.673
+            ],
+            [
+              0.8,
+              1.789
+            ],
+            [
+              0.9,
+              1.897
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1.1,
+              2.098
+            ],
+            [
+              1.2,
+              2.191
+            ],
+            [
+              1.3,
+              2.28
+            ],
+            [
+              1.4,
+              2.366
+            ],
+            [
+              1.5,
+              2.449
+            ],
+            [
+              1.6,
+              2.53
+            ],
+            [
+              1.7,
+              2.608
+            ],
+            [
+              1.8,
+              2.683
+            ],
+            [
+              1.9,
+              2.757
+            ],
+            [
+              2,
+              2.828
+            ],
+            [
+              2.1,
+              2.898
+            ],
+            [
+              2.2,
+              2.966
+            ],
+            [
+              2.3,
+              3.033
+            ],
+            [
+              2.4,
+              3.098
+            ],
+            [
+              2.5,
+              3.162
+            ],
+            [
+              2.6,
+              3.225
+            ],
+            [
+              2.7,
+              3.286
+            ],
+            [
+              2.8,
+              3.347
+            ],
+            [
+              2.9,
+              3.406
+            ],
+            [
+              3,
+              3.464
+            ],
+            [
+              3.1,
+              3.521
+            ],
+            [
+              3.2,
+              3.578
+            ],
+            [
+              3.3,
+              3.633
+            ],
+            [
+              3.4,
+              3.688
+            ],
+            [
+              3.5,
+              3.742
+            ],
+            [
+              3.6,
+              3.795
+            ],
+            [
+              3.7,
+              3.847
+            ],
+            [
+              3.8,
+              3.899
+            ],
+            [
+              3.9,
+              3.95
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              4.1,
+              4.05
+            ],
+            [
+              4.2,
+              4.099
+            ],
+            [
+              4.3,
+              4.147
+            ],
+            [
+              4.4,
+              4.195
+            ],
+            [
+              4.5,
+              4.243
+            ],
+            [
+              4.6,
+              4.29
+            ],
+            [
+              4.7,
+              4.336
+            ],
+            [
+              4.8,
+              4.382
+            ],
+            [
+              4.9,
+              4.427
+            ],
+            [
+              5,
+              4.472
+            ],
+            [
+              5.1,
+              4.517
+            ],
+            [
+              5.2,
+              4.561
+            ],
+            [
+              5.3,
+              4.604
+            ],
+            [
+              5.4,
+              4.648
+            ],
+            [
+              5.5,
+              4.69
+            ],
+            [
+              5.6,
+              4.733
+            ],
+            [
+              5.7,
+              4.775
+            ],
+            [
+              5.8,
+              4.817
+            ],
+            [
+              5.9,
+              4.858
+            ],
+            [
+              6,
+              4.899
+            ],
+            [
+              6.1,
+              4.94
+            ],
+            [
+              6.2,
+              4.98
+            ],
+            [
+              6.3,
+              5.02
+            ],
+            [
+              6.4,
+              5.06
+            ],
+            [
+              6.5,
+              5.099
+            ],
+            [
+              6.6,
+              5.138
+            ],
+            [
+              6.7,
+              5.177
+            ],
+            [
+              6.8,
+              5.215
+            ],
+            [
+              6.9,
+              5.254
+            ],
+            [
+              7,
+              5.292
+            ],
+            [
+              7.1,
+              5.329
+            ],
+            [
+              7.2,
+              5.367
+            ],
+            [
+              7.3,
+              5.404
+            ],
+            [
+              7.4,
+              5.441
+            ],
+            [
+              7.5,
+              5.477
+            ],
+            [
+              7.6,
+              5.514
+            ],
+            [
+              7.7,
+              5.55
+            ],
+            [
+              7.8,
+              5.586
+            ],
+            [
+              7.9,
+              5.621
+            ],
+            [
+              8,
+              5.657
+            ],
+            [
+              8.1,
+              5.692
+            ],
+            [
+              8.2,
+              5.727
+            ],
+            [
+              8.3,
+              5.762
+            ],
+            [
+              8.4,
+              5.797
+            ],
+            [
+              8.5,
+              5.831
+            ],
+            [
+              8.6,
+              5.865
+            ],
+            [
+              8.7,
+              5.899
+            ],
+            [
+              8.8,
+              5.933
+            ],
+            [
+              8.9,
+              5.967
+            ],
+            [
+              9,
+              6
+            ]
+          ]
+        ],
+        "pts": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            4,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 4: With a unit",
+      "text": "A blog has 30 readers after 2 weeks and 75 readers after 11 weeks. 45 ÷ 9 = 5. So it gains 5 readers each week on average.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Two functions",
+      "text": "From x = 0 to x = 10, f changes by 90 and g by −20. The rates are 9 and −2. The difference is 11.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: With a rule",
+      "text": "f(x) = 20√x. f(25) = 100 and f(100) = 200. The rate is 100 ÷ 75 = 4/3.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Two parts together",
+      "text": "From x = 10 to x = 30, the rate is 11. From x = 30 to x = 40, it is −10. What is it from x = 10 to x = 40?\n1. In the first part, f changes by 20 × 11 = 220.\n2. In the second part, it changes by 10 × (−10) = −100.\n3. Together: 120. x changes by 30.\n4. The rate is 120 ÷ 30 = 4. The middle of 11 and −10 would be wrong, because the parts are not equally wide.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Divide the change of **y** by the change of **x**, not the other way around.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Does the graph go up? Then the rate is positive.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Change of the height ÷ change of x.",
+      "kind": "sum"
     }
   ],
   "sets": [

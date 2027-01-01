@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "Which sign changes?",
-      "text": "Over the x-axis, every height changes its sign: g(x) = −f(x). Put the whole rule in parentheses, so that every term changes. Over the y-axis, left and right are switched: g(x) = f(−x). Replace every x by −x. Then x³ and x change their signs, and x² does not. If a graph looks the same after a reflection, the rule does not change. The order matters: a reflection also turns a move that came before it. The domain changes over the y-axis, and the range over the x-axis."
+      "text": "- g(x) = −f(x): the heights change their signs. That is a reflection over the **x-axis**.\n- g(x) = f(−x): the x-values change their signs. That is a reflection over the **y-axis**.\n- g(x) = −f(−x): both change. That is a reflection over both axes."
     },
     {
-      "heading": "Example",
-      "text": "f(x) = √(x − 40) + 50. Over the x-axis: **−√(x − 40) − 50**. Over the y-axis: **√(−x − 40) + 50**."
+      "heading": "Example 1: A point",
+      "text": "(20, −30) is on the graph of f. On −f(x) it is (20, 30). On f(−x) it is (−20, −30). On −f(−x) it is (−20, 30).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A root",
+      "text": "f(x) = 20√(x + 7) + 30. Over the y-axis: 20√(−x + 7) + 30.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The whole value",
+      "text": "Over the x-axis, every term changes its sign: −20√(x + 7) − 30.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A polynomial",
+      "text": "f(x) = x³ + 20x² − 30x + 40. f(−x) = −x³ + 20x² + 30x + 40. Only the terms with x and x³ change.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The same graph again",
+      "text": "f(x) = x² + 50. f(−x) is the same. So the graph is its own mirror image over the y-axis.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Domain and range",
+      "text": "f has the domain −20 ≤ x ≤ 70. f(−x) has the domain −70 ≤ x ≤ 20. Every border changes its sign, and the order turns around.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Two values",
+      "text": "f(x) = x³ + 20x² + 7x + 30 and g(x) = −f(−x). What is f(10) + g(10)?\n1. f(10) = 1,000 + 2,000 + 70 + 30 = 3,100.\n2. f(−10) = −1,000 + 2,000 − 70 + 30 = 960. So g(10) = −960.\n3. f(10) + g(10) = 3,100 − 960 = 2,140.\n4. Or with the rule: g(x) = x³ − 20x² + 7x − 30. In the sum, only 2x³ + 14x stays: 2,000 + 140 = 2,140.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The minus sign in front belongs to **all** terms.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put x = 1 into g and the right number into f.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Minus in front: over the x-axis. Minus at x: over the y-axis.",
+      "kind": "sum"
     }
   ],
   "sets": [

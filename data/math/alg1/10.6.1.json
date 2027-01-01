@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "Add the heights",
-      "text": "(f + g)(x) means f(x) + g(x): at each x, add the two values. (f − g)(x) means f(x) − g(x). With rules, combine the terms with the same power of x. When you subtract, put the second function in parentheses: the minus sign belongs to each of its terms. With graphs, read both heights at the same x. A profit is a difference, too: the income minus the costs. If you know the sum and one of the functions, subtract to find the other one."
+      "text": "- (f + g)(x) = f(x) + g(x)\n- (f − g)(x) = f(x) − g(x)\nFor each x, add or subtract the two values. With rules, combine like terms."
     },
     {
-      "heading": "Example",
-      "text": "f(x) = 40x + 70 and g(x) = 15x − 20. Then (f − g)(x) = 40x + 70 − (15x − 20) = **25x + 90**."
+      "heading": "Example 1: Add two rules",
+      "text": "f(x) = 20x² + 30x and g(x) = 7x² − 50x + 11. (f + g)(x) = 27x² − 20x + 11.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Subtract",
+      "text": "(f − g)(x) = 20x² + 30x − 7x² + 50x − 11 = 13x² + 80x − 11. Every sign of g changes.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A value",
+      "text": "f(x) = 20x + 1 and g(x) = −|x − 50|. (f + g)(30) = 601 − 20 = 581.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: From graphs",
+      "text": "At x = 3, f has the height 40, and g has the height −15. (f − g)(3) = 40 − (−15) = 55.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Profit",
+      "text": "Income R(x) = 95x dollars, costs C(x) = 30x + 1,000 dollars. The profit is R(x) − C(x) = 65x − 1,000 dollars.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: An equation",
+      "text": "f(x) = 30x + 1, g(x) = 10x − 50 and (f − g)(x) = 251. 20x + 51 = 251 gives x = 10.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Sum and difference are known",
+      "text": "(f + g)(x) = 30x + 50 and (f − g)(x) = 10x − 90. What is f(20)?\n1. At x = 20, the sum is 650, and the difference is 110.\n2. Add them: g(20) cancels, and two times f(20) is 760.\n3. f(20) = 380.\n4. Check: g(20) = 650 − 380 = 270, and 380 − 270 = 110.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "In f − g, the minus sign belongs to **all** terms of g.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put one number into f, into g and into your rule.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Add or subtract the values for the same x.",
+      "kind": "sum"
     }
   ],
   "sets": [

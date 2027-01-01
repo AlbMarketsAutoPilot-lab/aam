@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "What may stand under the root?",
-      "text": "The domain is about x: which numbers can you put in? The number under a square root must be at least 0. Write this as an inequality and solve it. Dividing by a negative number turns the sign. If the root stands below a fraction line, it must not be 0 either. With two roots, both must exist. The range is about y: a root is never negative. Multiply by the number in front, and add the last number. If only a part of the x-values is used, work out the values at both ends."
+      "text": "A negative number has no real square root. So:\n- **Domain**: what stands under the root must be at least 0. Solve this inequality.\n- **Range**: the root is 0 or more. Then look at the factor in front and the number at the end."
     },
     {
-      "heading": "Example",
-      "text": "f(x) = −8√(x − 40) + 70 has the domain **x ≥ 40** and the range **y ≤ 70**."
+      "heading": "Example 1: The domain",
+      "text": "f(x) = √(x − 20). x − 20 ≥ 0, so x ≥ 20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: With a number in front of x",
+      "text": "f(x) = √(10x + 70). 10x + 70 ≥ 0, so x ≥ −7.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A negative number in front of x",
+      "text": "f(x) = √(−10x + 70). −10x ≥ −70. Divide by −10, and turn the sign: x ≤ 7.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: The range",
+      "text": "f(x) = 20√(x − 3) + 50. 20 times the root is 0 or more. So the range is y ≥ 50.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Down",
+      "text": "f(x) = −20√(x − 3) + 50. Now it is 0 or less. So the range is y ≤ 50.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A root in the denominator",
+      "text": "f(x) = 7/√(x − 20). The root must not be 0. So the domain is x > 20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Two missing numbers",
+      "text": "f(x) = −10√(2x + b) + c has the domain x ≥ −30 and the range y ≤ 55. What is f(20)?\n1. At the border x = −30, the root is 0: −60 + b = 0, so b = 60.\n2. There the value is c. So c = 55.\n3. For x = 20, under the root stands 40 + 60 = 100. The root is 10.\n4. f(20) = −10 × 10 + 55 = −45.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The number at the end changes the range, not the domain.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put the border into the function. The root must be 0.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Domain: under the root at least 0. Range: from the last number, up or down.",
+      "kind": "sum"
     }
   ],
   "sets": [

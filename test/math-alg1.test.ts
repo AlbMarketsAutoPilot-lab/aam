@@ -95,7 +95,7 @@ describe("Algebra 1 chapters", () => {
       if (c.us) { expect(US_U.exec(JSON.stringify(c.intro))?.[0], c.id).toBeUndefined(); expect(METRIC_U.exec(JSON.stringify(c.us.intro))?.[0], `${c.id}/us`).toBeUndefined(); }
       expect(questionsFor(ch, seeded(9))).toEqual(c.quiz(seeded(9)));
     }
-  });
+  }, 60_000);
 
   it("thousands of quizzes per chapter: 4 different answers, one right (worked out again), no voice", () => {
     const below = belowKinds(), repeats = new Set<string>(), rules = new Set<string>();

@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "The root that undoes a cube",
-      "text": "The cube root of a number is the number whose cube it is. Every number has exactly one real cube root, also a negative number: its cube root is negative. To simplify, look for the greatest cube that divides the number: 8, 27, 64, 125 and so on. Its root comes out. For a letter, divide the exponent by 3, and leave the rest under the root. Two cube roots are multiplied under one root. They are added only if the same number stands under both. To solve an equation with a cube, get the cube alone first."
+      "text": "The **cube root** ∛a is the number whose third power is a.\n- ∛1,000 = 10, because 10 × 10 × 10 = 1,000.\n- A negative number has a cube root, too: ∛(−1,000) = −10.\nCubes: 1, 8, 27, 64, 125, 216, 343, 512, 729, 1,000."
     },
     {
-      "heading": "Example",
-      "text": "∛17,000 = ∛(1,000 × 17), so it is **10∛17**. And ∛(−1,000,000) = **−100**."
+      "heading": "Example 1: Values",
+      "text": "7 × ∛1,000 + ∛(−8,000) = 70 − 20 = 50.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Simplify",
+      "text": "Look for a **cube** as a factor. ∛2,000 = ∛(1,000 × 2) = 10∛2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Letters",
+      "text": "Divide the exponent by 3. ∛(1,000x¹²) = 10x⁴.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A letter stays",
+      "text": "∛(1,000x¹³) = 10x⁴ × ∛x, because x¹³ = x¹² × x.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: An equation",
+      "text": "(x − 20)³ = −1,000. So x − 20 = −10, and x = 10. There is only one solution.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Multiply",
+      "text": "∛20 × ∛50 = ∛1,000 = 10.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: One root for a sum",
+      "text": "∛10,000 − ∛270 = ∛n. What is n?\n1. 10,000 = 1,000 × 10, so the first root is 10∛10.\n2. 270 = 27 × 10, so the second one is 3∛10.\n3. The difference is 7∛10.\n4. Back under the root: 7³ × 10 = 3,430. So n = 3,430.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "∛1,000 is not 1,000 ÷ 3. And in front goes the **root** of the cube, 10, not 1,000.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Take the third power of your result.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Three equal factors come out as one.",
+      "kind": "sum"
     }
   ],
   "sets": [

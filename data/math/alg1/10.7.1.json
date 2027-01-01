@@ -7,11 +7,81 @@
   "intro": [
     {
       "heading": "Read the table backward",
-      "text": "A function takes x to a value. Its inverse takes the value back to x. It is written f⁻¹. The ⁻¹ is not an exponent here: it does not mean 1 divided by f(x). In a table of f, look for the number in the row of f(x), and read the x above it. The points of the inverse have their two numbers switched. An inverse function exists only if no value appears twice, or it could not decide which x to choose. If you solve f⁻¹(x) = 5, then x is f(5)."
+      "text": "The **inverse function** f⁻¹ goes back: if f(3) = 20, then f⁻¹(20) = 3.\n- In the table, look for the number in the row of f(x), and read x above it.\n- A point (a, b) of f becomes the point (b, a) of f⁻¹.\nAn inverse function exists only if no value f(x) appears twice."
     },
     {
-      "heading": "Example",
-      "text": "If f(20) = 70, then f⁻¹(70) = **20**, and (70, 20) is on the graph of f⁻¹."
+      "heading": "Example 1: Look it up",
+      "text": "In this table, f(4) = 50. So f⁻¹(50) = 4.",
+      "kind": "example",
+      "pic": {
+        "kind": "rtab",
+        "heads": [
+          "x",
+          "f(x)"
+        ],
+        "rows": [
+          [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          [
+            "20",
+            "31",
+            "44",
+            "50",
+            "73"
+          ]
+        ],
+        "xy": true
+      }
+    },
+    {
+      "heading": "Example 2: A point",
+      "text": "(2, 31) is on the graph of f. So (31, 2) is on the graph of f⁻¹.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: f and f⁻¹ undo each other",
+      "text": "f⁻¹(f(5)) = 5. And f(f⁻¹(31)) = 31.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Something in between",
+      "text": "f(f⁻¹(50) − 1): f⁻¹(50) = 4. One less is 3. f(3) = 44.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: No inverse",
+      "text": "If f(1) = 20 and f(6) = 20, the inverse cannot decide: 1 or 6? So f has no inverse function.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Another function",
+      "text": "g(x) = 10f(x) + 7. What is g⁻¹(317)? 10f(x) + 7 = 317 gives f(x) = 31. In the table, that is x = 2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: No table, but a line",
+      "text": "f is linear. f⁻¹(50) = 10 and f⁻¹(90) = 20. What is f⁻¹(210)?\n1. So f(10) = 50 and f(20) = 90.\n2. The slope of f is 40 ÷ 10 = 4, and f(x) = 4x + 10.\n3. Solve 4x + 10 = 210: 4x = 200.\n4. x = 50. So f⁻¹(210) = 50.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "f⁻¹ does **not** mean 1 ÷ f. It is only the name of the inverse.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put your answer into f. Do you get the first number?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- f: from x to the value. f⁻¹: from the value back to x.",
+      "kind": "sum"
     }
   ],
   "sets": [

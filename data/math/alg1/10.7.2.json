@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "Undo the steps in the other order",
-      "text": "f(x) = 3x + 5 multiplies by 3 and then adds 5. The inverse undoes this: it subtracts 5 first and then divides by 3. You can find it with an equation, too. Write y for f(x), switch x and y, and solve for y. If x stands with a fraction, multiply by the fraction turned over, and multiply the other number as well. To find only one value of the inverse, solve f(x) = that number. The graphs of f and its inverse are mirror images over the line y = x."
+      "text": "f(x) = 20x + 30 first multiplies by 20, and then adds 30. So the inverse first **subtracts 30**, and then **divides by 20**.\nTo find the rule: write x = f(y), and solve for y."
     },
     {
-      "heading": "Example",
-      "text": "f(x) = 20x + 900: x = 20y + 900, so y = (x − 900)/20. The inverse is **(x − 900)/20**, and f⁻¹(940) = 2."
+      "heading": "Example 1: Step by step",
+      "text": "f(x) = 20x + 30. x = 20y + 30, so x − 30 = 20y and y = (x − 30)/20. So f⁻¹(x) = (x − 30)/20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A division",
+      "text": "f(x) = x/20 − 7. First add 7, then multiply by 20: f⁻¹(x) = 20(x + 7) = 20x + 140.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A fraction in front",
+      "text": "f(x) = 3/10 x + 6. Subtract 6, and multiply by 10/3: f⁻¹(x) = 10/3 x − 20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Only one value",
+      "text": "f(x) = 20x + 30. What is f⁻¹(430)? Solve 20x + 30 = 430: x = 20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: In a story",
+      "text": "A pool costs f(x) = 3x + 15 dollars for x visits. f⁻¹(x) = (x − 15)/3 tells the visits for x dollars.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Where both are equal",
+      "text": "f(x) = 21x − 400 and its inverse meet on the line y = x. So 21x − 400 = x, and x = 20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Find k first",
+      "text": "f(x) = kx + 50 and f⁻¹(290) = 20. What is f⁻¹(−190)?\n1. f⁻¹(290) = 20 means f(20) = 290.\n2. 20k + 50 = 290, so 20k = 240 and k = 12.\n3. Solve 12x + 50 = −190: 12x = −240.\n4. x = −20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Undo the **last** step first. (x − 30)/20 is not x/20 − 30.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put a number into f, and the result into f⁻¹. You must get the number back.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Opposite steps in the other order.",
+      "kind": "sum"
     }
   ],
   "sets": [

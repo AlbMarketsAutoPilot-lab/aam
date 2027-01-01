@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "Multiply the values",
-      "text": "(f · g)(x) means f(x) times g(x). For one number x, work out both values and multiply them. For a rule, put both functions in parentheses and multiply every term by every term. Then combine the terms with the same power of x. With graphs, read both heights at the same x, and watch the signs. The product is 0 wherever one of the two functions is 0, so it has all zeros of both. If you know the product and one factor, factor to find the other one."
+      "text": "(f · g)(x) = f(x) × g(x). For each x, multiply the two values. With rules, multiply each term of f by each term of g."
     },
     {
-      "heading": "Example",
-      "text": "f(x) = x + 20 and g(x) = x − 50. Then (f · g)(x) = x² − 50x + 20x − 1,000 = **x² − 30x − 1,000**."
+      "heading": "Example 1: Two binomials",
+      "text": "f(x) = x + 20 and g(x) = x − 30. (f · g)(x) = x² − 30x + 20x − 600 = x² − 10x − 600.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A trinomial",
+      "text": "f(x) = x + 20 and g(x) = x² + 30x + 1. The product is x³ + 30x² + x + 20x² + 600x + 20 = x³ + 50x² + 601x + 20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A value",
+      "text": "f(x) = 20x and g(x) = −|x − 50|. (f · g)(45) = 900 × (−5) = −4,500.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: From graphs",
+      "text": "At x = 3, f has the height −20, and g has the height 15. The product is −300.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Where is the product 0?",
+      "text": "f(x) = x − 20 and g(x) = x² − 900. The product is 0 where f or g is 0: at 20, −30 and 30.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Money",
+      "text": "After x price cuts, a cap costs 50 − 2x dollars, and 100 + 20x people buy one. After 10 cuts: 30 × 300 = 9,000 dollars.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: A missing number",
+      "text": "f(x) = 10x + k and g(x) = x − 20, and (f · g)(30) = 3,300. What is (f · g)(50)?\n1. g(30) = 10. So f(30) = 3,300 ÷ 10 = 330.\n2. 300 + k = 330, so k = 30.\n3. f(50) = 530 and g(50) = 30.\n4. The product is 530 × 30 = 15,900.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "f · g is a **product**. It does not mean \"first g, then f\".",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put x = 1 into f, into g and into the product.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Multiply the values for the same x.",
+      "kind": "sum"
     }
   ],
   "sets": [
