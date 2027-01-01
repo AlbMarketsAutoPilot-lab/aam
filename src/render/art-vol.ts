@@ -211,7 +211,7 @@ export function quad4(p: Quad4): string {
     near.push(best); return best;
   });
   if (p.mir) { const [[a, b], [c, d]] = p.mir; s += `<path d="M${f1(X(a))} ${f1(Y(b))}L${f1(X(c))} ${f1(Y(d))}" stroke="${C.red}" stroke-width="3.4" stroke-dasharray="8 5" fill="none"/>`; }
-  let dots = "";
+  let dots = "", yx = 13;
   (p.lns ?? []).forEach((l, i) => {
     const [x0, y0] = l.p[0], [x1, y1] = l.p[l.p.length - 1], dx = x1 - x0, dy = y1 - y0, c = i ? C.red : C.deep, EX = p.x + 0.35, EY = p.y + 0.35, ts = [dx ? (-EX - x0) / dx : NaN, dx ? (EX - x0) / dx : NaN, dy ? (-EY - y0) / dy : NaN, dy ? (EY - y0) / dy : NaN].filter((t) => Math.abs(x0 + t * dx) <= EX + 1e-6 && Math.abs(y0 + t * dy) <= EY + 1e-6), lo = Math.min(...ts), hi = Math.max(...ts), at = (t: number): XY => [x0 + t * dx, y0 + t * dy], a = at(lo), b = at(hi);
     s += `<path d="M${f1(X(a[0]))} ${f1(Y(a[1]))}L${f1(X(b[0]))} ${f1(Y(b[1]))}" fill="none" stroke="${c}" stroke-width="2.8" stroke-linecap="round"${i ? ` stroke-dasharray="7 4"` : ""}/>`;
@@ -219,8 +219,14 @@ export function quad4(p: Quad4): string {
     if (l.n) {
       const up = dy * dx >= 0, [e, z] = b[0] >= a[0] ? [b, a] : [a, b];
       let nx = X(e[0]) + (Math.abs(e[1]) > p.y ? (X(e[0]) + 13 > W - 11 ? -14 : 13) : -10), ny = Y(e[1]) + (Math.abs(e[1]) > p.y ? (up ? 18 : -6) : up ? -10 : 24);
+      // a line that ends in a corner of the picture: its name beside it, not on it; a name on the x-axis goes above its line
+      if (Math.abs(e[1]) > p.y && X(e[0]) + 13 > W - 11) [nx, ny] = [W - 13, Y(e[1]) + (up ? 36 : -22)];
+      else if (Math.abs(e[1]) <= p.y && !up && Math.abs(ny - 7 - oy) < 12) ny = Y(e[1]) - 10;
       // over the name of the first line: at the other end of its own line (not over the name of the axis)
       if (i && !free(nx, ny - 7)) [nx, ny] = [X(z[0]) + (Math.abs(z[1]) <= p.y ? 10 : z[1] > 0 && Math.abs(X(z[0]) - 14 - ox - 13) < 13 ? 15 : -14), Y(z[1]) + (Math.abs(z[1]) > p.y ? (up ? -6 : 18) : up ? 24 : -10)];
+      // a whole word stays inside the picture; the letter y goes to the left of its axis if the name needs its place
+      const hw = l.n.length * 5.8; if (l.n.length > 1) nx = Math.min(W - 12 - hw, Math.max(12 + hw, nx)); ny = Math.max(17, ny);
+      if (Math.abs(nx - ox - 13) < hw + 7 && Math.abs(ny - Y(p.y) + 1) < 13) yx = -13;
       near.push([nx, ny - 7]); dots += t17(nx, ny, l.n, "middle", 21, c);
     }
   });
@@ -228,10 +234,10 @@ export function quad4(p: Quad4): string {
   for (let i = -p.x; i <= p.x; i++) if (i && i % 2 === 0 && free(X(i), oy + 12, i < 0)) s += t17(X(i), oy + 19, z17(i * sc), "middle", 19);
   for (let i = -p.y; i <= p.y; i++) if (i && i % 2 === 0 && free(ox - 11, Y(i), i < 0)) {
     // a long number such as −100 with a dot on it stands on the other side of the axis
-    const n = z17(i * sc), hit = p.pts.some(([x, y]) => y === i && x < 0 && X(x) + 6 > ox - 5 - n.length * 9);
-    s += t17(hit ? ox + 6 : ox - 5, Y(i) + 6, n, hit ? "start" : "end", 19);
+    const n = z17(i * sc), all = [...p.pts, ...(p.opn ?? []), ...(p.lns ?? []).flatMap((l) => l.p)], hit = all.some(([x, y]) => y === i && x < 0 && X(x) + 9 > ox - 5 - n.length * 9) && !p.pts.some(([x, y, l]) => l && x >= 0 && x < 2 && Math.abs(y - i) < 2), on = all.some(([x, y]) => y === i && x === 0);
+    s += t17(hit ? ox + (on ? 10 : 6) : ox - (on ? 10 : 5), Y(i) + 6, n, hit ? "start" : "end", 19);
   }
-  s += t17(X(p.x) + 13, oy - 8, "x", "middle", 18) + t17(ox + 13, Y(p.y) - 1, "y", "middle", 18);
+  s += t17(X(p.x) + 13, oy - 8, "x", "middle", 18) + t17(ox + yx, Y(p.y) - 1, "y", "middle", 18);
   let lab = "";
   p.pts.forEach(([x, y, l], i) => { const word = l.length > 1, left = word && Math.abs(x) > 2 ? x > 0 : x < 0 || (x === p.x && y === 0), below = Math.abs(y) === p.y ? y > 0 : y < 0; s += `<circle cx="${f1(X(x))}" cy="${f1(Y(y))}" r="${p.sm ? 8 : 5.4}" fill="${C.deep}" stroke="#ffffff" stroke-width="1.6"/>`; lab += spot[i] ? t17(spot[i][0], spot[i][1] + 7, l, "middle", 21, C.deep) : t17(X(x) + (left ? -7 : 7), Y(y) + (below ? 18 : -6), l, left ? "end" : "start", 21, C.deep); });
   for (const [x, y] of p.opn ?? []) s += `<circle cx="${f1(X(x))}" cy="${f1(Y(y))}" r="${p.sm ? 6.6 : 5}" fill="#ffffff" stroke="${C.deep}" stroke-width="${p.sm ? 3.4 : 2.8}"/>`;

@@ -33,8 +33,8 @@ export function scat(p: Scat): string {
   for (const [x, y] of p.ring ?? []) s += `<circle cx="${f1(X(x))}" cy="${f1(Y(y))}" r="7.5" fill="none" stroke="${C.red}" stroke-width="3"/>`;
   if (!p.bare) {
     const ex = p.sm || p.nx > 8 ? 2 : 1, ey = p.sm && p.ny > 5 ? 2 : 1;
-    for (let i = a0 ? 0 : 1; i <= p.nx; i++) if (i % ex === 0) s += txt(ox + i * cw, oy + 21, com(a0 + i * p.sx), "middle", FS);
-    for (let i = b0 ? 0 : 1; i <= p.ny; i++) if (i % ey === 0) s += txt(ox - 7, oy - i * ch + 6, com(b0 + i * p.sy), "end", FS);
+    for (let i = a0 ? 0 : 1; i <= p.nx; i++) if (i % ex === 0) s += txt(ox + i * cw, oy + (i || !b0 ? 21 : 24), com(a0 + i * p.sx), "middle", FS);
+    for (let i = b0 ? 0 : 1; i <= p.ny; i++) if (i % ey === 0) s += txt(ox - 7, oy - i * ch + (i || !a0 ? 6 : 1), com(b0 + i * p.sy), "end", FS);
     if (!a0 && !b0) s += txt(ox - 7, oy + 19, "0", "end", FS);
   }
   (p.lab ?? []).forEach((t, i) => { if (t) { const [x, y] = p.pts[i]; s += txt(X(x) + 9, Y(y) - 6, t, "start", 22, C.red); } });

@@ -14,6 +14,8 @@ export type Hist = { kind: "hist"; from: number; w: number; vals: number[]; by: 
 
 const f1 = (n: number) => String(Math.round(n * 10) / 10);
 const svg = (W: number, H: number, label: string, s: string) => `<svg class="art qz-count" viewBox="-2 -2 ${f1(W + 6)} ${f1(H + 9)}" role="img" aria-label="${label}"><rect class="bgc" x="2" y="5" width="${f1(W)}" height="${f1(H)}" rx="10" fill="#2b124826"/><rect class="bgc" x="0" y="0" width="${f1(W)}" height="${f1(H)}" rx="10" fill="#fffaf0" ${S}/>${s}</svg>`;
+/** 1100 → 1,100 */
+const com = (n: number) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ",");
 const txt = (x: number, y: number, t: string | number, size: number, a = "middle", fill = INK) => `<text x="${f1(x)}" y="${f1(y)}" text-anchor="${a}" font-size="${size}" font-weight="700" fill="${fill}">${t}</text>`;
 const ask = (x: number, y: number) => `<rect x="${f1(x - 13)}" y="${f1(y - 13)}" width="26" height="26" rx="5" fill="#ffffff" stroke="${C.red}" stroke-width="2.4"/>${txt(x, y + 7, "?", 20, "middle", C.red)}`;
 
@@ -49,7 +51,7 @@ export function dplot(p: DPlot): string {
 export function bplot(p: BPlot): string {
   const u = p.sm ? 8.6 : 16, nm = p.names ? 30 : 0, x0 = (p.sm ? 15 : 26) + nm, rh = p.sm ? 92 : 50, y = 10 + p.boxes.length * rh, W = x0 + 20 * u + (p.sm ? 15 : 26), H = y + 29 + (p.t ? 24 : 0), x = (v: number) => x0 + ((v - p.from) / p.st) * u;
   let s = "", g = "", m = "";
-  for (let i = 0; i <= 20; i++) { g += `M${f1(x0 + i * u)} 8V${y}`; m += `M${f1(x0 + i * u)} ${y - (i % 5 ? 4 : 7)}V${y + (i % 5 ? 4 : 7)}`; if (i % 5 === 0) s += txt(x0 + i * u, y + 24, p.from + i * p.st, 17); }
+  for (let i = 0; i <= 20; i++) { g += `M${f1(x0 + i * u)} 8V${y}`; m += `M${f1(x0 + i * u)} ${y - (i % 5 ? 4 : 7)}V${y + (i % 5 ? 4 : 7)}`; if (i % 5 === 0) s += txt(x0 + i * u, y + 24, com(p.from + i * p.st), 17); }
   s = `<path d="${g}" stroke="#d9d3c4" stroke-width="1.2"/><path d="M${x0 - 10} ${y}H${x0 + 20 * u + 10}" fill="none" ${S2}/><path d="${m}" stroke="${INK}" stroke-width="1.8"/>` + s;
   p.boxes.forEach(([a, b, c, d, e], i) => {
     const t = 12 + i * rh, h = p.sm ? 68 : 30, k = t + h / 2, col = i % 2 ? ["#f2b06a", "#b8691c"] : ["#a4cbec", "#3d6db3"];
@@ -61,7 +63,7 @@ export function bplot(p: BPlot): string {
 }
 
 export function hist(p: Hist): string {
-  const n = p.vals.length, bw = p.sm ? 43 : Math.min(64, 330 / n), x0 = p.sm ? 24 : 40, top = Math.max(1, Math.ceil(Math.max(...p.vals) / p.by)), sp = p.sm ? 116 / Math.max(3, top) : Math.min(24, 112 / top), y = 14 + top * sp, W = x0 + n * bw + (p.sm ? 8 : 16), H = y + 27 + (p.t ? 24 : 0), lab = (i: number) => `${p.from + i * p.w}–${p.from + (i + 1) * p.w - 1}`;
+  const n = p.vals.length, ll = String(p.from + n * p.w - 1).length * 2 + 1, bw = p.sm ? 43 : Math.max(Math.min(64, 330 / n), ll > 6 ? ll * 10.6 : 0), x0 = p.sm ? 24 : 40, top = Math.max(1, Math.ceil(Math.max(...p.vals) / p.by)), sp = p.sm ? 116 / Math.max(3, top) : Math.min(24, 112 / top), y = 14 + top * sp, W = x0 + n * bw + (p.sm ? 8 : 16), H = y + 27 + (p.t ? 24 : 0), lab = (i: number) => `${com(p.from + i * p.w)}–${com(p.from + (i + 1) * p.w - 1)}`;
   let s = "";
   for (let i = 0; i <= top; i++) s += `<path d="M${x0} ${f1(y - i * sp)}H${f1(x0 + n * bw)}" stroke="#d1c9b6" stroke-width="1.4"/>` + txt(x0 - 7, y - i * sp + 5.5, i * p.by, 16, "end");
   p.vals.forEach((v, i) => {

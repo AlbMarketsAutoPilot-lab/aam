@@ -314,7 +314,7 @@ Put the vertex and one more point into your rule.
   gsa: { "Example 1: The simplest V": vee(0, 0, [-3, 3], [3, 3]), "Example 2: A number after the bars": vee(0, -2, [-5, 3], [5, 3]) },
   tba: { "Example 7: The corner is not in the table": tab(["−1", "9", "11"], ["70", "70", "?"], ["x", "f(x)"]) },
   drg: { "Example 2: Two ends": vee(0, -1, [-3, 2], [2, 1], true) },
-  rcl: { "M: Example 1: One piece": pg([{ p: [[0, 100], [4, 300]], n: "" }, { p: [[4, 300], [6, 300]], n: "" }, { p: [[6, 300], [10, 100]], n: "" }], 1, 50, { xl: "hours", yl: "liters" }), "US: Example 1: One piece": pg([{ p: [[0, 20], [4, 60]], n: "" }, { p: [[4, 60], [6, 60]], n: "" }, { p: [[6, 60], [10, 20]], n: "" }], 1, 10, { xl: "hours", yl: "gallons" }) },
+  rcl: { "M: Example 1: One piece": pg([{ p: [[0, 100], [4, 300]], n: "" }, { p: [[4, 300], [6, 300]], n: "" }, { p: [[6, 300], [10, 100]], n: "" }], 2, 50, { xl: "hours", yl: "liters" }), "US: Example 1: One piece": pg([{ p: [[0, 20], [4, 60]], n: "" }, { p: [[4, 60], [6, 60]], n: "" }, { p: [[6, 60], [10, 20]], n: "" }], 2, 10, { xl: "hours", yl: "gallons" }) },
   gpw: { "Example 1: Two pieces": pieces([[[-4, -3], [1, 2]], [[1, -1], [5, -1]]], [[1, -1]], [[1, 2]]) },
   epw: { "Example 3: Read a graph": pieces([[[-3, -3], [1, -1]], [[1, 2], [5, 2]]], [[1, 2]], [[1, -1]]) },
   stf: { "Example 3: Read the steps": pieces([-2, -1, 0, 1, 2].map((k) => [[k, k], [k + 1, k]]), [-2, -1, 0, 1, 2].map((k) => [k, k]), [-2, -1, 0, 1, 2].map((k) => [k + 1, k])) },

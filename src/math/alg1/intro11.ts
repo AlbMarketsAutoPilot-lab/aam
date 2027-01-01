@@ -345,9 +345,9 @@ Which total stands under your fraction: all, a row, or a column?
   idh: { "Example 1: Read a dot plot": dplt(100, [1, 1, 2, 1, 1, 0, 0, 0, 0, 1]), "Example 5: Estimate the mean": hst(100, 100, [30, 10], 5) },
   chs: { "Example 1: Count a group": hst(100, 10, [3, 2], 1), "Example 4: Running totals": hst(0, 100, [20, 50, 5], 10) },
   cdp: { "Example 1: Read the stacks": dplt(100, [0, 1, 3, 0, 0, 1, 0]) },
-  out: { "Example 2: The upper limit": bxp(100, 50, [150, 200, 250, 300, 400]) },
+  out: { "Example 2: The upper limit": bxp(100, 20, [150, 200, 250, 300, 400]) },
   ccv: { "Example 1: Symmetric data": hst(0, 10, [2, 6, 9, 6, 2], 2), "Example 2: A long tail": hst(0, 10, [9, 7, 3, 1, 1], 2) },
-  qiq: { "Example 1: An odd number of values": bxp(90, 20, [100, 120, 170, 200, 210]) },
-  shp: { "Example 1: A tail on the right": hst(0, 10, [9, 8, 4, 2, 1, 1], 2), "Example 2: Symmetric": hst(0, 10, [1, 5, 9, 5, 1], 2), "Example 3: A box plot": bxp(100, 50, [150, 200, 220, 300, 450]) },
+  qiq: { "Example 1: An odd number of values": bxp(50, 10, [100, 120, 170, 200, 210]) },
+  shp: { "Example 1: A tail on the right": hst(0, 10, [9, 8, 4, 2, 1, 1], 2), "Example 2: Symmetric": hst(0, 10, [1, 5, 9, 5, 1], 2), "Example 3: A box plot": bxp(100, 20, [150, 200, 220, 300, 450]) },
   twt: { "Example 1: Joint": tway(["Skis", "Does not"], ["Teen", "Adult"], [140, 560, 260, 1040]) },
 });

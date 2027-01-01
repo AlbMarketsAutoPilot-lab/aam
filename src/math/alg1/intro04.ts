@@ -579,7 +579,7 @@ Write "true" or "false" behind each inequality. You need only "true".
 - On a line: look at its sign.`,
 }, {
   grs: { "Example 1: Read the solution": q4([{ p: [[-1, -2], [4, 3]], n: "A" }, { p: [[0, 3], [5, -2]], n: "B" }]) },
-  grw: { "M: Example 1: Read the gap": pg([{ p: [[0, 600], [12, 0]], n: "A" }, { p: [[0, 150], [12, 450]], n: "B" }], 2, 100, { xl: "hours", yl: "liters" }), "US: Example 1: Read the gap": pg([{ p: [[0, 120], [12, 0]], n: "A" }, { p: [[0, 30], [12, 90]], n: "B" }], 2, 20, { xl: "hours", yl: "gallons" }) },
+  grw: { "M: Example 1: Read the gap": pg([{ p: [[0, 600], [10, 100]], n: "A" }, { p: [[0, 150], [10, 400]], n: "B" }], 2, 100, { xl: "hours", yl: "liters" }), "US: Example 1: Read the gap": pg([{ p: [[0, 120], [10, 20]], n: "A" }, { p: [[0, 30], [10, 80]], n: "B" }], 2, 20, { xl: "hours", yl: "gallons" }) },
   wsg: { "Example 1: Two lines": q4([{ p: [[0, 2], [2, -2]], n: "A" }, { p: [[0, -1], [2, 3]], n: "B" }]), "Example 7: Use the crossing point": q4([{ p: [[1, 3], [5, 1]], n: "A" }, { p: [[-2, -2], [3, 2]], n: "B" }]) },
   gli: { "Example 1: Above a dashed line": half2([{ p: [[0, -2], [2, 0]], s: 1, d: 1 }]), "Example 2: Below a solid line": half2([{ p: [[0, 1], [2, 0]], s: -1 }]), "Example 5: Only one letter": half2([{ p: [[-2, 0], [-2, 1]], s: -1 }]) },
   wig: { "Example 1: Below a solid line": half2([{ p: [[0, 2], [3, 1]], s: -1 }]), "Example 2: Above a dashed line": half2([{ p: [[0, -3], [1, 1]], s: 1, d: 1 }]), "Example 7: Move the whole graph": half2([{ p: [[0, -1], [2, 2]], s: 1 }]) },

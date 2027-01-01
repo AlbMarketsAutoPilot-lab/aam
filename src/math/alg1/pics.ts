@@ -16,7 +16,7 @@ export const tiles = (rows: [number, number][], names = ["Left", "Right"]): Coun
 /** an arrow diagram: numbers on the left and right, and the arrows by their places */
 export const arrows = (l: (number | string)[], r: (number | string)[], to: [number, number][]): CountPic => ({ kind: "arrows", l: l.map((x) => String(x).replace("-", "−")), r: r.map((x) => String(x).replace("-", "−")), to }) as CountPic;
 /** a scatter plot; dots and lines in numbers of the axes */
-export const scat = (o: { nx: number; ny: number; sx: number; sy: number; x0?: number; y0?: number; xl?: string; yl?: string }, pts: [number, number][], lns: { p: [[number, number], [number, number]]; n?: string }[] = [], lab?: string[]): CountPic => ({ kind: "scat", ...o, pts: pts.map(([x, y]) => [(x - (o.x0 ?? 0)) / o.sx, (y - (o.y0 ?? 0)) / o.sy]), ...(lab ? { lab } : {}), lns: lns.map((l) => ({ ...l, p: l.p.map(([x, y]) => [(x - (o.x0 ?? 0)) / o.sx, (y - (o.y0 ?? 0)) / o.sy]) })) }) as CountPic;
+export const scat = (o: { nx: number; ny: number; sx: number; sy: number; x0?: number; y0?: number; xl?: string; yl?: string }, pts: [number, number][], lns: { p: [[number, number], [number, number]]; n?: string }[] = [], lab?: string[]): CountPic => ({ kind: "scat", ...o, pts, ...(lab ? { lab } : {}), lns }) as CountPic;
 /** pieces of a graph with closed and open ends */
 export const pieces = (crv: [number, number][][], closed: [number, number][], opn: [number, number][], x = 5, y = 3): CountPic => ({ kind: "quad4", x, y, pts: closed.map(([a, b]) => [a, b, ""]), crv, opn }) as CountPic;
 /** half planes: the boundary line through two points, `s` 1 shaded above (or on the right), `d` dashed */

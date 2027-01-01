@@ -97,7 +97,7 @@ const gcm: Maker = mk((r) => {
 /** 7.4.2: two missing numbers behind the GCF */
 const fom: Maker = mk((r) => {
   const g = int(r, 2, 9), m = int(r, 2, 9), a = z(r, 1, 9), b = z(r, 2, 9), e = int(r, 1, 3), k = g * b, t = k + m; if (gcd(gcd(m, a), b) > 1 || !t) return undefined; const p = (n: number) => (n === 0 ? "" : n === 1 ? "x" : `x${ex(n)}`);
-  return xn(r, `For every x, ${nb2(`${g * m}${p(e + 2)} ${pm(g * a, p(e + 1))} + k${p(e)} = ${g}${p(e)}(mx² ${pm(a, "x")} ${pm(b)})`)}. What is k + m?`, t, [
+  return xn(r, `For every x, ${nb2(`${g * m}${p(e + 2)} ${pm(g * a, p(e + 1))} + k${p(e)}`)} = ${nb2(`${g}${p(e)}(mx² ${pm(a, "x")} ${pm(b)})`)}. What is k + m?`, t, [
     [k, "That is only k."], [m, "That is only m."], [b + m, `k is ${g} times ${sZ(b)}.`], [k + g * m, `That is k + ${g * m}. Divide ${g * m} by ${g} to get m.`], [k - m, "That is k minus m."], [-k + m, `Look at the sign of k: ${g} ${X} ${pZ(b)} = ${sZ(k)}.`], [k + g * m - g, `m is ${g * m} divided by ${g}. Do not subtract.`],
   ], `The first terms: ${nb2(`${g}m = ${g * m}`)}, so m = ${m}. The last terms: k = ${g} ${X} ${pZ(b)} = ${sZ(k)}. So k + m = ${sZ(k)} + ${m} = ${sZ(t)}.`, SI);
 });
