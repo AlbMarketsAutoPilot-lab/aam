@@ -7,11 +7,84 @@
   "intro": [
     {
       "heading": "Match the boxes",
-      "text": "A model of a ratio can be a tape diagram or a table. In a tape diagram, count the boxes of each row, and look which row is named first in the ratio. The numbers of boxes need not be the same as in the ratio: if both rows are multiplied by the same number, the ratio is equivalent. If a ratio compares a part with all, subtract to find the other part. In a table, every column must show the same ratio, so test each one."
+      "text": "A ratio can be shown by a tape diagram or by a table. In a tape diagram, count the boxes of each row, and look which row is named first."
     },
     {
-      "heading": "Example",
-      "text": "The ratio 1:10 fits a row with 1 box above a row with 10 boxes. A row with 2 boxes above one with 20 boxes shows the same ratio."
+      "heading": "Example 1: Read a diagram",
+      "text": "The picture shows 6 boxes for lions and 9 boxes for tigers. Lions to tigers is 6:9. Divide both by 3: **2:3**.",
+      "kind": "example",
+      "pic": {
+        "kind": "tdia",
+        "rows": [
+          [
+            "Lions",
+            6
+          ],
+          [
+            "Tigers",
+            9
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: More boxes, same ratio",
+      "text": "Does a diagram with 10 and 15 boxes fit the ratio 2:3? Yes, 2 × 5 = 10 and 3 × 5 = 15. The numbers need not be the same, but both must be multiplied by the same number.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Part to whole",
+      "text": "\"5 of 12 beads are gold, and the rest are black.\" The whole is 12, so black has 12 − 5 = 7 boxes. The diagram has rows with 5 and 7 boxes, not with 5 and 12.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Big numbers",
+      "text": "There are 120 adults and 200 kids. Which diagram fits? Divide both by 40: 120 ÷ 40 = 3 and 200 ÷ 40 = 5. So the rows have **3** and **5** boxes, and each box stands for 40 people.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A table",
+      "text": "Does this table show 2:9? Look at every column: 20 and 90 are 2 × 10 and 9 × 10. 40 and 180 are 2 × 20 and 9 × 20. 60 and 270 are 2 × 30 and 9 × 30. Yes, all columns fit.",
+      "kind": "example",
+      "pic": {
+        "kind": "rtab",
+        "heads": [
+          "Cars",
+          "Vans"
+        ],
+        "rows": [
+          [
+            20,
+            40,
+            60
+          ],
+          [
+            90,
+            180,
+            270
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 6: The picture changes",
+      "text": "Look at the lions and tigers again. Every box stands for 10 animals, and then 30 more lions come. 30 animals are 3 boxes. Now there are 6 + 3 = 9 boxes for lions and 9 for tigers. The new ratio is **1:1**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Adding the same number to both rows changes the ratio. 2:3 and 3:4 are not equivalent.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put your finger on the row that is named first. Is its number the first one in the ratio?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- The order of the words is the order of the numbers.\n- Both rows may be multiplied or divided by the same number.\n- For \"5 of 12\", find the other part first.",
+      "kind": "sum"
     }
   ],
   "sets": [

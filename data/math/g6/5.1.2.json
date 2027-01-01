@@ -7,11 +7,94 @@
   "intro": [
     {
       "heading": "Every box is worth the same",
-      "text": "A tape diagram shows a ratio with equal boxes. Ask first: which boxes belong to the number I know? It can be one row, both rows, or only the extra boxes of the longer row. Divide the number by these boxes to get one box. Then multiply for the boxes you need. A ratio with three numbers has three rows. If one person gives something to another until both are equal, only half of the extra boxes move. Draw the boxes yourself when there is no picture."
+      "text": "A tape diagram shows a ratio with boxes. All boxes stand for the same number. So if you know one box, you know everything."
     },
     {
-      "heading": "Example",
-      "text": "Two rows have 1 box and 3 boxes. The longer row is 600 greater. That is 2 boxes, so one box is 300, and both rows together are 1,200."
+      "heading": "Example 1: One row is known",
+      "text": "Red to blue is 2:3, and there are 250 red beads. The 2 red boxes are 250, so one box is 250 ÷ 2 = 125. The blue row has 3 boxes: 3 × 125 = **375**.",
+      "kind": "example",
+      "pic": {
+        "kind": "tdia",
+        "rows": [
+          [
+            "Red",
+            2
+          ],
+          [
+            "Blue",
+            3
+          ]
+        ],
+        "vals": [
+          250,
+          "?"
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: The total is known",
+      "text": "Red to blue is 2:3 again, and there are 1,000 beads in all. Now all 2 + 3 = 5 boxes are 1,000. One box is 1,000 ÷ 5 = **200**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The difference is known",
+      "text": "Cats to dogs is 2:6, and there are 200 more dogs than cats. Only the extra boxes of the longer row are 200: 6 − 2 = 4 boxes. One box is 200 ÷ 4 = **50**.",
+      "kind": "example",
+      "pic": {
+        "kind": "tdia",
+        "rows": [
+          [
+            "Cats",
+            2
+          ],
+          [
+            "Dogs",
+            6
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 4: Three numbers",
+      "text": "A mix has nuts, raisins and seeds in the ratio 3:2:1. How many bags of nuts are in 300 bags of mix? There are 3 + 2 + 1 = 6 parts. One part is 300 ÷ 6 = 50, so there are 3 × 50 = **150** bags of nuts.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Two rows are known, the others are asked",
+      "text": "Look at the picture. Red and blue are 350 together. How many more white ones than red ones are there?\n1. Red and blue have 2 + 5 = 7 boxes. One box is 350 ÷ 7 = 50.\n2. White has 4 boxes more than red: 6 − 2 = 4.\n3. So there are 4 × 50 = **200** more.",
+      "kind": "example",
+      "pic": {
+        "kind": "tdia",
+        "rows": [
+          [
+            "Red",
+            2
+          ],
+          [
+            "Blue",
+            5
+          ],
+          [
+            "White",
+            6
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not divide the total by one number of the ratio. Divide it by all parts together.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Write the number of one box into every box, and add. Do you get the number from the story?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Ask first: which boxes belong to the number I know?\n- Divide by these boxes. That is one box.\n- Multiply for the boxes you need.",
+      "kind": "sum"
     }
   ],
   "sets": [

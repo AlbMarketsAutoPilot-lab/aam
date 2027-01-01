@@ -7,11 +7,64 @@
   "intro": [
     {
       "heading": "Look for the simplest column",
-      "text": "In a ratio table, all columns are equivalent ratios. To find a missing number, take a column that is complete and write it in simplest form. Then ask: by which number must I multiply to get the known number of the other column? Multiply its partner by the same number. Never add the same number to both rows. If there is a row for all, it belongs to the sum of the parts. The number for 1 helps when the numbers do not divide evenly."
+      "text": "In a ratio table, all columns show the same ratio. So every column is the simplest form, multiplied by some number."
     },
     {
-      "heading": "Example",
-      "text": "A column has 200 above 700. That is 2:7. If 900 stands above, multiply by 450. So 3,150 stands below."
+      "heading": "Example 1: Find the missing number",
+      "text": "The table has a complete column: 20 and 50. That is 2:5 in simplest form. In the other column, 150 is 5 × 30. So the missing number is 2 × 30 = **60**.",
+      "kind": "example",
+      "pic": {
+        "kind": "rtab",
+        "heads": [
+          "Red",
+          "White"
+        ],
+        "rows": [
+          [
+            20,
+            "?"
+          ],
+          [
+            50,
+            150
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: The total is known",
+      "text": "Salt to flour is 1:9. In which column are there 1,000 in all? There are 1 + 9 = 10 parts, and one part is 1,000 ÷ 10 = 100. So it has 100 salt and **900** flour.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Go through 1",
+      "text": "4 bags weigh as much as 10 books. How many books are 7 bags? For 1 bag: 10 ÷ 4 = 2.5. For 7 bags: 7 × 2.5 = **17.5** books.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: One number is wrong",
+      "text": "A table has the columns 20 and 30, 40 and 60, 100 and 130. The first two are 2:3. For 100 there must be 3 × 50 = **150**, not 130.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The difference is known",
+      "text": "Red to white is 3:8. In one column there are 200 more white ones than red ones. How many are both together?\n1. The difference is 8 − 3 = 5 parts.\n2. One part is 200 ÷ 5 = 40.\n3. Both together are 3 + 8 = 11 parts: 11 × 40 = **440**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Never add the same number in both rows. From 20 and 50 you do not get to 30 and 60: that would be 1:2.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Bring your new column to its simplest form. Is it the same as for the other columns?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Find a complete column and its simplest form.\n- Ask: by which number is it multiplied here?\n- For a total or a difference, count the parts first.",
+      "kind": "sum"
     }
   ],
   "sets": [
