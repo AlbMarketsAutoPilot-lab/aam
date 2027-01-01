@@ -54,7 +54,7 @@ The picture shows a curve that goes up and down. Every vertical line meets it on
 #example Example 4: Lines
 Every slanted line is a function. A horizontal line is a function, too: each x has one y, always the same one.
 #example Example 5: A graph of single points
-The points (−30, 20), (−10, 50), (25, 50) and (40, 10) are a function: all x are different. Now add the point (25, 70). The x-value 25 has two y-values, 50 and 70. So it is no function any more.
+The points (−30, 20), (−10, 50), (20, 50) and (40, 10) are a function: all x are different. Now add the point (20, 70). The x-value 20 has two y-values, 50 and 70. So it is no function any more.
 #example Example 6: Take points away
 A graph has points above six x-values. Above one x there are 3 points, above another x there are 2, and above the others there is 1. At least how many points must go, so that a function is left?
 1. Above each x, one point may stay.
@@ -131,7 +131,7 @@ A graph answers two kinds of questions: What is y for this x? And for which x is
 #example Example 1: Find y
 Start at x on the horizontal axis. Go straight up or down to the graph. Then go across to the y-axis and read y. In the picture, start at x = 2 and go up. You meet the graph at the height 3.
 #example Example 2: Find x
-Start at y on the vertical axis. Go across, to the left and to the right, until you meet the graph. Then go to the x-axis. There can be more than one answer! In the picture, the height 0 comes two times.
+Start at y on the vertical axis. Go across, to the left and to the right, until you meet the graph. Then go to the x-axis. There can be more than one answer! In the picture, the height 2 comes two times: at x = 0 and at x = 4.
 #example Example 3: How many times?
 Draw a horizontal line at the height you want. Count the places where it meets the graph. A curve with many turns can have the same height three or four times.
 #example Example 4: The change of y
@@ -160,21 +160,21 @@ Every point of a graph gives one column of a table: x in the upper row, y in the
 #example Example 1: Read the points
 A line goes through (−40, 30), (−20, 10) and (10, −20). So the table has −40, −20 and 10 in the upper row and 30, 10 and −20 below them. Keep the order!
 #example Example 2: Numbers at the axes
-In the picture, one space across is 20, and one space up is 50. The line goes through the point that is 2 spaces to the right and 3 spaces up. That is x = 40 and y = 150.
+In the picture, one space across is 2, and one space up is 50. The line goes through the point that is 2 spaces to the right and 3 spaces up. That is x = 4 and y = 150.
 #example Example 3: Find x
-Which x belongs to y = 250? Start at 250 on the vertical axis and go across to the line. Then go down: x = 80.
+Which x belongs to y = 250? Start at 250 on the vertical axis and go across to the line. Then go down: x = 8.
 #example Example 4: A column that does not fit
-For the line in the picture, a table says x = 60, y = 180. Go up from 60: the line is at 200. So this column is wrong.
+For the line in the picture, a table says x = 6, y = 180. Go up from 6: the line is at 200. So this column is wrong.
 #example Example 5: Beyond the picture
-What is y for x = 400 on the line of the picture?
-1. The line starts at 50. For 20 more in x, y grows by 50.
-2. From 0 to 400, there are 400 ÷ 20 = 20 steps.
+What is y for x = 40 on the line of the picture?
+1. The line starts at 50. For 2 more in x, y grows by 50.
+2. From 0 to 40, there are 40 ÷ 2 = 20 steps.
 3. 20 × 50 = 1,000. Add the start: y = 1,050.
 #example Example 6: Beyond the picture, the other way
-For which x is y = 1,800 on this line?
-1. From 50 to 1,800, y must grow by 1,750.
-2. That is 1,750 ÷ 50 = 35 steps.
-3. Each step is 20 in x: 35 × 20 = 700. So x = **700**.
+For which x is y = 17,550 on this line?
+1. From 50 to 17,550, y must grow by 17,500.
+2. That is 17,500 ÷ 50 = 350 steps.
+3. Each step is 2 in x: 350 × 2 = 700. So x = **700**.
 #watch Watch out
 The start is not always 0. First take the start away, then count the steps.
 #check Check yourself
@@ -514,12 +514,12 @@ Where the line meets the horizontal axis, y is 0. In the picture, that is above 
 #example Example 5: Where two lines meet
 Two lines meet at (45, 700). After 45 seconds, both are at 700. At this moment, nobody is ahead.
 #example Example 6: A point without a picture
-{h = −15t + 1,350 is the height of a balloon in meters after t seconds. At which point does its graph meet the horizontal axis, and what does it mean?
-1. On the horizontal axis, h is 0: −15t + 1,350 = 0.
-2. So 15t = 1,350, and t = 90.
-3. The point is (90, 0): **after 90 seconds, the balloon is on the ground**.|h = −14t + 1,260 is the height of a balloon in feet after t seconds. At which point does its graph meet the horizontal axis, and what does it mean?
-1. On the horizontal axis, h is 0: −14t + 1,260 = 0.
-2. So 14t = 1,260, and t = 90.
+{h = −3t + 270 is the height of a balloon in meters after t seconds. At which point does its graph meet the horizontal axis, and what does it mean?
+1. On the horizontal axis, h is 0: −3t + 270 = 0.
+2. So 3t = 270, and t = 90.
+3. The point is (90, 0): **after 90 seconds, the balloon is on the ground**.|h = −10t + 900 is the height of a balloon in feet after t seconds. At which point does its graph meet the horizontal axis, and what does it mean?
+1. On the horizontal axis, h is 0: −10t + 900 = 0.
+2. So 10t = 900, and t = 90.
 3. The point is (90, 0): **after 90 seconds, the balloon is on the ground**.}
 The other number is the start, and the number with t is the change in each second.
 #watch Watch out
@@ -589,11 +589,11 @@ Point at each part of the line and say the part of the story that belongs to it.
 - A bend: the change itself changes.`,
 }, {
   idf: { "Example 3: An arrow diagram": arrows([21, 30, 42], [55, 60, 75], [[0, 0], [1, 1], [2, 1]]) },
-  ifg: { "Example 2: A curve that passes the test": curve((x) => 2 * Math.sin(x), -5, 5), "Example 5: A graph of single points": { ...dots([[-3, 2], [-1, 5], [4, 1]], 5, 8), sc: 10 } as CountPic },
+  ifg: { "Example 2: A curve that passes the test": curve((x) => 2 * Math.sin(x), -5, 5), "Example 5: A graph of single points": { ...dots([[-3, 2], [-1, 5], [2, 5], [4, 1]], 5, 8), sc: 10 } as CountPic },
   tln: { "Example 7: The slope is missing": tab([20, 60], [325, "?"]) },
   tgr: { "Example 1: y = 3x − 4": q4([{ p: [[0, -4], [1, -1], [2, 2]] }], 5, 5) },
   fvg: { "Example 1: Find y": curve((x) => 3 - ((x - 2) ** 2) / 4, -2.5, 5, 5, 4) },
-  tfg: { "Example 2: Numbers at the axes": pg([{ p: lat(1, 1, 20, 50, 1) }], 20, 50) },
+  tfg: { "Example 2: Numbers at the axes": pg([{ p: lat(1, 1, 2, 50, 1) }], 2, 50) },
   clf: { "Example 1: The slope from a table": tab([0, 20, 30, 50], [25, 305, 445, 725]) },
   iln: { "Example 3: Different steps in a table": tab([20, 30, 50, 90], [65, 95, 155, 275]) },
   rcg: { "Example 1: A line that goes up": pg([{ p: lat(1, 1, 2, 120, 1) }], 2, 120, { xl: "minutes", yl: "pages" }) },

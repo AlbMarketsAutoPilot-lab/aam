@@ -201,7 +201,7 @@ x red and y blue beads, 250 in all. There are 10 fewer red ones than 3 times the
 #example Example 4: Prices and numbers
 A stand sells 3 times as many small bags at $2 as large bags at $7. It takes in $650. With y large bags: 2(3y) + 7y = 650. So 13y = 650 and y = 50. It sells 150 small bags.
 #example Example 5: Two speeds
-{Mia walks at 5 kilometers an hour and runs at 9. She walks 2 hours longer than she runs, and the way is 38 kilometers long. 9t + 5(t + 2) = 38, so 14t = 28 and t = 2 hours.|Mia walks at 3 miles an hour and runs at 6. She walks 2 hours longer than she runs, and the way is 24 miles long. 6t + 3(t + 2) = 24, so 9t = 18 and t = 2 hours.}
+{Mia walks at 5 kilometers an hour and runs at 9. The walk is 2 hours longer than the run, and the way is 38 kilometers long. 9t + 5(t + 2) = 38, so 14t = 28 and t = 2 hours.|Mia walks at 3 miles an hour and runs at 6. The walk is 2 hours longer than the run, and the way is 24 miles long. 6t + 3(t + 2) = 24, so 9t = 18 and t = 2 hours.}
 #example Example 6: Which answer is asked?
 In Example 1, the price of the lamp is 39. But if the question is about the tent, the answer is 171. Read the question again at the end.
 #example Example 7: Three parts

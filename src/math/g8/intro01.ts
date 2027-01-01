@@ -906,9 +906,9 @@ Space, atoms, oceans: stories with very large and very small numbers. They work 
 - An amount for each one, and a count: **multiply**.
 - How many fit, how long at this speed: **divide**.
 #example Example 1: Add
-{One ocean holds 6.6 × 10²⁰ liters of water, another one 2.6 × 10²⁰ liters. Together: 6.6 + 2.6 = 9.2, so they hold 9.2 × 10²⁰ liters.|One ocean holds 1.7 × 10²⁰ gallons of water, another one 0.7 × 10²⁰ gallons. Together: 1.7 + 0.7 = 2.4, so they hold 2.4 × 10²⁰ gallons.}
+{One ocean holds 6.6 × 10²⁰ liters of water, another one 2.6 × 10²⁰ liters. Together: 6.6 + 2.6 = 9.2, so they hold 9.2 × 10²⁰ liters.|One ocean holds 1.7 × 10²⁰ gallons of water, another one 7 × 10¹⁹ gallons. 7 × 10¹⁹ is 0.7 × 10²⁰. Together: 1.7 + 0.7 = 2.4, so they hold 2.4 × 10²⁰ gallons.}
 #example Example 2: Subtract
-{One star is 9.5 × 10¹³ kilometers away, another one 8 × 10¹² kilometers. Write both with 10¹³: 9.5 − 0.8 = 8.7. So the first one is 8.7 × 10¹³ kilometers farther away.|One star is 7.5 × 10¹³ miles away, another one 6 × 10¹² miles. Write both with 10¹³: 7.5 − 0.6 = 6.9. So the first one is 6.9 × 10¹³ miles farther away.}
+{One star is 9.5 × 10¹⁴ kilometers away, another one 8 × 10¹³ kilometers. Write both with 10¹⁴: 9.5 − 0.8 = 8.7. So the first one is 8.7 × 10¹⁴ kilometers farther away.|One star is 7.5 × 10¹⁴ miles away, another one 6 × 10¹³ miles. Write both with 10¹⁴: 7.5 − 0.6 = 6.9. So the first one is 6.9 × 10¹⁴ miles farther away.}
 #example Example 3: Multiply
 {Light travels about 9.5 × 10¹² kilometers in one year. In 20 years it travels 9.5 × 20 = 190 times 10¹² kilometers. That is 1.9 × 10¹⁴ kilometers.|Light travels about 5.9 × 10¹² miles in one year. In 20 years it travels 5.9 × 20 = 118 times 10¹² miles. That is 1.18 × 10¹⁴ miles.}
 #example Example 4: Divide

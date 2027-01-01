@@ -828,11 +828,11 @@ KLM is similar to RST. K = 51° and S = 70°. Then L = 70° and M = 180° − 51
 #example Example 6: Find a part
 {DE is 13, BC is 39, and AD is 11 centimeters long. The factor is 3, so AB is 33 centimeters. DB is 33 − 11 = 22 centimeters.|DE is 13, BC is 52, and AD is 11 inches long. The factor is 4, so AB is 44 inches. DB is 44 − 11 = 33 inches.}
 #example Example 7: A lamp and a shadow
-{Lena is 1.6 meters tall. She stands 7 meters from a street lamp, and the lamp gives her a shadow of 2 meters. How high is the lamp?
+{Lena is 1.6 meters tall and stands 7 meters from a street lamp. In the light of the lamp, Lena has a shadow of 2 meters. How high is the lamp?
 1. Small triangle: Lena and her shadow. Large triangle: the lamp and the whole way to the end of the shadow.
 2. The whole way is 7 + 2 = 9 meters.
 3. The factor is 9 ÷ 2 = 4.5.
-4. The lamp is 4.5 × 1.6 = **7.2 meters** high.|Lena is 5.2 feet tall. She stands 14 feet from a street lamp, and the lamp gives her a shadow of 5 feet. How high is the lamp?
+4. The lamp is 4.5 × 1.6 = **7.2 meters** high.|Lena is 5.2 feet tall and stands 14 feet from a street lamp. In the light of the lamp, Lena has a shadow of 5 feet. How high is the lamp?
 1. Small triangle: Lena and her shadow. Large triangle: the lamp and the whole way to the end of the shadow.
 2. The whole way is 14 + 5 = 19 feet.
 3. The factor is 19 ÷ 5 = 3.8.

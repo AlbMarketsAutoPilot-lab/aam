@@ -16,7 +16,7 @@ const TIMES = ["", "", "twice", "three times", "four times"];
 
 /** 2.1.1: the angles of a triangle. */
 const slt: Maker = (r) => {
-  const { k, d, a, s } = re(() => { const k = int(r, 2, 5), a = int(r, 14, 42), s = half(r) ? 1 : -1, d = s * (180 - (k + 2) * a); return d >= 5 && d <= 60 && a + s * d > 9 ? { k, d, a, s } : undefined; }), b = k * a, c = a + s * d, g = Math.max(b, c), K = k === 2 ? "twice" : `${k} times`;
+  const { k, d, a, s } = re(() => { const k = int(r, 2, 5), a = int(r, 14, 42), s = half(r) ? 1 : -1, d = s * (180 - (k + 2) * a); return d >= 5 && d <= 60 && a + s * d > 9 && a + s * d !== k * a ? { k, d, a, s } : undefined; }), b = k * a, c = a + s * d, g = Math.max(b, c), K = k === 2 ? "twice" : `${k} times`;
   return xn(r, `In a triangle, the second angle is ${K} as large as the first one. The third angle is ${d} degrees ${s > 0 ? "larger" : "smaller"} than the first one. How many degrees does the largest angle have?`, g, [
     [a, "That is the first angle. The question asks for the largest one."], [Math.min(b, c) === a ? b + c : Math.min(b, c), b < c ? "That is the second angle, and the third one is larger." : "That is the third angle, and the second one is larger."], [(k * (180 + s * d)) / (k + 2), `Here the ${d} is on the wrong side: ${s > 0 ? "take it away from" : "add it to"} 180.`], [(k * (360 - s * d)) / (k + 2), "The angles of a triangle add up to 180 degrees, not to 360."], [180 - g, "That is what the other two angles have together."],
   ], `The angles add up to 180: x + ${k}x + x ${pm(s * d)} = 180. So ${k + 2}x = ${180 - s * d} and x = ${a}. The angles are ${a}, ${b} and ${c}.`, INT);
@@ -115,10 +115,10 @@ const cpr: Maker = (r) => {
 };
 /** 2.5.2: from a short distance in seconds to a long one in minutes. */
 const uni: Maker = (r) => {
-  const A = who(r), us = sys.us, { v, T: t } = re(() => { const v = us ? 2 * int(r, 4, 8) : 2 * int(r, 6, 13), T = pick(r, [10, 15, 20, 30, 40, 45, 50]), o = (v * T) / 60; return W(o * 10) ? { v, T } : undefined; }), s = us ? 15 : 18, m = us ? 22 * v : 5 * v, o = clean((v * t) / 60), per = us ? 5280 : 1000, mm = (m * 60 * t) / s;
+  const A = who(r), us = sys.us, { v, T: t } = re(() => { const v = us ? 2 * int(r, 4, 8) : 2 * int(r, 6, 13), T = pick(r, us ? [10, 15, 20, 30, 40, 45, 50] : [12, 15, 18, 24, 30, 36, 45]), o = (v * T) / 60; return W(o * 10) ? { v, T } : undefined; }), s = us ? 15 : 18, m = us ? 22 * v : 5 * v, o = clean((v * t) / 60), per = us ? 5280 : 1000, mm = (m * 60 * t) / s;
   return xn(r, su(`${A} cycles ${m} {meters|feet} in ${s} seconds. At this speed, how many {kilometers|miles} does ${A} ride in ${t} minutes? (1 {kilometer is 1,000 meters|mile is 5,280 feet}.)`), o, [
     [v, su(`That is the distance in one hour. ${A} rides only ${t} minutes.`)], [clean((m * t * 60) / per), `The ${m} are for ${s} seconds, not for 1 second.`], [clean((m * t) / per), `The ${m} are for ${s} seconds, not for 1 minute.`], [clean((v * t) / 100), "An hour has 60 minutes, not 100."], [clean(v / t), "Multiply the distance for each minute by the minutes, do not divide."],
-  ], su(`${t} minutes are ${cm(60 * t)} seconds. That is ${cm((60 * t) / s)} times ${s} seconds, and ${cm((60 * t) / s)} ${X} ${m} = ${cm(mm)} {meters|feet}. ${cm(mm)} ${D} ${cm(per)} = ${F(o)}.`).replace(/(\d)\.(\d{3,}) times/, "$1.$2 times"), { u: o < 5 ? 0.5 : 1, ok: (x) => W(x * 10) });
+  ], su(`${t} minutes are ${cm(60 * t)} seconds. That is ${cm((60 * t) / s)} times ${s} seconds, and ${cm((60 * t) / s)} ${X} ${m} = ${cm(mm)} {meters|feet}. ${cm(mm)} ${D} ${cm(per)} = ${F(o)}.`), { u: o < 5 ? 0.5 : 1, ok: (x) => W(x * 10) });
 };
 /** 2.5.3: the constant from two changes. */
 const cop: Maker = (r) => {

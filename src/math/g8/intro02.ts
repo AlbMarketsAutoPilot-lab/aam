@@ -483,7 +483,7 @@ A unit rate is the amount for **one**: one hour, one piece, one person. If you k
 #example Example 1: From minutes to an hour
 A bakery bakes 414 rolls in 9 minutes. In one minute: 414 ÷ 9 = 46. An hour has 60 minutes: 46 × 60 = **2,760** rolls an hour.
 #example Example 2: Fractions
-{Sam walks 21/4 kilometers in 3/4 of an hour. Divide: 21/4 ÷ 3/4 = 21/4 × 4/3 = 7. That is 7 kilometers per hour, a fast walk.|Sam walks 15/4 miles in 3/4 of an hour. Divide: 15/4 ÷ 3/4 = 15/4 × 4/3 = 5. That is 5 miles per hour, a fast walk.}
+{Sam walks 21/4 kilometers in 3/4 of an hour. Divide: 21/4 ÷ 3/4 = 21/4 × 4/3 = 7. That is 7 kilometers per hour, a fast walk.|Sam walks 28/9 miles in 7/9 of an hour. Divide: 28/9 ÷ 7/9 = 28/9 × 9/7 = 4. That is 4 miles per hour, a fast walk.}
 #example Example 3: The time for one piece
 A printer prints 90 pages in 12 minutes. How many seconds does one page take? 12 minutes are 720 seconds, and 720 ÷ 90 = 8 seconds. Here the time is divided by the number of pages.
 #example Example 4: Which pack is cheaper?
@@ -651,7 +651,7 @@ Do not mix the coordinates: y minus y, x minus x. And use the same order on top 
 Imagine the two points. Does the line go up from left to right? Then the slope is positive.
 #sum Remember
 - Rise: difference of y. Run: difference of x. Same order.
-- Rise 0: slope 0. Run 0: undefined.
+- If the rise is 0, the slope is 0. If the run is 0, the slope is undefined.
 - Steeper means: greater without the sign.`,
   mcc: `
 # The slope leads to the missing number
@@ -963,7 +963,7 @@ Take two other points of the line. The slope must be the same.
 #sum Remember
 - Two good points, left to right.
 - Rise on top, run below.
-- Up: positive. Down: negative. Flat: 0. Vertical: undefined.`,
+- Up: positive. Down: negative. A flat line: 0. For a vertical line, the slope is undefined.`,
   glu: `
 # One point and the slope are enough
 A line is fixed if you know one point and its slope. Mark the point. Then take a step with the slope and mark the next point. Draw the line.

@@ -90,7 +90,7 @@ AC = 41 and AB = 9 are known. BC touches the right angle, so it is a leg. 1,681 
 #example Example 3: Two possible lengths
 A right triangle has sides of 20 and 30. The third side can be the hypotenuse: √1,300. But 30 can also be the hypotenuse. Then the third side is √500.
 #example Example 4: A height in a triangle
-In the picture, AD is a height. It makes two right triangles. AB = 61 and AD = 60, so BD = 11. AC = 109 and AD = 60, so DC = 91. BC is 11 + 91 = 102.
+In the picture, AD is a height. It makes two right triangles. AB = 68 and AD = 60, so BD = 32. AC = 109 and AD = 60, so DC = 91. BC is 32 + 91 = 123.
 #example Example 5: From one side to the other
 AB and BD are known, and you look for AC. First find AD in the left triangle. Then use AD and DC in the right one.
 #example Example 6: A ratio
@@ -219,7 +219,7 @@ The legs are 9 and 40. The hypotenuse is 41. The perimeter is 9 + 40 + 41 = 90.
 #example Example 2: A leg is missing
 The hypotenuse is 61, and one leg is 11. The other leg is 60. The perimeter is 11 + 60 + 61 = 132.
 #example Example 3: Two equal sides
-In the picture, the base is 22, and the height is 60. Half of the base is 11. So each slanted side is 61. The perimeter is 22 + 61 + 61 = 144. The height is not a side.
+In the picture, the base is 120, and the height is 91. Half of the base is 60. So each slanted side is √(60² + 91²) = √11,881 = 109. The perimeter is 120 + 109 + 109 = 338. The height is not a side.
 #example Example 4: A rectangle with its diagonal
 {A rectangle is 60 meters long, and its diagonal is 61 meters. The width is 11 meters. The perimeter is 2 × (60 + 11) = 142 meters.|A rectangle is 40 yards long, and its diagonal is 41 yards. The width is 9 yards. The perimeter is 2 × (40 + 9) = 98 yards.}
 #example Example 5: Corners with coordinates
@@ -249,8 +249,8 @@ Count the sides of the figure. Did you add just as many numbers?
 }, {
   hy: { "Example 1: Areas of the squares": squares(Math.sqrt(110), Math.sqrt(150), ["110", "150", "260"]) },
   le: { "Example 1: Find the leg": ang([[0, 0], [60, 0], [0, 11]], [[0, 1, "?"], [0, 2, "11"], [1, 2, "61"]], [[0, 1, 2]]) },
-  ei: { "Example 4: A height in a triangle": ang([[0, 60], [-11, 0], [91, 0], [0, 0]], [[0, 1, "61"], [0, 2, "109"], [1, 2], [0, 3, "60"]], [[3, 0, 2]], ["A", "B", "C", "D"]) },
+  ei: { "Example 4: A height in a triangle": ang([[0, 60], [-32, 0], [91, 0], [0, 0]], [[0, 1, "68"], [0, 2, "109"], [1, 2], [3, 0, "60"]], [[3, 0, 2]], ["A", "B", "C", "D"]) },
   co: { "Example 1: Yes": ang([[0, 0], [40, 0], [0, 9]], [[0, 1, "40"], [0, 2, "9"], [1, 2, "41"]], [[0, 1, 2]]) },
   di: { "Example 3: One space is more than 1": { kind: "quad4", x: 5, y: 4, pts: [], figs: [{ p: [[1, 1], [3, 3]], n: ["A", "B"] }], sc: 10 } as CountPic },
-  pe: { "Example 3: Two equal sides": ang([[0, 60], [-11, 0], [11, 0], [0, 0]], [[0, 1, "?"], [0, 2, "?"], [1, 2, "22"], [0, 3, "60"]], [[3, 0, 2]]) },
+  pe: { "Example 3: Two equal sides": ang([[0, 91], [-60, 0], [60, 0], [0, 0]], [[0, 1, "?"], [0, 2, "?"], [1, 2, "120"], [0, 3, "91"]], [[3, 0, 2]]) },
 });

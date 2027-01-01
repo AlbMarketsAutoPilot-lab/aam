@@ -99,7 +99,7 @@ export function plane(p: Plane): string {
     if (p.loop) s += `<path d="M${p.loop.map(([x, y]) => `${f1(X(x))} ${f1(Y(y))}`).join("L")}z" fill="#a4cbec66" stroke="${C.deep}" stroke-width="2.4" stroke-linejoin="round"/>`;
     (p.lns ?? []).forEach((l, i) => {
       const c = i ? C.red : C.deep, [ex, ey] = l.p[l.p.length - 1];
-      s += `<path d="M${l.p.map(([x, y]) => `${f1(X(x))} ${f1(Y(y))}`).join("L")}" fill="none" stroke="${c}" stroke-width="2.8" stroke-linejoin="round"${i ? ` stroke-dasharray="7 4"` : ""}/>` + l.p.map(([x, y]) => dot(x, y, c)).join("") + (l.n ? txt(X(ex) + 9, Y(ey) + 6, l.n, "start", FS, c) : "");
+      s += `<path d="M${l.p.map(([x, y]) => `${f1(X(x))} ${f1(Y(y))}`).join("L")}" fill="none" stroke="${c}" stroke-width="2.8" stroke-linejoin="round"${i ? ` stroke-dasharray="7 4"` : ""}/>` + l.p.map(([x, y]) => dot(x, y, c)).join("") + (l.n ? txt(X(ex) + 9, Y(ey) + (ey ? 6 : -6), l.n, "start", FS, c) : "");
     });
     let lab = "";
     for (const [x, y, t] of p.pts ?? []) {
