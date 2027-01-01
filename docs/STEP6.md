@@ -169,17 +169,17 @@ only what the fixes touch, then report briefly: what was read, what was found, w
 | Grade 5, Topic 3 | done, approved and merged 31 Dec 2026 |
 | Grade 5, Topic 4 | done, approved and merged 31 Dec 2026 |
 | Grade 5, Topic 5 | done, approved and merged 31 Dec 2026 |
-| Grade 5, Topic 6 | written 1 Jan 2027; the whole grade is tested and approved together |
-| Grade 5, Topic 7 | written 1 Jan 2027; the whole grade is tested and approved together |
-| Grade 5, Topic 8 | written 1 Jan 2027; the whole grade is tested and approved together |
-| Grade 5, Topic 9 | written 1 Jan 2027; the whole grade is tested and approved together |
-| Grade 5, Topic 10 | written 1 Jan 2027; the whole grade is tested and approved together |
-| Grade 5, Topic 11 | written 1 Jan 2027; the whole grade is tested and approved together |
-| Grade 5, Topic 12 | written 1 Jan 2027; the whole grade is tested and approved together |
-| Grade 5, Topic 13 | written 1 Jan 2027; the whole grade is tested and approved together |
-| Grade 5, Topic 14 | written 1 Jan 2027; the whole grade is tested and approved together |
-| Grade 5, Topic 15 | written 1 Jan 2027; the whole grade is tested and approved together |
-| Grade 5, Topic 16 | written 1 Jan 2027; the whole grade is tested and approved together |
-| Grade 5, Topic 17 | written 1 Jan 2027; the whole grade is tested and approved together |
-| Grade 5, tests, screens and audit | long check, screens and audit done 1 Jan 2027; the last `MATH_ALL=1 npm test` is running; the owner's word: merge to `main` when it passes |
-| Grade 6, Topic 1 | next, in a new session, after Grade 5 is merged |
+| Grade 5, Topic 6 | done, tested and merged 1 Jan 2027 |
+| Grade 5, Topic 7 | done, tested and merged 1 Jan 2027 |
+| Grade 5, Topic 8 | done, tested and merged 1 Jan 2027 |
+| Grade 5, Topic 9 | done, tested and merged 1 Jan 2027 |
+| Grade 5, Topic 10 | done, tested and merged 1 Jan 2027 |
+| Grade 5, Topic 11 | done, tested and merged 1 Jan 2027 |
+| Grade 5, Topic 12 | done, tested and merged 1 Jan 2027 |
+| Grade 5, Topic 13 | done, tested and merged 1 Jan 2027 |
+| Grade 5, Topic 14 | done, tested and merged 1 Jan 2027 |
+| Grade 5, Topic 15 | done, tested and merged 1 Jan 2027 |
+| Grade 5, Topic 16 | done, tested and merged 1 Jan 2027 |
+| Grade 5, Topic 17 | done, tested and merged 1 Jan 2027 |
+| Grade 5, tests, screens and audit | done 1 Jan 2027, merged to `main` on the owner's word; the full test passed but for an old example in `math-records.test.ts`, corrected and run again |
+| Grade 6, Topic 1 | next, in a new session |

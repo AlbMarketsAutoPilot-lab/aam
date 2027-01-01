@@ -14,7 +14,7 @@ describe("the Records", () => {
   it("a chapter's points: easy 1, medium 3, hard 6: 30 in all, 40 with the extra hard one", () => {
     expect([chapterTotal("000000000"), chapterTotal("0000000000")]).toEqual([30, 40]);
     expect(levelsOf(10)).toEqual(["easy", "easy", "easy", "medium", "medium", "medium", "hard", "hard", "hard", "extra"]);
-    expect([countOf(COURSE.find((e) => e.id === "g5-1.1.1")!), countOf(COURSE.find((e) => e.id === "g5-1.1.2")!)]).toEqual([10, 9]);
+    expect([countOf(COURSE.find((e) => e.id === "g5-1.1.1")!), countOf(COURSE.find((e) => e.id === "g1-1.1.1")!)]).toEqual([10, 9]);
     expect(chapterPoints("111111111")).toBe(30);
     expect(chapterPoints("1111111111")).toBe(40);
     expect(chapterPoints("101101110")).toBe(20);
