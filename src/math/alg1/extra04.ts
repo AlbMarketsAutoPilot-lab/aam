@@ -21,7 +21,7 @@ const grs: Maker = mk((r) => {
   const a = z(r, 1, 3), b = z(r, 1, 3), c = z(r, 1, 3), d = z(r, 1, 3), k = int(r, 2, 4), x = (k * d - b) / (a - k * c), A = line([a, 1], b), B = line([c, 1], d), cr = (d - b) / (a - c); if (a === c || a === k * c || !whole(x) || !x || abs(x) > 12 || !A || !B || b === d) return undefined;
   return xn(r, `A is y = f(x), and B is y = g(x). For which x is f(x) = ${k}g(x)? The lines go on past the picture.`, x, [
     [cr, "That is where the lines cross. There f(x) and g(x) are equal."], [a * x + b, "That is f(x). The question asks for x."], [c * x + d, "That is g(x). The question asks for x."], [(k * b - d) / (c - k * a), `There g(x) is ${k} times f(x), not the other way around.`], [-x, WR], [(d - b) / (a - k * c), `Multiply all of g(x) by ${k}, also the number without x.`],
-  ], `From the graph, ${nb2(`f(x) = ${lin(a, b)}`)} and ${nb2(`g(x) = ${lin(c, d)}`)}. So ${nb2(`${lin(a, b)} = ${k}(${lin(c, d)}) = ${lin(k * c, k * d)}`)}. Then ${nb2(`${pol([a - k * c, "x"])} = ${sZ(k * d - b)}`)}, and x = ${sZ(x)}.`, { ...SI, pic: q4([{ p: A, n: "A" }, { p: B, n: "B" }]) });
+  ], `From the graph, ${nb2(`f(x) = ${lin(a, b)}`)} and ${nb2(`g(x) = ${lin(c, d)}`)}. So ${nb2(`${lin(a, b)} = ${k}(${lin(c, d)}) = ${lin(k * c, k * d)}`)}. ${a - k * c === 1 ? "So" : `Then ${nb2(`${pol([a - k * c, "x"])} = ${sZ(k * d - b)}`)}, and`} x = ${sZ(x)}.`, { ...SI, pic: q4([{ p: A, n: "A" }, { p: B, n: "B" }]) });
 });
 /** 4.1.2: parallel to a line through two points */
 const ngr: Maker = mk((r) => {
@@ -42,7 +42,7 @@ const grw: Maker = mk((r) => {
 const iss: Maker = mk((r) => {
   const x = z(r, 1, 6), y = z(r, 1, 6), a = z(r, 2, 8), b = z(r, 2, 8), p = z(r, 2, 8), q = z(r, 2, 8), t = a + b; if (abs(x) === abs(y)) return undefined; const A = a * x + p * y, B = q * x + b * y;
   return xn(r, `${P([x, y])} is the solution of this system. What is a + b?\nA: ${nb2(`ax ${pm(p, "y")} = ${sZ(A)}`)}\nB: ${nb2(`${pol([q, "x"])} + by = ${sZ(B)}`)}`, t, [
-    [a, "That is only a."], [b, "That is only b."], [a - b, "That is a minus b."], [(A + p * y) / x + b, `Look at the sign: ${sZ(p)} ${X} ${pZ(y)} = ${sZ(p * y)}.`], [a + (B + q * x) / y, `Look at the sign: ${sZ(q)} ${X} ${pZ(x)} = ${sZ(q * x)}.`], [(A - p * x) / y + (B - q * y) / x, "x and y are switched here."], [-t, WR], [t + 1, "Put your a and b into both equations. One of them is not true."], [t - 1, "Put your a and b into both equations. One of them is not true."],
+    [a, "That is only a."], [b, "That is only b."], [a - b, "That is a minus b."], [(A + p * y) / x + b, `Look at the sign: ${sZ(p)} ${X} ${pZ(y)} = ${sZ(p * y)}.`], [a + (B + q * x) / y, `Look at the sign: ${sZ(q)} ${X} ${pZ(x)} = ${sZ(q * x)}.`], [(A - p * x) / y + (B - q * y) / x, "x and y are switched."], [-t, WR], [t + 1, "Put your a and b into both equations. One of them is not true."], [t - 1, "Put your a and b into both equations. One of them is not true."],
   ], `Put the pair into A: ${nb2(`${sZ(x)}a ${pm(p * y)} = ${sZ(A)}`)}, so ${nb2(`${sZ(x)}a = ${sZ(a * x)}`)} and a = ${sZ(a)}. In B: ${nb2(`${sZ(q * x)} ${pm(b * 0 + y, "b")} = ${sZ(B)}`)}, so ${nb2(`${y === 1 ? "" : y === -1 ? M : sZ(y)}b = ${sZ(b * y)}`)} and b = ${sZ(b)}. And ${plu(a, b)}.`, SI);
 });
 /** 4.1.5: two lines in the form ax + by = c, each with one unknown number */
@@ -57,7 +57,7 @@ const wsg: Maker = mk((r) => {
 const sub: Maker = mk((r) => {
   const x = z(r, 1, 8), e = z(r, 1, 6), y = x + e, c = z(r, 2, 6), d = z(r, 2, 6), a = z(r, 2, 6), b = y - a * x, k = c * x + d * y; if (!y || !b || a === 1) return undefined;
   return xn(r, `In the solution of this system, y is ${abs(e)} ${e > 0 ? "greater" : "less"} than x. Which number is k?\nA: ${Y(a, b)}\nB: ${nb2(`${pol([c, "x"], [d, "y"])} = k`)}`, k, [
-    [x, "That is x in the solution."], [y, "That is y in the solution."], [c * y + d * x, "x and y are switched here."], [c * x - d * y, `Look at the sign in front of ${abs(d)}y.`], [c * x + d * (x - e), `y is ${abs(e)} ${e > 0 ? "greater" : "less"} than x, not ${e > 0 ? "less" : "greater"}.`], [-k, WR], [c * x + d * x, "Here y is put in as large as x."],
+    [x, "That is x in the solution."], [y, "That is y in the solution."], [c * y + d * x, "x and y are switched."], [c * x - d * y, `Look at the sign in front of ${abs(d)}y.`], [c * x + d * (x - e), `y is ${abs(e)} ${e > 0 ? "greater" : "less"} than x, not ${e > 0 ? "less" : "greater"}.`], [-k, WR], [c * x + d * x, "Here y is put in as large as x."],
   ], `y is ${nb2(`x ${pm(e)}`)}. Put this into A: ${nb2(`x ${pm(e)} = ${lin(a, b)}`)}. So ${nb2(`${pol([1 - a, "x"])} = ${sZ(b - e)}`)}, then x = ${sZ(x)} and y = ${sZ(y)}. In B: ${sZ(c)} ${X} ${pZ(x)} + ${pZ(d)} ${X} ${pZ(y)} = ${sZ(k)}.`, SI);
 });
 /** 4.2.2: from the perimeter to the area */
@@ -115,7 +115,7 @@ const gli: Maker = mk((r) => {
 /** 4.4.2: a limit with a second condition */
 const wiw: Maker = mk((r) => {
   const c = pick(r, [
-    { t: (L0: number, d: number, a: number, b: number, k: number) => `An elevator can carry at most ${sZ(L0)} ${u("kilograms", "pounds")}. The operator weighs ${d} ${u("kilograms", "pounds")}. The other people weigh ${a} ${u("kilograms", "pounds")} each, and everybody of them carries ${k} boxes of ${b} ${u("kilograms", "pounds")}.`, q: "How many other people can ride at most?", L: u([6, 14], [14, 30]), d: u([65, 90], [140, 200]), a: u([60, 85], [130, 190]), b: u([5, 15], [10, 30]), h: 100 },
+    { t: (L0: number, d: number, a: number, b: number, k: number) => `An elevator can carry at most ${sZ(L0)} ${u("kilograms", "pounds")}. The operator weighs ${d} ${u("kilograms", "pounds")}. The other people weigh ${a} ${u("kilograms", "pounds")} each, and each of them carries ${k} boxes of ${b} ${u("kilograms", "pounds")}.`, q: "How many other people can ride at most?", L: u([6, 14], [14, 30]), d: u([65, 90], [140, 200]), a: u([60, 85], [130, 190]), b: u([5, 15], [10, 30]), h: 100 },
     { t: (L0: number, d: number, a: number, b: number, k: number) => `A truck can carry at most ${sZ(L0)} ${u("kilograms", "pounds")}. ${d} ${u("kilograms", "pounds")} are on it already. Tables weigh ${a} ${u("kilograms", "pounds")} each, and chairs weigh ${b} ${u("kilograms", "pounds")} each. For every table, ${k} chairs must come along.`, q: "How many tables can go on the truck at most?", L: u([8, 20], [18, 40]), d: u([50, 150], [100, 300]), a: u([20, 45], [45, 99]), b: u([4, 9], [9, 20]), h: 100 },
   ]), L0 = c.h * int(r, c.L[0], c.L[1]), d = int(r, c.d[0], c.d[1]), a = int(r, c.a[0], c.a[1]), b = int(r, c.b[0], c.b[1]), k = int(r, 2, 6), one = a + k * b, n = Math.floor((L0 - d) / one); if (n < 3 || n > 25 || (L0 - d) % one === 0 || one * (n + 1) + d <= L0) return undefined;
   return xn(r, `${c.t(L0, d, a, b, k)} ${c.q}`, n, [
@@ -133,10 +133,10 @@ const wig: Maker = mk((r) => {
 /** 4.4.4: both coordinates have the letter */
 const sat: Maker = mk((r) => {
   const a = z(r, 2, 7), b = z(r, 2, 7), p = z(r, 1, 3), q = z(r, 1, 6), c = z(r, 3, 40), w = pick(r, ["<", ">", "≤", "≥"]), A = a + b * p, B = b * q, lim = (c - B) / A, up = (w === ">" || w === "≥") === A > 0, st = w === "<" || w === ">"; if (abs(A) < 2 || abs(lim) > 20 || whole(lim) && half(r)) return undefined;
-  const k = (up ? (whole(lim) ? lim + (st ? 1 : 0) : Math.ceil(lim)) : whole(lim) ? lim - (st ? 1 : 0) : Math.floor(lim)) + 0, W = A < 0 ? ({ "<": ">", ">": "<", "≤": "≥", "≥": "≤" } as Record<string, string>)[w] : w, T = up ? "least" : "greatest"; if (!k) return undefined;
+  const k = (up ? (whole(lim) ? lim + (st ? 1 : 0) : Math.ceil(lim)) : whole(lim) ? lim - (st ? 1 : 0) : Math.floor(lim)) + 0, T = up ? "least" : "greatest"; if (!k) return undefined;
   return xn(r, `The point (k,${NB}${lin(p, q, "k")}) satisfies ${nb2(`${pol([a, "x"], [b, "y"])} ${w} ${sZ(c)}`)}. What is the ${T} integer that k can be?`, k, [
     [up ? k - 1 : k + 1, `For k = ${sZ(up ? k - 1 : k + 1)} the left side is ${sZ(A * (up ? k - 1 : k + 1) + B)}, and that is not ${w} ${sZ(c)}.`], [up ? k + 1 : k - 1, `That works, but k = ${sZ(k)} works, too.`], [-k, WR], [up ? Math.ceil((c + B) / A) : Math.floor((c + B) / A), `Look at the sign of ${sZ(B)} when you bring it to the right side.`], [up ? Math.ceil((c - q) / A) : Math.floor((c - q) / A), `Multiply both parts of the y-coordinate by ${sZ(b)}.`], [p * k + q, "That is the y-coordinate of the point."],
-  ], `Put the point in: ${nb2(`${pol([a, "k"])} ${b < 0 ? M : "+"} ${abs(b)}(${lin(p, q, "k")}) ${w} ${sZ(c)}`)}. So ${nb2(`${pol([A, "k"])} ${w} ${sZ(c - B)}`)}${A < 0 ? `. Divide by ${sZ(A)} and turn the sign around` : ""}. For k = ${sZ(k)}, ${nb2(pol([A, "k"]))} is ${sZ(A * k)}, and that fits. ${A * (up ? k - 1 : k + 1) === 0 ? "0" : sZ(A * (up ? k - 1 : k + 1))} for k = ${sZ(up ? k - 1 : k + 1)} does not fit${W ? "" : ""}.`, SI);
+  ], `Put the point in: ${nb2(`${pol([a, "k"])} ${b < 0 ? M : "+"} ${abs(b)}(${lin(p, q, "k")}) ${w} ${sZ(c)}`)}. So ${nb2(`${pol([A, "k"])} ${w} ${sZ(c - B)}`)}${A < 0 ? `. Divide by ${sZ(A)} and turn the sign around` : ""}. For k = ${sZ(k)}, ${nb2(pol([A, "k"]))} is ${sZ(A * k)}, and that fits. For k = ${sZ(up ? k - 1 : k + 1)}, it is ${sZ(A * (up ? k - 1 : k + 1))}, and that does not fit.`, SI);
 });
 /** 4.4.5: two forms of one inequality */
 const sfy: Maker = mk((r) => {

@@ -212,4 +212,5 @@ only what the fixes touch, then report briefly: what was read, what was found, w
 | Algebra 1, Topic 5 | written, its checks passed 1 Jan 2027 |
 | Algebra 1, Topic 6 | written, its checks passed 1 Jan 2027 |
 | Algebra 1, Topic 7 | written, its checks passed 1 Jan 2027 |
-| Algebra 1, Topic 8 | next |
+| Algebra 1, Topic 8 | written, its checks passed 1 Jan 2027 |
+| Algebra 1, Topic 9 | next |

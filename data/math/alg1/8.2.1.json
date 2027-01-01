@@ -7,11 +7,546 @@
   "intro": [
     {
       "heading": "Move, reflect, stretch",
-      "text": "In g(x) = a(x − h)² + k, each number changes the parabola x². h moves it left or right: x − 3 means 3 to the right, and x + 3 means 3 to the left. k moves it up or down. a multiplies every height: more than 1 stretches the graph, between 0 and 1 shrinks it, and a minus sign reflects it over the x-axis. If steps follow each other, follow the vertex from step to step. A reflection over the y-axis changes only the sign of its x-value."
+      "text": "Start with f(x) = x². The rule **g(x) = a(x − h)² + k** tells what happens to the graph:\n- h: it moves right (or left, if h is negative).\n- k: it moves up (or down, if k is negative).\n- a > 1: it is stretched vertically. 0 < a < 1: it is shrunk.\n- a negative: it is also reflected over the x-axis."
     },
     {
-      "heading": "Example",
-      "text": "x² is stretched by 100 and moved 50 right and 70 down. The rule is **100(x − 50)² − 70**."
+      "heading": "Example 1: A move",
+      "text": "20 right and 30 up: g(x) = (x − 20)² + 30. The vertex is (20, 30). In the picture, g is the graph of f, moved 3 right and 2 up: g(x) = (x − 3)² + 2.",
+      "kind": "example",
+      "pic": {
+        "kind": "win",
+        "x": [
+          -3,
+          6
+        ],
+        "y": [
+          -1,
+          9
+        ],
+        "crv": [
+          [
+            [
+              -3,
+              9
+            ],
+            [
+              -2.9,
+              8.41
+            ],
+            [
+              -2.8,
+              7.84
+            ],
+            [
+              -2.7,
+              7.29
+            ],
+            [
+              -2.6,
+              6.76
+            ],
+            [
+              -2.5,
+              6.25
+            ],
+            [
+              -2.4,
+              5.76
+            ],
+            [
+              -2.3,
+              5.29
+            ],
+            [
+              -2.2,
+              4.84
+            ],
+            [
+              -2.1,
+              4.41
+            ],
+            [
+              -2,
+              4
+            ],
+            [
+              -1.9,
+              3.61
+            ],
+            [
+              -1.8,
+              3.24
+            ],
+            [
+              -1.7,
+              2.89
+            ],
+            [
+              -1.6,
+              2.56
+            ],
+            [
+              -1.5,
+              2.25
+            ],
+            [
+              -1.4,
+              1.96
+            ],
+            [
+              -1.3,
+              1.69
+            ],
+            [
+              -1.2,
+              1.44
+            ],
+            [
+              -1.1,
+              1.21
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              -0.9,
+              0.81
+            ],
+            [
+              -0.8,
+              0.64
+            ],
+            [
+              -0.7,
+              0.49
+            ],
+            [
+              -0.6,
+              0.36
+            ],
+            [
+              -0.5,
+              0.25
+            ],
+            [
+              -0.4,
+              0.16
+            ],
+            [
+              -0.3,
+              0.09
+            ],
+            [
+              -0.2,
+              0.04
+            ],
+            [
+              -0.1,
+              0.01
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0.1,
+              0.01
+            ],
+            [
+              0.2,
+              0.04
+            ],
+            [
+              0.3,
+              0.09
+            ],
+            [
+              0.4,
+              0.16
+            ],
+            [
+              0.5,
+              0.25
+            ],
+            [
+              0.6,
+              0.36
+            ],
+            [
+              0.7,
+              0.49
+            ],
+            [
+              0.8,
+              0.64
+            ],
+            [
+              0.9,
+              0.81
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1.1,
+              1.21
+            ],
+            [
+              1.2,
+              1.44
+            ],
+            [
+              1.3,
+              1.69
+            ],
+            [
+              1.4,
+              1.96
+            ],
+            [
+              1.5,
+              2.25
+            ],
+            [
+              1.6,
+              2.56
+            ],
+            [
+              1.7,
+              2.89
+            ],
+            [
+              1.8,
+              3.24
+            ],
+            [
+              1.9,
+              3.61
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              2.1,
+              4.41
+            ],
+            [
+              2.2,
+              4.84
+            ],
+            [
+              2.3,
+              5.29
+            ],
+            [
+              2.4,
+              5.76
+            ],
+            [
+              2.5,
+              6.25
+            ],
+            [
+              2.6,
+              6.76
+            ],
+            [
+              2.7,
+              7.29
+            ],
+            [
+              2.8,
+              7.84
+            ],
+            [
+              2.9,
+              8.41
+            ],
+            [
+              3,
+              9
+            ],
+            [
+              3,
+              9
+            ]
+          ],
+          [
+            [
+              0.354,
+              9
+            ],
+            [
+              0.4,
+              8.76
+            ],
+            [
+              0.5,
+              8.25
+            ],
+            [
+              0.6,
+              7.76
+            ],
+            [
+              0.7,
+              7.29
+            ],
+            [
+              0.8,
+              6.84
+            ],
+            [
+              0.9,
+              6.41
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              1.1,
+              5.61
+            ],
+            [
+              1.2,
+              5.24
+            ],
+            [
+              1.3,
+              4.89
+            ],
+            [
+              1.4,
+              4.56
+            ],
+            [
+              1.5,
+              4.25
+            ],
+            [
+              1.6,
+              3.96
+            ],
+            [
+              1.7,
+              3.69
+            ],
+            [
+              1.8,
+              3.44
+            ],
+            [
+              1.9,
+              3.21
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              2.1,
+              2.81
+            ],
+            [
+              2.2,
+              2.64
+            ],
+            [
+              2.3,
+              2.49
+            ],
+            [
+              2.4,
+              2.36
+            ],
+            [
+              2.5,
+              2.25
+            ],
+            [
+              2.6,
+              2.16
+            ],
+            [
+              2.7,
+              2.09
+            ],
+            [
+              2.8,
+              2.04
+            ],
+            [
+              2.9,
+              2.01
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              3.1,
+              2.01
+            ],
+            [
+              3.2,
+              2.04
+            ],
+            [
+              3.3,
+              2.09
+            ],
+            [
+              3.4,
+              2.16
+            ],
+            [
+              3.5,
+              2.25
+            ],
+            [
+              3.6,
+              2.36
+            ],
+            [
+              3.7,
+              2.49
+            ],
+            [
+              3.8,
+              2.64
+            ],
+            [
+              3.9,
+              2.81
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              4.1,
+              3.21
+            ],
+            [
+              4.2,
+              3.44
+            ],
+            [
+              4.3,
+              3.69
+            ],
+            [
+              4.4,
+              3.96
+            ],
+            [
+              4.5,
+              4.25
+            ],
+            [
+              4.6,
+              4.56
+            ],
+            [
+              4.7,
+              4.89
+            ],
+            [
+              4.8,
+              5.24
+            ],
+            [
+              4.9,
+              5.61
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              5.1,
+              6.41
+            ],
+            [
+              5.2,
+              6.84
+            ],
+            [
+              5.3,
+              7.29
+            ],
+            [
+              5.4,
+              7.76
+            ],
+            [
+              5.5,
+              8.25
+            ],
+            [
+              5.6,
+              8.76
+            ],
+            [
+              5.646,
+              9
+            ]
+          ]
+        ],
+        "n": [
+          "f",
+          "g"
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: To the left",
+      "text": "20 left: g(x) = (x + 20)². At x = −20, the parentheses are 0.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A stretch",
+      "text": "g(x) = 20x². Every height is 20 times as large. (3, 9) becomes (3, 180).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A reflection",
+      "text": "g(x) = −x² + 30. The graph opens down, and its vertex is (0, 30).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The order",
+      "text": "First stretch by 10, then move 40 up: 10x² + 40. But first 40 up and then the stretch: 10(x² + 40) = 10x² + 400.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Follow a point",
+      "text": "g(x) = −20(x − 30)² + 11. The point (2, 4) goes 30 to the right. Its height becomes −20 × 4 + 11 = −69. So it becomes (32, −69).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: How far down?",
+      "text": "The graph of x² is stretched by the factor 10 and then moved right and down. Now it goes through (16, 50) and (24, 50). How far was it moved down?\n1. Both points have the same height. So the axis is in the middle: x = 20.\n2. Each point is 4 beside the axis. So it is 10 × 4² = 160 higher than the vertex.\n3. The height of the vertex is 50 − 160 = −110.\n4. The graph was moved 110 down.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "(x − 20)² is a move to the **right**. The sign in the parentheses looks the other way around.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put the x-value of the vertex in. The parentheses must be 0.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- In the parentheses: left and right. At the end: up and down.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -20,73 +555,73 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "The graph of f(x) = x² moves 6 units left and 9 units up. What is the new rule g(x)?",
-          "answer": "(x + 6)² + 9",
+          "question": "Move the parabola y = x² 18 units left and 11 units down. Which rule g(x) do you get?",
+          "answer": "(x + 18)² − 11",
           "wrong": [
             {
-              "option": "(x + 6)² − 9",
-              "text": "Up means adding after the square. The new vertex is (−6, 9)."
+              "option": "(x + 18)² + 11",
+              "text": "Down means subtracting after the square. The new vertex is (−18, −11)."
             },
             {
-              "option": "(x − 9)² − 6",
-              "text": "Left and right belong in the parentheses, up and down after them. The new vertex is (−6, 9)."
+              "option": "(x + 11)² − 18",
+              "text": "Left and right belong in the parentheses, up and down after them. The new vertex is (−18, −11)."
             },
             {
-              "option": "(x + 9)² − 6",
-              "text": "Left and right belong in the parentheses, up and down after them. The new vertex is (−6, 9)."
+              "option": "(x − 18)² − 11",
+              "text": "The new vertex is at x = −18, and there the parentheses must be 0. The new vertex is (−18, −11)."
             }
           ],
-          "right": "(x + 6)² + 9. The new vertex is (−6, 9)."
+          "right": "(x + 18)² − 11. The new vertex is (−18, −11)."
         },
         {
           "level": "easy",
           "points": 1,
-          "question": "The graph of f(x) = x² is stretched vertically by the factor 5 and then moved 11 units down. What is g(x)?",
-          "answer": "5x² − 11",
+          "question": "f(x) = x²: its graph is shrunk vertically by the factor 0.2, reflected over the x-axis and at last moved 10 units up. What is g(x)?",
+          "answer": "−0.2x² + 10",
           "wrong": [
             {
-              "option": "5(x − 11)²",
-              "text": "Up and down is a number after the square, not in the parentheses. Multiply x² by 5. Then subtract 11."
+              "option": "0.2x² + 10",
+              "text": "A reflection over the x-axis needs a minus sign in front of x². Multiply x² by −0.2. Then add 10."
             },
             {
-              "option": "5x² − 55",
-              "text": "The move comes last, so its number is not multiplied. Multiply x² by 5. Then subtract 11."
+              "option": "−0.2x² − 2",
+              "text": "The move comes last, so its number is not multiplied. Multiply x² by −0.2. Then add 10."
             },
             {
-              "option": "−5x² − 11",
-              "text": "There is no reflection, so the number in front of x² is positive. Multiply x² by 5. Then subtract 11."
+              "option": "−5x² + 10",
+              "text": "Each height is multiplied by 0.2. Multiply x² by −0.2. Then add 10."
             }
           ],
-          "right": "5x² − 11. Multiply x² by 5. Then subtract 11."
+          "right": "−0.2x² + 10. Multiply x² by −0.2. Then add 10."
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "The graph of f(x) = x² was changed to g. What is g(x)?",
-          "answer": "2(x + 3)² + 1",
+          "question": "f(x) = x² becomes g. What is g(x)?",
+          "answer": "−2(x + 2)² + 1",
           "wrong": [
             {
-              "option": "2(x + 3)² − 1",
-              "text": "The vertex of g has the height 1. The vertex of g is (−3, 1). From there, one step to the side changes the height by 2."
+              "option": "−2(x + 2)² − 1",
+              "text": "The vertex of g has the height 1. The vertex of g is (−2, 1). From there, one step to the side changes the height by −2."
             },
             {
-              "option": "2(x − 3)² + 1",
-              "text": "The vertex of g is at x = −3, so the parentheses must be 0 there. The vertex of g is (−3, 1). From there, one step to the side changes the height by 2."
+              "option": "−2(x − 2)² + 1",
+              "text": "The vertex of g is at x = −2, so the parentheses must be 0 there. The vertex of g is (−2, 1). From there, one step to the side changes the height by −2."
             },
             {
-              "option": "(x + 3)² + 1",
-              "text": "From the vertex of g, go 1 to the side: the height changes by 2. The vertex of g is (−3, 1). From there, one step to the side changes the height by 2."
+              "option": "−(x + 2)² + 1",
+              "text": "From the vertex of g, go 1 to the side: the height changes by 2. The vertex of g is (−2, 1). From there, one step to the side changes the height by −2."
             }
           ],
-          "right": "2(x + 3)² + 1. The vertex of g is (−3, 1). From there, one step to the side changes the height by 2.",
+          "right": "−2(x + 2)² + 1. The vertex of g is (−2, 1). From there, one step to the side changes the height by −2.",
           "pic": {
             "kind": "win",
             "x": [
-              -6,
+              -5,
               3
             ],
             "y": [
-              -1,
+              -3,
               5
             ],
             "crv": [
@@ -282,128 +817,128 @@
               ],
               [
                 [
-                  -4.414,
-                  5
-                ],
-                [
-                  -4.4,
-                  4.92
-                ],
-                [
-                  -4.3,
-                  4.38
-                ],
-                [
-                  -4.2,
-                  3.88
-                ],
-                [
-                  -4.1,
-                  3.42
-                ],
-                [
-                  -4,
-                  3
-                ],
-                [
-                  -3.9,
-                  2.62
-                ],
-                [
-                  -3.8,
-                  2.28
-                ],
-                [
-                  -3.7,
-                  1.98
-                ],
-                [
-                  -3.6,
-                  1.72
-                ],
-                [
-                  -3.5,
-                  1.5
+                  -3.414,
+                  -3
                 ],
                 [
                   -3.4,
-                  1.32
+                  -2.92
                 ],
                 [
                   -3.3,
-                  1.18
+                  -2.38
                 ],
                 [
                   -3.2,
-                  1.08
+                  -1.88
                 ],
                 [
                   -3.1,
-                  1.02
+                  -1.42
                 ],
                 [
                   -3,
-                  1
+                  -1
                 ],
                 [
                   -2.9,
-                  1.02
+                  -0.62
                 ],
                 [
                   -2.8,
-                  1.08
+                  -0.28
                 ],
                 [
                   -2.7,
-                  1.18
+                  0.02
                 ],
                 [
                   -2.6,
-                  1.32
+                  0.28
                 ],
                 [
                   -2.5,
-                  1.5
+                  0.5
                 ],
                 [
                   -2.4,
-                  1.72
+                  0.68
                 ],
                 [
                   -2.3,
-                  1.98
+                  0.82
                 ],
                 [
                   -2.2,
-                  2.28
+                  0.92
                 ],
                 [
                   -2.1,
-                  2.62
+                  0.98
                 ],
                 [
                   -2,
-                  3
+                  1
                 ],
                 [
                   -1.9,
-                  3.42
+                  0.98
                 ],
                 [
                   -1.8,
-                  3.88
+                  0.92
                 ],
                 [
                   -1.7,
-                  4.38
+                  0.82
                 ],
                 [
                   -1.6,
-                  4.92
+                  0.68
                 ],
                 [
-                  -1.586,
-                  5
+                  -1.5,
+                  0.5
+                ],
+                [
+                  -1.4,
+                  0.28
+                ],
+                [
+                  -1.3,
+                  0.02
+                ],
+                [
+                  -1.2,
+                  -0.28
+                ],
+                [
+                  -1.1,
+                  -0.62
+                ],
+                [
+                  -1,
+                  -1
+                ],
+                [
+                  -0.9,
+                  -1.42
+                ],
+                [
+                  -0.8,
+                  -1.88
+                ],
+                [
+                  -0.7,
+                  -2.38
+                ],
+                [
+                  -0.6,
+                  -2.92
+                ],
+                [
+                  -0.586,
+                  -3
                 ]
               ]
             ],
@@ -427,16 +962,16 @@
             ],
             "pt2": [
               [
-                -4,
-                3
-              ],
-              [
                 -3,
-                1
+                -1
               ],
               [
                 -2,
-                3
+                1
+              ],
+              [
+                -1,
+                -1
               ]
             ]
           }
@@ -444,65 +979,65 @@
         {
           "level": "medium",
           "points": 3,
-          "question": "The point (−1, 1) is on f(x) = x². Where does it go if the graph becomes g(x) = 5(x + 2)² + 2?",
-          "answer": "(−3, 7)",
+          "question": "The point (−5, 25) is on f(x) = x². Where does it go if the graph becomes g(x) = 3(x − 6)² + 14?",
+          "answer": "(1, 89)",
           "wrong": [
             {
-              "option": "(−7, 7)",
-              "text": "5 multiplies only the height, not x. x moves 2 units to the left: −3. The height is multiplied by 5, and then 2 is added: 7."
+              "option": "(1, 117)",
+              "text": "First multiply by 3, then add 14. x moves 6 units to the right: 1. The height is multiplied by 3, and then 14 is added: 89."
             },
             {
-              "option": "(−3, 15)",
-              "text": "First multiply by 5, then add 2. x moves 2 units to the left: −3. The height is multiplied by 5, and then 2 is added: 7."
+              "option": "(1, 61)",
+              "text": "Watch the sign of the 14. x moves 6 units to the right: 1. The height is multiplied by 3, and then 14 is added: 89."
             },
             {
-              "option": "(−3, 3)",
-              "text": "Multiply the height 1 by 5, too. x moves 2 units to the left: −3. The height is multiplied by 5, and then 2 is added: 7."
+              "option": "(−11, 89)",
+              "text": "The parentheses are 0 at x = 6, so the graph moves to the right. x moves 6 units to the right: 1. The height is multiplied by 3, and then 14 is added: 89."
             }
           ],
-          "right": "(−3, 7). x moves 2 units to the left: −3. The height is multiplied by 5, and then 2 is added: 7."
+          "right": "(1, 89). x moves 6 units to the right: 1. The height is multiplied by 3, and then 14 is added: 89."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "The graph of f(x) = −2(x − 11)² − 4 is reflected over the y-axis and then moved 14 units up. What is g(x)?",
-          "answer": "−2(x + 11)² + 10",
+          "question": "The graph of f(x) = −2(x − 7)² + 1 is reflected over the x-axis and then moved 5 units left. What is g(x)?",
+          "answer": "2(x − 2)² − 1",
           "wrong": [
             {
-              "option": "−2(x + 11)² − 18",
-              "text": "The vertex moves 14 units up. The vertex (11, −4) goes to (−11, −4) and then to (−11, 10). The number in front stays −2."
+              "option": "−2(x + 12)² + 1",
+              "text": "That is the reflection over the y-axis. The vertex (7, 1) goes to (7, −1) and then to (2, −1). The number in front changes its sign."
             },
             {
-              "option": "2(x − 11)² + 18",
-              "text": "That is the reflection over the x-axis. The vertex (11, −4) goes to (−11, −4) and then to (−11, 10). The number in front stays −2."
+              "option": "−2(x − 2)² − 1",
+              "text": "A reflection over the x-axis turns the parabola upside down. The vertex (7, 1) goes to (7, −1) and then to (2, −1). The number in front changes its sign."
             },
             {
-              "option": "−2(x − 11)² + 10",
-              "text": "The y-axis is the mirror, so the vertex goes from x = 11 to x = −11. The vertex (11, −4) goes to (−11, −4) and then to (−11, 10). The number in front stays −2."
+              "option": "2(x − 2)² + 1",
+              "text": "The height of the vertex changes its sign, too. The vertex (7, 1) goes to (7, −1) and then to (2, −1). The number in front changes its sign."
             }
           ],
-          "right": "−2(x + 11)² + 10. The vertex (11, −4) goes to (−11, −4) and then to (−11, 10). The number in front stays −2."
+          "right": "2(x − 2)² − 1. The vertex (7, 1) goes to (7, −1) and then to (2, −1). The number in front changes its sign."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "Stretch the graph of f(x) = x² vertically, and move it 1 unit right and 8 units down. It then goes through (−3, 152). By which factor was it stretched?",
-          "answer": "10",
+          "question": "The graph of f(x) = x² is stretched vertically and then moved 6 units right and 20 units up. Now it goes through (3, 92). What was the factor of the stretch?",
+          "answer": "8",
           "wrong": [
             {
-              "option": "40",
-              "text": "Square the distance to the vertex: 4² = 16. The vertex is (1, −8). The point is 4 beside it and 160 higher. 160 ÷ 16 = 10."
+              "option": "7",
+              "text": "That is 1 too little. The vertex is (6, 20). The point is 3 beside it and 72 higher. 72 ÷ 9 = 8."
             },
             {
-              "option": "20",
-              "text": "Divide by 16, not by half of it. The vertex is (1, −8). The point is 4 beside it and 160 higher. 160 ÷ 16 = 10."
+              "option": "6",
+              "text": "That is 2 too little. The vertex is (6, 20). The point is 3 beside it and 72 higher. 72 ÷ 9 = 8."
             },
             {
-              "option": "160",
-              "text": "Divide by 16, the square of the distance to the vertex. The vertex is (1, −8). The point is 4 beside it and 160 higher. 160 ÷ 16 = 10."
+              "option": "24",
+              "text": "Square the distance to the vertex: 3² = 9. The vertex is (6, 20). The point is 3 beside it and 72 higher. 72 ÷ 9 = 8."
             }
           ],
-          "right": "10. The vertex is (1, −8). The point is 4 beside it and 160 higher. 160 ÷ 16 = 10."
+          "right": "8. The vertex is (6, 20). The point is 3 beside it and 72 higher. 72 ÷ 9 = 8."
         }
       ]
     }

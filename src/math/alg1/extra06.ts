@@ -116,8 +116,8 @@ const cin: Maker = mk((r) => {
 });
 /** 6.3.3: two changes after each other */
 const egd: Maker = mk((r) => {
-  const p = 5 * int(r, 1, 30), q = 5 * int(r, 1, 18), up = half(r), a = up ? 100 + p : 100 - q, b = up ? 100 - q : 100 + p, t = (a * b) / 100, w = t - 100; if (!whole(t) || !w) return undefined; const o = pick(r, ["price", "number of visitors", "number of members", "value"]);
-  return xn(r, `A ${o} first ${up ? `rises by ${p}%` : `falls by ${q}%`} and then ${up ? `falls by ${q}%` : `rises by ${p}%`}. By how many percent is it ${w > 0 ? "greater" : "less"} than at the start?`, abs(w), [
+  const p = 5 * int(r, 1, 30), q = 5 * int(r, 1, 18), up = half(r), a = up ? 100 + p : 100 - q, b = up ? 100 - q : 100 + p, t = (a * b) / 100, w = t - 100; if (!whole(t) || !w) return undefined; const o = pick(r, ["A price", "The number of visitors", "The number of members", "The value of a house"]);
+  return xn(r, `${o} first ${up ? `rises by ${p}%` : `falls by ${q}%`} and then ${up ? `falls by ${q}%` : `rises by ${p}%`}. By how many percent is it ${w > 0 ? "greater" : "less"} than at the start?`, abs(w), [
     [abs(p - q), "The second percent is taken from a new number, so the percents do not just add up."], [p + q, "One change goes up and the other one down."], [t, "That is the new value in percent. The change is its difference to 100%."], [(p * q) / 100, "Multiply the two factors, not the two percents."], [abs(w) + 5, `Work out ${a / 100} ${X} ${b / 100} again.`], [abs(w) + 1, `Work out ${a / 100} ${X} ${b / 100} again.`], [abs(w) - 1, `Work out ${a / 100} ${X} ${b / 100} again.`],
   ].filter(([v]) => (v as number) > 0) as [number, string][], `The factors are ${a / 100} and ${b / 100}. Together: ${a / 100} ${X} ${b / 100} = ${t / 100}. That is ${t}% of the start, so it is ${abs(w)}% ${w > 0 ? "greater" : "less"}.`, IN);
 });

@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "Find the vertex, then look at a",
-      "text": "You can put every number into a quadratic function, so its domain is all real numbers. The range begins or ends at the height of the vertex. If a is positive, this is the least value, and if a is negative, the greatest. In standard form, find the vertex with x = −b/(2a) first. If only a part of the x-values is allowed, work out the values at both ends. The vertex counts only if its x is in the domain. An end that is left out is written with < or >."
+      "text": "For every quadratic function without limits, the **domain** is all real numbers: you can square every number.\nThe **range** ends at the vertex:\n- a positive: y ≥ height of the vertex.\n- a negative: y ≤ height of the vertex."
     },
     {
-      "heading": "Example",
-      "text": "f(x) = −3(x − 50)² + 70: the number in front is negative, so the range is **y ≤ 70**."
+      "heading": "Example 1: Vertex form",
+      "text": "f(x) = 20(x − 7)² + 90. The square is 0 or more. So the range is y ≥ 90.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A minus sign in front",
+      "text": "f(x) = −20(x + 7)² + 90. The range is y ≤ 90.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Standard form",
+      "text": "f(x) = x² − 40x + 350. The axis is x = 20, and f(20) = 400 − 800 + 350 = −50. So the range is y ≥ −50.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A domain with two ends",
+      "text": "f(x) = (x − 20)² + 30 for 17 ≤ x ≤ 30. The vertex is in the domain: 30 is the least value. The end farther from it is x = 30: 10² + 30 = 130. So the range is 30 ≤ y ≤ 130.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The vertex is not in the domain",
+      "text": "The same function for 25 ≤ x ≤ 30. Now the vertex does not count. f(25) = 55 and f(30) = 130. So the range is 55 ≤ y ≤ 130.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Find a missing number",
+      "text": "The range of x² − 40x + c is y ≥ 11. At the axis x = 20, the terms with x give −400. So c − 400 = 11, and c = 411.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Count the whole numbers",
+      "text": "The domain of f(x) = x² − 20x + 85 is 7 ≤ x ≤ 19. How many whole numbers are in its range?\n1. The axis is x = 10, and f(10) = 100 − 200 + 85 = −15.\n2. x = 7 is 3 from the axis, and x = 19 is 9 from it. So look at x = 19.\n3. f(19) = −15 + 9² = 66.\n4. The range is −15 ≤ y ≤ 66. From −15 to 66, with both ends, there are 81 + 1 = 82 whole numbers.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Putting in only the two ends of the domain is not enough. The vertex may lie between them.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Is the height of the vertex in your range?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Domain of the rule: all numbers. Range: from the vertex on.",
+      "kind": "sum"
     }
   ],
   "sets": [

@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "Who wins in the end?",
-      "text": "A linear function adds the same amount in each step. A quadratic function adds more each time. An exponential function with a base greater than 1 is multiplied each time, so it passes every linear and quadratic function in the end, even if it starts far behind. The average rate of change compares two places: divide the change of the value by the change of x. For a line it is always the same. If x is doubled, 5x doubles, 5x² is multiplied by 4, and 5^(x) is squared."
+      "text": "Linear, quadratic and exponential functions grow in different ways:\n- **Linear**: the same amount in each step.\n- **Quadratic**: a little more in each step.\n- **Exponential** with a base greater than 1: the same factor in each step.\nIn the end, exponential growth passes every linear and every quadratic function."
     },
     {
-      "heading": "Example",
-      "text": "x² from x = 100 to x = 300: the value changes by 80,000, and x by 200. The rate is **400**."
+      "heading": "Example 1: Values far out",
+      "text": "At x = 20: 1,000x is 20,000. 100x² is 40,000. 2^(x) is 1,048,576.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Small at first",
+      "text": "At x = 5, the same three functions have the values 5,000 and 2,500 and 32. The exponential one starts slowly.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A base less than 1",
+      "text": "900 × 0.25^(x) falls. So it does not pass anything.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Average rate of change",
+      "text": "From a to b, it is (f(b) − f(a)) ÷ (b − a). For f(x) = 20x² from 3 to 8: (1,280 − 180) ÷ 5 = 220.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Double x",
+      "text": "70x becomes 2 times as large. 70x² becomes 4 times as large. 70^(x) is squared.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: From which x on?",
+      "text": "When does 3^(x) pass 90x²? At x = 7: 2,187 and 4,410. At x = 8: 6,561 and 5,760. So from x = 8 on.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Where does the step end?",
+      "text": "From x = 3 to x = n, the average rate of change of f(x) = 20x² is 300. What is n?\n1. The change is 20n² − 20 × 3². Divide it by n − 3.\n2. n² − 3² = (n + 3)(n − 3). So the rate is 20(n + 3).\n3. 20(n + 3) = 300, so n + 3 = 15 and n = 12.\n4. Check: f(12) = 2,880 and f(3) = 180. 2,700 ÷ 9 = 300.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "\"Greater now\" does not mean \"greater in the end\".",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Calculate two or three values far out.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- In the end: exponential before quadratic before linear.",
+      "kind": "sum"
     }
   ],
   "sets": [

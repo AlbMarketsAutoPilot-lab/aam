@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "From f to g",
-      "text": "These rules work for every function f, not only for x². In f(x − h) + k, the graph moves h to the right and k up, and with the other signs to the left and down. A number in front of f multiplies all heights: more than 1 is a stretch, and between 0 and 1 is a shrink. −f(x) reflects over the x-axis, and f(−x) reflects over the y-axis. Do the changes of the height in order: first multiply, then add. To go back from g to f, undo the steps from the end."
+      "text": "You know the graph of f. Then you can find the graph of **g(x) = a × f(x + b) + c** step by step:\n- f(x + b): b to the left. f(x − b): b to the right.\n- a × f(x): every height is multiplied by a. A minus sign reflects the graph over the x-axis.\n- f(−x): reflection over the y-axis.\n- + c: up. − c: down."
     },
     {
-      "heading": "Example",
-      "text": "(5, 40) is on f. On g(x) = 10f(x − 50) + 70, it becomes **(55, 470)**."
+      "heading": "Example 1: A move",
+      "text": "g(x) = f(x − 20) + 30 is the graph of f, moved 20 right and 30 up.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A move to the left",
+      "text": "g(x) = f(x + 20) − 30: 20 left and 30 down.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Stretch and reflect",
+      "text": "g(x) = −20f(x): reflect over the x-axis, and stretch vertically by 20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Shrink",
+      "text": "g(x) = 0.25f(x): every height becomes one fourth.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Two vertices",
+      "text": "f has the vertex (10, 15), and g has the vertex (−20, 55), and both have the same shape. The move is 30 left and 40 up. So g(x) = f(x + 30) + 40.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Follow a point",
+      "text": "f goes through (10, 7). On the graph of g(x) = 20f(x − 30) + 5, the point goes 30 right, and its height becomes 20 × 7 + 5 = 145. So it is (40, 145).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: The greatest value",
+      "text": "The least value of f is 13. The greatest value of g(x) = −20f(x + 30) + c is 41. What is c?\n1. The move to the left does not change any height.\n2. Multiplied by −20, the least value of f becomes the greatest one: −20 × 13 = −260.\n3. Then c is added: −260 + c = 41.\n4. So c = 301.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "First multiply, then add. And \"+ 20\" next to x means **left**.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Follow the vertex of f through all steps.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Inside: left and right, against the sign. Outside: heights.",
+      "kind": "sum"
     }
   ],
   "sets": [

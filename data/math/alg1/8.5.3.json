@@ -7,11 +7,81 @@
   "intro": [
     {
       "heading": "Three tests",
-      "text": "First look at the x-values: do they grow in equal steps? Then test the values. Equal differences mean linear. Equal second differences, the differences of the differences, mean quadratic. Equal quotients mean exponential. Test all values, not only the first ones: some tables fit no test. If the steps of x are not equal, divide each change of the value by the change of x. For steps of 1, the second differences are 2a. For steps of n, they are 2a × n²."
+      "text": "You have a table with equal steps of x. Which kind of function is it?\n1. Are the **differences** equal? Then it is linear.\n2. Are the **second differences** equal? Then it is quadratic.\n3. Are the **quotients** equal? Then it is exponential."
     },
     {
-      "heading": "Example",
-      "text": "0, 100, 400, 900: the differences are 100, 300, 500. The second differences are **all 200**, so the function is quadratic."
+      "heading": "Example 1: First test",
+      "text": "100, 119, 138, 157: the differences are all 19. Linear.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Second test",
+      "text": "10, 20, 50, 100, 170: the differences are 10, 30, 50, 70. The second differences are all 20. Quadratic.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Third test",
+      "text": "6, 60, 600, 6,000: the quotients are all 10. Exponential.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: None of them",
+      "text": "1, 20, 21, 50, 52. The differences are 19, 1, 29, 2, and nothing is equal. It is none of the three.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Falling values",
+      "text": "800, 200, 50, 12.5: the quotients are all 0.25. That is exponential, too.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Look at the steps of x",
+      "text": "In this table, x grows by 10 each time. That is fine: the steps are equal. The second differences are all 200. So it is quadratic, and 200 = 2a × 10², so a = 1.",
+      "kind": "example",
+      "pic": {
+        "kind": "rtab",
+        "heads": [
+          "x",
+          "y"
+        ],
+        "rows": [
+          [
+            "0",
+            "10",
+            "20",
+            "30",
+            "40"
+          ],
+          [
+            "5",
+            "105",
+            "405",
+            "905",
+            "1,605"
+          ]
+        ],
+        "xy": true
+      }
+    },
+    {
+      "heading": "Example 7: A gap in the table",
+      "text": "f is quadratic, with f(0) = 17, f(1) = 20 and f(3) = 86. Its second differences are all 20. What is f(2)?\n1. The first difference is 20 − 17 = 3.\n2. The next one is 3 + 20 = 23.\n3. f(2) = 20 + 23 = 43.\n4. Check: the third difference is 43, and 43 + 43 = 86.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "If the steps of x are not equal, the three tests do not work.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Test **all** steps, not only the first two.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Linear: differences. Quadratic: second differences. Exponential: quotients.",
+      "kind": "sum"
     }
   ],
   "sets": [

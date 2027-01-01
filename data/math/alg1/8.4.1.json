@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "What does this part mean?",
-      "text": "Look at one part at a time, and ask when it is 0 and which unit it has. For a height at the time t, the number without t is the height at the start. The number in front of t is the speed at the start. In vertex form, the vertex gives the time and the height of the highest point. In factored form, the zeros are the times on the ground. If money is price times number, one factor is the price, and the other is the number sold. All forms of one expression have the same value, but each shows something else."
+      "text": "A rule in a story has parts with a meaning. Look at the form, and ask: when is this part 0?\nFor a ball in the air, h(t) is the height after t seconds."
     },
     {
-      "heading": "Example",
-      "text": "P(x) = −(x − 200)² + 7,000 is a profit at the price x. It is greatest at the price 200: **7,000 dollars**."
+      "heading": "Example 1: The start",
+      "text": "h(t) = −5t² + 11t + 37, in meters. For t = 0, only 37 is left. So the ball starts at a height of 37 meters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: The speed at the start",
+      "text": "In Example 1, 11 belongs to t. It is the speed at the start: 11 meters per second. The term −5t² comes from gravity.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The landing",
+      "text": "h(t) = −5(t − 9)(t + 2). At t = 9, the first factor is 0, so the height is 0. The ball lands after 9 seconds. t = −2 is before the start, so it has no meaning here.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: The highest point",
+      "text": "h(t) = −5(t − 3)² + 61. The square is 0 at t = 3. So the greatest height is 61 meters, after 3 seconds.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A price",
+      "text": "A museum sells 410 tickets at $23 each. For each $1 less, it sells 30 more. After x steps, the price is 23 − x, and the number of tickets is 410 + 30x. The product is the money that comes in.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A profit",
+      "text": "P(x) = −(x − 45)² + 2,300. At the price of $45, the profit is the greatest: $2,300.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Two steps more",
+      "text": "A ball is thrown up from a tower: h(t) = −5(t − 11)(t + 1) meters. How much higher than the start is its highest point?\n1. The height is 0 at t = 11 and t = −1. The highest point is in the middle: t = 5.\n2. h(5) = −5 × (−6) × 6 = 180 meters.\n3. At the start, t = 0: −5 × (−11) × 1 = 55 meters.\n4. The difference is 180 − 55 = 125 meters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A time and a height are not the same. Look at the unit.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put in t = 0. Does the start make sense?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Standard form: start. Factors: landing. Vertex form: highest point.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -150,11 +196,57 @@
     "intro": [
       {
         "heading": "What does this part mean?",
-        "text": "Look at one part at a time, and ask when it is 0 and which unit it has. For a height at the time t, the number without t is the height at the start. The number in front of t is the speed at the start. In vertex form, the vertex gives the time and the height of the highest point. In factored form, the zeros are the times on the ground. If money is price times number, one factor is the price, and the other is the number sold. All forms of one expression have the same value, but each shows something else."
+        "text": "A rule in a story has parts with a meaning. Look at the form, and ask: when is this part 0?\nFor a ball in the air, h(t) is the height after t seconds."
       },
       {
-        "heading": "Example",
-        "text": "P(x) = −(x − 200)² + 7,000 is a profit at the price x. It is greatest at the price 200: **7,000 dollars**."
+        "heading": "Example 1: The start",
+        "text": "h(t) = −16t² + 45t + 37, in feet. For t = 0, only 37 is left. So the ball starts at a height of 37 feet.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: The speed at the start",
+        "text": "In Example 1, 45 belongs to t. It is the speed at the start: 45 feet per second. The term −16t² comes from gravity.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: The landing",
+        "text": "h(t) = −16(t − 9)(t + 2). At t = 9, the first factor is 0, so the height is 0. The ball lands after 9 seconds. t = −2 is before the start, so it has no meaning here.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: The highest point",
+        "text": "h(t) = −16(t − 3)² + 213. The square is 0 at t = 3. So the greatest height is 213 feet, after 3 seconds.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: A price",
+        "text": "A museum sells 410 tickets at $23 each. For each $1 less, it sells 30 more. After x steps, the price is 23 − x, and the number of tickets is 410 + 30x. The product is the money that comes in.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 6: A profit",
+        "text": "P(x) = −(x − 45)² + 2,300. At the price of $45, the profit is the greatest: $2,300.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 7: Two steps more",
+        "text": "A ball is thrown up from a tower: h(t) = −16(t − 11)(t + 1) feet. How much higher than the start is its highest point?\n1. The height is 0 at t = 11 and t = −1. The highest point is in the middle: t = 5.\n2. h(5) = −16 × (−6) × 6 = 576 feet.\n3. At the start, t = 0: −16 × (−11) × 1 = 176 feet.\n4. The difference is 576 − 176 = 400 feet.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "A time and a height are not the same. Look at the unit.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Put in t = 0. Does the start make sense?",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Standard form: start. Factors: landing. Vertex form: highest point.",
+        "kind": "sum"
       }
     ],
     "sets": [

@@ -7,11 +7,95 @@
   "intro": [
     {
       "heading": "The best curve for data",
-      "text": "Measured data never fit a rule exactly. Exponential regression finds the curve y = a × b^(x) that comes closest to all points. a is the value at x = 0, and b is the factor for each step. To choose a curve, look at the first value and at the quotients. The rule predicts values. A residual is the measured value minus the predicted one: it is positive if the point is above the curve. The smaller the sum of the squares of the residuals, the better the fit."
+      "text": "Real data never fit a curve exactly. **Regression** finds the curve that fits best. For exponential regression, it is y = a × b^(x).\n- a is the value at x = 0.\n- b is the factor for each step.\n- **Residual** = measured value − predicted value."
     },
     {
-      "heading": "Example",
-      "text": "y = 700 × 10^(x) predicts 70,000 for x = 2. If 69,100 was measured, the residual is **−900**."
+      "heading": "Example 1: What does a tell?",
+      "text": "y = 730 × 1.04^(x), with x in years. At the start, the value is about 730.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: What does b tell?",
+      "text": "1.04 = 104%. So the number grows by 4% each year. With 0.91, it would fall by 9%.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Predict",
+      "text": "For y = 700 × 1.1^(x), the prediction for x = 2 is 700 × 1.21 = 847.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Look at the dots",
+      "text": "The dots rise, and they rise faster and faster. So a curve with a base greater than 1 fits better than a line.",
+      "kind": "example",
+      "pic": {
+        "kind": "scat",
+        "nx": 7,
+        "ny": 6,
+        "sx": 1,
+        "sy": 10,
+        "pts": [
+          [
+            0,
+            0.6
+          ],
+          [
+            1,
+            0.8
+          ],
+          [
+            2,
+            1.3
+          ],
+          [
+            3,
+            1.7
+          ],
+          [
+            4,
+            2.7
+          ],
+          [
+            5,
+            3.7
+          ],
+          [
+            6,
+            5.6
+          ]
+        ],
+        "lns": []
+      }
+    },
+    {
+      "heading": "Example 5: A residual",
+      "text": "The prediction is 847, and the measured value is 860. The residual is 860 − 847 = 13. The dot lies above the curve.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: How good is the fit?",
+      "text": "Square each residual, and add the squares. Residuals of 10, −11 and 7 give 100 + 121 + 49 = 270. A smaller sum is a better fit.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Back to the curve",
+      "text": "Exponential regression gives y = a × 5^(x). The point (2, 760) has the residual 10. What does the curve predict for x = 3?\n1. Predicted value = measured value − residual: 760 − 10 = 750.\n2. From x = 2 to x = 3 is one step: multiply by 5.\n3. 750 × 5 = 3,750.\n4. You do not need a. But you can find it: 750 ÷ 25 = 30.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A point above the curve has a **positive** residual.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Measured = predicted + residual.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- a: start. b: factor. Residual: measured − predicted.",
+      "kind": "sum"
     }
   ],
   "sets": [

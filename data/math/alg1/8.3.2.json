@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "Each form shows something",
-      "text": "Standard form shows c, the value at x = 0. The axis x = −b/(2a) leads to the vertex, and there the function has its minimum if a is positive, or its maximum if a is negative. Factored form shows the zeros: a product is 0 if one factor is 0, so x − 4 gives the zero 4. The vertex lies in the middle between the zeros. The function rises on one side of the axis and falls on the other. To compare two functions, find the vertex of each."
+      "text": "The same function can be written in three forms. Each one shows something at once:\n- **Standard form** ax² + bx + c: the height c at x = 0.\n- **Factored form** a(x − p)(x − q): the zeros p and q.\n- **Vertex form** a(x − h)² + k: the vertex (h, k), and so the least or greatest value k."
     },
     {
-      "heading": "Example",
-      "text": "f(x) = (x − 40)(x − 60) has the zeros 40 and 60. The vertex is in the middle, at x = 50: **(50, −100)**."
+      "heading": "Example 1: One function, three forms",
+      "text": "f(x) = x² − 50x + 600 = (x − 20)(x − 30) = (x − 25)² − 25. The height at x = 0 is 600. The zeros are 20 and 30. The vertex is (25, −25).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Minimum or maximum",
+      "text": "f(x) = −10(x − 7)² + 80 has the maximum 80, because the graph opens down.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The zeros",
+      "text": "f(x) = 20(x + 30)(x − 40) is 0 at x = −30 and x = 40.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: The vertex from the zeros",
+      "text": "In Example 3, the middle of −30 and 40 is 5. So the vertex is at x = 5.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Increasing and decreasing",
+      "text": "f(x) = x² − 50x + 600 has the axis x = 25 and opens up. So it decreases for x < 25 and increases for x > 25.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Compare two functions",
+      "text": "The minimum of x² + 40 is 40. The minimum of (x − 90)² + 30 is 30. So the second one is less, although 90 is a large number.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: From the zeros to the y-axis",
+      "text": "f has the zeros −10 and 4, and its greatest value is 98. At which height does its graph cross the y-axis?\n1. f(x) = a(x + 10)(x − 4).\n2. The vertex is in the middle of −10 and 4, at x = −3.\n3. There the factors are 7 and −7. So −49a = 98, and a = −2.\n4. At x = 0: −2 × 10 × (−4) = 80.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The minimum is the **height** of the vertex, not its x-value.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put x = 0 into every form. You must get the same number.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- c: y-axis. Factors: zeros. Square: vertex.",
+      "kind": "sum"
     }
   ],
   "sets": [

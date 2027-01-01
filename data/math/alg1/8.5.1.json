@@ -7,11 +7,81 @@
   "intro": [
     {
       "heading": "Differences, second differences, quotients",
-      "text": "Look at equal steps of x. If the differences are equal, the function is linear, mx + b, and the difference is m. If the quotients are equal, it is exponential, a × b^(x), and the quotient is b. If the differences of the differences are equal, it is quadratic, and these second differences are 2a. The value at x = 0 is the number at the end, or the start of an exponential function. If the values mirror each other, use the vertex form. Test the rule with a second value."
+      "text": "Look at the values for equal steps of x:\n- Equal **differences**: linear, f(x) = mx + b.\n- Equal **second differences**: quadratic, f(x) = ax² + bx + c. The second difference is 2a.\n- Equal **quotients**: exponential, f(x) = a × b^(x).\nIn all three, the value at x = 0 helps."
     },
     {
-      "heading": "Example",
-      "text": "70, 120, 270, 520 for x = 0, 1, 2, 3: the second differences are 100, so a = 50. The rule is **50x² + 70**."
+      "heading": "Example 1: Linear",
+      "text": "30, 43, 56, 69: each step adds 13. So f(x) = 13x + 30.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Exponential",
+      "text": "7, 70, 700, 7,000: each step multiplies by 10. So f(x) = 7 × 10^(x).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Quadratic",
+      "text": "For x = 0, 1, 2, 3, the values are 30, 50, 110, 210. The differences are 20, 60, 100, and the second differences are 40. So a = 20, and f(x) = 20x² + 30.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: With a term bx",
+      "text": "The values are 40, 65, 110, 175. The differences are 25, 45, 65, and the second differences are 20. So a = 10. At x = 0, the value is 40. From x = 0 to x = 1, it changes by a + b = 25, so b = 15. The rule is 10x² + 15x + 40.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Read the vertex",
+      "text": "In this table, the values are the same on both sides of x = 1. So the vertex is (1, 20). One step to the side adds 7. The rule is 7(x − 1)² + 20.",
+      "kind": "example",
+      "pic": {
+        "kind": "rtab",
+        "heads": [
+          "x",
+          "y"
+        ],
+        "rows": [
+          [
+            "−1",
+            "0",
+            "1",
+            "2",
+            "3"
+          ],
+          [
+            "48",
+            "27",
+            "20",
+            "27",
+            "48"
+          ]
+        ],
+        "xy": true
+      }
+    },
+    {
+      "heading": "Example 6: Go on",
+      "text": "In Example 4, the next difference is 85. So the next value is 175 + 85 = 260.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Two functions, two kinds",
+      "text": "f is linear, and g is exponential. f(0) = g(0) = 20 and f(1) = g(1) = 120. What is g(3) − f(3)?\n1. f adds 100 in each step: f(3) = 20 + 300 = 320.\n2. g multiplies by 6 in each step: g(3) = 20 × 216 = 4,320.\n3. The difference is 4,320 − 320 = 4,000.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The second difference is **2a**, so take half of it.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Test your rule with a value that you did not use.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Differences, second differences, quotients: test them in this order.",
+      "kind": "sum"
     }
   ],
   "sets": [
