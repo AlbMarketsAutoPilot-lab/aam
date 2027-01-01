@@ -203,5 +203,6 @@ only what the fixes touch, then report briefly: what was read, what was found, w
 | Grade 7, Topic 7 | done, tested and merged 1 Jan 2027 |
 | Grade 7, Topic 8 | done, tested and merged 1 Jan 2027 |
 | Grade 7, tests, screens and audit | done 1 Jan 2027, merged to `main` on the owner's word; 145 of 146 long tests passed, the last one (an estimate too far off in 3.2.3) corrected and run again |
-| Grade 8, Topics 1 to 8 | written 1 Jan 2027, their own Topic tests passed; audit, screens and long check follow |
-| Grade 8 | next: audit by reading, screens, long check |
+| Grade 8, Topics 1 to 8 | done and tested 1 Jan 2027, not merged yet |
+| Grade 8, tests, screens and audit | done 1 Jan 2027: every long test passed (2,000 runs per chapter, Metric and US), run as four parts side by side (`G8_TOPIC=1,8`, `2,7`, `3,4`, `5,6` with `G8_RUNS=2000`), about 9 minutes; each chapter has its own fixed seed, so this checks the same as `MATH_ALL=1` |
+| Algebra 1 | next, after the owner's OK |
