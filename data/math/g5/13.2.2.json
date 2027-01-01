@@ -7,11 +7,47 @@
   "intro": [
     {
       "heading": "Two steps in one line",
-      "text": "Find the two operations in the words and ask which one comes first. If adding or subtracting comes first, put it in parentheses, because without them you multiply or divide first. \"The sum of\" and \"the difference of\" two numbers name one group: keep them together. If multiplying or dividing comes first, no parentheses are needed. × a group means that every number in the group is multiplied. Check your expression: read it back in words."
+      "text": "Words can hide two operations. Ask: which one comes first?\n\"The sum of 13 and 22, times 4\": first the sum, then times 4. Adding must come first, so it needs parentheses: (13 + 22) × 4 = **140**."
     },
     {
-      "heading": "Example",
-      "text": "\"4 times the sum of 300 and 500\" is 4 × (300 + 500). \"300 more than the product of 4 and 500\" is 4 × 500 + 300."
+      "heading": "Example 1: No parentheses needed",
+      "text": "\"70 minus the product of 11 and 3\": first the product. Multiplying comes first anyway: 70 − 11 × 3 = **37**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Listen for the group",
+      "text": "\"The sum of\", \"the difference of\", \"the product of\" always name two numbers that belong together. Draw a ring around them in your mind: 6 times (the difference of 31 and 9) is 6 × (31 − 9).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Two ways to write it",
+      "text": "6 × (31 − 9) means: 6 groups of 31 − 9. You can also write 6 × 31 − 6 × 9. Both are 132.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Words for an expression",
+      "text": "(44 + 22) ÷ 6 can be read: \"add 44 and 22, then divide by 6\", or \"the sum of 44 and 22, divided by 6\".",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Go back",
+      "text": "5 times the sum of 13 and a number is 120. What is the number?\n1. The last step was \"times 5\". Undo it: 120 ÷ 5 = 24. That is the sum.\n2. 13 + a number = 24. Undo it: 24 − 13 = **11**.\n3. Check: 13 + 11 = 24, and 5 × 24 = 120.\nTo go back, start with the last step and always do the opposite: ÷ for ×, − for +.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "\"Add 9 to 13, then multiply by 4\" is not 13 + 9 × 4. There the multiplication would come first.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Which step would you do first in your expression? It must be the step that the words name first.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Adding or subtracting comes first? Use parentheses.\n- \"The sum of\" and \"the difference of\" name one group.\n- To go back, undo the last step first.",
+      "kind": "sum"
     }
   ],
   "sets": [

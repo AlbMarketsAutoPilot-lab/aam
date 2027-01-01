@@ -7,11 +7,42 @@
   "intro": [
     {
       "heading": "Same numbers, other groups",
-      "text": "Parentheses tell which numbers belong together and what comes first. Move them, and the value can change. Sometimes it stays the same: when the parentheses are around a step that comes first anyway. To make an equation true, try one place after the other and work out each value. For the greatest value, ask what each place does: does a big number get multiplied, or is more taken away? With two pairs, do both groups first; with brackets, go from the inside out."
+      "text": "Parentheses show which numbers belong together and what comes first. Move them, and the value can change:\n- 11 × 4 + 13 = 57\n- 11 × (4 + 13) = **187**"
     },
     {
-      "heading": "Example",
-      "text": "300 + 200 × 4 is 1,100. With parentheses around the sum, the value is 2,000. With parentheses around the product, it is still 1,100."
+      "heading": "Example 1: Parentheses that change nothing",
+      "text": "(11 × 4) + 13 is 57, too. The multiplication comes first anyway. So these parentheses are not needed.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Make it true",
+      "text": "88 ÷ 4 + 7 × 2 = 16. Where do the parentheses go? Try one place after the other:\n- 88 ÷ (4 + 7) × 2 = 8 × 2 = 16. That is it!\n- (88 ÷ 4 + 7) × 2 = 29 × 2 = 58. No.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Multiply a group",
+      "text": "11 × (20 + 4) is 11 × 24. It is the same as 11 × 20 + 11 × 4 = 220 + 44 = **264**. The 11 multiplies every number in the group. 11 × 20 + 4 would be only 224.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: The greatest value",
+      "text": "Put one pair of parentheses into 14 + 2 × 11 + 5. How great can the value get?\nAsk: what does a big number do? It should be multiplied. Try the places:\n- (14 + 2) × 11 + 5 = 16 × 11 + 5 = **181**\n- 14 + 2 × (11 + 5) = 14 + 32 = 46\n- (14 + 2 × 11) + 5 = 41: that changes nothing.\nThe greatest value is the first one. The 11 multiplies the whole sum 14 + 2.\nFor the least value, think the other way: take away as much as you can, or divide by a big group.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "With a − before the parentheses, everything inside is taken away: 50 − (13 + 11) = 26, but 50 − 13 + 11 = 48.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Write down the value next to each place. Then you can compare them without guessing.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Parentheses come first.\n- Around a step that comes first anyway, they change nothing.\n- To find the best place, try all of them in order.",
+      "kind": "sum"
     }
   ],
   "sets": [

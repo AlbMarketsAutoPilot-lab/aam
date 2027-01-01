@@ -7,11 +7,47 @@
   "intro": [
     {
       "heading": "Find the mistake",
-      "text": "These mistakes happen often: adding or subtracting before multiplying or dividing, skipping the parentheses, multiplying before dividing when the ÷ is on the left, adding before subtracting when the − is on the left. To check someone's work, do the steps yourself, one at a time. Compare each line with the line before it: the value must stay the same. The first line that does not fit has the mistake; the lines after it can be worked out well and still end in a wrong number."
+      "text": "Everybody makes mistakes. Good thinkers know how to find them. These happen most often:\n- Adding or subtracting before multiplying or dividing.\n- Skipping the parentheses.\n- Multiplying before dividing, when the ÷ is on the left.\n- Adding before subtracting, when the − is on the left."
     },
     {
-      "heading": "Example",
-      "text": "Someone says that 700 + 200 × 3 is 2,700. That adds first. The right way is to multiply first: 700 and 600 make 1,300."
+      "heading": "Example 1: Too early",
+      "text": "Ben writes 14 + 11 × 3 = 75. He added first: 25 × 3. Right is 14 + 33 = **47**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Not from left to right",
+      "text": "Eva writes 88 − 22 + 11 = 55. She added 22 and 11 first. But the − is on the left: 66 + 11 = **77**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Line by line",
+      "text": "Each line must have the same value as the line before it.\n- (31 − 9) ÷ 11 + 13 × 2\n- Line 1: 22 ÷ 11 + 13 × 2\n- Line 2: 2 + 13 × 2\n- Line 3: 15 × 2\n- Line 4: 30\nLine 3 has the first mistake: 13 × 2 comes first, and 2 + 26 = **28**. Line 4 is worked out right, but it follows from a wrong line.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Back from a wrong answer",
+      "text": "Ben works out 11 + ___ × 4, but he only goes from left to right. He gets 100. What is the right value?\n1. Ben's last step was × 4. Before it he had 100 ÷ 4 = 25.\n2. His first step was 11 + ___ = 25. So the blank is 14.\n3. Now do it in the right order: 14 × 4 = 56, and 11 + 56 = **67**.\nA wrong answer can tell you a lot, if you know how the mistake was made.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: When is left to right fine?",
+      "text": "In 13 × 2 + 11 the × is on the left anyway. So going from left to right gives the right value, 37.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Two people with different answers cannot both be right. But both can be wrong!",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Do not only look at the last number. Work the expression out yourself, and then compare it line by line.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Look for the first wrong line.\n- An expression has only one value.\n- Say what the mistake was, not only that there is one.",
+      "kind": "sum"
     }
   ],
   "sets": [

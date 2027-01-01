@@ -10,103 +10,15 @@
 // Every expression is a text; `run` works it out step by step, the right way or with one of the real mistakes (from left to
 // right, parentheses skipped, adding first, × before ÷, + before −), so wrong options and corrections follow from it.
 // No measurement units: one version for Metric and US. ====
+import { builder } from "./build";
+import { EXTRA13, THIRD13 } from "./extra13";
+import { INTRO13 } from "./intro13";
+import { type Mode, M, MD, tk, nu, isN, show, strip, calc, step, run, val, rv, how, SAY, slips, SW, real, type Rg, fill, mk, nums, ask, alt, places, eq, late } from "./expr13";
 import { cap, type GkChapter, int, pick, type Rnd, shuffled } from "../gk";
-import type { IntroPart, Level, Question } from "../course";
-import { by, C, type Cand, cm, D, D3, d3q, form, type Gen, I, noBan, nq, Q6, re, type TCand, tq, who, X } from "./shared";
+import type { Level, Question } from "../course";
+import { type Cand, cm, D, D3, d3q, form, type Gen, nq, Q6, re, type TCand, tq, who, X } from "./shared";
 
 // ======================= working out an expression =======================
-type Mode = "ok" | "l2r" | "skip" | "raw" | "add" | "mul1" | "plus1";
-const M = "−", ALL = `+${M}${X}${D}`, MD = X + D, AS = `+${M}`;
-const RANK: Record<Mode, string[]> = { ok: [MD, AS], skip: [MD, AS], l2r: [ALL], raw: [ALL], add: [AS, MD], mul1: [X, D, AS], plus1: [MD, "+", M] };
-const tk = (e: string): string[] => e.match(/\d[\d,]*|[+−×÷()[\]]/g)!;
-const nu = (t: string) => Number(t.replace(/,/g, ""));
-const isN = (t: string) => /\d/.test(t);
-const show = (l: string[]) => l.join(" ").replace(/([([]) /g, "$1").replace(/ ([)\]])/g, "$1");
-const strip = (e: string) => show(tk(e).filter((t) => !/[()[\]]/.test(t)));
-const calc = (a: number, o: string, b: number) => (o === "+" ? a + b : o === M ? a - b : o === X ? a * b : a / b);
-/** One step: the innermost parentheses first, then the ranks of `mode`, from left to right. */
-const step = (l: string[], mode: Mode): { l: string[]; s: string; v: number } => {
-  let c = l.findIndex((t) => t === ")" || t === "]"), o = -1;
-  if (c < 0) c = l.length; else for (o = c - 1; l[o] !== "(" && l[o] !== "["; o--);
-  let i = -1;
-  for (const r of RANK[mode]) { i = l.findIndex((t, j) => j > o && j < c && t.length === 1 && r.includes(t)); if (i >= 0) break; }
-  const v = calc(nu(l[i - 1]), l[i], nu(l[i + 1])), t = Number.isInteger(v) ? cm(v) : String(v), one = o >= 0 && c - o === 4;
-  return { l: one ? [...l.slice(0, o), t, ...l.slice(c + 1)] : [...l.slice(0, i - 1), t, ...l.slice(i + 2)], s: `${l[i - 1]} ${l[i]} ${l[i + 1]} = ${t}`, v };
-};
-type Run = { v: number; s: string[]; l: string[]; m: number[] };
-/** All steps, or undefined when one is not a whole number above 0 (`strict`). */
-const run = (e: string, mode: Mode = "ok", strict = true): Run | undefined => {
-  let l = tk(mode === "skip" || mode === "raw" ? strip(e) : e);
-  const r: Run = { v: 0, s: [], l: [], m: [] };
-  while (l.length > 1) { const x = step(l, mode); if (strict ? !Number.isInteger(x.v) || x.v <= 0 : !Number.isFinite(x.v)) return undefined; l = x.l; r.s.push(x.s); r.l.push(show(l)); r.m.push(x.v); r.v = x.v; }
-  return r;
-};
-const val = (e: string) => run(e)!.v;
-/** the value as any number, for comparing options */
-const rv = (e: string) => run(e, "ok", false)?.v ?? NaN;
-const how = (e: string) => { const s = run(e)!.s; return s.length === 1 ? `${s[0]}.` : `First ${s.join(", then ")}.`; };
-const SAY: [Mode, string][] = [
-  ["l2r", "That only goes from left to right. Multiply and divide before you add and subtract."],
-  ["skip", "That skips the parentheses. Do what is inside them first."],
-  ["raw", "That skips the parentheses and only goes from left to right."],
-  ["mul1", `That multiplies before it divides. ${X} and ${D} go from left to right.`],
-  ["plus1", `That adds before it subtracts. + and ${M} go from left to right.`],
-  ["add", "That adds or subtracts before it multiplies or divides."],
-];
-const slips = (e: string): Cand[] => SAY.flatMap(([m, t]): Cand[] => { const r = run(e, m); return r ? [[r.v, t]] : []; });
-const SW: Record<string, string> = { "+": M, [M]: "+", [X]: D, [D]: X };
-const DOES: Record<string, string> = { "+": "adding", [M]: "subtracting", [X]: "multiplying", [D]: "dividing" };
-/** more mistakes: the wrong operation in one step (+ for −, + for ×, − for ÷), the last step missing, 10 too many or too few */
-const late = (e: string): Cand[] => {
-  const r = run(e)!, out: Cand[] = [];
-  for (let k = r.m.length - 1; k >= 0; k--) {
-    const [a, o, b] = r.s[k].split(" = ")[0].split(" "), z = o === M || o === X ? "+" : M, v = calc(nu(a), z, nu(b)); if (v <= 0) continue;
-    const before = k ? r.l[k - 1] : e, after = r.l[k], w = after === cm(r.m[k]) ? { v } : run(show(swapIn(tk(before), a, o, b, cm(v))));
-    if (w) out.push([w.v, `That ${z === "+" ? "adds" : "subtracts"} ${z === "+" ? `${a} and ${b}` : `${b} from ${a}`} instead of ${DOES[o]}.`]);
-  }
-  return [...out, ...(r.m.length > 1 ? [[r.m[r.m.length - 2], "That leaves out the last step."] as Cand] : []), [r.v + 10, "That is 10 too much. Check the tens."], [r.v - 10, "That is 10 too little. Check the tens."]];
-};
-/** the tokens with the first "a o b" worked out as `v` */
-const swapIn = (l: string[], a: string, o: string, b: string, v: string) => {
-  const i = l.findIndex((t, j) => t === a && l[j + 1] === o && l[j + 2] === b), par = /[([]/.test(l[i - 1] ?? "") && /[)\]]/.test(l[i + 3] ?? "");
-  return par ? [...l.slice(0, i - 1), v, ...l.slice(i + 4)] : [...l.slice(0, i), v, ...l.slice(i + 3)];
-};
-const real = (e: string, n: number) => new Set(slips(e).map(([v]) => v).filter((v) => v !== val(e))).size >= n;
-
-type Rg = Record<string, [number, number]>;
-/** Letters into numbers: capitals 12 to 60, small letters 2 to 12, or the letter's own range. */
-const fill = (rnd: Rnd, tpl: string, R: Rg = {}) => tpl.replace(/[A-Za-z]/g, (c) => { const [a, b] = R[c] ?? (c < "a" ? [12, 60] : [2, 12]); return cm(int(rnd, a, b)); });
-/** An expression with different numbers, whole steps, and a value from lo to hi. */
-const mk = (rnd: Rnd, tpls: string[], ok: (e: string) => boolean = () => true, lo = 5, hi = 200, R: Rg = {}) => {
-  const t = pick(rnd, tpls);
-  return re(() => {
-    const e = fill(rnd, t, R), n = tk(e).filter(isN), r = new Set(n).size === n.length ? run(e) : undefined;
-    return r && r.v >= lo && r.v <= hi && r.m.every((x) => x <= Math.max(hi, 400)) && ok(e) ? e : undefined;
-  });
-};
-const nums = (e: string) => tk(e).filter(isN);
-const ask = (rnd: Rnd, e: string) => form(rnd, `What is the value of ${e}?`, `Evaluate this expression: ${e}`, `Work out ${e}. What do you get?`);
-const alt = (...f: Gen[]): Gen => (rnd, level) => pick(rnd, f)(rnd, level);
-
-/** every way to put one pair of parentheses into an expression without any */
-const places = (e: string): { e: string; g: string }[] => {
-  const l = tk(e), out: { e: string; g: string }[] = [];
-  for (let a = 0; a < l.length; a += 2) for (let b = a + 2; b < l.length; b += 2) if (b - a < l.length - 1) out.push({ e: show([...l.slice(0, a), "(", ...l.slice(a, b + 1), ")", ...l.slice(b + 1)]), g: show(l.slice(a, b + 1)) });
-  return out;
-};
-/** Other expressions with the same numbers: no parentheses, other places, another sign. */
-const alts = (rnd: Rnd, e: string): TCand[] => {
-  const l = tk(e), s = strip(e), first = s === e ? [] : [[s, `Without the parentheses, ${step(tk(s), "ok").s.split(" = ")[0]} is done first.`] as TCand];
-  const pl = shuffled(rnd, places(s).map((p): TCand => [p.e, `That works out ${p.g} first.`]));
-  const sw = shuffled(rnd, l.flatMap((t, i): TCand[] => (SW[t] ? [[show([...l.slice(0, i), SW[t], ...l.slice(i + 1)]), `One sign is wrong: it must be ${t}, not ${SW[t]}.`]] : [])));
-  return [...first, ...pl.slice(0, 1), ...sw.slice(0, 1), ...shuffled(rnd, [...pl.slice(1), ...sw.slice(1)]), [show(l.map((t) => SW[t] ?? t)), "The signs are wrong."]];
-};
-/** "Which expression ...?": wrong options have another value than the right one and than each other. */
-const eq = (rnd: Rnd, level: Level, q: string, e: string, why: string, more: TCand[] = []): Question => {
-  const seen = [rv(e)], all = alts(rnd, e), up = (l: TCand[], ok: boolean) => l.filter(([o]) => ok === rv(o) > 0); // values above 0 first
-  const c = [...more, ...up(all, true), ...up(all, false)].filter(([o]) => { const x = rv(o); if (!Number.isFinite(x) || seen.some((s) => Math.abs(s - x) < 1e-9)) return false; seen.push(x); return true; });
-  return tq(level, q, e, c, why);
-};
 
 // ======================= 13.1.1 the order of operations =======================
 const oPlain: Gen = (rnd, level) => { const e = mk(rnd, [`A + b ${X} c ${M} d`, `A ${M} b ${X} c + d`, `a ${X} b ${M} C ${D} d`, `A ${D} b + c ${X} d`, `A ${M} B ${D} c + d`, `A + B ${D} c ${M} d`], (e) => real(e, 1)); return nq(level, ask(rnd, e), val(e), [...slips(e), ...late(e)], how(e)); };
@@ -257,7 +169,7 @@ const wPart: Gen = (rnd, level) => {
   const [w, m] = ([["half", 2], ["one third", 3], ["one fourth", 4]] as [string, number][])[int(rnd, 0, 2)], T = D3(re(() => { const t = int(rnd, 21, 195) * 100; return t % 1000 ? t : undefined; })), N = cm(n * m);
   if (k === 1) return tq(level, q(`${w} of ${N}`), `${N} ${D} ${m}`, [[`${N} ${X} ${m}`, `That makes it ${m} times as big.`], [`${N} ${M} ${m}`, `That only takes away ${m}.`], [`${m} ${D} ${N}`, "The numbers are in the wrong order."]], `${cap(w)} of a number is the number divided by ${m}.`);
   if (k === 2) { const [w2, z] = pick(rnd, [["double", 2], ["triple", 3], ["ten times", 10]] as [string, number][]); return tq(level, q(`${w2} ${T}`), `${z} ${X} ${T}`, [[`${z} + ${T}`, `That is only ${z} more.`], [`${T} ${D} ${z}`, "That makes it smaller."], [`${T} ${M} ${z}`, `That is ${z} less.`]], `${cap(w2)} means ${z} times as much.`); }
-  const S = D3(int(rnd, 200, 400) * 100 + 50); return tq(level, q(`${T} less than ${S}`), `${S} ${M} ${T}`, [[`${T} ${M} ${S}`, `Start with ${S} and take ${T} away.`], [`${S} + ${T}`, "Less than means subtract."], [`${S} ${D} ${T}`, "Less than does not mean divide."]], `Start with ${S} and take ${T} away.`);
+  const S = D3(int(rnd, 200, 400) * 100 + 50); return tq(level, q(`${T} less than ${S}`), `${S} ${M} ${T}`, [[`${T} ${M} ${S}`, "These numbers are in the wrong order."], [`${S} + ${T}`, "Less than means subtract."], [`${S} ${D} ${T}`, "Less than does not mean divide."]], `Start with ${S} and take ${T} away.`);
 };
 /** one-operation stories: [story, asked, sign, why]; the word in the story often points to another sign */
 const ONE: ((a: string, b: string, W: string, V: string) => [string, string, string, string])[] = [
@@ -518,19 +430,20 @@ const xNew: Gen = (rnd, level) => re(() => {
 });
 
 // ======================= the chapters =======================
-const T13: Record<string, [IntroPart[], GkChapter["quiz"]]> = {
-  "13.1.1": [I("Which step comes first?", `Everyone must get the same value for an expression, so there is an order. 1. Work inside the parentheses. If there are brackets [ ] around parentheses, do the inside ones first, then the brackets. 2. Multiply and divide, from left to right. 3. Add and subtract, from left to right. ${X} is not stronger than ${D}, and + is not stronger than ${M}: the one on the left goes first. Do one step at a time and write what is left after each step. For a missing number, work backward or try numbers.`, `In 900 ${M} 200 ${X} 3 + 70, multiply first: that gives 600. Then go from left to right: 300, then 370.`), Q6(oPlain, oFirst, oPar, oBlank, oBrack, alt(oTie, oLeft))],
-  "13.1.2": [I("Find the mistake", `These mistakes happen often: adding or subtracting before multiplying or dividing, skipping the parentheses, multiplying before dividing when the ${D} is on the left, adding before subtracting when the ${M} is on the left. To check someone's work, do the steps yourself, one at a time. Compare each line with the line before it: the value must stay the same. The first line that does not fit has the mistake; the lines after it can be worked out well and still end in a wrong number.`, `Someone says that 700 + 200 ${X} 3 is 2,700. That adds first. The right way is to multiply first: 700 and 600 make 1,300.`), Q6(mWhat(MIS1), mRight, mWho, mWhat(MIS2), mLine, mFar)],
-  "13.1.3": [I("Same numbers, other groups", "Parentheses tell which numbers belong together and what comes first. Move them, and the value can change. Sometimes it stays the same: when the parentheses are around a step that comes first anyway. To make an equation true, try one place after the other and work out each value. For the greatest value, ask what each place does: does a big number get multiplied, or is more taken away? With two pairs, do both groups first; with brackets, go from the inside out.", `300 + 200 ${X} 4 is 1,100. With parentheses around the sum, the value is 2,000. With parentheses around the product, it is still 1,100.`), Q6(pVal, pSame, pTrue, pDiff, pMost, pTwo)],
-  "13.2.1": [I("Words and signs", `An expression has numbers and signs, but no equal sign. Sum, more than, and increased by mean +. Difference, less than, and decreased by mean ${M}. Product, times, and groups of mean ${X}. Quotient, divided by, and split into equal parts mean ${D}. Be careful with the order: "less than" and "subtract from" turn the numbers around. A fraction OF a number means multiply. In a story, do not trust one word: "more" can also mean that the other person has less. Ask who has more.`, `"900 less than 5,000" is 5,000 ${M} 900. "The quotient of 5,000 and 20" is 5,000 ${D} 20.`), Q6(wTo, wBack, wPart, wStory, wNot, wNum)],
-  "13.2.2": [I("Two steps in one line", `Find the two operations in the words and ask which one comes first. If adding or subtracting comes first, put it in parentheses, because without them you multiply or divide first. "The sum of" and "the difference of" two numbers name one group: keep them together. If multiplying or dividing comes first, no parentheses are needed. ${X} a group means that every number in the group is multiplied. Check your expression: read it back in words.`, `"4 times the sum of 300 and 500" is 4 ${X} (300 + 500). "300 more than the product of 4 and 500" is 4 ${X} 500 + 300.`), Q6(tTo(GRP), tTo(UNG), tBack, tNum, tFix, tYes)],
-  "13.2.3": [I("From a story to an expression", `Read the story and ask: what do I find first? Equal groups mean ${X}, sharing or packing means ${D}, putting together means +, taking away means ${M}. When you must add or subtract before you multiply or divide, use parentheses. Write the numbers in one line and do not work them out yet. Then check: does each part of the expression tell something about the story? Two expressions can look different and both be right.`, `700 adults and 800 children each pay $20. Add the people first: (700 + 800) ${X} 20. You can also write 700 ${X} 20 + 800 ${X} 20.`), Q6(sEx(EZ), sEx(EG), sEx(MD4), sYes, sEx(HD), sFix)],
-  "13.3.1": [I("Compare without calculating", `You can compare two expressions without working them out. Look for the same group in both. If one of them is 5 ${X} the group, it is 5 times as large. If the group is divided by 5, the result is 1/5 as large. If 5 is added, it is only 5 more; if 5 is taken away, it is 5 less. Seven groups are two groups more than five groups. In words, "10 less than 3 times a score" means: first 3 times the score, then take 10 away.`, `6 ${X} (5,000 + 700) is 6 times as large as 5,000 + 700, and it is 2 groups more than 4 ${X} (5,000 + 700).`), Q6(cHow, cTrue, cPick, cMore, cOrd, cSay)],
-  "13.4.1": [I("Plan before you calculate", `Read the question at the end of the story first. What do you need to know to answer it? Write down the steps in order, and say what each result means. Do not stop too early: the number you find after one step is often not the answer. When something is left over, think: do you need one more, or do you leave it out? When two shops are compared, find the whole cost in both. At the end, ask if your answer makes sense.`, "A hall has 90 rows of 100 seats, and 2,000 seats are empty. There are 9,000 seats, so 7,000 people are in the hall."), Q6(yRow, yBike, yPack, yShare, yBus, ySave)],
-  "13.4.2": [I("One expression for the whole story", "You can write all the steps of a story in one expression. Start with what you must find first and put it in parentheses if it adds or subtracts. Then work it out in the right order. Every part of the expression has a meaning: a sum in parentheses can be all the people, or what one box holds. When the story changes, find the number that changes and leave the rest. Two different expressions are both right when they tell the same story and have the same value.", `5 shelves with 200 books and 100 games each: 5 ${X} (200 + 100). The part in parentheses is what one shelf holds. The value is 1,500.`), Q6(xVal, xMean, xSolve(() => [U.pear.m, U.shelf.m, U.pass.m]), xWho, xNew, xSolve(() => HU))],
-  "13.4.3": [I("Choose the operation", `Before you calculate, ask what the story does. Are two amounts compared? Find out who has more: "300 fewer than on Sunday" means that Sunday has more. Are there equal groups? Multiply for all of them; divide to find one group or the number of groups. Something left over can be the answer, can be left out, or can need one more box. Some stories give a number that you do not need: leave it out. An estimate tells you if your answer can be right.`, "90,000 fans on Sunday, 300 fewer than on Monday: Monday had 90,300 fans."), Q6(zComp, zTimes, zDiv, zRest, zRate, zExtra)],
+const T13 = {
+  "13.1.1": Q6(oPlain, oFirst, oPar, oBlank, oBrack, alt(oTie, oLeft)),
+  "13.1.2": Q6(mWhat(MIS1), mRight, mWho, mWhat(MIS2), mLine, mFar),
+  "13.1.3": Q6(pVal, pSame, pTrue, pDiff, pMost, pTwo),
+  "13.2.1": Q6(wTo, wBack, wPart, wStory, wNot, wNum),
+  "13.2.2": Q6(tTo(GRP), tTo(UNG), tBack, tNum, tFix, tYes),
+  "13.2.3": Q6(sEx(EZ), sEx(EG), sEx(MD4), sYes, sEx(HD), sFix),
+  "13.3.1": Q6(cHow, cTrue, cPick, cMore, cOrd, cSay),
+  "13.4.1": Q6(yRow, yBike, yPack, yShare, yBus, ySave),
+  "13.4.2": Q6(xVal, xMean, xSolve(() => [U.pear.m, U.shelf.m, U.pass.m]), xWho, xNew, xSolve(() => HU)),
+  "13.4.3": Q6(zComp, zTimes, zDiv, zRest, zRate, zExtra),
 };
 /** a short expression in a question stays on one line (no-break spaces) */
 const tie = (t: string) => t.replace(/[([]*[\d,]+[)\]]*(?: [+−×÷] [([]*[\d,]*\d[)\]]*)+/g, (e) => (e.length <= 24 ? e.replace(/ /g, "\u00a0") : e)).replace(/Line (\d):? ?/g, (x) => (x.includes(":") ? x.replace(/ /g, "\u00a0") : x));
-const tied = (quiz: GkChapter["quiz"]): GkChapter["quiz"] => (rnd) => quiz(rnd).map((q) => ({ ...q, question: tie(q.question) }));
-export const CHAPTERS: GkChapter[] = Object.entries(T13).map(([id, [intro, quiz]], j) => C(id, intro, by(j + 1, noBan(intro, tied(quiz)))));
+let J = 0;
+const { CH } = builder({ T: T13, intro: INTRO13, extra: EXTRA13, third: THIRD13, stride: () => (J = (J % 10) + 1), after: (q) => ({ ...q, question: tie(q.question) }) });
+export const CHAPTERS: GkChapter[] = (Object.keys(T13) as (keyof typeof T13)[]).map((id) => CH(id, id));

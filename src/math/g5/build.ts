@@ -10,22 +10,23 @@ import { by, C, cm, mute, type TCand, tq, vq } from "./shared";
 export type Maker = (rnd: Rnd) => Question;
 /** Which units the extra and third makers use now: Metric, or US while a US version is made. */
 export const sys = { us: false };
-type Parts<K extends string> = { T: Record<K, GkChapter["quiz"]>; intro: Record<K, IntroPart[]>; extra: Record<K, Maker>; third?: Partial<Record<K, Thirds>>; introUS?: Partial<Record<K, IntroPart[]>>; stride: () => number; setUS?: (on: boolean) => void };
+type Parts<K extends string> = { T: Record<K, GkChapter["quiz"]>; intro: Record<K, IntroPart[]>; extra: Record<K, Maker>; third?: Partial<Record<K, Thirds>>; introUS?: Partial<Record<K, IntroPart[]>>; stride: () => number; setUS?: (on: boolean) => void; after?: (q: Question) => Question };
 /** "6 in." at the end of a sentence has one period only */
 const dot = (t: string) => t.replace(/in\.\.(?=\s|$)/g, "in.");
 const dotQ = <R>(r: R): R => (Array.isArray(r) ? r.map(dotQ) : { ...r, question: dot((r as Question).question), right: dot((r as Question).right), wrong: (r as Question).wrong.map((w) => ({ ...w, text: dot(w.text) })) }) as R;
 /** `CH` makes a chapter, `CU` one with a US version. Extra and third makers read the seed with strides of their own (t03.ts says why). */
 export const builder = <K extends string>(p: Parts<K>) => {
   const us = <R>(f: (rnd: Rnd) => R) => (rnd: Rnd): R => { p.setUS?.(true); sys.us = true; try { return dotQ(f(rnd)); } finally { p.setUS?.(false); sys.us = false; } };
-  const one = (i: IntroPart[], n: number, f: Maker): Maker => ownOne(i, (rnd) => mute(f(() => { for (let k = 1; k < n; k++) rnd(); return rnd(); })));
+  const end = p.after ?? ((q: Question) => q), all = (quiz: GkChapter["quiz"]): GkChapter["quiz"] => (rnd) => quiz(rnd).map(end); // `after`: a last change to every question
+  const one = (i: IntroPart[], n: number, f: Maker): Maker => { const g = ownOne(i, (rnd) => mute(f(() => { for (let k = 1; k < n; k++) rnd(); return rnd(); }))); return (rnd) => end(g(rnd)); };
   /** `o` = 17 for the US version: another place in the seed, so its numbers are its own */
   const more = (i: IntroPart[], k: K, j: number, o = 0) => { const t = p.third?.[k]; return { extra: one(i, 24 + o + (j % 3), p.extra[k]), ...(t ? { third: Object.fromEntries(Object.entries(t).map(([l, f], n) => [l, one(i, 27 + o + 3 * n + (j % 3), f)])) as Thirds } : {}) }; };
-  const make = (id: string, k: K, j: number): GkChapter => { const i = p.intro[k]; return { ...C(id, i, own(i, by(j, p.T[k]))), ...more(i, k, j) }; };
+  const make = (id: string, k: K, j: number): GkChapter => { const i = p.intro[k]; return { ...C(id, i, all(own(i, by(j, p.T[k])))), ...more(i, k, j) }; };
   const CH = (id: string, k: K): GkChapter => make(id, k, p.stride());
   const CU = (id: string, k: K): GkChapter => {
     const j = p.stride(), c = make(id, k, j), i = p.introUS?.[k]; if (!i) throw new Error(`no US introduction: ${id}`);
     const m = more(i, k, j, 17);
-    return { ...c, us: { intro: i, quiz: us(C(id, i, own(i, by(j + 3, p.T[k]))).quiz), extra: us(m.extra), ...(m.third ? { third: Object.fromEntries(Object.entries(m.third).map(([l, f]) => [l, us(f)])) as Thirds } : {}) } };
+    return { ...c, us: { intro: i, quiz: us(C(id, i, all(own(i, by(j + 3, p.T[k])))).quiz), extra: us(m.extra), ...(m.third ? { third: Object.fromEntries(Object.entries(m.third).map(([l, f]) => [l, us(f)])) as Thirds } : {}) } };
   };
   return { CH, CU };
 };

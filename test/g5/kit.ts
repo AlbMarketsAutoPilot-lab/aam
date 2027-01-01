@@ -31,6 +31,6 @@ export const exprs = (t: string) => [...t.matchAll(new RegExp(String.raw`[([]*${
 export const equations = (t: string) => [...t.matchAll(new RegExp(String.raw`[([]*${ATOM}[)\]]*(?: [+−×÷] [([]*${ATOM}[)\]]*)* = [([]*${ATOM}[)\]]*(?: [+−×÷] [([]*${ATOM}[)\]]*)*`, "g"))].map((m) => m[0]);
 export type Checks = Record<string, (q: Question, t: string, n: number[]) => boolean>;
 /** the chapter's checker by its number ("6.1.1"); the US version uses the same one */
-export const checker = (X: Checks) => (q: Question, id: string): boolean => { expect(opts(q).length).toBe(4); return X[id.slice(3).replace("/us", "")](q, q.question, nums(q.question)); };
+export const checker = (X: Checks) => (q: Question, id: string): boolean => { expect(opts(q).length).toBe(4); const t = q.question.replace(/\u00a0/g, " "); return X[id.slice(3).replace("/us", "")](q, t, nums(t)); };
 /** the prices of a text */
 export const money = (t: string) => [...t.matchAll(/\$\d+(?:,\d{3})*(?:\.\d\d)?/g)].map((m) => V(m[0]));

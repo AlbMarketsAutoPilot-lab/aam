@@ -7,11 +7,47 @@
   "intro": [
     {
       "heading": "Which step comes first?",
-      "text": "Everyone must get the same value for an expression, so there is an order. 1. Work inside the parentheses. If there are brackets [ ] around parentheses, do the inside ones first, then the brackets. 2. Multiply and divide, from left to right. 3. Add and subtract, from left to right. × is not stronger than ÷, and + is not stronger than −: the one on the left goes first. Do one step at a time and write what is left after each step. For a missing number, work backward or try numbers."
+      "text": "Look at 13 + 2 × 11. Is it 15 × 11, or 13 + 22? Everyone must get the same value. So there are rules for the order:\n1. Work inside parentheses ( ). If there are brackets [ ] around them, do the inside ones first, then the brackets.\n2. Multiply and divide, from left to right.\n3. Add and subtract, from left to right.\nSo 13 + 2 × 11 = 13 + 22 = **35**."
     },
     {
-      "heading": "Example",
-      "text": "In 900 − 200 × 3 + 70, multiply first: that gives 600. Then go from left to right: 300, then 370."
+      "heading": "Example 1: Left to right, for equal partners",
+      "text": "× and ÷ are equal partners. The one on the left goes first: 66 ÷ 11 × 13 = 6 × 13 = **78**.\n+ and − are equal partners, too: 90 − 44 + 11 = 46 + 11 = **57**. It is not 90 − 55.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: With parentheses",
+      "text": "(13 + 22) ÷ 7 × 11: first 13 + 22 = 35. Then 35 ÷ 7 = 5. Then 5 × 11 = **55**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: With brackets",
+      "text": "2 × [70 − (13 + 22)]: first 13 + 22 = 35. Then 70 − 35 = 35. Then 2 × 35 = **70**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A blank",
+      "text": "___ × (4 + 9) = 143. The group is 13. Which number times 13 is 143? It is 143 ÷ 13 = **11**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Blanks with an equal sign in the middle",
+      "text": "14 + 6 × 11 = 100 − ___ × 2. What is missing?\n1. Work out the side that has no blank: 14 + 66 = 80.\n2. So 100 − ___ × 2 must be 80, too. The part after the minus sign is 100 − 80 = 20.\n3. ___ × 2 = 20. The blank is **10**.\nCheck: 100 − 10 × 2 = 100 − 20 = 80. Both sides are 80.\nThe equal sign does not mean \"now comes the answer\". It means: both sides have the same value.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not simply go from left to right. In 13 + 2 × 11 the left step would give 15 × 11 = 165, and that is much too great.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Write one line for each step, and copy everything that you have not used yet. So nothing gets lost.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Parentheses first, then brackets.\n- Then × and ÷, from left to right.\n- Then + and −, from left to right.",
+      "kind": "sum"
     }
   ],
   "sets": [
