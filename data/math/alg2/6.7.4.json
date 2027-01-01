@@ -1,0 +1,195 @@
+{
+  "id": "alg2-6.7.4",
+  "number": "6.7.4",
+  "name": "Evaluate recursive formulas for sequences",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Follow the rule, one term after the other",
+      "text": "A recursive formula tells how to get each term from the ones **before** it. To find a₅, you need a₄. For a₄, you need a₃, and so on. So write all terms in a row."
+    },
+    {
+      "heading": "Example 1: Multiply and add",
+      "text": "a₁ = 20, aₙ = 30aₙ₋₁ + 50\n1. a₂ is 30 times 20, plus 50: 650.\n2. a₃ is 30 times 650, plus 50: 19,550.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: With n in the rule",
+      "text": "a₁ = 70, aₙ = aₙ₋₁ + 20n. In each step, n is the number of the new term.\n1. For a₂, n is 2. Add 40: 110.\n2. For a₃, n is 3. Add 60: 170.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Two terms before",
+      "text": "a₁ = 20, a₂ = 50, aₙ = 3aₙ₋₁ − aₙ₋₂\n1. a₃: 3 times 50, minus 20, is 130.\n2. a₄: 3 times 130, minus 50, is 340.\naₙ₋₁ is the last term, and aₙ₋₂ is the one before it.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: With a square",
+      "text": "a₁ = 20, aₙ = (aₙ₋₁)² − 390. a₂ is 400 − 390, and that is 10. a₃ is 100 − 390, and that is −290.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Go backward",
+      "text": "a₃ = 19,550, aₙ = 30aₙ₋₁ + 50. What is a₂?\nTake back the last step first: subtract 50, and then divide by 30. So a₂ is 650.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: The first large term",
+      "text": "Which term of Example 2 is the first one greater than 200? The next term is a₄. Add 80: 250. So it is the term with the number 4.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: A term far away",
+      "text": "a₁ = 20, aₙ = 90 − aₙ₋₁. What is a₈₁?\n1. Write some terms: 20, 70, 20, 70, 20, … They repeat after every 2 terms.\n2. So you do not need 81 terms. 81 is odd, and all terms with an odd number are equal to a₁.\n3. a₈₁ is 20.\nOther sequences repeat after 3, 4 or 6 terms. Write terms until the beginning comes again. Then divide the number of the term by the length of the part that repeats, and look at the remainder.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "n is the number of the new term, and not of the term before. For a₂, put in n = 2.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Write the terms with their names: a₁, a₂, a₃. So you never stop one step too early or too late.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Work out every term up to the one you need.\n- aₙ₋₁ is the term before, and aₙ₋₂ is the one before that.\n- For a large n, look for terms that repeat.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "a₁ = 5, aₙ = 3aₙ₋₁ + 1. What is a₄?",
+          "answer": "148",
+          "wrong": [
+            {
+              "option": "38",
+              "text": "The steps are not equal. Use the rule for each term. Work out one term after the other: a₂ = 16, a₃ = 49, a₄ = 148."
+            },
+            {
+              "option": "147",
+              "text": "Add 1, too. Work out one term after the other: a₂ = 16, a₃ = 49, a₄ = 148."
+            },
+            {
+              "option": "150",
+              "text": "First multiply, and then add 1. Work out one term after the other: a₂ = 16, a₃ = 49, a₄ = 148."
+            }
+          ],
+          "right": "148. Work out one term after the other: a₂ = 16, a₃ = 49, a₄ = 148."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "a₁ = 1, aₙ = aₙ₋₁ + n. What is a₅?",
+          "answer": "15",
+          "wrong": [
+            {
+              "option": "10",
+              "text": "That is a₄. n grows from step to step: a₂ = 3, a₃ = 6, a₄ = 10, a₅ = 15."
+            },
+            {
+              "option": "11",
+              "text": "For a₂, put in n = 2, not 1. n grows from step to step: a₂ = 3, a₃ = 6, a₄ = 10, a₅ = 15."
+            },
+            {
+              "option": "21",
+              "text": "Here n is different in every step. n grows from step to step: a₂ = 3, a₃ = 6, a₄ = 10, a₅ = 15."
+            }
+          ],
+          "right": "15. n grows from step to step: a₂ = 3, a₃ = 6, a₄ = 10, a₅ = 15."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "a₁ = −2, a₂ = 8, aₙ = aₙ₋₁ + 2aₙ₋₂. Find a₅.",
+          "answer": "28",
+          "wrong": [
+            {
+              "option": "68",
+              "text": "That is a₆. Use the two terms before: a₃ = 4, a₄ = 20, a₅ = 28."
+            },
+            {
+              "option": "86",
+              "text": "Here aₙ₋₁ is the term just before, and aₙ₋₂ the one before that. Use the two terms before: a₃ = 4, a₄ = 20, a₅ = 28."
+            },
+            {
+              "option": "29",
+              "text": "That is 1 too much: check your work. Use the two terms before: a₃ = 4, a₄ = 20, a₅ = 28."
+            }
+          ],
+          "right": "28. Use the two terms before: a₃ = 4, a₄ = 20, a₅ = 28."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "a₁ = 3, aₙ = 4 − (aₙ₋₁)². What is a₄?",
+          "answer": "−437",
+          "wrong": [
+            {
+              "option": "−21",
+              "text": "That is a₃. Work out one term after the other: a₂ = −5, a₃ = −21, a₄ = −437."
+            },
+            {
+              "option": "25",
+              "text": "Square only the term before. Work out one term after the other: a₂ = −5, a₃ = −21, a₄ = −437."
+            },
+            {
+              "option": "−12",
+              "text": "A square is the number times itself, not times 2. Work out one term after the other: a₂ = −5, a₃ = −21, a₄ = −437."
+            }
+          ],
+          "right": "−437. Work out one term after the other: a₂ = −5, a₃ = −21, a₄ = −437."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "a₃ = −135, aₙ = 4aₙ₋₁ + 5. What is a₁?",
+          "answer": "−10",
+          "wrong": [
+            {
+              "option": "−35",
+              "text": "That is a₂. Go back one more step. Go back: subtract 5, and divide by 4. a₂ = −35, a₁ = −10."
+            },
+            {
+              "option": "−9",
+              "text": "That is 1 too much: check your work. Go back: subtract 5, and divide by 4. a₂ = −35, a₁ = −10."
+            },
+            {
+              "option": "−8",
+              "text": "That is 2 too much: check your work. Go back: subtract 5, and divide by 4. a₂ = −35, a₁ = −10."
+            }
+          ],
+          "right": "−10. Go back: subtract 5, and divide by 4. a₂ = −35, a₁ = −10."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "a₁ = 1, a₂ = 4, aₙ = aₙ₋₁ + aₙ₋₂. Which term is the first one greater than 200? Give its number n.",
+          "answer": "11",
+          "wrong": [
+            {
+              "option": "10",
+              "text": "Here a₁₀ = 157. That is not greater than 200. a₉ = 97, a₁₀ = 157 and a₁₁ = 254. So it is the term with the number 11."
+            },
+            {
+              "option": "12",
+              "text": "Here a₁₁ = 254 is already greater than 200. a₉ = 97, a₁₀ = 157 and a₁₁ = 254. So it is the term with the number 11."
+            },
+            {
+              "option": "254",
+              "text": "That is the term itself. The question asks for its number. a₉ = 97, a₁₀ = 157 and a₁₁ = 254. So it is the term with the number 11."
+            }
+          ],
+          "right": "11. a₉ = 97, a₁₀ = 157 and a₁₁ = 254. So it is the term with the number 11."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "id": "alg2-6.5.1",
+  "number": "6.5.1",
+  "name": "Identify properties of logarithms",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Three properties of logarithms",
+      "text": "Logarithms are exponents. So they follow the laws of exponents. When you multiply two powers with the same base, you add the exponents. That gives the first property, and the other two come in the same way:\n- **Product property**: log_b(xy) = log_b x + log_b y\n- **Quotient property**: log_b(x/y) = log_b x − log_b y\n- **Power property**: log_b(x^(n)) = n log_b x\nThey are true for every base and for all positive numbers x and y."
+    },
+    {
+      "heading": "Example 1: Numbers that you can check",
+      "text": "log 100 + log 1,000 = log 100,000. Work it out: 2 and 3 make 5. This is the product property.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A quotient",
+      "text": "log₂₀ 30 = log₂₀ 600 − log₂₀ 20. 30 is the quotient of 600 and 20. So this is the quotient property.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A power",
+      "text": "ln(20⁹) = 9 ln 20. The exponent comes to the front as a factor.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: False equations",
+      "text": "These look nice, but they are false:\n- log(x + y) = log x + log y\n- log(x/y) = (log x)/(log y)\n- (log x)² = 2 log x\nTest the first one with x = 100 and y = 100: log 200 is a little more than 2, but the right side is 4.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A missing number",
+      "text": "log₂₀ 50 + log₂₀ ___ = log₂₀ 1,500. The numbers inside are multiplied. 1,500 divided by 50 is 30.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Two properties",
+      "text": "ln(x²⁰y) = 20 ln x + ln y\n1. Product property: ln(x²⁰) + ln y.\n2. Power property: 20 ln x + ln y.\nIn ln((xy)²⁰), it is the other way around. The exponent belongs to the whole product, so the power property comes first.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Find the mistake",
+      "text": "log((x²⁰)/(yz)) is written in two steps.\n- Line 1: log(x²⁰) − log(yz)\n- Line 2: 20 log x − log y + log z\nLine 1 is right. In line 2, log(yz) is log y + log z. All of it is subtracted, so the last sign must be a minus. Line 2 is wrong.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "There is no property for the logarithm of a sum or of a difference.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put in powers of 10 for the letters. Are both sides equal?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- A product becomes a sum.\n- A quotient becomes a difference.\n- An exponent becomes a factor.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "ln(x + y) = ln x + ln y. Which property is this?",
+          "answer": "No property: this equation is false",
+          "wrong": [
+            {
+              "option": "Quotient property",
+              "text": "The logarithm of a sum is not the sum of the logarithms."
+            },
+            {
+              "option": "Power property",
+              "text": "The logarithm of a sum is not the sum of the logarithms."
+            },
+            {
+              "option": "Product property",
+              "text": "The logarithm of a sum is not the sum of the logarithms."
+            }
+          ],
+          "right": "No property: this equation is false. The logarithm of a sum is not the sum of the logarithms."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Which equation shows the power property?",
+          "answer": "log(x⁵) = 5 log x",
+          "wrong": [
+            {
+              "option": "log(xy) = log x + log y",
+              "text": "That is the product property. The exponent comes to the front as a factor: this is the power property."
+            },
+            {
+              "option": "ln(x/y) = ln x − ln y",
+              "text": "That is the quotient property. The exponent comes to the front as a factor: this is the power property."
+            },
+            {
+              "option": "log_b(x⁵) = 5 + log_b x",
+              "text": "The exponent becomes a factor. It is not added. The exponent comes to the front as a factor: this is the power property."
+            }
+          ],
+          "right": "log(x⁵) = 5 log x. The exponent comes to the front as a factor: this is the power property."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Three of these equations are false. Which one is true?",
+          "answer": "log 12 = log 144 − log 12",
+          "wrong": [
+            {
+              "option": "log(x − y) = log x − log y",
+              "text": "The logarithm of a difference is not the difference of the logarithms. A quotient becomes a difference: this is the quotient property."
+            },
+            {
+              "option": "(ln x)² = 2 ln x",
+              "text": "Here the whole logarithm is a power, not the number inside. A quotient becomes a difference: this is the quotient property."
+            },
+            {
+              "option": "log₂ 9 = log₂ 3 × log₂ 3",
+              "text": "The logarithm of a product is a sum, not a product. A quotient becomes a difference: this is the quotient property."
+            }
+          ],
+          "right": "log 12 = log 144 − log 12. A quotient becomes a difference: this is the quotient property."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Which equation is false?",
+          "answer": "(log 3)⁵ = 5 log 3",
+          "wrong": [
+            {
+              "option": "log₂ 30 = log₂ 6 + log₂ 5",
+              "text": "A product becomes a sum, so this equation is true. Here the whole logarithm is a power, not the number inside."
+            },
+            {
+              "option": "log_b 6 = log_b 24 − log_b 4",
+              "text": "A quotient becomes a difference, so this equation is true. Here the whole logarithm is a power, not the number inside."
+            },
+            {
+              "option": "log_b(x⁵) = 5 log_b x",
+              "text": "The exponent comes to the front as a factor, so this equation is true. Here the whole logarithm is a power, not the number inside."
+            }
+          ],
+          "right": "(log 3)⁵ = 5 log 3. Here the whole logarithm is a power, not the number inside."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Which number is missing? log₃ 256 = ___ log₃ 4",
+          "answer": "4",
+          "wrong": [
+            {
+              "option": "3",
+              "text": "That is 1 too little: check your work. 256 = 4⁴, and the exponent comes to the front as a factor."
+            },
+            {
+              "option": "64",
+              "text": "4⁴ = 256. The exponent comes to the front. 256 = 4⁴, and the exponent comes to the front as a factor."
+            },
+            {
+              "option": "5",
+              "text": "4⁵ = 1,024. 256 = 4⁴, and the exponent comes to the front as a factor."
+            }
+          ],
+          "right": "4. 256 = 4⁴, and the exponent comes to the front as a factor."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "All letters stand for positive numbers. ln(x²y) = 2 ln x + ln y. Which two properties lead from the left side to the right side?",
+          "answer": "First the product property, then the power property",
+          "wrong": [
+            {
+              "option": "First the power property, then the quotient property",
+              "text": "Here the letters are multiplied, not divided. The first step gives ln(x²) + ln y. The second step gives the right side."
+            },
+            {
+              "option": "First the power property, then the product property",
+              "text": "The exponent belongs only to x. So split the product first. The first step gives ln(x²) + ln y. The second step gives the right side."
+            },
+            {
+              "option": "First the quotient property, then the power property",
+              "text": "Here the letters are multiplied, not divided. The first step gives ln(x²) + ln y. The second step gives the right side."
+            }
+          ],
+          "right": "First the product property, then the power property. The first step gives ln(x²) + ln y. The second step gives the right side."
+        }
+      ]
+    }
+  ]
+}

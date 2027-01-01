@@ -1,0 +1,385 @@
+{
+  "id": "alg2-6.1.2",
+  "number": "6.1.2",
+  "name": "Exponential growth and decay: word problems",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Growth and decay with any length of time",
+      "text": "In many stories, something changes by the same factor, but not every year or every hour. For example, it doubles every 40 days. Then the exponent counts how many times this happens:\namount = start × factor^(time/length of one period)\nAfter 40 days, the exponent is 1. After 20 days, it is 1/2, and the exponent 1/2 is a square root."
+    },
+    {
+      "heading": "Example 1: A whole number of periods",
+      "text": "A colony of 700 cells doubles every 40 minutes. How many cells are there after 120 minutes?\nThree periods pass. So multiply by 2 three times: there are 5,600 cells.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A part of a period",
+      "text": "A plant covers 300 square meters of a lake. Every 30 days, this becomes 25 times as much. What about after 15 days?\n15 days are half a period. The factor is √25, or 5. So it covers 1,500 square meters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The function",
+      "text": "An amount of 800 becomes three times as much every 20 years. After t years, it is 800 × 3^(t/20). Put in t = 20: the exponent is 1. That is right.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: The half-life",
+      "text": "In the half-life, half of a substance breaks down. 960 grams become 60 grams in 80 years. 960 is 16 times 60, and 16 is a product of four factors 2. So the half-life fits four times into 80 years. It is 20 years.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The percent for one year",
+      "text": "In two years, a number grows by the factor 1.69. For one year, take the square root: 1.3. That is 30 percent more each year.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Another length of time",
+      "text": "f(t) = 90 × 1.5^(2t). In one year, the factor is used two times, and 1.5 squared is 2.25. So that is 125 percent more each year.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Three times",
+      "text": "A pool loses the same percent of its water every day. After 3 days, there are 72,900 liters. After 9 days, there are 44,100 liters. And after 12 days?\n1. From day 3 to day 9, the factor is 49/81.\n2. From day 9 to day 12, only half of this time passes. So take the square root: 7/9.\n3. Multiply 44,100 by 7/9. There are 34,300 liters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Equal percents do not add up. In two years, 30 percent more each year is not 60 percent, but 69 percent.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put the length of one period into your function. Is the factor used exactly once?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- The exponent is the time divided by the length of one period.\n- Half a period: take the square root of the factor.\n- To get the factor of one year from n years, take the nth root.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "A block of dry ice weighs 24 grams, and it slowly becomes gas. Every 6 hours, only 1/4 of it stays. How many grams are there after 9 hours?",
+          "answer": "3",
+          "wrong": [
+            {
+              "option": "4",
+              "text": "The time is 3/2 of a period. This number is the exponent of 1/4. 9 ÷ 6 = 3/2, so the factor is (1/4)^(3/2) = 1/8. 24 ÷ 8 = 3."
+            },
+            {
+              "option": "12",
+              "text": "That is the amount after 3 hours. 9 ÷ 6 = 3/2, so the factor is (1/4)^(3/2) = 1/8. 24 ÷ 8 = 3."
+            },
+            {
+              "option": "6",
+              "text": "That is the amount after 6 hours. 9 ÷ 6 = 3/2, so the factor is (1/4)^(3/2) = 1/8. 24 ÷ 8 = 3."
+            }
+          ],
+          "right": "3. 9 ÷ 6 = 3/2, so the factor is (1/4)^(3/2) = 1/8. 24 ÷ 8 = 3."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Algae cover 14 square meters of a pond. Every 8 weeks, this becomes 3 times as much. Which function gives the square meters after t weeks?",
+          "answer": "f(t) = 14 × 3^(t/8)",
+          "wrong": [
+            {
+              "option": "f(t) = 14 × 4^(t/8)",
+              "text": "3 times as much means the factor 3. The factor 3 is used once in every 8 weeks. After t weeks, that is t/8 times."
+            },
+            {
+              "option": "f(t) = 14 × 3^(8t)",
+              "text": "After 8 weeks, the factor must be used once. So the exponent must be 1 for t = 8. The factor 3 is used once in every 8 weeks. After t weeks, that is t/8 times."
+            },
+            {
+              "option": "f(t) = 14 × 3^(t)",
+              "text": "That uses the factor in every single week. The factor 3 is used once in every 8 weeks. After t weeks, that is t/8 times."
+            }
+          ],
+          "right": "f(t) = 14 × 3^(t/8). The factor 3 is used once in every 8 weeks. After t weeks, that is t/8 times."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "The number of visitors of a web page in a month went from 6,000 to 13,500 in 2 years. Each year, it rose by the same percent. What is this percent?",
+          "answer": "50%",
+          "wrong": [
+            {
+              "option": "125%",
+              "text": "That is the change over all 2 years together. The factor for 2 years is 13,500/6,000 = 2.25. For one year, it is the square root, 1.5. That is 50% more."
+            },
+            {
+              "option": "62.5%",
+              "text": "Equal percents do not add up. Take a root of the factor. The factor for 2 years is 13,500/6,000 = 2.25. For one year, it is the square root, 1.5. That is 50% more."
+            },
+            {
+              "option": "150%",
+              "text": "The factor 1.5 includes the 100% from before. The factor for 2 years is 13,500/6,000 = 2.25. For one year, it is the square root, 1.5. That is 50% more."
+            }
+          ],
+          "right": "50%. The factor for 2 years is 13,500/6,000 = 2.25. For one year, it is the square root, 1.5. That is 50% more."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "In the water of a lake, only 1/9 of the light is left 10 meters deeper. This is true at every depth. What part of the light reaches a depth of 15 meters?",
+          "answer": "1/27",
+          "wrong": [
+            {
+              "option": "1/9",
+              "text": "The factors 1/3 are multiplied, not added. 15 ÷ 10 = 3/2, so the part is (1/9)^(3/2) = 1/27."
+            },
+            {
+              "option": "2/27",
+              "text": "The depth is 3/2 of 10 meters. This number is the exponent of 1/9. 15 ÷ 10 = 3/2, so the part is (1/9)^(3/2) = 1/27."
+            },
+            {
+              "option": "26/27",
+              "text": "That is the part that is gone. 15 ÷ 10 = 3/2, so the part is (1/9)^(3/2) = 1/27."
+            }
+          ],
+          "right": "1/27. 15 ÷ 10 = 3/2, so the part is (1/9)^(3/2) = 1/27."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "A sample has 96 grams of a substance that breaks down. After 20 hours, there are 3 grams. What is the half-life in hours?",
+          "answer": "4",
+          "wrong": [
+            {
+              "option": "5",
+              "text": "2⁵ = 32. So it happens 5 times. 96 ÷ 3 = 32 = 2⁵. So it happens 5 times in 20 hours, and 20 ÷ 5 = 4."
+            },
+            {
+              "option": "10",
+              "text": "After 20 hours, the factor is 1/32, and this is 2 used 5 times as a factor. 96 ÷ 3 = 32 = 2⁵. So it happens 5 times in 20 hours, and 20 ÷ 5 = 4."
+            },
+            {
+              "option": "6",
+              "text": "That is 2 too much: check your work. 96 ÷ 3 = 32 = 2⁵. So it happens 5 times in 20 hours, and 20 ÷ 5 = 4."
+            }
+          ],
+          "right": "4. 96 ÷ 3 = 32 = 2⁵. So it happens 5 times in 20 hours, and 20 ÷ 5 = 4."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "f(t) = 4,800 × 0.7^(2t) gives the number of fish in a lake after t years. By which percent does the number fall each year?",
+          "answer": "51%",
+          "wrong": [
+            {
+              "option": "30%",
+              "text": "That is the change in half a year. The factor is used twice in a year. 0.7^(2t) = (0.7²)^(t) = 0.49^(t). That is 51% less each year."
+            },
+            {
+              "option": "49%",
+              "text": "That is how much stays. 0.7^(2t) = (0.7²)^(t) = 0.49^(t). That is 51% less each year."
+            },
+            {
+              "option": "15%",
+              "text": "The exponent is 2t, not t/2. 0.7^(2t) = (0.7²)^(t) = 0.49^(t). That is 51% less each year."
+            }
+          ],
+          "right": "51%. 0.7^(2t) = (0.7²)^(t) = 0.49^(t). That is 51% less each year."
+        }
+      ]
+    }
+  ],
+  "us": {
+    "intro": [
+      {
+        "heading": "Growth and decay with any length of time",
+        "text": "In many stories, something changes by the same factor, but not every year or every hour. For example, it doubles every 40 days. Then the exponent counts how many times this happens:\namount = start × factor^(time/length of one period)\nAfter 40 days, the exponent is 1. After 20 days, it is 1/2, and the exponent 1/2 is a square root."
+      },
+      {
+        "heading": "Example 1: A whole number of periods",
+        "text": "A colony of 700 cells doubles every 40 minutes. How many cells are there after 120 minutes?\nThree periods pass. So multiply by 2 three times: there are 5,600 cells.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: A part of a period",
+        "text": "A plant covers 700 square feet of a lake. Every 30 days, this becomes 25 times as much. What about after 15 days?\n15 days are half a period. The factor is √25, or 5. So it covers 3,500 square feet.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: The function",
+        "text": "An amount of 800 becomes three times as much every 20 years. After t years, it is 800 × 3^(t/20). Put in t = 20: the exponent is 1. That is right.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: The half-life",
+        "text": "In the half-life, half of a substance breaks down. 960 grams become 60 grams in 80 years. 960 is 16 times 60, and 16 is a product of four factors 2. So the half-life fits four times into 80 years. It is 20 years.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: The percent for one year",
+        "text": "In two years, a number grows by the factor 1.69. For one year, take the square root: 1.3. That is 30 percent more each year.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 6: Another length of time",
+        "text": "f(t) = 90 × 1.5^(2t). In one year, the factor is used two times, and 1.5 squared is 2.25. So that is 125 percent more each year.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 7: Three times",
+        "text": "A pool loses the same percent of its water every day. After 3 days, there are 3,430 gallons. After 9 days, there are 1,750 gallons. And after 12 days?\n1. From day 3 to day 9, the factor is 25/49.\n2. From day 9 to day 12, only half of this time passes. So take the square root: 5/7.\n3. Multiply 1,750 by 5/7. There are 1,250 gallons.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "Equal percents do not add up. In two years, 30 percent more each year is not 60 percent, but 69 percent.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Put the length of one period into your function. Is the factor used exactly once?",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- The exponent is the time divided by the length of one period.\n- Half a period: take the square root of the factor.\n- To get the factor of one year from n years, take the nth root.",
+        "kind": "sum"
+      }
+    ],
+    "sets": [
+      {
+        "questions": [
+          {
+            "level": "easy",
+            "points": 1,
+            "question": "A sample has 243 ounces of a substance that breaks down. Every 9 days, only 1/27 of it stays. What is the number of ounces after 12 days?",
+            "answer": "3",
+            "wrong": [
+              {
+                "option": "1",
+                "text": "That is the amount after 15 days. 12 ÷ 9 = 4/3, so the factor is (1/27)^(4/3) = 1/81. 243 ÷ 81 = 3."
+              },
+              {
+                "option": "9",
+                "text": "That is the amount after 9 days. 12 ÷ 9 = 4/3, so the factor is (1/27)^(4/3) = 1/81. 243 ÷ 81 = 3."
+              },
+              {
+                "option": "81",
+                "text": "That is the amount after 3 days. 12 ÷ 9 = 4/3, so the factor is (1/27)^(4/3) = 1/81. 243 ÷ 81 = 3."
+              }
+            ],
+            "right": "3. 12 ÷ 9 = 4/3, so the factor is (1/27)^(4/3) = 1/81. 243 ÷ 81 = 3."
+          },
+          {
+            "level": "easy",
+            "points": 1,
+            "question": "A block of dry ice weighs 21 ounces, and it slowly becomes gas. Every 12 hours, only 1/5 of it stays. What is f(t), the number of ounces after t hours?",
+            "answer": "f(t) = 21 × (1/5)^(t/12)",
+            "wrong": [
+              {
+                "option": "f(t) = 21 × (1/5)^(12t)",
+                "text": "After 12 hours, the factor must be used once. So the exponent must be 1 for t = 12. The factor 1/5 is used once in every 12 hours. After t hours, that is t/12 times."
+              },
+              {
+                "option": "f(t) = 21 × (1/5)^(t)",
+                "text": "That uses the factor in every single hour. The factor 1/5 is used once in every 12 hours. After t hours, that is t/12 times."
+              },
+              {
+                "option": "f(t) = 21 × (4/5)^(t/12)",
+                "text": "1/5 stays, so this is the factor. The factor 1/5 is used once in every 12 hours. After t hours, that is t/12 times."
+              }
+            ],
+            "right": "f(t) = 21 × (1/5)^(t/12). The factor 1/5 is used once in every 12 hours. After t hours, that is t/12 times."
+          },
+          {
+            "level": "medium",
+            "points": 3,
+            "question": "The number of people in a small town went from 1,900 to 1,539 in 2 years. Each year, it fell by the same percent. What is this percent?",
+            "answer": "10%",
+            "wrong": [
+              {
+                "option": "5%",
+                "text": "Work out the square root once more. The factor for 2 years is 1,539/1,900 = 0.81. For one year, it is the square root, 0.9. That is 10% less."
+              },
+              {
+                "option": "9.5%",
+                "text": "Equal percents do not add up. Take a root of the factor. The factor for 2 years is 1,539/1,900 = 0.81. For one year, it is the square root, 0.9. That is 10% less."
+              },
+              {
+                "option": "90%",
+                "text": "90% stay. The question is how much goes away. The factor for 2 years is 1,539/1,900 = 0.81. For one year, it is the square root, 0.9. That is 10% less."
+              }
+            ],
+            "right": "10%. The factor for 2 years is 1,539/1,900 = 0.81. For one year, it is the square root, 0.9. That is 10% less."
+          },
+          {
+            "level": "medium",
+            "points": 3,
+            "question": "In the water of a lake, only 1/4 of the light is left 16 feet deeper. This is true at every depth. What part of the light reaches a depth of 8 feet?",
+            "answer": "1/2",
+            "wrong": [
+              {
+                "option": "1/4",
+                "text": "That is the part at 16 feet. 8 ÷ 16 = 1/2, so the part is (1/4)^(1/2) = 1/2."
+              },
+              {
+                "option": "1/8",
+                "text": "Work out the exponent once more. 8 ÷ 16 = 1/2, so the part is (1/4)^(1/2) = 1/2."
+              },
+              {
+                "option": "1/3",
+                "text": "Work out the power once more. 8 ÷ 16 = 1/2, so the part is (1/4)^(1/2) = 1/2."
+              }
+            ],
+            "right": "1/2. 8 ÷ 16 = 1/2, so the part is (1/4)^(1/2) = 1/2."
+          },
+          {
+            "level": "hard",
+            "points": 6,
+            "question": "A sample has 176 ounces of a substance that breaks down. After 8 hours, there are 11 ounces. What is the half-life in hours?",
+            "answer": "2",
+            "wrong": [
+              {
+                "option": "4",
+                "text": "After 8 hours, the factor is 1/16, and this is 2 used 4 times as a factor. 176 ÷ 11 = 16 = 2⁴. So it happens 4 times in 8 hours, and 8 ÷ 4 = 2."
+              },
+              {
+                "option": "3",
+                "text": "That is 1 too much: check your work. 176 ÷ 11 = 16 = 2⁴. So it happens 4 times in 8 hours, and 8 ÷ 4 = 2."
+              },
+              {
+                "option": "5",
+                "text": "That is 3 too much: check your work. 176 ÷ 11 = 16 = 2⁴. So it happens 4 times in 8 hours, and 8 ÷ 4 = 2."
+              }
+            ],
+            "right": "2. 176 ÷ 11 = 16 = 2⁴. So it happens 4 times in 8 hours, and 8 ÷ 4 = 2."
+          },
+          {
+            "level": "hard",
+            "points": 6,
+            "question": "f(t) = 1,000 × 0.9^(2t) gives the number of fish in a lake after t years. By which percent does the number fall each year?",
+            "answer": "19%",
+            "wrong": [
+              {
+                "option": "5%",
+                "text": "The exponent is 2t, not t/2. 0.9^(2t) = (0.9²)^(t) = 0.81^(t). That is 19% less each year."
+              },
+              {
+                "option": "81%",
+                "text": "That is how much stays. 0.9^(2t) = (0.9²)^(t) = 0.81^(t). That is 19% less each year."
+              },
+              {
+                "option": "20%",
+                "text": "Equal percents do not add up: 0.9² = 0.81. 0.9^(2t) = (0.9²)^(t) = 0.81^(t). That is 19% less each year."
+              }
+            ],
+            "right": "19%. 0.9^(2t) = (0.9²)^(t) = 0.81^(t). That is 19% less each year."
+          }
+        ]
+      }
+    ]
+  }
+}

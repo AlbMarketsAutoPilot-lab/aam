@@ -1,0 +1,195 @@
+{
+  "id": "alg2-6.2.2",
+  "number": "6.2.2",
+  "name": "Continuously compounded interest: word problems",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Interest in every moment",
+      "text": "Interest can be added every month, every day, or every hour. What happens if it is added all the time, without a break? Then it is called **continuous** interest. The amount does not grow without end. A special number appears: e ≈ 2.71828. It is a number like π: its decimals never end and never repeat.\nA = Pe^(rt)\nP is the money at the beginning, r is the yearly rate as a decimal, and t is the number of years."
+    },
+    {
+      "heading": "Example 1: Write the expression",
+      "text": "$80,000 at 15% for 20 years: the exponent is 0.15 × 20, and that is 3. So the amount is 80,000e³.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: The power is given",
+      "text": "e^(0.6) is about 1.822. So $50,000 at 30% becomes about $91,100 in 2 years.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Go back to the beginning",
+      "text": "In some years, an account must have $99,000, and the power of e is about 1.65. How much is needed today?\nDivide: 99,000 by 1.65 is 60,000. So $60,000 is enough.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: How much more?",
+      "text": "At 30% for one year, e^(0.3) is about 1.34986. With interest once a year, the factor is 1.3. So continuous interest brings about 5 cents more for each dollar.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Read the years from the exponent",
+      "text": "An amount is 70,000e^(1.8), and the rate is 15%. The exponent is rate times years. So divide 1.8 by 0.15: it takes 12 years.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: The same factor again",
+      "text": "In 25 years, some money becomes 11 times as much. In the next 25 years, this happens again. So after 50 years, it is 121 times as much.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Two amounts are known",
+      "text": "After 10 years, there are $70,000. After 30 years, there are $77,000. What about after 50 years?\n1. From 10 to 30 years, the factor is 1.1.\n2. From 30 to 50 years, the same time passes. So the factor is 1.1 again.\n3. The amount is $84,700.\nYou need neither the rate nor the money at the beginning.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Write the rate as a decimal: 15% is 0.15, and not 15. An exponent like e³⁰⁰ would be more money than there is in the world.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Continuous interest must be a little more than interest once a year, and never less.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- A = Pe^(rt), and e is about 2.718.\n- The exponent is rate × time.\n- Equal times have equal factors.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "$3,000 is saved at 9% a year, with continuous interest. What does it become in 9 years?",
+          "answer": "3,000e^(0.81)",
+          "wrong": [
+            {
+              "option": "3,000e^(0.09)",
+              "text": "That is the amount after one year. There are 9 years. Use A = Pe^(rt). The exponent is 0.09 × 9 = 0.81."
+            },
+            {
+              "option": "3,000(1.09)⁹",
+              "text": "That is interest once a year. Here it is added continuously. Use A = Pe^(rt). The exponent is 0.09 × 9 = 0.81."
+            },
+            {
+              "option": "3,000 + e^(0.81)",
+              "text": "The power of e multiplies the amount. Use A = Pe^(rt). The exponent is 0.09 × 9 = 0.81."
+            }
+          ],
+          "right": "3,000e^(0.81). Use A = Pe^(rt). The exponent is 0.09 × 9 = 0.81."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "$21,000 is saved at 2% a year, and the interest is added continuously. e^(0.3) ≈ 1.35. How much money is there after 15 years?",
+          "answer": "$28,350",
+          "wrong": [
+            {
+              "option": "$34,650",
+              "text": "Use only the power of e. The rate is already in its exponent. A = Pe^(rt), and rt = 0.02 × 15 = 0.3. 21,000 × 1.35 = 28,350."
+            },
+            {
+              "option": "$425,250",
+              "text": "The 15 years are already in the exponent. A = Pe^(rt), and rt = 0.02 × 15 = 0.3. 21,000 × 1.35 = 28,350."
+            },
+            {
+              "option": "$28,450",
+              "text": "That is $100 too much: check your work. A = Pe^(rt), and rt = 0.02 × 15 = 0.3. 21,000 × 1.35 = 28,350."
+            }
+          ],
+          "right": "$28,350. A = Pe^(rt), and rt = 0.02 × 15 = 0.3. 21,000 × 1.35 = 28,350."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "An account pays 3% a year, and the interest is added continuously. In 4 years, there must be $4,508. e^(0.12) ≈ 1.127. How much money is needed today?",
+          "answer": "$4,000",
+          "wrong": [
+            {
+              "option": "$508",
+              "text": "That is only the interest. P × 1.127 = 4,508, so P = 4,508 ÷ 1.127 = 4,000."
+            },
+            {
+              "option": "$3,900",
+              "text": "That is $100 too little: check your work. P × 1.127 = 4,508, so P = 4,508 ÷ 1.127 = 4,000."
+            },
+            {
+              "option": "$3,800",
+              "text": "That is $200 too little: check your work. P × 1.127 = 4,508, so P = 4,508 ÷ 1.127 = 4,000."
+            }
+          ],
+          "right": "$4,000. P × 1.127 = 4,508, so P = 4,508 ÷ 1.127 = 4,000."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "$30,000 is saved for one year at 5%. e^(0.05) ≈ 1.0513. Continuous interest brings more than interest once a year. How much more?",
+          "answer": "$39",
+          "wrong": [
+            {
+              "option": "$390",
+              "text": "Work out the difference of the factors once more: 1.0513 − 1.05. Continuous interest: 30,000 × 1.0513 = 31,539. Once a year: 30,000 × 1.05 = 31,500."
+            },
+            {
+              "option": "$1,500",
+              "text": "That is the interest once a year. How much more does the other account bring? Continuous interest: 30,000 × 1.0513 = 31,539. Once a year: 30,000 × 1.05 = 31,500."
+            },
+            {
+              "option": "$78",
+              "text": "Work out both amounts once more. Continuous interest: 30,000 × 1.0513 = 31,539. Once a year: 30,000 × 1.05 = 31,500."
+            }
+          ],
+          "right": "$39. Continuous interest: 30,000 × 1.0513 = 31,539. Once a year: 30,000 × 1.05 = 31,500."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Interest is added continuously. At 9% a year, $1,600 becomes 1,600e^(0.27) dollars. How many years does this take?",
+          "answer": "3",
+          "wrong": [
+            {
+              "option": "2",
+              "text": "That is 1 too little: check your work. The exponent is rt. 0.27 ÷ 0.09 = 3."
+            },
+            {
+              "option": "1",
+              "text": "That is 2 too little: check your work. The exponent is rt. 0.27 ÷ 0.09 = 3."
+            },
+            {
+              "option": "27",
+              "text": "0.27 is the rate times the time. So divide by 0.09. The exponent is rt. 0.27 ÷ 0.09 = 3."
+            }
+          ],
+          "right": "3. The exponent is rt. 0.27 ÷ 0.09 = 3."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Money in an account with continuous interest becomes twice as much in 6 years. You put in $100. How much is it after 12 years?",
+          "answer": "$400",
+          "wrong": [
+            {
+              "option": "$200",
+              "text": "That takes only 6 years. The factor for 6 years is 2. 12 ÷ 6 = 2, so the factor is 2² = 4. 100 × 4 = 400."
+            },
+            {
+              "option": "$300",
+              "text": "Interest earns interest, too. Use the factor again, and do not add equal amounts. The factor for 6 years is 2. 12 ÷ 6 = 2, so the factor is 2² = 4. 100 × 4 = 400."
+            },
+            {
+              "option": "$800",
+              "text": "That takes 18 years. The factor for 6 years is 2. 12 ÷ 6 = 2, so the factor is 2² = 4. 100 × 4 = 400."
+            }
+          ],
+          "right": "$400. The factor for 6 years is 2. 12 ÷ 6 = 2, so the factor is 2² = 4. 100 × 4 = 400."
+        }
+      ]
+    }
+  ]
+}

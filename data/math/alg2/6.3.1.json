@@ -1,0 +1,195 @@
+{
+  "id": "alg2-6.3.1",
+  "number": "6.3.1",
+  "name": "Convert between exponential and logarithmic form: rational bases",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "A logarithm is an exponent",
+      "text": "20 to which power is 8,000? The answer is 3, because 20³ = 8,000. This question has its own sign:\nlog₂₀ 8,000 = 3\nRead it like this: \"the **logarithm** of 8,000 with the base 20 is 3.\" The small number is the base of the power. The logarithm itself is the exponent.\nSo these two lines say the same:\n- Exponential form: 20³ = 8,000\n- Logarithmic form: log₂₀ 8,000 = 3"
+    },
+    {
+      "heading": "Example 1: From the power to the logarithm",
+      "text": "30² = 900\n1. The base is 30. Write it small: log₃₀.\n2. The value of the power is 900. It stands behind the sign: log₃₀ 900.\n3. The exponent stands alone on the other side: log₃₀ 900 = 2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Back to the power",
+      "text": "log₄₀ 64,000 = 3 says: 40³ = 64,000.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A negative exponent",
+      "text": "20⁻² = 1/400, so log₂₀(1/400) = −2. The number inside can be a fraction, and the logarithm can be negative.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A fraction as the exponent",
+      "text": "400^(1/2) = 20, because √400 = 20. So log₄₀₀ 20 = 1/2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A fraction as the base",
+      "text": "log_(1/20) 400 = −2, because a negative exponent turns 1/20 upside down.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Find a number inside",
+      "text": "log₃₀(x + 100) = 2\n1. In exponential form: x + 100 is 30 squared, and that is 900.\n2. So x is 800.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: A logarithm inside of a logarithm",
+      "text": "log₃₀(log₂₀ x) = 0\n1. Begin outside: 30⁰ is 1. So the inside part, log₂₀ x, must be 1.\n2. In exponential form, x is 20 to the first power, and that is 20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not mix up the three numbers. The base stays the base: it is the small number in both forms.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Say it as a question: which exponent of the base gives the number inside? The answer must be the logarithm.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- log_b a = c says the same as b^(c) = a.\n- The logarithm is the exponent.\n- To find a number inside of a logarithm, write the power.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Which logarithm says the same as 4⁵ = 1,024?",
+          "answer": "log₄ 1,024 = 5",
+          "wrong": [
+            {
+              "option": "log₁₀₂₄ 4 = 5",
+              "text": "The base of the power is 4. It is also the base of the logarithm. log₄ 1,024 asks: which exponent of 4 gives 1,024? The exponent is 5."
+            },
+            {
+              "option": "log₅ 1,024 = 4",
+              "text": "The base is 4, the number that is multiplied. log₄ 1,024 asks: which exponent of 4 gives 1,024? The exponent is 5."
+            },
+            {
+              "option": "log₄ 5 = 1,024",
+              "text": "A logarithm is an exponent. So the 5 stands alone. log₄ 1,024 asks: which exponent of 4 gives 1,024? The exponent is 5."
+            }
+          ],
+          "right": "log₄ 1,024 = 5. log₄ 1,024 asks: which exponent of 4 gives 1,024? The exponent is 5."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Which power says the same as log₅ 625 = 4?",
+          "answer": "5⁴ = 625",
+          "wrong": [
+            {
+              "option": "5^(625) = 4",
+              "text": "625 is the value of the power. The logarithm 4 is the exponent. log₅ 625 asks: which exponent of 5 gives 625? It is 4."
+            },
+            {
+              "option": "625⁴ = 5",
+              "text": "The logarithm is the exponent of 5, not of 625. log₅ 625 asks: which exponent of 5 gives 625? It is 4."
+            },
+            {
+              "option": "4⁵ = 625",
+              "text": "The small 5 is the base. The logarithm 4 is the exponent. log₅ 625 asks: which exponent of 5 gives 625? It is 4."
+            }
+          ],
+          "right": "5⁴ = 625. log₅ 625 asks: which exponent of 5 gives 625? It is 4."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Which logarithm says the same as 9⁻⁴ = 1/6,561?",
+          "answer": "log₉(1/6,561) = −4",
+          "wrong": [
+            {
+              "option": "log₉ 4 = 1/6,561",
+              "text": "A logarithm is an exponent. So the exponent stands alone. log₉(1/6,561) asks: which exponent of 9 gives 1/6,561? The exponent is −4."
+            },
+            {
+              "option": "log_(1/9)(1/6,561) = −4",
+              "text": "The base is 9. Do not turn it upside down. log₉(1/6,561) asks: which exponent of 9 gives 1/6,561? The exponent is −4."
+            },
+            {
+              "option": "log₉(1/6,561) = 4",
+              "text": "The exponent is −4. Keep its sign. log₉(1/6,561) asks: which exponent of 9 gives 1/6,561?"
+            }
+          ],
+          "right": "log₉(1/6,561) = −4. log₉(1/6,561) asks: which exponent of 9 gives 1/6,561? The exponent is −4."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "log_(1/2) x = −6. Find x.",
+          "answer": "64",
+          "wrong": [
+            {
+              "option": "36",
+              "text": "1/2 is the base, and −6 is the exponent. In exponential form: (1/2)⁻⁶ = x. So x is 64."
+            },
+            {
+              "option": "63",
+              "text": "That is 1 too little: check your work. In exponential form: (1/2)⁻⁶ = x. So x is 64."
+            },
+            {
+              "option": "128",
+              "text": "The exponent is −6. In exponential form: (1/2)⁻⁶ = x. So x is 64."
+            }
+          ],
+          "right": "64. In exponential form: (1/2)⁻⁶ = x. So x is 64."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Write log₁₆ 8 = 3/4 in exponential form.",
+          "answer": "16^(3/4) = 8",
+          "wrong": [
+            {
+              "option": "16^(4/3) = 8",
+              "text": "The logarithm is 3/4. Do not turn it upside down. log₁₆ 8 asks: which exponent of 16 gives 8? It is 3/4."
+            },
+            {
+              "option": "8^(3/4) = 16",
+              "text": "16 is the base. It gets the exponent. log₁₆ 8 asks: which exponent of 16 gives 8? It is 3/4."
+            },
+            {
+              "option": "16^(−3/4) = 8",
+              "text": "Keep the sign of the logarithm. log₁₆ 8 asks: which exponent of 16 gives 8? It is 3/4."
+            }
+          ],
+          "right": "16^(3/4) = 8. log₁₆ 8 asks: which exponent of 16 gives 8? It is 3/4."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "log₃(4x + 1) = 4. What is x?",
+          "answer": "20",
+          "wrong": [
+            {
+              "option": "81",
+              "text": "3⁴ = 81 is the value of 4x + 1, not of x. In exponential form: 4x + 1 = 3⁴ = 81. So 4x = 80, and x is 20."
+            },
+            {
+              "option": "80",
+              "text": "Divide by 4, too. In exponential form: 4x + 1 = 3⁴ = 81. So 4x = 80, and x is 20."
+            },
+            {
+              "option": "21",
+              "text": "That is 1 too much: check your work. In exponential form: 4x + 1 = 3⁴ = 81. So 4x = 80, and x is 20."
+            }
+          ],
+          "right": "20. In exponential form: 4x + 1 = 3⁴ = 81. So 4x = 80, and x is 20."
+        }
+      ]
+    }
+  ]
+}

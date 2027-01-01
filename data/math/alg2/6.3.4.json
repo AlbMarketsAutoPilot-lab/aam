@@ -1,0 +1,195 @@
+{
+  "id": "alg2-6.3.4",
+  "number": "6.3.4",
+  "name": "Convert between natural exponential and logarithmic form",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "The logarithm with the base e",
+      "text": "You know the number e ≈ 2.718 from continuous interest. The logarithm with this base is the **natural logarithm**. It has its own short sign: ln.\nln x means the same as a logarithm with the base e. So these two lines say the same:\n- Exponential form: e^(y) = x\n- Logarithmic form: ln x = y"
+    },
+    {
+      "heading": "Example 1: From the power to ln",
+      "text": "e²⁰ = w. The exponent is 20, and it stands alone: ln w = 20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Back to the power",
+      "text": "ln c = −30 says: e⁻³⁰ = c.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Find x",
+      "text": "ln x = 40. Write the power: x = e⁴⁰. This is the exact answer. Nobody needs the long decimal number.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: x in the exponent",
+      "text": "e^(20x + 30) = 90\n1. In logarithmic form: 20x + 30 = ln 90.\n2. Subtract 30, and then divide by 20: x = (ln 90 − 30)/20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A number in front",
+      "text": "50e^(20t) = 4,500\n1. The power must stand alone. Divide by 50: e^(20t) = 90.\n2. In logarithmic form: 20t = ln 90.\n3. Divide by 20: t = (ln 90)/20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: x inside of ln",
+      "text": "ln(30x + 20) = 50\n1. Write the power: 30x + 20 = e⁵⁰.\n2. Subtract 20, and then divide by 30: x = (e⁵⁰ − 20)/30.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Two logarithms are known",
+      "text": "ln a = 20 and ln b = 30. What is ln(a⁴b)?\n1. Write both letters as powers: a is e²⁰, and b is e³⁰.\n2. Use the laws of exponents. a⁴ has the exponent 80. In the product with b, the exponents are added: 110.\n3. So a⁴b is e¹¹⁰, and its natural logarithm is the exponent 110.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "ln and log are not the same. ln has the base e, and log has the base 10.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Write your answer back as a power of e. Does it fit the question?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- ln x = y says the same as e^(y) = x.\n- First leave the power or the logarithm alone. Then change the form.\n- An answer like (ln 90)/20 is exact and finished.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Write e^(x) = 44 as a natural logarithm.",
+          "answer": "ln 44 = x",
+          "wrong": [
+            {
+              "option": "log 44 = x",
+              "text": "The base is e, so write ln. The sign log without a small number has the base 10. ln is the logarithm with the base e. The exponent of e that gives 44 is x."
+            },
+            {
+              "option": "e × ln 44 = x",
+              "text": "The e is the base of ln. Do not write it once more. ln is the logarithm with the base e. The exponent of e that gives 44 is x."
+            },
+            {
+              "option": "ln 44 = e^(x)",
+              "text": "The logarithm is only the exponent x. ln is the logarithm with the base e. The exponent of e that gives 44 is x."
+            }
+          ],
+          "right": "ln 44 = x. ln is the logarithm with the base e. The exponent of e that gives 44 is x."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Write ln t = 3 as a power.",
+          "answer": "e³ = t",
+          "wrong": [
+            {
+              "option": "10³ = t",
+              "text": "Here ln has the base e. The base 10 belongs to log. ln is the logarithm with the base e. So 3 is the exponent of e that gives t."
+            },
+            {
+              "option": "t³ = e",
+              "text": "The base is e. It gets the exponent. ln is the logarithm with the base e. So 3 is the exponent of e that gives t."
+            },
+            {
+              "option": "e^(t) = 3",
+              "text": "3 is the logarithm, so it is the exponent of e. ln is the logarithm with the base e. So 3 is the exponent of e that gives t."
+            }
+          ],
+          "right": "e³ = t. ln is the logarithm with the base e. So 3 is the exponent of e that gives t."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "ln x = 2. Find x.",
+          "answer": "e²",
+          "wrong": [
+            {
+              "option": "2e",
+              "text": "The logarithm is an exponent, not a factor. Write it as a power: x = e²."
+            },
+            {
+              "option": "2^(e)",
+              "text": "Here e is the base, not the exponent. Write it as a power: x = e²."
+            },
+            {
+              "option": "1/(e²)",
+              "text": "The exponent is 2. Look at its sign. Write it as a power: x = e²."
+            }
+          ],
+          "right": "e². Write it as a power: x = e²."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Solve e^(3x − 7) = 28 for x.",
+          "answer": "(ln 28 + 7)/3",
+          "wrong": [
+            {
+              "option": "3 ln 28",
+              "text": "3 is a factor of x. So divide by 3. Write it as a logarithm: 3x − 7 = ln 28. Add 7, and then divide by 3."
+            },
+            {
+              "option": "(log 28)/3",
+              "text": "The base is e, so use ln. Write it as a logarithm: 3x − 7 = ln 28. Add 7, and then divide by 3."
+            },
+            {
+              "option": "ln(28/3)",
+              "text": "Here ln 28 is 3x − 7. Divide the whole logarithm by 3. Write it as a logarithm: 3x − 7 = ln 28. Add 7, and then divide by 3."
+            }
+          ],
+          "right": "(ln 28 + 7)/3. Write it as a logarithm: 3x − 7 = ln 28. Add 7, and then divide by 3."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "6e^(8t) = 36. What is t?",
+          "answer": "(ln 6)/8",
+          "wrong": [
+            {
+              "option": "−(ln 6)/8",
+              "text": "The factor of t is 8. Look at its sign. Divide by 6: e^(8t) = 6. So 8t = ln 6. Then divide by 8."
+            },
+            {
+              "option": "(ln(36 − 6))/8",
+              "text": "6 is a factor, so divide by it. Divide by 6: e^(8t) = 6. So 8t = ln 6. Then divide by 8."
+            },
+            {
+              "option": "8 ln 6",
+              "text": "8 is a factor of t. So divide by it. Divide by 6: e^(8t) = 6. So 8t = ln 6. Then divide by 8."
+            }
+          ],
+          "right": "(ln 6)/8. Divide by 6: e^(8t) = 6. So 8t = ln 6. Then divide by 8."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "ln(4x + 12) = 1. What is x?",
+          "answer": "(e − 12)/4",
+          "wrong": [
+            {
+              "option": "e/4 − 12",
+              "text": "First subtract 12. Then divide the whole side by 4. Write it as a power: 4x + 12 = e. Subtract 12, and then divide by 4."
+            },
+            {
+              "option": "(e + 12)/4",
+              "text": "Subtract 12 on both sides. Write it as a power: 4x + 12 = e. Subtract 12, and then divide by 4."
+            },
+            {
+              "option": "(ln 1 − 12)/4",
+              "text": "Write the equation as a power: 1 is the exponent of e. Write it as a power: 4x + 12 = e. Subtract 12, and then divide by 4."
+            }
+          ],
+          "right": "(e − 12)/4. Write it as a power: 4x + 12 = e. Subtract 12, and then divide by 4."
+        }
+      ]
+    }
+  ]
+}

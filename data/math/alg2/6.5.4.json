@@ -1,0 +1,195 @@
+{
+  "id": "alg2-6.5.4",
+  "number": "6.5.4",
+  "name": "Product property of logarithms",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "The logarithm of a product",
+      "text": "A logarithm counts factors. 400 has two factors 20, and 8,000 has three. Their product has five. So the logarithms are added:\nlog_b(xy) = log_b x + log_b y\nThis is the **product property**. It works for all positive numbers, also when the logarithms are not whole."
+    },
+    {
+      "heading": "Example 1: Split a logarithm",
+      "text": "log₂₀ 210 = log₂₀ 30 + log₂₀ 7. You may choose the factors: 21 and 10 are fine, too.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Join two logarithms",
+      "text": "log 40 + log 25\n1. Multiply the numbers inside: 40 × 25 is 1,000.\n2. log 1,000 is 3.\nAlone, log 40 and log 25 are not whole. Together, they are.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Take out a power of the base",
+      "text": "log₂₀ 1,200. 1,200 is 400 times 3, and the logarithm of 400 is 2. So it is 2 + log₂₀ 3.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Given values",
+      "text": "ln 20 ≈ 2.996 and ln 30 ≈ 3.401. Then ln 600 is about 6.397, because 600 is the product of 20 and 30.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A missing number",
+      "text": "log₂₀ 50 + log₂₀ n = 2\n1. One logarithm: log₂₀(50n) = 2.\n2. So 50n is 400, and n is 8.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A product with x",
+      "text": "log(x² + 50x + 600)\n1. A sum cannot be split. So factor first: (x + 20)(x + 30).\n2. Now it is a product: log(x + 20) + log(x + 30).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Two unknown numbers",
+      "text": "log₂₀ x + log₂₀ y = 2 and x + y = 50. x is greater than y.\n1. One logarithm: log₂₀(xy) = 2. So xy is 400.\n2. Look for two numbers with the product 400 and the sum 50. They are 40 and 10.\n3. x is greater, so x is 40.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "log 40 + log 25 is not log 65. The logarithms are added, but the numbers inside are multiplied.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Estimate: log 40 lies between 1 and 2, and so does log 25. So their sum lies between 2 and 4.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- The logarithm of a product is the sum of the logarithms.\n- Both logarithms need the same base.\n- Before you can split a sum inside, you must factor it.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "n is positive. Which single logarithm is equal to log_b 15 + log_b n?",
+          "answer": "log_b(15n)",
+          "wrong": [
+            {
+              "option": "log_b(15/n)",
+              "text": "Multiply the two numbers inside. A sum of logarithms is the logarithm of the product."
+            },
+            {
+              "option": "2 log_b(15n)",
+              "text": "The two logarithms become one. Nothing is doubled. A sum of logarithms is the logarithm of the product."
+            },
+            {
+              "option": "log_b(15 + n)",
+              "text": "A sum of logarithms belongs to a product. Multiply the numbers inside. A sum of logarithms is the logarithm of the product."
+            }
+          ],
+          "right": "log_b(15n). A sum of logarithms is the logarithm of the product."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "What is the value of log₉ 27 + log₉ 27?",
+          "answer": "3",
+          "wrong": [
+            {
+              "option": "2",
+              "text": "9³ = 729. Check your work. log₉ 27 + log₉ 27 = log₉ 729, and 9³ = 729."
+            },
+            {
+              "option": "1",
+              "text": "That is 2 too little: check your work. log₉ 27 + log₉ 27 = log₉ 729, and 9³ = 729."
+            },
+            {
+              "option": "54",
+              "text": "Multiply the numbers inside. Then take the logarithm. log₉ 27 + log₉ 27 = log₉ 729, and 9³ = 729."
+            }
+          ],
+          "right": "3. log₉ 27 + log₉ 27 = log₉ 729, and 9³ = 729."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "log₆ 42 is equal to one of these expressions. Which one?",
+          "answer": "1 + log₆ 7",
+          "wrong": [
+            {
+              "option": "log₆ 7",
+              "text": "The logarithm of a product is a sum, not a product. 42 = 6 × 7, and log₆ 6 = 1. So the logarithm is 1 + log₆ 7."
+            },
+            {
+              "option": "6 + log₆ 7",
+              "text": "6 is the factor. Its logarithm is 1. 42 = 6 × 7, and log₆ 6 = 1. So the logarithm is 1 + log₆ 7."
+            },
+            {
+              "option": "2 + log₆ 7",
+              "text": "42 = 6 × 7, and log₆ 6 = 1. So the logarithm is 1 + log₆ 7."
+            }
+          ],
+          "right": "1 + log₆ 7. 42 = 6 × 7, and log₆ 6 = 1. So the logarithm is 1 + log₆ 7."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "log_b 2 ≈ 0.45 and log_b 11 ≈ 1.56. What is log_b 44, to two decimal places?",
+          "answer": "2.46",
+          "wrong": [
+            {
+              "option": "4.02",
+              "text": "Write 44 as a product once more. 44 = 2 × 2 × 11, so add: 0.45 + 0.45 + 1.56 = 2.46."
+            },
+            {
+              "option": "3.57",
+              "text": "Look at which factor is used two times. 44 = 2 × 2 × 11, so add: 0.45 + 0.45 + 1.56 = 2.46."
+            },
+            {
+              "option": "2.56",
+              "text": "That is 0.10 too much: check your work. 44 = 2 × 2 × 11, so add: 0.45 + 0.45 + 1.56 = 2.46."
+            }
+          ],
+          "right": "2.46. 44 = 2 × 2 × 11, so add: 0.45 + 0.45 + 1.56 = 2.46."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "log₁₂ 9 + log₁₂ n = 2. What is n?",
+          "answer": "16",
+          "wrong": [
+            {
+              "option": "135",
+              "text": "The numbers inside are multiplied: 9n must be 144. One logarithm: log₁₂(9n) = 2. So 9n = 12² = 144, and n is 16."
+            },
+            {
+              "option": "192",
+              "text": "12² = 144. Check your work. One logarithm: log₁₂(9n) = 2. So 9n = 12² = 144, and n is 16."
+            },
+            {
+              "option": "144",
+              "text": "That is the product 9n. Divide it by 9. One logarithm: log₁₂(9n) = 2. So 9n = 12² = 144, and n is 16."
+            }
+          ],
+          "right": "16. One logarithm: log₁₂(9n) = 2. So 9n = 12² = 144, and n is 16."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "x > 0. log₂(x² + 3x) is equal to one of these expressions. Which one?",
+          "answer": "log₂ x + log₂(x + 3)",
+          "wrong": [
+            {
+              "option": "log₂ x × log₂(x + 3)",
+              "text": "The logarithm of a product is a sum, not a product. Factor first: x² + 3x = x(x + 3). Then the product becomes a sum."
+            },
+            {
+              "option": "log₂ x + log₂(x − 3)",
+              "text": "Check the sign when you factor. Factor first: x² + 3x = x(x + 3). Then the product becomes a sum."
+            },
+            {
+              "option": "log₂(x²) + log₂(3x)",
+              "text": "The logarithm of a sum cannot be split. Factor first. Factor first: x² + 3x = x(x + 3). Then the product becomes a sum."
+            }
+          ],
+          "right": "log₂ x + log₂(x + 3). Factor first: x² + 3x = x(x + 3). Then the product becomes a sum."
+        }
+      ]
+    }
+  ]
+}

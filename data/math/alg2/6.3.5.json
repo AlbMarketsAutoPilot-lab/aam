@@ -1,0 +1,195 @@
+{
+  "id": "alg2-6.3.5",
+  "number": "6.3.5",
+  "name": "Evaluate natural logarithms",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "ln and e undo each other",
+      "text": "The natural logarithm asks for the exponent of e. So two things are easy:\n- ln(e^(x)) = x. The exponent of e is written in the question.\n- e^(ln x) = x, for every positive x. Here ln x is exactly the exponent that gives x.\nOne of them is the way there, and the other one is the way back."
+    },
+    {
+      "heading": "Example 1: An exponent of e",
+      "text": "ln(e²⁰) is 20. The exponent stands there already.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Three special values",
+      "text": "ln 1 is 0, because e⁰ = 1. ln e is 1. And ln(1/e) is −1.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A power with ln",
+      "text": "e^(ln 300) is 300. ln 300 is the exponent of e that gives 300.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A root",
+      "text": "ln(∛(e²⁰))\n1. A cube root is the exponent 1/3. So the power is e^(20/3).\n2. The value is 20/3.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Several logarithms",
+      "text": "30 ln(e²⁰) − 40 ln(e¹¹)\n1. The logarithms are 20 and 11.\n2. 600 − 440 is 160.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A factor in the exponent",
+      "text": "e^(3 ln 20)\n1. Use the law for a power of a power: this is (e^(ln 20))³.\n2. Inside of the parentheses stands 20. So the value is the third power of 20, and that is 8,000.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: A difference in the exponent",
+      "text": "e^(2 ln 30 − ln 20)\n1. Split the power: a difference in the exponent is a quotient of powers.\n2. Above the line stands (e^(ln 30))², and this is 900.\n3. Below the line stands e^(ln 20), and this is 20.\n4. The value is 900 divided by 20, and that is 45.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "In e^(3 ln 20), the 3 is an exponent and not a factor. The value is not 60.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Write the number inside of ln as one power of e. Then read its exponent.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- ln(e^(x)) is x, and e^(ln x) is x.\n- Write roots and fractions as powers of e first.\n- Sums in the exponent belong to products, and differences to quotients.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "What is the value of ln(e⁷)?",
+          "answer": "7",
+          "wrong": [
+            {
+              "option": "−7",
+              "text": "The exponent of e is positive here. ln asks for the exponent of e."
+            },
+            {
+              "option": "6",
+              "text": "The logarithm is the exponent of e. It is 7. ln asks for the exponent of e."
+            },
+            {
+              "option": "8",
+              "text": "The logarithm is the exponent of e. It is 7. ln asks for the exponent of e."
+            }
+          ],
+          "right": "7. ln asks for the exponent of e."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "What is the value of 7e^(ln 12)?",
+          "answer": "84",
+          "wrong": [
+            {
+              "option": "19",
+              "text": "The 7 is a factor. ln 12 is the exponent of e that gives 12. So e^(ln 12) = 12, and 7 × 12 = 84."
+            },
+            {
+              "option": "144",
+              "text": "Here ln 12 is an exponent. The result is only 12. ln 12 is the exponent of e that gives 12. So e^(ln 12) = 12, and 7 × 12 = 84."
+            },
+            {
+              "option": "85",
+              "text": "That is 1 too much: check your work. ln 12 is the exponent of e that gives 12. So e^(ln 12) = 12, and 7 × 12 = 84."
+            }
+          ],
+          "right": "84. ln 12 is the exponent of e that gives 12. So e^(ln 12) = 12, and 7 × 12 = 84."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "What is the value of ln(√(e³))?",
+          "answer": "3/2",
+          "wrong": [
+            {
+              "option": "−3/2",
+              "text": "The exponent of e is positive here. √(e³) = e^(3/2), and ln asks for the exponent of e."
+            },
+            {
+              "option": "3",
+              "text": "Use the root, too. √(e³) = e^(3/2), and ln asks for the exponent of e."
+            },
+            {
+              "option": "6",
+              "text": "The root with the index 2 is the exponent 1/2. So divide by 2. √(e³) = e^(3/2), and ln asks for the exponent of e."
+            }
+          ],
+          "right": "3/2. √(e³) = e^(3/2), and ln asks for the exponent of e."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "What is the value of 7 ln(e⁵) − 8 ln e?",
+          "answer": "27",
+          "wrong": [
+            {
+              "option": "35",
+              "text": "Here ln e is 1, because e¹ = e. ln(e⁵) = 5 and ln e = 1. 7 × 5 − 8 × 1 = 27."
+            },
+            {
+              "option": "43",
+              "text": "Check the sign between the two parts. ln(e⁵) = 5 and ln e = 1. 7 × 5 − 8 × 1 = 27."
+            },
+            {
+              "option": "28",
+              "text": "That is 1 too much: check your work. ln(e⁵) = 5 and ln e = 1. 7 × 5 − 8 × 1 = 27."
+            }
+          ],
+          "right": "27. ln(e⁵) = 5 and ln e = 1. 7 × 5 − 8 × 1 = 27."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "What is the value of e^(2 ln 9)?",
+          "answer": "81",
+          "wrong": [
+            {
+              "option": "9",
+              "text": "That is e^(ln 9). The 2 in the exponent is missing. e^(2 ln 9) = (e^(ln 9))² = 9² = 81."
+            },
+            {
+              "option": "11",
+              "text": "2 is an exponent of 9. Do not add it. e^(2 ln 9) = (e^(ln 9))² = 9² = 81."
+            },
+            {
+              "option": "82",
+              "text": "That is 1 too much: check your work. e^(2 ln 9) = (e^(ln 9))² = 9² = 81."
+            }
+          ],
+          "right": "81. e^(2 ln 9) = (e^(ln 9))² = 9² = 81."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "What is the value of ln(e⁴/e⁶)?",
+          "answer": "−2",
+          "wrong": [
+            {
+              "option": "−3",
+              "text": "That is 1 too little: check your work. e⁴/e⁶ = e⁻². ln asks for the exponent of e."
+            },
+            {
+              "option": "24",
+              "text": "For a quotient of powers, subtract the exponents. e⁴/e⁶ = e⁻². ln asks for the exponent of e."
+            },
+            {
+              "option": "10",
+              "text": "For a quotient of powers, subtract the exponents. e⁴/e⁶ = e⁻². ln asks for the exponent of e."
+            }
+          ],
+          "right": "−2. e⁴/e⁶ = e⁻². ln asks for the exponent of e."
+        }
+      ]
+    }
+  ]
+}

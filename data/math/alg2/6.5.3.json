@@ -1,0 +1,195 @@
+{
+  "id": "alg2-6.5.3",
+  "number": "6.5.3",
+  "name": "Change of base formula",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "A logarithm with a new base",
+      "text": "What is log₂₀ 50? It is no whole number, and many calculators only know log and ln. The **change of base** formula helps:\nlog_b a = (log_c a)/(log_c b)\nYou may choose any new base c. The number inside goes above the line, and the old base goes below it.\nWhy is this true? Call the value y: b^(y) = a. Take the logarithm with the base c of both sides: y log_c b = log_c a. Then divide."
+    },
+    {
+      "heading": "Example 1: Write it",
+      "text": "log₂₀ 50 = (log 50)/(log 20), and it is also (ln 50)/(ln 20). Both have the same value.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Work it out",
+      "text": "log 50 ≈ 1.699 and log 20 ≈ 1.301. Divide: 1.699 by 1.301 is about 1.31.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Read it backward",
+      "text": "(ln 8,000)/(ln 20) is log₂₀ 8,000. And this is exactly 3. So you need no calculator.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: From a large base to a small one",
+      "text": "log₄₀₀ x with the base 20: (log₂₀ x)/(log₂₀ 400). Below the line stands 2. So it is half of log₂₀ x.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Turn it around",
+      "text": "Use the number inside as the new base: log₂₀ 30 = 1/(log₃₀ 20). So base and number may change places, and the value turns upside down.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A product",
+      "text": "log₂₀ 30 × log₃₀ 400\n1. The first factor is 1/(log₃₀ 20).\n2. So the product is (log₃₀ 400)/(log₃₀ 20), and this is log₂₀ 400.\n3. The value is 2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: A long chain",
+      "text": "log₂₀ 50 × log₅₀ 90 × log₉₀ 8,000\n1. Write all factors with log: (log 50)/(log 20) × (log 90)/(log 50) × (log 8,000)/(log 90).\n2. log 50 and log 90 stand above and below the line, so they cancel.\n3. (log 8,000)/(log 20) is left. This is log₂₀ 8,000, and its value is 3.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "(log 50)/(log 20) is not log(50/20). One is a quotient of two logarithms, and the other is the logarithm of a quotient.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Estimate first: log₂₀ 50 must be between 1 and 2, because 50 lies between 20 and 400.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- The number inside goes above the line, and the old base goes below it.\n- All logarithms in the formula have the same new base.\n- log_a b is 1 divided by log_b a.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "How do you write log₁₅ 66 with common logarithms?",
+          "answer": "(log 66)/(log 15)",
+          "wrong": [
+            {
+              "option": "log 66 × log 15",
+              "text": "Divide the two logarithms. Do not multiply them. Change of base: the logarithm of 66 stands above the line, and the logarithm of the old base 15 below it."
+            },
+            {
+              "option": "(log 15)/(log 66)",
+              "text": "That is upside down. The old base goes below the line. Change of base: the logarithm of 66 stands above the line, and the logarithm of the old base 15 below it."
+            },
+            {
+              "option": "log 66 − log 15",
+              "text": "Divide the two logarithms. Do not subtract them. Change of base: the logarithm of 66 stands above the line, and the logarithm of the old base 15 below it."
+            }
+          ],
+          "right": "(log 66)/(log 15). Change of base: the logarithm of 66 stands above the line, and the logarithm of the old base 15 below it."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "log 24 ≈ 1.38 and log 7 ≈ 0.845. Find log₇ 24. Round to two decimal places.",
+          "answer": "1.63",
+          "wrong": [
+            {
+              "option": "0.54",
+              "text": "Divide the two logarithms. Do not subtract them. (log 24)/(log 7) ≈ 1.38 ÷ 0.845 ≈ 1.63."
+            },
+            {
+              "option": "2.23",
+              "text": "Divide the two logarithms. Do not add them. (log 24)/(log 7) ≈ 1.38 ÷ 0.845 ≈ 1.63."
+            },
+            {
+              "option": "3.43",
+              "text": "Divide the logarithms, not the numbers. (log 24)/(log 7) ≈ 1.38 ÷ 0.845 ≈ 1.63."
+            }
+          ],
+          "right": "1.63. (log 24)/(log 7) ≈ 1.38 ÷ 0.845 ≈ 1.63."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "What is the value of (log(1/9))/(log 3)?",
+          "answer": "−2",
+          "wrong": [
+            {
+              "option": "−3",
+              "text": "3² = 9. Check your work. Read the formula backward: this is log₃(1/9). And 3⁻² = 1/9."
+            },
+            {
+              "option": "−1",
+              "text": "3² = 9. Check your work. Read the formula backward: this is log₃(1/9). And 3⁻² = 1/9."
+            },
+            {
+              "option": "2",
+              "text": "Look at the sign: 3⁻² = 1/9. Read the formula backward: this is log₃(1/9). And 3⁻² = 1/9."
+            }
+          ],
+          "right": "−2. Read the formula backward: this is log₃(1/9). And 3⁻² = 1/9."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "x is positive. Write log₁₀₀ x with the base 10.",
+          "answer": "(log x)/2",
+          "wrong": [
+            {
+              "option": "2 log x",
+              "text": "Divide by log 100 = 2. Do not multiply. Change of base: (log x)/(log 100). And log 100 = 2."
+            },
+            {
+              "option": "log x − 2",
+              "text": "Divide by log 100 = 2. Do not subtract. Change of base: (log x)/(log 100). And log 100 = 2."
+            },
+            {
+              "option": "log(x/2)",
+              "text": "Divide the whole logarithm by 2, not the number inside. Change of base: (log x)/(log 100). And log 100 = 2."
+            }
+          ],
+          "right": "(log x)/2. Change of base: (log x)/(log 100). And log 100 = 2."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "What is the value of log₃ 4 × log₂ 3?",
+          "answer": "2",
+          "wrong": [
+            {
+              "option": "3",
+              "text": "2² = 4. Check your work. With the base 3: log₂ 3 = 1/(log₃ 2). So the product is (log₃ 4)/(log₃ 2), and this is log₂ 4 = 2."
+            },
+            {
+              "option": "4",
+              "text": "That is 2 too much: check your work. With the base 3: log₂ 3 = 1/(log₃ 2). So the product is (log₃ 4)/(log₃ 2), and this is log₂ 4 = 2."
+            },
+            {
+              "option": "5",
+              "text": "That is 3 too much: check your work. With the base 3: log₂ 3 = 1/(log₃ 2). So the product is (log₃ 4)/(log₃ 2), and this is log₂ 4 = 2."
+            }
+          ],
+          "right": "2. With the base 3: log₂ 3 = 1/(log₃ 2). So the product is (log₃ 4)/(log₃ 2), and this is log₂ 4 = 2."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "log_b 7 = 5/7. Find log_(b⁴) 7.",
+          "answer": "5/28",
+          "wrong": [
+            {
+              "option": "20/7",
+              "text": "The new base is greater, so the logarithm becomes smaller. Divide by 4. By the change of base formula, (log_b 7)/(log_b(b⁴)), and log_b(b⁴) = 4. So the value is 5/7 ÷ 4 = 5/28."
+            },
+            {
+              "option": "5/7",
+              "text": "The base is different now. By the change of base formula, (log_b 7)/(log_b(b⁴)), and log_b(b⁴) = 4. So the value is 5/7 ÷ 4 = 5/28."
+            },
+            {
+              "option": "3/14",
+              "text": "That is 1/28 too much: check your work. By the change of base formula, (log_b 7)/(log_b(b⁴)), and log_b(b⁴) = 4. So the value is 5/7 ÷ 4 = 5/28."
+            }
+          ],
+          "right": "5/28. By the change of base formula, (log_b 7)/(log_b(b⁴)), and log_b(b⁴) = 4. So the value is 5/7 ÷ 4 = 5/28."
+        }
+      ]
+    }
+  ]
+}

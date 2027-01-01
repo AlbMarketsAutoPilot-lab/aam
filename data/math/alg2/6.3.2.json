@@ -1,0 +1,195 @@
+{
+  "id": "alg2-6.3.2",
+  "number": "6.3.2",
+  "name": "Convert between exponential and logarithmic form: all bases",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Logarithms with letters, and the sign log",
+      "text": "The two forms work in the same way for every base. The base can be a letter, a root or a fraction. It only has to be positive, and it cannot be 1.\nb^(y) = a and log_b a = y say the same.\nOne base is so common that nobody writes it: the base 10. So log 100,000 means log₁₀ 100,000, and this is 5. It is the **common logarithm**."
+    },
+    {
+      "heading": "Example 1: Letters",
+      "text": "p^(q) = r. The base is p, and the exponent is q. So log_p r = q.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: The base 10",
+      "text": "log 1,000,000 = 6, because a million has six zeros. And log 0.00001 = −5.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Find the base",
+      "text": "log_b 8,000 = 3\n1. In exponential form: b³ = 8,000.\n2. Take the cube root: b = 20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: The logarithm is a fraction",
+      "text": "log_b 30 = 1/2\n1. In exponential form: b^(1/2) = 30.\n2. The exponent 1/2 is a square root. So square both sides: b = 900.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A root as the base",
+      "text": "What is log_(√20) 400?\n1. Two factors √20 make 20.\n2. 400 is 20 × 20. So you need four factors √20, and the logarithm is 4.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Solve for a letter in the exponent",
+      "text": "v = c^(w) − 50\n1. Add 50 first: c^(w) = v + 50. The power stands alone now.\n2. In logarithmic form: w = log_c(v + 50).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Use one logarithm for another one",
+      "text": "log_b 400 = 2/3. What is log_b 20?\n1. In exponential form: b^(2/3) = 400.\n2. Take both sides to the power 3/2. √400 = 20, and 20³ = 8,000. So b is 8,000.\n3. Which exponent of 8,000 gives 20? It is the cube root. So the logarithm is 1/3.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The sign log without a small number has the base 10, and not the base 1 or 0.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Write your logarithm as a power again. Do you come back to the line in the question?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- log a means log₁₀ a.\n- To find the base, write the power. Then take a root, or the power with the exponent upside down.\n- Before you write a logarithm, the power must stand alone.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Write a² = c in logarithmic form.",
+          "answer": "log_a c = 2",
+          "wrong": [
+            {
+              "option": "log_a 2 = c",
+              "text": "A logarithm is an exponent. So 2 stands alone. log_a c asks: which exponent of a gives c? The exponent is 2."
+            },
+            {
+              "option": "log₂ c = a",
+              "text": "2 is the exponent, and a is the base. log_a c asks: which exponent of a gives c? The exponent is 2."
+            },
+            {
+              "option": "log_c a = 2",
+              "text": "The base of the power is a. It is also the base of the logarithm. log_a c asks: which exponent of a gives c? The exponent is 2."
+            }
+          ],
+          "right": "log_a c = 2. log_a c asks: which exponent of a gives c? The exponent is 2."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Write log c = 9 in exponential form.",
+          "answer": "10⁹ = c",
+          "wrong": [
+            {
+              "option": "9^(10) = c",
+              "text": "9 is the exponent, and 10 is the base. A logarithm without a small number has the base 10. log c asks: which exponent of 10 gives c? It is 9."
+            },
+            {
+              "option": "910 = c",
+              "text": "The logarithm is an exponent, not a factor. A logarithm without a small number has the base 10. log c asks: which exponent of 10 gives c? It is 9."
+            },
+            {
+              "option": "c⁹ = 10",
+              "text": "The base is 10. It gets the exponent 9. A logarithm without a small number has the base 10. log c asks: which exponent of 10 gives c? It is 9."
+            }
+          ],
+          "right": "10⁹ = c. A logarithm without a small number has the base 10. log c asks: which exponent of 10 gives c? It is 9."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "log_b 121 = 2. Find the base b.",
+          "answer": "11",
+          "wrong": [
+            {
+              "option": "2",
+              "text": "2 belongs to the exponent, not to the base. In exponential form: b² = 121. 11² = 121, so b is 11."
+            },
+            {
+              "option": "10",
+              "text": "10² = 100. That is too little. In exponential form: b² = 121. 11² = 121, so b is 11."
+            },
+            {
+              "option": "12",
+              "text": "12² = 144. That is too much. In exponential form: b² = 121. 11² = 121, so b is 11."
+            }
+          ],
+          "right": "11. In exponential form: b² = 121. 11² = 121, so b is 11."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Work out log_(√2) 16.",
+          "answer": "8",
+          "wrong": [
+            {
+              "option": "6",
+              "text": "(√2)² = 2. So multiply 4 by 2. Do not add. (√2)² = 2, and 2⁴ = 16. So the exponent is 2 × 4 = 8."
+            },
+            {
+              "option": "4",
+              "text": "That is the exponent of 2. The base is √2. (√2)² = 2, and 2⁴ = 16. So the exponent is 2 × 4 = 8."
+            },
+            {
+              "option": "2",
+              "text": "(√2)² = 2. So multiply 4 by 2. (√2)² = 2, and 2⁴ = 16. So the exponent is 2 × 4 = 8."
+            }
+          ],
+          "right": "8. (√2)² = 2, and 2⁴ = 16. So the exponent is 2 × 4 = 8."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "log_b 10 = 1/2. Find the base b.",
+          "answer": "100",
+          "wrong": [
+            {
+              "option": "10",
+              "text": "10 is the value of the power, not its base. In exponential form: b^(1/2) = 10. Take both sides to the power 2: b = 10² = 100."
+            },
+            {
+              "option": "20",
+              "text": "The logarithm is an exponent, not a factor. In exponential form: b^(1/2) = 10. Take both sides to the power 2: b = 10² = 100."
+            },
+            {
+              "option": "1,000",
+              "text": "10² = 100. Check your work. In exponential form: b^(1/2) = 10. Take both sides to the power 2: b = 10² = 100."
+            }
+          ],
+          "right": "100. In exponential form: b^(1/2) = 10. Take both sides to the power 2: b = 10² = 100."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "w = b^(5t). Which expression is equal to t?",
+          "answer": "(log_b w)/5",
+          "wrong": [
+            {
+              "option": "log_b(w/5)",
+              "text": "The logarithm is 5t. Divide the whole logarithm by 5. In logarithmic form: log_b w = 5t. Then divide by 5."
+            },
+            {
+              "option": "log_b w − 5",
+              "text": "5 is a factor of t, so divide by it. In logarithmic form: log_b w = 5t. Then divide by 5."
+            },
+            {
+              "option": "5 log_b w",
+              "text": "The logarithm is 5t. So divide by 5. In logarithmic form: log_b w = 5t. Then divide by 5."
+            }
+          ],
+          "right": "(log_b w)/5. In logarithmic form: log_b w = 5t. Then divide by 5."
+        }
+      ]
+    }
+  ]
+}

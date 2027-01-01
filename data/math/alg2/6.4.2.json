@@ -1,0 +1,1789 @@
+{
+  "id": "alg2-6.4.2",
+  "number": "6.4.2",
+  "name": "Graph logarithmic functions",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "The graph of a logarithmic function",
+      "text": "Logarithm and power undo each other. So the graph of f(x) = log_b x is the graph of b^(x), reflected over the line y = x. That tells you a lot:\n- It goes through (1, 0), because the logarithm of 1 is 0.\n- It goes through (b, 1), because the logarithm of the base is 1.\n- The asymptote is the y-axis.\nIn f(x) = a log_b(x − h) + k, h moves the graph to the right, and k moves it up. The **asymptote** is now x = h."
+    },
+    {
+      "heading": "Example 1: See it",
+      "text": "This graph shows f(x) = log₂(x + 1) − 2. The dashed line is x = −1. The first easy point is one step to the right of it: (0, −2). At (1, −1), the number inside is the base 2.",
+      "kind": "example",
+      "pic": {
+        "kind": "win",
+        "x": [
+          -5,
+          5
+        ],
+        "y": [
+          -5,
+          5
+        ],
+        "crv": [
+          [
+            [
+              -0.872,
+              -5
+            ],
+            [
+              -0.8,
+              -4.322
+            ],
+            [
+              -0.7,
+              -3.737
+            ],
+            [
+              -0.6,
+              -3.322
+            ],
+            [
+              -0.5,
+              -3
+            ],
+            [
+              -0.4,
+              -2.737
+            ],
+            [
+              -0.3,
+              -2.515
+            ],
+            [
+              -0.2,
+              -2.322
+            ],
+            [
+              -0.1,
+              -2.152
+            ],
+            [
+              0,
+              -2
+            ],
+            [
+              0.1,
+              -1.862
+            ],
+            [
+              0.2,
+              -1.737
+            ],
+            [
+              0.3,
+              -1.621
+            ],
+            [
+              0.4,
+              -1.515
+            ],
+            [
+              0.5,
+              -1.415
+            ],
+            [
+              0.6,
+              -1.322
+            ],
+            [
+              0.7,
+              -1.234
+            ],
+            [
+              0.8,
+              -1.152
+            ],
+            [
+              0.9,
+              -1.074
+            ],
+            [
+              1,
+              -1
+            ],
+            [
+              1.1,
+              -0.93
+            ],
+            [
+              1.2,
+              -0.862
+            ],
+            [
+              1.3,
+              -0.798
+            ],
+            [
+              1.4,
+              -0.737
+            ],
+            [
+              1.5,
+              -0.678
+            ],
+            [
+              1.6,
+              -0.621
+            ],
+            [
+              1.7,
+              -0.567
+            ],
+            [
+              1.8,
+              -0.515
+            ],
+            [
+              1.9,
+              -0.464
+            ],
+            [
+              2,
+              -0.415
+            ],
+            [
+              2.1,
+              -0.368
+            ],
+            [
+              2.2,
+              -0.322
+            ],
+            [
+              2.3,
+              -0.278
+            ],
+            [
+              2.4,
+              -0.234
+            ],
+            [
+              2.5,
+              -0.193
+            ],
+            [
+              2.6,
+              -0.152
+            ],
+            [
+              2.7,
+              -0.112
+            ],
+            [
+              2.8,
+              -0.074
+            ],
+            [
+              2.9,
+              -0.037
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3.1,
+              0.036
+            ],
+            [
+              3.2,
+              0.07
+            ],
+            [
+              3.3,
+              0.104
+            ],
+            [
+              3.4,
+              0.138
+            ],
+            [
+              3.5,
+              0.17
+            ],
+            [
+              3.6,
+              0.202
+            ],
+            [
+              3.7,
+              0.233
+            ],
+            [
+              3.8,
+              0.263
+            ],
+            [
+              3.9,
+              0.293
+            ],
+            [
+              4,
+              0.322
+            ],
+            [
+              4.1,
+              0.35
+            ],
+            [
+              4.2,
+              0.379
+            ],
+            [
+              4.3,
+              0.406
+            ],
+            [
+              4.4,
+              0.433
+            ],
+            [
+              4.5,
+              0.459
+            ],
+            [
+              4.6,
+              0.485
+            ],
+            [
+              4.7,
+              0.511
+            ],
+            [
+              4.8,
+              0.536
+            ],
+            [
+              4.9,
+              0.561
+            ],
+            [
+              5,
+              0.585
+            ]
+          ]
+        ],
+        "pts": [
+          [
+            0,
+            -2
+          ],
+          [
+            1,
+            -1
+          ]
+        ],
+        "one": true,
+        "asy": {
+          "x": [
+            -1
+          ]
+        }
+      }
+    },
+    {
+      "heading": "Example 2: Find two points",
+      "text": "f(x) = 30 log₂₀(x − 40) + 50\n1. Make the number inside 1: x = 41. There, the logarithm is 0, and f(41) is 50.\n2. Make the number inside 20: x = 60. There, the logarithm is 1, and f(60) is 80.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Does it rise or fall?",
+      "text": "With a base greater than 1, the graph of a logarithm rises. A minus sign in front turns it over, and then it falls.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: The inverse function",
+      "text": "f(x) = log₂₀(x + 30) − 40. Write x for f(x), and y for x:\n1. x = log₂₀(y + 30) − 40\n2. Add 40: x + 40 is the logarithm.\n3. Write the power: 20^(x + 40) = y + 30.\n4. Subtract 30. So f⁻¹(x) = 20^(x + 40) − 30.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A reflection",
+      "text": "Over the x-axis, ln x becomes −ln x. Over the y-axis, it becomes ln(−x).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A reflection and a move",
+      "text": "ln(−x) is moved 20 to the right. Write x − 20 for x: −(x − 20) is −x + 20. So the new rule is ln(−x + 20).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Find the whole rule",
+      "text": "f(x) = a log₂₀(x − h) + k has the asymptote x = 30. It goes through (31, 70) and (430, 90). What is f(8,030)?\n1. The asymptote gives h = 30.\n2. At 31, the number inside is 1. So k = 70.\n3. At 430, the number inside is 400, and its logarithm is 2. So 2a = 20, and a is 10.\n4. At 8,030, the logarithm is 3. So the value is 30 + 70, and that is 100.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "x − h moves the graph to the right, and x + h moves it to the left. Look at the dashed line to check.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put the marked points into your rule. Both must fit.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- One step to the right of the asymptote, the logarithm is 0.\n- There, you can read k.\n- The distance b from the asymptote gives one step of a.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Which function has this graph?",
+          "answer": "f(x) = −2 log₂ x + 2",
+          "wrong": [
+            {
+              "option": "f(x) = 2 log₂ x + 2",
+              "text": "That graph rises. Look at the two points. The asymptote is x = 0, so x stands inside. The points (1, 2) and (2, 0) fit this rule."
+            },
+            {
+              "option": "f(x) = −2 log₂(x − 1) + 2",
+              "text": "The asymptote of the graph is x = 0. The asymptote is x = 0, so x stands inside. The points (1, 2) and (2, 0) fit this rule."
+            },
+            {
+              "option": "f(x) = −2 log₂ x − 2",
+              "text": "Put in the point (1, 2). The asymptote is x = 0, so x stands inside. The points (1, 2) and (2, 0) fit this rule."
+            }
+          ],
+          "right": "f(x) = −2 log₂ x + 2. The asymptote is x = 0, so x stands inside. The points (1, 2) and (2, 0) fit this rule.",
+          "pic": {
+            "kind": "win",
+            "x": [
+              -5,
+              5
+            ],
+            "y": [
+              -5,
+              5
+            ],
+            "crv": [
+              [
+                [
+                  0.354,
+                  5
+                ],
+                [
+                  0.4,
+                  4.644
+                ],
+                [
+                  0.5,
+                  4
+                ],
+                [
+                  0.6,
+                  3.474
+                ],
+                [
+                  0.7,
+                  3.029
+                ],
+                [
+                  0.8,
+                  2.644
+                ],
+                [
+                  0.9,
+                  2.304
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  1.1,
+                  1.725
+                ],
+                [
+                  1.2,
+                  1.474
+                ],
+                [
+                  1.3,
+                  1.243
+                ],
+                [
+                  1.4,
+                  1.029
+                ],
+                [
+                  1.5,
+                  0.83
+                ],
+                [
+                  1.6,
+                  0.644
+                ],
+                [
+                  1.7,
+                  0.469
+                ],
+                [
+                  1.8,
+                  0.304
+                ],
+                [
+                  1.9,
+                  0.148
+                ],
+                [
+                  2,
+                  0
+                ],
+                [
+                  2.1,
+                  -0.141
+                ],
+                [
+                  2.2,
+                  -0.275
+                ],
+                [
+                  2.3,
+                  -0.403
+                ],
+                [
+                  2.4,
+                  -0.526
+                ],
+                [
+                  2.5,
+                  -0.644
+                ],
+                [
+                  2.6,
+                  -0.757
+                ],
+                [
+                  2.7,
+                  -0.866
+                ],
+                [
+                  2.8,
+                  -0.971
+                ],
+                [
+                  2.9,
+                  -1.072
+                ],
+                [
+                  3,
+                  -1.17
+                ],
+                [
+                  3.1,
+                  -1.265
+                ],
+                [
+                  3.2,
+                  -1.356
+                ],
+                [
+                  3.3,
+                  -1.445
+                ],
+                [
+                  3.4,
+                  -1.531
+                ],
+                [
+                  3.5,
+                  -1.615
+                ],
+                [
+                  3.6,
+                  -1.696
+                ],
+                [
+                  3.7,
+                  -1.775
+                ],
+                [
+                  3.8,
+                  -1.852
+                ],
+                [
+                  3.9,
+                  -1.927
+                ],
+                [
+                  4,
+                  -2
+                ],
+                [
+                  4.1,
+                  -2.071
+                ],
+                [
+                  4.2,
+                  -2.141
+                ],
+                [
+                  4.3,
+                  -2.209
+                ],
+                [
+                  4.4,
+                  -2.275
+                ],
+                [
+                  4.5,
+                  -2.34
+                ],
+                [
+                  4.6,
+                  -2.403
+                ],
+                [
+                  4.7,
+                  -2.465
+                ],
+                [
+                  4.8,
+                  -2.526
+                ],
+                [
+                  4.9,
+                  -2.586
+                ],
+                [
+                  5,
+                  -2.644
+                ]
+              ]
+            ],
+            "pts": [
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "one": true
+          }
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "f(x) = log₂(x − 1). Which point lies on the graph of f?",
+          "answer": "(3, 1)",
+          "wrong": [
+            {
+              "option": "(3, 2)",
+              "text": "Here log₂ 2 = 1. Work out f(3) once more. f(3) = log₂ 2 = 1, because 2 = 2."
+            },
+            {
+              "option": "(−3, 1)",
+              "text": "Put in the number once more, and look at its sign. f(3) = log₂ 2 = 1, because 2 = 2."
+            },
+            {
+              "option": "(1, 3)",
+              "text": "The two numbers are mixed up: x comes first. f(3) = log₂ 2 = 1, because 2 = 2."
+            }
+          ],
+          "right": "(3, 1). f(3) = log₂ 2 = 1, because 2 = 2."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Which graph belongs to f(x) = 2 log₃(x − 1) − 2?",
+          "answer": "Through (2, −2) and (4, 0), close to x = 1",
+          "wrong": [
+            {
+              "option": "Through (0, −2) and (2, −4), close to x = −1",
+              "text": "Look at the asymptote and at the direction of the graph. The asymptote is x = 1. f(2) = −2 and f(4) = 0."
+            },
+            {
+              "option": "Through (2, −2) and (4, −4), close to x = 1",
+              "text": "Here the graph must rise. The asymptote is x = 1. f(2) = −2 and f(4) = 0."
+            },
+            {
+              "option": "Through (2, 2) and (4, 4), close to x = 1",
+              "text": "Put in x = 2: the value is −2. The asymptote is x = 1. f(2) = −2 and f(4) = 0."
+            }
+          ],
+          "right": "Through (2, −2) and (4, 0), close to x = 1. The asymptote is x = 1. f(2) = −2 and f(4) = 0.",
+          "optionPics": {
+            "Through (2, −2) and (4, 0), close to x = 1": {
+              "kind": "win",
+              "x": [
+                -5,
+                5
+              ],
+              "y": [
+                -5,
+                5
+              ],
+              "crv": [
+                [
+                  [
+                    1.193,
+                    -5
+                  ],
+                  [
+                    1.2,
+                    -4.93
+                  ],
+                  [
+                    1.3,
+                    -4.192
+                  ],
+                  [
+                    1.4,
+                    -3.668
+                  ],
+                  [
+                    1.5,
+                    -3.262
+                  ],
+                  [
+                    1.6,
+                    -2.93
+                  ],
+                  [
+                    1.7,
+                    -2.649
+                  ],
+                  [
+                    1.8,
+                    -2.406
+                  ],
+                  [
+                    1.9,
+                    -2.192
+                  ],
+                  [
+                    2,
+                    -2
+                  ],
+                  [
+                    2.1,
+                    -1.826
+                  ],
+                  [
+                    2.2,
+                    -1.668
+                  ],
+                  [
+                    2.3,
+                    -1.522
+                  ],
+                  [
+                    2.4,
+                    -1.387
+                  ],
+                  [
+                    2.5,
+                    -1.262
+                  ],
+                  [
+                    2.6,
+                    -1.144
+                  ],
+                  [
+                    2.7,
+                    -1.034
+                  ],
+                  [
+                    2.8,
+                    -0.93
+                  ],
+                  [
+                    2.9,
+                    -0.832
+                  ],
+                  [
+                    3,
+                    -0.738
+                  ],
+                  [
+                    3.1,
+                    -0.649
+                  ],
+                  [
+                    3.2,
+                    -0.565
+                  ],
+                  [
+                    3.3,
+                    -0.484
+                  ],
+                  [
+                    3.4,
+                    -0.406
+                  ],
+                  [
+                    3.5,
+                    -0.332
+                  ],
+                  [
+                    3.6,
+                    -0.261
+                  ],
+                  [
+                    3.7,
+                    -0.192
+                  ],
+                  [
+                    3.8,
+                    -0.126
+                  ],
+                  [
+                    3.9,
+                    -0.062
+                  ],
+                  [
+                    4,
+                    0
+                  ],
+                  [
+                    4.1,
+                    0.06
+                  ],
+                  [
+                    4.2,
+                    0.117
+                  ],
+                  [
+                    4.3,
+                    0.174
+                  ],
+                  [
+                    4.4,
+                    0.228
+                  ],
+                  [
+                    4.5,
+                    0.281
+                  ],
+                  [
+                    4.6,
+                    0.332
+                  ],
+                  [
+                    4.7,
+                    0.382
+                  ],
+                  [
+                    4.8,
+                    0.43
+                  ],
+                  [
+                    4.9,
+                    0.478
+                  ],
+                  [
+                    5,
+                    0.524
+                  ]
+                ]
+              ],
+              "pts": [
+                [
+                  2,
+                  -2
+                ],
+                [
+                  4,
+                  0
+                ]
+              ],
+              "sm": true,
+              "one": true,
+              "asy": {
+                "x": [
+                  1
+                ]
+              }
+            },
+            "Through (0, −2) and (2, −4), close to x = −1": {
+              "kind": "win",
+              "x": [
+                -5,
+                5
+              ],
+              "y": [
+                -5,
+                5
+              ],
+              "crv": [
+                [
+                  [
+                    -0.97599,
+                    4.789
+                  ],
+                  [
+                    -0.9657,
+                    4.14
+                  ],
+                  [
+                    -0.951,
+                    3.49
+                  ],
+                  [
+                    -0.93,
+                    2.841
+                  ],
+                  [
+                    -0.9,
+                    2.192
+                  ],
+                  [
+                    -0.8,
+                    0.93
+                  ],
+                  [
+                    -0.7,
+                    0.192
+                  ],
+                  [
+                    -0.6,
+                    -0.332
+                  ],
+                  [
+                    -0.5,
+                    -0.738
+                  ],
+                  [
+                    -0.4,
+                    -1.07
+                  ],
+                  [
+                    -0.3,
+                    -1.351
+                  ],
+                  [
+                    -0.2,
+                    -1.594
+                  ],
+                  [
+                    -0.1,
+                    -1.808
+                  ],
+                  [
+                    0,
+                    -2
+                  ],
+                  [
+                    0.1,
+                    -2.174
+                  ],
+                  [
+                    0.2,
+                    -2.332
+                  ],
+                  [
+                    0.3,
+                    -2.478
+                  ],
+                  [
+                    0.4,
+                    -2.613
+                  ],
+                  [
+                    0.5,
+                    -2.738
+                  ],
+                  [
+                    0.6,
+                    -2.856
+                  ],
+                  [
+                    0.7,
+                    -2.966
+                  ],
+                  [
+                    0.8,
+                    -3.07
+                  ],
+                  [
+                    0.9,
+                    -3.168
+                  ],
+                  [
+                    1,
+                    -3.262
+                  ],
+                  [
+                    1.1,
+                    -3.351
+                  ],
+                  [
+                    1.2,
+                    -3.435
+                  ],
+                  [
+                    1.3,
+                    -3.516
+                  ],
+                  [
+                    1.4,
+                    -3.594
+                  ],
+                  [
+                    1.5,
+                    -3.668
+                  ],
+                  [
+                    1.6,
+                    -3.739
+                  ],
+                  [
+                    1.7,
+                    -3.808
+                  ],
+                  [
+                    1.8,
+                    -3.874
+                  ],
+                  [
+                    1.9,
+                    -3.938
+                  ],
+                  [
+                    2,
+                    -4
+                  ],
+                  [
+                    2.1,
+                    -4.06
+                  ],
+                  [
+                    2.2,
+                    -4.117
+                  ],
+                  [
+                    2.3,
+                    -4.174
+                  ],
+                  [
+                    2.4,
+                    -4.228
+                  ],
+                  [
+                    2.5,
+                    -4.281
+                  ],
+                  [
+                    2.6,
+                    -4.332
+                  ],
+                  [
+                    2.7,
+                    -4.382
+                  ],
+                  [
+                    2.8,
+                    -4.43
+                  ],
+                  [
+                    2.9,
+                    -4.478
+                  ],
+                  [
+                    3,
+                    -4.524
+                  ],
+                  [
+                    3.1,
+                    -4.569
+                  ],
+                  [
+                    3.2,
+                    -4.613
+                  ],
+                  [
+                    3.3,
+                    -4.655
+                  ],
+                  [
+                    3.4,
+                    -4.697
+                  ],
+                  [
+                    3.5,
+                    -4.738
+                  ],
+                  [
+                    3.6,
+                    -4.778
+                  ],
+                  [
+                    3.7,
+                    -4.817
+                  ],
+                  [
+                    3.8,
+                    -4.856
+                  ],
+                  [
+                    3.9,
+                    -4.893
+                  ],
+                  [
+                    4,
+                    -4.93
+                  ],
+                  [
+                    4.1,
+                    -4.966
+                  ],
+                  [
+                    4.196,
+                    -5
+                  ]
+                ]
+              ],
+              "pts": [
+                [
+                  0,
+                  -2
+                ],
+                [
+                  2,
+                  -4
+                ]
+              ],
+              "sm": true,
+              "one": true,
+              "asy": {
+                "x": [
+                  -1
+                ]
+              }
+            },
+            "Through (2, −2) and (4, −4), close to x = 1": {
+              "kind": "win",
+              "x": [
+                -5,
+                5
+              ],
+              "y": [
+                -5,
+                5
+              ],
+              "crv": [
+                [
+                  [
+                    1.02401,
+                    4.789
+                  ],
+                  [
+                    1.0343,
+                    4.14
+                  ],
+                  [
+                    1.049,
+                    3.49
+                  ],
+                  [
+                    1.07,
+                    2.841
+                  ],
+                  [
+                    1.1,
+                    2.192
+                  ],
+                  [
+                    1.2,
+                    0.93
+                  ],
+                  [
+                    1.3,
+                    0.192
+                  ],
+                  [
+                    1.4,
+                    -0.332
+                  ],
+                  [
+                    1.5,
+                    -0.738
+                  ],
+                  [
+                    1.6,
+                    -1.07
+                  ],
+                  [
+                    1.7,
+                    -1.351
+                  ],
+                  [
+                    1.8,
+                    -1.594
+                  ],
+                  [
+                    1.9,
+                    -1.808
+                  ],
+                  [
+                    2,
+                    -2
+                  ],
+                  [
+                    2.1,
+                    -2.174
+                  ],
+                  [
+                    2.2,
+                    -2.332
+                  ],
+                  [
+                    2.3,
+                    -2.478
+                  ],
+                  [
+                    2.4,
+                    -2.613
+                  ],
+                  [
+                    2.5,
+                    -2.738
+                  ],
+                  [
+                    2.6,
+                    -2.856
+                  ],
+                  [
+                    2.7,
+                    -2.966
+                  ],
+                  [
+                    2.8,
+                    -3.07
+                  ],
+                  [
+                    2.9,
+                    -3.168
+                  ],
+                  [
+                    3,
+                    -3.262
+                  ],
+                  [
+                    3.1,
+                    -3.351
+                  ],
+                  [
+                    3.2,
+                    -3.435
+                  ],
+                  [
+                    3.3,
+                    -3.516
+                  ],
+                  [
+                    3.4,
+                    -3.594
+                  ],
+                  [
+                    3.5,
+                    -3.668
+                  ],
+                  [
+                    3.6,
+                    -3.739
+                  ],
+                  [
+                    3.7,
+                    -3.808
+                  ],
+                  [
+                    3.8,
+                    -3.874
+                  ],
+                  [
+                    3.9,
+                    -3.938
+                  ],
+                  [
+                    4,
+                    -4
+                  ],
+                  [
+                    4.1,
+                    -4.06
+                  ],
+                  [
+                    4.2,
+                    -4.117
+                  ],
+                  [
+                    4.3,
+                    -4.174
+                  ],
+                  [
+                    4.4,
+                    -4.228
+                  ],
+                  [
+                    4.5,
+                    -4.281
+                  ],
+                  [
+                    4.6,
+                    -4.332
+                  ],
+                  [
+                    4.7,
+                    -4.382
+                  ],
+                  [
+                    4.8,
+                    -4.43
+                  ],
+                  [
+                    4.9,
+                    -4.478
+                  ],
+                  [
+                    5,
+                    -4.524
+                  ]
+                ]
+              ],
+              "pts": [
+                [
+                  2,
+                  -2
+                ],
+                [
+                  4,
+                  -4
+                ]
+              ],
+              "sm": true,
+              "one": true,
+              "asy": {
+                "x": [
+                  1
+                ]
+              }
+            },
+            "Through (2, 2) and (4, 4), close to x = 1": {
+              "kind": "win",
+              "x": [
+                -5,
+                5
+              ],
+              "y": [
+                -5,
+                5
+              ],
+              "crv": [
+                [
+                  [
+                    1.02401,
+                    -4.789
+                  ],
+                  [
+                    1.0343,
+                    -4.14
+                  ],
+                  [
+                    1.049,
+                    -3.49
+                  ],
+                  [
+                    1.07,
+                    -2.841
+                  ],
+                  [
+                    1.1,
+                    -2.192
+                  ],
+                  [
+                    1.2,
+                    -0.93
+                  ],
+                  [
+                    1.3,
+                    -0.192
+                  ],
+                  [
+                    1.4,
+                    0.332
+                  ],
+                  [
+                    1.5,
+                    0.738
+                  ],
+                  [
+                    1.6,
+                    1.07
+                  ],
+                  [
+                    1.7,
+                    1.351
+                  ],
+                  [
+                    1.8,
+                    1.594
+                  ],
+                  [
+                    1.9,
+                    1.808
+                  ],
+                  [
+                    2,
+                    2
+                  ],
+                  [
+                    2.1,
+                    2.174
+                  ],
+                  [
+                    2.2,
+                    2.332
+                  ],
+                  [
+                    2.3,
+                    2.478
+                  ],
+                  [
+                    2.4,
+                    2.613
+                  ],
+                  [
+                    2.5,
+                    2.738
+                  ],
+                  [
+                    2.6,
+                    2.856
+                  ],
+                  [
+                    2.7,
+                    2.966
+                  ],
+                  [
+                    2.8,
+                    3.07
+                  ],
+                  [
+                    2.9,
+                    3.168
+                  ],
+                  [
+                    3,
+                    3.262
+                  ],
+                  [
+                    3.1,
+                    3.351
+                  ],
+                  [
+                    3.2,
+                    3.435
+                  ],
+                  [
+                    3.3,
+                    3.516
+                  ],
+                  [
+                    3.4,
+                    3.594
+                  ],
+                  [
+                    3.5,
+                    3.668
+                  ],
+                  [
+                    3.6,
+                    3.739
+                  ],
+                  [
+                    3.7,
+                    3.808
+                  ],
+                  [
+                    3.8,
+                    3.874
+                  ],
+                  [
+                    3.9,
+                    3.938
+                  ],
+                  [
+                    4,
+                    4
+                  ],
+                  [
+                    4.1,
+                    4.06
+                  ],
+                  [
+                    4.2,
+                    4.117
+                  ],
+                  [
+                    4.3,
+                    4.174
+                  ],
+                  [
+                    4.4,
+                    4.228
+                  ],
+                  [
+                    4.5,
+                    4.281
+                  ],
+                  [
+                    4.6,
+                    4.332
+                  ],
+                  [
+                    4.7,
+                    4.382
+                  ],
+                  [
+                    4.8,
+                    4.43
+                  ],
+                  [
+                    4.9,
+                    4.478
+                  ],
+                  [
+                    5,
+                    4.524
+                  ]
+                ]
+              ],
+              "pts": [
+                [
+                  2,
+                  2
+                ],
+                [
+                  4,
+                  4
+                ]
+              ],
+              "sm": true,
+              "one": true,
+              "asy": {
+                "x": [
+                  1
+                ]
+              }
+            }
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "f(x) = 5^(x − 2). What is f⁻¹(x)?",
+          "answer": "f⁻¹(x) = log₅ x + 2",
+          "wrong": [
+            {
+              "option": "f⁻¹(x) = log₅(x − 2)",
+              "text": "The two numbers are mixed up. Take back the last step first. Write x = 5^(y − 2), and solve for y. Then take the logarithm. At the end, add 2."
+            },
+            {
+              "option": "f⁻¹(x) = log₅ x − 2",
+              "text": "Look at the sign when you solve for the exponent. Write x = 5^(y − 2), and solve for y. Then take the logarithm. At the end, add 2."
+            },
+            {
+              "option": "f⁻¹(x) = log₅(x − 3) + 2",
+              "text": "First take nothing back on the other side. Write x = 5^(y − 2), and solve for y. Then take the logarithm. At the end, add 2."
+            }
+          ],
+          "right": "f⁻¹(x) = log₅ x + 2. Write x = 5^(y − 2), and solve for y. Then take the logarithm. At the end, add 2."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "The graph of f(x) = log₃ x is reflected over the x-axis. Then it is moved 9 to the left and 9 down. Which function g has the new graph?",
+          "answer": "g(x) = −log₃(x + 9) − 9",
+          "wrong": [
+            {
+              "option": "g(x) = −log₃(x + 9) + 9",
+              "text": "The graph moves down, so subtract 9. Over the x-axis, every value changes its sign. For the move to the left, write (x + 9) for x. Then subtract 9."
+            },
+            {
+              "option": "g(x) = −log₃(x − 9) − 9",
+              "text": "Check the move to the left: its sign is wrong. Over the x-axis, every value changes its sign. For the move to the left, write (x + 9) for x. Then subtract 9."
+            },
+            {
+              "option": "g(x) = log₃(x + 9) − 9",
+              "text": "The reflection is missing. Over the x-axis, every value changes its sign. For the move to the left, write (x + 9) for x. Then subtract 9."
+            }
+          ],
+          "right": "g(x) = −log₃(x + 9) − 9. Over the x-axis, every value changes its sign. For the move to the left, write (x + 9) for x. Then subtract 9."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "The graph shows f(x) = log_b(x − h) + k. Find f(10).",
+          "answer": "3",
+          "wrong": [
+            {
+              "option": "2",
+              "text": "3² = 9. Check your work. The asymptote gives h = 1. At x = 2, the logarithm is 0, so k = 1. One step higher, x − 1 is the base: b = 3. So f(10) = log₃ 9 + 1 = 3."
+            },
+            {
+              "option": "5",
+              "text": "That goes on in a straight line. A logarithmic graph rises more and more slowly. The asymptote gives h = 1. At x = 2, the logarithm is 0, so k = 1. One step higher, x − 1 is the base: b = 3. So f(10) = log₃ 9 + 1 = 3."
+            },
+            {
+              "option": "4",
+              "text": "3² = 9. Check your work. The asymptote gives h = 1. At x = 2, the logarithm is 0, so k = 1. One step higher, x − 1 is the base: b = 3. So f(10) = log₃ 9 + 1 = 3."
+            }
+          ],
+          "right": "3. The asymptote gives h = 1. At x = 2, the logarithm is 0, so k = 1. One step higher, x − 1 is the base: b = 3. So f(10) = log₃ 9 + 1 = 3.",
+          "pic": {
+            "kind": "win",
+            "x": [
+              -5,
+              5
+            ],
+            "y": [
+              -5,
+              5
+            ],
+            "crv": [
+              [
+                [
+                  1.001384,
+                  -4.992
+                ],
+                [
+                  1.001977,
+                  -4.667
+                ],
+                [
+                  1.002825,
+                  -4.342
+                ],
+                [
+                  1.004035,
+                  -4.018
+                ],
+                [
+                  1.005765,
+                  -3.693
+                ],
+                [
+                  1.008235,
+                  -3.369
+                ],
+                [
+                  1.011765,
+                  -3.044
+                ],
+                [
+                  1.016807,
+                  -2.719
+                ],
+                [
+                  1.02401,
+                  -2.395
+                ],
+                [
+                  1.0343,
+                  -2.07
+                ],
+                [
+                  1.049,
+                  -1.745
+                ],
+                [
+                  1.07,
+                  -1.421
+                ],
+                [
+                  1.1,
+                  -1.096
+                ],
+                [
+                  1.2,
+                  -0.465
+                ],
+                [
+                  1.3,
+                  -0.096
+                ],
+                [
+                  1.4,
+                  0.166
+                ],
+                [
+                  1.5,
+                  0.369
+                ],
+                [
+                  1.6,
+                  0.535
+                ],
+                [
+                  1.7,
+                  0.675
+                ],
+                [
+                  1.8,
+                  0.797
+                ],
+                [
+                  1.9,
+                  0.904
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  2.1,
+                  1.087
+                ],
+                [
+                  2.2,
+                  1.166
+                ],
+                [
+                  2.3,
+                  1.239
+                ],
+                [
+                  2.4,
+                  1.306
+                ],
+                [
+                  2.5,
+                  1.369
+                ],
+                [
+                  2.6,
+                  1.428
+                ],
+                [
+                  2.7,
+                  1.483
+                ],
+                [
+                  2.8,
+                  1.535
+                ],
+                [
+                  2.9,
+                  1.584
+                ],
+                [
+                  3,
+                  1.631
+                ],
+                [
+                  3.1,
+                  1.675
+                ],
+                [
+                  3.2,
+                  1.718
+                ],
+                [
+                  3.3,
+                  1.758
+                ],
+                [
+                  3.4,
+                  1.797
+                ],
+                [
+                  3.5,
+                  1.834
+                ],
+                [
+                  3.6,
+                  1.87
+                ],
+                [
+                  3.7,
+                  1.904
+                ],
+                [
+                  3.8,
+                  1.937
+                ],
+                [
+                  3.9,
+                  1.969
+                ],
+                [
+                  4,
+                  2
+                ],
+                [
+                  4.1,
+                  2.03
+                ],
+                [
+                  4.2,
+                  2.059
+                ],
+                [
+                  4.3,
+                  2.087
+                ],
+                [
+                  4.4,
+                  2.114
+                ],
+                [
+                  4.5,
+                  2.14
+                ],
+                [
+                  4.6,
+                  2.166
+                ],
+                [
+                  4.7,
+                  2.191
+                ],
+                [
+                  4.8,
+                  2.215
+                ],
+                [
+                  4.9,
+                  2.239
+                ],
+                [
+                  5,
+                  2.262
+                ]
+              ]
+            ],
+            "pts": [
+              [
+                2,
+                1
+              ],
+              [
+                4,
+                2
+              ]
+            ],
+            "one": true,
+            "asy": {
+              "x": [
+                1
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

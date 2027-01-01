@@ -83,6 +83,8 @@ function blocks(t: string, p: Pieces): string {
 
 function pieces(t0: string, p: Pieces): string {
   let t = /[⟦∑]/.test(t0) ? blocks(t0, p) : t0;
+  // Algebra 2: a logarithm whose base is a letter, a fraction or a root: log_b, log_(1/2), log_(√3)
+  if (t.includes("log_")) t = t.replace(/log_(?:([a-z])|\(([^()]+)\))/g, (_, a?: string, b?: string) => `log${p.put(`<sub>${b && /[√∛]/.test(b) ? pieces(b, p) : line(a ?? b!)}</sub>`, `_${a ?? `(${b})`}`, true)}`);
   // exponents that are no whole number, x^(2/3) and 2^(x + 1): raised, their fractions on one line
   for (let at = t.indexOf("^("); at >= 0; at = t.indexOf("^(", at + 1)) {
     const c = partner(t, at + 1, 1);

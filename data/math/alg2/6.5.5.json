@@ -1,0 +1,195 @@
+{
+  "id": "alg2-6.5.5",
+  "number": "6.5.5",
+  "name": "Quotient property of logarithms",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "The logarithm of a quotient",
+      "text": "When you divide two powers with the same base, you subtract the exponents. Logarithms are exponents. So they are subtracted, too:\nlog_b(x/y) = log_b x − log_b y\nThis is the **quotient property**. The order counts: the number above the line comes first."
+    },
+    {
+      "heading": "Example 1: Join two logarithms",
+      "text": "log₂₀ 210 − log₂₀ 30 = log₂₀ 7, because 210 divided by 30 is 7.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A whole number",
+      "text": "log 7,000 − log 70\n1. Divide the numbers inside: this is 100.\n2. log 100 is 2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Take out a power of the base",
+      "text": "log₂₀(x/8,000). The logarithm of 8,000 is 3. So it is log₂₀ x − 3.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Given values",
+      "text": "ln 90 ≈ 4.500 and ln 20 ≈ 2.996. So ln(90/20) is about 1.504. And ln(20/90) is about −1.504: the order changes the sign.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A missing number",
+      "text": "log₂₀ n − log₂₀ 30 = 2\n1. One logarithm: log₂₀(n/30) = 2.\n2. So n/30 is 400, and n is 12,000.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Cancel first",
+      "text": "ln(x² + 50x + 600) − ln(x + 20)\n1. Write one fraction, and factor above the line: (x + 20)(x + 30).\n2. x + 20 cancels. So ln(x + 30) is left.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Two unknown numbers",
+      "text": "log₂₀ x − log₂₀ y = 1 and x + y = 630.\n1. One logarithm: x/y is 20. So x = 20y.\n2. Put it into the second equation: 20y + y = 630. So 21y = 630, and y is 30.\n3. x is 20 times as much: 600.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "log(x/y) is not (log x)/(log y). A quotient inside gives a difference outside.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Is the number inside greater than 1? Then its logarithm is positive. Is it less than 1? Then the logarithm is negative. This is true for every base greater than 1.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- The logarithm of a quotient is the difference of the logarithms.\n- The number above the line comes first.\n- A difference inside cannot be split.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "y is positive. Which single logarithm is equal to log₃ y − log₃ 7?",
+          "answer": "log₃(y/7)",
+          "wrong": [
+            {
+              "option": "log₃(7/y)",
+              "text": "Look at the order of the quotient. A difference of logarithms is the logarithm of the quotient."
+            },
+            {
+              "option": "log₃(7y)",
+              "text": "A sum belongs to a product. Here divide. A difference of logarithms is the logarithm of the quotient."
+            },
+            {
+              "option": "(log₃ y)/(log₃ 7)",
+              "text": "Divide the numbers inside, not the logarithms. A difference of logarithms is the logarithm of the quotient."
+            }
+          ],
+          "right": "log₃(y/7). A difference of logarithms is the logarithm of the quotient."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "What is the value of log₉ 2 − log₉ 162?",
+          "answer": "−2",
+          "wrong": [
+            {
+              "option": "−160",
+              "text": "Divide the numbers inside. Then take the logarithm. 2 ÷ 162 = 1/81, and log₉(1/81) = −2."
+            },
+            {
+              "option": "−3",
+              "text": "9² = 81. Check your work. 2 ÷ 162 = 1/81, and log₉(1/81) = −2."
+            },
+            {
+              "option": "−4",
+              "text": "That is 2 too little: check your work. 2 ÷ 162 = 1/81, and log₉(1/81) = −2."
+            }
+          ],
+          "right": "−2. 2 ÷ 162 = 1/81, and log₉(1/81) = −2."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "x is positive. log₄(x/64) is equal to one of these expressions. Which one?",
+          "answer": "log₄ x − 3",
+          "wrong": [
+            {
+              "option": "(log₄ x)/3",
+              "text": "The logarithm of a quotient is a difference, not a quotient. The quotient becomes a difference, and log₄ 64 = 3."
+            },
+            {
+              "option": "3 + log₄ x",
+              "text": "A sum belongs to a product. The quotient becomes a difference, and log₄ 64 = 3."
+            },
+            {
+              "option": "3 − log₄ x",
+              "text": "Look at the order: the number above the line comes first. The quotient becomes a difference, and log₄ 64 = 3."
+            }
+          ],
+          "right": "log₄ x − 3. The quotient becomes a difference, and log₄ 64 = 3."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "log_b 5 ≈ 1.05 and log_b 3 ≈ 0.72. Find log_b(5/3) to two decimal places.",
+          "answer": "0.33",
+          "wrong": [
+            {
+              "option": "1.77",
+              "text": "A sum belongs to a product. Here subtract. The quotient becomes a difference: 1.05 − 0.72 = 0.33."
+            },
+            {
+              "option": "1.67",
+              "text": "That is the quotient itself, not its logarithm. The quotient becomes a difference: 1.05 − 0.72 = 0.33."
+            },
+            {
+              "option": "1.46",
+              "text": "The logarithm of a quotient is a difference, not a quotient. The quotient becomes a difference: 1.05 − 0.72 = 0.33."
+            }
+          ],
+          "right": "0.33. The quotient becomes a difference: 1.05 − 0.72 = 0.33."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "log₆ k − log₆ 12 = 3. What is k?",
+          "answer": "2,592",
+          "wrong": [
+            {
+              "option": "216",
+              "text": "3 is an exponent: 6³ = 216. One logarithm: log₆(k/12) = 3. So k/12 = 216, and k is 2,592."
+            },
+            {
+              "option": "18",
+              "text": "Here k is divided by 12. So multiply by 12. One logarithm: log₆(k/12) = 3. So k/12 = 216, and k is 2,592."
+            },
+            {
+              "option": "2,692",
+              "text": "That is 100 too much: check your work. One logarithm: log₆(k/12) = 3. So k/12 = 216, and k is 2,592."
+            }
+          ],
+          "right": "2,592. One logarithm: log₆(k/12) = 3. So k/12 = 216, and k is 2,592."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "x > 7. Write log₃(x² − 49) − log₃(x + 7) as one logarithm in simplest form.",
+          "answer": "log₃(x − 7)",
+          "wrong": [
+            {
+              "option": "log₃ x",
+              "text": "Factor first. Then cancel the equal factors. The difference belongs to the quotient. Factor: x² − 49 = (x + 7)(x − 7). Then (x + 7) cancels."
+            },
+            {
+              "option": "log₃(x − 49)",
+              "text": "Factor the difference of squares. Then cancel. The difference belongs to the quotient. Factor: x² − 49 = (x + 7)(x − 7). Then (x + 7) cancels."
+            },
+            {
+              "option": "log₃(x + 7)",
+              "text": "That factor cancels. The other one stays. The difference belongs to the quotient. Factor: x² − 49 = (x + 7)(x − 7). Then (x + 7) cancels."
+            }
+          ],
+          "right": "log₃(x − 7). The difference belongs to the quotient. Factor: x² − 49 = (x + 7)(x − 7). Then (x + 7) cancels."
+        }
+      ]
+    }
+  ]
+}

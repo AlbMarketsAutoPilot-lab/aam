@@ -1,0 +1,195 @@
+{
+  "id": "alg2-6.7.5",
+  "number": "6.7.5",
+  "name": "Write a series using sigma notation",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "A short way to write a geometric series",
+      "text": "The sign ∑ means: add. Under it stands the first value of k, and above it the last one. For a geometric series, k stands in the **exponent**:\n∑[k=1;n](a₁ × r^(k − 1))\nFor k = 1, the exponent is 0. So the first term is a₁. For each next k, there is one more factor r."
+    },
+    {
+      "heading": "Example 1: Write a series with ∑",
+      "text": "70 + 1,400 + 28,000 + 560,000\n1. The first term is 70, and the ratio is 20.\n2. There are 4 terms. So it is ∑[k=1;4](70 × 20^(k − 1)).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Changing signs",
+      "text": "70 − 1,400 + 28,000 − 560,000. Now the ratio is −20. Write it in parentheses: ∑[k=1;4](70 × (−20)^(k − 1)).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A small sum",
+      "text": "∑[k=1;3](7 × 20^(k)). Put in 1, 2 and 3: the terms are 140, 2,800 and 56,000. Their sum is 58,940.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: With the formula",
+      "text": "∑[k=1;6](90 × 10^(k − 1)) has 6 terms. The first one is 90, and the ratio is 10. So the sum is 90 × (1 − 10⁶)/(1 − 10), and that is 9,999,990.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: With dots",
+      "text": "30 + 600 + … + 96,000,000. The last term divided by the first one is 3,200,000, and that is the fifth power of 20. So k − 1 is 5 for the last term, and k goes up to 6.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Another first k",
+      "text": "∑[k=20;23](10^(k − 18))\n1. The first k is 20, so the first term is 10², or 100.\n2. From 20 to 23, there are 4 terms: 100, 1,000, 10,000 and 100,000.\n3. The sum is 111,100.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Find the upper limit",
+      "text": "∑[k=7;n](30 × 10^(k − 7)) = 33,330\n1. The first term is 30, and the ratio is 10.\n2. 33,330 divided by 30 is 1,111. That is the sum of 1, 10, 100 and 1,000. So there are 4 terms.\n3. k starts with 7: the values are 7, 8, 9 and 10. So n is 10.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The upper limit is not always the number of terms. Both ends count: from 20 to 23, there are 4 values.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put the first and the last k into your expression. Do you get the first and the last term?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- First term in front, ratio in the exponent, k − 1 as its exponent.\n- With another first k, work out the first term again.\n- Number of terms: last k minus first k, plus 1.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "How do you write this series with ∑?\n4 + 20 + 100 + 500 + 2,500",
+          "answer": "∑[k=1;5](4 × 5^(k − 1))",
+          "wrong": [
+            {
+              "option": "∑[k=1;5](5 × 4^(k − 1))",
+              "text": "The ratio is 5. It gets the exponent. The first term is 4, and the ratio is 5. The term with the number k is 4 × 5^(k − 1), and there are 5 terms."
+            },
+            {
+              "option": "∑[k=1;4](4 × 5^(k − 1))",
+              "text": "There are 5 terms, so k goes up to 5. The first term is 4, and the ratio is 5. The term with the number k is 4 × 5^(k − 1), and there are 5 terms."
+            },
+            {
+              "option": "∑[k=1;5](4 × 5^(k))",
+              "text": "For k = 1, this gives 20. The first term is 4. The first term is 4, and the ratio is 5. The term with the number k is 4 × 5^(k − 1), and there are 5 terms."
+            }
+          ],
+          "right": "∑[k=1;5](4 × 5^(k − 1)). The first term is 4, and the ratio is 5. The term with the number k is 4 × 5^(k − 1), and there are 5 terms."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "What is the value of ∑[k=1;3](7 × (−2)^(k − 1))?",
+          "answer": "21",
+          "wrong": [
+            {
+              "option": "−42",
+              "text": "Put in k = 1 first: the first term is 7. Put in k = 1 to 3, and add: 7 − 14 + 28 = 21."
+            },
+            {
+              "option": "49",
+              "text": "Look at the signs of the powers. Put in k = 1 to 3, and add: 7 − 14 + 28 = 21."
+            },
+            {
+              "option": "28",
+              "text": "That is only the last term, for k = 3. Put in k = 1 to 3, and add: 7 − 14 + 28 = 21."
+            }
+          ],
+          "right": "21. Put in k = 1 to 3, and add: 7 − 14 + 28 = 21."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "How do you write this series with ∑?\n9 − 36 + 144 − 576 + 2,304",
+          "answer": "∑[k=1;5](9 × (−4)^(k − 1))",
+          "wrong": [
+            {
+              "option": "∑[k=1;4](9 × (−4)^(k − 1))",
+              "text": "There are 5 terms, so k goes up to 5. The signs change, so the ratio is negative: −36 ÷ 9 = −4. The first term is 9, and there are 5 terms."
+            },
+            {
+              "option": "∑[k=1;5](9 × (−4)^(k))",
+              "text": "For k = 1, this gives −36. The first term is 9. The signs change, so the ratio is negative: −36 ÷ 9 = −4. The first term is 9, and there are 5 terms."
+            },
+            {
+              "option": "∑[k=1;5](−9 × (−4)^(k − 1))",
+              "text": "For k = 1, this gives −9. The first term is 9. The signs change, so the ratio is negative: −36 ÷ 9 = −4. The first term is 9, and there are 5 terms."
+            }
+          ],
+          "right": "∑[k=1;5](9 × (−4)^(k − 1)). The signs change, so the ratio is negative: −36 ÷ 9 = −4. The first term is 9, and there are 5 terms."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Find the value of ∑[k=1;6](4 × 4^(k)).",
+          "answer": "21,840",
+          "wrong": [
+            {
+              "option": "5,456",
+              "text": "There are 6 terms. It is a geometric series with 6 terms. The first term is 16, and the ratio is 4. 16 × (1 − 4⁶)/(1 − 4) = 21,840."
+            },
+            {
+              "option": "−13,104",
+              "text": "Look at the sign of the ratio. It is a geometric series with 6 terms. The first term is 16, and the ratio is 4. 16 × (1 − 4⁶)/(1 − 4) = 21,840."
+            },
+            {
+              "option": "16,384",
+              "text": "That is only the last term. It is a geometric series with 6 terms. The first term is 16, and the ratio is 4. 16 × (1 − 4⁶)/(1 − 4) = 21,840."
+            }
+          ],
+          "right": "21,840. It is a geometric series with 6 terms. The first term is 16, and the ratio is 4. 16 × (1 − 4⁶)/(1 − 4) = 21,840."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Which expression is the same sum?\n1 − 2 + 4 − … − 128",
+          "answer": "∑[k=1;8]((−2)^(k − 1))",
+          "wrong": [
+            {
+              "option": "∑[k=1;7]((−2)^(k − 1))",
+              "text": "The last term −128 has the exponent 7. That is k = 8. The ratio is −2, and −128 ÷ 1 = (−2)⁷. So k − 1 = 7 for the last term, and k goes up to 8."
+            },
+            {
+              "option": "∑[k=1;9]((−2)^(k − 1))",
+              "text": "The last term −128 has the exponent 7. That is k = 8. The ratio is −2, and −128 ÷ 1 = (−2)⁷. So k − 1 = 7 for the last term, and k goes up to 8."
+            },
+            {
+              "option": "∑[k=1;8]((−2)^(k))",
+              "text": "For k = 1, this gives −2. The first term is 1. The ratio is −2, and −128 ÷ 1 = (−2)⁷. So k − 1 = 7 for the last term, and k goes up to 8."
+            }
+          ],
+          "right": "∑[k=1;8]((−2)^(k − 1)). The ratio is −2, and −128 ÷ 1 = (−2)⁷. So k − 1 = 7 for the last term, and k goes up to 8."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "What is the value of ∑[k=3;8](3 × 2^(k − 1))?",
+          "answer": "756",
+          "wrong": [
+            {
+              "option": "372",
+              "text": "From k = 3 to k = 8, there are 6 terms. Both ends count. The first one is 12, and the ratio is 2. 12 × (1 − 2⁶)/(1 − 2) = 756."
+            },
+            {
+              "option": "3,060",
+              "text": "Here k starts with 3. So there are not 8 terms, but 6. From k = 3 to k = 8, there are 6 terms. The first one is 12, and the ratio is 2. 12 × (1 − 2⁶)/(1 − 2) = 756."
+            },
+            {
+              "option": "765",
+              "text": "The sum starts with k = 3, not with 1. From k = 3 to k = 8, there are 6 terms. The first one is 12, and the ratio is 2. 12 × (1 − 2⁶)/(1 − 2) = 756."
+            }
+          ],
+          "right": "756. From k = 3 to k = 8, there are 6 terms. The first one is 12, and the ratio is 2. 12 × (1 − 2⁶)/(1 − 2) = 756."
+        }
+      ]
+    }
+  ]
+}

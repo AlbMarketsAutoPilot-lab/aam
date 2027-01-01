@@ -1,0 +1,195 @@
+{
+  "id": "alg2-6.7.1",
+  "number": "6.7.1",
+  "name": "Find terms of a geometric sequence",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Jump from term to term",
+      "text": "In a geometric sequence, each term is the one before times the same number. This number is the **common ratio** r. From the first term to the term with the number n, there are n − 1 steps:\naₙ = a₁ × r^(n − 1)\nYou can also start at any other term. From a₂₀ to a₂₅, there are 5 steps, so you multiply by r⁵."
+    },
+    {
+      "heading": "Example 1: A term with a negative ratio",
+      "text": "70, −700, 7,000, … Here r is −10. For a₆, there are 5 steps: 70 × (−10)⁵ is −7,000,000. An odd number of minus signs gives a negative term.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: The ratio from two terms",
+      "text": "a₂₀ is 50, and a₂₃ is 400,000.\n1. There are 3 steps: r³ is 400,000/50, and that is 8,000.\n2. Take the cube root: r is 20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Go back to the first term",
+      "text": "a₃ is 90,000, and r is 30. Go back two steps: divide by 30 two times. So a₁ is 100.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: How many terms?",
+      "text": "70, 700, …, 70,000,000. Divide the last term by the first one: 1,000,000. This is the sixth power of 10. There are 6 steps, so there are 7 terms.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The term in the middle",
+      "text": "All terms are positive. a₂₀ is 40, and a₂₂ is 16,000. What is a₂₁?\nTwo steps multiply by 400, so one step multiplies by 20. a₂₁ is 800.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Two answers",
+      "text": "Now the terms may be negative, too. In Example 5, r² is 400, so r is 20 or −20. Then a₂₁ can be 800 or −800.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Two sums are known",
+      "text": "All terms are positive. a₁ + a₂ is 210, and a₃ + a₄ is 84,000. What is a₃?\n1. a₃ and a₄ are two steps after a₁ and a₂. So the sum is multiplied by r².\n2. 84,000 divided by 210 is 400. So r is 20.\n3. a₁ + 20a₁ is 210. So 21a₁ is 210, and a₁ is 10.\n4. a₃ is 10 times 400, and that is 4,000.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not count the terms, but the steps between them. From a₁ to a₇, there are 6 steps, and not 7.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Write the terms one after the other. Is each one the one before times r?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- n − 1 steps lead from the first term to the nth one.\n- For the ratio, divide the later term by the earlier one. Then take the root for the number of steps.\n- An even number of steps can give two ratios.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "In a geometric sequence, all terms are positive. a₇ = 63 and a₉ = 7. What is a₈?",
+          "answer": "21",
+          "wrong": [
+            {
+              "option": "9",
+              "text": "That is the factor for two steps. Two steps multiply by 7/63 = 1/9, so one step by 1/3. 63 × 1/3 = 21."
+            },
+            {
+              "option": "10",
+              "text": "Multiply by the ratio. Do not add it. Two steps multiply by 7/63 = 1/9, so one step by 1/3. 63 × 1/3 = 21."
+            },
+            {
+              "option": "441",
+              "text": "Take the square root of this product. Two steps multiply by 7/63 = 1/9, so one step by 1/3. 63 × 1/3 = 21."
+            }
+          ],
+          "right": "21. Two steps multiply by 7/63 = 1/9, so one step by 1/3. 63 × 1/3 = 21."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "These are the first terms of a geometric sequence: 3, −9, 27, … What is a₈?",
+          "answer": "−6,561",
+          "wrong": [
+            {
+              "option": "−6,661",
+              "text": "That is 100 too little: check your work. The ratio is −9 ÷ 3 = −3. a₈ = 3 × (−3)⁷ = −6,561."
+            },
+            {
+              "option": "−6,761",
+              "text": "That is 200 too little: check your work. The ratio is −9 ÷ 3 = −3. a₈ = 3 × (−3)⁷ = −6,561."
+            },
+            {
+              "option": "19,683",
+              "text": "That is a₉. From a₁ to a₈, there are only 7 steps. The ratio is −9 ÷ 3 = −3. a₈ = 3 × (−3)⁷ = −6,561."
+            }
+          ],
+          "right": "−6,561. The ratio is −9 ÷ 3 = −3. a₈ = 3 × (−3)⁷ = −6,561."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "In a geometric sequence, a₄ = −192 and a₉ = 6. Find the common ratio.",
+          "answer": "−1/2",
+          "wrong": [
+            {
+              "option": "−2",
+              "text": "That is upside down. Divide the later term by the earlier one. From a₄ to a₉, there are 5 steps: r⁵ = 6/(−192) = −1/32. So r is −1/2."
+            },
+            {
+              "option": "−1",
+              "text": "That is 1/2 too little: check your work. From a₄ to a₉, there are 5 steps: r⁵ = 6/(−192) = −1/32. So r is −1/2."
+            },
+            {
+              "option": "198/5",
+              "text": "That is the difference of an arithmetic sequence. From a₄ to a₉, there are 5 steps: r⁵ = 6/(−192) = −1/32. So r is −1/2."
+            }
+          ],
+          "right": "−1/2. From a₄ to a₉, there are 5 steps: r⁵ = 6/(−192) = −1/32. So r is −1/2."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "8, 32, 128, …, 8,192 are the terms of a geometric sequence, from the first to the last. How many terms are there?",
+          "answer": "6",
+          "wrong": [
+            {
+              "option": "4",
+              "text": "The exponent of the ratio is 5. The ratio is 4, and 8,192 ÷ 8 = 1,024 = 4⁵. So there are 5 steps and 6 terms."
+            },
+            {
+              "option": "256",
+              "text": "Look for the exponent of the ratio. Do not divide. The ratio is 4, and 8,192 ÷ 8 = 1,024 = 4⁵. So there are 5 steps and 6 terms."
+            },
+            {
+              "option": "342",
+              "text": "That is an arithmetic sequence. Here each step multiplies. The ratio is 4, and 8,192 ÷ 8 = 1,024 = 4⁵. So there are 5 steps and 6 terms."
+            }
+          ],
+          "right": "6. The ratio is 4, and 8,192 ÷ 8 = 1,024 = 4⁵. So there are 5 steps and 6 terms."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "You know two terms of a geometric sequence. a₃ = −128 and a₆ = 16. What is a₈?",
+          "answer": "4",
+          "wrong": [
+            {
+              "option": "−8",
+              "text": "Count the steps from a₆ to a₈ once more. r³ = 16/(−128) = −1/8, so r = −1/2. Then 16 × (−1/2)² = 4."
+            },
+            {
+              "option": "−2",
+              "text": "That is a₉. Count the steps from a₆. r³ = 16/(−128) = −1/8, so r = −1/2. Then 16 × (−1/2)² = 4."
+            },
+            {
+              "option": "−4",
+              "text": "Look at the sign of the ratio. r³ = 16/(−128) = −1/8, so r = −1/2. Then 16 × (−1/2)² = 4."
+            }
+          ],
+          "right": "4. r³ = 16/(−128) = −1/8, so r = −1/2. Then 16 × (−1/2)² = 4."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "In a geometric sequence, a₆ = −9 and a₈ = −900. What can a₇ be?",
+          "answer": "−90 or 90",
+          "wrong": [
+            {
+              "option": "Only 90",
+              "text": "The ratio can also be 10. r² = −900/(−9) = 100, so the ratio is 10 or −10. Both give a geometric sequence."
+            },
+            {
+              "option": "Only −90",
+              "text": "The ratio can also be −10, because (−10)² = 100. r² = −900/(−9) = 100, so the ratio is 10 or −10. Both give a geometric sequence."
+            },
+            {
+              "option": "−900 or 900",
+              "text": "Take the square root: r² = 100. r² = −900/(−9) = 100, so the ratio is 10 or −10. Both give a geometric sequence."
+            }
+          ],
+          "right": "−90 or 90. r² = −900/(−9) = 100, so the ratio is 10 or −10. Both give a geometric sequence."
+        }
+      ]
+    }
+  ]
+}

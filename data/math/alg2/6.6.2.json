@@ -1,0 +1,195 @@
+{
+  "id": "alg2-6.6.2",
+  "number": "6.6.2",
+  "name": "Solve exponential equations using natural logarithms",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Equations with e",
+      "text": "For powers of e, the natural logarithm is the best tool. ln(e^(x)) is x, so nothing has to be divided:\ne^(x) = 90 gives x = ln 90.\nFirst leave the power **alone**. Then take ln of both sides."
+    },
+    {
+      "heading": "Example 1: A number in front",
+      "text": "40e^(x) = 3,600\n1. Divide by 40: e^(x) = 90.\n2. Take ln: x = ln 90.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A decimal number",
+      "text": "e^(0.07x) = 20 and ln 20 ≈ 2.996\n1. 0.07x ≈ 2.996\n2. Divide by 0.07: x is about 42.8.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: More in the exponent",
+      "text": "e^(x + 30) − 50 = 40\n1. Add 50: e^(x + 30) = 90.\n2. Take ln: x + 30 = ln 90.\n3. Subtract 30: x = ln 90 − 30.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: How long does it take?",
+      "text": "An amount is 7,700e^(0.07t) after t years. When is it 20 times as large?\nThe amount at the beginning cancels: e^(0.07t) = 20. That is the equation from Example 2. So it takes about 42.8 years.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Another base",
+      "text": "ln works for every base. 20^(30x − 7) = 90\n1. (30x − 7) ln 20 = ln 90, so 30x − 7 = (ln 90)/(ln 20).\n2. Add 7, and then divide by 30: x = (1/30)((ln 90)/(ln 20) + 7).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Powers of e on both sides",
+      "text": "e^(50x) = 90e^(20x)\n1. Divide by e^(20x). You subtract the exponents: e^(30x) = 90.\n2. Take ln: 30x = ln 90. So x = (ln 90)/30.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: A quadratic equation",
+      "text": "e^(2x) − 50e^(x) + 600 = 0\n1. e^(2x) is the square of e^(x). Write u for e^(x): u² − 50u + 600 = 0.\n2. Factor: (u − 20)(u − 30) = 0. So u is 20 or 30.\n3. Go back to x: x = ln 20 or x = ln 30.\nA power of e is always positive. So if u were negative, this solution would not count.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "ln(40e^(x)) is not 40x. Divide by the number in front first.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put your answer back: e^(ln 90) is 90.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Leave the power of e alone, and take ln.\n- Divide equal bases, and subtract the exponents.\n- e^(x) is never 0 and never negative.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "12e^(x) = 288. What is x?",
+          "answer": "ln 24",
+          "wrong": [
+            {
+              "option": "log 24",
+              "text": "The base is e, so use ln. Divide by 12: e^(x) = 24. The natural logarithm gives the exponent."
+            },
+            {
+              "option": "(ln 288)/12",
+              "text": "First divide by 12. Then take the natural logarithm. Divide by 12: e^(x) = 24. The natural logarithm gives the exponent."
+            },
+            {
+              "option": "ln 288 − 12",
+              "text": "12 is a factor, so divide by it first. Divide by 12: e^(x) = 24. The natural logarithm gives the exponent."
+            }
+          ],
+          "right": "ln 24. Divide by 12: e^(x) = 24. The natural logarithm gives the exponent."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "e^(−0.4x) = 1/6. What is x? ln(1/6) ≈ −1.792. Round to one decimal place.",
+          "answer": "4.5",
+          "wrong": [
+            {
+              "option": "0.7",
+              "text": "Divide by 0.4. Do not multiply. −0.4x = ln(1/6) ≈ −1.792. So x ≈ −1.792 ÷ (−0.4) ≈ 4.5."
+            },
+            {
+              "option": "9.0",
+              "text": "Divide 1.792 by 0.4 once more. −0.4x = ln(1/6) ≈ −1.792. So x ≈ −1.792 ÷ (−0.4) ≈ 4.5."
+            },
+            {
+              "option": "15.0",
+              "text": "Take the natural logarithm of 1/6 first. −0.4x = ln(1/6) ≈ −1.792. So x ≈ −1.792 ÷ (−0.4) ≈ 4.5."
+            }
+          ],
+          "right": "4.5. −0.4x = ln(1/6) ≈ −1.792. So x ≈ −1.792 ÷ (−0.4) ≈ 4.5."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Solve e^(x − 2) + 29 = 32 for x.",
+          "answer": "ln 3 + 2",
+          "wrong": [
+            {
+              "option": "ln 32 + 2",
+              "text": "First subtract 29. Subtract 29: e^(x − 2) = 3. So x − 2 = ln 3. Then add 2."
+            },
+            {
+              "option": "ln 3 − 2",
+              "text": "Add 2 on both sides. Subtract 29: e^(x − 2) = 3. So x − 2 = ln 3. Then add 2."
+            },
+            {
+              "option": "ln 32 − 27",
+              "text": "First subtract 29. Then take the natural logarithm. Subtract 29: e^(x − 2) = 3. So x − 2 = ln 3. Then add 2."
+            }
+          ],
+          "right": "ln 3 + 2. Subtract 29: e^(x − 2) = 3. So x − 2 = ln 3. Then add 2."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "A bank account starts with $2,700. After t years, there are 2,700e^(0.03t). After how many years are there 3 times as many dollars? ln 3 ≈ 1.099. Round to one decimal place.",
+          "answer": "36.6",
+          "wrong": [
+            {
+              "option": "3.3",
+              "text": "Divide 1.099 by 0.03. The start 2,700 cancels: e^(0.03t) = 3. So t ≈ 1.099 ÷ 0.03 ≈ 36.6 years."
+            },
+            {
+              "option": "66.7",
+              "text": "That would be equal steps. Here the number is multiplied. The start 2,700 cancels: e^(0.03t) = 3. So t ≈ 1.099 ÷ 0.03 ≈ 36.6 years."
+            },
+            {
+              "option": "100.0",
+              "text": "Use ln 3, not 3. The start 2,700 cancels: e^(0.03t) = 3. So t ≈ 1.099 ÷ 0.03 ≈ 36.6 years."
+            }
+          ],
+          "right": "36.6. The start 2,700 cancels: e^(0.03t) = 3. So t ≈ 1.099 ÷ 0.03 ≈ 36.6 years."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Solve 4^(2x + 4) = 25 for x.",
+          "answer": "(1/2)((ln 25)/(ln 4) − 4)",
+          "wrong": [
+            {
+              "option": "(1/2)((ln 4)/(ln 25) − 4)",
+              "text": "The logarithm of 25 stands above the line. Take the natural logarithm: (2x + 4) ln 4 = ln 25. So 2x + 4 = (ln 25)/(ln 4). Subtract 4, and then divide by 2."
+            },
+            {
+              "option": "(1/2)(ln 25 − 4)",
+              "text": "The base is 4, not e. So divide by ln 4, too. Take the natural logarithm: (2x + 4) ln 4 = ln 25. So 2x + 4 = (ln 25)/(ln 4). Subtract 4, and then divide by 2."
+            },
+            {
+              "option": "(1/2)((ln 25)/(ln 4) + 4)",
+              "text": "Subtract 4 on both sides. Take the natural logarithm: (2x + 4) ln 4 = ln 25. So 2x + 4 = (ln 25)/(ln 4). Subtract 4, and then divide by 2."
+            }
+          ],
+          "right": "(1/2)((ln 25)/(ln 4) − 4). Take the natural logarithm: (2x + 4) ln 4 = ln 25. So 2x + 4 = (ln 25)/(ln 4). Subtract 4, and then divide by 2."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "e^(5x) = 30e^(2x). What is x?",
+          "answer": "(ln 30)/3",
+          "wrong": [
+            {
+              "option": "(ln 30)/5",
+              "text": "The power on the right counts, too. Divide by e^(2x) first. Divide by e^(2x): e^(3x) = 30. So 3x = ln 30. Then divide by 3."
+            },
+            {
+              "option": "(ln 30)/7",
+              "text": "Subtract the exponents when you divide. Divide by e^(2x): e^(3x) = 30. So 3x = ln 30. Then divide by 3."
+            },
+            {
+              "option": "ln(30/3)",
+              "text": "Divide the whole logarithm by 3, not the number inside. Divide by e^(2x): e^(3x) = 30. So 3x = ln 30. Then divide by 3."
+            }
+          ],
+          "right": "(ln 30)/3. Divide by e^(2x): e^(3x) = 30. So 3x = ln 30. Then divide by 3."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "id": "alg2-6.2.1",
+  "number": "6.2.1",
+  "name": "Compound interest: word problems",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "When interest is added many times",
+      "text": "A bank pays 24% a year, but it adds the interest every month. Then it does not add 24% twelve times. Each month, it adds only one twelfth of it, and that is 2%. But in the next month, this interest earns interest, too.\nA = P(1 + r/n)^(nt)\n- P is the money at the beginning, and A is the amount after t years.\n- r is the yearly rate as a decimal, and n tells how often interest is added in a year."
+    },
+    {
+      "heading": "Example 1: Write the expression",
+      "text": "$70,000 at 7%, every week, for 20 years: n is 52, and the exponent is 52 × 20 = 1,040. So the amount is 70,000(1 + 0.07/52)¹⁰⁴⁰.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: The factor is given",
+      "text": "(1 + 0.24/12)³⁶ is about 2.04. So $70,000 at 24%, every month, becomes about $142,800 in 3 years.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Go back to the beginning",
+      "text": "An account pays 40% a year, twice a year. After one year, there are $86,400. How much was it at the beginning?\n1. Each time, 20% are added. The factor is 1.2, and it is used two times: 1.44.\n2. Divide: 86,400 by 1.44 is 60,000. So it was $60,000.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: The same rate once a year",
+      "text": "The factor for one year at 24%, every month, is about 1.268. So the account brings as much as 26.8%, added once a year.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Compare two banks",
+      "text": "With the same yearly rate, more times of interest bring more money. But the difference is often small.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Count the years",
+      "text": "P × 1.005²⁴⁰ with interest every month: the exponent counts months. 240 months are 20 years.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Find the yearly rate",
+      "text": "$90,000 becomes $108,900 in one year, and the interest is added twice.\n1. The factor for the year is 108,900/90,000, and that is 1.21.\n2. It comes from two equal factors. Take the square root: 1.1.\n3. So 10% are added each time. The yearly rate is two times as much, and that is 20%.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Divide the rate by n, and multiply the years by n. If you do only one of the two, the amount is far too large or too small.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Work out simple interest in your head. The amount with compound interest must be a little more.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Each time, r/n of the amount is added.\n- It happens n × t times.\n- To go back, divide by the whole factor.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "$5,250 is saved at 4% a year, and the interest is added every day. Which expression gives the amount after 3 years?",
+          "answer": "5,250(1 + 0.04/365)¹⁰⁹⁵",
+          "wrong": [
+            {
+              "option": "5,250(1 + 0.04/12)³⁶",
+              "text": "That is interest every month. Here it is added every day. Each time, 0.04/365 of the amount is added. That happens 365 × 3 = 1,095 times."
+            },
+            {
+              "option": "5,250(1 + 0.04)³",
+              "text": "That is interest once a year. Here it is added every day. Each time, 0.04/365 of the amount is added. That happens 365 × 3 = 1,095 times."
+            },
+            {
+              "option": "5,250(1 + 4/365)¹⁰⁹⁵",
+              "text": "4% is 0.04, not 4. Each time, 0.04/365 of the amount is added. That happens 365 × 3 = 1,095 times."
+            }
+          ],
+          "right": "5,250(1 + 0.04/365)¹⁰⁹⁵. Each time, 0.04/365 of the amount is added. That happens 365 × 3 = 1,095 times."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "$18,000 is saved at 2% a year, and the interest is added every week. (1 + 0.02/52)²⁰⁸ ≈ 1.083. How much money is there after 4 years?",
+          "answer": "$19,494",
+          "wrong": [
+            {
+              "option": "$18,360",
+              "text": "That is the amount after one year with interest once a year. The whole factor for 4 years is 1.083. 18,000 × 1.083 = 19,494."
+            },
+            {
+              "option": "$19,440",
+              "text": "That is simple interest. Here the interest earns interest, too. The whole factor for 4 years is 1.083. 18,000 × 1.083 = 19,494."
+            },
+            {
+              "option": "$1,494",
+              "text": "That is only the interest. The money from the beginning is still there. The whole factor for 4 years is 1.083. 18,000 × 1.083 = 19,494."
+            }
+          ],
+          "right": "$19,494. The whole factor for 4 years is 1.083. 18,000 × 1.083 = 19,494."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "An account pays 10% a year, and the interest is added twice a year. After 1 year, there will be $2,094.75. How much money was put in at the beginning?",
+          "answer": "$1,900",
+          "wrong": [
+            {
+              "option": "$1,890",
+              "text": "That is $10 too little: check your work. Interest was added 2 times, each time 5%. 2,094.75 ÷ 1.05² = 1,900."
+            },
+            {
+              "option": "$1,880",
+              "text": "That is $20 too little: check your work. Interest was added 2 times, each time 5%. 2,094.75 ÷ 1.05² = 1,900."
+            },
+            {
+              "option": "$1,995",
+              "text": "That is only one step back. In 1 year, interest was added 2 times. Interest was added 2 times, each time 5%. 2,094.75 ÷ 1.05² = 1,900."
+            }
+          ],
+          "right": "$1,900. Interest was added 2 times, each time 5%. 2,094.75 ÷ 1.05² = 1,900."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "An account pays 8% a year, and the interest is added every day. (1 + 0.08/365)³⁶⁵ ≈ 1.083. Which rate, with interest only once a year, is the same?",
+          "answer": "8.3%",
+          "wrong": [
+            {
+              "option": "0.02%",
+              "text": "That is the interest for one time only. In one year, the factor is 1.083. 1.083 − 1 = 0.083, and this is 8.3%."
+            },
+            {
+              "option": "16.3%",
+              "text": "The 8% are already in the factor 1.083. In one year, the factor is 1.083. 1.083 − 1 = 0.083, and this is 8.3%."
+            },
+            {
+              "option": "108.3%",
+              "text": "The factor includes the 100% from before. In one year, the factor is 1.083. 1.083 − 1 = 0.083, and this is 8.3%."
+            }
+          ],
+          "right": "8.3%. In one year, the factor is 1.083. 1.083 − 1 = 0.083, and this is 8.3%."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Bank A pays 4% a year and adds the interest twice a year. Bank B pays 4% a year and adds it once a year. You save $20,000 for one year. Which bank pays more, and by how much?",
+          "answer": "Bank A, by $8",
+          "wrong": [
+            {
+              "option": "Both pay the same",
+              "text": "Work out both amounts. In bank A, the first interest earns interest, too. Bank A: 20,000 × 1.02² = 20,808. Bank B: 20,000 × 1.04 = 20,800."
+            },
+            {
+              "option": "Bank A, by $400",
+              "text": "That is the first interest of bank A. Compare the amounts after the whole year. Bank A: 20,000 × 1.02² = 20,808. Bank B: 20,000 × 1.04 = 20,800."
+            },
+            {
+              "option": "Bank B, by $8",
+              "text": "Bank A gives $20,808, and bank B gives $20,800. Bank A: 20,000 × 1.02² = 20,808. Bank B: 20,000 × 1.04 = 20,800."
+            }
+          ],
+          "right": "Bank A, by $8. Bank A: 20,000 × 1.02² = 20,808. Bank B: 20,000 × 1.04 = 20,800."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "$2,400 is saved at 3% a year, and the interest is added every month. After some years, the amount is 2,400 × 1.0025²⁴ dollars. How many years is that?",
+          "answer": "2",
+          "wrong": [
+            {
+              "option": "24",
+              "text": "That is how often the interest was added. It is added 12 times a year. The exponent 24 tells how often the interest was added. 24 ÷ 12 = 2 years."
+            },
+            {
+              "option": "288",
+              "text": "Divide 24 by 12. Do not multiply. The exponent 24 tells how often the interest was added. 24 ÷ 12 = 2 years."
+            },
+            {
+              "option": "12",
+              "text": "That is how often the interest is added in one year. The exponent 24 tells how often the interest was added. 24 ÷ 12 = 2 years."
+            }
+          ],
+          "right": "2. The exponent 24 tells how often the interest was added. 24 ÷ 12 = 2 years."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "id": "alg2-6.6.4",
+  "number": "6.6.4",
+  "name": "Solve logarithmic equations II",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "First join the logarithms",
+      "text": "Some equations have two or three logarithms on one side. Then the properties help. **Join** them into one logarithm first. After that, you solve as before.\nAnd then comes the most important step: the check. Joining can bring in numbers that do not work. In log₂₀ x, x must be positive."
+    },
+    {
+      "heading": "Example 1: A sum",
+      "text": "log₂₀ x + log₂₀ 30 = log₂₀ 2,100\n1. Join: log₂₀(30x) = log₂₀ 2,100.\n2. So 30x is 2,100, and x is 70.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A factor in front",
+      "text": "2 log₂₀ x − log₂₀ 4 = 2\n1. Join: log₂₀(x²/4) = 2.\n2. So x²/4 is 400, and x² is 1,600. x is 40. The number −40 does not count, because log₂₀ x would not exist.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: One solution falls away",
+      "text": "log x + log(x − 15) = 3\n1. Join: x(x − 15) = 1,000.\n2. x² − 15x − 1,000 = 0 gives (x − 40)(x + 25) = 0.\n3. x is 40 or −25. For −25, both numbers inside are negative. So only 40 counts.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A difference",
+      "text": "log₂₀(x + 760) − log₂₀ x = 1\n1. Join: (x + 760)/x is 20.\n2. So x + 760 = 20x. Then 19x is 760, and x is 40.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Two solutions that count",
+      "text": "2 ln x = ln(50x − 600)\n1. x² = 50x − 600, so x² − 50x + 600 = 0.\n2. x is 20 or 30. Both are positive, and 50x − 600 is positive, too. So both count.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A number on the other side",
+      "text": "log₂₀(x + 800) = 2 + log₂₀ x. Write 2 as log₂₀ 400. Then x + 800 is 400x.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Two different bases",
+      "text": "log₂₀ x + log₄₀₀ x = 3\n1. Change the base: log₄₀₀ x is half of log₂₀ x, because log₂₀ 400 is 2.\n2. Together, that is 3/2 log₂₀ x = 3. So log₂₀ x is 2.\n3. x is 400. It is positive, so it counts.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "log x + log(x − 15) is not log(2x − 15). The numbers inside are multiplied.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put your solution into every single logarithm of the first equation. No number inside may be 0 or negative.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Join the logarithms, and then write a power.\n- Check each solution in the first equation.\n- For different bases, use the change of base formula first.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "log₂ x + log₂ 12 = log₂ 84. What is x?",
+          "answer": "7",
+          "wrong": [
+            {
+              "option": "1,008",
+              "text": "12x = 84. So divide. One logarithm on the left: log₂(12x) = log₂ 84. So 12x = 84, and x is 7."
+            },
+            {
+              "option": "72",
+              "text": "A sum of logarithms belongs to a product, not to a sum. One logarithm on the left: log₂(12x) = log₂ 84. So 12x = 84, and x is 7."
+            },
+            {
+              "option": "8",
+              "text": "Check your division. One logarithm on the left: log₂(12x) = log₂ 84. So 12x = 84, and x is 7."
+            }
+          ],
+          "right": "7. One logarithm on the left: log₂(12x) = log₂ 84. So 12x = 84, and x is 7."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "3 log x − log 10 = 2. What is x?",
+          "answer": "10",
+          "wrong": [
+            {
+              "option": "9",
+              "text": "That is 1 too little: check your work. One logarithm: log(x³/10) = 2. So x³/10 = 100 and x³ = 1,000. x is 10, because the number inside of a logarithm must be positive."
+            },
+            {
+              "option": "11",
+              "text": "Work out the root once more. One logarithm: log(x³/10) = 2. So x³/10 = 100 and x³ = 1,000. x is 10, because the number inside of a logarithm must be positive."
+            },
+            {
+              "option": "100",
+              "text": "That is x³/10. One logarithm: log(x³/10) = 2. So x³/10 = 100 and x³ = 1,000. x is 10, because the number inside of a logarithm must be positive."
+            }
+          ],
+          "right": "10. One logarithm: log(x³/10) = 2. So x³/10 = 100 and x³ = 1,000. x is 10, because the number inside of a logarithm must be positive."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "log₂ x + log₂(x − 30) = 6. What are the solutions?",
+          "answer": "Only 32",
+          "wrong": [
+            {
+              "option": "No solution",
+              "text": "Put 32 in: 32 × 2 = 64, and both numbers inside are positive. One logarithm: x(x − 30) = 64. This gives 32 and −2. But the number inside of a logarithm must be positive, so −2 does not count."
+            },
+            {
+              "option": "−2 and 32",
+              "text": "For x = −2, the numbers inside are negative. So this solution does not count. One logarithm: x(x − 30) = 64. This gives 32 and −2. But the number inside of a logarithm must be positive, so −2 does not count."
+            },
+            {
+              "option": "Only −2",
+              "text": "For x = −2, the numbers inside are negative. One logarithm: x(x − 30) = 64. This gives 32 and −2. But the number inside of a logarithm must be positive, so −2 does not count."
+            }
+          ],
+          "right": "Only 32. One logarithm: x(x − 30) = 64. This gives 32 and −2. But the number inside of a logarithm must be positive, so −2 does not count."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Solve log₆(x + 70) − log₆ x = 2 for x.",
+          "answer": "2",
+          "wrong": [
+            {
+              "option": "3",
+              "text": "Put your solution in to check it. One logarithm: (x + 70)/x = 6² = 36. So x + 70 = 36x, and x = 70 ÷ 35 = 2."
+            },
+            {
+              "option": "36",
+              "text": "That is the quotient (x + 70)/x. One logarithm: (x + 70)/x = 6² = 36. So x + 70 = 36x, and x = 70 ÷ 35 = 2."
+            },
+            {
+              "option": "70",
+              "text": "Divide by 35, too. One logarithm: (x + 70)/x = 6² = 36. So x + 70 = 36x, and x = 70 ÷ 35 = 2."
+            }
+          ],
+          "right": "2. One logarithm: (x + 70)/x = 6² = 36. So x + 70 = 36x, and x = 70 ÷ 35 = 2."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "2 ln x = ln(x + 6). What are the solutions?",
+          "answer": "Only 3",
+          "wrong": [
+            {
+              "option": "Only −2",
+              "text": "For x = −2, ln x does not exist. The factor 2 becomes an exponent: x² = x + 6. This gives 3 and −2. But the number inside of a logarithm must be positive, so −2 does not count."
+            },
+            {
+              "option": "Only 2",
+              "text": "Look at the signs when you factor. The factor 2 becomes an exponent: x² = x + 6. This gives 3 and −2. But the number inside of a logarithm must be positive, so −2 does not count."
+            },
+            {
+              "option": "No solution",
+              "text": "Put 3 in: both sides are equal. The factor 2 becomes an exponent: x² = x + 6. This gives 3 and −2. But the number inside of a logarithm must be positive, so −2 does not count."
+            }
+          ],
+          "right": "Only 3. The factor 2 becomes an exponent: x² = x + 6. This gives 3 and −2. But the number inside of a logarithm must be positive, so −2 does not count."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Solve log₆(x + 6) + log₆(x + 11) = 2 for x.",
+          "answer": "Only −2",
+          "wrong": [
+            {
+              "option": "−15 and −2",
+              "text": "For x = −15, the numbers inside are negative. So this solution does not count. One logarithm: (x + 6)(x + 11) = 36. This gives −2 and −15. For −15, the numbers inside are negative, so only −2 counts."
+            },
+            {
+              "option": "Only −15",
+              "text": "For x = −15, the numbers inside are negative. One logarithm: (x + 6)(x + 11) = 36. This gives −2 and −15. For −15, the numbers inside are negative, so only −2 counts."
+            },
+            {
+              "option": "Only 4",
+              "text": "That is the first number inside. Now find x. One logarithm: (x + 6)(x + 11) = 36. This gives −2 and −15. For −15, the numbers inside are negative, so only −2 counts."
+            }
+          ],
+          "right": "Only −2. One logarithm: (x + 6)(x + 11) = 36. This gives −2 and −15. For −15, the numbers inside are negative, so only −2 counts."
+        }
+      ]
+    }
+  ]
+}

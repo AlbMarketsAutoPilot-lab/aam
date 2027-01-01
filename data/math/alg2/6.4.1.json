@@ -1,0 +1,558 @@
+{
+  "id": "alg2-6.4.1",
+  "number": "6.4.1",
+  "name": "Domain and range of logarithmic functions",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Which numbers fit into a logarithm?",
+      "text": "Only positive numbers have a logarithm. So for a function like f(x) = log(x − 20), you cannot put in every x. The number inside must be greater than 0. This gives the **domain**.\nThe values of a logarithm are exponents, and an exponent can be any number. So the **range** of a logarithmic function is always (−∞, ∞)."
+    },
+    {
+      "heading": "Example 1: See it",
+      "text": "This graph shows f(x) = log₂(x + 3). It comes close to the dashed line x = −3, but it never touches it. This line is the asymptote. The graph is only on the right side of it.",
+      "kind": "example",
+      "pic": {
+        "kind": "win",
+        "x": [
+          -5,
+          5
+        ],
+        "y": [
+          -5,
+          5
+        ],
+        "crv": [
+          [
+            [
+              -2.9657,
+              -4.866
+            ],
+            [
+              -2.951,
+              -4.351
+            ],
+            [
+              -2.93,
+              -3.837
+            ],
+            [
+              -2.9,
+              -3.322
+            ],
+            [
+              -2.8,
+              -2.322
+            ],
+            [
+              -2.7,
+              -1.737
+            ],
+            [
+              -2.6,
+              -1.322
+            ],
+            [
+              -2.5,
+              -1
+            ],
+            [
+              -2.4,
+              -0.737
+            ],
+            [
+              -2.3,
+              -0.515
+            ],
+            [
+              -2.2,
+              -0.322
+            ],
+            [
+              -2.1,
+              -0.152
+            ],
+            [
+              -2,
+              0
+            ],
+            [
+              -1.9,
+              0.138
+            ],
+            [
+              -1.8,
+              0.263
+            ],
+            [
+              -1.7,
+              0.379
+            ],
+            [
+              -1.6,
+              0.485
+            ],
+            [
+              -1.5,
+              0.585
+            ],
+            [
+              -1.4,
+              0.678
+            ],
+            [
+              -1.3,
+              0.766
+            ],
+            [
+              -1.2,
+              0.848
+            ],
+            [
+              -1.1,
+              0.926
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              -0.9,
+              1.07
+            ],
+            [
+              -0.8,
+              1.138
+            ],
+            [
+              -0.7,
+              1.202
+            ],
+            [
+              -0.6,
+              1.263
+            ],
+            [
+              -0.5,
+              1.322
+            ],
+            [
+              -0.4,
+              1.379
+            ],
+            [
+              -0.3,
+              1.433
+            ],
+            [
+              -0.2,
+              1.485
+            ],
+            [
+              -0.1,
+              1.536
+            ],
+            [
+              0,
+              1.585
+            ],
+            [
+              0.1,
+              1.632
+            ],
+            [
+              0.2,
+              1.678
+            ],
+            [
+              0.3,
+              1.722
+            ],
+            [
+              0.4,
+              1.766
+            ],
+            [
+              0.5,
+              1.807
+            ],
+            [
+              0.6,
+              1.848
+            ],
+            [
+              0.7,
+              1.888
+            ],
+            [
+              0.8,
+              1.926
+            ],
+            [
+              0.9,
+              1.963
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1.1,
+              2.036
+            ],
+            [
+              1.2,
+              2.07
+            ],
+            [
+              1.3,
+              2.104
+            ],
+            [
+              1.4,
+              2.138
+            ],
+            [
+              1.5,
+              2.17
+            ],
+            [
+              1.6,
+              2.202
+            ],
+            [
+              1.7,
+              2.233
+            ],
+            [
+              1.8,
+              2.263
+            ],
+            [
+              1.9,
+              2.293
+            ],
+            [
+              2,
+              2.322
+            ],
+            [
+              2.1,
+              2.35
+            ],
+            [
+              2.2,
+              2.379
+            ],
+            [
+              2.3,
+              2.406
+            ],
+            [
+              2.4,
+              2.433
+            ],
+            [
+              2.5,
+              2.459
+            ],
+            [
+              2.6,
+              2.485
+            ],
+            [
+              2.7,
+              2.511
+            ],
+            [
+              2.8,
+              2.536
+            ],
+            [
+              2.9,
+              2.561
+            ],
+            [
+              3,
+              2.585
+            ],
+            [
+              3.1,
+              2.609
+            ],
+            [
+              3.2,
+              2.632
+            ],
+            [
+              3.3,
+              2.655
+            ],
+            [
+              3.4,
+              2.678
+            ],
+            [
+              3.5,
+              2.7
+            ],
+            [
+              3.6,
+              2.722
+            ],
+            [
+              3.7,
+              2.744
+            ],
+            [
+              3.8,
+              2.766
+            ],
+            [
+              3.9,
+              2.787
+            ],
+            [
+              4,
+              2.807
+            ],
+            [
+              4.1,
+              2.828
+            ],
+            [
+              4.2,
+              2.848
+            ],
+            [
+              4.3,
+              2.868
+            ],
+            [
+              4.4,
+              2.888
+            ],
+            [
+              4.5,
+              2.907
+            ],
+            [
+              4.6,
+              2.926
+            ],
+            [
+              4.7,
+              2.945
+            ],
+            [
+              4.8,
+              2.963
+            ],
+            [
+              4.9,
+              2.982
+            ],
+            [
+              5,
+              3
+            ]
+          ]
+        ],
+        "pts": [
+          [
+            -2,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "one": true,
+        "asy": {
+          "x": [
+            -3
+          ]
+        }
+      }
+    },
+    {
+      "heading": "Example 2: The domain",
+      "text": "f(x) = 7 log₂₀(x − 30) + 50\n1. The number inside must be positive: x − 30 > 0.\n2. So x > 30, and the domain is (30, ∞).\nThe numbers 7 and 50 do not change the domain.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The asymptote",
+      "text": "It stands where the number inside is 0. In Example 2, that is the line x = 30.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A minus sign in front of x",
+      "text": "f(x) = log(600 − 20x)\n1. 600 − 20x > 0 gives 600 > 20x.\n2. So x < 30, and the domain is (−∞, 30).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Two logarithms",
+      "text": "f(x) = ln(x + 20) + ln(40 − x). Both numbers must be positive at the same time: x > −20 and x < 40. So the domain is (−20, 40).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: The smallest whole number",
+      "text": "f(x) = log(30x − 1,000). The number inside is positive for x > 100/3. The first whole number after that is 34.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: A square inside",
+      "text": "f(x) = log(x² − 50x + 600)\n1. Factor: (x − 20)(x − 30). This is 0 at 20 and at 30.\n2. Test a number between them, like 25: 5 times −5 is negative. So these numbers do not work.\n3. Test a number outside, like 40: 20 times 10 is positive.\n4. The domain is (−∞, 20) or (30, ∞).",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The number inside cannot be 0. So the domain has a round parenthesis, and never a bracket.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put in one number from your domain and one number next to it. Only the first one may work.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- The number inside must be greater than 0.\n- The asymptote is the vertical line where it is 0.\n- The range is all real numbers.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "f(x) = ln(x + 7) − 7. What is the domain of f?",
+          "answer": "(−7, ∞)",
+          "wrong": [
+            {
+              "option": "[−7, ∞)",
+              "text": "At x = −7, the number inside is 0. The number inside of a logarithm must be positive. The number inside of a logarithm must be positive. x + 7 > 0 gives x > −7."
+            },
+            {
+              "option": "(7, ∞)",
+              "text": "Look at the sign: the number inside must be greater than 0. The number inside of a logarithm must be positive. x + 7 > 0 gives x > −7."
+            },
+            {
+              "option": "(−∞, ∞)",
+              "text": "The number inside of a logarithm must be positive. That leaves numbers out. The number inside of a logarithm must be positive. x + 7 > 0 gives x > −7."
+            }
+          ],
+          "right": "(−7, ∞). The number inside of a logarithm must be positive. x + 7 > 0 gives x > −7."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "f(x) = log₂(x − 12) + 9. Which line is the asymptote of the graph?",
+          "answer": "x = 12",
+          "wrong": [
+            {
+              "option": "x = −12",
+              "text": "Look at the sign: x − 12 is 0 at x = 12. The number inside is 0 at x = 12. Close to this number, the graph goes up or down without end."
+            },
+            {
+              "option": "y = 9",
+              "text": "The last number moves the graph up or down. The asymptote stands where the number inside is 0. The number inside is 0 at x = 12. Close to this number, the graph goes up or down without end."
+            },
+            {
+              "option": "x = 0",
+              "text": "That is the asymptote before the move to the right. The number inside is 0 at x = 12. Close to this number, the graph goes up or down without end."
+            }
+          ],
+          "right": "x = 12. The number inside is 0 at x = 12. Close to this number, the graph goes up or down without end."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "f(x) = log₂(4x + 4). What is the domain of f?",
+          "answer": "(−1, ∞)",
+          "wrong": [
+            {
+              "option": "(−∞, ∞)",
+              "text": "The number inside of a logarithm must be positive. That leaves numbers out. 4x + 4 > 0 gives x > −1."
+            },
+            {
+              "option": "(1, ∞)",
+              "text": "Look at the signs when you solve. The number inside of a logarithm must be positive. 4x + 4 > 0 gives x > −1."
+            },
+            {
+              "option": "(−∞, −1)",
+              "text": "There, the number inside is negative. The number inside of a logarithm must be positive. 4x + 4 > 0 gives x > −1."
+            }
+          ],
+          "right": "(−1, ∞). The number inside of a logarithm must be positive. 4x + 4 > 0 gives x > −1."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "f(x) = 3 × 3^(x + 2) − 7. What are the domain and the range of f?",
+          "answer": "Domain (−∞, ∞), range (−7, ∞)",
+          "wrong": [
+            {
+              "option": "Domain (−7, ∞), range (−∞, ∞)",
+              "text": "Domain and range are mixed up. An exponent can be any number. Any number can be an exponent. The power is always positive, so f(x) is always above −7."
+            },
+            {
+              "option": "Domain (−∞, ∞), range (−∞, −7)",
+              "text": "The number in front is positive, so the values lie above −7. Any number can be an exponent. The power is always positive, so f(x) is always above −7."
+            },
+            {
+              "option": "Domain (−∞, ∞), range (−∞, ∞)",
+              "text": "The values never reach −7. Any number can be an exponent. The power is always positive, so f(x) is always above −7."
+            }
+          ],
+          "right": "Domain (−∞, ∞), range (−7, ∞). Any number can be an exponent. The power is always positive, so f(x) is always above −7."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "f(x) = log₂(x − 4) + log₂(10 − x). What is the domain of f?",
+          "answer": "(4, 10)",
+          "wrong": [
+            {
+              "option": "(−∞, 10)",
+              "text": "Then x − 4 can be negative. Both numbers must be positive. Both numbers must be positive: x > 4 and x < 10. So x lies between them."
+            },
+            {
+              "option": "(−∞, 4) or (10, ∞)",
+              "text": "Both numbers inside must be positive at the same time. Both numbers must be positive: x > 4 and x < 10. So x lies between them."
+            },
+            {
+              "option": "(4, ∞)",
+              "text": "Then 10 − x can be negative. Both numbers must be positive. Both numbers must be positive: x > 4 and x < 10. So x lies between them."
+            }
+          ],
+          "right": "(4, 10). Both numbers must be positive: x > 4 and x < 10. So x lies between them."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "f(x) = −3 log₅(6x − 10). What is the smallest whole number in the domain of f?",
+          "answer": "2",
+          "wrong": [
+            {
+              "option": "10",
+              "text": "Divide 10 by 6. The number inside of a logarithm must be positive. 6x − 10 > 0 gives x > 5/3. So the number is 2."
+            },
+            {
+              "option": "4",
+              "text": "2 works, too. It is smaller. The number inside of a logarithm must be positive. 6x − 10 > 0 gives x > 5/3. So the number is 2."
+            },
+            {
+              "option": "3",
+              "text": "2 works, too. It is smaller. The number inside of a logarithm must be positive. 6x − 10 > 0 gives x > 5/3. So the number is 2."
+            }
+          ],
+          "right": "2. The number inside of a logarithm must be positive. 6x − 10 > 0 gives x > 5/3. So the number is 2."
+        }
+      ]
+    }
+  ]
+}

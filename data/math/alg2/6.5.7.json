@@ -1,0 +1,195 @@
+{
+  "id": "alg2-6.5.7",
+  "number": "6.5.7",
+  "name": "Evaluate logarithms using properties",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Use all properties to find a value",
+      "text": "Now you have all tools. With them, you can find many values without a calculator:\n- **Join** logarithms until the number inside is a power of the base.\n- **Split** the number inside into factors with known logarithms."
+    },
+    {
+      "heading": "Example 1: Join",
+      "text": "log₂₀ 50 + log₂₀ 80 − log₂₀ 10\n1. Multiply and divide the numbers inside: 50 × 80 is 4,000, and divided by 10 it is 400.\n2. log₂₀ 400 is 2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: First the power property",
+      "text": "2 log₂₀ 60 − log₂₀ 9\n1. 60² is 3,600.\n2. Divide by 9: 400.\n3. The value is 2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Split with given values",
+      "text": "log 2 ≈ 0.301 and log 3 ≈ 0.477. What is log 432?\n1. Factor: 432 is 2⁴ × 3³.\n2. So you need four times 0.301 and three times 0.477. That is 1.204 and 1.431.\n3. Together, it is about 2.635.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A fraction or a root",
+      "text": "With the same values, log(3/16) is 0.477 − 1.204, and that is −0.727. And log √432 is half of log 432.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: With letters",
+      "text": "log_b 20 = p and log_b 30 = q. Then log_b 12,000 is 2p + q, because 12,000 is 20 × 20 × 30.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A root and a power",
+      "text": "1/2 log₂₀ 2,500 + 3 log₂₀ 2\n1. √2,500 is 50, and 2³ is 8.\n2. 50 × 8 is 400. So the value is 2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Use log 10",
+      "text": "You know log 2 ≈ 0.301 and log 3 ≈ 0.477. What is log 15,000?\n1. 15,000 has factors 5. But 5 is 10/2, and log 10 is 1.\n2. So log 5 is about 1 − 0.301, and that is 0.699.\n3. 15,000 is 3 × 5 × 1,000. So add 0.477, 0.699 and 3: the value is about 4.176.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "5 is 2 + 3, but log 5 is not log 2 + log 3. That would be log 6.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Compare with powers of 10: 432 lies between 100 and 1,000. So log 432 must lie between 2 and 3.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Factors in front become exponents before you join.\n- Write a number as a product of factors with known logarithms.\n- With the base 10, log 5 is 1 − log 2.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Work out log₆ 12 + log₆ 21 − log₆ 7.",
+          "answer": "2",
+          "wrong": [
+            {
+              "option": "3",
+              "text": "6² = 36. Check your work. One logarithm: 12 × 21 ÷ 7 = 36. And log₆ 36 = 2."
+            },
+            {
+              "option": "26",
+              "text": "Multiply and divide the numbers inside. Then take the logarithm. One logarithm: 12 × 21 ÷ 7 = 36. And log₆ 36 = 2."
+            },
+            {
+              "option": "36",
+              "text": "That is the number inside. Now take its logarithm. One logarithm: 12 × 21 ÷ 7 = 36. And log₆ 36 = 2."
+            }
+          ],
+          "right": "2. One logarithm: 12 × 21 ÷ 7 = 36. And log₆ 36 = 2."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "log 2 ≈ 0.301 and log 7 ≈ 0.845. Find log(1/4) to three decimal places.",
+          "answer": "−0.602",
+          "wrong": [
+            {
+              "option": "−0.903",
+              "text": "Count the factors 2 once more. 1/4 = 2⁻². So the value is about −2 × 0.301 = −0.602."
+            },
+            {
+              "option": "0.509",
+              "text": "A product becomes a sum of logarithms. 1/4 = 2⁻². So the value is about −2 × 0.301 = −0.602."
+            },
+            {
+              "option": "0.091",
+              "text": "An exponent becomes a factor of the logarithm. 1/4 = 2⁻². So the value is about −2 × 0.301 = −0.602."
+            }
+          ],
+          "right": "−0.602. 1/4 = 2⁻². So the value is about −2 × 0.301 = −0.602."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Work out 3 log₂ 12 − log₂ 432.",
+          "answer": "2",
+          "wrong": [
+            {
+              "option": "4",
+              "text": "12³ ÷ 432 = 4. Check your work. 3 log₂ 12 = log₂ 1,728. Then divide: 1,728 ÷ 432 = 4. And log₂ 4 = 2."
+            },
+            {
+              "option": "3",
+              "text": "12³ ÷ 432 = 4. Check your work. 3 log₂ 12 = log₂ 1,728. Then divide: 1,728 ÷ 432 = 4. And log₂ 4 = 2."
+            },
+            {
+              "option": "6",
+              "text": "The factor 3 is an exponent of 12. 3 log₂ 12 = log₂ 1,728. Then divide: 1,728 ÷ 432 = 4. And log₂ 4 = 2."
+            }
+          ],
+          "right": "2. 3 log₂ 12 = log₂ 1,728. Then divide: 1,728 ÷ 432 = 4. And log₂ 4 = 2."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "log_b 3 = 1.9 and log_b 5 = 0.7. What is log_b 225?",
+          "answer": "5.2",
+          "wrong": [
+            {
+              "option": "2.4",
+              "text": "A product becomes a sum. 225 = 3² × 5². So the value is 2 × 1.9 + 2 × 0.7 = 5.2."
+            },
+            {
+              "option": "10.4",
+              "text": "Work out the exponents once more. 225 = 3² × 5². So the value is 2 × 1.9 + 2 × 0.7 = 5.2."
+            },
+            {
+              "option": "5.3",
+              "text": "That is 0.1 too much: check your work. 225 = 3² × 5². So the value is 2 × 1.9 + 2 × 0.7 = 5.2."
+            }
+          ],
+          "right": "5.2. 225 = 3² × 5². So the value is 2 × 1.9 + 2 × 0.7 = 5.2."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "log_b 3 = p and log_b 7 = q. Write log_b(9/49) with p and q.",
+          "answer": "2p − 2q",
+          "wrong": [
+            {
+              "option": "2p + 2q",
+              "text": "A quotient becomes a difference. 9/49 = 3²/7². Each exponent becomes a factor."
+            },
+            {
+              "option": "p² − q²",
+              "text": "An exponent becomes a factor of the logarithm. 9/49 = 3²/7². Each exponent becomes a factor."
+            },
+            {
+              "option": "3p − 2q",
+              "text": "Count the factors 3 once more. 9/49 = 3²/7². Each exponent becomes a factor."
+            }
+          ],
+          "right": "2p − 2q. 9/49 = 3²/7². Each exponent becomes a factor."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "What is the value of 1/2 log₁₂ 16 + 2 log₁₂ 6?",
+          "answer": "2",
+          "wrong": [
+            {
+              "option": "4",
+              "text": "Write both parts as one logarithm first. 1/2 log₁₂ 16 = log₁₂ 4 and 2 log₁₂ 6 = log₁₂ 36. Then 4 × 36 = 144, and log₁₂ 144 = 2."
+            },
+            {
+              "option": "3",
+              "text": "The number inside is 144. Check your work. 1/2 log₁₂ 16 = log₁₂ 4 and 2 log₁₂ 6 = log₁₂ 36. Then 4 × 36 = 144, and log₁₂ 144 = 2."
+            },
+            {
+              "option": "144",
+              "text": "That is the number inside. Now take its logarithm. 1/2 log₁₂ 16 = log₁₂ 4 and 2 log₁₂ 6 = log₁₂ 36. Then 4 × 36 = 144, and log₁₂ 144 = 2."
+            }
+          ],
+          "right": "2. 1/2 log₁₂ 16 = log₁₂ 4 and 2 log₁₂ 6 = log₁₂ 36. Then 4 × 36 = 144, and log₁₂ 144 = 2."
+        }
+      ]
+    }
+  ]
+}

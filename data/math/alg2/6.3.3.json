@@ -1,0 +1,195 @@
+{
+  "id": "alg2-6.3.3",
+  "number": "6.3.3",
+  "name": "Evaluate logarithms",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Find the exponent",
+      "text": "To work out a logarithm, ask one question: **which exponent** of the base gives the number inside?\nSome values are always the same, for every base:\n- The logarithm of 1 is 0, because b⁰ = 1.\n- The logarithm of the base itself is 1, because b¹ = b.\n- Numbers between 0 and 1 have a negative logarithm, if the base is greater than 1.\n- Zero and negative numbers have no logarithm, because a power of a positive base is always positive."
+    },
+    {
+      "heading": "Example 1: A whole number",
+      "text": "log₂₀ 160,000. Multiply 20 until you get there: 400, 8,000, 160,000. That is the fourth power. So the value is 4.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A fraction inside",
+      "text": "log₃₀(1/900). 900 is 30 squared, and 1/900 needs the negative exponent. So the value is −2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A common base",
+      "text": "log₄₀₀ 8,000\n1. Both numbers are powers of 20: 400 is the second power, and 8,000 is the third one.\n2. Divide the exponents: the value is 3/2.\nCheck: √400 is 20, and 20³ is 8,000.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: More than one logarithm",
+      "text": "30 log₂₀ 400 + 40 log₃₀ 30\nFirst work out both logarithms: they are 2 and 1. Then multiply and add: 60 + 40 is 100.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Between two whole numbers",
+      "text": "log₂₀ 1,000 is no whole number. 400 is less than 1,000, and 8,000 is more. So the value lies between 2 and 3.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: No value",
+      "text": "log₂₀(−20) does not exist. No exponent of 20 gives a negative number: 20⁻¹ is 1/20, and that is still positive.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Change the base",
+      "text": "log₉₀₀ x = 3/2. What is log_(1/30) x?\n1. First find x. √900 is 30, and the third power of 30 is 27,000.\n2. Now ask for the exponent of 1/30. The third power of 30 is 27,000, and the base is upside down. So the value is −3.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not divide the numbers. log₂₀ 400 is not 400 ÷ 20. It is the number of factors 20.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Take the base to the power of your answer. Do you get the number inside?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Ask: which exponent of the base gives this number?\n- For two numbers with a common base, divide the exponents.\n- Zero and negative numbers have no logarithm.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "What is the value of log₈ 4,096?",
+          "answer": "4",
+          "wrong": [
+            {
+              "option": "3",
+              "text": "8³ = 512. That is too little. 8⁴ = 4,096, so the exponent is 4."
+            },
+            {
+              "option": "5",
+              "text": "8⁵ = 32,768. That is too much. 8⁴ = 4,096, so the exponent is 4."
+            },
+            {
+              "option": "8",
+              "text": "8 is the base. Look for the exponent. 8⁴ = 4,096, so the exponent is 4."
+            }
+          ],
+          "right": "4. 8⁴ = 4,096, so the exponent is 4."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "What is the value of log₆(1/36)?",
+          "answer": "−2",
+          "wrong": [
+            {
+              "option": "−6",
+              "text": "Do not divide. Look for the exponent. 6² = 36, so 6⁻² = 1/36."
+            },
+            {
+              "option": "−1",
+              "text": "6¹ = 6, not 36. 6² = 36, so 6⁻² = 1/36."
+            },
+            {
+              "option": "2",
+              "text": "6² = 36. But 1/36 is less than 1, so the exponent is negative. 6² = 36, so 6⁻² = 1/36."
+            }
+          ],
+          "right": "−2. 6² = 36, so 6⁻² = 1/36."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Work out log₂₅ 125.",
+          "answer": "3/2",
+          "wrong": [
+            {
+              "option": "1",
+              "text": "Divide the two exponents of 5. Do not subtract them. Write both with 5: 25 = 5² and 125 = 5³. So 25^(3/2) = 125."
+            },
+            {
+              "option": "2/3",
+              "text": "That is log₁₂₅ 25. Here the base is 25. Write both with 5: 25 = 5² and 125 = 5³. So 25^(3/2) = 125."
+            },
+            {
+              "option": "3",
+              "text": "3 is the exponent of 5, but the base is 25. Write both with 5: 25 = 5² and 125 = 5³. So 25^(3/2) = 125."
+            }
+          ],
+          "right": "3/2. Write both with 5: 25 = 5² and 125 = 5³. So 25^(3/2) = 125."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Which of these logarithms does not exist?",
+          "answer": "log₇(−49)",
+          "wrong": [
+            {
+              "option": "log_(1/7) 49",
+              "text": "(1/7)⁻² = 49, so its value is −2. A power of 7 is always positive. So it can never be 0 or a negative number."
+            },
+            {
+              "option": "log₇(1/49)",
+              "text": "7⁻² = 1/49, so its value is −2. A power of 7 is always positive. So it can never be 0 or a negative number."
+            },
+            {
+              "option": "log₄₉ 7",
+              "text": "49^(1/2) = 7, so its value is 1/2. A power of 7 is always positive. So it can never be 0 or a negative number."
+            }
+          ],
+          "right": "log₇(−49). A power of 7 is always positive. So it can never be 0 or a negative number."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Work out 4 log₇(1/49) + 5 log₃ 3.",
+          "answer": "−3",
+          "wrong": [
+            {
+              "option": "−13",
+              "text": "Check the signs of the two parts. log₇(1/49) = −2 and log₃ 3 = 1. 4 × (−2) + 5 × 1 = −3."
+            },
+            {
+              "option": "13",
+              "text": "The value of log₇(1/49) is −2. log₇(1/49) = −2 and log₃ 3 = 1. 4 × (−2) + 5 × 1 = −3."
+            },
+            {
+              "option": "9",
+              "text": "Work out both logarithms first. log₇(1/49) = −2 and log₃ 3 = 1. 4 × (−2) + 5 × 1 = −3."
+            }
+          ],
+          "right": "−3. log₇(1/49) = −2 and log₃ 3 = 1. 4 × (−2) + 5 × 1 = −3."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Work out log₂ √2.",
+          "answer": "1/2",
+          "wrong": [
+            {
+              "option": "−1/2",
+              "text": "The number is greater than 1, so the logarithm is positive. √2 = 2^(1/2) = 2^(1/2)."
+            },
+            {
+              "option": "2",
+              "text": "A square root is the exponent 1/2. So divide by 2. √2 = 2^(1/2) = 2^(1/2)."
+            },
+            {
+              "option": "1",
+              "text": "That is the logarithm of 2 without the root. √2 = 2^(1/2) = 2^(1/2)."
+            }
+          ],
+          "right": "1/2. √2 = 2^(1/2) = 2^(1/2)."
+        }
+      ]
+    }
+  ]
+}
