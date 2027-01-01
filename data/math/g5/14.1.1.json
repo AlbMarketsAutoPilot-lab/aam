@@ -7,11 +7,64 @@
   "intro": [
     {
       "heading": "Two number lines",
-      "text": "A coordinate plane has two number lines, called axes. The x-axis goes across, the y-axis goes up. They meet at the origin, the point (0, 0). Every point has a name made of two numbers, an ordered pair. The first number, the x-coordinate, tells how far right to go from the origin. The second number, the y-coordinate, tells how far up. The order matters: switch the numbers and you come to another point. If the first number is 0, you do not go right, so the point is on the y-axis. If the second number is 0, it is on the x-axis."
+      "text": "A coordinate plane has two number lines. They are called axes. Look at the picture:\n- The **x-axis** goes across.\n- The **y-axis** goes up.\n- They meet at the origin. That is the point (0, 0).\nEvery point has a name made of two numbers, an ordered pair. Point A is at (7, 4): go 7 to the right, then 4 up.",
+      "pic": {
+        "kind": "plane",
+        "x": 10,
+        "y": 6,
+        "pts": [
+          [
+            7,
+            4,
+            "A"
+          ],
+          [
+            4,
+            2,
+            "B"
+          ]
+        ]
+      }
     },
     {
-      "heading": "Example",
-      "text": "The point (40, 25) is 40 units right of the y-axis and 25 units above the x-axis."
+      "heading": "Example 1: Which number is which?",
+      "text": "In (13, 11), the first number, 13, is the x-coordinate. It tells how far right. The second number, 11, is the y-coordinate. It tells how far up.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: The order matters",
+      "text": "Point A is at (7, 4), and point B is at (4, 7)? No! Look at B in the picture: it is at (4, 2). Two numbers in another order are another point. That is why it is called an ordered pair.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Points on the axes",
+      "text": "(13, 0): go 13 right and do not go up. The point is on the x-axis.\n(0, 13): do not go right, only up. The point is on the y-axis.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: How far apart?",
+      "text": "(13, 2) and (13, 15) have the same first number, so one is straight above the other. 15 − 2 = 13 units are between them.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Two clues at once",
+      "text": "The coordinates of a point add up to 20. The x-coordinate is 6 more than the y-coordinate. Which point is it?\n1. Try two numbers that add up to 20: 12 and 8. But 12 is only 4 more than 8.\n2. Move them farther apart: 13 and 7. They add up to 20, and 13 is 6 more than 7.\n3. The x-coordinate is the greater one. It goes first: (13, 7).\nOne clue alone fits many points. Only one point fits both clues.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Start to count at 0, not at 1. Count the spaces, not the lines.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Say it while your finger moves: \"first right, then up\". Do you come to the point?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- x goes across, and y goes up.\n- First number: right. Second number: up.\n- A 0 means that the point is on an axis.",
+      "kind": "sum"
     }
   ],
   "sets": [

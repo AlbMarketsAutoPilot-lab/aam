@@ -5,41 +5,14 @@
 // patterns that make ordered pairs, and line graphs (what a point means, the amount in each hour, further than the graph,
 // a start that is not 0, two lines, a rest). 14.3.1 and 14.4.1 have units: Metric (centimeters, kilometers, liters,
 // kilograms) and US (inches, miles, gallons, pounds), each with its own numbers. Introductions use numbers past the grid. ====
+import { AB, alt, apart, calc, cap, data, dir, type Dt, DX, f, goTo, grid, GX, GY, inG, lets, line, map, more, NB, op, other, pl, pq, type Pt, rg, rt, type Ru, same, small, SW, t, tabOnly, u, uneven, way, xs1, xsFor, XY } from "./plane14";
+import { builder } from "./build";
+import { EXTRA14, THIRD14 } from "./extra14";
+import { INTRO14, INTRO14_US } from "./intro14";
 import { type GkChapter, int, pick, type Rnd, shuffled } from "../gk";
-import type { IntroPart, Level, Question } from "../course";
-import type { CountPic } from "../../render/art-count";
-import { by, C, type Cand, cm, form, type Gen, I, nq, Q6, re, type TCand, tq, who, X } from "./shared";
+import type { Question } from "../course";
+import { type Cand, cm, form, type Gen, nq, Q6, re, type TCand, tq, who, X } from "./shared";
 
-export type Pt = [number, number];
-export type Plane = Extract<CountPic, { kind: "plane" }>;
-/** one of two or three question types in the same place of the quiz */
-export const alt = (...f: Gen[]): Gen => (rnd, level) => pick(rnd, f)(rnd, level);
-export const NB = "\u00a0", GX = 10, GY = 6, AB = ["A", "B", "C", "D"];
-export const op = ([x, y]: Pt) => `(${cm(x)},${NB}${cm(y)})`;
-export const same = (a: Pt, b: Pt) => a[0] === b[0] && a[1] === b[1];
-export const apart = (a: Pt, b: Pt) => Math.max(Math.abs(a[0] - b[0]), Math.abs(a[1] - b[1])) >= 2;
-const inG = ([x, y]: Pt) => x >= 0 && y >= 0 && x <= GX && y <= GY;
-export const pl = (pts: [number, number, string?][], more: Partial<Plane> = {}): Partial<Question> => ({ pic: { kind: "plane", x: GX, y: GY, pts, ...more } });
-export const lets = (pts: Pt[]) => pts.map(([x, y], i): [number, number, string] => [x, y, AB[i]]);
-export const cap = (s: string) => s[0].toUpperCase() + s.slice(1);
-const u = (n: number) => `${n} ${n === 1 ? "unit" : "units"}`;
-const goTo = ([x, y]: Pt) => `Go ${x} right and ${y} up from (0,${NB}0).`;
-/** a point of the grid whose two numbers are at least 2 apart (so that switching them is a clear mistake) */
-const uneven = (rnd: Rnd, hi = GX): Pt => re(() => { const p: Pt = [int(rnd, 1, hi), int(rnd, 1, GY)]; return Math.abs(p[0] - p[1]) >= 2 ? p : undefined; });
-/** n more points, none too near to another one */
-export const more = (rnd: Rnd, have: Pt[], n: number, ok: (p: Pt) => boolean = () => true): Pt[] => {
-  for (;;) {
-    const l = [...have];
-    for (let t = 0; l.length < have.length + n && t < 200; t++) { const p: Pt = [int(rnd, 1, GX), int(rnd, 1, GY)]; if (l.every((q) => apart(p, q)) && ok(p)) l.push(p); }
-    if (l.length === have.length + n) return l;
-  }
-};
-/** an ordered-pair answer: the slips that are other points, then points one unit off */
-export const pq = (level: Level, q: string, a: Pt, cands: [Pt, string][], why: string, ex: Partial<Question> = {}, st: Pt = [1, 1]) => {
-  const near: [Pt, string][] = [[[a[0] + st[0], a[1]], "That is one space too far right."], [[a[0], a[1] + st[1]], "That is one space too far up."], [[a[0] - st[0], a[1]], "That is one space too far left."]];
-  return tq(level, q, op(a), [...cands, ...near].filter(([p]) => p[0] >= 0 && p[1] >= 0 && !same(p, a)).map(([p, t]): TCand => [op(p), t]), why, ex);
-};
-export const SW = "The two numbers are switched: the first number goes right, the second goes up.";
 
 // ======================= 14.1.1: the parts of the plane, ordered pairs =======================
 const PART: Record<"x" | "y" | "o", string> = { x: "The x-axis", y: "The y-axis", o: "The origin" };
@@ -109,19 +82,6 @@ const dClue: Gen = (rnd, level) => {
 };
 
 // ======================= 14.1.2: places on a map =======================
-const MAPS: [string, string[]][] = [
-  ["a town", ["park", "zoo", "library", "pool", "bank", "museum", "market"]],
-  ["a campsite", ["tent", "lake", "cave", "bridge", "tower", "well", "forest"]],
-  ["a farm", ["barn", "pond", "gate", "mill", "garden", "stable", "well"]],
-];
-type Mp = { t: string; n: string[]; p: Pt[]; ex: Partial<Question> };
-/** a map with places in different rows; the first points can be given */
-const map = (rnd: Rnd, first: Pt[], n: number, ok: (p: Pt[]) => boolean = () => true): Mp => re(() => {
-  const p = more(rnd, first, n - first.length);
-  if (new Set(p.map((q) => q[1])).size < n || !ok(p)) return undefined;
-  const [t, l] = pick(rnd, MAPS), nm = shuffled(rnd, l).slice(0, n);
-  return { t, n: nm, p, ex: pl(p.map(([x, y], i): [number, number, string] => [x, y, cap(nm[i])])) };
-});
 const oAt: Gen = (rnd, level) => {
   const a = uneven(rnd, GY), m = map(rnd, [a, [a[1], a[0]]], 4);
   return tq(level, `The map shows ${m.t}. ${form(rnd, `What is at ${op(a)}?`, `Which place has the ordered pair ${op(a)}?`)}`, `The ${m.n[0]}`, [1, 2, 3].map((i): TCand => [`The ${m.n[i]}`, i === 1 ? SW : `The ${m.n[i]} is at ${op(m.p[i])}.`]), goTo(a), m.ex);
@@ -130,7 +90,6 @@ const oWhere: Gen = (rnd, level) => {
   const a = uneven(rnd), m = map(rnd, [a], 4);
   return pq(level, `The map shows ${m.t}. ${form(rnd, `Which ordered pair names the place of the ${m.n[0]}?`, `Where is the ${m.n[0]}?`)}`, a, [[[a[1], a[0]], SW], [m.p[1], `That is the ${m.n[1]}.`], [[a[0] + 1, a[1]], "That is one unit too far right."]], `The ${m.n[0]} is ${a[0]} right and ${a[1]} up.`, m.ex);
 };
-const dir = (d: Pt, j = ", ") => `${Math.abs(d[0])} ${d[0] > 0 ? "right" : "left"}${j}${Math.abs(d[1])} ${d[1] > 0 ? "up" : "down"}`;
 const step = (rnd: Rnd): Pt => re(() => { const d: Pt = [int(rnd, -6, 6), int(rnd, -4, 4)]; return d[0] && d[1] && Math.abs(d[0]) !== Math.abs(d[1]) ? d : undefined; });
 const oMove: Gen = (rnd, level) => {
   const n = who(rnd);
@@ -143,7 +102,6 @@ const oPath: Gen = (rnd, level) => {
   const sg = (v: number, w: number) => (w > 0 ? Math.abs(v) : -Math.abs(v));
   return tq(level, form(rnd, `How do you get from the ${m.n[0]} to the ${m.n[1]} on the grid lines?`, `Which way goes from the ${m.n[0]} to the ${m.n[1]} on the grid lines?`), dir(d), shuffled(rnd, [[dir([-d[0], -d[1]]), `That is the way back, from the ${m.n[1]} to the ${m.n[0]}.`], [dir([sg(d[1], d[0]), sg(d[0], d[1])]), "That mixes up the way across and the way up or down."], [dir(b), `That is the way from the origin, not from the ${m.n[0]}.`], [dir([-d[0], d[1]]), "Look again: left or right?"]] as TCand[]).filter(([o]) => o !== dir(d)), `From ${op(a)} to ${op(b)}: ${dir(d)}.`, m.ex);
 };
-const way = (a: Pt, b: Pt) => Math.abs(a[0] - b[0]) + Math.abs(a[1] - b[1]);
 const oTrip: Gen = (rnd, level) => {
   const m = map(rnd, [], 4, (p) => way(p[0], p[1]) + way(p[1], p[2]) > way(p[0], p[2])), [a, b, c] = m.p, d = way(a, b), e = way(b, c), n = who(rnd);
   return nq(level, `${form(rnd, "On the grid lines, how many units is it", `${n} walks on the grid lines. How many units is it`)} from the ${m.n[0]} to the ${m.n[1]}, and then to the ${m.n[2]}?`, d + e, [[d, `That is only the way to the ${m.n[1]}.`], [e, `That is only the way from the ${m.n[1]} to the ${m.n[2]}.`], [way(a, c), `That leaves out the ${m.n[1]}.`], [d + e + 1, "Count the spaces, not the points."], [d + e + 2, "That is 2 units too long."]], `To the ${m.n[1]}: ${d} units. To the ${m.n[2]}: ${e} units. ${d} + ${e} = ${d + e}.`, 1, m.ex);
@@ -204,36 +162,9 @@ const gShift: Gen = (rnd, level) => {
 };
 
 // ======================= 14.3.1: tables of data =======================
-let US = false;
-const t = (m: string, us: string) => (US ? us : m);
-/** `m`: the greatest scale that gives sensible amounts */
-type Dx = { xh: string; yh: string; m: number; s: (n: string) => string; up?: true };
-const DX = (): Dx[] => [
-  { xh: "Day", yh: "Pages", m: 10, s: (n) => `the pages ${n} reads each day` },
-  { xh: "Game", yh: "Points", m: 10, s: (n) => `the points ${n} scores in each game` },
-  { xh: "Day", yh: "Visitors", m: 50, s: () => "the visitors of a small museum each day" },
-  { xh: "Day", yh: t("Kilometers", "Miles"), m: 10, s: (n) => `the ${t("kilometers", "miles")} ${n} rides each day` },
-  { xh: "Week", yh: t("Centimeters", "Inches"), m: 10, s: () => "the height of a plant after each week", up: true },
-  { xh: "Hour", yh: t("Liters", "Gallons"), m: 50, s: () => "the water in a tank after each hour", up: true },
-];
-type Dt = { c: Dx; w: string; s: number; r: Pt[]; head: string; tab: Plane["tab"]; ax: Partial<Plane> };
-/** 5 rows; the second numbers are multiples of the scale `s` (and row `half`, if given, lies halfway between two marks) */
-const data = (rnd: Rnd, S = [2, 5, 10, 20], half = -1): Dt => {
-  const c = pick(rnd, DX().filter((c) => c.m >= Math.min(...S))), s = pick(rnd, S.filter((s) => s <= c.m)), xs = shuffled(rnd, [1, 2, 3, 4, 5, 6, 7, 8]).slice(0, 5).sort((a, b) => a - b);
-  let js = shuffled(rnd, [1, 2, 3, 4, 5, 6]).slice(0, 5);
-  if (c.up) js.sort((a, b) => a - b);
-  if (half >= 0) js = js.map((j, i) => (i === half ? j - 0.5 : j));
-  const r = xs.map((x, i): Pt => [x, js[i] * s]);
-  if (r.some(([x, y]) => x === y)) return data(rnd, S, half);
-  const head = `The table shows ${c.s(who(rnd))}.`;
-  return { c, w: c.xh.toLowerCase(), s, r, head, tab: { head: [c.xh, c.yh], rows: r }, ax: { x: 8, y: GY, sy: s, xl: c.xh, yl: c.yh } };
-};
-const only = (d: Dt, ask?: Pt): Partial<Question> => ({ pic: { kind: "plane", x: 0, y: 0, bare: true, tab: { ...d.tab!, ...(ask ? { ask } : {}) } } });
-const grid = (d: Dt, pts: [number, number, string?][], ask?: Pt): Partial<Question> => ({ pic: { kind: "plane", ...(d.ax as { x: number; y: number }), pts, tab: { ...d.tab!, ...(ask ? { ask } : {}) } } });
-const other = (rnd: Rnd, d: Dt, i: number) => d.r[pick(rnd, [0, 1, 2, 3, 4].filter((k) => k !== i))];
 const tPair: Gen = (rnd, level) => {
   const d = data(rnd), i = int(rnd, 0, 4), [x, y] = d.r[i], o = d.r[i ? i - 1 : 1];
-  return pq(level, `${d.head} ${form(rnd, `Which ordered pair do you graph for ${d.w} ${x}?`, `Which point on a graph stands for ${d.w} ${x}?`)}`, [x, y], [[[y, x], SW], [[x, o[1]], `That number belongs to ${d.w} ${o[0]}.`], [[o[0], y], `That is ${d.w} ${o[0]}, not ${d.w} ${x}.`]], `${d.c.xh} ${x} goes first, then the number beside it, ${y}.`, only(d));
+  return pq(level, `${d.head} ${form(rnd, `Which ordered pair do you graph for ${d.w} ${x}?`, `Which point on a graph stands for ${d.w} ${x}?`)}`, [x, y], [[[y, x], SW], [[x, o[1]], `That number belongs to ${d.w} ${o[0]}.`], [[o[0], y], `That is ${d.w} ${o[0]}, not ${d.w} ${x}.`]], `${d.c.xh} ${x} goes first, then the number beside it, ${y}.`, tabOnly(d));
 };
 const tPoint: Gen = (rnd, level) => {
   const [d, i, l] = re(() => {
@@ -259,23 +190,14 @@ const tScale: Gen = (rnd, level) => {
   let ys = re(() => { const l = shuffled(rnd, [mx, ...[1, 2, 3, 4].map(() => int(rnd, 6, mx - 1))]); return new Set(l).size === 5 ? l : undefined; });
   if (c.up) ys = [...ys].sort((p, q) => p - q);
   const d: Dt = { c, w: "", s: 1, r: xs.map((x, i): Pt => [x, ys[i]]), head: `The table shows ${c.s(who(rnd))}.`, tab: undefined, ax: {} }; d.tab = { head: [c.xh, c.yh], rows: d.r };
-  return nq(level, `${d.head} The y-axis has ${k} equal spaces. What is the least whole number each space can count, so that every point fits?`, a, [[a - 1, `${k} spaces of ${a - 1} go up to ${k * (a - 1)} only.`], [a + 1, `${a + 1} fits too, but it is not the least.`], [k, "That is the number of spaces."], [a + 2, `${a + 2} fits too, but it is not the least.`], [a - 2, `${k} spaces of ${a - 2} go up to ${k * (a - 2)} only.`]], `The greatest number is ${mx}, and ${k} ${X} ${a} = ${k * a}.`, 1, only(d));
+  return nq(level, `${d.head} The y-axis has ${k} equal spaces. What is the least whole number each space can count, so that every point fits?`, a, [[a - 1, `${k} spaces of ${a - 1} go up to ${k * (a - 1)} only.`], [a + 1, `${a + 1} fits too, but it is not the least.`], [k, "That is the number of spaces."], [a + 2, `${a + 2} fits too, but it is not the least.`], [a - 2, `${k} spaces of ${a - 2} go up to ${k * (a - 2)} only.`]], `The greatest number is ${mx}, and ${k} ${X} ${a} = ${k * a}.`, 1, tabOnly(d));
 };
 const tBetween: Gen = (rnd, level) => {
   const i = int(rnd, 0, 4), d = data(rnd, [10, 20, 30, 50], i), [x, y] = d.r[i], lo = y - d.s / 2, hi = y + d.s / 2;
-  return tq(level, `${d.head} Each space of the y-axis stands for ${d.s}. How high does the point for ${d.w} ${x} go?`, `Halfway from ${lo} to ${hi}`, [[`On the mark ${hi}`, `${y} is less than ${hi}.`], [`On the mark ${lo}`, `${y} is more than ${lo}.`], [`Halfway from ${hi} to ${hi + d.s}`, `That would be ${hi + d.s / 2}.`]], `The table says ${y}, and half a space is ${d.s / 2}.`, only(d));
+  return tq(level, `${d.head} Each space of the y-axis stands for ${d.s}. How high does the point for ${d.w} ${x} go?`, `Halfway from ${lo} to ${hi}`, [[`On the mark ${hi}`, `${y} is less than ${hi}.`], [`On the mark ${lo}`, `${y} is more than ${lo}.`], [`Halfway from ${hi} to ${hi + d.s}`, `That would be ${hi + d.s / 2}.`]], `The table says ${y}, and half a space is ${d.s / 2}.`, tabOnly(d));
 };
 
 // ======================= 14.3.2: rules, tables and graphs =======================
-type Ru = { k: number; c: number };
-const f = (r: Ru, x: number) => r.k * x + r.c;
-const rt = (r: Ru) => `y = ${r.k === 1 ? "x" : `${r.k} ${X} x`}${r.c ? ` + ${r.c}` : ""}`.replace(/ /g, NB); // on one line
-const calc = (r: Ru, x: number) => `${r.k === 1 ? x : `${r.k} ${X} ${x}`}${r.c ? ` + ${r.c}` : ""} = ${f(r, x)}`;
-const small = (rnd: Rnd): Ru => (rnd() < 0.55 ? { k: int(rnd, 2, 9), c: 0 } : { k: 1, c: int(rnd, 2, 3) });
-const XY: [string, string] = ["x", "y"];
-/** a rule's table and its graph: multiples go up in spaces of the factor */
-const rg = (r: Ru, rows: Pt[], pts: [number, number, string?][], ask?: Pt): Partial<Question> => ({ pic: { kind: "plane", x: 8, y: GY, ...(r.k > 1 ? { sy: r.k } : {}), pts, tab: { head: XY, rows, ...(ask ? { ask } : {}) } } });
-const xsFor = (rnd: Rnd, r: Ru, n = 4) => shuffled(rnd, r.k > 1 ? [1, 2, 3, 4, 5, 6] : Array.from({ length: GY - r.c }, (_, i) => i + 1)).slice(0, n).sort((a, b) => a - b);
 const rOut: Gen = (rnd, level) => {
   const r = small(rnd), xs = xsFor(rnd, r), i = int(rnd, 1, xs.length - 1), rows = xs.map((x): Pt => [x, f(r, x)]), [x, y] = rows[i];
   return nq(level, form(rnd, `The rule is ${rt(r)}. Which number is missing in the table?`.replace("Which", "What"), `Complete the table with the rule ${rt(r)}. What is the missing number?`), y, [r.k > 1 ? [x + r.k, `That adds ${r.k}; the rule says multiply.`] : [x * r.c, `That multiplies by ${r.c}; the rule says add.`], [rows[i - 1][1], "That is the number above it."], [x, "That is x, not y."], [y + r.k + (r.k > 1 ? 0 : 1), "That is too much."]] as Cand[], `Put ${x} in place of x: ${calc(r, x)}.`, 1, rg(r, rows, rows.filter((_, k) => k !== i), [i, 1]));
@@ -319,23 +241,6 @@ const rIn: Gen = (rnd, level) => {
 };
 
 // ======================= 14.4.1: what a graph tells =======================
-type Cx = { xh: string; yh: string; x1: string; y: string; lo: number; hi: number; s: string; how: (n: string, k: string) => string; back: (n: string, v: string) => string; each: string };
-const CX = (): Cx[] => [
-  { xh: "Hours", yh: "Dollars", x1: "hour", y: "dollars", lo: 5, hi: 25, s: "the money N earns", each: "each hour", how: (n, k) => `How many dollars does ${n} earn ${k}?`, back: (n, v) => `How many hours does ${n} work to earn ${v}?` },
-  { xh: "Packs", yh: "Cards", x1: "pack", y: "cards", lo: 3, hi: 25, s: "the cards in equal packs", each: "in each pack", how: (_, k) => `How many cards are there ${k}?`, back: (_, v) => `How many packs hold ${v}?` },
-  { xh: "Days", yh: "Pages", x1: "day", y: "pages", lo: 5, hi: 25, s: "the pages N reads", each: "each day", how: (n, k) => `How many pages does ${n} read ${k}?`, back: (n, v) => `How many days does ${n} need for ${v}?` },
-  { xh: "Minutes", yh: t("Liters", "Gallons"), x1: "minute", y: t("liters", "gallons"), lo: 3, hi: 25, s: "the water that flows into a pool", each: "each minute", how: (_, k) => `How many ${t("liters", "gallons")} flow into the pool ${k}?`, back: (_, v) => `How many minutes does it take for ${v}?` },
-  { xh: "Days", yh: t("Kilometers", "Miles"), x1: "day", y: t("kilometers", "miles"), lo: 8, hi: 20, s: "how far N rides a bike", each: "each day", how: (n, k) => `How many ${t("kilometers", "miles")} does ${n} ride ${k}?`, back: (n, v) => `How many days does ${n} need for ${v}?` },
-  { xh: "Crates", yh: t("Kilograms", "Pounds"), x1: "crate", y: t("kilograms", "pounds"), lo: 4, hi: 25, s: "the weight of equal crates of apples", each: "in each crate", how: (_, k) => `How many ${t("kilograms", "pounds")} of apples are there ${k}?`, back: (_, v) => `How many crates hold ${v}?` },
-];
-/** [amount for each, scale] */
-const RS: Pt[] = [[3, 3], [4, 4], [6, 3], [8, 4], [5, 5], [10, 10], [15, 10], [20, 10], [25, 25], [6, 6], [10, 5], [20, 20], [9, 9], [12, 6], [8, 8], [12, 12], [18, 9], [16, 8], [5, 10], [15, 15]];
-type Ln = { c: Cx; n: string; r: number; s: number; K: number; head: string; ex: Partial<Question> };
-const xs1 = (c: Cx, k: number) => `${k} ${c.x1}${k === 1 ? "" : "s"}`;
-const line = (rnd: Rnd): Ln => {
-  const c = pick(rnd, CX()), n = who(rnd), [r, s] = pick(rnd, RS.filter(([r]) => r >= c.lo && r <= c.hi)), K = Math.min(7, Math.floor((GY * s) / r));
-  return { c, n, r, s, K, head: `The graph shows ${c.s.replace("N", n)}.`, ex: { pic: { kind: "plane", x: 8, y: GY, ...(s > 1 ? { sy: s } : {}), xl: c.xh, yl: c.yh, lns: [{ p: Array.from({ length: K + 1 }, (_, k): Pt => [k, k * r]) }] } } };
-};
 const aMean: Gen = (rnd, level) => {
   const g = line(rnd), k = int(rnd, 2, g.K), v = k * g.r, w = (a: number, b: number) => `${a} ${g.c.y} in ${xs1(g.c, b)}`;
   if (v === k) return aMean(rnd, level);
@@ -390,19 +295,8 @@ const T14 = {
   rl: Q6(rOut, rPoint, alt(rTwo, rOff), rWhich, rRel, alt(rBig, rIn)),
   an: Q6(aMean, aRead, aRate, aBack, alt(aFar, aStart), alt(aTwo, aRide)),
 };
-const intros = (): Record<keyof typeof T14, IntroPart[]> => ({
-  dc: I("Two number lines", "A coordinate plane has two number lines, called axes. The x-axis goes across, the y-axis goes up. They meet at the origin, the point (0, 0). Every point has a name made of two numbers, an ordered pair. The first number, the x-coordinate, tells how far right to go from the origin. The second number, the y-coordinate, tells how far up. The order matters: switch the numbers and you come to another point. If the first number is 0, you do not go right, so the point is on the y-axis. If the second number is 0, it is on the x-axis.", "The point (40, 25) is 40 units right of the y-axis and 25 units above the x-axis."),
-  ob: I("Read a map", "A map can lie on a coordinate plane, so every place has an ordered pair. Start at (0, 0). First count the spaces going right, then the spaces going up. To walk from one place to another on the grid lines, count how many spaces you go left or right, and how many you go up or down. Going right makes the first number greater, going left makes it smaller. Going up makes the second number greater, going down makes it smaller. The place halfway between two others is halfway for both numbers.", "From a tree at (30, 20), walk 10 left and 15 up: you come to (20, 35)."),
-  gp: I("Right, then up", "To graph an ordered pair, put your pencil on the origin, not on 1. Move right as many units as the first number says. Then move up as many units as the second number says, and draw the point. A 0 means: do not move that way. Points can make a pattern: find the step from one to the next and repeat it. Points can also be corners of a figure. In a rectangle with sides along the grid lines, corners straight above each other share the first number, and corners beside each other share the second. The length of a side is the difference of the numbers that change.", "Corners at (20, 30) and (60, 30): the side is 40 units long."),
-  gt: I("From a table to a graph", "Each row of a table gives one ordered pair. The number from the first column goes first: go right to it. The number beside it goes second: go up to it. Draw a point, then take the next row. Look at the scale of the y-axis first. One space can stand for 2, 5, 10, or another number, so read the marks. A number between two marks goes between them: half a space stands for half of the scale. When you are done, count: a table with 5 rows needs 5 points. The greatest number tells how far the axis must go.", "A row with 12 and 250 is the point (12, 250). With 100 for each space, it is halfway from 200 to 300."),
-  rl: I("One rule, many points", "A rule tells how to find y from x. Put each x into the rule, and write y beside it in the table. Then each row is an ordered pair to graph. To find a rule, test it with every row, not only the first one. Two patterns can also make ordered pairs: put the numbers in the same place together, x first. Remember that the start is the first number of a pattern. If both patterns start at 0, compare their steps: the numbers in the same place compare in the same way. To find x from y, go backward with the opposite steps.", `Rule y = 10 ${X} x: the row for x = 50 has y = 500, so the point is (50, 500).`),
-  an: I("What a graph tells", "Read the names of the axes first: they tell what each number of a point means. Go right to a number, then up to the line, and read across to the other axis. You can also go backward, from the y-axis to the line and down. A line that goes up by the same amount at each step has one amount for each hour or each pack. Multiply it to go further than the graph. If the line does not start at 0, there was something at the start: count it once. A steeper line grows faster. A flat line means that nothing changes, and a line going down means less.", "If the point (1, 30) is on a line from 0, then 30 more are added each time, and at 40 the line is at 1,200."),
-});
-const IM = intros(); US = true; const IU = intros(); US = false;
-const usQuiz = (quiz: GkChapter["quiz"]): GkChapter["quiz"] => (rnd) => { US = true; try { return quiz(rnd); } finally { US = false; } };
 let J = 0; // small strides through the seed, as in Topic 8
-const CH = (id: string, k: keyof typeof T14): GkChapter => { J = (J % 10) + 1; return C(id, IM[k], by(J, T14[k])); };
-const CM2 = (id: string, k: keyof typeof T14): GkChapter => { const c = CH(id, k); return { ...c, us: { intro: IU[k], quiz: C(id, IU[k], usQuiz(by(J + 3, T14[k]))).quiz } }; };
+const { CH, CU: CM2 } = builder({ T: T14, intro: INTRO14, introUS: INTRO14_US, extra: EXTRA14, third: THIRD14, stride: () => (J = (J % 10) + 1) });
 export const CHAPTERS: GkChapter[] = [
   CH("14.1.1", "dc"), CH("14.1.2", "ob"),
   CH("14.2.1", "gp"),

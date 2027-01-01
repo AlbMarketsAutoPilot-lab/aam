@@ -13,7 +13,7 @@ import { COL14, turn14 } from "../g1";
 import { KITE15, PG15 } from "../g3/t15";
 import type { CountPic, GeoShape } from "../../render/art-count";
 import { by, C, type Cand, d3q, D3, form, type Gen, I, nq, Q6, re, type TCand, tq as tq0, vq, who, X } from "./shared";
-import { alt, cap, GX, GY, op, pl, type Pt, same } from "./t14";
+import { alt, cap, GX, GY, op, pl, type Pt, same } from "./plane14";
 
 let US = false;
 /** `tq` for answers that are sentences too: one period, not two */

@@ -7,11 +7,94 @@
   "intro": [
     {
       "heading": "What a graph tells",
-      "text": "Read the names of the axes first: they tell what each number of a point means. Go right to a number, then up to the line, and read across to the other axis. You can also go backward, from the y-axis to the line and down. A line that goes up by the same amount at each step has one amount for each hour or each pack. Multiply it to go further than the graph. If the line does not start at 0, there was something at the start: count it once. A steeper line grows faster. A flat line means that nothing changes, and a line going down means less."
+      "text": "Water flows into a basin. The line shows how much is in it. First read the names of the axes: minutes go across, liters go up.\nLook at the point (2, 22). It says: after 2 minutes there are 22 liters.",
+      "pic": {
+        "kind": "plane",
+        "x": 8,
+        "y": 6,
+        "sy": 11,
+        "xl": "Minutes",
+        "yl": "Liters",
+        "lns": [
+          {
+            "p": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                11
+              ],
+              [
+                2,
+                22
+              ],
+              [
+                3,
+                33
+              ],
+              [
+                4,
+                44
+              ],
+              [
+                5,
+                55
+              ],
+              [
+                6,
+                66
+              ]
+            ]
+          }
+        ]
+      }
     },
     {
-      "heading": "Example",
-      "text": "If the point (1, 30) is on a line from 0, then 30 more are added each time, and at 40 the line is at 1,200."
+      "heading": "Example 1: Forward and backward",
+      "text": "- How much after 4 minutes? Go right to 4, up to the line, and across to the y-axis: 44 liters.\n- When are there 33 liters? Go up to 33, right to the line, and down: after 3 minutes.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: How much each minute?",
+      "text": "Look at 1 minute, or divide: 44 ÷ 4 = **11** liters each minute. The line goes up by the same amount at each step.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Further than the graph",
+      "text": "How much after 30 minutes? The picture ends before. But it goes on in the same way: 30 × 11 = **330** liters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A start that is not 0",
+      "text": "Ben has $17 at the start and saves $6 each week. After 20 weeks he has 17 + 20 × 6 = **137** dollars. The 17 counts only once.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Two amounts",
+      "text": "Into a second basin flow 7 liters more each minute. How much is in it after 20 minutes?\n1. Read the first basin from the graph: 11 liters each minute.\n2. The second basin: 11 + 7 = 18 liters each minute.\n3. 20 minutes: 20 × 18 = **360** liters.\nThe 7 more come in every minute, not only once.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A trip",
+      "text": "Is the line steep? Then you go fast. Is it flat? Then you rest: the distance stays the same. Does it go down? Then you go back home.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "One space does not always stand for 1. Here one space on the way up stands for 11 liters.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Say your answer with both names: \"44 liters in 4 minutes.\" Does the graph say that?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Read the names and the scale first.\n- The amount at 1 is the amount for each.\n- To go further, multiply. Count the start only once.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -393,11 +476,94 @@
     "intro": [
       {
         "heading": "What a graph tells",
-        "text": "Read the names of the axes first: they tell what each number of a point means. Go right to a number, then up to the line, and read across to the other axis. You can also go backward, from the y-axis to the line and down. A line that goes up by the same amount at each step has one amount for each hour or each pack. Multiply it to go further than the graph. If the line does not start at 0, there was something at the start: count it once. A steeper line grows faster. A flat line means that nothing changes, and a line going down means less."
+        "text": "Water flows into a basin. The line shows how much is in it. First read the names of the axes: minutes go across, gallons go up.\nLook at the point (2, 14). It says: after 2 minutes there are 14 gallons.",
+        "pic": {
+          "kind": "plane",
+          "x": 8,
+          "y": 6,
+          "sy": 7,
+          "xl": "Minutes",
+          "yl": "Gallons",
+          "lns": [
+            {
+              "p": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  7
+                ],
+                [
+                  2,
+                  14
+                ],
+                [
+                  3,
+                  21
+                ],
+                [
+                  4,
+                  28
+                ],
+                [
+                  5,
+                  35
+                ],
+                [
+                  6,
+                  42
+                ]
+              ]
+            }
+          ]
+        }
       },
       {
-        "heading": "Example",
-        "text": "If the point (1, 30) is on a line from 0, then 30 more are added each time, and at 40 the line is at 1,200."
+        "heading": "Example 1: Forward and backward",
+        "text": "- How much after 4 minutes? Go right to 4, up to the line, and across to the y-axis: 28 gallons.\n- When are there 21 gallons? Go up to 21, right to the line, and down: after 3 minutes.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: How much each minute?",
+        "text": "Look at 1 minute, or divide: 28 ÷ 4 = **7** gallons each minute. The line goes up by the same amount at each step.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: Further than the graph",
+        "text": "How much after 30 minutes? The picture ends before. But it goes on in the same way: 30 × 7 = **210** gallons.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: A start that is not 0",
+        "text": "Ben has $17 at the start and saves $6 each week. After 20 weeks he has 17 + 20 × 6 = **137** dollars. The 17 counts only once.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: Two amounts",
+        "text": "Into a second basin flow 7 gallons more each minute. How much is in it after 20 minutes?\n1. Read the first basin from the graph: 7 gallons each minute.\n2. The second basin: 7 + 7 = 14 gallons each minute.\n3. 20 minutes: 20 × 14 = **280** gallons.\nThe 7 more come in every minute, not only once.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 6: A trip",
+        "text": "Is the line steep? Then you go fast. Is it flat? Then you rest: the distance stays the same. Does it go down? Then you go back home.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "One space does not always stand for 1. Here one space on the way up stands for 7 gallons.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Say your answer with both names: \"28 gallons in 4 minutes.\" Does the graph say that?",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Read the names and the scale first.\n- The amount at 1 is the amount for each.\n- To go further, multiply. Count the start only once.",
+        "kind": "sum"
       }
     ],
     "sets": [

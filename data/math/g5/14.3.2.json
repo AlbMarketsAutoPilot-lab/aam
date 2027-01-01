@@ -7,11 +7,82 @@
   "intro": [
     {
       "heading": "One rule, many points",
-      "text": "A rule tells how to find y from x. Put each x into the rule, and write y beside it in the table. Then each row is an ordered pair to graph. To find a rule, test it with every row, not only the first one. Two patterns can also make ordered pairs: put the numbers in the same place together, x first. Remember that the start is the first number of a pattern. If both patterns start at 0, compare their steps: the numbers in the same place compare in the same way. To find x from y, go backward with the opposite steps."
+      "text": "A rule tells how to find y from x. Take y = 11 × x. Put in each x, and write y beside it:\n- x = 1: y = **11**, the point (1, 11)\n- x = 2: y = **22**, the point (2, 22)\n- x = 4: y = **44**, the point (4, 44)\nEvery row of the table is a point of the graph."
     },
     {
-      "heading": "Example",
-      "text": "Rule y = 10 × x: the row for x = 50 has y = 500, so the point is (50, 500)."
+      "heading": "Example 1: Does a point fit?",
+      "text": "Is (20, 240) a point of y = 11 × x? No: 11 × 20 = 220. Is (20, 220)? Yes.",
+      "kind": "example",
+      "pic": {
+        "kind": "plane",
+        "x": 0,
+        "y": 0,
+        "bare": true,
+        "tab": {
+          "head": [
+            "x",
+            "y"
+          ],
+          "rows": [
+            [
+              1,
+              11
+            ],
+            [
+              2,
+              22
+            ],
+            [
+              4,
+              44
+            ],
+            [
+              20,
+              220
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "heading": "Example 2: Go backward",
+      "text": "y = x + 50, and y is 63. What is x? Undo it: 63 − 50 = **13**. Check: 13 + 50 = 63.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Find the rule",
+      "text": "The table has (1, 13), (2, 14), and (5, 17). Is it 13 × x? That fits only the first row. y = x + 12 fits all the rows. Always test every row.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Two patterns",
+      "text": "Pattern x starts at 0 and adds 11 each time. Pattern y starts at 0 and adds 33. The numbers in the same place are 11 and 33, 22 and 66, 33 and 99. y is always 3 times x, because 33 is 3 times 11.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: When are two rules the same?",
+      "text": "y = 3 × x and y = x + 26. For which x do both give the same y? Make a list:\n- x = 12: 36 and 38\n- x = 13: 39 and 39. That is it!",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A number is missing in the rule",
+      "text": "The point (5, 73) follows y = 11 × x + ___. What is y for x = 30?\n1. 11 × 5 = 55. But y is 73. So 73 − 55 = 18 is added.\n2. The whole rule: y = 11 × x + 18.\n3. 11 × 30 + 18 = **348**.\nThe same number is added for every x. So find it with the point that you know.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "\"Each x is 11 more than y\" is often true in one place only. Test other places, too.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put your x into the rule again. Do you get the y of the question?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Put x in, and y comes out.\n- Backward: undo the last step first.\n- A rule must fit every row and every point.",
+      "kind": "sum"
     }
   ],
   "sets": [

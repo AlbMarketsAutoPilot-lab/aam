@@ -7,11 +7,76 @@
   "intro": [
     {
       "heading": "Right, then up",
-      "text": "To graph an ordered pair, put your pencil on the origin, not on 1. Move right as many units as the first number says. Then move up as many units as the second number says, and draw the point. A 0 means: do not move that way. Points can make a pattern: find the step from one to the next and repeat it. Points can also be corners of a figure. In a rectangle with sides along the grid lines, corners straight above each other share the first number, and corners beside each other share the second. The length of a side is the difference of the numbers that change."
+      "text": "To graph a point, put your pencil on the origin, on 0 and not on 1. For (8, 3):\n1. Go 8 units to the right along the x-axis.\n2. Go 3 units up.\n3. Draw the point.",
+      "pic": {
+        "kind": "plane",
+        "x": 10,
+        "y": 6,
+        "pts": [
+          [
+            8,
+            3,
+            "P"
+          ]
+        ]
+      }
     },
     {
-      "heading": "Example",
-      "text": "Corners at (20, 30) and (60, 30): the side is 40 units long."
+      "heading": "Example 1: A pattern",
+      "text": "Look at the points A (1, 1), B (3, 2), and C (5, 3). Each step goes 2 right and 1 up. So the next point is (7, 4).\nLook at the step from one point to the next, and do it again.",
+      "kind": "example",
+      "pic": {
+        "kind": "plane",
+        "x": 10,
+        "y": 6,
+        "pts": [
+          [
+            1,
+            1,
+            "A"
+          ],
+          [
+            3,
+            2,
+            "B"
+          ],
+          [
+            5,
+            3,
+            "C"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: Move a figure",
+      "text": "Move the corner (13, 11) 4 to the left and 2 up: 13 − 4 = 9, and 11 + 2 = 13. The new corner is (9, 13). Every corner moves in the same way.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A rectangle",
+      "text": "The corners are (13, 20), (33, 20), (33, 31), and (13, 31).\n- One side: 33 − 13 = **20** units.\n- The other side: 31 − 20 = **11** units.\n- Area: 20 × 11 = **220** square units.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Find a corner from the area",
+      "text": "One side of a rectangle goes from (20, 14) to (33, 14). The rectangle lies above it. The area is 143 square units. Where is the corner above (33, 14)?\n1. The side is 33 − 20 = 13 units long.\n2. The other side: 143 ÷ 13 = 11 units.\n3. Go 11 units up from (33, 14): 14 + 11 = 25. The corner is (33, 25).\nIf you know the perimeter, take half of it. That is one long and one short side together.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The length of a side is not a coordinate. The side starts at 14, so its end is at 14 + 11, not at 11.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Corners straight above each other have the same first number. Corners side by side have the same second number.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Start at 0: first right, then up.\n- For a side, subtract the coordinates.\n- From a side to a corner: add the length to the place where you are.",
+      "kind": "sum"
     }
   ],
   "sets": [

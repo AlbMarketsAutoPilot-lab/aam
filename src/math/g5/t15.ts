@@ -8,7 +8,7 @@
 import { type GkChapter, int, pick, type Rnd, shuffled } from "../gk";
 import type { IntroPart, Question } from "../course";
 import { by, C, type Cand, cm, d3q, D3, form, type Gen, I, nq, Q6, re, type TCand, tq, vq, who, X } from "./shared";
-import { alt, apart, cap, GX, GY, lets, more, NB, op, type Plane, pl, pq, type Pt, same, SW } from "./t14";
+import { alt, apart, cap, GX, GY, lets, more, NB, op, type Plane, pl, pq, type Pt, same, SW } from "./plane14";
 
 const ORD = ["first", "second", "third", "fourth", "fifth", "sixth"];
 const nb = (s: string) => s.replace(/ /g, NB);

@@ -7,11 +7,69 @@
   "intro": [
     {
       "heading": "Read a map",
-      "text": "A map can lie on a coordinate plane, so every place has an ordered pair. Start at (0, 0). First count the spaces going right, then the spaces going up. To walk from one place to another on the grid lines, count how many spaces you go left or right, and how many you go up or down. Going right makes the first number greater, going left makes it smaller. Going up makes the second number greater, going down makes it smaller. The place halfway between two others is halfway for both numbers."
+      "text": "A map can lie on a coordinate plane. Then every place has an ordered pair. On this map the school is at (3, 5), and the shop is at (9, 2).\nStart at (0, 0). First count the spaces to the right, and then the spaces up.",
+      "pic": {
+        "kind": "plane",
+        "x": 10,
+        "y": 6,
+        "pts": [
+          [
+            3,
+            5,
+            "School"
+          ],
+          [
+            9,
+            2,
+            "Shop"
+          ],
+          [
+            1,
+            1,
+            "Pond"
+          ]
+        ]
+      }
     },
     {
-      "heading": "Example",
-      "text": "From a tree at (30, 20), walk 10 left and 15 up: you come to (20, 35)."
+      "heading": "Example 1: Walk from place to place",
+      "text": "Ben goes from the school at (3, 5) to the shop at (9, 2) along the grid lines. He goes 6 right and 3 down. That is 6 + 3 = **9** units.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: What happens to the numbers?",
+      "text": "- Right: the first number gets greater.\n- Left: the first number gets smaller.\n- Up: the second number gets greater.\n- Down: the second number gets smaller.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Go back",
+      "text": "Eva walks 5 right and 1 up. Now she is at the shop, (9, 2). Where did she start? Go back the same way: 5 left and 1 down. 9 − 5 = 4 and 2 − 1 = 1. She started at (4, 1).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Halfway",
+      "text": "The point halfway between (11, 20) and (19, 30) is (15, 25): 15 is halfway from 11 to 19, and 25 is halfway from 20 to 30.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: All around",
+      "text": "Ben goes from the school to the shop, then to the pond at (1, 1), and then back to the school. He needs 7 minutes for each unit. How long does he walk?\n1. School to shop: 6 + 3 = 9 units.\n2. Shop to pond: 8 + 1 = 9 units.\n3. Pond to school: 2 + 4 = 6 units. Do not forget the way back!\n4. All the way: 9 + 9 + 6 = 24 units, and 24 × 7 = **168** minutes.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "You walk along the grid lines, not straight across. So count right or left, and then up or down.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Follow the way with your finger and count the units aloud.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Right and left change the first number.\n- Up and down change the second number.\n- To find the start, walk the other way around.",
+      "kind": "sum"
     }
   ],
   "sets": [
