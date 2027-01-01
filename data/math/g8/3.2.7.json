@@ -6,12 +6,58 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Pairs on a curve",
-      "text": "Equations such as y = x² + 5, y = x³, y = 12/x or x² + y² = 25 are not linear: their graphs are curves. You check a pair (x, y) in the same way: put in both numbers and compare the sides. First work out the power, then multiply, then add. The square of a negative number is positive, but its third power is negative. If y is given, two different x can fit: a number and its opposite have the same square."
+      "heading": "Equations whose graph is a curve",
+      "text": "In y = x², the x is squared. Such an equation has pairs (x, y) as solutions, too. You check them in the same way: put in both numbers. But the points do not make a straight line."
     },
     {
-      "heading": "Example",
-      "text": "Is (−30, 1,700) a solution of y = 2x² − 100? (−30)² = 900, and 2 × 900 − 100 = **1,700**. Yes, it is."
+      "heading": "Example 1: A square",
+      "text": "Is (20, 405) a solution of y = x² + 5? 20² = 400, and 400 + 5 = 405. Yes.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A negative number",
+      "text": "Is (−20, 405) a solution, too? (−20)² = −20 × (−20) = 400. So y is 405 again. Yes! The square of a negative number is positive.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A minus sign in front",
+      "text": "y = −x² + 50 and x = 30. First square: 900. Then the minus sign: −900. Then add: −900 + 50 = −850.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A cube",
+      "text": "y = 2x³ and x = −10. (−10)³ = −10 × (−10) × (−10) = −1,000. So y = −2,000. The cube of a negative number is negative.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Divide by x",
+      "text": "y = 360/x and x = −12. 360 ÷ (−12) = −30. So (−12, −30) is a solution.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Find x",
+      "text": "(k, 1,605) is a solution of y = x² + 5, and k is negative. k² = 1,600. The number 40 has this square, and so does −40. Because k is negative, k = −40.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Find the equation first",
+      "text": "(20, 1,207) is a solution of y = kx² + 7. What is y for x = −30?\n1. Put in the pair: 400k + 7 = 1,207. So 400k = 1,200, and k = 3.\n2. Now the equation is y = 3x² + 7.\n3. For x = −30: (−30)² = 900, and 3 × 900 + 7 = **2,707**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "In 3x², only the x is squared. So for x = 20 it is 3 × 400, not 60². And x² is x times x, not 2 times x.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Square first. Then multiply by the number in front. Then add or subtract.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- A solution is still a pair that makes the equation true.\n- x and −x have the same square, but not the same cube.\n- The graph is a curve, not a line.",
+      "kind": "sum"
     }
   ],
   "sets": [

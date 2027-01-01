@@ -9,7 +9,10 @@ import { seeded } from "../src/math/gk";
 import { G6 } from "../src/math/g6";
 import { G7 } from "../src/math/g7";
 import { G8 } from "../src/math/g8";
+import { sumsOf } from "../src/math/intro";
 import { climbs, kindOf, kindsOfGrade, LEVELS, questionKind, repeatsBelow } from "./math-check";
+import { checker, type Checks } from "./g5/kit";
+import { sumsRight as sums6 } from "./g6/sums";
 import { checkT1 } from "./g8/check01";
 import { checkT2 } from "./g8/check02";
 import { checkT3 } from "./g8/check03";
@@ -19,11 +22,12 @@ import { checkT6 } from "./g8/check06";
 import { checkT7 } from "./g8/check07";
 import { checkT8 } from "./g8/check08";
 
+/** the extra hard questions and the levels' own third ones, by Topic: test/g8/extraNN.ts */
+const EXTRA_FILES = import.meta.glob<{ X: Checks }>("./g8/extra*.ts", { eager: true });
+const EXTRA: Record<string, ((q: Question, id: string) => boolean) | undefined> = Object.fromEntries(Object.entries(EXTRA_FILES).map(([f, m]) => [String(Number(/extra(\d+)/.exec(f)![1])), checker(m.X)]));
+
 /** numbers compared without commas, no-break spaces as spaces */
 const dc = (t: string) => t.replace(/\u00a0/g, " ").replace(/(\d),(?=\d{3})/g, "$1");
-const esc = (e: string) => e.replace(/[+]/g, "\\+");
-const inText = (e: string, t: string) => new RegExp(`(?:^|[^\\d.])${esc(e)}(?![\\d.]\\d)`).test(t);
-const atStart = (e: string, t: string) => new RegExp(`^${esc(e)}(?![\\d.]\\d)`).test(t);
 const plain = (q: Question): Question => ({ ...q, question: dc(q.question), answer: dc(q.answer), right: dc(q.right), wrong: q.wrong.map((w) => ({ ...w, option: dc(w.option) })) });
 
 function checkG8(q: Question, id: string): boolean {
@@ -43,6 +47,8 @@ function checkG8(q: Question, id: string): boolean {
 const NEWEST = String(Math.max(...G8.map((c) => Number(c.id.slice(3).split(".")[0]))));
 const TOPIC = process.env.MATH_ALL ? "" : (process.env.G8_TOPIC ?? NEWEST);
 // a chapter with Metric and US units is checked in both systems: its US version as "<id>/us"
+/** Calculations with roots, cube roots and negative exponents are worked out again by the checkers of each Topic. */
+const sumsRight = (t: string) => { if (!/[√∛⁻\u0305]/.test(t)) sums6(t.replace(/\u00a0/g, " ").replace(/−\(−(?=\d)/g, "(")); /* −(−7) is 7 */ };
 const PARTS = TOPIC.split(",").map((t) => `g8-${t.trim()}${t.trim() ? "." : ""}`);
 // a part that matches no chapter would pass without checking anything
 for (const p of PARTS) if (!G8.some((c) => c.id.startsWith(p))) throw new Error(`G8_TOPIC: no chapter starts with ${p}`);
@@ -79,8 +85,8 @@ describe("Grade 8 chapters", () => {
       // the introduction never answers a question: no worked sum, difference, product or quotient written in it is in a
       // question or an answer, and no worked result in bold is an answer (numbers compared without commas)
       const text = dc(c.intro.map((p) => p.text).join(" "));
-      // (a number in scientific notation, 5.2 × 10⁶, is no worked product; if it is in bold, it is no answer either)
-      const exprs = [...text.matchAll(/(\d+(?:\.\d+)?) ([+−×÷]) (\d+(?:\.\d+)?)(?![\d⁻⁰¹²³⁴⁵⁶⁷⁸⁹])/g)].map((x) => x[0]);
+      // calculations are compared whole: "8 + 0.05" inside a longer sum gives nothing away
+      const exprs = new Set(sumsOf(text));
       const bolds = [...text.matchAll(/\*\*(.+?)\*\*/g)].map((x) => x[1]);
       for (let k = 0; k < RUNS; k++) {
         const qs = c.quiz(rnd), pq = qs.map(plain);
@@ -103,7 +109,7 @@ describe("Grade 8 chapters", () => {
             const all = JSON.stringify(q), other = c.id.endsWith("/us") ? METRIC_U : US_U;
             expect(other.exec(all)?.[0], `${c.id}: the other system's unit in ${q.question}`).toBeUndefined();
           }
-          for (const e of exprs) expect(inText(e, dc(q.question)) || atStart(e, dc(q.answer)), `${c.id}: the introduction's ${e} in ${q.question}`).toBe(false);
+          for (const e of [...sumsOf(q.question), ...sumsOf(q.answer)]) expect(exprs.has(e), `${c.id}: the introduction's ${e} in ${q.question}`).toBe(false);
           for (const b of bolds) expect(dc(q.answer), `${c.id}: the introduction's result ${b} is an answer`).not.toBe(b);
         }
       }
@@ -113,4 +119,35 @@ describe("Grade 8 chapters", () => {
     if (process.env.RULES_LOG && (rules.size || found.length)) appendFileSync(process.env.RULES_LOG, [...rules, ...found].join("\n") + "\n");
     expect([...rules, ...found].slice(0, 80), "pedagogical rules broken").toEqual([]);
   }, 7_200_000); // the full check (MATH_ALL=1) takes 25 to 45 minutes per grade
+
+  it("the extra hard question and the levels' own third ones: 4 different answers, one right (worked out again)", () => {
+    const bad: string[] = []; // the first mistake of every chapter
+    for (const c of CHECKED) try {
+      const check = EXTRA[c.id.slice(3).split(".")[0]], src = c.id.endsWith("/us") ? c.us! : c, made = [src.extra, ...Object.values(src.third ?? {})].filter((f) => !!f);
+      if (check) expect(src.extra, `${c.id}: no extra hard question`).toBeDefined();
+      const rank = [0, 0, 0, 0];
+      const text = dc(src.intro.map((p) => p.text).join(" ")), bolds = new Set([...text.matchAll(/\*\*(.+?)\*\*/g)].map((x) => x[1])), exprs = new Set(sumsOf(text));
+      for (const f of made) {
+        const rnd = seeded(2027), seen = new Set<string>();
+        for (let k = 0; k < RUNS; k++) {
+          const q = f!(rnd), opts = [q.answer, ...q.wrong.map((w) => w.option)];
+          if (seen.size < 60) seen.add(q.question + q.answer + JSON.stringify(q.pic ?? ""));
+          expect([q.say, q.speak], q.question).toEqual([undefined, undefined]);
+          expect([opts.length, new Set(opts).size], `${q.question}: ${opts}`).toEqual([4, 4]);
+          expect(q.right.startsWith(q.answer), q.right).toBe(true);
+          for (const w of q.wrong) { expect(w.text.length, q.question).toBeGreaterThan(15); expect(w.text[0], w.text).toBe(w.text[0].toUpperCase()); }
+          for (const t of [q.question, q.right, ...q.wrong.flatMap((w) => [w.option, w.text])]) expect(/(^|[^\d.])\d{4}|undefined|NaN|\.\d{13}|(^|[^\d])-\d/.test(t), t).toBe(false);
+          expect(bolds.has(dc(q.answer)) || [...sumsOf(q.question), ...sumsOf(q.answer)].some((e) => exprs.has(e)), `${c.id}: the introduction answers ${q.question}`).toBe(false);
+          expect(check!(q, c.id), q.question).toBe(true);
+          if (src === c.us || c.us) expect((src === c.us ? METRIC_U : US_U).exec(JSON.stringify(q))?.[0], `${c.id}: the other system's unit in ${q.question}`).toBeUndefined();
+          sumsRight(q.right); for (const w of q.wrong) sumsRight(w.text);
+          const n = opts.map((o) => Number(dc(o)));
+          if (n.every((x) => !Number.isNaN(x))) rank[n.filter((x) => x < n[0]).length]++;
+        }
+        expect(seen.size, `${c.id}: too few different questions`).toBeGreaterThanOrEqual(30);
+      }
+      if (process.env.RANK_LOG) appendFileSync(process.env.RANK_LOG, `${c.id} ${rank.map((x) => Math.round((x * 100) / RUNS)).join(" ")}\n`);
+    } catch (e) { bad.push(`${c.id}: ${(e as Error).message.split("\n")[0]}`); }
+    expect(bad).toEqual([]);
+  }, 600_000);
 });

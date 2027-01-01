@@ -7,11 +7,52 @@
   "intro": [
     {
       "heading": "Simplify first, then calculate",
-      "text": "Long powers become short ones if you use the rules first. The same base in a product: add the exponents. In a quotient: subtract them. A power of a power: multiply them. The rules also hold for negative exponents, so watch the signs. Evaluate only at the end: a positive exponent gives a whole number, a negative one a fraction. If the bases differ, look for a common base, or for equal exponents and multiply the bases."
+      "text": "20¹⁷ × 20⁻¹⁵ looks terrible. But with the rules, it is short: 17 + (−15) = 2, so the value is 20² = **400**. Long powers become short ones."
     },
     {
-      "heading": "Example",
-      "text": "(20³)⁴ × 20⁻¹⁴: the exponents are 12 and −14, so it is 20⁻², or **1/400**. Without the rules, you would need numbers with 16 digits."
+      "heading": "Example 1: The three rules",
+      "text": "- Product: add the exponents.\n- Quotient: subtract the exponents.\n- Power of a power: multiply the exponents.\nThey also hold for negative exponents.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A quotient",
+      "text": "20¹¹ ÷ 20¹⁴: 11 − 14 = −3. 20⁻³ = 1/20³ = **1/8,000**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Three powers",
+      "text": "(20⁻⁶ × 20¹¹) ÷ 20³: −6 + 11 − 3 = 2. The value is 400.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A power of a power",
+      "text": "(20⁻³)² × 20⁵: −3 × 2 = −6, and −6 + 5 = −1. The value is 20⁻¹ = **1/20**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Different bases",
+      "text": "- A common base: 400³ × 20⁻⁸ = 20⁶ × 20⁻⁸ = 20⁻² = **1/400**.\n- Equal exponents: (4¹² × 5¹²) ÷ 20¹⁰ = 20¹² ÷ 20¹⁰ = 20² = 400.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: All rules in one expression",
+      "text": "What is the value of (20⁹ × 20⁻⁴)² ÷ (20³)⁴?\n1. In the parentheses: 9 + (−4) = 5.\n2. The outer exponent: 5 × 2 = 10.\n3. The divisor: 3 × 4 = 12.\n4. Subtract: 10 − 12 = −2. So the value is 20⁻² = 1/400.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Subtracting a negative exponent means adding: 20⁴ ÷ 20⁻² = 20⁴ × 20² = 20⁶. And evaluate only at the end, or you need numbers with more than ten digits.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Is the last exponent positive? Then the value is a whole number. Is it negative? Then the value is a fraction less than 1.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- First use the rules for the exponents.\n- Then evaluate one short power.\n- A negative exponent gives a fraction, never a negative number here.",
+      "kind": "sum"
     }
   ],
   "sets": [

@@ -6,12 +6,97 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "y divided by x",
-      "text": "In a proportional relationship y = kx, the quotient y ÷ x is always the same. It is the constant of proportionality, k. In a table, divide y by the x above it: any column gives the same k. On a graph, choose a point on the line where both numbers are easy to read. Look at the numbers at the axes, not only at the spaces. If one of the two numbers is negative and the other is positive, k is negative."
+      "heading": "The number that never changes",
+      "text": "If y is proportional to x, the quotient y ÷ x is always the same. This number is the **constant of proportionality**, k. So y = kx. You can read k from a table, a graph or two points."
     },
     {
-      "heading": "Example",
-      "text": "The point (50, −1,025) is on the line: k = −1,025 ÷ 50 = **−20.5**. So y = −20.5x."
+      "heading": "Example 1: From a table",
+      "text": "One column has x = 6 and y = 45. Divide y by x: k = 45 ÷ 6 = 15/2. Every column gives the same number. For x = 10, y = 75, and 75/10 is 15/2, too.",
+      "kind": "example",
+      "pic": {
+        "kind": "rtab",
+        "heads": [
+          "x",
+          "y"
+        ],
+        "rows": [
+          [
+            "2",
+            "6",
+            "10"
+          ],
+          [
+            "15",
+            "45",
+            "75"
+          ]
+        ],
+        "xy": true
+      }
+    },
+    {
+      "heading": "Example 2: A negative constant",
+      "text": "For x = 4, y = −52. So k = −52 ÷ 4 = −13. When one of the numbers is negative, k is negative. When both are negative, k is positive: −91 ÷ (−26) = 7/2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: From a graph",
+      "text": "Choose a point of the line whose numbers you can read well, here (3, −2). Then k = −2 ÷ 3 = −2/3. The line goes down, so k must be negative.",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 3,
+        "pts": [],
+        "lns": [
+          {
+            "p": [
+              [
+                -3,
+                2
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                3,
+                -2
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Example 4: Find another value",
+      "text": "y is proportional to x, and y = 27 for x = 12. What is y for x = −40?\n1. k = 27/12 = 9/4.\n2. y = 9/4 × (−40) = **−90**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Compare two constants",
+      "text": "One line goes through (4, 44), another one through (7, 56). The constants are 11 and 8. The first one is greater by 3. Do not compare 44 with 56: they belong to different x.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Only the changes are known",
+      "text": "y is proportional to x. Each time x grows by 10, y falls by 35. What is y for x = −12?\n1. A proportional line goes through (0, 0). When x goes from 0 to 10, y goes from 0 to −35. So k = −35 ÷ 10 = −7/2.\n2. y = −7/2 × (−12) = 42.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Always divide y by x, not x by y. And do not add: if x grows by 1, y does not grow by 1, but by k.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Multiply x by your k. Do you get y in every column?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- k = y ÷ x for every point, but not for (0, 0).\n- Different signs: k is negative.\n- To find a new y, multiply x by k.",
+      "kind": "sum"
     }
   ],
   "sets": [

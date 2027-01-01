@@ -6,12 +6,78 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "The story as a line",
-      "text": "A graph can tell a story without numbers. Time goes from left to right. Go through the story part by part: if the amount grows, the line rises; if it gets less, the line falls; if nothing changes, it is level. A steep line means a fast change, a flat one a slow change. If the change gets faster and faster, the line bends and gets steeper. Read the name of the vertical axis first: a level distance means standing still."
+      "heading": "A story as a line",
+      "text": "A graph can tell a story without any numbers. Time goes from left to right. The height of the line shows an amount: the water in a tank, a distance or a temperature."
     },
     {
-      "heading": "Example",
-      "text": "A bus drives for 200 minutes, waits, and drives back. Its distance from the station **rises, stays level, falls**."
+      "heading": "Example 1: From words to a line",
+      "text": "A boat leaves the harbor, stops at an island, and comes back. Its distance from the harbor first **rises**, then **stays level**, then **falls**. You see this in the picture.",
+      "kind": "example",
+      "pic": {
+        "kind": "sketch",
+        "xl": "time",
+        "yl": "distance",
+        "p": [
+          [
+            0,
+            0
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            5,
+            8
+          ],
+          [
+            8,
+            0
+          ]
+        ],
+        "b": "lll",
+        "nx": true
+      }
+    },
+    {
+      "heading": "Example 2: From a line to words",
+      "text": "A graph falls, stays level and falls again. It can be a bag of rice: some is used, then nobody cooks for a while, and then more is used.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Fast and slow",
+      "text": "A **steep** line means a fast change. A line that is almost flat means a slow change. Somebody who walks and then takes a train has a graph that rises slowly first, and then fast.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: The same all the time",
+      "text": "If the change is the same in every minute, the graph is a straight line: it rises or falls **steadily**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Faster and faster",
+      "text": "A ball rolls down a hill. In each second, it goes farther than in the second before. The graph of its way bends and gets steeper: it rises faster and faster. A ball that rolls on grass and comes to a stop gives a graph that rises more and more slowly.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: The form of a bucket",
+      "text": "Water runs steadily into a bucket. The bucket is narrow at the bottom and wide at the top. How does the height of the water change?\n1. The bottom is filled first. It is narrow, so a little water already makes the height grow a lot: the graph rises fast.\n2. Then the water gets to the wide part. The same water spreads out, and the height grows slowly.\n3. So the graph rises fast at first, and then slowly.\nIf water flows out, it is the other way around: the top part gets empty first.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The graph is not a picture of the place! A line that goes up does not mean that somebody climbs a hill. Read the name of the vertical axis first.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Point at each part of the line and say the part of the story that belongs to it. The number of parts must be the same.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Rises: more. Falls: less. Level: no change.\n- Steep: fast. Flat: slow.\n- A bend: the change itself changes.",
+      "kind": "sum"
     }
   ],
   "sets": [

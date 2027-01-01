@@ -6,12 +6,53 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Two numbers make one dot",
-      "text": "A scatter plot shows two facts about each person or thing, for example the age and the price of each car. Every pair of numbers is one dot: go across to the first number, then up to the second. Do not join the dots. First choose the scale: the step for each space must be large enough that all data fit, and small enough that they fill most of the axis. An axis may also start at a number other than 0; then count the spaces from there."
+      "heading": "Two numbers, one dot",
+      "text": "Sometimes you know two numbers about each person or thing: the age of a car and its price, or the hours of practice and the goals. A **scatter plot** shows such data. Each pair of numbers is one dot."
     },
     {
-      "heading": "Example",
-      "text": "The prices go up to 8,700, and the axis has 9 spaces. With 1,000 for each space it ends at 9,000, so all fit. A car with (12, 6,000) is a dot **6 spaces** up."
+      "heading": "Example 1: Which data fit?",
+      "text": "- The size and the price of 50 rugs: two numbers for each rug. A scatter plot fits.\n- The colors of 50 rugs: a color is no number. It does not fit.\n- The prices of 50 rugs: only one number for each rug. It does not fit.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: From the table to the dot",
+      "text": "A player practices 45 hours and scores 30 goals. Hours go across, goals go up. Go 45 to the right, then 30 up, and draw the dot. You may write it as (45, 30).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The order matters",
+      "text": "(45, 30) and (30, 45) are two different dots. The first number always goes across.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Choose the steps",
+      "text": "The data go from 120 to 2,900, and the axis starts at 0 with 6 spaces. How much should one space stand for?\n- 400: then the axis ends at 2,400. That is too short.\n- 500: then it ends at 3,000. All data fit, and they use most of the axis.\n- 1,000: then it ends at 6,000, and half of the axis stays empty.\nSo 500 is the best choice.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: An axis that does not start at 0",
+      "text": "An axis starts at 700, and each space stands for 50. A dot is 6 spaces from the start. It shows 700 + 300 = 1,000.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Find the steps from two dots",
+      "text": "Two dots show (120, 300) and (180, 500). On paper, the second one is 4 spaces to the right of the first one and 5 spaces above it. A third dot is 3 spaces to the right of the second one and 2 spaces below it. Which data does it show?\n1. Across: 180 − 120 = 60 for 4 spaces. So one space is 15.\n2. Up: 500 − 300 = 200 for 5 spaces. So one space is 40.\n3. Third dot: 180 + 3 × 15 = 225 across, and 500 − 2 × 40 = 420 up. It shows **(225, 420)**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not join the dots with lines. Each dot is a person or a thing of its own.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Count: are there as many dots as columns in the table?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Each dot needs two numbers that belong together.\n- First number across, second number up.\n- Choose steps so that all data fit and use most of the axis.",
+      "kind": "sum"
     }
   ],
   "sets": [

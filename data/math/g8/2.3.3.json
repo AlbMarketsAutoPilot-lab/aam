@@ -6,12 +6,48 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Fractions and parentheses",
-      "text": "If a fraction stands in front of parentheses, you can multiply each term inside by it. Or multiply both sides by the denominator first, so that the fraction goes away. Every term on both sides must be multiplied, also a number without a fraction. With several fractions, use a common denominator of all of them. After that, solve as always: parentheses, like terms, letters to one side, divide."
+      "heading": "A fraction in front of the parentheses",
+      "text": "1/3(x + 12) is one third of x + 12. You have two good ways: multiply each term by the fraction, or clear the fraction first."
     },
     {
-      "heading": "Example",
-      "text": "3/4(x + 100) = 1/4 x + 135: multiply by 4, and 3(x + 100) = x + 540. So 3x + 300 = x + 540, 2x = 240 and x = **120**."
+      "heading": "Example 1: Multiply each term",
+      "text": "1/3(x + 12) = 2x − 21\n1. 1/3 of x is 1/3 x, and 1/3 of 12 is 4: 1/3 x + 4 = 2x − 21.\n2. Multiply every term by 3: x + 12 = 6x − 63.\n3. Add 63 and subtract x: 75 = 5x, so **x = 15**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Clear the fractions first",
+      "text": "1/4(x + 7) = 1/6(x − 3). Multiply both sides by 12. The parentheses stay as they are!\n1. 12 × 1/4 = 3 and 12 × 1/6 = 2: 3(x + 7) = 2(x − 3).\n2. Multiply out: 3x + 21 = 2x − 6.\n3. Subtract 2x and 21: x = −27.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: One more term with x",
+      "text": "2/5(x − 30) − x = 6\n1. Multiply out: 2/5 x − 12 − x = 6.\n2. x is 5/5 x, so 2/5 x − 5/5 x = −3/5 x: −3/5 x − 12 = 6.\n3. Add 12: −3/5 x = 18. Multiply by 5 and divide by −3: x = −30.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Two fractions, two parentheses",
+      "text": "3/4(x + 8) − 1/2(x − 8) = 16\n1. 3/4 x + 6 − 1/2 x + 4 = 16. The sign changes: −1/2 × (−8) = 4.\n2. 1/4 x + 10 = 16, so 1/4 x = 6.\n3. Multiply by 4: x = 24.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: From words to an equation",
+      "text": "For which number x is 1/2(x − 6) exactly 5 less than 2/3(x − 9)?\n1. The first one is less. Add 5 to it, and both are equal: 1/2(x − 6) + 5 = 2/3(x − 9).\n2. Multiply out: 1/2 x − 3 + 5 = 2/3 x − 6, so 1/2 x + 2 = 2/3 x − 6.\n3. Add 6 and subtract 1/2 x: 8 = 1/6 x. Multiply by 6: x = 48.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "To clear fractions, multiply the factor **or** the parentheses, not both. 12 × 1/4(x + 7) is 3(x + 7).",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "For x = 48 in Example 5, 1/2 × 42 = 21 and 2/3 × 39 = 26. And 21 is 5 less than 26.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- The fraction multiplies every term inside.\n- Multiply every term on both sides to clear fractions.\n- \"5 less than\" means: add 5 to the smaller one.",
+      "kind": "sum"
     }
   ],
   "sets": [

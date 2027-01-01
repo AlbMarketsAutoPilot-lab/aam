@@ -6,12 +6,53 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "From the slope to the point",
-      "text": "If you know the slope, one point, and one coordinate of a second point, you can find the missing coordinate. For a missing y, find the run first, and multiply it by the slope: this is the rise. Add it to the y you know. For a missing x, find the rise first, and divide it by the slope: this is the run. Add it to the x you know. With three points on one line, two full points give you the slope."
+      "heading": "The slope leads to the missing number",
+      "text": "If you know the slope and one point, you can go to every other point of the line. The slope tells how y changes when x changes.\n- rise = slope × run\n- run = rise ÷ slope"
     },
     {
-      "heading": "Example",
-      "text": "(100, 500) and (130, y), slope 20: the run is 30, so the rise is 20 × 30 = 600, and y = 500 + 600 = **1,100**."
+      "heading": "Example 1: A missing y",
+      "text": "The points (5, 30) and (9, y) have the slope 7.\n1. The run is 9 − 5 = 4.\n2. The rise is 7 × 4 = 28.\n3. y = 30 + 28 = **58**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A missing x",
+      "text": "The points (−12, 14) and (x, −22) have the slope −4.\n1. The rise is −22 − 14 = −36.\n2. The run is −36 ÷ (−4) = 9.\n3. x = −12 + 9 = −3.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A slope with a fraction",
+      "text": "(−10, 25) and (−2, y), slope −7/2. The run is 8, and the rise is −7/2 × 8 = −28. So y = 25 − 28 = −3.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Three points",
+      "text": "A line goes through (2, 50), (6, 38) and (11, y). First find the slope from the two known points: −12 ÷ 4 = −3. From 6 to 11, the run is 5, and the rise is −15. So y = 38 − 15 = 23.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The same letter twice",
+      "text": "The line through (4, k) and (10, 7k) has the slope 13. The rise is 7k − k = 6k, and the run is 6. So 6k = 13 × 6 = 78, and k = 13.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Where does it cross the x-axis?",
+      "text": "A line goes through (−14, 12) with the slope −2/3. For which x does it cross the x-axis?\n1. Every point on the x-axis has y = 0. So you look for (x, 0).\n2. The rise is 0 − 12 = −12.\n3. The run is −12 ÷ (−2/3) = −12 × (−3/2) = 18.\n4. x = −14 + 18 = 4.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The rise is not the missing y. It is the change: add it to the y that you know. The same is true for the run and x.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Find the slope again with your two points. Do you get the given slope?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Missing y: run first, then multiply by the slope.\n- Missing x: rise first, then divide by the slope.\n- On the x-axis, y is 0. On the y-axis, x is 0.",
+      "kind": "sum"
     }
   ],
   "sets": [

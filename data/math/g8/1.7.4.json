@@ -6,12 +6,53 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Same base, same rules",
-      "text": "Two expressions are equivalent if they have the same value. Bring each one to a single power: add the exponents in a product, subtract them in a quotient, multiply them for a power of a power. A negative exponent moves the power to the denominator. Powers of different bases stay apart, unless one base is a power of the other. In a sum of powers, there is no rule for the exponents."
+      "heading": "Same value, different look",
+      "text": "Two expressions are **equivalent** if they have the same value. 20² × 20³ and 20⁹ ÷ 20⁴ look different, but both are 20⁵. To compare expressions, bring each one to a single power."
     },
     {
-      "heading": "Example",
-      "text": "20⁴ × 20⁻⁹ ÷ 20²: the exponents make 4 − 9 − 2, or −7. So it is equivalent to 20⁻⁷ and to **1/20⁷**. But 20³ + 20⁴ is not 20⁷."
+      "heading": "Example 1: A product",
+      "text": "20¹³ × 20⁻⁴: 13 + (−4) = 9. So it is equivalent to **20⁹**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A quotient",
+      "text": "20⁵ ÷ 20¹²: 5 − 12 = −7. So it is 20⁻⁷, and that is **1/20⁷**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Test each one",
+      "text": "Which of these is equal to 20¹²?\n- 20⁶ + 20⁶ = 2 × 20⁶: no, in a sum the exponents are not added.\n- 20²⁴ ÷ 20²: no, 24 − 2 = 22.\n- (20⁴)³: **yes**, 4 × 3 = 12.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Two different bases",
+      "text": "20⁻⁵ × 11³: only the power with the negative exponent moves to the denominator. So it is **11³/20⁵**. The bases stay apart.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A hidden common base",
+      "text": "400⁻³ × 20² = 20⁻⁶ × 20² = 20⁻⁴ = **1/20⁴**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A missing exponent",
+      "text": "Find n: 64⁻² × 2ⁿ = 1/32.\n1. Write all numbers as powers of 2: 64 = 2⁶, so 64⁻² = 2⁻¹². And 32 = 2⁵, so 1/32 = 2⁻⁵.\n2. The exponents: −12 + n = −5.\n3. Add 12: n = **7**.\nThe number n can also be negative. In 64⁻¹ × 2ⁿ = 2⁻⁹, n is −3.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "20⁻⁷ is not −20⁷. A negative exponent moves the power to the denominator, but the value stays positive.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Try the same steps with a small base, such as 2. Do both expressions have the same value?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Bring every expression to one power.\n- A negative exponent → the denominator.\n- Powers of different bases stay apart, unless one base is a power of the other.\n- There is no rule for sums of powers.",
+      "kind": "sum"
     }
   ],
   "sets": [

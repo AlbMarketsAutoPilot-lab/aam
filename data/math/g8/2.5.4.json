@@ -6,12 +6,95 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "What a point tells",
-      "text": "On the graph of a proportional relationship, every point stands for two amounts that belong together. The first number is read across, the second one is read up. The point (0, 0) says: nothing of one, nothing of the other. The point above 1 shows the unit rate, the amount for one. If you cannot read it there, take another point and divide the second number by the first. With the unit rate, you can also find amounts beyond the graph."
+      "heading": "Every point tells a story",
+      "text": "On the graph of a proportional relationship, each point stands for two amounts that belong together. Read the first number across and the second one up. The names at the axes tell what they mean."
     },
     {
-      "heading": "Example",
-      "text": "A line goes through (4, 480), with hours across and pages up. That is 480 ÷ 4 = 120 pages an hour. In 50 hours, it is **6,000** pages."
+      "heading": "Example 1: What does a point mean?",
+      "text": "The graph shows pages and minutes. The point (3, 42) means: 42 pages in 3 minutes. It does not mean 42 pages in 1 minute.",
+      "kind": "example",
+      "pic": {
+        "kind": "plane",
+        "x": 6,
+        "y": 6,
+        "sy": 14,
+        "lns": [
+          {
+            "p": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                14
+              ],
+              [
+                2,
+                28
+              ],
+              [
+                3,
+                42
+              ],
+              [
+                4,
+                56
+              ],
+              [
+                5,
+                70
+              ],
+              [
+                6,
+                84
+              ]
+            ]
+          }
+        ],
+        "xl": "minutes",
+        "yl": "pages"
+      }
+    },
+    {
+      "heading": "Example 2: Two special points",
+      "text": "- (0, 0): in 0 minutes, there are 0 pages.\n- (1, 14): in 1 minute, there are 14 pages. This point shows the **unit rate**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Find the unit rate from another point",
+      "text": "Use any point that you can read well: 42 ÷ 3 = 14 pages per minute. Look at the numbers at the axes. One space up is not always 1.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Past the end of the picture",
+      "text": "The line goes on, and the unit rate stays the same.\n- How many pages in 50 minutes? 14 × 50 = 700.\n- How many minutes for 840 pages? 840 ÷ 14 = 60.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Compare two lines",
+      "text": "Line A goes through (3, 42), line B through (5, 55). Line A has 14 pages per minute, and line B has 55 ÷ 5 = 11. So line A is ahead by 3 pages per minute. The steeper line has the greater unit rate.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: When is A far ahead?",
+      "text": "For how many minutes is line A exactly 156 pages ahead of line B?\n1. Both start at (0, 0). Each minute, line A gains 14 − 11 = 3 pages on line B.\n2. How many times does 3 fit into 156? 156 ÷ 3 = **52**.\n3. Check: after 52 minutes, line A has 728 pages and line B has 572. The difference is 156.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The first number of a point is always read across. (3, 42) and (42, 3) are different points.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Take a second point of the line and find the unit rate again. It must be the same.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- A point (x, y) means: y for x.\n- The unit rate is y ÷ x. It stands at x = 1.\n- For a larger x, multiply. For a larger y, divide.",
+      "kind": "sum"
     }
   ],
   "sets": [

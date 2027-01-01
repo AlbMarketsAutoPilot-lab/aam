@@ -6,12 +6,58 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Does the pair fit?",
-      "text": "A solution of an equation with x and y is a pair (x, y): the first number is x, the second is y. Put both numbers in. If the two sides are equal, the pair is a solution, and its point is on the line of the equation. If not, the point is beside the line. A linear equation has infinitely many solutions. If one number of the pair is missing, put in the other one and solve. Use parentheses for negative numbers."
+      "heading": "What is a solution here?",
+      "text": "An equation with x and y, such as 4x + 3y = 150, has no single number as its solution. A solution is a **pair** (x, y). Both numbers together make the equation true."
     },
     {
-      "heading": "Example",
-      "text": "Is (200, 50) a solution of 3x + 4y = 800? 3 × 200 + 4 × 50 = 600 + 200 = **800**. Yes, both sides are equal."
+      "heading": "Example 1: Is it a solution?",
+      "text": "Is (30, 10) a solution of 4x + 3y = 150? Put in x = 30 and y = 10: 120 + 30 = 150. Both sides are equal. Yes!",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Not a solution",
+      "text": "Is (10, 30) a solution? 40 + 90 = 130, not 150. No. The order of the two numbers matters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Many solutions",
+      "text": "(0, 50) is also a solution of 4x + 3y = 150, because 0 + 150 = 150. So is (60, −30): 240 − 90 = 150. There are infinitely many solutions. Together, they make a line.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: With y alone",
+      "text": "Is (−20, 95) a solution of y = −4x + 15? The left side is 95. The right side is −4 × (−20) + 15 = 80 + 15 = 95. Yes.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A missing number in the pair",
+      "text": "(k, 20) is a solution of 9x − 5y = 260. Find k.\n1. Put in y = 20: 9k − 100 = 260.\n2. Add 100: 9k = 360. So k = 40.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A missing number in the equation",
+      "text": "(20, 11) is a solution of kx + 10y = 350. Put it in: 20k + 110 = 350. So 20k = 240, and k = 12.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Two solutions of one equation",
+      "text": "(20, 30) and (80, n) are solutions of 3x + ky = 420. What is n?\n1. The first pair is complete. Put it in: 60 + 30k = 420. So 30k = 360, and k = 12.\n2. Now you know the equation: 3x + 12y = 420.\n3. Put in the second pair: 240 + 12n = 420. So 12n = 180, and n = **15**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The first number is always x. And be careful with a minus: −5 × (−20) is positive.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put both numbers into the equation. The left side and the right side must be the same number.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- A solution is a pair that makes the equation true.\n- A linear equation with x and y has infinitely many solutions.\n- To find a missing letter, put in everything you know.",
+      "kind": "sum"
     }
   ],
   "sets": [

@@ -6,12 +6,53 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "A bar over the digits that repeat",
-      "text": "A bar marks the digits that repeat: 0.4̅ is 0.4444… To get a fraction, call the decimal x. Multiply x by 10, 100 or 1,000, so that the same digits stand after the point, and subtract. The repeating part cancels, and a whole number is left. One repeating digit gives ninths, two give 99ths, three give 999ths. If a digit stands before the bar, first move the point behind it, too. From a fraction to a decimal, divide until a remainder comes back."
+      "heading": "A decimal that never ends can still be a fraction",
+      "text": "In 0.3̅6̅, the line over 36 says: these two digits repeat forever, 0.363636… Every decimal that repeats is a fraction. There is a trick to find it: make the endless part cancel."
     },
     {
-      "heading": "Example",
-      "text": "x = 5.2̅0̅7̅: 1,000x is 5,207.2̅0̅7̅, so 999x = 5,202 and x = 5,202/999 = **578/111**."
+      "heading": "Example 1: Two digits repeat",
+      "text": "Write x = 0.3̅6̅ as a fraction.\n1. Two digits repeat, so multiply by 100: 100x = 36.3̅6̅.\n2. Subtract x = 0.3̅6̅. The endless parts are equal, so they cancel: 99x = 36.\n3. Divide by 99 and simplify: x = 36/99 = **4/11**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: One digit or three digits",
+      "text": "- One digit repeats: 10x − x = 9x. So 0.7̅ = 7/9.\n- Three digits repeat: 1,000x − x = 999x. So 0.1̅8̅5̅ = 185/999 = **5/27**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: With a whole number",
+      "text": "x = 8.4̅5̅. Then 100x = 845.4̅5̅, and 100x − x = 845 − 8. So **99x = 837**. Take away the 8 as well!",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Some digits do not repeat",
+      "text": "In x = 0.94̅ only the 4 repeats. Move the point twice, until the same digits stand after it:\n1. 100x = 94.4̅ and 10x = 9.4̅.\n2. 100x − 10x = 94 − 9, so 90x = 85.\n3. x = 85/90 = **17/18**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: From a fraction to a decimal",
+      "text": "Divide 10 by 27: 0.370370… After three digits the same remainder comes back, so 370 repeats: 10/27 = 0.3̅7̅0̅.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Calculate with repeating decimals",
+      "text": "What is 0.5̅ ÷ 0.1̅5̅? Change both decimals to fractions first. You cannot divide decimals that never end.\n1. 0.5̅ = 5/9 and 0.1̅5̅ = 15/99 = 5/33.\n2. 5/9 ÷ 5/33 = 5/9 × 33/5 = 33/9.\n3. That is 11/3, or **3 2/3**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "0.3̅6̅ is not 36/100. The decimal 0.36 ends, but 0.3̅6̅ does not. Repeating digits give 9, 99 or 999 in the denominator.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Divide the numerator by the denominator. Do you get the decimal back? 4 ÷ 11 = 0.3636…",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Multiply by 10, 100 or 1,000 until the same digits stand after the point.\n- Subtract. The endless part cancels.\n- Divide and simplify.",
+      "kind": "sum"
     }
   ],
   "sets": [

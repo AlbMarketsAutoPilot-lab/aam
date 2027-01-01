@@ -6,12 +6,53 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Compare both sides",
-      "text": "First simplify both sides. For infinitely many solutions, make both sides the same: the same number in front of x, and the same number without x. For no solution, use the same number in front of x, but different numbers without x. If the numbers in front of x differ, there is exactly one solution. When a letter such as k stands for a missing number, choose it so that the sides match in the way you need."
+      "heading": "Build an equation on purpose",
+      "text": "You know when an equation has no solution or infinitely many. Now find the number that makes it so. Write both sides in the form \"number times x, plus a number\" and compare.\n- **No solution:** the same number of x, but different numbers without x.\n- **Infinitely many solutions:** both are the same."
     },
     {
-      "heading": "Example",
-      "text": "kx + 900 = 400(x + 2): the right side is 400x + 800. With k = **400**, the letters cancel and 900 = 800 is false: no solution."
+      "heading": "Example 1: No solution",
+      "text": "kx + 9 = 17x − 4. The numbers of x must be equal, so **k = 17**. What is left is 9 = −4, and that is never true.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Infinitely many solutions",
+      "text": "7(3x − 5) = 21x + k. Multiply out the left side: 21x − 35. Both sides are the same for k = −35.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The unknown number is a factor",
+      "text": "k(4x + 3) − 6x = 38x + 33\n1. The left side is 4kx + 3k − 6x. So there are 4k − 6 of x.\n2. This must be 38: 4k − 6 = 38, so 4k = 44 and k = 11.\n3. Now compare the numbers without x: 3 × 11 = 33, and on the right there is 33, too. So every x is a solution. With 30 on the right side, there would be no solution.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: One more term",
+      "text": "−5x + 8 + kx = 9x + 1. The left side has −5 + k of x. So −5 + k = 9, and k = 14.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Two missing numbers",
+      "text": "−3x + b = a(x − 12) is true for every x. The numbers of x give a = −3. Then multiply out: −3(x − 12) = −3x + 36. So b = 36.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Two missing numbers and a sum",
+      "text": "a(6x − 5) + 4x = 70x + b is true for every x. What is a + b?\n1. Count the x: 6a + 4 = 70, so 6a = 66 and a = 11.\n2. The number without x: b = 11 × (−5) = −55.\n3. a + b = 11 − 55 = **−44**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "First the numbers of x, then the numbers without x. In Example 6, a is not 70: the 4x on the left counts, too.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Write the equation with your numbers and simplify both sides. Do you see what you wanted?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Multiply out and combine like terms first.\n- Equal numbers of x: the terms with x cancel.\n- The numbers without x decide: none or infinitely many.",
+      "kind": "sum"
     }
   ],
   "sets": [

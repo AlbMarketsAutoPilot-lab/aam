@@ -10,15 +10,15 @@ import { type Line, type P, pairs, root, sameLine, through, worked } from "./che
 
 const abs = Math.abs, close = (a: number, b: number) => abs(a - b) < 1e-7;
 /** ax + by = c */
-type Eq = { a: number; b: number; c: number };
-const eqn = (e: string, more: Record<string, number> = {}): Eq => {
+export type Eq = { a: number; b: number; c: number };
+export const eqn = (e: string, more: Record<string, number> = {}): Eq => {
   const s = e.split(" = "); expect(s.length, `an equation: ${e}`).toBe(2);
   const f = (x: number, y: number) => ev(s[0], { ...more, x, y }) - ev(s[1], { ...more, x, y }), o = f(0, 0), a = f(1, 0) - o, b = f(0, 1) - o; expect(close(f(3, -2), 3 * a - 2 * b + o), `linear: ${e}`).toBe(true); return { a, b, c: -o };
 };
 const fits = (e: Eq, [x, y]: P) => close(e.a * x + e.b * y, e.c);
 type K = "one" | "none" | "all";
-const kindOf = (e: Eq, f: Eq): K => (!close(e.a * f.b, e.b * f.a) ? "one" : close(e.a * f.c, e.c * f.a) && close(e.b * f.c, e.c * f.b) ? "all" : "none");
-const solve = (e: Eq, f: Eq): P => { expect(kindOf(e, f), JSON.stringify([e, f])).toBe("one"); const d = e.a * f.b - e.b * f.a; return [(e.c * f.b - e.b * f.c) / d, (e.a * f.c - e.c * f.a) / d]; };
+export const kindOf = (e: Eq, f: Eq): K => (!close(e.a * f.b, e.b * f.a) ? "one" : close(e.a * f.c, e.c * f.a) && close(e.b * f.c, e.c * f.b) ? "all" : "none");
+export const solve = (e: Eq, f: Eq): P => { expect(kindOf(e, f), JSON.stringify([e, f])).toBe("one"); const d = e.a * f.b - e.b * f.a; return [(e.c * f.b - e.b * f.c) / d, (e.a * f.c - e.c * f.a) / d]; };
 const ofLine = (l: Line): Eq => ({ a: -l.m, b: 1, c: l.b }), mb = (e: Eq) => ({ m: -e.a / e.b, b: e.c / e.b });
 type Quad = Extract<CountPic, { kind: "quad4" }>; type Plane = Extract<CountPic, { kind: "plane" }>;
 const COUNT: Record<string, K> = { None: "none", "Exactly one": "one", "Infinitely many": "all" };

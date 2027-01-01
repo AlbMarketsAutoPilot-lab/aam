@@ -6,12 +6,83 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "What does a point say?",
-      "text": "In the graph of a story, every point joins two facts. The first number is read across, for example the time. The second is read going up, for example an amount. So a point says: after this time, there is this amount. The point on the vertical axis shows the start. A point on the horizontal axis shows when the amount is 0. Where two lines meet, both have the same amount at the same time. One point alone does not show the rate."
+      "heading": "Every point tells something",
+      "text": "In the graph of a story, a point (x, y) is one moment. The first number is read across, the second one going up. Together, they make a sentence."
     },
     {
-      "heading": "Example",
-      "text": "Distance over time: the point (70, 4,900) means that after 70 seconds, the distance is **4,900**. It does not mean 4,900 in every second."
+      "heading": "Example 1: Make a sentence",
+      "text": "The graph shows the water in a tank over the minutes. The point (12, 450) says: after 12 minutes, there are 450 liters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: The point at the start",
+      "text": "The picture shows the paper in a printer. The line meets the vertical axis at 90. This is the point (0, 90): at the start, there are 90 sheets. It is not the change in a minute.",
+      "kind": "example",
+      "pic": {
+        "kind": "plane",
+        "x": 6,
+        "y": 6,
+        "sy": 15,
+        "lns": [
+          {
+            "p": [
+              [
+                0,
+                90
+              ],
+              [
+                2,
+                60
+              ],
+              [
+                4,
+                30
+              ],
+              [
+                6,
+                0
+              ]
+            ]
+          }
+        ],
+        "xl": "minutes",
+        "yl": "sheets"
+      }
+    },
+    {
+      "heading": "Example 3: The point on the horizontal axis",
+      "text": "Where the line meets the horizontal axis, y is 0. In the picture, that is above 6 minutes: after 6 minutes, there is no paper left.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: One point is no change",
+      "text": "One point of a trip is (4, 290): after 4 hours, it is 290 kilometers. It does not say \"290 kilometers in each hour\". For a change, you need two points.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Where two lines meet",
+      "text": "Two lines meet at (45, 700). After 45 seconds, both are at 700. At this moment, nobody is ahead.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A point without a picture",
+      "text": "h = −15t + 1,350 is the height of a balloon in meters after t seconds. At which point does its graph meet the horizontal axis, and what does it mean?\n1. On the horizontal axis, h is 0: −15t + 1,350 = 0.\n2. So 15t = 1,350, and t = 90.\n3. The point is (90, 0): **after 90 seconds, the balloon is on the ground**.\nThe other number is the start, and the number with t is the change in each second.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not switch the two numbers. First look which axis shows the time.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Say the sentence with both units. Does it fit the story?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- (0, b): the value at the start.\n- (a, 0): the moment when nothing is left.\n- Two lines meet: both are equal at this moment.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -136,43 +207,42 @@
         {
           "level": "medium",
           "points": 3,
-          "question": "The height of a drone: what does P tell you?",
-          "answer": "The drone is on the ground after 6 seconds",
+          "question": "The way left on a trip. What does the point P mean?",
+          "answer": "The trip is over after 6 hours",
           "wrong": [
             {
-              "option": "It is at 60 meters after 6 seconds",
-              "text": "At P, the line is at 0 meters. P is at 0 meters and above 6 seconds."
+              "option": "It is at 150 kilometers after 6 hours",
+              "text": "At P, the line is at 0 kilometers. P is at 0 kilometers and above 6 hours."
             },
             {
-              "option": "The drone is on the ground at the start",
-              "text": "P is above 6, not above 0. The start is 60 meters. P is at 0 meters and above 6 seconds."
+              "option": "The trip is over at the start",
+              "text": "P is above 6, not above 0. The start is 150 kilometers. P is at 0 kilometers and above 6 hours."
             },
             {
-              "option": "It falls by 6 meters each second",
-              "text": "6 is a number of seconds. P is at 0 meters and above 6 seconds."
+              "option": "It falls by 6 kilometers each hour",
+              "text": "6 is a number of hours. P is at 0 kilometers and above 6 hours."
             }
           ],
-          "right": "The drone is on the ground after 6 seconds. P is at 0 meters and above 6 seconds.",
+          "right": "The trip is over after 6 hours. P is at 0 kilometers and above 6 hours.",
           "pic": {
             "kind": "plane",
             "x": 6,
             "y": 6,
-            "sx": 2,
-            "sy": 20,
+            "sy": 50,
             "lns": [
               {
                 "p": [
                   [
                     0,
-                    60
+                    150
                   ],
                   [
                     2,
-                    40
+                    100
                   ],
                   [
                     4,
-                    20
+                    50
                   ],
                   [
                     6,
@@ -181,8 +251,8 @@
                 ]
               }
             ],
-            "xl": "seconds",
-            "yl": "meters",
+            "xl": "hours",
+            "yl": "kilometers",
             "pts": [
               [
                 6,
@@ -195,81 +265,88 @@
         {
           "level": "medium",
           "points": 3,
-          "question": "Water in a pool is graphed over the minutes. Which point means 103 liters after 9 minutes?",
-          "answer": "(9, 103)",
+          "question": "The height of a tree: after 6 years, it is 8 meters. Which point of the graph shows this?",
+          "answer": "(6, 8)",
           "wrong": [
             {
-              "option": "(0, 103)",
-              "text": "That point means 103 liters at the start. The minutes are read across, the liters going up."
+              "option": "(8, 6)",
+              "text": "The years come first in a point. The years are read across, the meters going up."
             },
             {
-              "option": "(9, 0)",
-              "text": "That point means 0 liters after 9 minutes. The minutes are read across, the liters going up."
+              "option": "(0, 6)",
+              "text": "The years come first in a point. The years are read across, the meters going up."
             },
             {
-              "option": "(103, 9)",
-              "text": "The minutes come first in a point. The minutes are read across, the liters going up."
+              "option": "(6, 0)",
+              "text": "That point means 0 meters after 6 years. The years are read across, the meters going up."
             }
           ],
-          "right": "(9, 103). The minutes are read across, the liters going up."
+          "right": "(6, 8). The years are read across, the meters going up."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "C = 12n + 39 is the cost in dollars of an order of n shirts. What does the point (3, 75) of the graph mean?",
-          "answer": "3 shirts cost $75",
+          "question": "C = 24h + 28 is the cost in dollars of renting a boat for h hours. (11, 292) is on the graph. What does it tell you?",
+          "answer": "11 hours cost $292",
           "wrong": [
             {
-              "option": "75 shirts cost $3",
-              "text": "The first number, 3, is n. n = 3 and C = 75: 12 × 3 + 39 = 75."
+              "option": "The fee before the start is $292",
+              "text": "The fee is $28, the value for h = 0. h = 11 and C = 292: 24 × 11 + 28 = 292."
             },
             {
-              "option": "Each shirt costs $75",
-              "text": "Each one costs $12, the slope. n = 3 and C = 75: 12 × 3 + 39 = 75."
+              "option": "After 11 hours, it costs $292 more",
+              "text": "24 × 11 = 264 is the cost without the $28. h = 11 and C = 292: 24 × 11 + 28 = 292."
             },
             {
-              "option": "The shipping fee is $75",
-              "text": "The fee is $39, the value for n = 0. n = 3 and C = 75: 12 × 3 + 39 = 75."
+              "option": "Each hour costs $292",
+              "text": "Each one costs $24, the slope. h = 11 and C = 292: 24 × 11 + 28 = 292."
             }
           ],
-          "right": "3 shirts cost $75. n = 3 and C = 75: 12 × 3 + 39 = 75."
+          "right": "11 hours cost $292. h = 11 and C = 292: 24 × 11 + 28 = 292."
         },
         {
           "level": "hard",
           "points": 6,
           "question": "The lines cross at one point. What does it tell you?",
-          "answer": "After 20 seconds, both are at 80 meters",
+          "answer": "After 4 minutes, both are at 500 liters",
           "wrong": [
             {
-              "option": "After 20 seconds, B is 80 meters ahead",
-              "text": "Where the lines meet, there is no difference. The lines meet above 20 seconds, at the height of 80 meters."
+              "option": "After 4 minutes, B is 500 liters ahead",
+              "text": "Where the lines meet, there is no difference. The lines meet above 4 minutes, at the height of 500 liters."
             },
             {
-              "option": "Both start at 80 meters",
-              "text": "At 0 seconds, A is at 20 and B is at 100. The lines meet above 20 seconds, at the height of 80 meters."
+              "option": "Both start at 500 liters",
+              "text": "At 0 minutes, A is at 300 and B is at 600. The lines meet above 4 minutes, at the height of 500 liters."
             },
             {
-              "option": "After 80 seconds, both are at 20 meters",
-              "text": "The seconds are read across, the meters going up. The lines meet above 20 seconds, at the height of 80 meters."
+              "option": "After 500 minutes, both are at 4 liters",
+              "text": "The minutes are read across, the liters going up. The lines meet above 4 minutes, at the height of 500 liters."
             }
           ],
-          "right": "After 20 seconds, both are at 80 meters. The lines meet above 20 seconds, at the height of 80 meters.",
+          "right": "After 4 minutes, both are at 500 liters. The lines meet above 4 minutes, at the height of 500 liters.",
           "pic": {
             "kind": "plane",
             "x": 6,
             "y": 6,
-            "sx": 10,
-            "sy": 20,
+            "sy": 100,
             "lns": [
               {
                 "p": [
                   [
                     0,
-                    20
+                    300
                   ],
                   [
-                    20,
-                    80
+                    2,
+                    400
+                  ],
+                  [
+                    4,
+                    500
+                  ],
+                  [
+                    6,
+                    600
                   ]
                 ],
                 "n": "A"
@@ -278,26 +355,18 @@
                 "p": [
                   [
                     0,
-                    100
+                    600
                   ],
                   [
-                    20,
-                    80
-                  ],
-                  [
-                    40,
-                    60
-                  ],
-                  [
-                    60,
-                    40
+                    4,
+                    500
                   ]
                 ],
                 "n": "B"
               }
             ],
-            "xl": "seconds",
-            "yl": "meters"
+            "xl": "minutes",
+            "yl": "liters"
           }
         }
       ]
@@ -306,12 +375,83 @@
   "us": {
     "intro": [
       {
-        "heading": "What does a point say?",
-        "text": "In the graph of a story, every point joins two facts. The first number is read across, for example the time. The second is read going up, for example an amount. So a point says: after this time, there is this amount. The point on the vertical axis shows the start. A point on the horizontal axis shows when the amount is 0. Where two lines meet, both have the same amount at the same time. One point alone does not show the rate."
+        "heading": "Every point tells something",
+        "text": "In the graph of a story, a point (x, y) is one moment. The first number is read across, the second one going up. Together, they make a sentence."
       },
       {
-        "heading": "Example",
-        "text": "Distance over time: the point (70, 4,900) means that after 70 seconds, the distance is **4,900**. It does not mean 4,900 in every second."
+        "heading": "Example 1: Make a sentence",
+        "text": "The graph shows the water in a tank over the minutes. The point (12, 110) says: after 12 minutes, there are 110 gallons.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: The point at the start",
+        "text": "The picture shows the paper in a printer. The line meets the vertical axis at 90. This is the point (0, 90): at the start, there are 90 sheets. It is not the change in a minute.",
+        "kind": "example",
+        "pic": {
+          "kind": "plane",
+          "x": 6,
+          "y": 6,
+          "sy": 15,
+          "lns": [
+            {
+              "p": [
+                [
+                  0,
+                  90
+                ],
+                [
+                  2,
+                  60
+                ],
+                [
+                  4,
+                  30
+                ],
+                [
+                  6,
+                  0
+                ]
+              ]
+            }
+          ],
+          "xl": "minutes",
+          "yl": "sheets"
+        }
+      },
+      {
+        "heading": "Example 3: The point on the horizontal axis",
+        "text": "Where the line meets the horizontal axis, y is 0. In the picture, that is above 6 minutes: after 6 minutes, there is no paper left.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: One point is no change",
+        "text": "One point of a trip is (4, 180): after 4 hours, it is 180 miles. It does not say \"180 miles in each hour\". For a change, you need two points.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: Where two lines meet",
+        "text": "Two lines meet at (45, 700). After 45 seconds, both are at 700. At this moment, nobody is ahead.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 6: A point without a picture",
+        "text": "h = −14t + 1,260 is the height of a balloon in feet after t seconds. At which point does its graph meet the horizontal axis, and what does it mean?\n1. On the horizontal axis, h is 0: −14t + 1,260 = 0.\n2. So 14t = 1,260, and t = 90.\n3. The point is (90, 0): **after 90 seconds, the balloon is on the ground**.\nThe other number is the start, and the number with t is the change in each second.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "Do not switch the two numbers. First look which axis shows the time.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Say the sentence with both units. Does it fit the story?",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- (0, b): the value at the start.\n- (a, 0): the moment when nothing is left.\n- Two lines meet: both are equal at this moment.",
+        "kind": "sum"
       }
     ],
     "sets": [

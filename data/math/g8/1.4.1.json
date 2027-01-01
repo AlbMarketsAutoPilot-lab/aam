@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "Which number times itself?",
-      "text": "The square root of a number is the positive number whose square it is. Know the square numbers, and check by multiplying. Two zeros at the end of the number give one zero in the root. For a fraction, take the root of the numerator and of the denominator. For a decimal, the square has twice as many decimal places as the root. A root sign works like parentheses: first add, subtract or multiply under it, then take the root. With several roots, find each one, then follow the order of operations."
+      "text": "The square root of a number is the positive number whose square it is. √1,024 asks: which number times itself is 1,024?"
     },
     {
-      "heading": "Example",
-      "text": "√2,304 = 48, because 48 times 48 is 2,304. And √(2,304/2,401) = **48/49**."
+      "heading": "Example 1: Large square numbers",
+      "text": "What is √1,849?\n1. 40² = 1,600 and 50² = 2,500, so the root is between 40 and 50.\n2. The last digit is 9. Only 3 × 3 = 9 and 7 × 7 = 49 end in 9. So try 43 and 47.\n3. 1,849 is nearer to 1,600: 43 × 43 = 1,849. So √1,849 = **43**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Zeros",
+      "text": "√250,000 = 500, because 500 × 500 = 250,000. Two zeros under the root give one zero in the root.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Fractions",
+      "text": "Take the root of the numerator and of the denominator: √(1,849/2,500) = **43/50**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Decimals",
+      "text": "√0.1849 = **0.43**. The square has four decimal places, twice as many as the root.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A sum under the root",
+      "text": "A root sign works like parentheses. √(324 + 1,600) = √1,924, and that is not 18 + 40. First add, then take the root. Another one: √(1,600 + 900) = √2,500 = 50, not 40 + 30.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Several roots",
+      "text": "√400 + √2,500 × √1,600 = 20 + 50 × 40 = 20 + 2,000 = 2,020. Find each root, then multiply before you add.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: From a square to a rectangle",
+      "text": "A square has an area of 1,600 square units. A rectangle has the same perimeter and is 25 units wide. How large is its area?\n1. The side of the square is √1,600 = 40 units.\n2. Its perimeter is 4 × 40 = 160 units.\n3. Length and width of the rectangle make half of that, 80 units. So the length is 80 − 25 = 55 units.\n4. The area is 25 × 55 = **1,375** square units.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The square root is not half of the number. And √(a + b) is not √a + √b.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Multiply your result by itself. Do you get the number under the root?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Think of square numbers: 11² = 121, 12² = 144, 13² = 169, 15² = 225, 20² = 400, 25² = 625.\n- Fraction: two roots. Decimal: half as many places.\n- First work under the root, then take the root.",
+      "kind": "sum"
     }
   ],
   "sets": [

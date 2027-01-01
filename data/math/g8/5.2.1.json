@@ -6,12 +6,92 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Find the point on both lines",
-      "text": "Every point of a line solves its equation. So the point where two lines cross solves both. To solve a system by graphing, draw both lines: start at the y-intercept, and use the slope to find the next points. For ax + by = c, find the points on the axes: put in y = 0, then x = 0. Read x first, then y. If the point is between the grid lines, use the graph to see about where it is, and test the pair in both equations."
+      "heading": "Draw both lines",
+      "text": "Every point of a line solves its equation. So the point where the two lines cross solves both. That is how you solve a system by **graphing**."
     },
     {
-      "heading": "Example",
-      "text": "y = 50x + 100 and y = −50x + 1,300 cross at **(12, 700)**. Test it: 600 + 100 = 700, and −600 + 1,300 = 700."
+      "heading": "Example 1: Read the solution",
+      "text": "In the picture, the lines cross 3 to the right and 1 up. So the solution is x = 3 and y = 1. Always write x first.",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 3,
+        "pts": [],
+        "lns": [
+          {
+            "p": [
+              [
+                0,
+                -2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            "n": "A"
+          },
+          {
+            "p": [
+              [
+                0,
+                2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            "n": "B"
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: Draw a line",
+      "text": "y = 2x − 5. Start on the y-axis at −5. The slope 2 means: 1 to the right and 2 up. Mark this point, and draw the line.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A slope with a fraction",
+      "text": "y = −3/4 x + 10. Start at 10. Go 4 to the right and 3 down. Do not go 3 to the right and 4 down!",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: From ax + by = c",
+      "text": "5x − 4y = 40. For y = 0, 5x = 40, so x = 8. For x = 0, −4y = 40, so y = −10. Draw the line through (8, 0) and (0, −10).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Between the grid lines",
+      "text": "Sometimes the lines cross between two grid lines, such as at x = 2.5. Then a drawing is not exact. Test the numbers in both equations.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Test what you read",
+      "text": "You read (12, 7) for y = x − 5 and y = −2x + 31. 12 − 5 = 7 is true, and −24 + 31 = 7 is true, too. The reading is right.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Lines given by points",
+      "text": "A goes through (0, 20) and (2, 50). B goes through (0, 64) and (2, 72). Where do they cross?\n1. A: 30 up for 2 across, so the slope is 15: y = 15x + 20.\n2. B: 8 up for 2 across, so the slope is 4: y = 4x + 64.\n3. At the crossing point, both have the same y: 15x + 20 = 4x + 64. So 11x = 44 and x = 4.\n4. y = 15 × 4 + 20 = 80. They cross at **(4, 80)**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The point where a line crosses the y-axis is only its start. It is not the solution of the system.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put the point into both equations. Your eyes can be a little wrong, but a calculation is exact.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- The crossing point is the solution.\n- y-intercept first, then the slope.\n- Always test in both equations.",
+      "kind": "sum"
     }
   ],
   "sets": [

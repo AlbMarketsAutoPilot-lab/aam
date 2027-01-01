@@ -30,7 +30,7 @@ export const nu: typeof nu6 = (r, l, q, v, cands, why, o = {}) => {
   return tq(l, q, F(v), [...best, ...side(true, 6).filter((c) => !best.includes(c))].map(([x, t]): TCand => [F(x), t]), why, o.ex);
 };
 
-const C = (id: string, intro: GkChapter["intro"], quiz: GkChapter["quiz"]): GkChapter => ({ ...C6(id, intro, quiz), id: `g8-${id}` });
+export const C = (id: string, intro: GkChapter["intro"], quiz: GkChapter["quiz"]): GkChapter => ({ ...C6(id, intro, quiz), id: `g8-${id}` });
 export const makers = <T extends string>(quiz: Record<T, GkChapter["quiz"]>, intro: Record<T, IntroPart[]>) => makers6(quiz, intro, C);
 
 // ---- texts ----

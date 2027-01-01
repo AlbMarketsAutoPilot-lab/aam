@@ -6,12 +6,71 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "The change of y over the change of x",
-      "text": "For the slope of a line through two points, subtract the y-coordinates: this is the rise. Subtract the x-coordinates in the same order: this is the run. Then divide the rise by the run. Subtracting a negative number means adding. If the two y-coordinates are equal, the line is horizontal, and its slope is 0. If the two x-coordinates are equal, the line is vertical: the run is 0, and the slope is undefined."
+      "heading": "The slope from two points",
+      "text": "For two points of a line, you do not need a picture. The rise is the difference of the y-coordinates. The run is the difference of the x-coordinates.\nSlope = (second y − first y) ÷ (second x − first x)"
     },
     {
-      "heading": "Example",
-      "text": "(100, 300) and (120, 1,120): the rise is 1,120 − 300 = 820, and the run is 120 − 100 = 20. The slope is **41**."
+      "heading": "Example 1: Two positive points",
+      "text": "(14, 9) and (20, 33). The rise is 33 − 9 = 24, and the run is 20 − 14 = 6. The slope is 24 ÷ 6 = 4.",
+      "kind": "example",
+      "pic": {
+        "kind": "rtab",
+        "heads": [
+          "x",
+          "y"
+        ],
+        "rows": [
+          [
+            "14",
+            "20"
+          ],
+          [
+            "9",
+            "33"
+          ]
+        ],
+        "xy": true
+      }
+    },
+    {
+      "heading": "Example 2: Negative numbers",
+      "text": "(−5, 12) and (7, −8). The rise is −8 − 12 = −20. The run is 7 − (−5) = 12: subtracting −5 is adding 5. The slope is −20/12 = −5/3.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The order",
+      "text": "You may start with the other point. But then start with it for both: 12 − (−8) = 20 and −5 − 7 = −12. The slope is 20/(−12) = −5/3, the same as before.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Flat and vertical lines",
+      "text": "- (−3, 8) and (11, 8): the rise is 0. The line is horizontal, and its slope is 0.\n- (8, −3) and (8, 11): the run is 0. The line is vertical. You cannot divide by 0, so the slope is undefined.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Fractions",
+      "text": "(1/2, −3) and (3/4, 4). The rise is 4 − (−3) = 7. The run is 3/4 − 1/2 = 1/4. The slope is 7 ÷ 1/4 = 7 × 4 = **28**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: The steepest side",
+      "text": "A triangle has the corners A (−10, −2), B (10, 3) and C (13, −12). What is the slope of its steepest side?\n1. AB: the rise is 5, the run is 20. The slope is 1/4.\n2. BC: the rise is −15, the run is 3. The slope is −5.\n3. CA: the rise is 10 from C to A, and the run is −23. The slope is −10/23.\n4. For the steepness, compare without the signs: 5 is the greatest. So the slope of the steepest side is −5. Keep its sign in the answer!",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not mix the coordinates: y minus y, x minus x. And use the same order on top and below.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Imagine the two points. Does the line go up from left to right? Then the slope is positive.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Rise: difference of y. Run: difference of x. Same order.\n- Rise 0: slope 0. Run 0: undefined.\n- Steeper means: greater without the sign.",
+      "kind": "sum"
     }
   ],
   "sets": [

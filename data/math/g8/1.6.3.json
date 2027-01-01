@@ -7,11 +7,52 @@
   "intro": [
     {
       "heading": "A power of a power",
-      "text": "If a power is raised to another power, its factors are repeated: keep the base and multiply the exponents. Do not mix this up with a product of two powers, where the exponents are added. If both come together, first multiply, then add. If the base is itself a power, such as 9 = 3², multiply all the exponents. If a product stands in parentheses, every factor gets the outer exponent."
+      "text": "(20³)⁴ means: use 20³ as a factor four times. 20³ × 20³ × 20³ × 20³ has 3 + 3 + 3 + 3 = 12 factors 20. So (20³)⁴ = **20¹²**.\nThe rule: **keep the base, and multiply the exponents.**"
     },
     {
-      "heading": "Example",
-      "text": "(20³)⁵ means five times three factors 20, so it is **20¹⁵**. And (20³)⁵ × 20⁴ is **20¹⁹**. (20³ × 11)⁵ is 20¹⁵ × 11⁵."
+      "heading": "Example 1: A negative base",
+      "text": "((−20)³)⁵ = **(−20)¹⁵**, because 3 × 5 = 15.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: With one more factor",
+      "text": "(20³)⁵ × 20⁴: first multiply, 3 × 5 = 15. Then add, 15 + 4 = 19. So it is **20¹⁹**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A missing exponent",
+      "text": "(20ⁿ)³ = 20³³: 3n = 33, so n = 11. And (20²)ⁿ × 20⁵ = 20³¹: 2n + 5 = 31, so 2n = 26 and n = 13.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Another base",
+      "text": "Write (400³)⁵ as a power of 20. 400 = 20², so multiply all three exponents: 2 × 3 × 5 = 30. It is **20³⁰**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A product in parentheses",
+      "text": "(20³ × 11)⁵: every factor gets the outer exponent. That makes **20¹⁵ × 11⁵**. The bases 20 and 11 stay apart.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Two bases and a missing exponent",
+      "text": "Find n: (64ⁿ)² × 128³ = 2⁶⁹.\n1. 64 = 2⁶, so (64ⁿ)² has the exponent 6 × n × 2 = 12n.\n2. 128 = 2⁷, so 128³ = 2²¹.\n3. The exponents: 12n + 21 = 69.\n4. 12n = 48, so n = **4**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Two rules are easy to mix up:\n- 20³ × 20⁴: a product, so add. It is 20⁷.\n- (20³)⁴: a power of a power, so multiply. It is 20¹².",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Try small numbers: (2²)³ = 4³ = 64, and 2⁶ = 64. It fits.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Power of a power: multiply the exponents.\n- In a product in parentheses, every factor gets the exponent.\n- Write numbers such as 8, 9, 16 or 25 as powers first.",
+      "kind": "sum"
     }
   ],
   "sets": [

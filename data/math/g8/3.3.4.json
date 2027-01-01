@@ -7,11 +7,91 @@
   "intro": [
     {
       "heading": "How fast does it change?",
-      "text": "The rate of change says how much y changes for each 1 of x: for each hour, minute or week. In a graph it is the slope. Take two clear points of the line. Read the numbers at the axes, and divide the change of y by the change of x. If the line goes down, the rate is negative. The steeper the line, the faster the change. A graph with several parts has a rate for each part. The value at the start is not the rate."
+      "text": "The graph of a story often is a line. Its slope has a meaning: it is the **rate of change**. It tells how much y changes in 1 hour, in 1 minute or in 1 week."
     },
     {
-      "heading": "Example",
-      "text": "A line goes from (0, 7,000) to (20, 1,000). y changes by −6,000 in 20 hours, so the rate is −6,000 ÷ 20 = **−300** per hour."
+      "heading": "Example 1: A line that goes up",
+      "text": "The picture shows the pages from a printer. At 0 minutes, 120 pages are there. After 4 minutes, there are 360 pages. The change is 240 in 4 minutes. 240 ÷ 4 = 60. The rate is 60 pages per minute.",
+      "kind": "example",
+      "pic": {
+        "kind": "plane",
+        "x": 6,
+        "y": 6,
+        "sx": 2,
+        "sy": 120,
+        "lns": [
+          {
+            "p": [
+              [
+                0,
+                120
+              ],
+              [
+                2,
+                240
+              ],
+              [
+                4,
+                360
+              ],
+              [
+                6,
+                480
+              ],
+              [
+                8,
+                600
+              ],
+              [
+                10,
+                720
+              ]
+            ]
+          }
+        ],
+        "xl": "minutes",
+        "yl": "pages"
+      }
+    },
+    {
+      "heading": "Example 2: A line that goes down",
+      "text": "A card has $96. After 8 weeks, there are $0 left. The change is −96 in 8 weeks, so −12 per week. The minus sign says that it gets less.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Two lines in one picture",
+      "text": "The steeper line changes faster. To find out by how much, find both rates and subtract them. If one line gains 75 in an hour and the other one 48, the difference is 27 per hour.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A line with parts",
+      "text": "Some graphs are steep first and flat later. Then the rate is different in each part. Steep means a great change, flat means a small one, and level means no change at all.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Far beyond the picture",
+      "text": "A tank starts with 120 liters and gets 60 liters per minute. After 30 minutes: 120 + 30 × 60 = 120 + 1,800 = 1,920 liters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: The rate changes later",
+      "text": "The tank of Example 5 fills up like this until minute 25. Then a second hose helps, and the rate is twice as great. How many liters are there after 40 minutes?\n1. In the first 25 minutes: 25 × 60 = 1,500 liters.\n2. Then the rate is 120 liters per minute. 40 − 25 = 15 minutes are left: 15 × 120 = 1,800 liters.\n3. Together with the start: 120 + 1,500 + 1,800 = **3,420 liters**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The value at the start is not the rate. Take the start away before you divide.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Take another point of the line. Start plus rate times time must give its height.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Rate of change: change of y divided by change of x.\n- Line goes down: the rate is negative.\n- Look at the numbers at both axes.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -368,11 +448,91 @@
     "intro": [
       {
         "heading": "How fast does it change?",
-        "text": "The rate of change says how much y changes for each 1 of x: for each hour, minute or week. In a graph it is the slope. Take two clear points of the line. Read the numbers at the axes, and divide the change of y by the change of x. If the line goes down, the rate is negative. The steeper the line, the faster the change. A graph with several parts has a rate for each part. The value at the start is not the rate."
+        "text": "The graph of a story often is a line. Its slope has a meaning: it is the **rate of change**. It tells how much y changes in 1 hour, in 1 minute or in 1 week."
       },
       {
-        "heading": "Example",
-        "text": "A line goes from (0, 7,000) to (20, 1,000). y changes by −6,000 in 20 hours, so the rate is −6,000 ÷ 20 = **−300** per hour."
+        "heading": "Example 1: A line that goes up",
+        "text": "The picture shows the pages from a printer. At 0 minutes, 120 pages are there. After 4 minutes, there are 360 pages. The change is 240 in 4 minutes. 240 ÷ 4 = 60. The rate is 60 pages per minute.",
+        "kind": "example",
+        "pic": {
+          "kind": "plane",
+          "x": 6,
+          "y": 6,
+          "sx": 2,
+          "sy": 120,
+          "lns": [
+            {
+              "p": [
+                [
+                  0,
+                  120
+                ],
+                [
+                  2,
+                  240
+                ],
+                [
+                  4,
+                  360
+                ],
+                [
+                  6,
+                  480
+                ],
+                [
+                  8,
+                  600
+                ],
+                [
+                  10,
+                  720
+                ]
+              ]
+            }
+          ],
+          "xl": "minutes",
+          "yl": "pages"
+        }
+      },
+      {
+        "heading": "Example 2: A line that goes down",
+        "text": "A card has $96. After 8 weeks, there are $0 left. The change is −96 in 8 weeks, so −12 per week. The minus sign says that it gets less.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: Two lines in one picture",
+        "text": "The steeper line changes faster. To find out by how much, find both rates and subtract them. If one line gains 75 in an hour and the other one 48, the difference is 27 per hour.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: A line with parts",
+        "text": "Some graphs are steep first and flat later. Then the rate is different in each part. Steep means a great change, flat means a small one, and level means no change at all.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: Far beyond the picture",
+        "text": "A tank starts with 30 gallons and gets 15 gallons per minute. After 30 minutes: 30 + 30 × 15 = 30 + 450 = 480 gallons.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 6: The rate changes later",
+        "text": "The tank of Example 5 fills up like this until minute 25. Then a second hose helps, and the rate is twice as great. How many gallons are there after 40 minutes?\n1. In the first 25 minutes: 25 × 15 = 375 gallons.\n2. Then the rate is 30 gallons per minute. 40 − 25 = 15 minutes are left: 15 × 30 = 450 gallons.\n3. Together with the start: 30 + 375 + 450 = **855 gallons**.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "The value at the start is not the rate. Take the start away before you divide.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Take another point of the line. Start plus rate times time must give its height.",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Rate of change: change of y divided by change of x.\n- Line goes down: the rate is negative.\n- Look at the numbers at both axes.",
+        "kind": "sum"
       }
     ],
     "sets": [
@@ -531,41 +691,57 @@
           {
             "level": "medium",
             "points": 3,
-            "question": "Lines A and B, in inches: which one changes faster?",
-            "answer": "B, by 1 per hour",
+            "question": "Lines A and B, in feet: which one changes faster?",
+            "answer": "A, by 10 per second",
             "wrong": [
               {
-                "option": "B, by 7 per hour",
-                "text": "Subtract the two rates, do not add them. A changes by 3 per hour, and B by 4: the difference is 1."
+                "option": "B, by 40 per second",
+                "text": "That compares the starts, not the changes. A changes by 20 per second, and B by 10: the difference is 10."
               },
               {
-                "option": "A, by 2 per hour",
-                "text": "That compares the starts, not the changes. A changes by 3 per hour, and B by 4: the difference is 1."
+                "option": "A, by 30 per second",
+                "text": "Subtract the two rates, do not add them. A changes by 20 per second, and B by 10: the difference is 10."
               },
               {
-                "option": "A, by 1 per hour",
-                "text": "A changes by 3 per hour, and B by 4. A changes by 3 per hour, and B by 4: the difference is 1."
+                "option": "B, by 10 per second",
+                "text": "A changes by 20 per second, and B by 10. A changes by 20 per second, and B by 10: the difference is 10."
               }
             ],
-            "right": "B, by 1 per hour. A changes by 3 per hour, and B by 4: the difference is 1.",
+            "right": "A, by 10 per second. A changes by 20 per second, and B by 10: the difference is 10.",
             "pic": {
               "kind": "plane",
               "x": 6,
               "y": 6,
-              "sy": 2,
+              "sy": 20,
               "lns": [
                 {
                   "p": [
                     [
                       0,
-                      12
+                      120
+                    ],
+                    [
+                      1,
+                      100
                     ],
                     [
                       2,
-                      6
+                      80
+                    ],
+                    [
+                      3,
+                      60
                     ],
                     [
                       4,
+                      40
+                    ],
+                    [
+                      5,
+                      20
+                    ],
+                    [
+                      6,
                       0
                     ]
                   ],
@@ -575,50 +751,53 @@
                   "p": [
                     [
                       0,
-                      10
-                    ],
-                    [
-                      1,
-                      6
+                      80
                     ],
                     [
                       2,
-                      2
+                      60
+                    ],
+                    [
+                      4,
+                      40
+                    ],
+                    [
+                      6,
+                      20
                     ]
                   ],
                   "n": "B"
                 }
               ],
-              "xl": "hours",
-              "yl": "inches"
+              "xl": "seconds",
+              "yl": "feet"
             }
           },
           {
             "level": "hard",
             "points": 6,
-            "question": "Money for a job. Where is the change per hour the smallest?",
-            "answer": "From 8 to 12 hours",
+            "question": "A plant grows. When does it change the slowest?",
+            "answer": "From 3 to 5 weeks",
             "wrong": [
               {
-                "option": "From 0 to 2 hours",
-                "text": "The change per hour is 10 there. The line is the least steep there: it changes by 5 per hour."
+                "option": "From 0 to 1 week",
+                "text": "The change per week is 8 there. The line is the least steep there: it changes by 2 per week."
               },
               {
-                "option": "From 2 to 6 hours",
-                "text": "The change per hour is 15 there. The line is the least steep there: it changes by 5 per hour."
+                "option": "From 1 to 3 weeks",
+                "text": "The change per week is 4 there. The line is the least steep there: it changes by 2 per week."
               },
               {
-                "option": "From 6 to 8 hours",
-                "text": "The change per hour is 10 there. The line is the least steep there: it changes by 5 per hour."
+                "option": "From 5 to 6 weeks",
+                "text": "The change per week is 4 there. The line is the least steep there: it changes by 2 per week."
               }
             ],
-            "right": "From 8 to 12 hours. The line is the least steep there: it changes by 5 per hour.",
+            "right": "From 3 to 5 weeks. The line is the least steep there: it changes by 2 per week.",
             "pic": {
               "kind": "plane",
               "x": 6,
               "y": 6,
-              "sx": 2,
-              "sy": 20,
+              "sy": 4,
               "lns": [
                 {
                   "p": [
@@ -627,73 +806,84 @@
                       0
                     ],
                     [
-                      2,
+                      1,
+                      8
+                    ],
+                    [
+                      3,
+                      16
+                    ],
+                    [
+                      5,
                       20
                     ],
                     [
                       6,
-                      80
-                    ],
-                    [
-                      8,
-                      100
-                    ],
-                    [
-                      12,
-                      120
+                      24
                     ]
                   ]
                 }
               ],
-              "xl": "hours",
-              "yl": "dollars"
+              "xl": "weeks",
+              "yl": "inches"
             }
           },
           {
             "level": "hard",
             "points": 6,
-            "question": "Money on a card. In how many weeks does it get to 0?",
-            "answer": "30",
+            "question": "Money for a job. How many dollars is it after 8 hours?",
+            "answer": "180",
             "wrong": [
               {
-                "option": "24",
-                "text": "Then 20 are left. It falls by 20 in 6 weeks. 100 ÷ 20 = 5 steps, and 5 × 6 = 30."
+                "option": "160",
+                "text": "The start, 20, is missing. It starts at 20 and changes by 20 in 1 hour: 20 + 8 × 20 = 180."
               },
               {
-                "option": "5",
-                "text": "That is the number of steps. Each one takes 6 weeks. It falls by 20 in 6 weeks. 100 ÷ 20 = 5 steps, and 5 × 6 = 30."
+                "option": "170",
+                "text": "That is 10 too little. It starts at 20 and changes by 20 in 1 hour: 20 + 8 × 20 = 180."
               },
               {
-                "option": "12",
-                "text": "The picture ends there, but it is not at 0 yet. It falls by 20 in 6 weeks. 100 ÷ 20 = 5 steps, and 5 × 6 = 30."
+                "option": "150",
+                "text": "That is 30 too little. It starts at 20 and changes by 20 in 1 hour: 20 + 8 × 20 = 180."
               }
             ],
-            "right": "30. It falls by 20 in 6 weeks. 100 ÷ 20 = 5 steps, and 5 × 6 = 30.",
+            "right": "180. It starts at 20 and changes by 20 in 1 hour: 20 + 8 × 20 = 180.",
             "pic": {
               "kind": "plane",
               "x": 6,
               "y": 6,
-              "sx": 2,
               "sy": 20,
               "lns": [
                 {
                   "p": [
                     [
                       0,
-                      100
+                      20
                     ],
                     [
-                      6,
+                      1,
+                      40
+                    ],
+                    [
+                      2,
+                      60
+                    ],
+                    [
+                      3,
                       80
                     ],
                     [
-                      12,
-                      60
+                      4,
+                      100
+                    ],
+                    [
+                      5,
+                      120
                     ]
                   ]
                 }
               ],
-              "xl": "weeks",
+              "xl": "hours",
               "yl": "dollars"
             }
           }

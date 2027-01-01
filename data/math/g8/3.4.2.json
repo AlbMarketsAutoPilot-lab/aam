@@ -6,12 +6,75 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "From the table to y = mx + b",
-      "text": "A table of a linear function has the same rate of change everywhere. Take two columns: divide the change of y by the change of x. That is m. If there is a column for x = 0, its y is b. If not, take any column, and subtract m times x from y. Then test your function with another column. In a story, the letters may be others, such as h for hours: they stand for x and y in the same way."
+      "heading": "Find the rule behind a table",
+      "text": "A table of a linear function shows pairs (x, y). Two columns are enough to find y = mx + b. The others are good for checking."
     },
     {
-      "heading": "Example",
-      "text": "x: 100, 300; y: 5,000, 9,000. m = 4,000 ÷ 200 = 20. b = 5,000 − 2,000 = **3,000**, so y = 20x + 3,000."
+      "heading": "Example 1: The table has x = 0",
+      "text": "In the picture, y is 35 for x = 0. So b = 35. From x = 0 to x = 20, y grows by 260. 260 ÷ 20 = 13, so m = 13. The function is y = 13x + 35.",
+      "kind": "example",
+      "pic": {
+        "kind": "rtab",
+        "heads": [
+          "x",
+          "y"
+        ],
+        "rows": [
+          [
+            "0",
+            "20",
+            "30",
+            "70"
+          ],
+          [
+            "35",
+            "295",
+            "425",
+            "945"
+          ]
+        ],
+        "xy": true
+      }
+    },
+    {
+      "heading": "Example 2: Steps that are not equal",
+      "text": "x is 20, 30, 50 and y is 100, 210, 430. From 20 to 30: 110 ÷ 10 = 11. From 30 to 50: 220 ÷ 20 = 11. The slope is the same in both steps: m = 11.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The table has no x = 0",
+      "text": "Go on with Example 2. 100 = 11 × 20 + b, so 100 = 220 + b, and b = −120. The function is y = 11x − 120.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Other letters",
+      "text": "A table has the hours h and the cost C. For 20 hours it is $950, and for 30 hours $1,370. The change is 420 for 10 hours, so 42 for one. At the start: 950 − 840 = 110. So C = 42h + 110.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Go on with the table",
+      "text": "y = 13x + 35. What is y for x = 200? 2,600 + 35 = 2,635. You do not need all the columns in between.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A second line from the first one",
+      "text": "The table in the picture shows line A. Line B has the same y-intercept, but its slope is twice as great. What is y on line B for x = 50?\n1. Line A is y = 13x + 35.\n2. Line B has the slope 26 and the same b: y = 26x + 35.\n3. For x = 50: 1,300 + 35 = **1,335**.\nBe careful: y itself is not twice as great. On line A, it is 685.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Divide the change of y by the change of x, not the other way around. And do not take a y of the table as b if its x is not 0.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Test your function with a column you did not use.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Slope: change of y divided by change of x.\n- y-intercept: the y for x = 0, or go back to it.\n- One more column is your check.",
+      "kind": "sum"
     }
   ],
   "sets": [

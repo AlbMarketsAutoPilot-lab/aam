@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "Make one letter disappear",
-      "text": "You may add two equations, or subtract one from the other: left side and right side. If the numbers in front of a letter are opposite, such as 3 and −3, adding makes this letter disappear. If they are equal, subtract. If they do not fit yet, multiply every term of one equation, or of both, by a number. Then solve for the letter that is left, and find the other one. If both letters disappear, look at what is left: 0 = 0 is always true, and 0 = 7 never."
+      "text": "You may add two equations, left side to left side and right side to right side. You may also subtract one from the other. If one letter disappears, the rest is easy. This is called **elimination**."
     },
     {
-      "heading": "Example",
-      "text": "20x + 30y = 800 and 10x − 30y = 100. Add them: 30x = 900, so x = 30. Then 600 + 30y = 800, and y is **20/3**."
+      "heading": "Example 1: Add",
+      "text": "A: 12x + 5y = 185 and B: 3x − 5y = −35. The numbers of y are opposite. Add: 15x = 150, so x = 10. Put it into A: 120 + 5y = 185, so 5y = 65 and y = 13.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Subtract",
+      "text": "A: 12x + 4y = 176 and B: 12x + 7y = 218. The numbers of x are equal. Subtract A from B: 3y = 42, so y = 14. Then 12x + 56 = 176, and x = 10.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Multiply first",
+      "text": "A: 11x + 2y = 142 and B: 15x − 8y = 22. Multiply A by 4: 44x + 8y = 568. Add B: 59x = 590, so x = 10. Then 2y = 142 − 110 = 32 and y = 16.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Multiply both",
+      "text": "A: 3x + 10y = 156 and B: 2x + 15y = 194. Multiply A by 3 and B by 2: 9x + 30y = 468 and 4x + 30y = 388. Subtract: 5x = 80 and x = 16. Then 10y = 156 − 48 = 108, and y = 10.8.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Multiply everything",
+      "text": "4 × (11x + 2y = 142) also changes the right side: 4 × 142 = 568. Never forget it.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Both letters disappear",
+      "text": "If you get 0 = 25, the system has no solution. If you get 0 = 0, it has infinitely many.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Missing numbers",
+      "text": "ax + by = 62 and ax − by = −2 have the solution (10, 4). What are a and b?\n1. Add both: 2ax = 60, so ax = 30. With x = 10, a = 3.\n2. Subtract the second one: 2by = 64, so by = 32. With y = 4, b = 8.\n3. Test it: 3 × 10 + 8 × 4 = 30 + 32 = 62. So **a = 3 and b = 8**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Take care with a minus: −4y − (−4y) = 0, but −4y + (−4y) = −8y.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Equal numbers with equal signs: subtract. Opposite numbers: add.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Make the numbers of one letter equal or opposite.\n- Add or subtract both sides.\n- Find the second letter and test.",
+      "kind": "sum"
     }
   ],
   "sets": [

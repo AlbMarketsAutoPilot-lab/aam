@@ -6,12 +6,92 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Cross, parallel or the same",
-      "text": "The graph shows how many solutions a system has. Lines that cross have one solution. Parallel lines have none. If both equations give the same line, there are infinitely many. Take care: lines can cross outside the picture. If two lines do not meet in the picture, compare their slopes. Only equal slopes make them parallel. If the slopes are different, the lines meet on the side where they come closer to each other. Two different straight lines never cross twice."
+      "heading": "See the number of solutions",
+      "text": "The graph of a system shows at once how many solutions it has."
     },
     {
-      "heading": "Example",
-      "text": "Line A goes through (0, 10) and (30, 70), line B through (0, 50) and (30, 110). Both rise by 60 for 30 to the right: the slopes are equal, so there is **no solution at all**."
+      "heading": "Example 1: The lines cross",
+      "text": "Lines with different slopes cross at exactly one point. So there is one solution, also if the crossing point is far outside the picture.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Parallel lines",
+      "text": "In the picture, both lines go up 1 for each 2 to the right. They never meet: no solution.",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 3,
+        "pts": [],
+        "lns": [
+          {
+            "p": [
+              [
+                -2,
+                0
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            "n": "A"
+          },
+          {
+            "p": [
+              [
+                -2,
+                -3
+              ],
+              [
+                2,
+                -1
+              ]
+            ],
+            "n": "B"
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Example 3: One line on top of the other",
+      "text": "y = 12x − 9 and 2y = 24x − 18 give the same line. Every point of it solves both equations: infinitely many solutions.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Decide without drawing",
+      "text": "15x + 3y = 21 means y = −5x + 7. And y = −5x − 11 has the same slope, but another y-intercept. So you would see two parallel lines.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A line through two points",
+      "text": "A has the slope 4. B goes through (0, 11) and (5, k). For which k are they parallel? B must also have the slope 4: 11 + 4 × 5 = 31. So k = 31.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Be careful with a small picture",
+      "text": "Slopes of 1/2 and 2/5 look nearly equal. In a small picture, the lines seem parallel. But 1/2 is not 2/5, so they cross somewhere.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Three lines",
+      "text": "A: y = 12x + 7, B: y = 12x − 15, C: y = −11x + 7. In how many points do two of these lines cross?\n1. A and B have equal slopes and different y-intercepts: they are parallel.\n2. A and C have different slopes: they cross once, at (0, 7).\n3. B and C have different slopes, too. They cross at another point, because (0, 7) is not on B.\n4. So there are **two points**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "\"I cannot see a crossing point\" does not mean that there is none. Compare the slopes!",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Write both equations as y = mx + b. The slopes tell you more than your eyes.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Cross: one solution.\n- Parallel: no solution.\n- The same line: infinitely many solutions.",
+      "kind": "sum"
     }
   ],
   "sets": [

@@ -6,12 +6,76 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Put in x, get y",
-      "text": "A linear function y = mx + b gives one y for every x. To complete its table, put in the x of the column: multiply it by m, and then add b. Use parentheses for a negative x. If y is given and x is missing, solve the equation: first undo + b, then divide by m. If the equation is not solved for y, put in the number for x and solve for y. At the end, check that the column fits the equation."
+      "heading": "From the rule to the table",
+      "text": "A **linear function** has the form y = mx + b. A table shows some of its pairs: x in the upper row, y in the lower row. To fill the table, put each x into the rule."
     },
     {
-      "heading": "Example",
-      "text": "y = 300x − 1,000: for x = 40, y is 12,000 − 1,000 = **11,000**. If y is 29,000, then 300x = 30,000 and x = 100."
+      "heading": "Example 1: Find y",
+      "text": "y = 12x + 35 and x = 20. First multiply: 12 × 20 = 240. Then add: 240 + 35 = 275. So y = 275.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A negative x",
+      "text": "y = 12x + 35 and x = −20. Now 12 × (−20) = −240, and −240 + 35 = −205. Use parentheses for a negative number.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A negative slope",
+      "text": "y = −11x + 50 and x = −30. Two negative factors give a positive product: −11 × (−30) = 330. Then 330 + 50 = 380.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A fraction as slope",
+      "text": "y = 3/8 x − 40 and x = 400. 3/8 of 400 is 150: divide by 8, then multiply by 3. 150 − 40 = 110.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Find x",
+      "text": "y = 12x + 35 and y = 515. Write the equation 12x + 35 = 515. Subtract 35: 12x = 480. Divide by 12: x = 40. Check it: 12 × 40 + 35 = 515.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Another form",
+      "text": "6x + 2y = 300 and x = 30. Put in x: 180 + 2y = 300. So 2y = 120, and y = 60.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: The slope is missing",
+      "text": "The table in the picture shows y = kx + 25. What is the missing y?\n1. One pair is complete: (20, 325). Put it in: 20k + 25 = 325.\n2. So 20k = 300 and k = 15.\n3. Now use the rule y = 15x + 25 for x = 60: 900 + 25 = **925**.",
+      "kind": "example",
+      "pic": {
+        "kind": "rtab",
+        "heads": [
+          "x",
+          "y"
+        ],
+        "rows": [
+          [
+            "20",
+            "60"
+          ],
+          [
+            "325",
+            "?"
+          ]
+        ],
+        "xy": true
+      }
+    },
+    {
+      "heading": "Watch out",
+      "text": "Only x is multiplied by the slope. The number b is added at the end, and it is not multiplied.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Do the y-values change in the right direction? With a positive slope, y must grow when x grows.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Find y: put in x, multiply, then add.\n- Find x: write an equation and solve it.\n- A complete pair helps you to find a missing slope.",
+      "kind": "sum"
     }
   ],
   "sets": [

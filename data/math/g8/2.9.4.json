@@ -6,12 +6,107 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Two points on the line",
-      "text": "To find the slope from a graph, choose two points where the line crosses the corners of the grid. Go from the left point to the right point: the run is the way to the right, and the rise is the way up or down. Divide the rise by the run. A line that goes down has a negative slope. A horizontal line has the slope 0. A vertical line has no run, so its slope is undefined. Look at the numbers at the axes before you count."
+      "heading": "Find the slope in the picture",
+      "text": "Choose two points where the line goes exactly through the corners of the grid. Go from the left point to the right one. Slope = rise ÷ run."
     },
     {
-      "heading": "Example",
-      "text": "A line goes through (20, 100) and (50, 12,730). The rise is 12,630 and the run is 30: the slope is **421**."
+      "heading": "Example 1: Up or down",
+      "text": "From (−1, −2) to (2, 3): the run is 3 and the rise is 5. The slope is 5/3. If the line goes down from left to right, the rise is negative, and so is the slope.",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 3,
+        "pts": [],
+        "lns": [
+          {
+            "p": [
+              [
+                -1,
+                -2
+              ],
+              [
+                2,
+                3
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: Horizontal and vertical lines",
+      "text": "- A horizontal line has the rise 0. Its slope is 0.\n- A vertical line has the run 0. You cannot divide by 0: its slope is undefined.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Different numbers at the axes",
+      "text": "The line goes through (0, 20) and (4, 50). Do not count the spaces. Use the numbers: the rise is 50 − 20 = 30, the run is 4. The slope is 30/4 = 15/2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Steeper lines and parallel lines",
+      "text": "Line A has the slope −3, line B the slope 5/2. Line A is steeper, because 3 is greater than 5/2. The sign only tells up or down. Parallel lines have the same slope.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: How much does y change?",
+      "text": "The slope is −3/4, and x grows by 60. Then y changes by −3/4 × 60 = **−45**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Two lines, far outside the picture",
+      "text": "Line A crosses the y-axis at −1 and has the slope 2. Line B crosses it at 2 and has the slope −1/2. For x = 18, how many units is line A above line B?\n1. Line A starts at −1 and changes by 2 × 18 = 36. It is at 35.\n2. Line B starts at 2 and changes by −1/2 × 18 = −9. It is at −7.\n3. The distance is 35 − (−7) = 42 units.\nBoth the slopes and the starts count.",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 3,
+        "pts": [],
+        "lns": [
+          {
+            "p": [
+              [
+                0,
+                -1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "n": "A"
+          },
+          {
+            "p": [
+              [
+                0,
+                2
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            "n": "B"
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Watch out",
+      "text": "The slope is not the run over the rise. And the y-intercept is not the slope.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Take two other points of the line. The slope must be the same.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Two good points, left to right.\n- Rise on top, run below.\n- Up: positive. Down: negative. Flat: 0. Vertical: undefined.",
+      "kind": "sum"
     }
   ],
   "sets": [

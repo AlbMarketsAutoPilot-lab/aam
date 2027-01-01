@@ -6,12 +6,101 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Look for the direction",
-      "text": "Look at the dots from left to right. If they rise, the association is positive: more of one goes with more of the other. If they fall, it is negative: more of one goes with less of the other. If they have no direction, there is no association. A group of dots close together is a cluster, and an empty part between dots is a gap. To count dots, find the number on its axis, and look only at the dots on the right side of it."
+      "heading": "What do the dots tell you?",
+      "text": "Do not look at one dot only. Look at all of them together, from left to right. If there is a pattern, the two things have an **association**."
     },
     {
-      "heading": "Example",
-      "text": "Older laptops cost less: the dots fall from (1, 900) to (8, 150). The association is **negative**. A cluster near (3, 650) shows many laptops of about 3 years."
+      "heading": "Example 1: Positive",
+      "text": "In the picture, the dots rise from left to right. More hours go with more pages. This is a **positive** association.",
+      "kind": "example",
+      "pic": {
+        "kind": "scat",
+        "nx": 7,
+        "ny": 6,
+        "sx": 10,
+        "sy": 10,
+        "pts": [
+          [
+            10,
+            14
+          ],
+          [
+            20,
+            22
+          ],
+          [
+            25,
+            21
+          ],
+          [
+            35,
+            33
+          ],
+          [
+            40,
+            32
+          ],
+          [
+            50,
+            43
+          ],
+          [
+            60,
+            47
+          ],
+          [
+            65,
+            56
+          ]
+        ],
+        "xl": "hours",
+        "yl": "pages"
+      }
+    },
+    {
+      "heading": "Example 2: Negative",
+      "text": "The dots fall from left to right: older phones go with lower prices. This is a **negative** association.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: No association",
+      "text": "The dots are everywhere, without any direction: the number of letters in a name and the points in a test. One does not help to predict the other.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: First up, then down",
+      "text": "The height of a ball over the time rises at first and falls later. There is a pattern, but no single direction.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Gaps and groups",
+      "text": "Sometimes there is an empty part between the dots: a **gap**. If no dot stands between 30 and 45 hours, the gap goes from 30 to 45. Dots that stand close together are a group, or a cluster.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Count the dots",
+      "text": "\"Over 30 hours and over 25 pages\" is one corner of the plot. Draw an upright line at 30 and a level line at 25. Count only the dots to the right of the first line and above the second one. In the picture, that is five dots.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: A percent of some of the dots",
+      "text": "In the picture, which percent of the dots with fewer than 30 hours show more than 20 pages?\n1. First take only the dots with fewer than 30 hours. These are 3 dots: (10, 14), (20, 22) and (25, 21). They are the whole.\n2. Two of them are above 20 pages.\n3. 2 of 3 are 2/3, or about **67%**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "An association does not say that one thing causes the other. It only says that they go together.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Say a sentence: \"More … mostly goes with more …\" or \"with less …\". Does it fit the dots?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Rise: positive. Fall: negative. No direction: no association.\n- A gap is a part without dots.\n- For a percent, first find out what the whole is.",
+      "kind": "sum"
     }
   ],
   "sets": [

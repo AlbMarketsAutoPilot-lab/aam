@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "Choose the easy way",
-      "text": "All methods give the same solution, so look first. Do both equations say y = …? Then set the two right sides equal. Does one letter stand alone? Use substitution. Are there equal or opposite numbers in front of a letter? Add or subtract. Are there fractions? Multiply by a common denominator first. Sometimes you do not even need x and y: adding the equations can give x + y at once. Test the pair in both equations, whatever way you took."
+      "text": "Graphing, substitution and elimination all give the same solution. Look at the system first, and take the easiest way."
     },
     {
-      "heading": "Example",
-      "text": "30x + 20y = 700 and 20x + 30y = 800. Add them: 50x + 50y = 1,500, so x + y is **30**. You did not need x and y."
+      "heading": "Example 1: Two times y = …",
+      "text": "y = 12x − 30 and y = 7x + 45. Both right sides are y, so they are equal: 12x − 30 = 7x + 45. So 5x = 75, x = 15 and y = 150.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: One letter stands alone",
+      "text": "y = 12x − 30 and 5x + 2y = 172. Use substitution: 5x + 2(12x − 30) = 172. So 29x = 232, x = 8 and y = 66.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Equal or opposite numbers",
+      "text": "12x + 7y = 190 and 12x − 7y = 50. Use elimination. Add: 24x = 240, so x = 10. Then 7y = 70 and y = 10.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Clear the fractions",
+      "text": "1/4 x + 1/10 y = 7. Multiply every part by 20, because 4 and 10 both go into 20: 5x + 2y = 140. Now it is easy to use.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Sum or difference only",
+      "text": "7x + 4y = 150 and 4x + 7y = 125. Add: 11x + 11y = 275, so x + y = 25. Subtract: 3x − 3y = 25. You do not always need x and y alone.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A third line",
+      "text": "The lines y = 3x − 25 and y = x + 5 meet at (15, 20). Is this point on 2x + ky = 130, too? 30 + 20k = 130, so it is for k = 5.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: A triangle between lines",
+      "text": "A: y = 3x + 10 and B: y = −2x + 60. These two lines and the y-axis make a triangle. How large is its area?\n1. On the y-axis, the lines are at 10 and at 60. So this side is 50 long.\n2. The lines meet where 3x + 10 = −2x + 60. So 5x = 50 and x = 10.\n3. The point is 10 away from the y-axis. That is the height of the triangle.\n4. The area is 50 × 10 ÷ 2 = **250 square units**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Multiply every part of the equation, also the right side and the parts without a fraction.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put the pair into both equations as they were at the start.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- y = … two times: set them equal.\n- One letter alone: substitution.\n- Equal or opposite numbers: elimination.",
+      "kind": "sum"
     }
   ],
   "sets": [

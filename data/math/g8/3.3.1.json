@@ -6,12 +6,80 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Slope and start, side by side",
-      "text": "Two linear functions can be shown in different ways: a table, a graph, an equation, words. To compare them, find the slope and the y-intercept of each one. In an equation y = mx + b, read both. In a table or from two points, divide the change of y by the change of x. In a graph, use two clear points. In a story, the slope is the change for 1 more, and the start is the y-intercept. Then compare the same thing in both."
+      "heading": "Two functions, two different forms",
+      "text": "One function can be a table, another one an equation, a graph, or two points. To compare them, find the same thing for both: the **slope** or the **y-intercept**."
     },
     {
-      "heading": "Example",
-      "text": "A: y = 120x + 50. B goes through (0, 90) and (10, 1,090), so its slope is 100. A grows faster, by **20** for each 1 of x, but B starts higher."
+      "heading": "Example 1: The slope from a table",
+      "text": "A is the table in the picture. From x = 20 to x = 30, y grows by 140. 140 ÷ 10 = 14. The slope of A is 14.",
+      "kind": "example",
+      "pic": {
+        "kind": "rtab",
+        "heads": [
+          "x",
+          "y"
+        ],
+        "rows": [
+          [
+            "0",
+            "20",
+            "30",
+            "50"
+          ],
+          [
+            "25",
+            "305",
+            "445",
+            "725"
+          ]
+        ],
+        "xy": true
+      }
+    },
+    {
+      "heading": "Example 2: The slope from an equation",
+      "text": "B is y = 12x + 90. The number before x is the slope: 12. So A grows faster than B, because 14 is greater than 12.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The y-intercept",
+      "text": "Which one is higher for x = 0? B has 90. A has 25 in its table. So B starts higher, and A grows faster.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Two points",
+      "text": "C goes through (10, 80) and (30, 400). The rise is 320, and the run is 20. 320 ÷ 20 = 16. So the slope of C is 16, the greatest of the three.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Negative slopes",
+      "text": "−13 is less than −11. So y = −13x has a smaller slope than y = −11x. But it falls faster!",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Where are they equal?",
+      "text": "A is y = 14x + 25, and B is y = 12x + 90. Set them equal: 14x + 25 = 12x + 90. So 2x = 65, and x = 32.5.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: How much greater?",
+      "text": "A is the table in the picture. B goes through (0, 40) and (10, 150). How much greater is A than B for x = 100?\n1. A has the slope 14 and starts at 25. For x = 100: 1,400 + 25 = 1,425.\n2. B has the slope 110 ÷ 10 = 11 and starts at 40. For x = 100: 1,100 + 40 = 1,140.\n3. The difference is 1,425 − 1,140 = **285**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A function that starts higher does not have to grow faster. Look at the question: does it ask for the slope, for the start, or for a value?",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Find the y-values of both functions for one more x. Do they fit your answer?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Table: change of y divided by change of x.\n- Equation y = mx + b: m is the slope, b the y-intercept.\n- Compare the same thing in both functions.",
+      "kind": "sum"
     }
   ],
   "sets": [

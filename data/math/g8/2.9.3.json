@@ -6,12 +6,88 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Read b, then find m",
-      "text": "To write the equation of a line, first look where it crosses the y-axis: this number is b. Then find a second point that you can read well. From the first point, count the way to the right, the run, and the way up or down, the rise. The rise divided by the run is the slope m. If the line goes down, m is negative. Put both numbers into y = mx + b. Lines with the same slope never meet: only b is different."
+      "heading": "Read the line, write the equation",
+      "text": "Now go the other way: you see the line and look for y = mx + b. Read b first, then find m."
     },
     {
-      "heading": "Example",
-      "text": "A line crosses the y-axis at 70 and goes through (30, 1,270). The rise is 1,200, so m = 40 and **y = 40x + 70**."
+      "heading": "Example 1: A line that goes up",
+      "text": "The line crosses the y-axis at −1, so b = −1. From (0, −1), go to (3, 1): 3 to the right, 2 up. So m = 2/3. The equation is y = 2/3 x − 1.",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 3,
+        "pts": [],
+        "lns": [
+          {
+            "p": [
+              [
+                0,
+                -1
+              ],
+              [
+                3,
+                1
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: A line that goes down",
+      "text": "The line crosses the y-axis at 2. From (0, 2), go to (4, −1): 4 to the right, 3 down. So m = −3/4, and y = −3/4 x + 2.",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 3,
+        "pts": [],
+        "lns": [
+          {
+            "p": [
+              [
+                0,
+                2
+              ],
+              [
+                4,
+                -1
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Example 3: Large numbers at the axes",
+      "text": "The line of a story starts at (0, 40) and goes through (3, 100). The start is 40. In 3 weeks, it changes by 60, so by 20 each week. With the letters of the story: d = 20w + 40.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Move a line",
+      "text": "The line y = −3/4 x + 2 is moved and now goes through (0, 18). Its slope stays the same. Only b changes: y = −3/4 x + 18.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A point far outside the picture",
+      "text": "The line y = 1/2 x − 2 goes on. For which x is y = 15? You cannot read it in the picture, but the equation knows it.\n1. Put 15 in for y: 15 = 1/2 x − 2.\n2. Add 2: 17 = 1/2 x.\n3. Multiply by 2: **x = 34**.\nSo the steps are: read b and m, write the equation, put y in, solve for x.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not switch the two numbers. b stands alone, and m stands in front of x. In Example 1, y = −x + 2/3 would be a different line.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Choose a third point of the line in the picture. Put its x into your equation. Do you get its y?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- b: where the line crosses the y-axis.\n- m: rise over run between two points that you can read well.\n- With the equation, you can find every point of the line.",
+      "kind": "sum"
     }
   ],
   "sets": [

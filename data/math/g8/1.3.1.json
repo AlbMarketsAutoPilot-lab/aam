@@ -6,12 +6,58 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Between two square numbers",
-      "text": "To estimate a square root, find the square numbers just below and just above the number. The root lies between their roots. The nearer square number shows the nearest whole number. For the nearest tenth, square two tenths next to each other and see which square is nearer. With a factor in front, bring it under the root first: multiply the number by the square of the factor."
+      "heading": "Between which two numbers is the root?",
+      "text": "√230 is irrational, so you cannot write it exactly as a decimal. But you can find out about how large it is. Look for the square numbers on both sides."
     },
     {
-      "heading": "Example",
-      "text": "√1,000 is between 31 and 32, because 31² = 961 and 32² = 1,024. It is nearer to 32. And 7√41 = √2,009, because 7² is 49 and 49 times 41 is 2,009. So 7√41 is between **44 and 45**."
+      "heading": "Example 1: Two whole numbers in a row",
+      "text": "Where is √1,000?\n1. 31² = 961 and 32² = 1,024.\n2. 1,000 lies between 961 and 1,024.\n3. So √1,000 is between **31 and 32**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: The nearest whole number",
+      "text": "1,000 is 39 more than 961, but only 24 less than 1,024. It is nearer to 1,024, so √1,000 is about **32**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The nearest tenth",
+      "text": "Round √1,000 to the nearest tenth. Try: 31.6² = 998.56 and 31.7² = 1,004.89. 1,000 is nearer to 998.56, so √1,000 is about **31.6**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Half steps",
+      "text": "Which root lies between 30.5 and 31? Square both: 30.5² = 930.25 and 31² = 961. So √950 fits, but √925 and √970 do not.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A factor in front",
+      "text": "20√3 means 20 × √3. Bring the 20 under the root: 20√3 = √400 × √3 = √1,200. 34² = 1,156 and 35² = 1,225, so 20√3 is between 34 and 35.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: The largest square",
+      "text": "You have 1,000 square tiles and lay the largest square possible. √1,000 is between 31 and 32, so 31 tiles are in a row. That takes 961 tiles, and 39 are left over.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Two roots together",
+      "text": "Between which two whole numbers in a row is √200 + √300?\n1. √200 is about 14.1, because 14.1² = 198.81.\n2. √300 is about 17.3, because 17.3² = 299.29.\n3. 14.1 + 17.3 = 31.4. So the sum is between 31 and 32.\nAdding under the root is wrong: √500 is only about 22.4.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The root is not half of the number. √1,000 is about 32, not 500.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Square your estimate. Is the result near the number under the root?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Find the square numbers below and above.\n- The nearer square number tells the nearest whole number.\n- For tenths, square decimals such as 31.6.\n- With two roots, estimate each one first.",
+      "kind": "sum"
     }
   ],
   "sets": [

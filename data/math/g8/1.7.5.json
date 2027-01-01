@@ -7,11 +7,52 @@
   "intro": [
     {
       "heading": "Letters follow the same rules",
-      "text": "A letter stands for a number, so the rules for powers hold for letters, too. The letter must not be 0 in a denominator. Look at the number and at each letter alone. In a product, add the exponents of the same letter; in a quotient, subtract them. If a product stands in parentheses, the outer exponent belongs to every factor, also to the number. A letter with a negative exponent moves to the denominator."
+      "text": "A letter stands for a number. So the rules for powers hold for letters, too. Only 0 is not allowed for a letter in a denominator."
     },
     {
-      "heading": "Example",
-      "text": "(7w⁻³z²)² = 7²w⁻⁶z⁴ = **49z⁴/w⁶**. The 7 gets the exponent 2, too: 7² is 49, not 14."
+      "heading": "Example 1: A product",
+      "text": "w⁴ × w⁻¹³: 4 + (−13) = −9. So it is w⁻⁹, or **1/w⁹**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A power of a power",
+      "text": "(w⁻⁶)⁴: −6 × 4 = −24. So it is **1/w²⁴**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A number and a letter",
+      "text": "(7w³)²: the 7 and the w³ both get the exponent 2. 7² = 49 and (w³)² = w⁶. So it is **49w⁶**, not 14w⁶ and not 7w⁶.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Two letters",
+      "text": "(w³z⁻⁴)⁵ = w¹⁵z⁻²⁰ = **w¹⁵/z²⁰**. Look at each letter alone. The letter with the negative exponent goes to the denominator.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Divide",
+      "text": "(56w⁹z²) ÷ (7w⁴z⁸):\n1. The numbers: 56 ÷ 7 = 8.\n2. The letter w: 9 − 4 = 5.\n3. The letter z: 2 − 8 = −6.\nSo it is **8w⁵/z⁶**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: First a power, then a quotient",
+      "text": "Which expression is equivalent to (4w⁻³z⁵)³ ÷ (8w⁻⁵z⁴)?\n1. The power: 4³ = 64, −3 × 3 = −9 and 5 × 3 = 15. That makes 64w⁻⁹z¹⁵.\n2. The numbers: 64 ÷ 8 = 8.\n3. The letter w: −9 − (−5) = −9 + 5 = −4.\n4. The letter z: 15 − 4 = 11.\n5. So it is 8w⁻⁴z¹¹ = **8z¹¹/w⁴**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Divide the numbers, but subtract the exponents. 56 ÷ 7 is 8, not 49. And subtracting a negative exponent means adding.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put in an easy number, such as 2 for w and 1 for z. Do both expressions have the same value?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Numbers: multiply or divide.\n- Equal letters: add, subtract or multiply the exponents.\n- The outer exponent belongs to every factor, also to the number.\n- Negative exponent → the other side of the fraction bar.",
+      "kind": "sum"
     }
   ],
   "sets": [

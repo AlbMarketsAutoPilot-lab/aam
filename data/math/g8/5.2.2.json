@@ -6,12 +6,95 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "What the crossing point means",
-      "text": "In a story with two changing amounts, each one is a line. Where the lines cross, both amounts are equal. Go down from this point to read for which x it happens, and go across to read the amount. Look at the scale: a space can stand for more than 1. To the left of the point one line is lower, to the right the other one. So the graph also shows which offer is cheaper, and when. A line starts at its fixed amount, and its slope is the rate."
+      "heading": "Two amounts that change",
+      "text": "Many stories have two amounts that change, such as the prices of two shops. Each one is a line. Where the lines cross, both amounts are equal."
     },
     {
-      "heading": "Example",
-      "text": "Hall A costs $500 plus $20 a guest, hall B $100 plus $40 a guest. For 20 guests, both cost **$900**. With fewer guests, B is cheaper, with more guests A."
+      "heading": "Example 1: Read the crossing point",
+      "text": "The picture shows two gyms: weeks go across, dollars go up. The lines cross above 4 weeks, at the height of 80 dollars. So for 4 weeks, both cost $80.",
+      "kind": "example",
+      "pic": {
+        "kind": "plane",
+        "x": 6,
+        "y": 6,
+        "sx": 1,
+        "sy": 20,
+        "xl": "weeks",
+        "yl": "dollars",
+        "lns": [
+          {
+            "p": [
+              [
+                0,
+                0
+              ],
+              [
+                6,
+                120
+              ]
+            ],
+            "n": "A"
+          },
+          {
+            "p": [
+              [
+                0,
+                40
+              ],
+              [
+                6,
+                100
+              ]
+            ],
+            "n": "B"
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: Look at the steps of the axes",
+      "text": "One space does not always stand for 1. In the picture, one space up stands for 20 dollars. Four spaces up are 80 dollars, not 4.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Who is cheaper?",
+      "text": "The lower line is the cheaper one. To the left of the crossing point, A is lower: for less than 4 weeks, gym A is cheaper. To the right, it is gym B.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Without a picture",
+      "text": "A hiker is 14 kilometers from a hut and walks away at 4 kilometers an hour. Another one is 23 kilometers away and walks away at 3 kilometers an hour. 14 + 4x = 23 + 3x, so x = 9 hours. Both are then 14 + 36 = 50 kilometers away.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The start",
+      "text": "The start of each line is on the left, at 0 weeks. Gym A starts at 0 dollars. Gym B starts at 40 dollars: you pay them even for 0 weeks.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: The steepness",
+      "text": "The steeper line changes faster. A rises by 20 dollars a week, and B by 10.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: When is the difference a certain number?",
+      "text": "In the picture, after how many weeks does gym A cost $110 more than gym B?\n1. At 4 weeks, both cost the same.\n2. After that, A rises by 20 a week and B only by 10. So each week, the difference grows by 10 dollars.\n3. 110 ÷ 10 = 11 more weeks.\n4. 4 + 11 = **15 weeks**. Test it: 20 × 15 = 300 and 40 + 150 = 190. The difference is 110.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not mix up the two numbers of the crossing point. One is a time or a number of things, the other one an amount.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Say a full sentence: \"For … weeks, both cost … dollars.\"",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Crossing point: both amounts are equal.\n- Lower line: less.\n- Look at the steps on both axes.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -431,12 +514,95 @@
   "us": {
     "intro": [
       {
-        "heading": "What the crossing point means",
-        "text": "In a story with two changing amounts, each one is a line. Where the lines cross, both amounts are equal. Go down from this point to read for which x it happens, and go across to read the amount. Look at the scale: a space can stand for more than 1. To the left of the point one line is lower, to the right the other one. So the graph also shows which offer is cheaper, and when. A line starts at its fixed amount, and its slope is the rate."
+        "heading": "Two amounts that change",
+        "text": "Many stories have two amounts that change, such as the prices of two shops. Each one is a line. Where the lines cross, both amounts are equal."
       },
       {
-        "heading": "Example",
-        "text": "Hall A costs $500 plus $20 a guest, hall B $100 plus $40 a guest. For 20 guests, both cost **$900**. With fewer guests, B is cheaper, with more guests A."
+        "heading": "Example 1: Read the crossing point",
+        "text": "The picture shows two gyms: weeks go across, dollars go up. The lines cross above 4 weeks, at the height of 80 dollars. So for 4 weeks, both cost $80.",
+        "kind": "example",
+        "pic": {
+          "kind": "plane",
+          "x": 6,
+          "y": 6,
+          "sx": 1,
+          "sy": 20,
+          "xl": "weeks",
+          "yl": "dollars",
+          "lns": [
+            {
+              "p": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  6,
+                  120
+                ]
+              ],
+              "n": "A"
+            },
+            {
+              "p": [
+                [
+                  0,
+                  40
+                ],
+                [
+                  6,
+                  100
+                ]
+              ],
+              "n": "B"
+            }
+          ]
+        }
+      },
+      {
+        "heading": "Example 2: Look at the steps of the axes",
+        "text": "One space does not always stand for 1. In the picture, one space up stands for 20 dollars. Four spaces up are 80 dollars, not 4.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: Who is cheaper?",
+        "text": "The lower line is the cheaper one. To the left of the crossing point, A is lower: for less than 4 weeks, gym A is cheaper. To the right, it is gym B.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: Without a picture",
+        "text": "A hiker is 11 miles from a hut and walks away at 3 miles an hour. Another one is 19 miles away and walks away at 2 miles an hour. 11 + 3x = 19 + 2x, so x = 8 hours. Both are then 11 + 24 = 35 miles away.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: The start",
+        "text": "The start of each line is on the left, at 0 weeks. Gym A starts at 0 dollars. Gym B starts at 40 dollars: you pay them even for 0 weeks.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 6: The steepness",
+        "text": "The steeper line changes faster. A rises by 20 dollars a week, and B by 10.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 7: When is the difference a certain number?",
+        "text": "In the picture, after how many weeks does gym A cost $110 more than gym B?\n1. At 4 weeks, both cost the same.\n2. After that, A rises by 20 a week and B only by 10. So each week, the difference grows by 10 dollars.\n3. 110 ÷ 10 = 11 more weeks.\n4. 4 + 11 = **15 weeks**. Test it: 20 × 15 = 300 and 40 + 150 = 190. The difference is 110.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "Do not mix up the two numbers of the crossing point. One is a time or a number of things, the other one an amount.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Say a full sentence: \"For … weeks, both cost … dollars.\"",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Crossing point: both amounts are equal.\n- Lower line: less.\n- Look at the steps on both axes.",
+        "kind": "sum"
       }
     ],
     "sets": [

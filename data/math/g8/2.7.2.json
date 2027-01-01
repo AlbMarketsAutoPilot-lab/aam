@@ -6,12 +6,73 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "From y = mx to the line",
-      "text": "The graph of y = mx goes through (0, 0), and its slope is m. Start at (0, 0). Write m as a fraction: the denominator tells how far to go to the right, and the numerator how far up. If m is negative, go down. Mark this point and draw the line. A whole number has the denominator 1. The greater m is without its sign, the steeper the line. If y does not stand alone in the equation, solve for y first."
+      "heading": "From the equation to the picture",
+      "text": "y = mx is a line through (0, 0) with the slope m. Two points are enough to draw it: start at (0, 0), then take one step with the slope."
     },
     {
-      "heading": "Example",
-      "text": "y = 31/50 x: from (0, 0), go 50 right and 31 up to (50, 31). The next point is **(100, 62)**."
+      "heading": "Example 1: A fraction",
+      "text": "y = 3/5 x. The slope 3/5 means: 5 to the right, 3 up. From (0, 0) you come to (5, 3). Draw the line through both points.",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 3,
+        "pts": [],
+        "lns": [
+          {
+            "p": [
+              [
+                0,
+                0
+              ],
+              [
+                5,
+                3
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: A whole number, negative",
+      "text": "y = −4x. Write −4 as −4/1: 1 to the right, 4 down. The next point is (1, −4).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Is the point on the line?",
+      "text": "Is (−56, 49) on the graph of y = −7/8 x? Put x in: −7/8 × (−56) = 49. Yes. And (56, 49)? For x = 56, y is −49. No.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: The equation is not ready yet",
+      "text": "6y = −9x. Divide both sides by 6: y = −9/6 x = −3/2 x. So go 2 to the right and 3 down.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Compare without drawing",
+      "text": "How does y = −5x look next to y = 7/2 x? It goes down, because −5 is negative. It is steeper, because 5 is greater than 7/2. For the steepness, the sign does not count.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: The sum of the coordinates",
+      "text": "On the graph of y = 5/3 x, one point has coordinates that add up to 72. Which point is it?\n1. Each step goes 3 to the right and 5 up. So each step adds 3 + 5 = 8 to the sum.\n2. 72 ÷ 8 = 9 steps.\n3. x = 9 × 3 = 27 and y = 9 × 5 = 45. The point is **(27, 45)**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The denominator goes to the right, and the numerator goes up or down. y = 3/5 x does not go 3 to the right and 5 up.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put the x of your second point into the equation. In Example 6: 5/3 × 27 = 45, and 27 + 45 = 72.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Start at (0, 0).\n- Right by the denominator, up or down by the numerator.\n- If y does not stand alone, divide first.",
+      "kind": "sum"
     }
   ],
   "sets": [

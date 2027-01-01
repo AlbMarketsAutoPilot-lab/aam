@@ -6,12 +6,115 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "A line through the middle",
-      "text": "A line of best fit shows the pattern of the dots with one straight line. It follows their direction and runs through the middle of them, with about as many dots above as below. It need not pass through any dot, and not through (0, 0). It is only useful for a linear association. To test an equation, put in the x of some dots: the results should be close to their y. The difference shows how far a dot is above or below the line."
+      "heading": "One line for all the dots",
+      "text": "Real data hardly ever lie exactly on a line. But if the pattern is linear, you can draw a line that shows it well: the **line of best fit**."
     },
     {
-      "heading": "Example",
-      "text": "The line is y = 200x + 300, and one dot is (4, 1,150). The line gives 1,100 for x = 4, so the dot is **50 above** it."
+      "heading": "Example 1: Through the middle",
+      "text": "The line follows the direction of the dots, and about as many dots lie above it as below it. You see such a line in the picture.",
+      "kind": "example",
+      "pic": {
+        "kind": "scat",
+        "nx": 7,
+        "ny": 6,
+        "sx": 10,
+        "sy": 10,
+        "pts": [
+          [
+            10,
+            14
+          ],
+          [
+            20,
+            22
+          ],
+          [
+            25,
+            21
+          ],
+          [
+            35,
+            33
+          ],
+          [
+            40,
+            32
+          ],
+          [
+            50,
+            43
+          ],
+          [
+            60,
+            47
+          ],
+          [
+            65,
+            56
+          ]
+        ],
+        "xl": "hours",
+        "yl": "pages",
+        "lns": [
+          {
+            "p": [
+              [
+                0,
+                7
+              ],
+              [
+                70,
+                56
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: Lines that do not fit",
+      "text": "- Too high: nearly all dots lie below the line.\n- Too low: nearly all dots lie above it.\n- Too steep or too flat: it does not follow the direction of the dots.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: What is not needed",
+      "text": "The line need not go through (0, 0). It need not go through any dot. And it need not join the first and the last one.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Find the equation",
+      "text": "The dots start near 200 at the left edge and rise by about 15 for each 1 across. So y = 15x + 200 fits well. y = −15x + 200 falls, and y = 2x + 200 is much too flat.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Test with numbers",
+      "text": "Which line fits (10, 347), (20, 502) and (30, 646) better, y = 15x + 200 or y = 20x + 150? The first one gives 350, 500 and 650: all are close. The second one gives 350, 550 and 750. So the first one fits better.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Above or below",
+      "text": "The line gives 350 for x = 10, and the dot is at 347. So the dot is 3 below the line. For x = 20, the dot at 502 is 2 above the line.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: How good is the line?",
+      "text": "The line is y = 15x + 200. The dots are (10, 347), (20, 502) and (30, 646). How far are they from the line, on average?\n1. The line gives 350, 500 and 650.\n2. The distances are 3, 2 and 4. A distance is never negative, above or below.\n3. Their mean is (3 + 2 + 4) ÷ 3 = **3**. So the line fits well.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "An outlier must not pull the line far away from all the other dots.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Count the dots above and below the line. Are they about equal?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- The line of best fit shows the pattern.\n- About half of the dots lie above it.\n- The smaller the distances, the better the fit.",
+      "kind": "sum"
     }
   ],
   "sets": [

@@ -6,12 +6,58 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Put the pair into both equations",
-      "text": "A pair (x, y) is a solution of a system only if it makes both equations true. Put the first number in the place of x and the second one in the place of y. Work out each side. If one equation is false, the pair is no solution, even if the other one is true. Negative numbers stand in parentheses: that helps you to keep the signs. In the same way you can find a missing number: put in the pair, and solve for what is left."
+      "heading": "Test a pair",
+      "text": "A pair (x, y) solves a system only if it makes **both** equations true. You can always test this: put in both numbers, and work out each side."
     },
     {
-      "heading": "Example",
-      "text": "Is (20, −30) a solution of x + y = −10 and 2x − y = 80? 20 + (−30) = −10 is true. 40 − (−30) = 70, not 80, so the pair solves **only the first** equation."
+      "heading": "Example 1: It solves both",
+      "text": "Test (12, 15) in y = 2x − 9 and 3x − 2y = 6.\n1. First equation: 2 × 12 − 9 = 15. True.\n2. Second one: 3 × 12 − 2 × 15 = 36 − 30 = 6. True.\nSo (12, 15) is a solution.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: It solves only one",
+      "text": "Test (10, 11) in the same system. 2 × 10 − 9 = 11 is true. But 3 × 10 − 2 × 11 = 8, not 6. So it is no solution of the system.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Negative numbers",
+      "text": "Test (−10, 13) in 2x + 3y = 19. 2 × (−10) + 3 × 13 = −20 + 39 = 19. True. Put negative numbers in parentheses.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: The order counts",
+      "text": "(12, 15) is not (15, 12). The first number is always x. In y = 2x − 9, x = 15 gives 21, not 12.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: In a table",
+      "text": "Two rows show y for two lines. For x = 10 they have 40 and 25, for x = 11 they have 36 and 36, for x = 12 they have 32 and 47. Only for x = 11 are both equal. So the solution is (11, 36).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A story",
+      "text": "x large and y small boxes: 30 in all. A large one weighs 5 times as much as a small one. \"12 large and 18 small\" fits the first fact: 12 + 18 = 30. But you must test the second fact, too!",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Letters in the pair",
+      "text": "(12, k) solves y = 2x − 7 and kx + by = 221. What is b?\n1. Put x = 12 into the first equation: y = 24 − 7 = 17. So k = 17.\n2. Now everything in the second one is known but b: 17 × 12 + b × 17 = 221.\n3. 204 + 17b = 221, so 17b = 17 and **b = 1**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "One true equation is not enough. Many pairs fit one line, but only the point where the lines cross fits both.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Write \"true\" or \"false\" behind each equation. You need two times \"true\".",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Put x and y into both equations.\n- x is the first number of the pair.\n- Two times true: it is a solution.",
+      "kind": "sum"
     }
   ],
   "sets": [

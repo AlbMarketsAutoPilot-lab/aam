@@ -8,11 +8,14 @@
 // Pictures: `scat` (scatter plot) and `tway` (two-way table) are new in src/render/art-biv.ts. The dots come from `cloud`, which
 // measures its own dots (correlation, and how well a parabola fits) until they clearly show what they should. ====
 import { type GkChapter, int, pick, type Rnd, shuffled } from "../gk";
-import type { IntroPart, Question } from "../course";
+import type { Question } from "../course";
 import type { CountPic } from "../../render/art-count";
-import { cm, D, form, type Gen, half, I, M, makers, type NC, nu, pickQ, Q6, type R, re, retry, some, type TCand, tq, u, X } from "./shared";
+import { cm, D, form, type Gen, half, M, type NC, nu, pickQ, Q6, type R, re, retry, some, type TCand, tq, u, X } from "./shared";
 import { ln, lnO, num, pt } from "./t02";
 import { picQ } from "../g7/t02";
+import { builder } from "./build";
+import { EXTRA4 } from "./extra04";
+import { INTRO4 } from "./intro04";
 
 type XY = [number, number];
 type Scat = Extract<CountPic, { kind: "scat" }>;
@@ -284,19 +287,8 @@ const rfq: Gen[] = [
 ];
 
 const QZ = { scp: Q6(...scp), dsc: Q6(...dsc), out: Q6(...out), asc: Q6(...asc), lbf: Q6(...lbf), ilw: Q6(...ilw), prd: Q6(...prd), wlb: Q6(...wlb), twf: Q6(...twf), rfq: Q6(...rfq) };
-const IM: Record<keyof typeof QZ, IntroPart[]> = {
-  scp: I("Two numbers make one dot", "A scatter plot shows two facts about each person or thing, for example the age and the price of each car. Every pair of numbers is one dot: go across to the first number, then up to the second. Do not join the dots. First choose the scale: the step for each space must be large enough that all data fit, and small enough that they fill most of the axis. An axis may also start at a number other than 0; then count the spaces from there.", "The prices go up to 8,700, and the axis has 9 spaces. With 1,000 for each space it ends at 9,000, so all fit. A car with (12, 6,000) is a dot **6 spaces** up."),
-  dsc: I("Look for the direction", "Look at the dots from left to right. If they rise, the association is positive: more of one goes with more of the other. If they fall, it is negative: more of one goes with less of the other. If they have no direction, there is no association. A group of dots close together is a cluster, and an empty part between dots is a gap. To count dots, find the number on its axis, and look only at the dots on the right side of it.", "Older laptops cost less: the dots fall from (1, 900) to (8, 150). The association is **negative**. A cluster near (3, 650) shows many laptops of about 3 years."),
-  out: I("Far from the pattern", "An outlier is a dot that lies far away from the pattern of the others. Think of a line or a band through most of the dots: a dot far above or below it is an outlier. A dot far to the right is no outlier if it still follows the pattern. If you know the line, find its y for the x of the dot, and compare. An outlier can be a mistake, or a special case. Read both of its numbers to see what it tells you.", "The dots lie close to y = 100x + 500. For x = 7, the line gives **1,200**. The dot (7, 1,190) is close to it, but (7, 300) is an outlier."),
-  asc: I("Line or curve, strong or weak", "An association is linear if the dots lie near a straight line, and nonlinear if they follow a curve. A linear one is positive if the line rises, and negative if it falls. It is strong if the dots are close to the line, and weak if they are spread widely around it. In a table, a linear association has almost equal steps. But take care: two things can rise together because of a third one. An association does not prove a cause.", "(1, 900), (2, 710), (3, 505), (4, 300): each step is about −200. The association is **linear, negative and strong**."),
-  lbf: I("A line through the middle", "A line of best fit shows the pattern of the dots with one straight line. It follows their direction and runs through the middle of them, with about as many dots above as below. It need not pass through any dot, and not through (0, 0). It is only useful for a linear association. To test an equation, put in the x of some dots: the results should be close to their y. The difference shows how far a dot is above or below the line.", "The line is y = 200x + 300, and one dot is (4, 1,150). The line gives 1,100 for x = 4, so the dot is **50 above** it."),
-  ilw: I("What slope and start mean", "A line of best fit is a model y = mx + b for real data. The slope m tells you about how much y changes when x grows by 1; if it is negative, y gets less. The number b is y for x = 0: the start. Always say it with the names of the story, such as points for each hour. The model is only good near its data. Far away from them it can give numbers that make no sense, such as a price below 0.", "The value of a car is y = −1,500x + 24,000 dollars after x years. Each year takes away about 1,500 dollars. For 20 years it gives **−6,000**: the model does not work there."),
-  prd: I("Use the line, not the dots", "To predict a value, use the line of best fit. In a plot, go up from x to the line, and then across to y. If y is given, go across to the line, and then down to x. With an equation, put in x, or solve for x. Past the edge of the plot, go on with the slope. A prediction is only about right: the real value can lie above or below it. It is safest between the data, and less safe far outside.", "y = 300x + 2,000: for x = 15, the line predicts 4,500 + 2,000 = **6,500**. If the real value is 6,900, the prediction misses it by 400."),
-  wlb: I("Two points of the line", "To write the equation y = mx + b for a line of best fit, choose two points on the line itself, not just any two dots. The slope m is the change of y divided by the change of x. Then find b, the value for x = 0. If the axis starts at 0, read it there. If not, take one point, and subtract m times its x from its y. A falling line has a negative slope. In a story, use the letters of the story in the same way.", "The line goes through (20, 900) and (50, 2,100): m = 1,200 ÷ 30 = 40, and b = 900 − 800 = 100. So **y = 40x + 100**."),
-  twf: I("Rows, columns and totals", "A two-way table counts people or things by two questions at once. Each number inside belongs to a row and to a column: it counts those with both. The numbers at the edge are totals. Every row adds up to its total, and every column, too. So you can find a missing number: subtract the known part from the total. For “one or the other or both”, add the two totals, and subtract those who are in both, because they were counted twice.", "Of 1,000 people, 600 own a car, 450 own a bike, and 200 own both. Then 1,050 − 200 = 850 own a car or a bike, and 1,000 − 850 = 150 own **neither**."),
-  rfq: I("Percent of what?", "A relative frequency is a part of a whole, often in percent. In a two-way table there are three possible wholes: all people, one row or one column. “Of the teens” means: divide by the total of the teens. “Of all” means: divide by the number in the corner. To see if there is an association, compare the percents of the rows, not the counts. If they are far apart, there is an association. If they are about the same, there is none.", "900 of 1,000 boats and 540 of 600 trucks are clean. The counts differ, but both rows have **90% clean** ones: no association."),
-};
-const { CH, CU } = makers(QZ, IM);
+let J = 0;
+const { CH, CU } = builder({ T: QZ, ...INTRO4, extra: EXTRA4, stride: () => (J = (J % 10) + 1) });
 export const CHAPTERS: GkChapter[] = [
   CH("4.1.1", "scp"), CH("4.1.2", "dsc"), CH("4.1.3", "out"),
   CH("4.2.1", "asc"), CH("4.2.2", "lbf"),
@@ -306,3 +298,5 @@ export const CHAPTERS: GkChapter[] = [
 ];
 // for Algebra 1 Topic 3: dots of a wanted kind, their picture, and what they measure
 export { C1, cloud, corr, type Cx, cxOf, DNC, far, type Kd, lsq, rl, sc, small, UPC };
+// for the extra hard questions
+export { less, lp, mod, TW, wc, WL };

@@ -6,12 +6,77 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "From the table to the line",
-      "text": "To graph a linear function, make a small table first. Choose easy values for x, such as 0 and one number on each side; for a slope such as 2/3, take multiples of 3. Find y for each x. Every column is a point (x, y): go x to the right or left, then y up or down. Join the points: they lie on one straight line. If one dot is not on the line, find its y again. The point for x = 0 shows the y-intercept."
+      "heading": "From the rule to the table to the graph",
+      "text": "You can draw the graph of every linear function in three steps: make a table, mark the points, and draw a line through them."
     },
     {
-      "heading": "Example",
-      "text": "y = 20x − 300: for x = 10, y is −100, and for x = 20, y is 100. Mark (10, −100) and **(20, 100)**, and draw the line through both."
+      "heading": "Example 1: y = 3x − 4",
+      "text": "1. Choose some easy x: 0, 1 and 2.\n2. Find y: −4, −1 and 2.\n3. Mark (0, −4), (1, −1) and (2, 2), and draw the line. The points must lie on one straight line. You see it in the picture.",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 5,
+        "pts": [],
+        "lns": [
+          {
+            "p": [
+              [
+                0,
+                -4
+              ],
+              [
+                1,
+                -1
+              ],
+              [
+                2,
+                2
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: A fraction as slope",
+      "text": "y = 2/5 x + 1. Choose x-values that you can divide by 5: −5, 0 and 5. Then y is −1, 1 and 3, all without fractions.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A point far away",
+      "text": "y = −14x + 30 and x = −20. −14 × (−20) = 280, and 280 + 30 = 310. The point (−20, 310) is on the graph, even if your paper is too small for it.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A dot in the wrong place",
+      "text": "For y = 3x − 4, somebody marks (4, 9). Check it: 12 − 4 = 8, not 9. So this dot is wrong. You can also see it: it is not on the line with the others.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: From a table to the graph",
+      "text": "A table has the points (−4, 3) and (4, −3). y falls by 6 while x grows by 8. So the slope is −6/8 = −3/4. In the middle, for x = 0, y is 0. The graph goes down through (0, 0).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A special point",
+      "text": "Which point of the graph of y = 15x − 220 has a y-value that is 4 times its x-value?\n1. y must be 4x. Write 4x for y: 4x = 15x − 220.\n2. Solve it: 220 = 11x, so x = 20.\n3. y is 4 times 20, so 80. The point is **(20, 80)**.\n4. Check it: 15 × 20 − 220 = 300 − 220 = 80.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The first number of a point goes right or left. The second number goes up or down. (1, −1) and (−1, 1) are different points.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Two points are enough for a line. Mark a third one. If it is not on the line, look for a mistake.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Choose easy x-values, and find each y.\n- For a fraction, take multiples of its denominator.\n- All points of a linear function are on one line.",
+      "kind": "sum"
     }
   ],
   "sets": [

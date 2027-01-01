@@ -6,12 +6,75 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "The same change every time",
-      "text": "A linear function has the form y = mx + b. Its graph is a straight line: for each 1 more in x, y changes by the same number. If x is squared, has another exponent, or stands under a fraction bar, the function is not linear. Forms such as y = 3(x + 2) or 2x + y = 7 are linear, because you can write them as y = mx + b. In a table, divide each change of y by the change of x: in a linear function, the result is always the same."
+      "heading": "Always the same change",
+      "text": "A function is **linear** if y changes by the same amount for each 1 more in x. Its graph is a straight line, and it can be written as y = mx + b."
     },
     {
-      "heading": "Example",
-      "text": "x: 100, 200, 400; y: 500, 7,500, 21,500. The changes are 7,000 for 100 and 14,000 for 200: always **70** for 1. The function is linear."
+      "heading": "Example 1: Equations",
+      "text": "- y = 20 − 13x is linear: m is −13, and b is 20.\n- 30x + 10y = 50 is linear: solved for y, it is y = −3x + 5.\n- y = x/25 is linear: that is 1/25 of x.\n- y = 13x² is not linear: x is squared.\n- y = 250/x is not linear: a number is divided by x.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Equal steps in a table",
+      "text": "x is 20, 21, 22, 23, and y is 50, 61, 72, 83. The changes of y are 11, 11 and 11. It is linear.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Different steps in a table",
+      "text": "The steps of x in the picture are 10, 20 and 40. So look at the slope of each step: 30 ÷ 10 = 3, 60 ÷ 20 = 3, and 120 ÷ 40 = 3. It is linear, with the slope 3.",
+      "kind": "example",
+      "pic": {
+        "kind": "rtab",
+        "heads": [
+          "x",
+          "y"
+        ],
+        "rows": [
+          [
+            "20",
+            "30",
+            "50",
+            "90"
+          ],
+          [
+            "65",
+            "95",
+            "155",
+            "275"
+          ]
+        ],
+        "xy": true
+      }
+    },
+    {
+      "heading": "Example 4: Not linear",
+      "text": "x is 20, 21, 22, and y is 40, 50, 70. The changes are 10 and 20. They are not the same, so it is not linear.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: In words",
+      "text": "- The side of a square and its perimeter: 1 more in the side gives 4 more in the perimeter. Linear.\n- The side of a square and its area: from side 20 to 21 the area grows by 41, and from 21 to 22 by 43. Not linear.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A number that must be 0",
+      "text": "y = (k − 25)x² + 3kx + 40 is linear only for one number k. What is its slope then?\n1. The term with x² must go. So k − 25 = 0, and k = 25.\n2. But k stands in the next term, too! 3k = 75.\n3. The function is y = 75x + 40. Its slope is **75**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "If the steps of x are not equal, equal changes of y mean nothing. Divide first.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Can you write it as y = mx + b, with no x², no x³ and no x under a fraction bar? Then it is linear.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Linear: the same slope everywhere.\n- Table: compare the slopes of all steps.\n- x², x³ or a number divided by x: not linear.",
+      "kind": "sum"
     }
   ],
   "sets": [

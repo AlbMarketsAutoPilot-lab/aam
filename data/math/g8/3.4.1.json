@@ -6,12 +6,53 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "First m, then b",
-      "text": "Two points fix one line y = mx + b. First find the slope m: the change of y divided by the change of x, in the same order for both. Then find b: put the numbers of one point in for x and y. That gives b = y − m × x. If one point has x = 0, its y is b, and you have it at once. At the end, check the equation with the other point: it must fit, too."
+      "heading": "Two points are enough",
+      "text": "There is exactly one line through two points. So two points give you the whole function y = mx + b. First find the **slope** m, then the **y-intercept** b."
     },
     {
-      "heading": "Example",
-      "text": "(100, 900) and (300, 1,700): m = 800 ÷ 200 = 4. Then b = 900 − 400 = **500**, so y = 4x + 500. Check: 4 × 300 + 500 = 1,700."
+      "heading": "Example 1: One point with x = 0",
+      "text": "(0, 40) and (20, 340). For x = 0, y is 40, so b = 40. The rise is 300 and the run is 20: m = 15. The function is y = 15x + 40.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: No point with x = 0",
+      "text": "(20, 90) and (30, 210).\n1. Slope: the rise is 120, the run is 10. So m = 12.\n2. y-intercept: put one point in. 90 = 12 × 20 + b, so 90 = 240 + b, and b = −150.\n3. The function is y = 12x − 150. Check the other point: 360 − 150 = 210.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A line that goes down",
+      "text": "(−20, 130) and (30, −420). The rise is −420 − 130 = −550, the run is 30 − (−20) = 50. So m = −11. Then b = 130 − (−11) × (−20) = 130 − 220 = −90.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A fraction as slope",
+      "text": "(40, 10) and (80, 35). The rise is 25, the run is 40. m = 25/40 = 5/8. b = 10 − 5/8 × 40 = 10 − 25 = −15.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A third point",
+      "text": "Is (100, 1,050) on the line of Example 2? 12 × 100 − 150 = 1,050. Yes.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Where does it cross the x-axis?",
+      "text": "A line goes through (20, 180) and (50, −270). At which x does it cross the x-axis?\n1. Slope: −450 ÷ 30 = −15.\n2. y-intercept: 180 + 300 = 480. So y = −15x + 480.\n3. On the x-axis, y is 0: −15x + 480 = 0, so 15x = 480 and x = **32**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The y of a point is b only if its x is 0. And subtract in the same order: second y minus first y, second x minus first x.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put both points into your function. Both must fit.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- m: rise divided by run.\n- b: y minus m times x, for one of the points.\n- Check with the point that you did not use.",
+      "kind": "sum"
     }
   ],
   "sets": [

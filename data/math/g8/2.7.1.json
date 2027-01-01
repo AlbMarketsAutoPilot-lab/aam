@@ -6,12 +6,135 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "From the line to y = mx",
-      "text": "A line through (0, 0) has an equation y = mx, and m is the slope. Choose a point on the line that you can read well, and divide its y by its x. This is m, the number in front of x. Look at the numbers at the axes. If the line goes down from left to right, m is negative. At the end, check your equation with another point of the line. In a story, use the letters of the story instead of x and y."
+      "heading": "From the picture to the equation",
+      "text": "Every line through (0, 0) has an equation y = mx. Only one number is missing: the slope m. Read it from one good point."
     },
     {
-      "heading": "Example",
-      "text": "A line goes through (0, 0) and (20, 1,240). 1,240 ÷ 20 = 62, so **y = 62x**."
+      "heading": "Example 1: Read the numbers at the axes",
+      "text": "The line goes through (4, 70). So m = 70 ÷ 4 = 35/2, and the equation is y = 35/2 x. Counting spaces would be wrong here, because one space up is not 1.",
+      "kind": "example",
+      "pic": {
+        "kind": "plane",
+        "x": 6,
+        "y": 6,
+        "sy": 35,
+        "lns": [
+          {
+            "p": [
+              [
+                0,
+                0
+              ],
+              [
+                2,
+                35
+              ],
+              [
+                4,
+                70
+              ],
+              [
+                6,
+                105
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: A line that goes down",
+      "text": "The line goes through (5, −2). m = −2 ÷ 5 = −2/5, so y = −2/5 x.",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 3,
+        "pts": [],
+        "lns": [
+          {
+            "p": [
+              [
+                0,
+                0
+              ],
+              [
+                5,
+                -2
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Example 3: Letters of a story",
+      "text": "b counts the boxes, c the cans. The line goes through (3, 54). That is 54 ÷ 3 = 18 cans per box. The equation is c = 18b. Check it: for b = 3, c is 54.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Two lines in one picture",
+      "text": "Look at the name first. Then choose a point on this line, not on the other one.",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 3,
+        "pts": [],
+        "lns": [
+          {
+            "p": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            "n": "A"
+          },
+          {
+            "p": [
+              [
+                0,
+                0
+              ],
+              [
+                5,
+                2
+              ]
+            ],
+            "n": "B"
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Example 5: A part of the slope",
+      "text": "A line has the slope −4/5. Another line through (0, 0) has 1/4 of this slope: 1/4 × (−4/5) = −1/5. So its equation is y = −1/5 x. It is less steep, and it goes down, too.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A line that is not in the picture",
+      "text": "Line A is y = 2/3 x. Line B goes through (0, 0), too. For x = 15, it is 35 units above line A. What is the equation of line B?\n1. For x = 15, line A is at 2/3 × 15 = 10. So line B is at 10 + 35 = 45.\n2. Line B goes through (0, 0) and (15, 45). Its slope is 45 ÷ 15 = 3.\n3. The equation is y = 3x. It is not y = 2/3 x + 35, because line B goes through (0, 0).",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "m is y ÷ x, not x ÷ y. The point (4, 70) does not give 4/70.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put the x of a point into your equation. Do you get its y? Then try a second point.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Through (0, 0): y = mx.\n- m = y ÷ x for any other point of the line.\n- Down from left to right: m is negative.",
+      "kind": "sum"
     }
   ],
   "sets": [

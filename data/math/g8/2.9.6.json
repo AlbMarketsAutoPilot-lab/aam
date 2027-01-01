@@ -6,12 +6,92 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Changes, not values",
-      "text": "In a table of a line, y changes by the same amount for each 1 of x. Choose two columns. Subtract the two x: this is the run. Subtract the two y in the same order: this is the rise. The slope is the rise divided by the run. Do not divide y by x: that works only for lines through (0, 0). The x-values may have gaps, so look at the change of x, too. A second pair of columns is a good check."
+      "heading": "The slope in a table",
+      "text": "Points of a line can stand in a table. The slope is the change of y for each 1 of x. Choose two columns, and compare the **changes**, not the values."
     },
     {
-      "heading": "Example",
-      "text": "x is 20 and 50, y is 100 and 13,030. The run is 30, and the rise is 12,930, so the slope is **431**."
+      "heading": "Example 1: y grows",
+      "text": "x is 3, 5 and 9. y is 20, 32 and 56. From x = 3 to x = 5, x grows by 2 and y by 12. The slope is 12 ÷ 2 = 6. Check the next step: x grows by 4, y by 24, and 24 ÷ 4 = 6.",
+      "kind": "example",
+      "pic": {
+        "kind": "rtab",
+        "heads": [
+          "x",
+          "y"
+        ],
+        "rows": [
+          [
+            "3",
+            "5",
+            "9"
+          ],
+          [
+            "20",
+            "32",
+            "56"
+          ]
+        ],
+        "xy": true
+      }
+    },
+    {
+      "heading": "Example 2: y falls",
+      "text": "x is 0, 4 and 10. y is 30, 16 and −5. From x = 0 to x = 4, y changes by −14. The slope is −14/4 = −7/2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Steps of different size",
+      "text": "In Example 1, y does not grow by the same number each time: first 12, then 24. That is right, because the steps of x are different, too: first 2, then 4. Always divide by the step of x.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A missing value",
+      "text": "What is y for x = 15 in Example 1? From 9 to 15, x grows by 6. So y grows by 6 × 6 = 36, and y = 56 + 36 = **92**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: One number is wrong",
+      "text": "x is 0, 2, 3, 7 and 9. y is 4, 14, 21, 39 and 49. All points but one are on one line. Which y is wrong, and what must it be?\n1. Find the slope of each step: 10 ÷ 2 = 5, 7 ÷ 1 = 7, 18 ÷ 4 = 4.5, 10 ÷ 2 = 5.\n2. Two steps have the slope 5. The two steps next to x = 3 do not. So y for x = 3 is wrong.\n3. From x = 2 to x = 3, y must change by 5: 14 + 5 = 19. The right number is 19, not 21.\n4. Check the other side: from 3 to 7, y changes by 4 × 5 = 20, and 19 + 20 = 39. It fits.",
+      "kind": "example",
+      "pic": {
+        "kind": "rtab",
+        "heads": [
+          "x",
+          "y"
+        ],
+        "rows": [
+          [
+            "0",
+            "2",
+            "3",
+            "7",
+            "9"
+          ],
+          [
+            "4",
+            "14",
+            "21",
+            "39",
+            "49"
+          ]
+        ],
+        "xy": true
+      }
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not divide y by x. This works only if the line goes through (0, 0). In Example 1, 20 ÷ 3 is not the slope.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Find the slope with two other columns. It must be the same.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Slope = change of y ÷ change of x.\n- Use the same order for x and y.\n- Steps of different size are fine. The quotient stays the same.",
+      "kind": "sum"
     }
   ],
   "sets": [

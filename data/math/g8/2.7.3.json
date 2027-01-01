@@ -6,12 +6,93 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Divide in every column",
-      "text": "A table shows a proportional relationship if y ÷ x is the same in every column. This quotient is m, the number in front of x in y = mx. One column is enough to find it, but check it with a second one. Do not subtract: y − x changes from column to column. With fractions, multiply by the reciprocal. If you need an equation for x instead of y, divide the other way around."
+      "heading": "From the table to the equation",
+      "text": "In a table of a proportional relationship, y ÷ x is the same in every column. This number is m in y = mx."
     },
     {
-      "heading": "Example",
-      "text": "x is 20 and 30, y is 1,260 and 1,890. 1,260 ÷ 20 = 63 and 1,890 ÷ 30 = 63, so **y = 63x**."
+      "heading": "Example 1: Decimals",
+      "text": "For x = 4, 10 and 14, y is 50, 125 and 175. 50 ÷ 4 = 12.5, and 125 ÷ 10 = 12.5, too. So y = 12.5x.",
+      "kind": "example",
+      "pic": {
+        "kind": "rtab",
+        "heads": [
+          "x",
+          "y"
+        ],
+        "rows": [
+          [
+            "4",
+            "10",
+            "14"
+          ],
+          [
+            "50",
+            "125",
+            "175"
+          ]
+        ],
+        "xy": true
+      }
+    },
+    {
+      "heading": "Example 2: Fractions as factor",
+      "text": "For x = 12, y = 45. 45/12 = 15/4. So y = 15/4 x. Check the next column: 15/4 × 20 = 75.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Negative numbers",
+      "text": "For x = −5, y = 45, and for x = 4, y = −36. 45 ÷ (−5) = −9 and −36 ÷ 4 = −9. So y = −9x.",
+      "kind": "example",
+      "pic": {
+        "kind": "rtab",
+        "heads": [
+          "x",
+          "y"
+        ],
+        "rows": [
+          [
+            "−5",
+            "−2",
+            "4"
+          ],
+          [
+            "45",
+            "18",
+            "−36"
+          ]
+        ],
+        "xy": true
+      }
+    },
+    {
+      "heading": "Example 4: Fractions in the table",
+      "text": "For x = 1/4, y = 1/10. Divide: 1/10 ÷ 1/4 = 1/10 × 4/1 = 2/5. So y = 2/5 x.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The other way",
+      "text": "Which equation gives x from y? For x = 13, y = 52. Now divide x by y: 13/52 = 1/4. So x = 1/4 y. The factor is the reciprocal: y = 4x goes one way, x = 1/4 y goes back.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Two relationships in a row",
+      "text": "The table shows y = 15 for x = 3 and y = 40 for x = 8. For another relationship, z = 7/2 y. Which equation gives z from x?\n1. From x to y: 15 ÷ 3 = 5, so y = 5x.\n2. From y to z: multiply by 7/2.\n3. Put 5x in for y: z = 7/2 × 5x = **35/2** x.\nFirst times 5, then times 7/2: together that is times 35/2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not look at the difference. 15 − 3 = 12, but 40 − 8 = 32. Only the quotient stays the same.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Test your equation with a column that you did not use.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- m = y ÷ x, the same in every column.\n- From y back to x: divide x by y.\n- Two factors in a row are multiplied, not added.",
+      "kind": "sum"
     }
   ],
   "sets": [

@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "One amount told by the other",
-      "text": "Many stories tell one amount with the help of another one: \"5 more than twice as many\". Choose a letter for the smaller unknown amount, and write the other one with it. The second fact is often a total: a sum, a perimeter or an amount of money. Put the first equation into the second one, and solve. If things have a price, multiply each number by its own price. Read the question again at the end: which of the two amounts does it ask for?"
+      "text": "Many stories say how one amount depends on another one: \"5 more than twice as many\". This gives you an equation for substitution."
     },
     {
-      "heading": "Example",
-      "text": "Two ships carry 7,000 boxes. One has 1,000 more than twice as many as the other. x + 2x + 1,000 = 7,000, so x = 2,000, and the other ship has **5,000 boxes**."
+      "heading": "Example 1: Together",
+      "text": "A tent and a lamp cost $210 together. The tent costs $15 more than 4 times the price of the lamp.\n1. x is the price of the lamp. The tent costs 4x + 15.\n2. x + (4x + 15) = 210, so 5x = 195 and x = 39.\n3. The tent costs 210 − 39 = $171.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Write the system",
+      "text": "x red and y blue beads, 250 in all. There are 10 fewer red ones than 3 times the number of blue ones. The system is x = 3y − 10 and x + y = 250.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A perimeter",
+      "text": "The perimeter of a field is 420 meters. It is 30 meters longer than wide. Length and width together are 210 meters. w + (w + 30) = 210, so w = 90 meters, and the length is 120 meters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Prices and numbers",
+      "text": "A stand sells 3 times as many small bags at $2 as large bags at $7. It takes in $650. With y large bags: 2(3y) + 7y = 650. So 13y = 650 and y = 50. It sells 150 small bags.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Two speeds",
+      "text": "Mia walks at 5 kilometers an hour and runs at 9. She walks 2 hours longer than she runs, and the way is 38 kilometers long. 9t + 5(t + 2) = 38, so 14t = 28 and t = 2 hours.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Which answer is asked?",
+      "text": "In Example 1, the price of the lamp is 39. But if the question is about the tent, the answer is 171. Read the question again at the end.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Three parts",
+      "text": "A rope of 240 meters is cut into three pieces. The second one is 3 times as long as the first one. The third one is 16 meters longer than the second one. How long is the third one?\n1. x is the first piece. The others are 3x and 3x + 16.\n2. x + 3x + 3x + 16 = 240, so 7x = 224 and x = 32.\n3. The third piece: 3 × 32 + 16 = **112 meters**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "\"10 fewer than 3 times y\" is 3y − 10, not 10 − 3y.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Add your amounts. Do they give the total of the story?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Choose a letter for the amount that the others depend on.\n- Write the other amounts with this letter.\n- At the end, answer the question.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -150,11 +196,57 @@
     "intro": [
       {
         "heading": "One amount told by the other",
-        "text": "Many stories tell one amount with the help of another one: \"5 more than twice as many\". Choose a letter for the smaller unknown amount, and write the other one with it. The second fact is often a total: a sum, a perimeter or an amount of money. Put the first equation into the second one, and solve. If things have a price, multiply each number by its own price. Read the question again at the end: which of the two amounts does it ask for?"
+        "text": "Many stories say how one amount depends on another one: \"5 more than twice as many\". This gives you an equation for substitution."
       },
       {
-        "heading": "Example",
-        "text": "Two ships carry 7,000 boxes. One has 1,000 more than twice as many as the other. x + 2x + 1,000 = 7,000, so x = 2,000, and the other ship has **5,000 boxes**."
+        "heading": "Example 1: Together",
+        "text": "A tent and a lamp cost $210 together. The tent costs $15 more than 4 times the price of the lamp.\n1. x is the price of the lamp. The tent costs 4x + 15.\n2. x + (4x + 15) = 210, so 5x = 195 and x = 39.\n3. The tent costs 210 − 39 = $171.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: Write the system",
+        "text": "x red and y blue beads, 250 in all. There are 10 fewer red ones than 3 times the number of blue ones. The system is x = 3y − 10 and x + y = 250.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: A perimeter",
+        "text": "The perimeter of a field is 460 yards. It is 40 yards longer than wide. Length and width together are 230 yards. w + (w + 40) = 230, so w = 95 yards, and the length is 135 yards.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: Prices and numbers",
+        "text": "A stand sells 3 times as many small bags at $2 as large bags at $7. It takes in $650. With y large bags: 2(3y) + 7y = 650. So 13y = 650 and y = 50. It sells 150 small bags.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: Two speeds",
+        "text": "Mia walks at 3 miles an hour and runs at 6. She walks 2 hours longer than she runs, and the way is 24 miles long. 6t + 3(t + 2) = 24, so 9t = 18 and t = 2 hours.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 6: Which answer is asked?",
+        "text": "In Example 1, the price of the lamp is 39. But if the question is about the tent, the answer is 171. Read the question again at the end.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 7: Three parts",
+        "text": "A rope of 300 feet is cut into three pieces. The second one is 3 times as long as the first one. The third one is 20 feet longer than the second one. How long is the third one?\n1. x is the first piece. The others are 3x and 3x + 20.\n2. x + 3x + 3x + 20 = 300, so 7x = 280 and x = 40.\n3. The third piece: 3 × 40 + 20 = **140 feet**.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "\"10 fewer than 3 times y\" is 3y − 10, not 10 − 3y.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Add your amounts. Do they give the total of the story?",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Choose a letter for the amount that the others depend on.\n- Write the other amounts with this letter.\n- At the end, answer the question.",
+        "kind": "sum"
       }
     ],
     "sets": [
@@ -193,7 +285,7 @@
               },
               {
                 "option": "y = 2x + 7 and x + y = 49",
-                "text": "Here x is the greater number here: there are more pages on Saturday. x is twice y, plus 7, and both together are 49."
+                "text": "Here x is the greater number: there are more pages on Saturday. x is twice y, plus 7, and both together are 49."
               },
               {
                 "option": "x = 2y − 7 and x + y = 49",

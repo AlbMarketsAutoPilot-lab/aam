@@ -6,12 +6,79 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Bring the letters to one side",
-      "text": "When x stands on both sides, first make it disappear on one side: add or subtract the same term with x on both sides. It is easiest to take away the smaller number of x. Then undo the addition or subtraction, and at the end the multiplication. Whatever you do on one side, do it on the other side, too. A term with a minus in front goes away when you add it."
+      "heading": "The letter on both sides",
+      "text": "In 3x + 4 = x + 14, there is an x on each side. Think of two rows of tiles with the same value. You may take the same away from both rows, and they still have the same value.\n1. Take one x away from both rows: 2x + 4 = 14.\n2. Take 4 away from both rows: 2x = 10.\n3. Divide by 2: x = 5.",
+      "pic": {
+        "kind": "xbar",
+        "rows": [
+          [
+            "x",
+            "x",
+            "x",
+            "1",
+            "1",
+            "1",
+            "1"
+          ],
+          [
+            "x",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ]
+        ]
+      }
     },
     {
-      "heading": "Example",
-      "text": "350x + 200 = 250x + 60,500: subtract 250x on both sides, and 100x + 200 = 60,500. So 100x = 60,300 and x = **603**."
+      "heading": "Example 1: Take away the smaller number of x",
+      "text": "4x − 45 = 19x + 180\n1. Subtract 4x on both sides: −45 = 15x + 180.\n2. Subtract 180: −225 = 15x.\n3. Divide by 15: −15 = x. You may turn it around: **x = −15**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A term with a minus sign",
+      "text": "−8x + 20 = 5x − 149. To make −8x disappear, add 8x on both sides: 20 = 13x − 149. Add 149: 169 = 13x. So x = 13.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: First tidy up each side",
+      "text": "9x + 14 − 2x = 20x − 5x − 90\n1. Combine like terms: 7x + 14 = 15x − 90.\n2. Subtract 7x: 14 = 8x − 90. Add 90: 104 = 8x.\n3. Divide by 8: x = 13.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: The question asks for the value",
+      "text": "For which value are 8x − 50 and 3x + 40 equal?\n1. 8x − 50 = 3x + 40, so 5x = 90 and x = 18.\n2. Put 18 in: 144 − 50 = 94. The other one: 54 + 40 = 94. Both have the value **94**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: An equation hides in a shape",
+      "text": "In a rectangle, two opposite sides are 6x − 11 and 2x + 21 units long. Another side is x + 5 units long. What is the perimeter?\n1. Opposite sides of a rectangle are equal: 6x − 11 = 2x + 21.\n2. 4x = 32, so x = 8.\n3. The sides are 48 − 11 = 37 and 8 + 5 = 13 units long.\n4. The perimeter is 2 × (37 + 13) = 100 units.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do the same on both sides. To undo − 45, add 45. To undo + 180, subtract 180.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put your number into both sides of the first line. They must have the same value.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Combine like terms on each side.\n- Bring the terms with x to one side, and the numbers to the other side.\n- Divide at the end.",
+      "kind": "sum"
     }
   ],
   "sets": [

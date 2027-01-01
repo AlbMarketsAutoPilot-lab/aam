@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "Count the factors",
-      "text": "In a product of powers with the same base, count all factors: keep the base and add the exponents. A number without an exponent has the exponent 1. For a missing exponent, subtract. If the bases differ, look for a common one: 4 is 2², 27 is 3³. If the bases differ but the exponents are equal, multiply the bases and keep the exponent. In a sum, the exponents are not added. But equal powers can be counted: three times a power of 3 is one more factor 3."
+      "text": "20³ means 20 × 20 × 20. In a product of powers with the same base, just count all the factors."
     },
     {
-      "heading": "Example",
-      "text": "20³ × 20 × 20⁶: 3 + 1 + 6 = 10, so it is **20¹⁰**. And 3⁴⁰ + 3⁴⁰ + 3⁴⁰ is 3 times 3⁴⁰, or **3⁴¹**."
+      "heading": "Example 1: Two powers",
+      "text": "20³ × 20⁴ = (20 × 20 × 20) × (20 × 20 × 20 × 20). That makes 3 + 4 = 7 factors: **20⁷**.\nThe rule: **keep the base, and add the exponents.**",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A negative base",
+      "text": "(−20)⁵ × (−20)³ = **(−20)⁸**. The base stays −20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A number without an exponent",
+      "text": "20³ × 20 × 20⁶: 20 alone is 20¹. So the exponent is 3 + 1 + 6 = 10, and the product is **20¹⁰**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A missing exponent",
+      "text": "20ⁿ × 20ⁿ × 20⁵ = 20³¹. Write only the exponents: 2n + 5 = 31. So 2n = 26 and n = 13.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The bases are different",
+      "text": "- Look for a common base: 400 = 20². So 400³ × 20⁵ = 20⁶ × 20⁵ = **20¹¹**.\n- Equal exponents: 20⁷ × 3⁷ = (20 × 3)⁷ = **60⁷**. There are 7 pairs of 20 and 3.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A sum is different",
+      "text": "20⁴ + 20⁴ is 2 × 20⁴, not 20⁸. But 2⁴⁰ + 2⁴⁰ = 2 × 2⁴⁰ = **2⁴¹**: here the 2 in front is one more factor of the base.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Three bases",
+      "text": "Find n: 2ⁿ × 64³ × 128 = 2⁴⁰.\n1. Write all numbers as powers of 2: 64 = 2⁶ and 128 = 2⁷.\n2. 64³ means three times 2⁶: 6 + 6 + 6 = 18 factors, so 2¹⁸.\n3. The exponents: n + 18 + 7 = 40.\n4. So n = 40 − 25 = **15**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not multiply the bases: 20³ × 20⁴ is not 400⁷. And do not multiply the exponents: it is not 20¹².",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Try the rule with small numbers: 2² × 2³ = 4 × 8 = 32, and 2⁵ = 32. It fits.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Same base in a product: add the exponents.\n- A number without an exponent has the exponent 1.\n- Different bases: look for a common base, or for equal exponents.\n- The rule is for products, not for sums.",
+      "kind": "sum"
     }
   ],
   "sets": [

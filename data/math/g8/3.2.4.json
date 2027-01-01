@@ -6,12 +6,312 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Read a function graph",
-      "text": "Each point of the graph has an x and its y. To find y for an x, start at x on the horizontal axis, go straight up or down to the curve, and read y at the vertical axis. To find x for a y, go the other way: from y to the curve, and then to the x-axis. A y can belong to several x: draw a horizontal line and count how often it meets the curve. Look at the numbers at the axes: one space can stand for 2, 5 or 10."
+      "heading": "Read a graph in two directions",
+      "text": "A graph answers two kinds of questions: What is y for this x? And for which x is y equal to this number? You only need to know where to start."
     },
     {
-      "heading": "Example",
-      "text": "The curve goes through (400, 700). So for x = 400, y is **700**. If it goes through (900, 700), too, two values of x have y = 700."
+      "heading": "Example 1: Find y",
+      "text": "Start at x on the horizontal axis. Go straight up or down to the graph. Then go across to the y-axis and read y. In the picture, start at x = 2 and go up. You meet the graph at the height 3.",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 4,
+        "pts": [],
+        "crv": [
+          [
+            [
+              -2.5,
+              -2.06
+            ],
+            [
+              -2.375,
+              -1.79
+            ],
+            [
+              -2.25,
+              -1.52
+            ],
+            [
+              -2.125,
+              -1.25
+            ],
+            [
+              -2,
+              -1
+            ],
+            [
+              -1.875,
+              -0.75
+            ],
+            [
+              -1.75,
+              -0.52
+            ],
+            [
+              -1.625,
+              -0.29
+            ],
+            [
+              -1.5,
+              -0.06
+            ],
+            [
+              -1.375,
+              0.15
+            ],
+            [
+              -1.25,
+              0.36
+            ],
+            [
+              -1.125,
+              0.56
+            ],
+            [
+              -1,
+              0.75
+            ],
+            [
+              -0.875,
+              0.93
+            ],
+            [
+              -0.75,
+              1.11
+            ],
+            [
+              -0.625,
+              1.28
+            ],
+            [
+              -0.5,
+              1.44
+            ],
+            [
+              -0.375,
+              1.59
+            ],
+            [
+              -0.25,
+              1.73
+            ],
+            [
+              -0.125,
+              1.87
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0.125,
+              2.12
+            ],
+            [
+              0.25,
+              2.23
+            ],
+            [
+              0.375,
+              2.34
+            ],
+            [
+              0.5,
+              2.44
+            ],
+            [
+              0.625,
+              2.53
+            ],
+            [
+              0.75,
+              2.61
+            ],
+            [
+              0.875,
+              2.68
+            ],
+            [
+              1,
+              2.75
+            ],
+            [
+              1.125,
+              2.81
+            ],
+            [
+              1.25,
+              2.86
+            ],
+            [
+              1.375,
+              2.9
+            ],
+            [
+              1.5,
+              2.94
+            ],
+            [
+              1.625,
+              2.96
+            ],
+            [
+              1.75,
+              2.98
+            ],
+            [
+              1.875,
+              3
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              2.125,
+              3
+            ],
+            [
+              2.25,
+              2.98
+            ],
+            [
+              2.375,
+              2.96
+            ],
+            [
+              2.5,
+              2.94
+            ],
+            [
+              2.625,
+              2.9
+            ],
+            [
+              2.75,
+              2.86
+            ],
+            [
+              2.875,
+              2.81
+            ],
+            [
+              3,
+              2.75
+            ],
+            [
+              3.125,
+              2.68
+            ],
+            [
+              3.25,
+              2.61
+            ],
+            [
+              3.375,
+              2.53
+            ],
+            [
+              3.5,
+              2.44
+            ],
+            [
+              3.625,
+              2.34
+            ],
+            [
+              3.75,
+              2.23
+            ],
+            [
+              3.875,
+              2.12
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              4.125,
+              1.87
+            ],
+            [
+              4.25,
+              1.73
+            ],
+            [
+              4.375,
+              1.59
+            ],
+            [
+              4.5,
+              1.44
+            ],
+            [
+              4.625,
+              1.28
+            ],
+            [
+              4.75,
+              1.11
+            ],
+            [
+              4.875,
+              0.93
+            ],
+            [
+              5,
+              0.75
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: Find x",
+      "text": "Start at y on the vertical axis. Go across, to the left and to the right, until you meet the graph. Then go to the x-axis. There can be more than one answer! In the picture, the height 0 comes two times.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: How many times?",
+      "text": "Draw a horizontal line at the height you want. Count the places where it meets the graph. A curve with many turns can have the same height three or four times.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: The change of y",
+      "text": "For x = −40, y is −25. For x = 30, y is 45. The change is the end minus the start: 45 − (−25) = 70. If y goes down, the change is negative.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The greatest and the least value",
+      "text": "Look for the highest point. Its height is the greatest value. At the point (35, 90), the greatest value is 90, not 35. In the same way, the lowest point gives the least value.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Use an answer again",
+      "text": "For x = 20, a graph has y = 50. For x = 50, it has y = −60. Start with 20 and use its y as the next x. Then you get 20 → 50 → −60.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Above a height",
+      "text": "For how many integers x is y greater than 2?\n1. Draw a horizontal line at the height 2.\n2. Look at the integers x one by one. Count only those with a point above the line.\n3. A point on the line does not count, because 2 is not greater than 2.\nIn the picture, there are **three such integers**: 1, 2 and 3. For 0 and 4, the curve is exactly at the height 2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Look at the numbers at the axes. One space can stand for 10 or 20, not only for 1.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Say your answer as a point (x, y). Is this point on the graph?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- From x go up or down, from y go across.\n- One x has one y. One y can have many x.\n- Change of y: end minus start.",
+      "kind": "sum"
     }
   ],
   "sets": [

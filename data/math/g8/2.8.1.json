@@ -6,12 +6,83 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "The start and the change",
-      "text": "A line y = mx + b crosses the y-axis at b, the y-intercept. In a story, b is the value for x = 0: the amount at the start. The slope m is the change for each 1 of x: each hour, each day or each week. If the amount gets less, the slope is negative. On a graph, read the start at the y-axis, and find the slope with two points. If the start changes, the line moves up or down. If the change is different, it gets steeper or less steep."
+      "heading": "Two numbers tell the story",
+      "text": "Many stories fit y = mx + b. Something is there at the start, and then it changes by the same amount again and again.\n- b, the **y-intercept**: the value for x = 0, at the start.\n- m, the **slope**: the change for each 1 of x."
     },
     {
-      "heading": "Example",
-      "text": "A store has 2,000 pens and sells 55 each day: y = −55x + 2,000. After 20 days, **900** pens are left."
+      "heading": "Example 1: Read an equation",
+      "text": "V = −18m + 720 is the amount in a tank in liters after m minutes. At the start, there are 720 liters. Every minute, 18 liters flow out: the minus sign says that it gets less. After 10 minutes: 720 − 180 = 540 liters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: From a story to the graph",
+      "text": "A tree is 140 centimeters high and grows 35 centimeters a year. The slope is 35, and the y-intercept is 140. The line starts at the y-axis and goes up.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Read a graph",
+      "text": "The picture shows a savings jar. For 0 weeks, the line is at 30: at the start, there are $30. After 2 weeks, it is at 50. The change is 20 in 2 weeks, so $10 each week. The slope is 10.",
+      "kind": "example",
+      "pic": {
+        "kind": "plane",
+        "x": 6,
+        "y": 6,
+        "sy": 10,
+        "lns": [
+          {
+            "p": [
+              [
+                0,
+                30
+              ],
+              [
+                1,
+                40
+              ],
+              [
+                2,
+                50
+              ],
+              [
+                3,
+                60
+              ]
+            ]
+          }
+        ],
+        "xl": "weeks",
+        "yl": "dollars"
+      }
+    },
+    {
+      "heading": "Example 4: What changes in the line?",
+      "text": "- The jar starts with more money: only the y-intercept grows.\n- More is added every week: only the slope grows, and the line gets steeper.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Back to the start",
+      "text": "After 3 weeks, there are $118 in a jar, and after 9 weeks $250. What was there at the start?\n1. In 6 weeks, it changes by 132. That is 132 ÷ 6 = 22 each week.\n2. Go back 3 weeks: 118 − 66 = 52. At the start, there were **$52**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: The slope changes on the way",
+      "text": "A tank holds 640 liters. For 20 minutes, 12 liters flow out every minute. Then it is 25 liters every minute. After how many minutes in all is it empty?\n1. In the first 20 minutes: 20 × 12 = 240 liters. So 400 liters are left.\n2. Now 400 ÷ 25 = 16 more minutes.\n3. In all: 20 + 16 = 36 minutes.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The number with the letter is the change. The number that stands alone is the start. Do not switch them.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put 0 in for the letter. Only the start is left.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Slope: each hour, each week, each minute.\n- y-intercept: at the start.\n- An amount that gets less has a negative slope.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -175,12 +246,83 @@
   "us": {
     "intro": [
       {
-        "heading": "The start and the change",
-        "text": "A line y = mx + b crosses the y-axis at b, the y-intercept. In a story, b is the value for x = 0: the amount at the start. The slope m is the change for each 1 of x: each hour, each day or each week. If the amount gets less, the slope is negative. On a graph, read the start at the y-axis, and find the slope with two points. If the start changes, the line moves up or down. If the change is different, it gets steeper or less steep."
+        "heading": "Two numbers tell the story",
+        "text": "Many stories fit y = mx + b. Something is there at the start, and then it changes by the same amount again and again.\n- b, the **y-intercept**: the value for x = 0, at the start.\n- m, the **slope**: the change for each 1 of x."
       },
       {
-        "heading": "Example",
-        "text": "A store has 2,000 pens and sells 55 each day: y = −55x + 2,000. After 20 days, **900** pens are left."
+        "heading": "Example 1: Read an equation",
+        "text": "V = −6m + 240 is the amount in a tank in gallons after m minutes. At the start, there are 240 gallons. Every minute, 6 gallons flow out: the minus sign says that it gets less. After 10 minutes: 240 − 60 = 180 gallons.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: From a story to the graph",
+        "text": "A tree is 55 inches high and grows 14 inches a year. The slope is 14, and the y-intercept is 55. The line starts at the y-axis and goes up.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: Read a graph",
+        "text": "The picture shows a savings jar. For 0 weeks, the line is at 30: at the start, there are $30. After 2 weeks, it is at 50. The change is 20 in 2 weeks, so $10 each week. The slope is 10.",
+        "kind": "example",
+        "pic": {
+          "kind": "plane",
+          "x": 6,
+          "y": 6,
+          "sy": 10,
+          "lns": [
+            {
+              "p": [
+                [
+                  0,
+                  30
+                ],
+                [
+                  1,
+                  40
+                ],
+                [
+                  2,
+                  50
+                ],
+                [
+                  3,
+                  60
+                ]
+              ]
+            }
+          ],
+          "xl": "weeks",
+          "yl": "dollars"
+        }
+      },
+      {
+        "heading": "Example 4: What changes in the line?",
+        "text": "- The jar starts with more money: only the y-intercept grows.\n- More is added every week: only the slope grows, and the line gets steeper.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: Back to the start",
+        "text": "After 3 weeks, there are $118 in a jar, and after 9 weeks $250. What was there at the start?\n1. In 6 weeks, it changes by 132. That is 132 ÷ 6 = 22 each week.\n2. Go back 3 weeks: 118 − 66 = 52. At the start, there were **$52**.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 6: The slope changes on the way",
+        "text": "A tank holds 200 gallons. For 20 minutes, 4 gallons flow out every minute. Then it is 8 gallons every minute. After how many minutes in all is it empty?\n1. In the first 20 minutes: 20 × 4 = 80 gallons. So 120 gallons are left.\n2. Now 120 ÷ 8 = 15 more minutes.\n3. In all: 20 + 15 = 35 minutes.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "The number with the letter is the change. The number that stands alone is the start. Do not switch them.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Put 0 in for the letter. Only the start is left.",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Slope: each hour, each week, each minute.\n- y-intercept: at the start.\n- An amount that gets less has a negative slope.",
+        "kind": "sum"
       }
     ],
     "sets": [

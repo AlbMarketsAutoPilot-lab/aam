@@ -6,12 +6,53 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Start from the point",
-      "text": "If you know the slope m and one point of a line, only b is missing in y = mx + b. Put the numbers of the point in for x and y, and solve for b: b = y − m × x. Watch the signs: subtracting a negative number is adding. Parallel lines have the same slope, so \"parallel to y = 3x + 1\" tells you that m is 3. In a story, the price for each one is the slope, and the fee at the start is b."
+      "heading": "The slope and one point",
+      "text": "If you know the **slope** and **one point** of a line, only the y-intercept b is missing. Put the point into y = mx + b and solve for b."
     },
     {
-      "heading": "Example",
-      "text": "Slope −30, point (20, 500): b = 500 − (−600) = **1,100**. The line is y = −30x + 1,100."
+      "heading": "Example 1: Find b",
+      "text": "The slope is 12, and the line goes through (20, 300). 300 = 12 × 20 + b, so 300 = 240 + b, and b = 60. The line is y = 12x + 60.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Negative numbers",
+      "text": "The slope is −11, and the line goes through (−30, 250). −11 × (−30) = 330. So 250 = 330 + b, and b = −80. The line is y = −11x − 80.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A fraction",
+      "text": "The slope is 5/8, and the line goes through (40, 5). 5/8 of 40 is 25. So 5 = 25 + b, and b = −20. The line is y = 5/8 x − 20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Parallel lines",
+      "text": "Two **parallel** lines never meet. They have the same slope. Which line is parallel to y = 12x + 60 and goes through (10, 50)? The slope is 12 again. b = 50 − 120 = −70. So it is y = 12x − 70.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: In a story",
+      "text": "A hall costs $75 an hour, and there is one fee. For 20 hours, you pay $1,640. The slope is 75. The fee: 1,640 − 1,500 = 140. So C = 75h + 140.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: The slope is hidden",
+      "text": "A line is parallel to 30x − 2y = 50 and goes through (20, 180). Which line is it?\n1. The slope of 30x − 2y = 50 is not 30! Solve for y first: −2y = −30x + 50, so y = 15x − 25.\n2. Now you see the slope: 15.\n3. Find b: 180 − 15 × 20 = 180 − 300 = −120.\n4. The line is **y = 15x − 120**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The y of the point is not b, unless its x is 0. And the sign matters: minus a negative number means adding.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put the point into your equation. Both sides must be equal.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- b is y minus m times x.\n- Parallel lines: the same slope.\n- Other forms: solve for y, then read the slope.",
+      "kind": "sum"
     }
   ],
   "sets": [

@@ -6,12 +6,77 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "One point and the slope",
-      "text": "One point and the slope are enough to draw a line. Mark the point. Then go right by the denominator of the slope, and up by its numerator, or down if the slope is negative. Mark this second point and draw the line. You can also go the other way: left and down for a positive slope, left and up for a negative one. A line with the slope 0 is horizontal, and a line with an undefined slope is vertical."
+      "heading": "One point and the slope are enough",
+      "text": "A line is fixed if you know one point and its slope. Mark the point. Then take a step with the slope and mark the next point. Draw the line."
     },
     {
-      "heading": "Example",
-      "text": "The slope is 11/30, and the line goes through (20, 50). Go 30 right and 11 up: the next point is **(50, 61)**."
+      "heading": "Example 1: Draw it",
+      "text": "The line goes through (−2, 3) and has the slope −3/2. From (−2, 3), go 2 to the right and 3 down. You come to (0, 0). Again: (2, −3).",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 3,
+        "pts": [],
+        "lns": [
+          {
+            "p": [
+              [
+                -2,
+                3
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                2,
+                -3
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: The next point without a picture",
+      "text": "Start at (10, 4), slope 7/3. Go 3 to the right and 7 up: (13, 11).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: To the left",
+      "text": "The slope is −2/5. What happens if you go 15 to the left? The run is −15, and the rise is −2/5 × (−15) = 6. So go 6 up. To the left, a falling line goes up.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Where does it cross the y-axis?",
+      "text": "The line goes through (−6, 5) with the slope 7/2.\n1. On the y-axis, x is 0. From −6 to 0, the run is 6.\n2. The rise is 7/2 × 6 = 21.\n3. The y-intercept is 5 + 21 = **26**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Special slopes",
+      "text": "Slope 0: the line is horizontal, and y is the same everywhere. Undefined slope: the line is vertical, and x is the same everywhere. Both can go through the same point.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Two lines through one point",
+      "text": "Two lines go through (12, 7). Their slopes are 3/4 and −5/3. How many units apart do they cross the y-axis?\n1. From 12 back to 0, the run is −12.\n2. First line: 3/4 × (−12) = −9, so it crosses at 7 − 9 = −2.\n3. Second line: −5/3 × (−12) = 20, so it crosses at 7 + 20 = 27.\n4. They are 27 − (−2) = 29 units apart.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Start at the given point, not at (0, 0). The slope tells the way, not the next point.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Find the slope from your two points. Is it the given one?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Mark the point, then use the slope.\n- Right by the denominator, up or down by the numerator.\n- To the left, the signs turn around.",
+      "kind": "sum"
     }
   ],
   "sets": [

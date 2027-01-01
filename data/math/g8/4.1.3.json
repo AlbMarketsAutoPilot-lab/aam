@@ -6,12 +6,101 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Far from the pattern",
-      "text": "An outlier is a dot that lies far away from the pattern of the others. Think of a line or a band through most of the dots: a dot far above or below it is an outlier. A dot far to the right is no outlier if it still follows the pattern. If you know the line, find its y for the x of the dot, and compare. An outlier can be a mistake, or a special case. Read both of its numbers to see what it tells you."
+      "heading": "A dot that does not fit",
+      "text": "Most dots follow a pattern. But sometimes one dot lies far away from all the others. It is called an **outlier**."
     },
     {
-      "heading": "Example",
-      "text": "The dots lie close to y = 100x + 500. For x = 7, the line gives **1,200**. The dot (7, 1,190) is close to it, but (7, 300) is an outlier."
+      "heading": "Example 1: Find it in a picture",
+      "text": "Think of a line through the middle of the dots. In the picture, seven dots lie close to it. The dot at (60, 10) lies far below. It is the outlier.",
+      "kind": "example",
+      "pic": {
+        "kind": "scat",
+        "nx": 7,
+        "ny": 6,
+        "sx": 10,
+        "sy": 10,
+        "pts": [
+          [
+            10,
+            13
+          ],
+          [
+            20,
+            21
+          ],
+          [
+            25,
+            26
+          ],
+          [
+            35,
+            31
+          ],
+          [
+            45,
+            42
+          ],
+          [
+            50,
+            44
+          ],
+          [
+            65,
+            55
+          ],
+          [
+            60,
+            10
+          ]
+        ],
+        "xl": "size",
+        "yl": "food"
+      }
+    },
+    {
+      "heading": "Example 2: Find it in numbers",
+      "text": "(20, 110), (30, 160), (40, 205), (50, 120), (60, 310). The second numbers rise by about 50 for 10 more across. For 50, you expect about 260. But 120 is far from that. So (50, 120) is the outlier.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: What does it mean?",
+      "text": "Larger dogs mostly eat more. An outlier far to the right and low down is a large dog that eats little. Across you read the size, and up the food.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: No outlier",
+      "text": "Not every plot has one. If all dots are close to the pattern, the number of outliers is 0. A dot at the edge of the pattern is not an outlier.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: With a line",
+      "text": "The dots lie close to y = 12x + 30. Is (20, 265) an outlier? For x = 20, the line gives 240 + 30 = 270. 265 is close. So it is none. But (20, 150) is one.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Why does it happen?",
+      "text": "Somebody can make a mistake when writing down a number. Or something special happened. Do not simply forget an outlier. Ask why it is there!",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: What changes without it?",
+      "text": "Take the pairs of Example 2. Leave the outlier out. What is the mean of the other second numbers?\n1. The outlier is (50, 120).\n2. The others have 110, 160, 205 and 310.\n3. Add them: 110 + 160 + 205 + 310 = 785. Divide by 4: 785 ÷ 4 = **196.25**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The highest dot is not always the outlier. It can be a good part of the pattern.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Cover the dot with your finger. Do all the others now make a clear pattern?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- An outlier is far from the pattern.\n- Read its two numbers to see what is special.\n- There can be none, one, or more than one.",
+      "kind": "sum"
     }
   ],
   "sets": [

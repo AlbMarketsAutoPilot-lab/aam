@@ -7,11 +7,77 @@
   "intro": [
     {
       "heading": "Up, down or level",
-      "text": "Read a graph from left to right. Where it goes up, the function is increasing: y grows when x grows. Where it goes down, it is decreasing. Where it is level, it is constant: y stays the same. You name such a part with its x-values, from where it begins to where it ends, not with the y-values. The parts meet at the tops and bottoms of the graph. A function can increase in several parts; then name all of them."
+      "text": "Read a graph like a sentence, from left to right. Ask at each place: does y go up, go down, or stay the same?\n- It goes up: the function is **increasing**.\n- It goes down: the function is **decreasing**.\n- It stays level: the function is **constant**."
     },
     {
-      "heading": "Example",
-      "text": "A graph goes up from x = 0 to x = 400, down to x = 700, and up again to x = 900. It is decreasing **from 400 to 700**, for 300 in all."
+      "heading": "Example 1: Name a part",
+      "text": "Look at the picture. From x = 0 to x = 3, the graph goes up. So the function is increasing from 0 to 3. You name a part with its x-values, from where it begins to where it ends.",
+      "kind": "example",
+      "pic": {
+        "kind": "sketch",
+        "xl": "x",
+        "yl": "y",
+        "p": [
+          [
+            0,
+            2
+          ],
+          [
+            3,
+            9
+          ],
+          [
+            5,
+            9
+          ],
+          [
+            8,
+            3
+          ]
+        ],
+        "b": "wlw",
+        "nx": true
+      }
+    },
+    {
+      "heading": "Example 2: The whole graph",
+      "text": "The picture goes on: from 3 to 5, it stays level. From 5 to 8, it goes down. Then the graph ends.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Tops and bottoms",
+      "text": "Where a graph changes from increasing to decreasing, it has a top. Where it changes from decreasing to increasing, it has a bottom. To find this place, read the x below the top or the bottom.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: More than one part",
+      "text": "A graph rises from 0 to 20, falls from 20 to 35, and rises again from 35 to 60. It is increasing in two parts: 0 to 20 and 35 to 60. Do not write \"0 to 60\", because in between, it falls.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: How long in all?",
+      "text": "In Example 4, x is the time in hours. The rising parts are 20 and 25 hours long. In all, it rises for 45 hours.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Compare rising and falling",
+      "text": "A graph shows the temperature for 80 hours. It rises from 0 to 15, stays level from 15 to 40, falls from 40 to 62, and rises from 62 to 80. How many hours longer does it rise than fall?\n1. It rises for 15 hours and for 80 − 62 = 18 hours. Together: 33 hours.\n2. It falls for 62 − 40 = 22 hours.\n3. The level part counts for neither of them.\n4. 33 − 22 = **11 hours** longer.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Use the numbers at the horizontal axis, not the heights. And a high place is not the same as \"increasing\": a graph can be high and fall.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put your finger on the left end and follow the graph. Say \"up\", \"level\" or \"down\" at each part.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Read from left to right.\n- Name the parts with x-values.\n- There can be several parts of the same kind.",
+      "kind": "sum"
     }
   ],
   "sets": [

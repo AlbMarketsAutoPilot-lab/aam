@@ -6,12 +6,113 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Find each unit rate",
-      "text": "Two proportional relationships can be shown in different ways: as a table, a graph, an equation or a sentence. To compare them, find the unit rate of each one. In a table, divide y by x. On a graph, take a point on the line and divide its second number by its first. In an equation y = kx, the unit rate is k. In a sentence, divide the amounts. The greater unit rate grows faster, and its line is steeper."
+      "heading": "Different forms, one question",
+      "text": "Which one is faster? Which one is cheaper? Two proportional relationships can come as a table, a graph, an equation or a sentence. To compare them, find the **unit rate** of each: the amount of y for 1 of x."
     },
     {
-      "heading": "Example",
-      "text": "Machine A: y = 210x. Machine B makes 921 parts in 4 minutes, so 230.25 a minute. B is faster by **20.25** parts a minute."
+      "heading": "Example 1: A table and an equation",
+      "text": "Table A has the column x = 3, y = 39. Relationship B is y = 12x.\n1. In the table: 39 ÷ 3 = 13. Another column gives the same: 65 ÷ 5 = 13.\n2. In the equation, the unit rate stands in front of x: 12.\n3. A is greater, by 1.",
+      "kind": "example",
+      "pic": {
+        "kind": "rtab",
+        "heads": [
+          "x",
+          "y"
+        ],
+        "rows": [
+          [
+            "3",
+            "5",
+            "8"
+          ],
+          [
+            "39",
+            "65",
+            "104"
+          ]
+        ],
+        "xy": true
+      }
+    },
+    {
+      "heading": "Example 2: A graph",
+      "text": "The line goes through (4, 60). Read the numbers at the axes: 60 ÷ 4 = 15. So its unit rate is 15.",
+      "kind": "example",
+      "pic": {
+        "kind": "plane",
+        "x": 6,
+        "y": 6,
+        "sy": 15,
+        "lns": [
+          {
+            "p": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                15
+              ],
+              [
+                2,
+                30
+              ],
+              [
+                3,
+                45
+              ],
+              [
+                4,
+                60
+              ],
+              [
+                5,
+                75
+              ],
+              [
+                6,
+                90
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Example 3: Two speeds",
+      "text": "Ana cycles 57 kilometers in 3 hours. Sam's distance is d = 17h. Ana: 57 ÷ 3 = 19. Ana is faster, by 2 kilometers an hour.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: The difference grows",
+      "text": "For x = 30, how far apart are the relationships of Example 1? For 1 of x, the difference is 1. For 30 of x, it is 30. You can also find both values: 390 and 360.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Two pumps",
+      "text": "Pump A moves 252 liters in 9 minutes. Pump B moves y liters in x minutes, with y = 25x. Pump A moves 252 ÷ 9 = 28 a minute. That is 3 more each minute, and in 40 minutes 120 liters more.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Who arrives first, and by how much?",
+      "text": "Ana cycles 54 kilometers in 3 hours. Sam's distance is d = 15h. Both ride 45 kilometers. How many minutes earlier does Ana arrive?\n1. Ana rides 54 ÷ 3 = 18 kilometers an hour. Time is distance divided by speed: 45/18 of an hour. That is 2 1/2 hours, or 150 minutes.\n2. Sam needs 45/15 of an hour. That is 3 hours, or 180 minutes.\n3. Ana arrives **30** minutes earlier.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not compare 39 with 12. The 39 belongs to x = 3, not to x = 1. Compare only unit rates.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Multiply the unit rate by x. Do you get the y of the table or of the sentence?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Table, graph or sentence: divide y by x.\n- Equation y = mx: the unit rate is m.\n- An hour has 60 minutes, not 100.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -237,12 +338,113 @@
   "us": {
     "intro": [
       {
-        "heading": "Find each unit rate",
-        "text": "Two proportional relationships can be shown in different ways: as a table, a graph, an equation or a sentence. To compare them, find the unit rate of each one. In a table, divide y by x. On a graph, take a point on the line and divide its second number by its first. In an equation y = kx, the unit rate is k. In a sentence, divide the amounts. The greater unit rate grows faster, and its line is steeper."
+        "heading": "Different forms, one question",
+        "text": "Which one is faster? Which one is cheaper? Two proportional relationships can come as a table, a graph, an equation or a sentence. To compare them, find the **unit rate** of each: the amount of y for 1 of x."
       },
       {
-        "heading": "Example",
-        "text": "Machine A: y = 210x. Machine B makes 921 parts in 4 minutes, so 230.25 a minute. B is faster by **20.25** parts a minute."
+        "heading": "Example 1: A table and an equation",
+        "text": "Table A has the column x = 3, y = 39. Relationship B is y = 12x.\n1. In the table: 39 ÷ 3 = 13. Another column gives the same: 65 ÷ 5 = 13.\n2. In the equation, the unit rate stands in front of x: 12.\n3. A is greater, by 1.",
+        "kind": "example",
+        "pic": {
+          "kind": "rtab",
+          "heads": [
+            "x",
+            "y"
+          ],
+          "rows": [
+            [
+              "3",
+              "5",
+              "8"
+            ],
+            [
+              "39",
+              "65",
+              "104"
+            ]
+          ],
+          "xy": true
+        }
+      },
+      {
+        "heading": "Example 2: A graph",
+        "text": "The line goes through (4, 60). Read the numbers at the axes: 60 ÷ 4 = 15. So its unit rate is 15.",
+        "kind": "example",
+        "pic": {
+          "kind": "plane",
+          "x": 6,
+          "y": 6,
+          "sy": 15,
+          "lns": [
+            {
+              "p": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  15
+                ],
+                [
+                  2,
+                  30
+                ],
+                [
+                  3,
+                  45
+                ],
+                [
+                  4,
+                  60
+                ],
+                [
+                  5,
+                  75
+                ],
+                [
+                  6,
+                  90
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "heading": "Example 3: Two speeds",
+        "text": "Ana cycles 39 miles in 3 hours. Sam's distance is d = 11h. Ana: 39 ÷ 3 = 13. Ana is faster, by 2 miles an hour.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: The difference grows",
+        "text": "For x = 30, how far apart are the relationships of Example 1? For 1 of x, the difference is 1. For 30 of x, it is 30. You can also find both values: 390 and 360.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: Two pumps",
+        "text": "Pump A moves 108 gallons in 9 minutes. Pump B moves y gallons in x minutes, with y = 10x. Pump A moves 108 ÷ 9 = 12 a minute. That is 2 more each minute, and in 40 minutes 80 gallons more.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 6: Who arrives first, and by how much?",
+        "text": "Ana cycles 30 miles in 2 hours. Sam's distance is d = 10h. Both ride 25 miles. How many minutes earlier does Ana arrive?\n1. Ana rides 30 ÷ 2 = 15 miles an hour. Time is distance divided by speed: 25/15 of an hour. That is 1 2/3 hours, or 100 minutes.\n2. Sam needs 25/10 of an hour. That is 2 1/2 hours, or 150 minutes.\n3. Ana arrives **50** minutes earlier.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "Do not compare 39 with 12. The 39 belongs to x = 3, not to x = 1. Compare only unit rates.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Multiply the unit rate by x. Do you get the y of the table or of the sentence?",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Table, graph or sentence: divide y by x.\n- Equation y = mx: the unit rate is m.\n- An hour has 60 minutes, not 100.",
+        "kind": "sum"
       }
     ],
     "sets": [

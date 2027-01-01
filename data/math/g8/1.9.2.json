@@ -6,12 +6,56 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "E means times 10 to the power",
-      "text": "A display is too short for very large or small numbers. So a calculator changes to scientific notation. It leaves out the 10 and writes E in front of the exponent. The number after E is the exponent of 10, not of the number before it. A minus sign after E means a number less than 1. To write the number in standard form, move the point as many places as the exponent says. If you multiply or divide by a power of 10, only the exponent changes."
+      "heading": "E means \"times 10 to the power of\"",
+      "text": "A display has only about ten places. For very large or very small numbers, a calculator changes to scientific notation. It leaves out the 10 and writes **E** in front of the exponent."
     },
     {
-      "heading": "Example",
-      "text": "7.35E14 means 7.35 × 10¹⁴, or 735,000,000,000,000. And 7.35E−11 means **7.35 × 10⁻¹¹**."
+      "heading": "A display",
+      "text": "It shows 7.35E14. That means 7.35 × 10¹⁴.",
+      "pic": {
+        "kind": "calc",
+        "t": "7.35E14"
+      }
+    },
+    {
+      "heading": "Example 1: Read it",
+      "text": "- 7.35E14 means **7.35 × 10¹⁴**, or 735,000,000,000,000.\n- 7.35E−11 means **7.35 × 10⁻¹¹**, or 0.0000000000735.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Write it",
+      "text": "How does a calculator show 64,300,000,000,000? In scientific notation it is 6.43 × 10¹³. So the display shows **6.43E13**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A product with many zeros",
+      "text": "You type 60,000,000 × 7,000,000. Multiply 6 by 7: 42. The zeros: 7 + 6 = 13. So it is 42 × 10¹³ = 4.2 × 10¹⁴, and the display shows **4.2E14**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Times a power of 10",
+      "text": "The display shows 7.35E−11, and you multiply by 1,000. 1,000 = 10³, so only the exponent changes: −11 + 3 = −8. It shows 7.35E−8. If you divide by 1,000, subtract 3.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The key x²",
+      "text": "The display shows 1.3E−12. The key x² multiplies the number by itself. What does the display show then?\n1. The first factors: 1.3 × 1.3 = 1.69.\n2. The exponents: −12 + (−12) = −24.\n3. It shows **1.69E−24**.\nIf the new first factor is 10 or more, repair it: 6E13 becomes 36 × 10²⁶ = 3.6 × 10²⁷, so 3.6E27.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "7.35E14 is not 7.35¹⁴. The exponent belongs to the 10 that you do not see. And E−11 makes the number small, not negative.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Is the number after E positive? Then the number is large. Is it negative? Then it is less than 1.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- E stands for × 10 to the power of the number behind it.\n- A minus sign after E: a number less than 1.\n- Times or divided by a power of 10: only the exponent changes.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -142,7 +186,7 @@
           "wrong": [
             {
               "option": "8.3E−14",
-              "text": "Add or subtract the exponents. 100 = 10², and −7 + 2 = −5."
+              "text": "Multiplying and dividing by 100 only adds 2. 100 = 10², and −7 + 2 = −5."
             },
             {
               "option": "8.3E−4",

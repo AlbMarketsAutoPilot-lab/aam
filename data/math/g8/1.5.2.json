@@ -7,11 +7,52 @@
   "intro": [
     {
       "heading": "One solution only",
-      "text": "To solve an equation with x³, first undo the addition or subtraction, then the multiplication, until x³ stands alone. Then take the cube root. A cube has the same sign as its base, so there is only one solution. If the number is not a perfect cube, leave the cube root in the solution. The volume of a cube is its edge used as a factor three times, so the edge is the cube root of the volume. Then find what the question asks: one face, all 6 faces or all 12 edges."
+      "text": "Which number has the cube 3,375? 15 × 15 × 15 = 3,375. What about −15? (−15)³ = −3,375, because three negative factors give a negative product. So x³ = 3,375 has only **one** solution."
     },
     {
-      "heading": "Example",
-      "text": "4x³ + 100 = 32,100: 4x³ = 32,000 and x³ = 8,000, so **x = 20**. The number −20 does not fit, because its cube is −8,000."
+      "heading": "Example 1: A perfect cube",
+      "text": "x³ = 3,375: **x = 15**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: No perfect cube",
+      "text": "x³ = 411: leave the cube root: **x = ∛411**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A fraction",
+      "text": "x³ = 343/8,000: take the cube root of both numbers. x = **7/20**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: First get x³ alone",
+      "text": "6x³ + 500 = 48,500.\n1. Subtract 500: 6x³ = 48,000.\n2. Divide by 6: x³ = 8,000.\n3. Take the cube root: x = 20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Edge, face, surface",
+      "text": "A cube has a volume of 8,000 cubic units. How large are all its faces together?\n1. The edge is ∛8,000 = 20 units.\n2. One face is 20 × 20 = 400 square units.\n3. All 6 faces are 6 × 400 = **2,400** square units.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A cube of parentheses",
+      "text": "3(x − 5)³ − 100 = 23,900. Which number is x?\n1. Add 100: 3(x − 5)³ = 24,000.\n2. Divide by 3: (x − 5)³ = 8,000.\n3. Take the cube root: x − 5 = 20.\n4. Add 5: x = **25**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Divide by the number in front before you take the cube root. And the value of the parentheses is not x yet.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put your solution into the first equation: 3 × 20³ − 100 = 24,000 − 100 = 23,900. It fits.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Undo + and −, then × and ÷, then the cube.\n- A cube has the same sign as its base, so there is one solution.\n- The edge of a cube is the cube root of its volume.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -24,16 +65,16 @@
           "answer": "x = 5",
           "wrong": [
             {
-              "option": "x = 5 or x = −5",
-              "text": "(−5)³ is −125, so −5 is no solution. 5 × 5 × 5 = 125, and a cube has the same sign as its base."
-            },
-            {
               "option": "x = 4",
               "text": "4³ is 64. 5 × 5 × 5 = 125, and a cube has the same sign as its base."
             },
             {
               "option": "x = 6",
               "text": "6³ is 216. 5 × 5 × 5 = 125, and a cube has the same sign as its base."
+            },
+            {
+              "option": "x = 25",
+              "text": "25 is 5². Three equal factors are needed. 5 × 5 × 5 = 125, and a cube has the same sign as its base."
             }
           ],
           "right": "x = 5. 5 × 5 × 5 = 125, and a cube has the same sign as its base."
@@ -41,107 +82,107 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "Solve x³ = 51.",
-          "answer": "x = ∛51",
+          "question": "99 is not a perfect cube. What is the solution of x³ = 99?",
+          "answer": "x = ∛99",
           "wrong": [
             {
-              "option": "x = 17",
-              "text": "Take the cube root; do not divide by 3. (∛51)³ = 51, and no other real number has the cube 51."
+              "option": "x = 970,299",
+              "text": "Take the cube root; do not cube the number. (∛99)³ = 99, and no other real number has the cube 99."
             },
             {
-              "option": "x = √51",
-              "text": "A square root undoes a square, not a cube. (∛51)³ = 51, and no other real number has the cube 51."
+              "option": "x = √99",
+              "text": "A square root undoes a square, not a cube. (∛99)³ = 99, and no other real number has the cube 99."
             },
             {
-              "option": "x = 132,651",
-              "text": "Take the cube root; do not cube the number. (∛51)³ = 51, and no other real number has the cube 51."
+              "option": "x = 33",
+              "text": "Take the cube root; do not divide by 3. (∛99)³ = 99, and no other real number has the cube 99."
             }
           ],
-          "right": "x = ∛51. (∛51)³ = 51, and no other real number has the cube 51."
+          "right": "x = ∛99. (∛99)³ = 99, and no other real number has the cube 99."
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "x³ = 125/512. What is x?",
-          "answer": "5/8",
+          "question": "x³ = 8/125. What is x?",
+          "answer": "2/5",
           "wrong": [
             {
-              "option": "5/64",
-              "text": "Take the cube root of the denominator, too. 5³ = 125 and 8³ = 512."
+              "option": "4/25",
+              "text": "That is the square of 2/5. 2³ = 8 and 5³ = 125."
             },
             {
-              "option": "25/64",
-              "text": "That is the square of 5/8. 5³ = 125 and 8³ = 512."
+              "option": "3/5",
+              "text": "3³ is 27. 2³ = 8 and 5³ = 125."
             },
             {
-              "option": "1/2",
-              "text": "That is 1/8 too little. 5³ = 125 and 8³ = 512."
+              "option": "4/5",
+              "text": "That is 2/5 too much. 2³ = 8 and 5³ = 125."
             }
           ],
-          "right": "5/8. 5³ = 125 and 8³ = 512."
+          "right": "2/5. 2³ = 8 and 5³ = 125."
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "Solve x³ + 38 = 1,038. What is x?",
-          "answer": "10",
+          "question": "What is x if x³ + 90 = 215?",
+          "answer": "5",
           "wrong": [
             {
-              "option": "9",
-              "text": "Then x³ is 729, not 1,000. x³ = 1,038 − 38 = 1,000, and 10³ = 1,000."
+              "option": "4",
+              "text": "Then x³ is 64, not 125. x³ = 215 − 90 = 125, and 5³ = 125."
             },
             {
-              "option": "11",
-              "text": "Then x³ is 1,331, not 1,000. x³ = 1,038 − 38 = 1,000, and 10³ = 1,000."
+              "option": "25",
+              "text": "25 × 5 is 125, but you need three equal factors. x³ = 215 − 90 = 125, and 5³ = 125."
             },
             {
-              "option": "100",
-              "text": "100 × 10 is 1,000, but you need three equal factors. x³ = 1,038 − 38 = 1,000, and 10³ = 1,000."
+              "option": "6",
+              "text": "Then x³ is 216, not 125. x³ = 215 − 90 = 125, and 5³ = 125."
             }
           ],
-          "right": "10. x³ = 1,038 − 38 = 1,000, and 10³ = 1,000."
+          "right": "5. x³ = 215 − 90 = 125, and 5³ = 125."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "What is x if 7x³ − 74 = 3,510?",
-          "answer": "8",
+          "question": "Solve 5x³ + 65 = 690. What is x?",
+          "answer": "5",
           "wrong": [
             {
-              "option": "64",
-              "text": "64 × 8 is 512, but you need three equal factors. 7x³ = 3,584, so x³ = 512 and x = 8."
+              "option": "4",
+              "text": "That is 1 too little. 5x³ = 625, so x³ = 125 and x = 5."
             },
             {
-              "option": "512",
-              "text": "That is x³. Now take the cube root. 7x³ = 3,584, so x³ = 512 and x = 8."
+              "option": "3",
+              "text": "That is 2 too little. 5x³ = 625, so x³ = 125 and x = 5."
             },
             {
-              "option": "56",
-              "text": "Divide by 7 before you take the cube root. 7x³ = 3,584, so x³ = 512 and x = 8."
+              "option": "125",
+              "text": "That is x³. Now take the cube root. 5x³ = 625, so x³ = 125 and x = 5."
             }
           ],
-          "right": "8. 7x³ = 3,584, so x³ = 512 and x = 8."
+          "right": "5. 5x³ = 625, so x³ = 125 and x = 5."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "A cube has a volume of 125 cubic units. How large is one of its faces, in square units?",
-          "answer": "25",
+          "question": "A cube has a volume of 125 cubic units. What is the total length of its 12 edges?",
+          "answer": "60",
           "wrong": [
+            {
+              "option": "25",
+              "text": "That is one face. ∛125 = 5, so the edge is 5. The 12 edges are 12 × 5 = 60."
+            },
             {
               "option": "150",
-              "text": "That is all 6 faces. ∛125 = 5, so the edge is 5. One face is 5 × 5 = 25."
+              "text": "That is the area of the 6 faces. ∛125 = 5, so the edge is 5. The 12 edges are 12 × 5 = 60."
             },
             {
-              "option": "50",
-              "text": "That is two faces. ∛125 = 5, so the edge is 5. One face is 5 × 5 = 25."
-            },
-            {
-              "option": "26",
-              "text": "That is 1 too much. ∛125 = 5, so the edge is 5. One face is 5 × 5 = 25."
+              "option": "70",
+              "text": "That is 10 too much. ∛125 = 5, so the edge is 5. The 12 edges are 12 × 5 = 60."
             }
           ],
-          "right": "25. ∛125 = 5, so the edge is 5. One face is 5 × 5 = 25."
+          "right": "60. ∛125 = 5, so the edge is 5. The 12 edges are 12 × 5 = 60."
         }
       ]
     }

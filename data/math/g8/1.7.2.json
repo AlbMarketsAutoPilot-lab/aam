@@ -7,11 +7,52 @@
   "intro": [
     {
       "heading": "Reciprocal first",
-      "text": "Any number except 0 has the value 1 with the exponent 0. A minus sign in front of a power without parentheses is not part of the base, so it stays. For a negative exponent, take the reciprocal: 1 divided by the power, or the fraction turned around. For a negative base, count the factors: an even number gives a positive result, an odd number a negative one. In a sum, find each value and a common denominator. Multiplying by a power with a negative exponent means dividing."
+      "text": "Three cases need a close look:\n- **Exponent 0:** every number except 0 has the value 1. 777⁰ = 1.\n- **Negative exponent:** take the reciprocal. 20⁻² = 1/400.\n- **Negative base:** count the factors. An even number of them gives a positive result, an odd number a negative one."
     },
     {
-      "heading": "Example",
-      "text": "(−20)⁻³ = 1/(−20)³ = **−1/8,000**. 20⁻² × 6,000 is 6,000 divided by 400, or 15."
+      "heading": "Example 1: Where does the minus sign belong?",
+      "text": "(−777)⁰ = 1, but −777⁰ = **−1**. Without parentheses, the minus sign is not part of the base.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A negative base",
+      "text": "(−20)⁻² = 1/(−20)² = **1/400**: two negative factors. (−20)⁻³ = 1/(−20)³ = **−1/8,000**: three negative factors.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A fraction",
+      "text": "(3/20)⁻³ = (20/3)³ = **8,000/27**. Numerator and denominator both get the exponent.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Times and divided by",
+      "text": "- 6,000 × 20⁻² = 6,000 × 1/400 = **15**. It is the same as dividing by 400.\n- 15 ÷ 20⁻² = 15 ÷ 1/400 = 15 × 400 = **6,000**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A sum",
+      "text": "20⁰ + 20⁻¹ = 1 + 1/20 = 1 1/20. Find each value first. There is no rule for exponents in a sum.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Everything together",
+      "text": "What is the value of (1/20)⁻² + (−10)⁻³ × 777⁰?\n1. (1/20)⁻² = 20² = 400.\n2. (−10)⁻³ = 1/(−10)³ = −1/1,000.\n3. 777⁰ = 1, so the product is −1/1,000.\n4. 400 − 1/1,000 = **399 999/1,000**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "An exponent counts factors. 20⁻² is not 20 × (−2), and the exponent 0 does not make the value 0.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Is the value positive or negative? Look only at the base and at the minus signs in front, never at the sign of the exponent.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- a⁰ = 1 if a is not 0.\n- Negative exponent: reciprocal.\n- Negative base: even exponent → positive, odd exponent → negative.",
+      "kind": "sum"
     }
   ],
   "sets": [

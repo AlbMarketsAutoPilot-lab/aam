@@ -206,7 +206,7 @@ export function checkT1(q0: Question, id: string): boolean | null {
     if (G(new RegExp(`^About how much is (${D})\\? Use one digit times a power of 10\\.$|^Which one is the best estimate of (${D})\\?$`))) return best(round1(Number(g[0])), Number(g[0]));
     if (G(new RegExp(`^(${SN}) is how many times (${SN})\\?$`))) return sciVal(ev(g[0]) / ev(g[1]));
     if (G(new RegExp(`^How many times as great as (${SN}) is (${SN})\\?$`))) return sciVal(ev(g[1]) / ev(g[0]));
-    if (G(/^A (?:music video|country|stadium) (?:has|costs) \$?(\d+)(?: views| people)?, and a (?:home video|town|used car) (?:has|costs) \$?(\d+)\. About how many times as (?:many views does the music video have|many people live in the country|much does the stadium cost)\?$/)) { const [a, b] = g.map(Number); return best(round1(a) / round1(b), a / b); }
+    if (G(/^A (?:music video|country|school building) (?:has|costs) \$?(\d+)(?: views| people)?, and a (?:home video|town|used car) (?:has|costs) \$?(\d+)\. About how many times as (?:many views does the music video have|many people live in the country|much does the building cost)\?$/)) { const [a, b] = g.map(Number); return best(round1(a) / round1(b), a / b); }
     if (G(/^(?:About|A factory makes|Each of) (\d+) (?:people each send|screws a day and works|phones stores) (\d+) (?:messages a year|days|photos)\. About how many (?:messages is that|screws does it make|photos is that)\?$/)) { const [a, b] = g.map(Number); return best(round1(a) * round1(b), a * b); }
   }
   // ---- 1.9 scientific notation ----
@@ -241,7 +241,7 @@ export function checkT1(q0: Question, id: string): boolean | null {
     if (T("(?:A comet moves|A space probe flies|Light travels) (?:about )?# ~ per (hour|second)\\. How (?:far does it go|many ~ is that) in # \\1s\\?")) return sciVal(v[0] * v[1]);
     if (T("([A-Z][a-z]+) is about # ~ from the Sun, and [A-Z][a-z]+ about # ~\\. (?:How much farther from the Sun is \\1|What is the difference)\\?")) { expect(v[0]).toBeGreaterThan(v[1]); return sciVal(v[0] - v[1]); }
     if (T("A (?:bag|box) of (?:fine sand|seeds) weighs # WT, and one (?:seed|grain) weighs about # WT\\. (?:How|About how) many (?:seeds are in the box|grains are in the bag)\\?")) return sciVal(v[0] / v[1]);
-    if (T("A city has # people\\. Each uses about # LIQ of water a day\\. (?:How many LIQ does the city use in \\d days|How much water is that in \\d days, in LIQ)\\?")) return sciVal(v[0] * v[1] * Number(/in (\d) days/.exec(s)![1]));
+    if (T("A country has # people\\. Each uses about # LIQ of water a day\\. (?:How many LIQ does the country use in \\d days|How much water is that in \\d days, in LIQ)\\?")) return sciVal(v[0] * v[1] * Number(/in (\d) days/.exec(s)![1]));
     if (T("A signal goes # ~ to a probe and then # ~ to a station\\. It travels about # ~ per second\\. (?:How many seconds does it take in all|How long does it travel, in seconds)\\?")) return sciVal((v[0] + v[1]) / v[2]);
   }
   // ---- "What is …?", "Find …", "Evaluate …": one expression ----

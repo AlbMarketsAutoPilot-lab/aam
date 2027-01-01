@@ -7,11 +7,69 @@
   "intro": [
     {
       "heading": "Every root has its place",
-      "text": "Every irrational number has its own point on the number line. First find the two whole numbers it lies between: compare squares. If the line has tenths, compare the squares of the tenths. A negative number is as far from 0 as its opposite, but to the left. For an expression, first place the root, then move it: add, subtract or double. π is about 3.14. To read a point, square its value; that tells you which number is under the root."
+      "text": "Irrational numbers have exact places on the number line, just like whole numbers. To find the place of a root, compare squares."
     },
     {
-      "heading": "Example",
-      "text": "√150: 12² = 144 and 13² = 169, so it is between **12 and 13**, much nearer to 12. The point for −√150 is between −13 and −12."
+      "heading": "Example 1: Between whole numbers",
+      "text": "Where is √150? 12² = 144 and 13² = 169. So √150 is between 12 and 13. 150 is much nearer to 144, so the point is near 12.",
+      "kind": "example"
+    },
+    {
+      "heading": "The point for √150",
+      "text": "It stands a little to the right of 12.",
+      "pic": {
+        "kind": "iline",
+        "lo": 10,
+        "hi": 15,
+        "st": 1,
+        "lab": 1,
+        "pts": [
+          [
+            12.24744871391589,
+            "√150"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: From the point to the number",
+      "text": "A point is between 13 and 14. Then its square is between 169 and 196. So it can show √180, but not √200.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: With tenths",
+      "text": "Where exactly is √150? 12.2² = 148.84 and 12.3² = 151.29. So it is between 12.2 and 12.3, about in the middle.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Negative roots",
+      "text": "−√150 is the opposite of √150. It lies just as far on the other side of 0, between −13 and −12. It is nearer to −12.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Add or subtract",
+      "text": "Where is √150 − 10? Take 10 away from both ends: 12 − 10 = 2 and 13 − 10 = 3. So it is between 2 and 3. For 20 − √150, the order turns around: 20 − 13 = 7 and 20 − 12 = 8. It is between 7 and 8.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: How many roots are between two points?",
+      "text": "P is at 11.3, and Q is at 12.1. How many whole numbers have their square root between P and Q?\n1. Square both: 11.3² = 127.69 and 12.1² = 146.41.\n2. The whole numbers between them go from 128 to 146.\n3. Count them: 146 − 128 + 1 = 19. So there are **19** numbers.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not look for √150 near 75. A root is the number whose square is 150, not half of 150.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Square the whole numbers on both sides of your point. Does the number under the root lie between the two squares?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- A root lies between the two whole numbers whose squares are around it.\n- For a better place, try tenths.\n- The minus sign in front takes the point to the other side of 0.",
+      "kind": "sum"
     }
   ],
   "sets": [

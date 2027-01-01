@@ -6,12 +6,58 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Is it a square number?",
-      "text": "The square root of a whole number is rational only if the number is a square number, such as 1, 4, 9, 16 or 25. If it lies between two square numbers, its root is irrational. For a fraction, simplify first; then the numerator and the denominator must both be square numbers. Write a decimal as a fraction: hundredths work, tenths do not, because 10 is not a square number. For a product, multiply first. To make a square number, every prime factor must come up an even number of times."
+      "heading": "Is there a square number under the root?",
+      "text": "The square root of a whole number is either a whole number or irrational. There is nothing in between. So you only need to know the square numbers."
     },
     {
-      "heading": "Example",
-      "text": "√(27/48): in simplest form it is 9/16, and the root is 3/4, so it is **rational**. √(27/50) is irrational."
+      "heading": "Example 1: Whole numbers",
+      "text": "- 32 × 32 = 1,024, so √1,024 = **32** is rational.\n- √1,030 is irrational: 32² = 1,024 and 33² = 1,089, and 1,030 lies between them.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Zeros",
+      "text": "√90,000 = 300, because 300 × 300 = 90,000. But √9,000 is irrational: 9,000 is 10 times 900, and 10 is not a square number. Zeros must come in pairs.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Decimals",
+      "text": "Write the decimal as a fraction. 10.24 = 1,024/100, and both numbers are square numbers. So √10.24 = 32/10 = 3.2. But 102.4 = 1,024/10, and 10 is not a square number. So √102.4 is irrational.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Count them",
+      "text": "How many of the roots √300, √301, …, √500 are rational? Look for square numbers: 18² = 324, 19² = 361, 20² = 400, 21² = 441, 22² = 484. There are five. The next one, 23² = 529, is too great.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A product under the root",
+      "text": "Neither 32 nor 50 is a square number. But 32 × 50 = 1,600, and that is 40². So √(32 × 50) is rational. Always work out the product first.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: The least factor",
+      "text": "When is √(112n) a whole number? 112 = 16 × 7 = 4² × 7. The 16 is a square number, but the 7 has no partner. So the least n is 7: 112 × 7 = 784 = 28².",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Count all n",
+      "text": "n is a whole number from 1 to 1,000. For how many of these n is √(11n) rational?\n1. 11n must be a square number. So n must bring the second factor 11, and the rest must be a square number: n = 11 × 1, 11 × 4, 11 × 9, and so on.\n2. The greatest one: 1,000 ÷ 11 is about 90.9. The greatest square number up to 90.9 is 81 = 9².\n3. So n can be 11 times 1², 2², 3², …, 9². That makes nine numbers.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A number with many zeros, or an even number, does not have to be a square number. Test it: between which two square numbers does it lie?",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Multiply your root by itself. Do you get exactly the number under the root?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Square number under the root → rational. No square number → irrational.\n- Fractions: numerator and denominator must both be square numbers, in simplest form.\n- Products: work them out first, or look for pairs of equal factors.",
+      "kind": "sum"
     }
   ],
   "sets": [

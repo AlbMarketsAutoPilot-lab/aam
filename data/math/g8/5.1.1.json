@@ -6,12 +6,58 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Compare slopes and y-intercepts",
-      "text": "A system is two equations that must both be true. Each equation is a line, and a solution is a point on both lines. Write both equations as y = mx + b and compare. Different slopes: the lines cross, so there is one solution. Equal slopes and different y-intercepts: the lines are parallel, so there is none. Both equal: it is one line, and every point on it is a solution. You can also compare ax + by = c directly: multiply all of one equation, and look what is different."
+      "heading": "Two equations at the same time",
+      "text": "A **system of equations** is two equations with the same letters. A solution is a pair (x, y) that makes both of them true. Each equation is a line. So the solution is a point that lies on both lines."
     },
     {
-      "heading": "Example",
-      "text": "A: 11x + 13y = 200 and B: 33x + 39y = 500. Three times A is 33x + 39y = 600, but B has 500. The lines are parallel: **no solution**."
+      "heading": "Example 1: Exactly one solution",
+      "text": "y = 12x + 5 and y = 11x − 40. The slopes 12 and 11 are different. Such lines cross once: there is exactly one solution.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: No solution",
+      "text": "y = 12x + 5 and y = 12x − 40. Equal slopes, but different y-intercepts. The lines are parallel and never meet: no solution.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Infinitely many solutions",
+      "text": "y = 12x + 24 and y = 12(x + 2). Work out the parentheses: 12x + 24. It is the same line, so every point of it is a solution.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Write it as y = mx + b first",
+      "text": "24x − 2y = 10. Subtract 24x: −2y = −24x + 10. Divide by −2: y = 12x − 5. Now you can compare it with any other line.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Compare all the numbers",
+      "text": "A is 13x + 12y = 11, and B is 26x + 24y = 22. Every number of B is two times the number of A. So it is the same line. With 26x + 24y = 30, only the left side is two times as large: parallel lines, no solution.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A missing number",
+      "text": "For which k do 13x + 12y = 11 and 39x + ky = 50 have no solution? 39 = 3 × 13, so k must be 3 × 12 = 36. The right side is not 3 × 11 = 33, so the lines are parallel and not the same.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Two missing numbers",
+      "text": "A is 13x − 12y = 15, and B is ax + by = 60. There are infinitely many solutions. What is a + b?\n1. B must be a multiple of A. Look at the right sides: 60 ÷ 15 = 4.\n2. So a = 4 × 13 = 52 and b = 4 × (−12) = −48.\n3. a + b = 52 − 48 = **4**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A system cannot have exactly two solutions. Straight lines never meet at exactly two points.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Are the slopes different? Then you are done: one solution. Are they equal? Then look at the y-intercepts.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Different slopes: one solution.\n- Equal slopes, different y-intercepts: none.\n- Equal slopes, equal y-intercepts: infinitely many.",
+      "kind": "sum"
     }
   ],
   "sets": [

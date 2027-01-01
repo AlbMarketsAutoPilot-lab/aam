@@ -6,12 +6,90 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Every column is a point",
-      "text": "A table and a graph can show the same function. Every column or row of the table is one point (x, y) of the graph. If y is missing, start at x, go to the graph, and read y. If x is missing, start at y, go across to the graph, and read x. Compare the signs and the scale: a space can stand for more than 1. If the graph is a straight line, you can also go past the edge of the picture: use the same steps again."
+      "heading": "From the graph to the table",
+      "text": "Every point of a graph gives one column of a table: x in the upper row, y in the lower row."
     },
     {
-      "heading": "Example",
-      "text": "A line goes through (0, 1,000) and (100, 1,600). For 100 more in x, y grows by 600. So for x = 700, y is 1,000 + 4,200 = **5,200**."
+      "heading": "Example 1: Read the points",
+      "text": "A line goes through (−40, 30), (−20, 10) and (10, −20). So the table has −40, −20 and 10 in the upper row and 30, 10 and −20 below them. Keep the order!",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Numbers at the axes",
+      "text": "In the picture, one space across is 20, and one space up is 50. The line goes through the point that is 2 spaces to the right and 3 spaces up. That is x = 40 and y = 150.",
+      "kind": "example",
+      "pic": {
+        "kind": "plane",
+        "x": 6,
+        "y": 6,
+        "sx": 20,
+        "sy": 50,
+        "lns": [
+          {
+            "p": [
+              [
+                0,
+                50
+              ],
+              [
+                20,
+                100
+              ],
+              [
+                40,
+                150
+              ],
+              [
+                60,
+                200
+              ],
+              [
+                80,
+                250
+              ],
+              [
+                100,
+                300
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Example 3: Find x",
+      "text": "Which x belongs to y = 250? Start at 250 on the vertical axis and go across to the line. Then go down: x = 80.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A column that does not fit",
+      "text": "For the line in the picture, a table says x = 60, y = 180. Go up from 60: the line is at 200. So this column is wrong.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Beyond the picture",
+      "text": "What is y for x = 400 on the line of the picture?\n1. The line starts at 50. For 20 more in x, y grows by 50.\n2. From 0 to 400, there are 400 ÷ 20 = 20 steps.\n3. 20 × 50 = 1,000. Add the start: y = 1,050.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Beyond the picture, the other way",
+      "text": "For which x is y = 1,800 on this line?\n1. From 50 to 1,800, y must grow by 1,750.\n2. That is 1,750 ÷ 50 = 35 steps.\n3. Each step is 20 in x: 35 × 20 = 700. So x = **700**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The start is not always 0. First take the start away, then count the steps.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Count the spaces, and multiply them by the number for one space. Or read the numbers at the axes directly.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- One point, one column.\n- Look at the numbers at both axes.\n- On a line, equal steps in x give equal steps in y.",
+      "kind": "sum"
     }
   ],
   "sets": [

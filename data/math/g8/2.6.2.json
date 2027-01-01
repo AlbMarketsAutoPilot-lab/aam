@@ -6,12 +6,68 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Always through (0, 0)",
-      "text": "The graph of a proportional relationship is a straight line through (0, 0). One more point is enough to draw it: mark the point with the two amounts and draw the line through both. The slope is the rise over the run from (0, 0) to this point, so it is y divided by x. All other points on the line have the same quotient. A line that misses (0, 0) does not show a proportional relationship, even if its slope is right."
+      "heading": "A line through (0, 0)",
+      "text": "The graph of a proportional relationship is always a straight line through (0, 0). So one more point is enough to draw it. Its slope is the constant k in y = kx."
     },
     {
-      "heading": "Example",
-      "text": "40 tickets cost $1,720. The line goes through (0, 0) and (40, 1,720), and its slope is 1,720 ÷ 40 = **43**."
+      "heading": "Example 1: From two numbers to the graph",
+      "text": "y is proportional to x, and y = 39 for x = 52. The slope is 39/52 = 3/4. You do not need a point so far away. From (0, 0), go 4 to the right and 3 up. Draw the line through both points.",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 3,
+        "pts": [],
+        "lns": [
+          {
+            "p": [
+              [
+                0,
+                0
+              ],
+              [
+                4,
+                3
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: Is it the right graph?",
+      "text": "Ask two questions:\n- Does the line go through (0, 0)? If not, it is not proportional.\n- Is the slope right, with its sign?\nA line through (0, 1) and (4, 4) has the slope 3/4, too. But it misses (0, 0), so it is not proportional.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A story",
+      "text": "12 tickets cost $42. In a graph, x is the number of tickets and y the cost. The line goes through (0, 0) and (12, 42), so the slope is 42/12 = 7/2. That is the price of one ticket: $3.50.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Which point is on the same line?",
+      "text": "The line goes through (0, 0) and (15, 40). The slope is 40/15 = 8/3.\n- (−6, −16): −16 ÷ (−6) = 8/3. This point is on the line.\n- (−6, 16): the slope would be −8/3. Not on the line.\n- (16, 41): 1 more for both numbers does not work. 41/16 is not 8/3.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Two unknown numbers",
+      "text": "The graph goes through (20, 28). The points (a, 49) and (−15, b) are on it, too. What is a + b?\n1. The slope is 28/20 = 7/5.\n2. y is given for a: 49 = 7/5 a, so a = 49 × 5/7 = 35.\n3. x is given for b: b = 7/5 × (−15) = −21.\n4. a + b = 35 − 21 = **14**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "To find y, multiply x by the slope. To find x, divide y by the slope. Look which one is missing.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Divide y by x for each of your points. You must always get the slope.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Proportional means: a straight line through (0, 0).\n- One more point gives the slope: y ÷ x.\n- Points on the same line have the same quotient.",
+      "kind": "sum"
     }
   ],
   "sets": [

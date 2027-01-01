@@ -6,12 +6,53 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "A factor from 1 to 10",
-      "text": "In scientific notation, a number is a product: the first factor is at least 1 and less than 10, the second is a power of 10. Move the decimal point behind the first digit that is not 0, and count the places. A large number gets a positive exponent, a number less than 1 a negative one. Back to standard form, move the point the other way and fill in zeros. If the first factor is too great or too small, move its point and change the exponent, too."
+      "heading": "A first factor from 1 to 10",
+      "text": "In **scientific notation**, a number is a product of two factors. The first factor is at least 1 and less than 10. The second one is a power of 10."
     },
     {
-      "heading": "Example",
-      "text": "7,350,000,000,000 = **7.35 × 10¹²**. 0.00000000000735 is 7.35 × 10⁻¹². And 73.5 × 10¹⁴ is 7.35 × 10¹⁵."
+      "heading": "Example 1: A large number",
+      "text": "Write 73,500,000,000,000 in scientific notation.\n1. Move the decimal point behind the first digit: 7.35.\n2. Count the places that it moves: 13 places.\n3. The number is large, so the exponent is positive: **7.35 × 10¹³**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A small number",
+      "text": "Write 0.00000000000735. Move the point behind the 7: it moves 12 places. The number is less than 1, so the exponent is negative: **7.35 × 10⁻¹²**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Back to standard form",
+      "text": "- 6.02 × 10¹¹: move the point 11 places to the right: **602,000,000,000**.\n- 6.02 × 10⁻¹⁰: move it 10 places to the left: **0.000000000602**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Is it in scientific notation?",
+      "text": "- 73.5 × 10¹²: no, 73.5 is not less than 10.\n- 0.735 × 10¹⁴: no, 0.735 is less than 1.\n- 7.35 × 20¹³: no, the second factor must be a power of 10.\n- 7.35 × 10¹³: **yes**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Repair it",
+      "text": "0.0735 × 10¹⁵: 0.0735 = 7.35 × 10⁻². So the exponent is −2 + 15 = 13, and the number is 7.35 × 10¹³. The first factor gets greater, so the exponent gets smaller.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Any other first factor",
+      "text": "7.35 × 10¹³ = 7,350 × 10ⁿ. Which integer is n?\n1. From 7.35 to 7,350, the point moves 3 places to the right. The first factor is now 1,000 times as great.\n2. The number must stay the same. So the power of 10 must be 1,000 times as small.\n3. n = 13 − 3 = **10**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Count places, not zeros. And do not write 7.35¹³: the exponent belongs to the 10.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Large number → positive exponent. Number less than 1 → negative exponent. Does yours fit?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- First factor: at least 1 and less than 10.\n- The exponent tells how many places the point moves.\n- First factor greater → exponent smaller, and the other way around.",
+      "kind": "sum"
     }
   ],
   "sets": [

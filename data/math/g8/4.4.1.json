@@ -6,12 +6,83 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Rows, columns and totals",
-      "text": "A two-way table counts people or things by two questions at once. Each number inside belongs to a row and to a column: it counts those with both. The numbers at the edge are totals. Every row adds up to its total, and every column, too. So you can find a missing number: subtract the known part from the total. For \"one or the other or both\", add the two totals, and subtract those who are in both, because they were counted twice."
+      "heading": "Two questions at once",
+      "text": "Ask 400 people two questions: Do you live in a town? Do you have a garden? A **two-way table** shows both answers together. One question makes the rows, the other one makes the columns."
     },
     {
-      "heading": "Example",
-      "text": "Of 1,000 people, 600 own a car, 450 own a bike, and 200 own both. Then 1,050 − 200 = 850 own a car or a bike, and 1,000 − 850 = 150 own **neither**."
+      "heading": "Example 1: Read a number",
+      "text": "In the picture, 130 stands in the row \"Town\" and in the column \"Garden\". So 130 people live in a town and have a garden.",
+      "kind": "example",
+      "pic": {
+        "kind": "tway",
+        "cols": [
+          "Garden",
+          "No garden",
+          "Total"
+        ],
+        "rows": [
+          "Town",
+          "Village",
+          "Total"
+        ],
+        "v": [
+          [
+            "130",
+            "120",
+            "250"
+          ],
+          [
+            "110",
+            "40",
+            "150"
+          ],
+          [
+            "240",
+            "160",
+            "400"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: The totals",
+      "text": "Each row adds up to its total: 130 + 120 = 250 people in towns. Each column does, too: 130 + 110 = 240 people with a garden. In the corner, you see all 400 people.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Find a missing number",
+      "text": "Cover the 110. The column \"Garden\" has 240 in all: 240 − 130 = 110. Or use the row: 150 − 40 = 110. Both ways must give the same.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: One or the other, or both",
+      "text": "How many people live in a town or have a garden, or both? 250 + 240 = 490 counts the 130 twice. So take them away once: 490 − 130 = 360.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Make the table from a text",
+      "text": "Of 300 books, 180 are novels, and the others are comics. 90 of the novels are old. In all, 140 books are old. How many comics are new? There are 300 − 180 = 120 comics. 140 − 90 = 50 of them are old. So 120 − 50 = 70 are new.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A total in words",
+      "text": "A survey asks 360 people. There are twice as many adults as children. 150 of the adults own a bike. In all, 130 people own no bike. How many of the children own a bike?\n1. Adults and children are 3 equal parts: 360 ÷ 3 = 120. So there are 240 adults and 120 children.\n2. 240 − 150 = 90 adults own no bike.\n3. 130 − 90 = 40 children own no bike.\n4. 120 − 40 = **80 children** own a bike.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not mix a part with a total. \"130 of the 250 people in towns\" means that 120 are left for the other column.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Add all rows, then add all columns. Both must give the number in the corner.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Each number belongs to one row and one column.\n- A missing number: total minus the other part.\n- In words: make the table first.",
+      "kind": "sum"
     }
   ],
   "sets": [

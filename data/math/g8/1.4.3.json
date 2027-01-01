@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "One undoes the other",
-      "text": "Squaring and taking the square root undo each other for positive numbers. The side of a square is the square root of its area, also when the root is irrational. So √n times √n is n. If a negative number is squared, the root of the square is the positive number, because the root sign always means the positive root. If you know the root of x, square it to find x. A factor under the root comes out as its own root."
+      "text": "Squaring and taking the square root are opposites, like adding and subtracting. Start with 21, square it: 441. Take the root: 21 again."
     },
     {
-      "heading": "Example",
-      "text": "√x + 9 = 109: √x is 100, so x is **10,000**. And if √n = 100, then √(36n) is 6 times 100, or **600**."
+      "heading": "Example 1: The root of a number that is no square number",
+      "text": "√211 is irrational. But its square is easy: √211 × √211 = 211, and (√211)² = **211**. That is what the root sign means.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Two ways to say the same",
+      "text": "\"√1,764 = 42\" and \"42² = 1,764\" say the same thing.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A square",
+      "text": "A square has an area of 211 square units. Its side is √211 units. If the side is √307 units, the area is 307 square units.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A negative number",
+      "text": "√((−70)²): first square, (−70)² = 4,900. Then take the root: √4,900 = 70. The root sign always means the positive root, so the result is 70, not −70.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Find x",
+      "text": "√x + 12 = 62.\n1. Get √x alone: √x = 62 − 12 = 50.\n2. Square: x = 50² = **2,500**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A factor under the root",
+      "text": "√n = 50. What is √(49n)? The 49 stands under the root, too. So √(49n) = √49 × √n = 7 × 50 = **350**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Put it together",
+      "text": "√x − 8 = 12. What is the value of √(81x) + √(100x)?\n1. √x = 12 + 8 = 20.\n2. √(81x) = 9√x = 180 and √(100x) = 10√x = 200.\n3. 180 + 200 = **380**.\nYou do not need x itself: √x is enough.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "In √(49n), take the root of 49, too. 49 × 50 would be far too much.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put your x into the first equation. √2,500 + 12 = 50 + 12 = 62. It fits.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- (√n)² = n for every n that is not negative.\n- √(a × b) = √a × √b.\n- To find x from √x, square. But first get √x alone.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -92,7 +138,7 @@
             },
             {
               "option": "25",
-              "text": "The square and the root undo each other up to the sign. (−50)² = 2,500, and the root sign means the positive root: √2,500 = 50."
+              "text": "A square root is not half of the number. (−50)² = 2,500, and the root sign means the positive root: √2,500 = 50."
             },
             {
               "option": "49",

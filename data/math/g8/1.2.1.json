@@ -6,12 +6,53 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "A fraction of integers, or not",
-      "text": "A number is rational if it can be written as a fraction of two integers: integers, decimals that end, and decimals with a group of digits that repeats. All other numbers on the number line are irrational: their decimals never end and never repeat. Such numbers are π and the square roots of numbers that are not square numbers. Decimals such as 3.14 are only near π. An irrational number plus, minus or times a rational number (not 0) stays irrational. But two irrational numbers together can give a rational one."
+      "heading": "Two kinds of numbers",
+      "text": "A number is **rational** if it can be written as a fraction of two integers. All other real numbers are **irrational**. Real numbers are all the numbers on the number line, and each of them is one or the other.\n- Rational: whole numbers, integers, fractions, decimals that end, decimals that repeat.\n- Irrational: decimals that never end and never repeat."
     },
     {
-      "heading": "Example",
-      "text": "√29 + 40 is irrational. But √29 − √29 is 0, and √29 × √29 is 29: both results are **rational**."
+      "heading": "Example 1: Easy to see",
+      "text": "−17 = −17/1, 0.123 = 123/1,000 and 0.5̅4̅ = 6/11. All three are fractions, so all three are **rational**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: The number π",
+      "text": "π = 3.14159265… never ends and never repeats. So π is **irrational**. 22/7 and 3.14 are only near π. They are rational, but they are not equal to π.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Roots",
+      "text": "√400 = 20 is rational, because 400 is a square number. √401 is irrational, because 401 is not a square number: no fraction times itself is 401.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A pattern is not enough",
+      "text": "0.050050005… has a pattern: one zero more each time. But no group of digits repeats, so it is irrational. In 0.5̅0̅, the group 50 repeats, so it is rational.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Calculate first",
+      "text": "- √17 × √17 = 17: rational.\n- √17 − √17 = 0: rational.\n- 20π ÷ π = 20: rational.\n- √17 + 20: irrational. A rational number added to an irrational one cannot make it rational.\n- 20 × √17: irrational, too.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Two roots with letters",
+      "text": "x = √68 and y = √17. Which results are rational?\n1. Look for a square number inside: 68 = 4 × 17, so x = √4 × √17 = 2√17.\n2. x + y = 2√17 + √17 = 3√17: irrational.\n3. x − y = √17: irrational.\n4. x × y = 2 × √17 × √17 = 34: rational.\n5. x ÷ y = 2: rational.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "\"It never ends\" is not enough. 0.3̅ never ends either, but it is 1/3. An irrational number never ends **and** never repeats. And not every root is irrational: √400 is 20.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Can you write the number as a fraction? Then it is rational.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Fractions, decimals that end, decimals that repeat: rational.\n- π and roots of numbers that are not square numbers: irrational.\n- With two irrational numbers, work out the result before you decide.",
+      "kind": "sum"
     }
   ],
   "sets": [

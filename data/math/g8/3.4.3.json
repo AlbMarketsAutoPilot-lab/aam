@@ -7,11 +7,52 @@
   "intro": [
     {
       "heading": "A function for the story",
-      "text": "Look for two things: the change for each 1 more, and the value for 0. The change is the slope m, negative if it gets less. The value for 0 is b. If the story gives a change for several steps, divide first. If it gives two values, find the change for one step, and go back to 0. Sometimes the first few are free: then take them away before you multiply, as in 5(x − 3), and multiply out. Check your function with a number from the story."
+      "text": "In a story, look for two things: what is there at the **start**, and what is the **change** for each 1 more? The start is b, and the change is m."
     },
     {
-      "heading": "Example",
-      "text": "A 9,000-page order is printed, 200 pages every 10 seconds. That is 20 a second: **P = −20s + 9,000**. After 100 seconds, 7,000 pages are left."
+      "heading": "Example 1: It gets more",
+      "text": "A tree is 210 centimeters high and grows 43 centimeters a year. h is its height after t years: h = 43t + 210.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: It gets less",
+      "text": "A printer has 9,000 pages to print and prints 120 pages a minute. P is the number of pages left after t minutes: P = −120t + 9,000. The slope is negative.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The change is for more than one step",
+      "text": "A game gives 750 points every 5 levels. That is 750 ÷ 5 = 150 for one level. If you start with 400 points, then S = 150n + 400.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Two values, no start",
+      "text": "After 20 days, a store has 1,900 pens, and after 50 days 700 pens. The change is steady.\n1. In 30 days, it changes by −1,200. That is −40 a day.\n2. Go back 20 days to the start: 1,900 + 800 = 2,700.\n3. N = −40d + 2,700.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The first ones are in the price",
+      "text": "A museum takes $180 for the first 20 visitors. Every visitor after that costs $12. For n visitors, n − 20 pay $12 each: C = 12(n − 20) + 180. Multiply out: C = 12n − 240 + 180, so C = 12n − 60.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: When is it there?",
+      "text": "After 20 minutes, a hot-air balloon is 1,460 meters high. After 32 minutes, it is 980 meters high. The change is steady. After how many minutes is it 300 meters high?\n1. In 12 minutes, it changes by −480. That is −40 meters a minute.\n2. From 980 down to 300, there are 680 meters to go.\n3. 680 ÷ 40 = 17 more minutes. 32 + 17 = **49 minutes**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The change belongs to the letter, and the start stands alone. C = 43t + 210 and C = 210t + 43 are very different stories.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put 0 in for the letter: you must get the start. Put in 1: you must get the start and one change.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Change for each 1: the slope.\n- Value for 0: the y-intercept.\n- It gets less: the slope is negative.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -150,11 +191,52 @@
     "intro": [
       {
         "heading": "A function for the story",
-        "text": "Look for two things: the change for each 1 more, and the value for 0. The change is the slope m, negative if it gets less. The value for 0 is b. If the story gives a change for several steps, divide first. If it gives two values, find the change for one step, and go back to 0. Sometimes the first few are free: then take them away before you multiply, as in 5(x − 3), and multiply out. Check your function with a number from the story."
+        "text": "In a story, look for two things: what is there at the **start**, and what is the **change** for each 1 more? The start is b, and the change is m."
       },
       {
-        "heading": "Example",
-        "text": "A 9,000-page order is printed, 200 pages every 10 seconds. That is 20 a second: **P = −20s + 9,000**. After 100 seconds, 7,000 pages are left."
+        "heading": "Example 1: It gets more",
+        "text": "A tree is 83 inches high and grows 17 inches a year. h is its height after t years: h = 17t + 83.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: It gets less",
+        "text": "A printer has 9,000 pages to print and prints 120 pages a minute. P is the number of pages left after t minutes: P = −120t + 9,000. The slope is negative.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: The change is for more than one step",
+        "text": "A game gives 750 points every 5 levels. That is 750 ÷ 5 = 150 for one level. If you start with 400 points, then S = 150n + 400.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: Two values, no start",
+        "text": "After 20 days, a store has 1,900 pens, and after 50 days 700 pens. The change is steady.\n1. In 30 days, it changes by −1,200. That is −40 a day.\n2. Go back 20 days to the start: 1,900 + 800 = 2,700.\n3. N = −40d + 2,700.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: The first ones are in the price",
+        "text": "A museum takes $180 for the first 20 visitors. Every visitor after that costs $12. For n visitors, n − 20 pay $12 each: C = 12(n − 20) + 180. Multiply out: C = 12n − 240 + 180, so C = 12n − 60.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 6: When is it there?",
+        "text": "After 20 minutes, a hot-air balloon is 4,620 feet high. After 32 minutes, it is 3,060 feet high. The change is steady. After how many minutes is it 850 feet high?\n1. In 12 minutes, it changes by −1,560. That is −130 feet a minute.\n2. From 3,060 down to 850, there are 2,210 feet to go.\n3. 2,210 ÷ 130 = 17 more minutes. 32 + 17 = **49 minutes**.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "The change belongs to the letter, and the start stands alone. C = 43t + 210 and C = 210t + 43 are very different stories.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Put 0 in for the letter: you must get the start. Put in 1: you must get the start and one change.",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Change for each 1: the slope.\n- Value for 0: the y-intercept.\n- It gets less: the slope is negative.",
+        "kind": "sum"
       }
     ],
     "sets": [

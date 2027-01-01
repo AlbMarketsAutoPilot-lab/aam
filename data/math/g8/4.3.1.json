@@ -6,12 +6,110 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "What slope and start mean",
-      "text": "A line of best fit is a model y = mx + b for real data. The slope m tells you about how much y changes when x grows by 1; if it is negative, y gets less. The number b is y for x = 0: the start. Always say it with the names of the story, such as points for each hour. The model is only good near its data. Far away from them it can give numbers that make no sense, such as a price below 0."
+      "heading": "What do the two numbers mean?",
+      "text": "A line of best fit has an equation y = mx + b. In a story with real data, both numbers can be said in words.\n- The **slope** m: about how much y changes for each 1 more of x.\n- The **y-intercept** b: about how much y is for x = 0."
     },
     {
-      "heading": "Example",
-      "text": "The value of a car is y = −1,500x + 24,000 dollars after x years. Each year takes away about 1,500 dollars. For 20 years it gives **−6,000**: the model does not work there."
+      "heading": "Example 1: A line that rises",
+      "text": "y = 32x + 410 gives the visitors of a museum for x posters in town. Each poster adds about 32 visitors. Without any poster, there are about 410. You see the line in the picture.",
+      "kind": "example",
+      "pic": {
+        "kind": "scat",
+        "nx": 10,
+        "ny": 6,
+        "sx": 2,
+        "sy": 200,
+        "pts": [
+          [
+            2,
+            500
+          ],
+          [
+            4,
+            510
+          ],
+          [
+            7,
+            660
+          ],
+          [
+            9,
+            670
+          ],
+          [
+            12,
+            820
+          ],
+          [
+            14,
+            830
+          ],
+          [
+            17,
+            980
+          ],
+          [
+            19,
+            990
+          ]
+        ],
+        "xl": "posters",
+        "yl": "visitors",
+        "lns": [
+          {
+            "p": [
+              [
+                0,
+                410
+              ],
+              [
+                20,
+                1050
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: A line that falls",
+      "text": "y = −45x + 1,300 gives the price of a laptop in dollars after x months. Each month takes away about 45 dollars. A new one costs about $1,300.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Many steps",
+      "text": "The price of Example 2: what happens in 12 months? 12 × 45 = 540. It gets about $540 cheaper. You do not need the 1,300.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: From two heights of the line",
+      "text": "A line for the height of a bean plant starts at 12 centimeters, and after 10 weeks it is at 72. The change is 60 in 10 weeks: about 6 centimeters each week.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Where it makes no sense",
+      "text": "In Example 2, x = 36 gives −45 × 36 + 1,300 = −320 dollars. A price below 0 makes no sense! The line is only good near its data.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A second line from words",
+      "text": "For a second museum, the start is 90 visitors lower, but each poster adds 8 visitors more than in Example 1. What does its line give for 25 posters?\n1. The start: 410 − 90 = 320.\n2. The slope: 32 + 8 = 40.\n3. For 25 posters: 40 × 25 + 320 = 1,000 + 320 = **1,320 visitors**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "These numbers are not exact. So say \"about\". And the slope belongs to 1 more of x, not to 1 more of y.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put 0 into the equation: you get the y-intercept. Put in 1: y changes by the slope.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Slope: the change for each hour, week or dollar.\n- y-intercept: the value at 0.\n- Far from the data, a line can give nonsense.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -210,12 +308,110 @@
   "us": {
     "intro": [
       {
-        "heading": "What slope and start mean",
-        "text": "A line of best fit is a model y = mx + b for real data. The slope m tells you about how much y changes when x grows by 1; if it is negative, y gets less. The number b is y for x = 0: the start. Always say it with the names of the story, such as points for each hour. The model is only good near its data. Far away from them it can give numbers that make no sense, such as a price below 0."
+        "heading": "What do the two numbers mean?",
+        "text": "A line of best fit has an equation y = mx + b. In a story with real data, both numbers can be said in words.\n- The **slope** m: about how much y changes for each 1 more of x.\n- The **y-intercept** b: about how much y is for x = 0."
       },
       {
-        "heading": "Example",
-        "text": "The value of a car is y = −1,500x + 24,000 dollars after x years. Each year takes away about 1,500 dollars. For 20 years it gives **−6,000**: the model does not work there."
+        "heading": "Example 1: A line that rises",
+        "text": "y = 32x + 410 gives the visitors of a museum for x posters in town. Each poster adds about 32 visitors. Without any poster, there are about 410. You see the line in the picture.",
+        "kind": "example",
+        "pic": {
+          "kind": "scat",
+          "nx": 10,
+          "ny": 6,
+          "sx": 2,
+          "sy": 200,
+          "pts": [
+            [
+              2,
+              500
+            ],
+            [
+              4,
+              510
+            ],
+            [
+              7,
+              660
+            ],
+            [
+              9,
+              670
+            ],
+            [
+              12,
+              820
+            ],
+            [
+              14,
+              830
+            ],
+            [
+              17,
+              980
+            ],
+            [
+              19,
+              990
+            ]
+          ],
+          "xl": "posters",
+          "yl": "visitors",
+          "lns": [
+            {
+              "p": [
+                [
+                  0,
+                  410
+                ],
+                [
+                  20,
+                  1050
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "heading": "Example 2: A line that falls",
+        "text": "y = −45x + 1,300 gives the price of a laptop in dollars after x months. Each month takes away about 45 dollars. A new one costs about $1,300.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: Many steps",
+        "text": "The price of Example 2: what happens in 12 months? 12 × 45 = 540. It gets about $540 cheaper. You do not need the 1,300.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: From two heights of the line",
+        "text": "A line for the height of a bean plant starts at 5 inches, and after 10 weeks it is at 35. The change is 30 in 10 weeks: about 3 inches each week.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: Where it makes no sense",
+        "text": "In Example 2, x = 36 gives −45 × 36 + 1,300 = −320 dollars. A price below 0 makes no sense! The line is only good near its data.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 6: A second line from words",
+        "text": "For a second museum, the start is 90 visitors lower, but each poster adds 8 visitors more than in Example 1. What does its line give for 25 posters?\n1. The start: 410 − 90 = 320.\n2. The slope: 32 + 8 = 40.\n3. For 25 posters: 40 × 25 + 320 = 1,000 + 320 = **1,320 visitors**.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "These numbers are not exact. So say \"about\". And the slope belongs to 1 more of x, not to 1 more of y.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Put 0 into the equation: you get the y-intercept. Put in 1: y changes by the slope.",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Slope: the change for each hour, week or dollar.\n- y-intercept: the value at 0.\n- Far from the data, a line can give nonsense.",
+        "kind": "sum"
       }
     ],
     "sets": [

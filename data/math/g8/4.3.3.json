@@ -6,12 +6,106 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Two points of the line",
-      "text": "To write the equation y = mx + b for a line of best fit, choose two points on the line itself, not just any two dots. The slope m is the change of y divided by the change of x. Then find b, the value for x = 0. If the axis starts at 0, read it there. If not, take one point, and subtract m times its x from its y. A falling line has a negative slope. In a story, use the letters of the story in the same way."
+      "heading": "The equation of the line",
+      "text": "To find the equation of a line of best fit, take two points **of the line**, not two dots. Then do the same as for every line: slope first, then y-intercept."
     },
     {
-      "heading": "Example",
-      "text": "The line goes through (20, 900) and (50, 2,100): m = 1,200 ÷ 30 = 40, and b = 900 − 800 = 100. So **y = 40x + 100**."
+      "heading": "Example 1: The line starts at the axis",
+      "text": "The line in the picture starts at 30 and goes through (40, 50). The change is 20 for 40 across: 20 ÷ 40 = 1/2. So y = 1/2 x + 30.",
+      "kind": "example",
+      "pic": {
+        "kind": "scat",
+        "nx": 7,
+        "ny": 7,
+        "sx": 10,
+        "sy": 10,
+        "pts": [
+          [
+            10,
+            38
+          ],
+          [
+            20,
+            36
+          ],
+          [
+            30,
+            49
+          ],
+          [
+            45,
+            48
+          ],
+          [
+            50,
+            59
+          ],
+          [
+            60,
+            56
+          ],
+          [
+            65,
+            65
+          ]
+        ],
+        "xl": "minutes",
+        "yl": "points",
+        "lns": [
+          {
+            "p": [
+              [
+                0,
+                30
+              ],
+              [
+                40,
+                50
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: Two points without x = 0",
+      "text": "A line goes through (20, 310) and (50, 700). The change is 390 for 30 across: 390 ÷ 30 = 13. Go back to 0: 310 − 13 × 20 = 310 − 260 = 50. So y = 13x + 50.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A line that falls",
+      "text": "A line goes through (20, 640) and (60, 200). The change is −440 for 40: the slope is −11. Go back to 0: 640 + 220 = 860. So y = −11x + 860.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: An axis that does not start at 0",
+      "text": "Sometimes the axis starts at 50 or at 1,990. Then the left edge of the plot is not x = 0! The height there is not b. Find the slope first, and go back to 0.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Other letters",
+      "text": "25 days give 900 visitors, and 45 days give 1,600. The change is 700 for 20 days, so 35 a day. 900 − 875 = 25. With v for the visitors and d for the days: v = 35d + 25.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: From two points to a prediction",
+      "text": "A line of best fit goes through (20, 640) and (60, 200). What does it predict for x = 45?\n1. The slope: −440 ÷ 40 = −11.\n2. From 20 to 45, there are 25 steps: 25 × (−11) = −275.\n3. 640 − 275 = 365.\n4. Or with the equation of Example 3: −11 × 45 + 860 = −495 + 860 = **365**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Divide the change of y by the change of x. Do not use the change of y alone as the slope.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put both points into your equation. Both must fit.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Take points of the line, not of the dots.\n- Slope: change of y divided by change of x.\n- b: go back to x = 0.",
+      "kind": "sum"
     }
   ],
   "sets": [

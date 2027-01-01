@@ -6,12 +6,111 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Use the line, not the dots",
-      "text": "To predict a value, use the line of best fit. In a plot, go up from x to the line, and then across to y. If y is given, go across to the line, and then down to x. With an equation, put in x, or solve for x. Past the edge of the plot, go on with the slope. A prediction is only about right: the real value can lie above or below it. It is safest between the data, and less safe far outside."
+      "heading": "Look ahead with the line",
+      "text": "With a line of best fit, you can **predict**: you find a value that nobody has measured. Use the line, not the dots."
     },
     {
-      "heading": "Example",
-      "text": "y = 300x + 2,000: for x = 15, the line predicts 4,500 + 2,000 = **6,500**. If the real value is 6,900, the prediction misses it by 400."
+      "heading": "Example 1: Read y",
+      "text": "The picture shows the points in a game after some hours of practice. What does the line predict for 6 hours? Go up from 6 to the line, then across: 48 points.",
+      "kind": "example",
+      "pic": {
+        "kind": "scat",
+        "nx": 10,
+        "ny": 7,
+        "sx": 1,
+        "sy": 12,
+        "pts": [
+          [
+            1,
+            21
+          ],
+          [
+            2,
+            20
+          ],
+          [
+            3,
+            35
+          ],
+          [
+            5,
+            38
+          ],
+          [
+            7,
+            58
+          ],
+          [
+            8,
+            56
+          ],
+          [
+            9,
+            70
+          ]
+        ],
+        "xl": "hours",
+        "yl": "points",
+        "lns": [
+          {
+            "p": [
+              [
+                0,
+                12
+              ],
+              [
+                10,
+                72
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: Read x",
+      "text": "For how many hours does it predict 72 points? Go across from 72 to the line, then down: 10 hours.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Use the equation",
+      "text": "y = 32x + 410 gives the visitors for x posters. For 15 posters: 32 × 15 + 410 = 480 + 410 = 890 visitors.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Solve for x",
+      "text": "For how many posters does it predict 1,210 visitors? 32x + 410 = 1,210, so 32x = 800 and x = 25.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: How far is it from the truth?",
+      "text": "For 15 posters, 905 visitors really come. The line says 890. The prediction misses by 905 − 890 = 15 visitors.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A safe prediction",
+      "text": "The data go from 5 to 40 posters. A prediction for 30 posters is quite safe. A prediction for 300 posters is not: nobody knows if the pattern goes on.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Past the edge, and compared",
+      "text": "A line for the height of a plant starts at 12 centimeters and adds 6 each week. After 16 weeks, the real plant is 101 centimeters high. By how much does the prediction miss it?\n1. Go on with the line: 12 + 16 × 6 = 12 + 96 = 108 centimeters.\n2. Compare: 108 − 101 = **7 centimeters**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Twice as many weeks do not give twice the height, because the line does not start at 0.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Does your prediction fit the picture? For more weeks, a rising line must give more.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- From x up to the line, then across to y.\n- With the equation: put in x, or solve for x.\n- Predictions between the data are the safest.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -332,12 +431,111 @@
   "us": {
     "intro": [
       {
-        "heading": "Use the line, not the dots",
-        "text": "To predict a value, use the line of best fit. In a plot, go up from x to the line, and then across to y. If y is given, go across to the line, and then down to x. With an equation, put in x, or solve for x. Past the edge of the plot, go on with the slope. A prediction is only about right: the real value can lie above or below it. It is safest between the data, and less safe far outside."
+        "heading": "Look ahead with the line",
+        "text": "With a line of best fit, you can **predict**: you find a value that nobody has measured. Use the line, not the dots."
       },
       {
-        "heading": "Example",
-        "text": "y = 300x + 2,000: for x = 15, the line predicts 4,500 + 2,000 = **6,500**. If the real value is 6,900, the prediction misses it by 400."
+        "heading": "Example 1: Read y",
+        "text": "The picture shows the points in a game after some hours of practice. What does the line predict for 6 hours? Go up from 6 to the line, then across: 48 points.",
+        "kind": "example",
+        "pic": {
+          "kind": "scat",
+          "nx": 10,
+          "ny": 7,
+          "sx": 1,
+          "sy": 12,
+          "pts": [
+            [
+              1,
+              21
+            ],
+            [
+              2,
+              20
+            ],
+            [
+              3,
+              35
+            ],
+            [
+              5,
+              38
+            ],
+            [
+              7,
+              58
+            ],
+            [
+              8,
+              56
+            ],
+            [
+              9,
+              70
+            ]
+          ],
+          "xl": "hours",
+          "yl": "points",
+          "lns": [
+            {
+              "p": [
+                [
+                  0,
+                  12
+                ],
+                [
+                  10,
+                  72
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "heading": "Example 2: Read x",
+        "text": "For how many hours does it predict 72 points? Go across from 72 to the line, then down: 10 hours.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: Use the equation",
+        "text": "y = 32x + 410 gives the visitors for x posters. For 15 posters: 32 × 15 + 410 = 480 + 410 = 890 visitors.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: Solve for x",
+        "text": "For how many posters does it predict 1,210 visitors? 32x + 410 = 1,210, so 32x = 800 and x = 25.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: How far is it from the truth?",
+        "text": "For 15 posters, 905 visitors really come. The line says 890. The prediction misses by 905 − 890 = 15 visitors.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 6: A safe prediction",
+        "text": "The data go from 5 to 40 posters. A prediction for 30 posters is quite safe. A prediction for 300 posters is not: nobody knows if the pattern goes on.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 7: Past the edge, and compared",
+        "text": "A line for the height of a plant starts at 5 inches and adds 3 each week. After 16 weeks, the real plant is 46 inches high. By how much does the prediction miss it?\n1. Go on with the line: 5 + 16 × 3 = 5 + 48 = 53 inches.\n2. Compare: 53 − 46 = **7 inches**.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "Twice as many weeks do not give twice the height, because the line does not start at 0.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Does your prediction fit the picture? For more weeks, a rising line must give more.",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- From x up to the line, then across to y.\n- With the equation: put in x, or solve for x.\n- Predictions between the data are the safest.",
+        "kind": "sum"
       }
     ],
     "sets": [

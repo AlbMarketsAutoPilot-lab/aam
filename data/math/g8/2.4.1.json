@@ -6,12 +6,48 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "What is left without x?",
-      "text": "Most equations have exactly one solution. But if both sides have the same number of x, the letters cancel. Then look at what is left. If it is false, such as 3 = 8, no number satisfies the equation: it has no solution. If it is true, such as 8 = 8, every number satisfies it: it has infinitely many solutions. So multiply out and combine first, and then compare the numbers in front of x and the numbers without x."
+      "heading": "One solution, none, or every number",
+      "text": "Most equations have exactly one solution. But sometimes the terms with x cancel. Then look at what is left: is it true or false?"
     },
     {
-      "heading": "Example",
-      "text": "50x + 700 = 50(x + 14): the right side is 50x + **700**, the same as the left side. So every number is a solution."
+      "heading": "Example 1: Exactly one solution",
+      "text": "9x + 14 = 4x + 14. Subtract 4x: 5x + 14 = 14. Subtract 14: 5x = 0, so x = 0. There is **one** solution, the number 0. Zero is a number like all others!",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: No solution",
+      "text": "6(2x − 5) = 12x + 30\n1. Multiply out: 12x − 30 = 12x + 30.\n2. Subtract 12x: −30 = 30. That is never true.\nSo no number satisfies the equation.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Infinitely many solutions",
+      "text": "3(4x + 7) − 2x = 10x + 21\n1. Multiply out and combine: 12x + 21 − 2x = 10x + 21.\n2. Subtract 10x: 21 = 21. That is always true.\nSo every number is a solution. Test it with x = 1 and x = 100.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: See it without solving",
+      "text": "Simplify both sides and compare them.\n- 8x + 3 and 5x + 3: different numbers of x, so exactly one solution.\n- 8x + 3 and 8x + 17: the same number of x, but other numbers: no solution.\n- 8x + 3 and 3 + 8x: both sides are the same: infinitely many solutions.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Change one number",
+      "text": "5(3x + 4) = 15x + 20 is true for every x. What happens if you change one number?\n- 20 becomes 24: 15x + 20 = 15x + 24. No solution.\n- 4 becomes 6: 15x + 30 = 15x + 20. No solution.\n- 15 becomes 13: 15x + 20 = 13x + 20. The terms with x do not cancel: exactly one solution.\n- 3 becomes 2: 10x + 20 = 15x + 20. Exactly one solution.\nSo ask: does the number of x change, or only the number without x?",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "x = 0 is a solution. 21 = 21 is not \"x = 21\". When the letter is gone, no single number is left.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Try two numbers, such as 0 and 1. If both satisfy the equation, every number does. An equation like these never has exactly two solutions.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- x = a number: exactly one solution.\n- A false line such as −30 = 30: no solution.\n- A true line such as 21 = 21: infinitely many solutions.",
+      "kind": "sum"
     }
   ],
   "sets": [

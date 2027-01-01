@@ -6,12 +6,101 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Line or curve, strong or weak",
-      "text": "An association is linear if the dots lie near a straight line, and nonlinear if they follow a curve. A linear one is positive if the line rises, and negative if it falls. It is strong if the dots are close to the line, and weak if they are spread widely around it. In a table, a linear association has almost equal steps. But take care: two things can rise together because of a third one. An association does not prove a cause."
+      "heading": "Like a line, or not?",
+      "text": "If the dots lie close to a straight line, the association is **linear**. If they follow a curve, it is **nonlinear**. If there is no pattern, there is no association."
     },
     {
-      "heading": "Example",
-      "text": "(1, 900), (2, 710), (3, 505), (4, 300): each step is about −200. The association is **linear, negative and strong**."
+      "heading": "Example 1: Positive and negative",
+      "text": "A line that rises: linear and positive. A line that falls: linear and negative. In the picture, the dots fall close to a line.",
+      "kind": "example",
+      "pic": {
+        "kind": "scat",
+        "nx": 7,
+        "ny": 6,
+        "sx": 10,
+        "sy": 10,
+        "pts": [
+          [
+            10,
+            53
+          ],
+          [
+            15,
+            46
+          ],
+          [
+            25,
+            42
+          ],
+          [
+            30,
+            35
+          ],
+          [
+            40,
+            31
+          ],
+          [
+            50,
+            20
+          ],
+          [
+            55,
+            19
+          ],
+          [
+            65,
+            9
+          ]
+        ],
+        "xl": "age",
+        "yl": "price"
+      }
+    },
+    {
+      "heading": "Example 2: Strong and weak",
+      "text": "If the dots lie very close to the line, the association is **strong**. If they are spread widely around it, but you still see the direction, it is **weak**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: In numbers",
+      "text": "(20, 300), (30, 280), (40, 262), (50, 241). The second numbers change by −20, −18 and −21. These steps are almost equal. So it is linear and negative.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A curve in numbers",
+      "text": "(20, 300), (30, 200), (40, 150), (50, 140). The changes are −100, −50 and −10. They always get smaller. So it is nonlinear.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Going together is not causing",
+      "text": "On days with many sunglasses, many people also buy cold drinks. Do sunglasses make people thirsty? No! A third thing is behind both: the sunny weather.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Think about it first",
+      "text": "More snow and more sleds: positive. A higher price and the number of buyers: negative. The size of your shoes and your favorite number: no association.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Three things in a row",
+      "text": "The more it snows, the slower the traffic. The slower the traffic, the longer the way to school. Both associations are strong. What do you expect for snow and the time for the way to school?\n1. Think of a day with much snow. The speed of the traffic is low: the first association is negative.\n2. A low speed goes with a long time: the second one is negative, too.\n3. So much snow goes with a long time: that is a **positive association**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Strong does not mean positive. Dots that fall very close to a line have a strong negative association.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Ask three questions: Is there a pattern? Is it like a line? Which way does it go?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Linear: close to a line. Nonlinear: along a curve.\n- Strong: close. Weak: spread.\n- An association alone is no proof of a cause.",
+      "kind": "sum"
     }
   ],
   "sets": [

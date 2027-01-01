@@ -6,12 +6,410 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "The vertical line test",
-      "text": "In a graph, x is the input and y is the output. In a function every x has only one y. So move a vertical line, such as a ruler, across the graph from left to right. If it never meets the graph more than once, the graph is a function. If it meets the graph twice at some x, this x has two outputs, and it is no function. A horizontal line may meet a function many times: different x may have the same y."
+      "heading": "One height above each x",
+      "text": "A graph shows pairs (x, y). It is the graph of a **function** if each x has only one y. You can see this with a line."
     },
     {
-      "heading": "Example",
-      "text": "A circle around (0, 0) with the radius 50 has the points (30, 40) and (30, −40). At **x = 30**, a vertical line meets it twice: a circle is no function."
+      "heading": "Example 1: The vertical line test",
+      "text": "Hold a pencil upright, like the y-axis, and move it slowly from left to right over the graph. The pencil is a **vertical line**. If it never meets the graph more than once at a time, the graph is a function.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A curve that passes the test",
+      "text": "The picture shows a curve that goes up and down. Every vertical line meets it once. So it is a function. It does not matter that the curve has the same height at different places.",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 3,
+        "pts": [],
+        "crv": [
+          [
+            [
+              -5,
+              1.92
+            ],
+            [
+              -4.875,
+              1.97
+            ],
+            [
+              -4.75,
+              2
+            ],
+            [
+              -4.625,
+              1.99
+            ],
+            [
+              -4.5,
+              1.96
+            ],
+            [
+              -4.375,
+              1.89
+            ],
+            [
+              -4.25,
+              1.79
+            ],
+            [
+              -4.125,
+              1.66
+            ],
+            [
+              -4,
+              1.51
+            ],
+            [
+              -3.875,
+              1.34
+            ],
+            [
+              -3.75,
+              1.14
+            ],
+            [
+              -3.625,
+              0.93
+            ],
+            [
+              -3.5,
+              0.7
+            ],
+            [
+              -3.375,
+              0.46
+            ],
+            [
+              -3.25,
+              0.22
+            ],
+            [
+              -3.125,
+              -0.03
+            ],
+            [
+              -3,
+              -0.28
+            ],
+            [
+              -2.875,
+              -0.53
+            ],
+            [
+              -2.75,
+              -0.76
+            ],
+            [
+              -2.625,
+              -0.99
+            ],
+            [
+              -2.5,
+              -1.2
+            ],
+            [
+              -2.375,
+              -1.39
+            ],
+            [
+              -2.25,
+              -1.56
+            ],
+            [
+              -2.125,
+              -1.7
+            ],
+            [
+              -2,
+              -1.82
+            ],
+            [
+              -1.875,
+              -1.91
+            ],
+            [
+              -1.75,
+              -1.97
+            ],
+            [
+              -1.625,
+              -2
+            ],
+            [
+              -1.5,
+              -1.99
+            ],
+            [
+              -1.375,
+              -1.96
+            ],
+            [
+              -1.25,
+              -1.9
+            ],
+            [
+              -1.125,
+              -1.8
+            ],
+            [
+              -1,
+              -1.68
+            ],
+            [
+              -0.875,
+              -1.54
+            ],
+            [
+              -0.75,
+              -1.36
+            ],
+            [
+              -0.625,
+              -1.17
+            ],
+            [
+              -0.5,
+              -0.96
+            ],
+            [
+              -0.375,
+              -0.73
+            ],
+            [
+              -0.25,
+              -0.49
+            ],
+            [
+              -0.125,
+              -0.25
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0.125,
+              0.25
+            ],
+            [
+              0.25,
+              0.49
+            ],
+            [
+              0.375,
+              0.73
+            ],
+            [
+              0.5,
+              0.96
+            ],
+            [
+              0.625,
+              1.17
+            ],
+            [
+              0.75,
+              1.36
+            ],
+            [
+              0.875,
+              1.54
+            ],
+            [
+              1,
+              1.68
+            ],
+            [
+              1.125,
+              1.8
+            ],
+            [
+              1.25,
+              1.9
+            ],
+            [
+              1.375,
+              1.96
+            ],
+            [
+              1.5,
+              1.99
+            ],
+            [
+              1.625,
+              2
+            ],
+            [
+              1.75,
+              1.97
+            ],
+            [
+              1.875,
+              1.91
+            ],
+            [
+              2,
+              1.82
+            ],
+            [
+              2.125,
+              1.7
+            ],
+            [
+              2.25,
+              1.56
+            ],
+            [
+              2.375,
+              1.39
+            ],
+            [
+              2.5,
+              1.2
+            ],
+            [
+              2.625,
+              0.99
+            ],
+            [
+              2.75,
+              0.76
+            ],
+            [
+              2.875,
+              0.53
+            ],
+            [
+              3,
+              0.28
+            ],
+            [
+              3.125,
+              0.03
+            ],
+            [
+              3.25,
+              -0.22
+            ],
+            [
+              3.375,
+              -0.46
+            ],
+            [
+              3.5,
+              -0.7
+            ],
+            [
+              3.625,
+              -0.93
+            ],
+            [
+              3.75,
+              -1.14
+            ],
+            [
+              3.875,
+              -1.34
+            ],
+            [
+              4,
+              -1.51
+            ],
+            [
+              4.125,
+              -1.66
+            ],
+            [
+              4.25,
+              -1.79
+            ],
+            [
+              4.375,
+              -1.89
+            ],
+            [
+              4.5,
+              -1.96
+            ],
+            [
+              4.625,
+              -1.99
+            ],
+            [
+              4.75,
+              -2
+            ],
+            [
+              4.875,
+              -1.97
+            ],
+            [
+              5,
+              -1.92
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 3: Shapes that do not pass",
+      "text": "- A circle: a vertical line through its middle meets it at the top and at the bottom. That is two y-values for one x.\n- A curve that opens to the right: it has an upper and a lower part. Not a function.\n- A vertical line: one x has all y-values. Not a function.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Lines",
+      "text": "Every slanted line is a function. A horizontal line is a function, too: each x has one y, always the same one.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A graph of single points",
+      "text": "The points (−30, 20), (−10, 50), (25, 50) and (40, 10) are a function: all x are different. Now add the point (25, 70). The x-value 25 has two y-values, 50 and 70. So it is no function any more.",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 8,
+        "pts": [
+          [
+            -3,
+            2,
+            ""
+          ],
+          [
+            -1,
+            5,
+            ""
+          ],
+          [
+            4,
+            1,
+            ""
+          ]
+        ],
+        "sc": 10
+      }
+    },
+    {
+      "heading": "Example 6: Take points away",
+      "text": "A graph has points above six x-values. Above one x there are 3 points, above another x there are 2, and above the others there is 1. At least how many points must go, so that a function is left?\n1. Above each x, one point may stay.\n2. From the 3 points, two must go. From the 2 points, one must go.\n3. Together, **three points** must go.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Use a vertical line, not a horizontal one. A horizontal line may meet a function many times.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Choose an x where the graph looks strange. Go straight up and down from there, and count how often you meet the graph.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Move a vertical line over the graph.\n- At most one point each time: a function.\n- Two or more points for one x: not a function.",
+      "kind": "sum"
     }
   ],
   "sets": [

@@ -6,12 +6,80 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "One input, one output",
-      "text": "A relation joins inputs with outputs: as ordered pairs (input, output), with arrows, or in a table. It is a function if every input has exactly one output. So look at the inputs, the first numbers: if one of them comes twice with two different outputs, it is no function. Two inputs may share the same output; that is allowed. A rule such as \"multiply by 3\" is a function, because it always gives one result."
+      "heading": "A machine with one answer",
+      "text": "Think of a machine. You put a number in, and a number comes out. What goes in is the **input**. What comes out is the **output**. If each input always gives **exactly one output**, the machine is a **function**.\nIn a pair (x, y), x is the input and y is the output."
     },
     {
-      "heading": "Example",
-      "text": "(100, 700), (200, 500) and (300, 700) are a function: 700 comes twice, but only as an output. With (100, 900) added, the input **100** has two outputs, and it is no function."
+      "heading": "Example 1: Ordered pairs",
+      "text": "(21, 40), (25, 33), (30, 33), (38, 50). Look only at the first numbers: 21, 25, 30 and 38 are all different. So every input has one output, and this is a function. The output 33 comes twice. That is allowed!",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: An input that comes twice",
+      "text": "(21, 40), (25, 33), (21, 47). The input 21 has two outputs, 40 and 47. So this is not a function.\nWhat if the same pair is there twice, as in (21, 40), (25, 33), (21, 40)? Then 21 still has only one output, 40. It is a function.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: An arrow diagram",
+      "text": "The picture shows a function: one arrow starts at each input on the left. Two arrows end at 60, and that is allowed.",
+      "kind": "example",
+      "pic": {
+        "kind": "arrows",
+        "l": [
+          "21",
+          "30",
+          "42"
+        ],
+        "r": [
+          "55",
+          "60",
+          "75"
+        ],
+        "to": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 4: Rules from everyday life",
+      "text": "- From a person to their height today: each person has one height. It is a function.\n- From a height to a person: many people are equally tall. It is not a function.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Turn the pairs around",
+      "text": "(22, 31), (26, 45), (28, 31) is a function. Turned around, it is (31, 22), (45, 26), (31, 28). Now the input 31 has two outputs, 22 and 28. This is not a function any more.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Inputs with a letter",
+      "text": "(5n, 24), (n + 88, 35), (61, 50). n is a positive integer. For which n is this not a function?\n1. Two inputs must be equal, and their outputs are different.\n2. 5n = n + 88 gives 4n = 88, so n = 22. Both inputs are then 110.\n3. Look at the third input, too. 5n = 61 gives no integer, and n + 88 = 61 gives a negative number.\nSo it is not a function for n = **22**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Two inputs may share one output. Only one input with two outputs is not allowed.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Cover the outputs and look at the inputs alone. Is one of them there twice? Then compare its outputs.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Function: one output for each input.\n- The same output may come again.\n- Turned around, a function may stop being one.",
+      "kind": "sum"
     }
   ],
   "sets": [

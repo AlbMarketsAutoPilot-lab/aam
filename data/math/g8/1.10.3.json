@@ -7,11 +7,52 @@
   "intro": [
     {
       "heading": "Divide, then subtract the exponents",
-      "text": "Divide the first factors, and divide the powers of 10 by subtracting their exponents. Subtracting a negative exponent means adding. If the new first factor is less than 1, move its point one place to the right, and the exponent goes down by 1. A fraction bar means the same as ÷. Change numbers in standard form to scientific notation first. For a missing divisor, divide by the quotient."
+      "text": "(6 × 10²⁵) ÷ (2 × 10¹¹): divide the first factors, 6 ÷ 2 = 3. Divide the powers of 10, 25 − 11 = 14. The quotient is **3 × 10¹⁴**."
     },
     {
-      "heading": "Example",
-      "text": "(3.3 × 10²⁵) ÷ (8.25 × 10⁻¹⁵): the first factors make 0.4, the exponents 40. 0.4 × 10⁴⁰ is **4 × 10³⁹**."
+      "heading": "Example 1: A negative exponent",
+      "text": "(6 × 10¹¹) ÷ (2 × 10⁻¹⁴): 11 − (−14) = 11 + 14 = 25. The quotient is **3 × 10²⁵**. Dividing by a very small number gives a very large one.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: The first factor is too small",
+      "text": "(2.1 × 10²⁵) ÷ (7 × 10¹¹): 2.1 ÷ 7 = 0.3 and 25 − 11 = 14. 0.3 × 10¹⁴ is not in scientific notation. Move the point one place to the right, and the exponent goes down by 1: **3 × 10¹³**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A fraction bar",
+      "text": "(9.6 × 10¹⁴)/(1.2 × 10⁻¹¹) means the same as ÷. 9.6 ÷ 1.2 = 8 and 14 − (−11) = 25. So it is **8 × 10²⁵**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Standard form",
+      "text": "20,400,000,000,000 ÷ 0.0000000006: change both first. (2.04 × 10¹³) ÷ (6 × 10⁻¹⁰): 2.04 ÷ 6 = 0.34 and 13 − (−10) = 23. 0.34 × 10²³ = **3.4 × 10²²**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A missing divisor",
+      "text": "(7.8 × 10¹¹) ÷ ? = 1.3 × 10⁻¹². Divide by the quotient: 7.8 ÷ 1.3 = 6 and 11 − (−12) = 23. The divisor is **6 × 10²³**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A product first",
+      "text": "The product of 4 × 10¹² and 9 × 10⁻²³ is divided by 8 × 10¹¹. What is the result?\n1. The product: 4 × 9 = 36 and 12 + (−23) = −11. That makes 36 × 10⁻¹¹.\n2. Divide: 36 ÷ 8 = 4.5 and −11 − 11 = −22.\n3. The result is **4.5 × 10⁻²²**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Subtracting a negative exponent means adding. −11 − 11 is −22, but −11 − (−11) is 0.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Multiply back: (3 × 10¹³) × (7 × 10¹¹) = 21 × 10²⁴ = 2.1 × 10²⁵. It fits.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Divide the first factors, subtract the exponents.\n- Less than 1? Move the point one place right, exponent − 1.\n- A missing divisor: divide by the quotient.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -20,128 +61,128 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "What is (8 × 10⁶) ÷ (2 × 10⁴) in scientific notation?",
-          "answer": "4 × 10²",
+          "question": "What is (3.2 × 10⁴) ÷ (2 × 10²) in scientific notation?",
+          "answer": "1.6 × 10²",
           "wrong": [
             {
-              "option": "4 × 10³",
-              "text": "6 − 4 is 2. 8 ÷ 2 = 4 and 6 − 4 = 2."
+              "option": "1.6 × 10¹",
+              "text": "4 − 2 is 2. 3.2 ÷ 2 = 1.6 and 4 − 2 = 2."
             },
             {
-              "option": "4 × 10¹",
-              "text": "6 − 4 is 2. 8 ÷ 2 = 4 and 6 − 4 = 2."
+              "option": "1.6 × 10³",
+              "text": "4 − 2 is 2. 3.2 ÷ 2 = 1.6 and 4 − 2 = 2."
             },
             {
-              "option": "6 × 10²",
-              "text": "Divide 8 by 2, do not subtract. 8 ÷ 2 = 4 and 6 − 4 = 2."
+              "option": "1.6 × 10⁶",
+              "text": "Subtract the exponents, do not add them. 3.2 ÷ 2 = 1.6 and 4 − 2 = 2."
             }
           ],
-          "right": "4 × 10². 8 ÷ 2 = 4 and 6 − 4 = 2."
+          "right": "1.6 × 10². 3.2 ÷ 2 = 1.6 and 4 − 2 = 2."
         },
         {
           "level": "easy",
           "points": 1,
-          "question": "What is (6 × 10⁴) ÷ (2 × 10⁻⁸) in scientific notation?",
-          "answer": "3 × 10¹²",
+          "question": "What is (6.5 × 10⁵) ÷ (5 × 10⁻²) in scientific notation?",
+          "answer": "1.3 × 10⁷",
           "wrong": [
             {
-              "option": "3 × 10⁻⁴",
-              "text": "Subtracting −8 means adding 8. 6 ÷ 2 = 3 and 4 − (−8) = 12."
+              "option": "1.3 × 10⁻⁷",
+              "text": "Watch the sign of the exponent. 6.5 ÷ 5 = 1.3 and 5 − (−2) = 7."
             },
             {
-              "option": "3 × 10⁻¹²",
-              "text": "Watch the sign of the exponent. 6 ÷ 2 = 3 and 4 − (−8) = 12."
+              "option": "1.3 × 10⁸",
+              "text": "5 − (−2) is 7. 6.5 ÷ 5 = 1.3 and 5 − (−2) = 7."
             },
             {
-              "option": "3 × 10¹³",
-              "text": "4 − (−8) is 12. 6 ÷ 2 = 3 and 4 − (−8) = 12."
+              "option": "1.5 × 10⁷",
+              "text": "Divide 6.5 by 5, do not subtract. 6.5 ÷ 5 = 1.3 and 5 − (−2) = 7."
             }
           ],
-          "right": "3 × 10¹². 6 ÷ 2 = 3 and 4 − (−8) = 12."
+          "right": "1.3 × 10⁷. 6.5 ÷ 5 = 1.3 and 5 − (−2) = 7."
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "Find (2.8 × 10⁻⁴) ÷ (4 × 10⁷). Write the result in scientific notation.",
-          "answer": "7 × 10⁻¹²",
+          "question": "What is (6.58 × 10⁴) ÷ (7 × 10⁷) in scientific notation?",
+          "answer": "9.4 × 10⁻⁴",
           "wrong": [
             {
-              "option": "7 × 10⁻¹⁰",
-              "text": "When the first factor gets greater, the exponent gets less. 2.8 ÷ 4 = 0.7 and −4 − 7 = −11. 0.7 × 10⁻¹¹ = 7 × 10⁻¹²."
+              "option": "9.4 × 10⁻³",
+              "text": "The quotient of the first factors is less than 1, so the exponent goes down by 1. 6.58 ÷ 7 = 0.94 and 4 − 7 = −3. 0.94 × 10⁻³ = 9.4 × 10⁻⁴."
             },
             {
-              "option": "7 × 10²",
-              "text": "Subtract the exponents, do not add them. 2.8 ÷ 4 = 0.7 and −4 − 7 = −11. 0.7 × 10⁻¹¹ = 7 × 10⁻¹²."
+              "option": "9.4 × 10¹⁰",
+              "text": "Subtract the exponents, do not add them. 6.58 ÷ 7 = 0.94 and 4 − 7 = −3. 0.94 × 10⁻³ = 9.4 × 10⁻⁴."
             },
             {
-              "option": "7 × 10⁻¹¹",
-              "text": "The quotient of the first factors is less than 1, so the exponent goes down by 1. 2.8 ÷ 4 = 0.7 and −4 − 7 = −11. 0.7 × 10⁻¹¹ = 7 × 10⁻¹²."
+              "option": "9.4 × 10⁻²",
+              "text": "When the first factor gets greater, the exponent gets less. 6.58 ÷ 7 = 0.94 and 4 − 7 = −3. 0.94 × 10⁻³ = 9.4 × 10⁻⁴."
             }
           ],
-          "right": "7 × 10⁻¹². 2.8 ÷ 4 = 0.7 and −4 − 7 = −11. 0.7 × 10⁻¹¹ = 7 × 10⁻¹²."
+          "right": "9.4 × 10⁻⁴. 6.58 ÷ 7 = 0.94 and 4 − 7 = −3. 0.94 × 10⁻³ = 9.4 × 10⁻⁴."
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "Divide the numerator by the denominator: (7.48 × 10⁷)/(1.1 × 10⁴). What do you get in scientific notation?",
-          "answer": "6.8 × 10³",
+          "question": "Divide the numerator by the denominator: (1.08 × 10⁸)/(1.8 × 10⁴). What do you get in scientific notation?",
+          "answer": "6 × 10³",
           "wrong": [
             {
-              "option": "6.8 × 10¹¹",
-              "text": "Subtract the exponents, do not add them. 7.48 ÷ 1.1 = 6.8 and 7 − 4 = 3."
+              "option": "6 × 10¹¹",
+              "text": "Subtract the exponents, do not add them. 1.08 ÷ 1.8 = 0.6 and 8 − 4 = 4. 0.6 × 10⁴ = 6 × 10³."
             },
             {
-              "option": "6.8 × 10²",
-              "text": "The quotient of the first factors is at least 1, so the exponent does not change. 7.48 ÷ 1.1 = 6.8 and 7 − 4 = 3."
+              "option": "6 × 10⁴",
+              "text": "The quotient of the first factors is less than 1, so the exponent goes down by 1. 1.08 ÷ 1.8 = 0.6 and 8 − 4 = 4. 0.6 × 10⁴ = 6 × 10³."
             },
             {
-              "option": "6.8 × 10⁴",
-              "text": "7 − 4 is 3. 7.48 ÷ 1.1 = 6.8 and 7 − 4 = 3."
+              "option": "6 × 10²",
+              "text": "8 − 4 is 4. 1.08 ÷ 1.8 = 0.6 and 8 − 4 = 4. 0.6 × 10⁴ = 6 × 10³."
             }
           ],
-          "right": "6.8 × 10³. 7.48 ÷ 1.1 = 6.8 and 7 − 4 = 3."
+          "right": "6 × 10³. 1.08 ÷ 1.8 = 0.6 and 8 − 4 = 4. 0.6 × 10⁴ = 6 × 10³."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "What is 264,000,000 ÷ 8,000 in scientific notation?",
-          "answer": "3.3 × 10⁴",
+          "question": "What is 900,000 ÷ 0.02 in scientific notation?",
+          "answer": "4.5 × 10⁷",
           "wrong": [
             {
-              "option": "3.3 × 10⁶",
-              "text": "The exponent of the quotient is too great. (2.64 × 10⁸) ÷ (8 × 10³): 2.64 ÷ 8 = 0.33 and 8 − 3 = 5. 0.33 × 10⁵ = 3.3 × 10⁴."
+              "option": "4.5 × 10³",
+              "text": "Subtract the exponents, do not add them. (9 × 10⁵) ÷ (2 × 10⁻²): 9 ÷ 2 = 4.5 and 5 − (−2) = 7."
             },
             {
-              "option": "3.3 × 10⁵",
-              "text": "Check the exponents: count the places again. (2.64 × 10⁸) ÷ (8 × 10³): 2.64 ÷ 8 = 0.33 and 8 − 3 = 5. 0.33 × 10⁵ = 3.3 × 10⁴."
+              "option": "4.5 × 10⁹",
+              "text": "The exponent of the quotient is too great. (9 × 10⁵) ÷ (2 × 10⁻²): 9 ÷ 2 = 4.5 and 5 − (−2) = 7."
             },
             {
-              "option": "3.3 × 10¹⁰",
-              "text": "Subtract the exponents, do not add them. (2.64 × 10⁸) ÷ (8 × 10³): 2.64 ÷ 8 = 0.33 and 8 − 3 = 5. 0.33 × 10⁵ = 3.3 × 10⁴."
+              "option": "4.5 × 10⁶",
+              "text": "Check the exponents: count the places again. (9 × 10⁵) ÷ (2 × 10⁻²): 9 ÷ 2 = 4.5 and 5 − (−2) = 7."
             }
           ],
-          "right": "3.3 × 10⁴. (2.64 × 10⁸) ÷ (8 × 10³): 2.64 ÷ 8 = 0.33 and 8 − 3 = 5. 0.33 × 10⁵ = 3.3 × 10⁴."
+          "right": "4.5 × 10⁷. (9 × 10⁵) ÷ (2 × 10⁻²): 9 ÷ 2 = 4.5 and 5 − (−2) = 7."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "By which number is 9 × 10⁻¹⁰ divided if the quotient is 3 × 10⁻¹³?",
-          "answer": "3 × 10³",
+          "question": "(8.7 × 10¹⁰) ÷ ? = 2.9 × 10¹⁴. Which number is missing?",
+          "answer": "3 × 10⁻⁴",
           "wrong": [
             {
-              "option": "3 × 10⁴",
-              "text": "Check: then the quotient would be 3 × 10⁻¹⁴. 9 ÷ 3 = 3 and −10 − (−13) = 3."
+              "option": "3 × 10⁻⁵",
+              "text": "Check: then the quotient would be 2.9 × 10¹⁵. 8.7 ÷ 2.9 = 3 and 10 − 14 = −4."
             },
             {
-              "option": "2.7 × 10⁻²²",
-              "text": "Divide by the quotient, do not multiply by it. 9 ÷ 3 = 3 and −10 − (−13) = 3."
+              "option": "3 × 10²⁴",
+              "text": "Subtract the exponents: 10 − 14. 8.7 ÷ 2.9 = 3 and 10 − 14 = −4."
             },
             {
-              "option": "3 × 10²",
-              "text": "Check: then the quotient would be 3 × 10⁻¹². 9 ÷ 3 = 3 and −10 − (−13) = 3."
+              "option": "3 × 10⁻³",
+              "text": "Check: then the quotient would be 2.9 × 10¹³. 8.7 ÷ 2.9 = 3 and 10 − 14 = −4."
             }
           ],
-          "right": "3 × 10³. 9 ÷ 3 = 3 and −10 − (−13) = 3."
+          "right": "3 × 10⁻⁴. 8.7 ÷ 2.9 = 3 and 10 − 14 = −4."
         }
       ]
     }

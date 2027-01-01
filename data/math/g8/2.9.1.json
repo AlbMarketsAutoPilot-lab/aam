@@ -6,12 +6,48 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Start plus change times x",
-      "text": "To write an equation y = mx + b for a story, look for two numbers. The change for each hour, day or week is m; it belongs to x. The amount at the start is b; it stands alone. If the amount gets less, m is negative. If you know two times and their amounts, find m first: divide the change of the amount by the change of the time. Then go back to the start. At the end, check your equation with the numbers of the story."
+      "heading": "Write your own equation",
+      "text": "For a story with a start and a steady change, the equation is always **y = change × x + start**. Look for these two numbers. Sometimes you must calculate them first."
     },
     {
-      "heading": "Example",
-      "text": "After 10 days, a club has 1,500 cards, and it gets 90 more each day. The start is 1,500 − 900 = 600, so **y = 90x + 600**."
+      "heading": "Example 1: Both numbers are given",
+      "text": "A savings jar holds $65, and $12 is added every week. A = 12w + 65. If $12 is taken out every week, it is A = −12w + 65.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A later value is given",
+      "text": "The amount in a tank falls by 17 liters every minute. After 10 minutes, it is 330 liters.\n1. The slope is −17.\n2. Go back to the start: there were 10 × 17 = 170 liters more, so 500 liters.\n3. V = −17m + 500.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Two values are given",
+      "text": "A candle is 23 centimeters long after 4 hours and 5 centimeters long after 10 hours.\n1. In 6 hours, it changes by −18, so by −3 each hour.\n2. At the start: 23 + 4 × 3 = 35 centimeters.\n3. L = −3h + 35.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: When is it so far?",
+      "text": "A jar holds $90, and $35 is added every week. When is it $860? Write 35w + 90 = 860. So 35w = 770, and w = **22** weeks.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Two equations",
+      "text": "For taxi A, 5 kilometers cost $21 and 11 kilometers cost $39. Taxi B costs $22 at the start and $2 for each kilometer. Taxi A's price grows steadily. For how many kilometers do both cost the same?\n1. Taxi A: 6 kilometers more cost $18 more. That is $3 for each kilometer.\n2. Its start: 21 − 5 × 3 = 6. So taxi A costs 3x + 6.\n3. Taxi B costs 2x + 22. Set them equal: 3x + 6 = 2x + 22.\n4. x = 16 kilometers. Both cost $54.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A value after some weeks is not the start. Divide the change by the number of weeks, then go back to 0.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put the given x into your equation. You must get the given y.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Slope = change of y ÷ change of x.\n- Start = value − slope × time.\n- Two stories are equal: set the two equations equal.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -149,12 +185,48 @@
   "us": {
     "intro": [
       {
-        "heading": "Start plus change times x",
-        "text": "To write an equation y = mx + b for a story, look for two numbers. The change for each hour, day or week is m; it belongs to x. The amount at the start is b; it stands alone. If the amount gets less, m is negative. If you know two times and their amounts, find m first: divide the change of the amount by the change of the time. Then go back to the start. At the end, check your equation with the numbers of the story."
+        "heading": "Write your own equation",
+        "text": "For a story with a start and a steady change, the equation is always **y = change × x + start**. Look for these two numbers. Sometimes you must calculate them first."
       },
       {
-        "heading": "Example",
-        "text": "After 10 days, a club has 1,500 cards, and it gets 90 more each day. The start is 1,500 − 900 = 600, so **y = 90x + 600**."
+        "heading": "Example 1: Both numbers are given",
+        "text": "A savings jar holds $65, and $12 is added every week. A = 12w + 65. If $12 is taken out every week, it is A = −12w + 65.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: A later value is given",
+        "text": "The amount in a tank falls by 6 gallons every minute. After 10 minutes, it is 90 gallons.\n1. The slope is −6.\n2. Go back to the start: there were 10 × 6 = 60 gallons more, so 150 gallons.\n3. V = −6m + 150.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: Two values are given",
+        "text": "A candle is 14 inches long after 4 hours and 8 inches long after 10 hours.\n1. In 6 hours, it changes by −6, so by −1 each hour.\n2. At the start: 14 + 4 × 1 = 18 inches.\n3. L = −h + 18.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: When is it so far?",
+        "text": "A jar holds $90, and $35 is added every week. When is it $860? Write 35w + 90 = 860. So 35w = 770, and w = **22** weeks.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: Two equations",
+        "text": "For taxi A, 5 miles cost $23 and 11 miles cost $47. Taxi B costs $19 at the start and $3 for each mile. Taxi A's price grows steadily. For how many miles do both cost the same?\n1. Taxi A: 6 miles more cost $24 more. That is $4 for each mile.\n2. Its start: 23 − 5 × 4 = 3. So taxi A costs 4x + 3.\n3. Taxi B costs 3x + 19. Set them equal: 4x + 3 = 3x + 19.\n4. x = 16 miles. Both cost $67.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "A value after some weeks is not the start. Divide the change by the number of weeks, then go back to 0.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Put the given x into your equation. You must get the given y.",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Slope = change of y ÷ change of x.\n- Start = value − slope × time.\n- Two stories are equal: set the two equations equal.",
+        "kind": "sum"
       }
     ],
     "sets": [

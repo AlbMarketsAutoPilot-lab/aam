@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "Get x² alone, then take the root",
-      "text": "To solve an equation with x², first undo the addition or subtraction, then the multiplication, until x² stands alone. Then take the square root. A positive number has two square roots, a positive and a negative one, so there are two solutions. If the number is not a square number, leave the root in the solution. If x² = 0, there is one solution. If x² would have to be negative, there is none. If a sum in parentheses is squared, take the root first, then solve two short equations."
+      "text": "Which numbers have the square 1,600? 40 × 40 = 1,600, but also (−40) × (−40) = 1,600. So x² = 1,600 has **two** solutions."
     },
     {
-      "heading": "Example",
-      "text": "x² − 100 = 1,500: x² = 1,600, so **x = 40 or x = −40**. And x² + 100 = 1 has no real solution."
+      "heading": "Example 1: A square number",
+      "text": "x² = 1,600: **x = 40 or x = −40**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: No square number",
+      "text": "x² = 411: 411 is not a square number, so leave the root: **x = √411 or x = −√411**. Do not round.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A fraction",
+      "text": "x² = 49/400: take the root of both numbers. **x = 7/20 or x = −7/20**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: How many solutions?",
+      "text": "First get x² alone. Then look at the other side.\n- x² + 50 = 90 becomes x² = 40. A positive number: two solutions.\n- x² + 50 = 50 becomes x² = 0. Only 0 fits: one solution.\n- x² + 50 = 20 becomes x² = −30. No square is negative: no real solution.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: More steps",
+      "text": "9x² − 100 = 14,300.\n1. Add 100: 9x² = 14,400.\n2. Divide by 9: x² = 1,600.\n3. Take the root: x = 40 or x = −40.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Parentheses with a square",
+      "text": "(x − 15)² = 900. The parentheses can be 30 or −30, because both have the square 900.\n- x − 15 = 30 gives x = 45.\n- x − 15 = −30 gives x = −15.\nSo the solutions are **x = 45 or x = −15**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Use both solutions",
+      "text": "7(x + 20)² + 50 = 750 has two solutions. What is their product?\n1. Subtract 50: 7(x + 20)² = 700.\n2. Divide by 7: (x + 20)² = 100.\n3. The parentheses are 10 or −10. So x = −10 or x = −30.\n4. The product: −10 × (−30) = **300**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not forget the negative root. And do not divide by 2: a square is not a double.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put both solutions into the equation. (−15 − 15)² = (−30)² = 900. It fits.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Undo + and −, then × and ÷, then the square.\n- A positive number has two square roots, 0 has one, a negative number has none.\n- With parentheses, solve two short equations.",
+      "kind": "sum"
     }
   ],
   "sets": [

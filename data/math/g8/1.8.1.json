@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "One digit and a power of 10",
-      "text": "Very large and very small numbers are easier with one digit times a power of 10. Round to the first digit that is not 0. For a large number, count the places after this digit. For a number less than 1, count up to the place of this digit; the exponent is negative. To see how many times as great one number is, divide the digits and subtract the exponents. For a product, multiply the digits and add the exponents."
+      "text": "Nobody can imagine 92,300,000,000,000. But \"about 9 × 10¹³\" is easy to read and easy to compare. Round to the first digit that is not 0, and use a power of 10."
     },
     {
-      "heading": "Example",
-      "text": "92,300,000,000,000 is about **9 × 10¹³**: 13 places follow the 9. A tiny 0.0000000000088 is about 9 × 10⁻¹²."
+      "heading": "Example 1: A large number",
+      "text": "92,300,000,000,000: after the first digit, 9, come 13 places. So it is about **9 × 10¹³**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A small number",
+      "text": "0.0000000000088: the first digit that is not 0 stands in place 12 after the point. Round 8.8 to 9: it is about **9 × 10⁻¹²**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: How many times as great?",
+      "text": "How many times as great as 2 × 10⁻⁶ is 8 × 10⁷? Divide the digits and subtract the exponents: 8 ÷ 2 = 4, and 7 − (−6) = 13. So it is 4 × 10¹³ times as great.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Compare two real numbers",
+      "text": "A large city has 8,130,000 people, and a village has 395. 8 × 10⁶ ÷ (4 × 10²) = 2 × 10⁴. So about 20,000 times as many people live in the city.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A product",
+      "text": "Estimate 78,900,000 × 0.0000102. That is about 8 × 10⁷ × 1 × 10⁻⁵ = 8 × 10². The exponents are added: 7 + (−5) = 2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: The digits make more than 10",
+      "text": "6 × 10⁸ × 7 × 10⁵ = 42 × 10¹³. 42 is more than 10, so write 4.2 × 10¹⁴.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Two steps",
+      "text": "A post office has to sort 41,500,000 letters. 19 machines each sort 9,800 letters an hour. About how many hours does it take?\n1. Round: 4 × 10⁷ letters, 2 × 10¹ machines, 1 × 10⁴ letters an hour.\n2. All machines together: (2 × 10¹) × (1 × 10⁴) = 2 × 10⁵ letters an hour.\n3. Divide: (4 × 10⁷) ÷ (2 × 10⁵) = **2 × 10²**. So it takes about 200 hours.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Count the places after the first digit, not the zeros. 92,300,000 has only 5 zeros, but 7 places after the 9.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Write your estimate as a normal number. Does it have as many places as the exact number?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Large numbers: the exponent counts the places after the first digit.\n- Numbers less than 1: the exponent is negative.\n- Product: multiply the digits, add the exponents. Quotient: divide the digits, subtract the exponents.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -20,128 +66,128 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "About how much is 5,240,000? Use one digit times a power of 10.",
-          "answer": "5 × 10⁶",
+          "question": "About how much is 4,130,000? Use one digit times a power of 10.",
+          "answer": "4 × 10⁶",
           "wrong": [
             {
-              "option": "5 × 10⁷",
-              "text": "Count the places after the first digit: there are 6. 5.24 is about 5, and 6 places follow the first digit."
+              "option": "4 × 10⁵",
+              "text": "Count the places after the first digit: there are 6. 4.13 is about 4, and 6 places follow the first digit."
             },
             {
-              "option": "5 × 10⁵",
-              "text": "Count the places after the first digit: there are 6. 5.24 is about 5, and 6 places follow the first digit."
+              "option": "4 × 10⁷",
+              "text": "Count the places after the first digit: there are 6. 4.13 is about 4, and 6 places follow the first digit."
             },
             {
-              "option": "6 × 10⁶",
-              "text": "5.24 is nearer to 5. 5.24 is about 5, and 6 places follow the first digit."
+              "option": "5 × 10⁶",
+              "text": "4.13 is nearer to 4. 4.13 is about 4, and 6 places follow the first digit."
             }
           ],
-          "right": "5 × 10⁶. 5.24 is about 5, and 6 places follow the first digit."
+          "right": "4 × 10⁶. 4.13 is about 4, and 6 places follow the first digit."
         },
         {
           "level": "easy",
           "points": 1,
-          "question": "About how much is 0.000000489? Use one digit times a power of 10.",
-          "answer": "5 × 10⁻⁷",
+          "question": "Which one is the best estimate of 0.000000818?",
+          "answer": "8 × 10⁻⁷",
           "wrong": [
             {
-              "option": "5 × 10⁻⁸",
-              "text": "The first digit that is not 0 stands in place 7 after the point. 4.89 is about 5, and its first digit stands in place 7 after the point."
+              "option": "8 × 10⁷",
+              "text": "The number is less than 1, so the exponent is negative. 8.18 is about 8, and its first digit stands in place 7 after the point."
             },
             {
-              "option": "5 × 10⁷",
-              "text": "The number is less than 1, so the exponent is negative. 4.89 is about 5, and its first digit stands in place 7 after the point."
+              "option": "9 × 10⁻⁷",
+              "text": "8.18 is nearer to 8. 8.18 is about 8, and its first digit stands in place 7 after the point."
             },
             {
-              "option": "5 × 10⁻⁶",
-              "text": "The first digit that is not 0 stands in place 7 after the point. 4.89 is about 5, and its first digit stands in place 7 after the point."
+              "option": "8 × 10⁻⁶",
+              "text": "The first digit that is not 0 stands in place 7 after the point. 8.18 is about 8, and its first digit stands in place 7 after the point."
             }
           ],
-          "right": "5 × 10⁻⁷. 4.89 is about 5, and its first digit stands in place 7 after the point."
+          "right": "8 × 10⁻⁷. 8.18 is about 8, and its first digit stands in place 7 after the point."
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "How many times as great as 2 × 10⁻⁵ is 6 × 10⁻²?",
-          "answer": "3 × 10³",
+          "question": "How many times as great as 4 × 10³ is 8 × 10⁹?",
+          "answer": "2 × 10⁶",
           "wrong": [
             {
-              "option": "3 × 10²",
-              "text": "−2 − (−5) is 3. 6 ÷ 2 = 3, and −2 − (−5) = 3."
+              "option": "2 × 10⁵",
+              "text": "9 − 3 is 6. 8 ÷ 4 = 2, and 9 − 3 = 6."
             },
             {
-              "option": "4 × 10³",
-              "text": "Divide 6 by 2, do not subtract. 6 ÷ 2 = 3, and −2 − (−5) = 3."
+              "option": "2 × 10⁷",
+              "text": "9 − 3 is 6. 8 ÷ 4 = 2, and 9 − 3 = 6."
             },
             {
-              "option": "3 × 10⁻⁷",
-              "text": "Subtract the exponents, do not add them. 6 ÷ 2 = 3, and −2 − (−5) = 3."
+              "option": "2 × 10¹²",
+              "text": "Subtract the exponents, do not add them. 8 ÷ 4 = 2, and 9 − 3 = 6."
             }
           ],
-          "right": "3 × 10³. 6 ÷ 2 = 3, and −2 − (−5) = 3."
+          "right": "2 × 10⁶. 8 ÷ 4 = 2, and 9 − 3 = 6."
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "A country has 613,000,000 people, and a town has 19,200. About how many times as many people live in the country?",
-          "answer": "3 × 10⁴",
+          "question": "A music video has 6,050,000 views, and a home video has 3,260. About how many times as many views does the music video have?",
+          "answer": "2 × 10³",
           "wrong": [
             {
-              "option": "3 × 10¹²",
-              "text": "Subtract the exponents, do not add them. About (6 × 10⁸) ÷ (2 × 10⁴) = 3 × 10⁴."
+              "option": "2 × 10⁴",
+              "text": "The number of digits differs by 3. About (6 × 10⁶) ÷ (3 × 10³) = 2 × 10³."
             },
             {
-              "option": "3 × 10³",
-              "text": "The number of digits differs by 4. About (6 × 10⁸) ÷ (2 × 10⁴) = 3 × 10⁴."
+              "option": "1.8 × 10⁴",
+              "text": "Divide, do not multiply. About (6 × 10⁶) ÷ (3 × 10³) = 2 × 10³."
             },
             {
-              "option": "3 × 10⁵",
-              "text": "The number of digits differs by 4. About (6 × 10⁸) ÷ (2 × 10⁴) = 3 × 10⁴."
+              "option": "2 × 10⁹",
+              "text": "Subtract the exponents, do not add them. About (6 × 10⁶) ÷ (3 × 10³) = 2 × 10³."
             }
           ],
-          "right": "3 × 10⁴. About (6 × 10⁸) ÷ (2 × 10⁴) = 3 × 10⁴."
+          "right": "2 × 10³. About (6 × 10⁶) ÷ (3 × 10³) = 2 × 10³."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "Which is the best estimate of 30,600 × 0.023?",
-          "answer": "6 × 10²",
+          "question": "Estimate 407,000 × 0.0194.",
+          "answer": "8 × 10³",
           "wrong": [
             {
-              "option": "6 × 10¹",
-              "text": "4 + (−2) is 2. About 3 × 10⁴ × 2 × 10⁻²: 3 × 2 = 6 and 4 + (−2) = 2."
+              "option": "8 × 10²",
+              "text": "5 + (−2) is 3. About 4 × 10⁵ × 2 × 10⁻²: 4 × 2 = 8 and 5 + (−2) = 3."
             },
             {
-              "option": "5 × 10²",
-              "text": "Multiply 3 and 2, do not add them. About 3 × 10⁴ × 2 × 10⁻²: 3 × 2 = 6 and 4 + (−2) = 2."
+              "option": "8 × 10⁷",
+              "text": "The second number is less than 1: its exponent is −2. About 4 × 10⁵ × 2 × 10⁻²: 4 × 2 = 8 and 5 + (−2) = 3."
             },
             {
-              "option": "6 × 10³",
-              "text": "4 + (−2) is 2. About 3 × 10⁴ × 2 × 10⁻²: 3 × 2 = 6 and 4 + (−2) = 2."
+              "option": "8 × 10⁴",
+              "text": "5 + (−2) is 3. About 4 × 10⁵ × 2 × 10⁻²: 4 × 2 = 8 and 5 + (−2) = 3."
             }
           ],
-          "right": "6 × 10². About 3 × 10⁴ × 2 × 10⁻²: 3 × 2 = 6 and 4 + (−2) = 2."
+          "right": "8 × 10³. About 4 × 10⁵ × 2 × 10⁻²: 4 × 2 = 8 and 5 + (−2) = 3."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "A factory makes 330,000 screws a day and works 330 days. About how many screws does it make?",
-          "answer": "9 × 10⁷",
+          "question": "Each of 1,680,000 phones stores 4,400 photos. About how many photos is that?",
+          "answer": "8 × 10⁹",
           "wrong": [
             {
-              "option": "9 × 10⁶",
-              "text": "Count the zeros again: 5 + 2 = 7. About 3 × 10⁵ × 3 × 10² = 9 × 10⁷."
+              "option": "8 × 10⁸",
+              "text": "Count the zeros again: 6 + 3 = 9. About 2 × 10⁶ × 4 × 10³ = 8 × 10⁹."
             },
             {
-              "option": "9 × 10⁸",
-              "text": "Count the zeros again: 5 + 2 = 7. About 3 × 10⁵ × 3 × 10² = 9 × 10⁷."
+              "option": "6 × 10⁹",
+              "text": "Multiply 2 and 4, do not add them. About 2 × 10⁶ × 4 × 10³ = 8 × 10⁹."
             },
             {
-              "option": "9 × 10¹⁰",
-              "text": "Add the exponents, do not multiply them. About 3 × 10⁵ × 3 × 10² = 9 × 10⁷."
+              "option": "8 × 10¹⁰",
+              "text": "Count the zeros again: 6 + 3 = 9. About 2 × 10⁶ × 4 × 10³ = 8 × 10⁹."
             }
           ],
-          "right": "9 × 10⁷. About 3 × 10⁵ × 3 × 10² = 9 × 10⁷."
+          "right": "8 × 10⁹. About 2 × 10⁶ × 4 × 10³ = 8 × 10⁹."
         }
       ]
     }

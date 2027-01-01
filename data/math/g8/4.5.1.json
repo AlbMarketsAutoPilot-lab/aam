@@ -7,11 +7,87 @@
   "intro": [
     {
       "heading": "Percent of what?",
-      "text": "A relative frequency is a part of a whole, often in percent. In a two-way table there are three possible wholes: all people, one row or one column. \"Of the teens\" means: divide by the total of the teens. \"Of all\" means: divide by the number in the corner. To see if there is an association, compare the percents of the rows, not the counts. If they are far apart, there is an association. If they are about the same, there is none."
+      "text": "In a two-way table, the numbers of people can be very different in each row. To compare fairly, use percents. They are called **relative frequencies**."
     },
     {
-      "heading": "Example",
-      "text": "900 of 1,000 boats and 540 of 600 trucks are clean. The counts differ, but both rows have **90% clean** ones: no association."
+      "heading": "Example 1: Percent of all",
+      "text": "In the picture, 140 of 1,000 people are children who like tea. 140 ÷ 1,000 = 14%. So 14% of all people are children who like tea.",
+      "kind": "example",
+      "pic": {
+        "kind": "tway",
+        "cols": [
+          "Tea",
+          "No tea",
+          "Total"
+        ],
+        "rows": [
+          "Children",
+          "Adults",
+          "Total"
+        ],
+        "v": [
+          [
+            "140",
+            "210",
+            "350"
+          ],
+          [
+            "520",
+            "130",
+            "650"
+          ],
+          [
+            "660",
+            "340",
+            "1,000"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: Percent of a row",
+      "text": "Now look only at the children. There are 350. 140 ÷ 350 = 40%. So 40% of the children like tea. The same 140 people, but another whole!",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Percent of a column",
+      "text": "Of the 660 people who like tea, 140 are children. 140 ÷ 660 is about 21%. Here the whole is the column \"Tea\".",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: From the percent to the number",
+      "text": "14% of 1,000 people: 0.14 × 1,000 = 140. Of 2,500 people, it is 0.14 × 2,500 = 350.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The four parts",
+      "text": "If all four numbers are percents of all, they add up to 100%. With 14%, 21% and 52%, the last one is 100% − 87% = 13%.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Is there an association?",
+      "text": "Compare the percents of the rows. 40% of the children like tea, but 520 ÷ 650 = 80% of the adults. These shares are far apart. So there is an association between age and tea. If both were about equal, there would be none.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Put the percents together",
+      "text": "In a town, 35% of the people are children. 40% of the children and 80% of the adults like tea. Which percent of all people like tea?\n1. 65% are adults.\n2. Children who like tea: 40% of 35% is 0.4 × 35% = 14%.\n3. Adults who like tea: 80% of 65% is 0.8 × 65% = 52%.\n4. Together: 14% + 52% = **66%**. It is not the middle of 40% and 80%, because there are more adults.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Read carefully: \"of the children\" and \"of all people\" have different wholes.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Say the whole aloud before you divide. Is it a row, a column, or everybody?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Percent of a row: divide by the row total.\n- Percent of all: divide by the number in the corner.\n- Compare the percents of the rows to see an association.",
+      "kind": "sum"
     }
   ],
   "sets": [

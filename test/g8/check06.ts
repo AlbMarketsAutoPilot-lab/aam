@@ -252,3 +252,4 @@ export function checkT6(q0: Question, id: string): boolean | null {
   }
   return null;
 }
+export { type Angs, infer, kindIn, move, NAME, type P, pts, type Quad, size, spot };

@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "Replace one letter",
-      "text": "If one equation tells what y is, put this in the place of y in the other equation. Use parentheses, because the number in front multiplies all of it. Now there is only one letter left: solve for it. Then put the result into the first equation to find the other letter. If no letter stands alone, solve one equation for a letter first. Choose a letter with 1 or −1 in front, so that you get no fractions. At the end, test the pair in both equations."
+      "text": "If one equation tells what y is, you can put that in the place of y in the other equation. This is called **substitution**. Then only one letter is left."
     },
     {
-      "heading": "Example",
-      "text": "y = 2x − 50 and 3x + 4y = 900: 3x + 4(2x − 50) = 900, so 11x − 200 = 900. Then 11x = 1,100 and x = 100, and y is **150**."
+      "heading": "Example 1: Step by step",
+      "text": "A: y = 2x + 10 and B: 3x + y = 85.\n1. Replace y in B: 3x + (2x + 10) = 85.\n2. Solve: 5x + 10 = 85, 5x = 75, x = 15.\n3. Put x into A: y = 2 × 15 + 10 = 40.\nThe solution is (15, 40).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Use parentheses",
+      "text": "A: y = 4x − 20 and B: 7x − 2y = 25. Replace y: 7x − 2(4x − 20) = 25. The −2 multiplies all of it: 7x − 8x + 40 = 25. So −x = −15 and x = 15. Then y = 60 − 20 = 40.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: x stands alone",
+      "text": "A: x = 3y − 31 and B: 2x + y = 50. Replace x: 2(3y − 31) + y = 50. So 7y − 62 = 50, 7y = 112, and y = 16. Then x = 48 − 31 = 17.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Make a letter stand alone",
+      "text": "A: x + 6y = 100. Subtract 6y: x = 100 − 6y. Choose a letter with the number 1 in front of it. Then you get no fractions.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Find the mistake",
+      "text": "Somebody writes 7x − 2(4x − 20) = 7x − 8x − 20. What is wrong? −2 × (−20) = 40. Only the first part was multiplied.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Test the solution",
+      "text": "(17, 16) in Example 3: 2 × 17 + 16 = 34 + 16 = 50. And 3 × 16 − 31 = 17. Both are true.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Three letters",
+      "text": "A: y = 3x − 12, B: z = x + y, C: x + y + z = 104. What is z?\n1. B says that z is x + y. So C means z + z = 104, and z = 52.\n2. If you do not see this, replace y and z by x: z = 4x − 12, and x + (3x − 12) + (4x − 12) = 104.\n3. Then 8x − 24 = 104, 8x = 128, x = 16.\n4. z = 4 × 16 − 12 = **52**. Both ways give the same.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "You are not finished when you know one letter. A solution has two numbers.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put the pair into the equation that you did not use last.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- One letter must stand alone.\n- Replace it, with parentheses.\n- Solve, go back, and test.",
+      "kind": "sum"
     }
   ],
   "sets": [

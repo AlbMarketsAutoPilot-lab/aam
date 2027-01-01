@@ -6,12 +6,93 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Rise over run",
-      "text": "The slope tells how steep a line is: the rise divided by the run. The run is the way to the right, and the rise is the way up. If the line goes down, the rise is negative, and so is the slope. For a proportional relationship, start at (0, 0) and go to a point on the line: its two numbers are the run and the rise. Which point you take does not matter, because the triangles are similar. The slope is the unit rate."
+      "heading": "How steep is a line?",
+      "text": "The **slope** is a number for the steepness of a line. Go from one point of the line to another one. The way to the right is the run, and the way up or down is the rise.\nSlope = rise ÷ run"
     },
     {
-      "heading": "Example",
-      "text": "A line goes through (0, 0) and (30, 1,230). The rise is 1,230 and the run is 30, so the slope is **41**."
+      "heading": "Example 1: A line that goes up",
+      "text": "The line goes from (0, 0) to (5, 2). The run is 5 and the rise is 2. The slope is 2/5. If you take another point, you get the same number.",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 3,
+        "pts": [],
+        "lns": [
+          {
+            "p": [
+              [
+                0,
+                0
+              ],
+              [
+                5,
+                2
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: A line that goes down",
+      "text": "The line goes from (0, 0) to (4, −3). It goes down, so the rise is −3. The slope is −3/4. From left to right: up is positive, down is negative.",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 3,
+        "pts": [],
+        "lns": [
+          {
+            "p": [
+              [
+                0,
+                0
+              ],
+              [
+                4,
+                -3
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Example 3: Only the numbers",
+      "text": "When x grows by 14, y grows by 35. The slope is 35/14 = 5/2. The rise is always on top.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Triangles under the same line",
+      "text": "Under a line, draw a right triangle with the rise 24 and the run 64. The slope is 24/64 = 3/8. A smaller triangle under the same line has the rise 15. How long is its run?\n1. The slope is the same: 15 over the run is 3/8.\n2. 15 is 5 times 3, so the run is 5 times 8: **40**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A point with a fraction",
+      "text": "The line goes through (0, 0) and (3/4, 12). Slope: 12 ÷ 3/4 = 12 × 4/3 = 16. That is a very steep line.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: The rise and the run together",
+      "text": "A line has the slope 5/8. In a right triangle under it, the rise and the run add up to 117 units. How long is the rise?\n1. The rise has 5 equal parts, and the run has 8 such parts. Together there are 13 parts.\n2. One part is 117 ÷ 13 = 9 units long.\n3. The rise is 5 × 9 = 45 units long, and the run 8 × 9 = 72.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The run over the rise is not the slope. In Example 1, the slope is 2/5, not 5/2. A line that is not steep has a slope near 0.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Does the line go up? Then the slope must be positive. Is it steeper than the line through (0, 0) and (1, 1)? Then the slope is greater than 1.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Slope = rise ÷ run.\n- Up: positive. Down: negative.\n- All triangles under one line have the same slope.",
+      "kind": "sum"
     }
   ],
   "sets": [

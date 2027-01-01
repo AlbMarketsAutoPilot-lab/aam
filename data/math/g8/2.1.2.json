@@ -6,12 +6,53 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Put the number in",
-      "text": "A number satisfies an equation if both sides have the same value when you put it in for x. Put it in at every place where x stands, and use parentheses for a negative number. Then find each side on its own and compare. If the sides differ, the number is not a solution. You can test the numbers one after the other, or solve the equation and look for your result."
+      "heading": "What does a solution do?",
+      "text": "An equation is a question: for which number are both sides equal? A number that makes both sides equal **satisfies** the equation. You can test any number. You do not need to solve anything for this."
     },
     {
-      "heading": "Example",
-      "text": "Is 50 a solution of 200x − 900 = 180x + 100? The left side is **9,100**, and the right side is 9,100, too. So 50 satisfies the equation."
+      "heading": "Example 1: Test a number",
+      "text": "Does x = −3 satisfy 5x + 20 = −2x − 1?\n1. Left side: 5 × (−3) + 20 = −15 + 20 = 5.\n2. Right side: −2 × (−3) − 1 = 6 − 1 = 5.\n3. Both sides are 5, so yes.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Parentheses first",
+      "text": "Does x = 4 satisfy 3(x − 9) = −x − 12? The left side is 3 × (−5) = −15. The right side is −4 − 12 = −16. The sides are different, so no.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Find the number",
+      "text": "You can also solve the equation: 15x − 8 = 11x + 44. Subtract 11x: 4x − 8 = 44. Add 8: 4x = 52. Divide by 4: **x = 13**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: An equation with x²",
+      "text": "Which of the numbers 5, −5 and −9 satisfies x² − 4x = 45? Test them.\n- x = 5: 25 − 20 = 5. No.\n- x = −5: 25 + 20 = 45. Yes! The square of a negative number is positive, and −4 × (−5) = 20.\n- x = −9: 81 + 36 = 117. No.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The solution is known, a number is missing",
+      "text": "x = −4 is the solution of 7x + k = 2x − 30. Which number is k?\n1. Put −4 in for x on both sides: −28 + k = −8 − 30.\n2. So −28 + k = −38. Add 28: k = −10.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Two equations help each other",
+      "text": "x = 5 satisfies 6x + k = 2x + 31 and also mx + k = −24. Which number is m? You cannot start with the second equation, because two numbers are missing there.\n1. First equation: 30 + k = 10 + 31, so 30 + k = 41 and k = 11.\n2. Second equation: 5m + 11 = −24. Subtract 11: 5m = −35.\n3. Divide by 5: m = −7.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Use parentheses for a negative number. For x = −5, x² is (−5)² = 25, not −25.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Find the value of each side on its own. Write both numbers down, and only then compare them.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Put the number in for every x.\n- Both sides equal: it is a solution. Both sides different: it is not.\n- If the solution is known, put it in. Then you can find another missing number.",
+      "kind": "sum"
     }
   ],
   "sets": [

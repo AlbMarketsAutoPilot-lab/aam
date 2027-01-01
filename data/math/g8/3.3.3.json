@@ -6,12 +6,58 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Work out the output",
-      "text": "To evaluate a function means to find its output for a given input. Put the number in for x, multiply it by the slope first, and then add or subtract the other number. A negative input stands in parentheses: a negative times a negative is positive. If the output is given, work backward: undo the addition or subtraction, then divide by the slope. If you need only the change of y, multiply the change of x by the slope."
+      "heading": "Put a number into the function",
+      "text": "To **evaluate** a function means to find its output. Put the input in for x, multiply, and then add or subtract."
     },
     {
-      "heading": "Example",
-      "text": "y = −20x + 700. For x = −50, y is 1,000 + 700 = **1,700**. When x grows by 30, y changes by −20 × 30 = **−600**."
+      "heading": "Example 1: In words",
+      "text": "\"Multiply the input by 12, then subtract 30.\" For the input 20: 12 × 20 = 240, and 240 − 30 = 210. The output is 210.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A negative input",
+      "text": "y = −13x + 45 and x = −20. −13 × (−20) = 260. Then 260 + 45 = 305.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A fraction",
+      "text": "y = 7/8 x − 15 and x = 160. Divide by 8 first: 20. Then multiply by 7: 140. At the end: 140 − 15 = 125.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: From the output back to the input",
+      "text": "y = 12x − 30 and y = 330. 12x − 30 = 330, so 12x = 360 and x = 30.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Only the change",
+      "text": "y = −13x + 45. By how much does y change when x goes from 20 to 50? You do not need both y-values. x changes by 30, and y by −13 × 30 = −390. The 45 does not matter here.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Two functions in a row",
+      "text": "First y = 5x − 20, then z = −3y + 50. For x = 30: y = 150 − 20 = 130. Now y is the input of the second function: z = −390 + 50 = −340.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Two functions, backwards",
+      "text": "First y = 5x − 20, then z = −3y + 50. For which x is z = −550?\n1. Start at the end: −3y + 50 = −550. So −3y = −600, and y = 200.\n2. Now the first function: 5x − 20 = 200. So 5x = 220, and x = **44**.\n3. Check it forward: 5 × 44 − 20 = 200, and −3 × 200 + 50 = −550.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Multiply before you add. In 12x − 30, the 30 is not multiplied by 12.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put your input in again. Do you get the output from the question?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Forward: multiply, then add or subtract.\n- Backward: first undo the adding, then divide.\n- For a change of y, only the slope counts.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -20,128 +66,128 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "Evaluate y = 11x − 40 for x = −5.",
-          "answer": "−95",
+          "question": "y = 3x + 35. What is y for x = −5?",
+          "answer": "20",
           "wrong": [
             {
-              "option": "95",
-              "text": "The number is right, but its sign is wrong. 11 × (−5) − 40 = −55 − 40 = −95."
-            },
-            {
-              "option": "−55",
-              "text": "The 40 is missing. 11 × (−5) − 40 = −55 − 40 = −95."
+              "option": "−20",
+              "text": "The number is right, but its sign is wrong. 3 × (−5) + 35 = −15 + 35 = 20."
             },
             {
               "option": "−15",
-              "text": "Watch the sign of the 40. 11 × (−5) − 40 = −55 − 40 = −95."
+              "text": "The 35 is missing. 3 × (−5) + 35 = −15 + 35 = 20."
+            },
+            {
+              "option": "−50",
+              "text": "Watch the sign of the 35. 3 × (−5) + 35 = −15 + 35 = 20."
             }
           ],
-          "right": "−95. 11 × (−5) − 40 = −55 − 40 = −95."
+          "right": "20. 3 × (−5) + 35 = −15 + 35 = 20."
         },
         {
           "level": "easy",
           "points": 1,
-          "question": "A function multiplies the input by 4, and then you add 16. What is the output for 7?",
-          "answer": "44",
+          "question": "Rule: multiply by 9, then add 8. The input is −3. What is the output?",
+          "answer": "−19",
           "wrong": [
             {
-              "option": "−44",
-              "text": "The number is right, but its sign is wrong. 4 × 7 + 16 = 28 + 16 = 44."
+              "option": "19",
+              "text": "The number is right, but its sign is wrong. 9 × (−3) + 8 = −27 + 8 = −19."
             },
             {
-              "option": "28",
-              "text": "The 16 is missing. 4 × 7 + 16 = 28 + 16 = 44."
+              "option": "−27",
+              "text": "The 8 is missing. 9 × (−3) + 8 = −27 + 8 = −19."
             },
             {
-              "option": "27",
-              "text": "4 stands before x, so multiply them. 4 × 7 + 16 = 28 + 16 = 44."
+              "option": "−35",
+              "text": "Watch the sign of the 8. 9 × (−3) + 8 = −27 + 8 = −19."
             }
           ],
-          "right": "44. 4 × 7 + 16 = 28 + 16 = 44."
+          "right": "−19. 9 × (−3) + 8 = −27 + 8 = −19."
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "y = 13/6 x + 21. What is y for x = −48?",
-          "answer": "−83",
+          "question": "y = −7/5 x + 4. What is y for x = −45?",
+          "answer": "67",
           "wrong": [
             {
-              "option": "83",
-              "text": "The number is right, but its sign is wrong. 13/6 × (−48) + 21 = −104 + 21 = −83."
+              "option": "−67",
+              "text": "The number is right, but its sign is wrong. −7/5 × (−45) + 4 = 63 + 4 = 67."
             },
             {
-              "option": "125",
-              "text": "Watch the signs: 13/6 × (−48) = −104. 13/6 × (−48) + 21 = −104 + 21 = −83."
+              "option": "−59",
+              "text": "Watch the signs: −7/5 × (−45) = 63. −7/5 × (−45) + 4 = 63 + 4 = 67."
             },
             {
-              "option": "−82",
-              "text": "That is 1 too much. 13/6 × (−48) + 21 = −104 + 21 = −83."
+              "option": "59",
+              "text": "Watch the sign of the 4. −7/5 × (−45) + 4 = 63 + 4 = 67."
             }
           ],
-          "right": "−83. 13/6 × (−48) + 21 = −104 + 21 = −83."
+          "right": "67. −7/5 × (−45) + 4 = 63 + 4 = 67."
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "y = 5/4 x − 18. For which x is y equal to 2?",
-          "answer": "16",
+          "question": "y = 10x + 30. For which x is y equal to −40?",
+          "answer": "−7",
           "wrong": [
             {
-              "option": "−16",
-              "text": "Watch the signs when you divide. 5/4 x − 18 = 2, so 5/4 x = 20 and x = 16."
+              "option": "7",
+              "text": "Watch the signs when you divide. 10x + 30 = −40, so 10x = −70 and x = −7."
             },
             {
-              "option": "15",
-              "text": "That is 1 too little. 5/4 x − 18 = 2, so 5/4 x = 20 and x = 16."
+              "option": "−70",
+              "text": "Then divide by 10, too. 10x + 30 = −40, so 10x = −70 and x = −7."
             },
             {
-              "option": "20",
-              "text": "Then divide by 5/4, too. 5/4 x − 18 = 2, so 5/4 x = 20 and x = 16."
+              "option": "−4",
+              "text": "The 30 is missing. 10x + 30 = −40, so 10x = −70 and x = −7."
             }
           ],
-          "right": "16. 5/4 x − 18 = 2, so 5/4 x = 20 and x = 16."
+          "right": "−7. 10x + 30 = −40, so 10x = −70 and x = −7."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "x goes from −9 to −1 in y = −6x − 28. What is the change of y?",
-          "answer": "−48",
+          "question": "y = −7/2 x − 25. By how much does y change when x goes from −14 to 4?",
+          "answer": "−63",
           "wrong": [
             {
-              "option": "48",
-              "text": "The slope is negative, so y falls. x changes by 8, and y by −6 × 8 = −48."
+              "option": "63",
+              "text": "The slope is negative, so y falls. x changes by 18, and y by −7/2 × 18 = −63."
             },
             {
-              "option": "−76",
-              "text": "The 28 does not matter for a change. x changes by 8, and y by −6 × 8 = −48."
+              "option": "−88",
+              "text": "The 25 does not matter for a change. x changes by 18, and y by −7/2 × 18 = −63."
             },
             {
-              "option": "−49",
-              "text": "That is 1 too little. x changes by 8, and y by −6 × 8 = −48."
+              "option": "35",
+              "text": "Here x changes by 4 − (−14) = 18. x changes by 18, and y by −7/2 × 18 = −63."
             }
           ],
-          "right": "−48. x changes by 8, and y by −6 × 8 = −48."
+          "right": "−63. x changes by 18, and y by −7/2 × 18 = −63."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "y = −4x − 2 and z = −5y + 15. What is z for x = 4?",
-          "answer": "105",
+          "question": "First y = 4x + 2, then z = 5y + 8. Which z belongs to x = −6?",
+          "answer": "−102",
           "wrong": [
             {
-              "option": "−105",
-              "text": "The number is right, but its sign is wrong. y = −4 × 4 − 2 = −16 − 2 = −18, and z = −5 × (−18) + 15 = 90 + 15 = 105."
+              "option": "102",
+              "text": "The number is right, but its sign is wrong. y = 4 × (−6) + 2 = −24 + 2 = −22, and z = 5 × (−22) + 8 = −110 + 8 = −102."
             },
             {
-              "option": "−18",
-              "text": "That is y. Put it in to find z. y = −4 × 4 − 2 = −16 − 2 = −18, and z = −5 × (−18) + 15 = 90 + 15 = 105."
+              "option": "−122",
+              "text": "Watch the sign of the 2. y = 4 × (−6) + 2 = −24 + 2 = −22, and z = 5 × (−22) + 8 = −110 + 8 = −102."
             },
             {
-              "option": "85",
-              "text": "Watch the sign of the 2. y = −4 × 4 − 2 = −16 − 2 = −18, and z = −5 × (−18) + 15 = 90 + 15 = 105."
+              "option": "−22",
+              "text": "−6 is x, not y. Find y first. y = 4 × (−6) + 2 = −24 + 2 = −22, and z = 5 × (−22) + 8 = −110 + 8 = −102."
             }
           ],
-          "right": "105. y = −4 × 4 − 2 = −16 − 2 = −18, and z = −5 × (−18) + 15 = 90 + 15 = 105."
+          "right": "−102. y = 4 × (−6) + 2 = −24 + 2 = −22, and z = 5 × (−22) + 8 = −110 + 8 = −102."
         }
       ]
     }
