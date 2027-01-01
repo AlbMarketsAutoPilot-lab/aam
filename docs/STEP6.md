@@ -193,4 +193,9 @@ only what the fixes touch, then report briefly: what was read, what was found, w
 | Grade 6, Topic 7 | done, tested and merged 1 Jan 2027 |
 | Grade 6, Topic 8 | done, tested and merged 1 Jan 2027 |
 | Grade 6, tests, screens and audit | done 1 Jan 2027, merged to `main` on the owner's word; 144 of 145 long tests passed, the last one (a number without its comma in 7.6.1) corrected and run again |
-| Grade 7 | next: Topic 1 |
+| Grade 7, Topic 1 | done 1 Jan 2027, on the branch |
+| Grade 7, Topic 2 | done 1 Jan 2027, on the branch |
+| Grade 7, Topic 3 | done 1 Jan 2027, on the branch |
+| Grade 7, Topic 4 | done 1 Jan 2027, on the branch |
+| Grade 7, Topic 5 | done 1 Jan 2027, on the branch |
+| Grade 7 | next: Topic 6 |

@@ -6,12 +6,53 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Graph it and look",
-      "text": "Take each pair x and y as a point: go x across and y up. If all the points lie on one straight line with (0, 0), y is proportional to x. If the line misses (0, 0), or if a point is off the line, it is not. To see where a line starts, go back from a point with equal steps until x is 0."
+      "heading": "Draw the points, then look",
+      "text": "A table can become a picture. Every column gives one point (x, y): go x across and y up.\n1. Plot all the points.\n2. Put a ruler on them. Do they lie on one straight line?\n3. Does the line go through (0, 0)?\nIf both answers are yes, y is proportional to x."
     },
     {
-      "heading": "Example",
-      "text": "Plot (30, 100), (40, 130) and (50, 160). y grows by 30 for every 10. Go back to x = 0: y is 10 there. So **it is not proportional**."
+      "heading": "Example 1: It misses (0, 0)",
+      "text": "Plot (30, 100), (40, 130) and (50, 160). They are on a straight line: for every 10 across, y grows by 30. Go back with the same steps: (20, 70), (10, 40), (0, 10). The line meets the y-axis at 10. So it is not proportional.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: It is proportional",
+      "text": "Plot (30, 75), (40, 100) and (50, 125). For every 10 across, y grows by 25. Go back: (20, 50), (10, 25), (0, 0). It is proportional, and y ÷ x is always 2.5.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: One point is off the line",
+      "text": "(20, 50), (40, 100), (60, 160): the first two quotients are 2.5, but 160 ÷ 60 is more than 2.6. So the last point lies above the line. The points are not proportional.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Find a missing number",
+      "text": "(30, 105) and (50, b) are on one straight line with (0, 0). 105 ÷ 30 = 3.5, and b = 50 × 3.5 = **175**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The step back to the start",
+      "text": "A straight line goes through (30, 200), (60, 350) and (90, 500). From 30 to 60 y grows by 150. So from 0 to 30 it grows by 150, too. At x = 0, y is 200 − 150 = 50.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Two missing numbers",
+      "text": "(20, 90), (50, b) and (c, 360) lie on one straight line with (0, 0). What is b + c?\n1. 90 ÷ 20 = 4.5, so y is always 4.5 times x.\n2. b = 50 × 4.5 = 225.\n3. c = 360 ÷ 4.5 = 80.\n4. b + c = 225 + 80 = **305**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The first number of a point always goes across. (20, 90) and (90, 20) are two different points.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Look at the line from (0, 0) to the last point. Every other point must lie on it, not above it and not below it.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Plot (x, y): x across, y up.\n- A straight line through (0, 0) means proportional.\n- To see where a line starts, go back in equal steps until x is 0.",
+      "kind": "sum"
     }
   ],
   "sets": [

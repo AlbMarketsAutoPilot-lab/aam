@@ -6,12 +6,71 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Same graph, same solutions",
-      "text": "To graph an inequality, solve it first. Two different inequalities can have the same graph, because they have the same solutions. To find out which inequality belongs to a graph, solve each one and compare: the number at the circle, open or closed, and the side of the arrow. At the circle both sides of the inequality are equal. So you can put that number in and find a missing number. Remember the sign that turns around with negative factors."
+      "heading": "One graph, many inequalities",
+      "text": "Different inequalities can have the same solutions. Then they have the same graph."
     },
     {
-      "heading": "Example",
-      "text": "x + 25 > 5 and −5x < 100 both have the solutions **x > −20**."
+      "heading": "Example 1: The same graph",
+      "text": "x + 25 > 5 gives x > −20. And −5x < 100 gives **x > −20**, too, because the sign turns around. Both have an open circle at −20 and an arrow to the right.",
+      "kind": "example",
+      "pic": {
+        "kind": "ray",
+        "lo": -23,
+        "hi": -17,
+        "lab": 2,
+        "at": -20,
+        "open": true,
+        "dir": 1
+      }
+    },
+    {
+      "heading": "Example 2: From the inequality to the graph",
+      "text": "n ÷ (−3) ≥ 10. Multiply by −3 and turn the sign around: n ≤ −30. Closed circle at −30, arrow to the left.",
+      "kind": "example",
+      "pic": {
+        "kind": "ray",
+        "lo": -33,
+        "hi": -27,
+        "lab": 2,
+        "at": -30,
+        "open": false,
+        "dir": -1
+      }
+    },
+    {
+      "heading": "Example 3: Find the mistake",
+      "text": "For −17x > −340, somebody draws an open circle at 20 and an arrow to the right. Solve it: x < 20. The circle is right, but the arrow must go to the **left**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A missing number",
+      "text": "The graph of x + ___ ≤ 13 has a closed circle at 40. At the circle, both sides are equal: 40 + ___ = 13. So the missing number is −27.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Which one has the same graph?",
+      "text": "−16t ≤ −400 gives t ≥ 25. t + 30 ≥ 55 gives t ≥ 25, too. But t + 30 ≤ 55 gives t ≤ 25: the circle is the same, and the arrow is not.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Two missing numbers",
+      "text": "A graph has an open circle at −25 and an arrow to the left. It shows the solutions of x + a < 15, and also of bx > 200. What is a + b?\n1. At the circle, both sides are equal: −25 + a = 15, so a = 40.\n2. −25 × b = 200, so b = −8. The sign turns around: −8x > 200 gives x < −25. It fits.\n3. a + b = 40 + (−8) = **32**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Two inequalities can have the same circle and still two different graphs. Look at the arrow, too.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put a number under the arrow into both inequalities. Both must be true.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Solve every inequality before you compare.\n- Compare three things: the number, the circle, the arrow.\n- At the circle, both sides are equal. That helps you to find a missing number.",
+      "kind": "sum"
     }
   ],
   "sets": [

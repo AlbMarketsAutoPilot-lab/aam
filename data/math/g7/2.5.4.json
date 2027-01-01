@@ -7,11 +7,52 @@
   "intro": [
     {
       "heading": "What a point tells",
-      "text": "Every point of a graph tells a story: the first number is on the axis across, the second on the axis up. The point (0, 0) is the start. The point (1, k) shows the unit rate, because it tells how much belongs to 1. Of two lines, the steeper one has the greater unit rate. To go past the picture, use the unit rate."
+      "text": "Every point of a graph tells a small story. The first number belongs to the axis that goes across, and the second number to the axis that goes up."
     },
     {
-      "heading": "Example",
-      "text": "A graph of words typed goes through (30, 2,190). 2,190 ÷ 30 = 73, so the point (1, 73) is on it: **73 words per minute**."
+      "heading": "Example 1: Read a point",
+      "text": "The graph of a train ride has the hours across and the kilometers up. The point (3, 330) means: after 3 hours, the train has gone 330 kilometers.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Two special points",
+      "text": "- (0, 0) is the start: no time, no way.\n- (1, k) shows the unit rate: how much belongs to 1. For the train it is (1, 110), so **110** kilometers per hour.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The point (1, k) is not easy to see",
+      "text": "A graph of words typed goes through (30, 2,190). 2,190 ÷ 30 = 73. So the point (1, 73) is on the line, too: **73 words per minute**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Two lines",
+      "text": "Line A goes through (4, 190), and line B goes through (4, 150). A is steeper. 190 ÷ 4 = 47.5, and 150 ÷ 4 = 37.5. So A shows 10 kilometers per hour more.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Go past the picture",
+      "text": "The line ends at (6, 510). When is it 1,700 kilometers? One hour: 510 ÷ 6 = 85. 1,700 ÷ 85 = **20** hours.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: How long is the whole trip?",
+      "text": "The graph of a boat trip goes through (4, 90), with the hours across and the kilometers up. After 6 hours, 45 kilometers are left. How many hours does the whole trip take?\n1. One hour: 90 ÷ 4 = 22.5 kilometers.\n2. The rest: 45 ÷ 22.5 = 2 hours.\n3. The whole trip: 6 + 2 = 8 hours.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not switch the numbers of a point: (3, 330) is not 3 kilometers in 330 hours.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Say the sentence aloud, with both units. Does it make sense?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- First number: across. Second number: up.\n- (0, 0) is the start, and (1, k) is the unit rate.\n- The steeper line has the greater unit rate.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -209,29 +250,28 @@
         {
           "level": "medium",
           "points": 3,
-          "question": "How many more kilometers per hour does line B show?",
-          "answer": "40",
+          "question": "Two drills: how many more meters per hour for B?",
+          "answer": "3",
           "wrong": [
             {
-              "option": "80",
-              "text": "That is the difference after 2 hours. B: 120 ÷ 2 = 60. The other: 40 ÷ 2 = 20. 60 − 20 = 40."
+              "option": "1.5",
+              "text": "That is half the difference. B: 6 ÷ 1 = 6. The other: 6 ÷ 2 = 3. 6 − 3 = 3."
             },
             {
-              "option": "60",
-              "text": "That is B alone. B: 120 ÷ 2 = 60. The other: 40 ÷ 2 = 20. 60 − 20 = 40."
+              "option": "2",
+              "text": "That is 1 too little. B: 6 ÷ 1 = 6. The other: 6 ÷ 2 = 3. 6 − 3 = 3."
             },
             {
-              "option": "41",
-              "text": "That is 1 too much. B: 120 ÷ 2 = 60. The other: 40 ÷ 2 = 20. 60 − 20 = 40."
+              "option": "6",
+              "text": "That is B alone. B: 6 ÷ 1 = 6. The other: 6 ÷ 2 = 3. 6 − 3 = 3."
             }
           ],
-          "right": "40. B: 120 ÷ 2 = 60. The other: 40 ÷ 2 = 20. 60 − 20 = 40.",
+          "right": "3. B: 6 ÷ 1 = 6. The other: 6 ÷ 2 = 3. 6 − 3 = 3.",
           "pic": {
             "kind": "plane",
             "x": 6,
             "y": 6,
-            "sx": 2,
-            "sy": 40,
+            "sy": 6,
             "lns": [
               {
                 "p": [
@@ -241,27 +281,15 @@
                   ],
                   [
                     2,
-                    40
+                    6
                   ],
                   [
                     4,
-                    80
+                    12
                   ],
                   [
                     6,
-                    120
-                  ],
-                  [
-                    8,
-                    160
-                  ],
-                  [
-                    10,
-                    200
-                  ],
-                  [
-                    12,
-                    240
+                    18
                   ]
                 ],
                 "n": "A"
@@ -273,15 +301,78 @@
                     0
                   ],
                   [
+                    1,
+                    6
+                  ],
+                  [
                     2,
-                    120
+                    12
+                  ],
+                  [
+                    3,
+                    18
                   ],
                   [
                     4,
-                    240
+                    24
+                  ],
+                  [
+                    5,
+                    30
+                  ],
+                  [
+                    6,
+                    36
                   ]
                 ],
                 "n": "B"
+              }
+            ],
+            "xl": "h",
+            "yl": "m"
+          }
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "It goes on. How many hours for 148.5 kilometers?",
+          "answer": "11",
+          "wrong": [
+            {
+              "option": "22",
+              "text": "That is twice the time. In 1 hour, it is 27 ÷ 2 = 13.5. 148.5 ÷ 13.5 = 11."
+            },
+            {
+              "option": "11.5",
+              "text": "In 11.5 hours, it is 155.25. In 1 hour, it is 27 ÷ 2 = 13.5. 148.5 ÷ 13.5 = 11."
+            },
+            {
+              "option": "12",
+              "text": "In 12 hours, it is 162. In 1 hour, it is 27 ÷ 2 = 13.5. 148.5 ÷ 13.5 = 11."
+            }
+          ],
+          "right": "11. In 1 hour, it is 27 ÷ 2 = 13.5. 148.5 ÷ 13.5 = 11.",
+          "pic": {
+            "kind": "plane",
+            "x": 6,
+            "y": 6,
+            "sy": 9,
+            "lns": [
+              {
+                "p": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    2,
+                    27
+                  ],
+                  [
+                    4,
+                    54
+                  ]
+                ]
               }
             ],
             "xl": "h",
@@ -291,29 +382,50 @@
         {
           "level": "hard",
           "points": 6,
-          "question": "After how many minutes is it 195 liters?",
+          "question": "How many hours earlier than B does A reach 390 kilometers?",
           "answer": "6.5",
           "wrong": [
             {
-              "option": "5.5",
-              "text": "In 5.5 minutes, it is 165. In 1 minute, it is 30 ÷ 1 = 30. 195 ÷ 30 = 6.5."
-            },
-            {
               "option": "6.4",
-              "text": "That is 0.1 too little. In 1 minute, it is 30 ÷ 1 = 30. 195 ÷ 30 = 6.5."
+              "text": "That is 0.1 too little. A: 390 ÷ 60 = 6.5. B: 390 ÷ 30 = 13. 13 − 6.5 = 6.5."
             },
             {
-              "option": "7",
-              "text": "In 7 minutes, it is 210. In 1 minute, it is 30 ÷ 1 = 30. 195 ÷ 30 = 6.5."
+              "option": "13",
+              "text": "Find the time of each line first, and then subtract. A: 390 ÷ 60 = 6.5. B: 390 ÷ 30 = 13. 13 − 6.5 = 6.5."
+            },
+            {
+              "option": "7.5",
+              "text": "Check the two times. A: 390 ÷ 60 = 6.5. B: 390 ÷ 30 = 13. 13 − 6.5 = 6.5."
             }
           ],
-          "right": "6.5. In 1 minute, it is 30 ÷ 1 = 30. 195 ÷ 30 = 6.5.",
+          "right": "6.5. A: 390 ÷ 60 = 6.5. B: 390 ÷ 30 = 13. 13 − 6.5 = 6.5.",
           "pic": {
             "kind": "plane",
             "x": 6,
             "y": 6,
             "sy": 30,
             "lns": [
+              {
+                "p": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    1,
+                    60
+                  ],
+                  [
+                    2,
+                    120
+                  ],
+                  [
+                    3,
+                    180
+                  ]
+                ],
+                "n": "A"
+              },
               {
                 "p": [
                   [
@@ -344,76 +456,12 @@
                     6,
                     180
                   ]
-                ]
-              }
-            ],
-            "xl": "min",
-            "yl": "L"
-          }
-        },
-        {
-          "level": "hard",
-          "points": 6,
-          "question": "How many hours later than A does B reach 48 meters?",
-          "answer": "4",
-          "wrong": [
-            {
-              "option": "3",
-              "text": "That is 1 too little. A: 48 ÷ 12 = 4. B: 48 ÷ 6 = 8. 8 − 4 = 4."
-            },
-            {
-              "option": "8",
-              "text": "That is twice the difference. A: 48 ÷ 12 = 4. B: 48 ÷ 6 = 8. 8 − 4 = 4."
-            },
-            {
-              "option": "4.5",
-              "text": "Check the two times. A: 48 ÷ 12 = 4. B: 48 ÷ 6 = 8. 8 − 4 = 4."
-            }
-          ],
-          "right": "4. A: 48 ÷ 12 = 4. B: 48 ÷ 6 = 8. 8 − 4 = 4.",
-          "pic": {
-            "kind": "plane",
-            "x": 6,
-            "y": 6,
-            "sy": 4,
-            "lns": [
-              {
-                "p": [
-                  [
-                    0,
-                    0
-                  ],
-                  [
-                    1,
-                    12
-                  ],
-                  [
-                    2,
-                    24
-                  ]
-                ],
-                "n": "A"
-              },
-              {
-                "p": [
-                  [
-                    0,
-                    0
-                  ],
-                  [
-                    2,
-                    12
-                  ],
-                  [
-                    4,
-                    24
-                  ]
                 ],
                 "n": "B"
               }
             ],
             "xl": "h",
-            "yl": "m"
+            "yl": "km"
           }
         }
       ]
@@ -423,11 +471,52 @@
     "intro": [
       {
         "heading": "What a point tells",
-        "text": "Every point of a graph tells a story: the first number is on the axis across, the second on the axis up. The point (0, 0) is the start. The point (1, k) shows the unit rate, because it tells how much belongs to 1. Of two lines, the steeper one has the greater unit rate. To go past the picture, use the unit rate."
+        "text": "Every point of a graph tells a small story. The first number belongs to the axis that goes across, and the second number to the axis that goes up."
       },
       {
-        "heading": "Example",
-        "text": "A graph of words typed goes through (30, 2,190). 2,190 ÷ 30 = 73, so the point (1, 73) is on it: **73 words per minute**."
+        "heading": "Example 1: Read a point",
+        "text": "The graph of a train ride has the hours across and the miles up. The point (3, 210) means: after 3 hours, the train has gone 210 miles.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: Two special points",
+        "text": "- (0, 0) is the start: no time, no way.\n- (1, k) shows the unit rate: how much belongs to 1. For the train it is (1, 70), so **70** miles per hour.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: The point (1, k) is not easy to see",
+        "text": "A graph of words typed goes through (30, 2,190). 2,190 ÷ 30 = 73. So the point (1, 73) is on the line, too: **73 words per minute**.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: Two lines",
+        "text": "Line A goes through (4, 130), and line B goes through (4, 90). A is steeper. 130 ÷ 4 = 32.5, and 90 ÷ 4 = 22.5. So A shows 10 miles per hour more.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: Go past the picture",
+        "text": "The line ends at (6, 330). When is it 1,100 miles? One hour: 330 ÷ 6 = 55. 1,100 ÷ 55 = **20** hours.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 6: How long is the whole trip?",
+        "text": "The graph of a boat trip goes through (4, 50), with the hours across and the miles up. After 6 hours, 25 miles are left. How many hours does the whole trip take?\n1. One hour: 50 ÷ 4 = 12.5 miles.\n2. The rest: 25 ÷ 12.5 = 2 hours.\n3. The whole trip: 6 + 2 = 8 hours.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "Do not switch the numbers of a point: (3, 330) is not 3 miles in 330 hours.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Say the sentence aloud, with both units. Does it make sense?",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- First number: across. Second number: up.\n- (0, 0) is the start, and (1, k) is the unit rate.\n- The steeper line has the greater unit rate.",
+        "kind": "sum"
       }
     ],
     "sets": [
@@ -598,22 +687,22 @@
             "level": "medium",
             "points": 3,
             "question": "How many more miles per hour does line A show?",
-            "answer": "5",
+            "answer": "2.5",
             "wrong": [
               {
-                "option": "2.5",
-                "text": "That is half the difference. A: 15 ÷ 2 = 7.5. The other: 5 ÷ 2 = 2.5. 7.5 − 2.5 = 5."
+                "option": "1.25",
+                "text": "That is half the difference. A: 15 ÷ 2 = 7.5. The other: 5 ÷ 1 = 5. 7.5 − 5 = 2.5."
               },
               {
-                "option": "4",
-                "text": "That is 1 too little. A: 15 ÷ 2 = 7.5. The other: 5 ÷ 2 = 2.5. 7.5 − 2.5 = 5."
+                "option": "12.5",
+                "text": "Subtract the two unit rates, do not add them. A: 15 ÷ 2 = 7.5. The other: 5 ÷ 1 = 5. 7.5 − 5 = 2.5."
               },
               {
-                "option": "10",
-                "text": "That is the difference after 2 hours. A: 15 ÷ 2 = 7.5. The other: 5 ÷ 2 = 2.5. 7.5 − 2.5 = 5."
+                "option": "5",
+                "text": "That is the difference after 2 hours. A: 15 ÷ 2 = 7.5. The other: 5 ÷ 1 = 5. 7.5 − 5 = 2.5."
               }
             ],
-            "right": "5. A: 15 ÷ 2 = 7.5. The other: 5 ÷ 2 = 2.5. 7.5 − 2.5 = 5.",
+            "right": "2.5. A: 15 ÷ 2 = 7.5. The other: 5 ÷ 1 = 5. 7.5 − 5 = 2.5.",
             "pic": {
               "kind": "plane",
               "x": 6,
@@ -644,16 +733,28 @@
                       0
                     ],
                     [
-                      2,
+                      1,
                       5
                     ],
                     [
-                      4,
+                      2,
                       10
                     ],
                     [
-                      6,
+                      3,
                       15
+                    ],
+                    [
+                      4,
+                      20
+                    ],
+                    [
+                      5,
+                      25
+                    ],
+                    [
+                      6,
+                      30
                     ]
                   ],
                   "n": "B"
@@ -666,23 +767,23 @@
           {
             "level": "hard",
             "points": 6,
-            "question": "After how many hours is it 87 miles?",
-            "answer": "14.5",
+            "question": "It goes on. How many hours for 112.5 miles?",
+            "answer": "12.5",
             "wrong": [
               {
-                "option": "13.5",
-                "text": "In 13.5 hours, it is 81. In 1 hour, it is 6 ÷ 1 = 6. 87 ÷ 6 = 14.5."
+                "option": "6.25",
+                "text": "Divide by the amount for 1 hour, that is 9. In 1 hour, it is 18 ÷ 2 = 9. 112.5 ÷ 9 = 12.5."
               },
               {
-                "option": "15",
-                "text": "In 15 hours, it is 90. In 1 hour, it is 6 ÷ 1 = 6. 87 ÷ 6 = 14.5."
+                "option": "11.5",
+                "text": "In 11.5 hours, it is 103.5. In 1 hour, it is 18 ÷ 2 = 9. 112.5 ÷ 9 = 12.5."
               },
               {
-                "option": "29",
-                "text": "That is twice the time. In 1 hour, it is 6 ÷ 1 = 6. 87 ÷ 6 = 14.5."
+                "option": "12.4",
+                "text": "That is 0.1 too little. In 1 hour, it is 18 ÷ 2 = 9. 112.5 ÷ 9 = 12.5."
               }
             ],
-            "right": "14.5. In 1 hour, it is 6 ÷ 1 = 6. 87 ÷ 6 = 14.5.",
+            "right": "12.5. In 1 hour, it is 18 ÷ 2 = 9. 112.5 ÷ 9 = 12.5.",
             "pic": {
               "kind": "plane",
               "x": 6,
@@ -696,27 +797,11 @@
                       0
                     ],
                     [
-                      1,
-                      6
-                    ],
-                    [
                       2,
-                      12
-                    ],
-                    [
-                      3,
                       18
                     ],
                     [
                       4,
-                      24
-                    ],
-                    [
-                      5,
-                      30
-                    ],
-                    [
-                      6,
                       36
                     ]
                   ]
@@ -729,28 +814,28 @@
           {
             "level": "hard",
             "points": 6,
-            "question": "How many hours earlier than B does A reach 375 miles?",
-            "answer": "7.5",
+            "question": "How many hours earlier than A does B reach 600 miles?",
+            "answer": "10",
             "wrong": [
               {
-                "option": "7.4",
-                "text": "That is 0.1 too little. A: 375 ÷ 50 = 7.5. B: 375 ÷ 25 = 15. 15 − 7.5 = 7.5."
+                "option": "9",
+                "text": "That is 1 too little. B: 600 ÷ 60 = 10. A: 600 ÷ 30 = 20. 20 − 10 = 10."
               },
               {
-                "option": "8.5",
-                "text": "Check the two times. A: 375 ÷ 50 = 7.5. B: 375 ÷ 25 = 15. 15 − 7.5 = 7.5."
+                "option": "20",
+                "text": "Find the time of each line first, and then subtract. B: 600 ÷ 60 = 10. A: 600 ÷ 30 = 20. 20 − 10 = 10."
               },
               {
-                "option": "15",
-                "text": "That is the time of B. A: 375 ÷ 50 = 7.5. B: 375 ÷ 25 = 15. 15 − 7.5 = 7.5."
+                "option": "11",
+                "text": "Check the two times. B: 600 ÷ 60 = 10. A: 600 ÷ 30 = 20. 20 − 10 = 10."
               }
             ],
-            "right": "7.5. A: 375 ÷ 50 = 7.5. B: 375 ÷ 25 = 15. 15 − 7.5 = 7.5.",
+            "right": "10. B: 600 ÷ 60 = 10. A: 600 ÷ 30 = 20. 20 − 10 = 10.",
             "pic": {
               "kind": "plane",
               "x": 6,
               "y": 6,
-              "sy": 25,
+              "sy": 30,
               "lns": [
                 {
                   "p": [
@@ -760,15 +845,27 @@
                     ],
                     [
                       1,
-                      50
+                      30
                     ],
                     [
                       2,
-                      100
+                      60
                     ],
                     [
                       3,
+                      90
+                    ],
+                    [
+                      4,
+                      120
+                    ],
+                    [
+                      5,
                       150
+                    ],
+                    [
+                      6,
+                      180
                     ]
                   ],
                   "n": "A"
@@ -781,27 +878,15 @@
                     ],
                     [
                       1,
-                      25
+                      60
                     ],
                     [
                       2,
-                      50
+                      120
                     ],
                     [
                       3,
-                      75
-                    ],
-                    [
-                      4,
-                      100
-                    ],
-                    [
-                      5,
-                      125
-                    ],
-                    [
-                      6,
-                      150
+                      180
                     ]
                   ],
                   "n": "B"

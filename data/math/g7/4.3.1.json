@@ -6,12 +6,53 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Tiles that cancel out",
-      "text": "A blue tile stands for x, a yellow one for 1. Red tiles are their opposites: −x and −1. A tile and its opposite make 0, so you can take away such a zero pair, and the value stays the same. Always take away both tiles of a pair. Tiles with x never make a pair with tiles with 1. What is left shows the simplest form: count the tiles with x first, then the small ones. Red tiles give a minus sign. To add two groups, put all tiles together."
+      "heading": "Tiles for letters and numbers",
+      "text": "A blue tile stands for x, and a yellow tile stands for 1. Red tiles are their opposites: −x and −1.\nA tile and its opposite make 0. Such a **zero pair** can be taken away, and the value stays the same."
     },
     {
-      "heading": "Example",
-      "text": "10 tiles with x, 12 with −1 and 1 with 1: one zero pair goes away. **10x − 11** is left."
+      "heading": "Example 1: Read the tiles",
+      "text": "12 tiles with x and 15 tiles with −1 show the expression **12x − 15**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Take away zero pairs",
+      "text": "10 tiles with x, 12 with −1 and 1 with 1: the 1 and one of the −1 make a zero pair. 11 tiles with −1 stay. So it is **10x − 11**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Both kinds",
+      "text": "13 tiles with −x, 2 with x, 14 with 1 and 1 with −1. Two pairs of x and −x go away, and one pair of 1 and −1. 11 tiles with −x and 13 with 1 are left: **−11x + 13**. That is 24 tiles.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Add two groups",
+      "text": "A is −9x + 2, and B is −4x + 11. Put all tiles together: **−13x + 13**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: What is missing?",
+      "text": "You have 3x + 12 and want −10x + 1. From 3x to −10x you need 13 tiles with −x. From 12 to 1 you need 11 tiles with −1. So add −13x − 11.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: How much is x?",
+      "text": "6 tiles with x, 1 with −x, 2 with 1 and 15 with −1 have the value 27 in all. Which number is x?\n1. Take away the zero pairs. 5 tiles with x and 13 tiles with −1 are left: 5x − 13.\n2. 5x − 13 = 27, so 5x = 27 + 13 = 40.\n3. x = 40 ÷ 5 = **8**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "An x tile and a −1 tile never make a zero pair. Only opposites do: x and −x, 1 and −1.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Count all tiles before and after. Each zero pair takes away two tiles, so the number gets smaller by an even number.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Blue x and yellow 1, red −x and −1.\n- Zero pairs go away.\n- Count the tiles with x first, then the small ones.",
+      "kind": "sum"
     }
   ],
   "sets": [

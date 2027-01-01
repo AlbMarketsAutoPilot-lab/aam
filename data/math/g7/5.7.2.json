@@ -6,12 +6,71 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Many steps, one graph",
-      "text": "A long inequality can have a simple graph. Expand the parentheses and put like terms together, until there is one term with the letter and one number. Clear the number, then divide by the factor of the letter. If the factor is negative, turn the sign around. The last line tells you the graph: where the circle stands, whether it is open or closed, and the side of the arrow. Test a number under the arrow in the first line."
+      "heading": "From a long line to a simple graph",
+      "text": "A long inequality can have a very simple graph. Make it short, solve it, and draw the last line."
     },
     {
-      "heading": "Example",
-      "text": "−5(x + 10) + 30 ≥ 80: −5x − 20 ≥ 80, so −5x ≥ 100 and **x ≤ −20**."
+      "heading": "Example 1: Parentheses",
+      "text": "−5(x + 10) + 30 ≥ 80. Expand: −5x − 50 + 30 = −5x − 20. So −5x ≥ 100, and **x ≤ −20**. Closed circle at −20, arrow to the left.",
+      "kind": "example",
+      "pic": {
+        "kind": "ray",
+        "lo": -23,
+        "hi": -17,
+        "lab": 2,
+        "at": -20,
+        "open": false,
+        "dir": -1
+      }
+    },
+    {
+      "heading": "Example 2: Like terms",
+      "text": "15n + 40 − 28n < −90. 15n − 28n = −13n. So −13n < −130. Divide by −13 and turn the sign around: n > 10. Open circle at 10, arrow to the right.",
+      "kind": "example",
+      "pic": {
+        "kind": "ray",
+        "lo": 7,
+        "hi": 13,
+        "lab": 2,
+        "at": 10,
+        "open": true,
+        "dir": 1
+      }
+    },
+    {
+      "heading": "Example 3: Between two integers",
+      "text": "−10(k − 3) + 15 > −120. Expand: −10k + 45 > −120, so −10k > −165, and k < 16.5. The open circle stands halfway between 16 and 17.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Find the inequality",
+      "text": "A graph shows x ≥ −14. Does 200 ≥ 30 − 12x + 2 belong to it? Put the letter first: −12x + 32 ≤ 200, so −12x ≤ 168, and x ≥ −14. Yes.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Find the mistake",
+      "text": "For 14(y − 2) − 20y ≤ 62, somebody draws a closed circle at −15 and an arrow to the left. Solve it: −6y − 28 ≤ 62, so −6y ≤ 90, and y ≥ −15. The arrow must go to the right.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A missing number in the parentheses",
+      "text": "The graph shows the solutions of −20(x + b) + 5x > 40. It has an open circle at −16 and an arrow to the left. Which number is b?\n1. At the circle, both sides are equal: −20(−16 + b) − 80 = 40.\n2. Add 80: −20(−16 + b) = 120. Divide by −20: −16 + b = −6.\n3. So b = −6 + 16 = **10**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The −50 and the 30 in Example 1 are like terms. Put them together before you go to the other side.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Test a number under the arrow in the first line, with all its parentheses.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Expand, put like terms together, solve, draw.\n- Only the last line shows the side of the arrow.\n- At the circle, both sides are equal. So you can find a missing number there.",
+      "kind": "sum"
     }
   ],
   "sets": [

@@ -6,12 +6,53 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Put it in and test",
-      "text": "A solution is a number that makes the inequality true. To test a number, put it in place of the letter and work out that side. Put negative numbers in parentheses. Then compare the two sides. With ≤ and ≥, equal sides are fine; with < and >, they are not. If a number must fit two inequalities, test both. You can also solve the inequality first and then compare each number with the result."
+      "heading": "Does it make it true?",
+      "text": "A **solution** is a number that makes the inequality true. To test a number, put it in place of the letter, work out that side, and compare."
     },
     {
-      "heading": "Example",
-      "text": "Is −20 a solution of −5x > 90? You get 100, and 100 is greater than 90: **yes**."
+      "heading": "Example 1: One test",
+      "text": "Is −20 a solution of −5x > 90? −5 × (−20) = 100, and 100 > 90 is true. Yes. Is −18 a solution? −5 × (−18) = 90, and 90 > 90 is not true. No.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Equal sides",
+      "text": "Is −15 a solution of 4n ≤ −60? 4 × (−15) = −60, and −60 ≤ −60 is true. With ≤ and ≥, equal sides are fine.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Two steps",
+      "text": "Is 6 a solution of 20 − 15k ≥ −70? 15 × 6 = 90, and 20 − 90 = −70. −70 ≥ −70 is true. Yes.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: How many of these?",
+      "text": "Integers: −30, −26, −24, −20. How many make 3y + 10 < −62 true? The sides are −80, −68, −62 and −50. Only −80 and −68 are less than −62. So there are 2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Both must be true",
+      "text": "Is 25 a solution of t − 10 > 12 and of −2t > −40? 15 > 12 is true, but −50 > −40 is not. So 25 does not fit both.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: All integers that fit both",
+      "text": "Which integers make both 4x > −50 and x + 30 < 38 true? What is their sum?\n1. 4 × (−12) = −48 fits, but 4 × (−13) = −52 does not. So x is −12 or greater.\n2. x + 30 < 38: x must be less than 8. So x is 7 or less.\n3. The integers from −12 to 7: the numbers from −7 to 7 add up to 0. −8, −9, −10, −11 and −12 are left.\n4. Their sum is **−50**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "−48 is greater than −50. With negative numbers, the number nearer to 0 is the greater one.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Test the last number that fits, and the next one that should not fit any more.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Put the number in, in parentheses if it is negative.\n- Compare the two sides.\n- < and > need a real difference. ≤ and ≥ allow equal sides.\n- \"Both\" means: each of the two must be true.",
+      "kind": "sum"
     }
   ],
   "sets": [

@@ -11,7 +11,7 @@ const near = (a: number, b: number) => Math.abs(a - b) < 1e-7 * Math.max(1, Math
 type Vars = Record<string, number>;
 const memo = new Map<string, (v: Vars) => number>();
 /** the value of an expression: "−3(2x − 1/2) ÷ 4", "1 1/4 y", "x²" */
-function ev(e: string, v: Vars = {}): number {
+export function ev(e: string, v: Vars = {}): number {
   let f = memo.get(e);
   if (!f) {
     expect(/^[\d\s.+−×÷/()a-z²³$]+$/.test(e) && !/[a-z]{3}/.test(e), `an expression: ${e}`).toBe(true);
@@ -22,7 +22,7 @@ function ev(e: string, v: Vars = {}): number {
   return f(v);
 }
 const TRY = [3.7, 1.3, -2.9].map((k, i): Vars => Object.fromEntries([..."abcdefghijklmnopqrstuvwxyz"].map((c, j) => [c, k + ((j * (7 + 2 * i)) % 11) * 0.61])));
-const eq = (a: string, b: string) => TRY.every((t) => near(ev(a, t), ev(b, t)));
+export const eq = (a: string, b: string) => TRY.every((t) => near(ev(a, t), ev(b, t)));
 const num = (t: string) => { expect(/^−?\$?(\d+ \d+\/\d+|\d+\/\d+|\d+(\.\d+)?)$/.test(t), `a number: ${t}`).toBe(true); return ev(t); };
 /** every calculation "… = …" of a text is true, for every value of its letters */
 const TOK = "(?:\\d+(?:\\.\\d+)?|(?<![A-Za-z’'])[a-z]{1,2}(?![A-Za-z’'])|[+−×÷/()²³$])";

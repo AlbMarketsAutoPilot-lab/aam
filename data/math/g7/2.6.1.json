@@ -7,11 +7,52 @@
   "intro": [
     {
       "heading": "Write it, then solve it",
-      "text": "Write the relationship as y = kx. Find k from the pair you know: k = y ÷ x. To find y, multiply x by k. To find x, divide y by k. Say what each letter stands for, so that you do not switch them. If something is used up, work with the amount that is gone."
+      "text": "With an equation y = kx you can answer every question about a proportional relationship.\n1. Say what each letter stands for.\n2. Find k from the pair you know: k = y ÷ x.\n3. Put in the number you know, and solve."
     },
     {
-      "heading": "Example",
-      "text": "A press prints 1,850 pages in 50 minutes: k = 1,850 ÷ 50 = 37, so y = 37x. For 3,330 pages, x = 3,330 ÷ 37 = **90 minutes**."
+      "heading": "Example 1: Pages and minutes",
+      "text": "A press prints 1,850 pages in 50 minutes. Let x be the minutes and y the pages. k = 1,850 ÷ 50 = 37, so y = 37x. For 3,330 pages: 37x = 3,330, and x = **90** minutes.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A price",
+      "text": "20 kilograms of potatoes cost $31. c = kn, and k = 31 ÷ 20 = 1.55. So c = 1.55n, where n is the number of kilograms. 50 kilograms cost 50 × $1.55 = **$77.50**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Fractions",
+      "text": "An elevator goes 6 2/3 meters in 1/6 minute. k = 6 2/3 ÷ 1/6 = 20/3 × 6 = **40**. So y = 40x, and it goes 40 meters in 1 minute.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: The same money for something else",
+      "text": "Cherries cost c = 7.50n dollars for n kilograms, and grapes cost c = 5n dollars. 10 kilograms of cherries cost $75. For $75 you get 75 ÷ 5 = **15** kilograms of grapes.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: What is gone?",
+      "text": "A tank holds 900 liters. It loses 50 liters in 4 minutes. When are 650 liters left? Work with the amount that is gone: 900 − 650 = 250 liters. k = 50 ÷ 4 = 12.5, and 250 ÷ 12.5 = **20** minutes.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Change from a bill",
+      "text": "6 kilograms of pears cost $19.50. Ana buys some pears, pays with a $100 bill and gets $35 back. How many kilograms does Ana buy?\n1. The unit price: $19.50 ÷ 6 = $3.25. So c = 3.25n.\n2. Ana pays $100 − $35 = $65.\n3. 3.25n = 65, so n = **20** kilograms.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not use the amount that is left in y = kx when the equation is about the amount that is gone.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put your answer into the equation, and then read the story with it once more.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- k = y ÷ x from a pair you know.\n- To find y, multiply by k. To find x, divide by k.\n- Read the question again: what is asked, and in which unit?",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -20,7 +61,7 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "7 kilograms of cheese cost $25.20. c is the cost of n kilograms in dollars. Which equation is right?",
+          "question": "7 kilograms of rice cost $25.20. c is the cost of n kilograms in dollars. Which equation is right?",
           "answer": "c = 3.60n",
           "wrong": [
             {
@@ -41,23 +82,23 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "The equation d = 79m gives the liters d of a pump for m minutes. For how many minutes is d = 711?",
+          "question": "The equation d = 80m gives the liters d of a pump for m minutes. For how many minutes is d = 720?",
           "answer": "9",
           "wrong": [
             {
               "option": "8",
-              "text": "8 × 79 = 632. 79m = 711, so m = 711 ÷ 79 = 9."
+              "text": "8 × 80 = 640. 80m = 720, so m = 720 ÷ 80 = 9."
             },
             {
               "option": "7",
-              "text": "That is 2 too little. 79m = 711, so m = 711 ÷ 79 = 9."
+              "text": "That is 2 too little. 80m = 720, so m = 720 ÷ 80 = 9."
             },
             {
               "option": "9.5",
-              "text": "9.5 × 79 = 750.5. 79m = 711, so m = 711 ÷ 79 = 9."
+              "text": "9.5 × 80 = 760. 80m = 720, so m = 720 ÷ 80 = 9."
             }
           ],
-          "right": "9. 79m = 711, so m = 711 ÷ 79 = 9."
+          "right": "9. 80m = 720, so m = 720 ÷ 80 = 9."
         },
         {
           "level": "medium",
@@ -104,44 +145,44 @@
         {
           "level": "hard",
           "points": 6,
-          "question": "n kilograms of carrots cost c = 6n dollars, and n kilograms of peppers cost c = 2.60n dollars. Ana buys 6.5 kilograms of carrots and pays the same for peppers. How many kilograms of peppers is that?",
-          "answer": "15",
+          "question": "n kilograms of bananas cost c = 3.30n dollars, and n kilograms of grapes cost c = 6.60n dollars. How many kilograms of grapes cost as much as 9 kilograms of bananas?",
+          "answer": "4.5",
           "wrong": [
             {
-              "option": "9.9",
-              "text": "Divide the cost by the second price, do not add and subtract. The carrots cost 6.5 × $6 = $39. 2.60n = 39, so n = 15."
+              "option": "4.4",
+              "text": "That is 0.1 too little. The bananas cost 9 × $3.30 = $29.70. 6.60n = 29.70, so n = 4.5."
             },
             {
-              "option": "6.5",
-              "text": "The two prices per weight are not equal. The carrots cost 6.5 × $6 = $39. 2.60n = 39, so n = 15."
+              "option": "18",
+              "text": "The two prices are switched. The bananas cost 9 × $3.30 = $29.70. 6.60n = 29.70, so n = 4.5."
             },
             {
-              "option": "14",
-              "text": "That is 1 too little. The carrots cost 6.5 × $6 = $39. 2.60n = 39, so n = 15."
+              "option": "9",
+              "text": "The two prices per weight are not equal. The bananas cost 9 × $3.30 = $29.70. 6.60n = 29.70, so n = 4.5."
             }
           ],
-          "right": "15. The carrots cost 6.5 × $6 = $39. 2.60n = 39, so n = 15."
+          "right": "4.5. The bananas cost 9 × $3.30 = $29.70. 6.60n = 29.70, so n = 4.5."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "A tank holds 490 liters. It loses 20 liters in 8 minutes, always at the same rate. For how many minutes has it been leaking when 400 liters are left?",
-          "answer": "36",
+          "question": "A tank holds 520 liters. It loses 44 liters in 8 minutes, always at the same rate. After how many minutes are 404.5 liters left?",
+          "answer": "21",
           "wrong": [
             {
-              "option": "28",
-              "text": "Then 420 liters are left. It has lost 490 − 400 = 90 liters. y = 2.5x gives the loss after x minutes, and 90 ÷ 2.5 = 36."
+              "option": "13",
+              "text": "Then 448.5 liters are left. It has lost 520 − 404.5 = 115.5 liters. y = 5.5x gives the loss after x minutes, and 115.5 ÷ 5.5 = 21."
             },
             {
-              "option": "160",
-              "text": "Divide what is lost, not what is left. It has lost 490 − 400 = 90 liters. y = 2.5x gives the loss after x minutes, and 90 ÷ 2.5 = 36."
+              "option": "20",
+              "text": "That is 1 too little. It has lost 520 − 404.5 = 115.5 liters. y = 5.5x gives the loss after x minutes, and 115.5 ÷ 5.5 = 21."
             },
             {
-              "option": "196",
-              "text": "Then the tank is empty. It has lost 490 − 400 = 90 liters. y = 2.5x gives the loss after x minutes, and 90 ÷ 2.5 = 36."
+              "option": "29",
+              "text": "Then 360.5 liters are left. It has lost 520 − 404.5 = 115.5 liters. y = 5.5x gives the loss after x minutes, and 115.5 ÷ 5.5 = 21."
             }
           ],
-          "right": "36. It has lost 490 − 400 = 90 liters. y = 2.5x gives the loss after x minutes, and 90 ÷ 2.5 = 36."
+          "right": "21. It has lost 520 − 404.5 = 115.5 liters. y = 5.5x gives the loss after x minutes, and 115.5 ÷ 5.5 = 21."
         }
       ]
     }
@@ -150,11 +191,52 @@
     "intro": [
       {
         "heading": "Write it, then solve it",
-        "text": "Write the relationship as y = kx. Find k from the pair you know: k = y ÷ x. To find y, multiply x by k. To find x, divide y by k. Say what each letter stands for, so that you do not switch them. If something is used up, work with the amount that is gone."
+        "text": "With an equation y = kx you can answer every question about a proportional relationship.\n1. Say what each letter stands for.\n2. Find k from the pair you know: k = y ÷ x.\n3. Put in the number you know, and solve."
       },
       {
-        "heading": "Example",
-        "text": "A press prints 1,850 pages in 50 minutes: k = 1,850 ÷ 50 = 37, so y = 37x. For 3,330 pages, x = 3,330 ÷ 37 = **90 minutes**."
+        "heading": "Example 1: Pages and minutes",
+        "text": "A press prints 1,850 pages in 50 minutes. Let x be the minutes and y the pages. k = 1,850 ÷ 50 = 37, so y = 37x. For 3,330 pages: 37x = 3,330, and x = **90** minutes.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: A price",
+        "text": "20 pounds of potatoes cost $17. c = kn, and k = 17 ÷ 20 = 0.85. So c = 0.85n, where n is the number of pounds. 50 pounds cost 50 × $0.85 = **$42.50**.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: Fractions",
+        "text": "An elevator goes 6 2/3 yards in 1/6 minute. k = 6 2/3 ÷ 1/6 = 20/3 × 6 = **40**. So y = 40x, and it goes 40 yards in 1 minute.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: The same money for something else",
+        "text": "Cherries cost c = 4.50n dollars for n pounds, and grapes cost c = 3n dollars. 10 pounds of cherries cost $45. For $45 you get 45 ÷ 3 = **15** pounds of grapes.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: What is gone?",
+        "text": "A tank holds 900 gallons. It loses 50 gallons in 4 minutes. When are 650 gallons left? Work with the amount that is gone: 900 − 650 = 250 gallons. k = 50 ÷ 4 = 12.5, and 250 ÷ 12.5 = **20** minutes.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 6: Change from a bill",
+        "text": "6 pounds of pears cost $13.50. Ana buys some pears, pays with a $100 bill and gets $55 back. How many pounds does Ana buy?\n1. The unit price: $13.50 ÷ 6 = $2.25. So c = 2.25n.\n2. Ana pays $100 − $55 = $45.\n3. 2.25n = 45, so n = **20** pounds.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "Do not use the amount that is left in y = kx when the equation is about the amount that is gone.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Put your answer into the equation, and then read the story with it once more.",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- k = y ÷ x from a pair you know.\n- To find y, multiply by k. To find x, divide by k.\n- Read the question again: what is asked, and in which unit?",
+        "kind": "sum"
       }
     ],
     "sets": [
@@ -163,44 +245,44 @@
           {
             "level": "easy",
             "points": 1,
-            "question": "7 pounds of cashews cost $64.40. Which equation gives the cost c of n pounds, in dollars?",
-            "answer": "c = 9.20n",
+            "question": "7 pounds of salmon cost $60.20. Which equation gives the cost c of n pounds, in dollars?",
+            "answer": "c = 8.60n",
             "wrong": [
               {
-                "option": "c = 64.40n",
-                "text": "The $64.40 are for 7 pounds, not for 1. $64.40 ÷ 7 = $9.20 for 1 pound."
+                "option": "c = 60.20n",
+                "text": "The $60.20 are for 7 pounds, not for 1. $60.20 ÷ 7 = $8.60 for 1 pound."
               },
               {
-                "option": "n = 9.20c",
-                "text": "The two letters are switched. $64.40 ÷ 7 = $9.20 for 1 pound."
+                "option": "n = 8.60c",
+                "text": "The two letters are switched. $60.20 ÷ 7 = $8.60 for 1 pound."
               },
               {
-                "option": "c = n + 57.40",
-                "text": "That fits only 7 pounds. The price multiplies. $64.40 ÷ 7 = $9.20 for 1 pound."
+                "option": "c = n + 53.20",
+                "text": "That fits only 7 pounds. The price multiplies. $60.20 ÷ 7 = $8.60 for 1 pound."
               }
             ],
-            "right": "c = 9.20n. $64.40 ÷ 7 = $9.20 for 1 pound."
+            "right": "c = 8.60n. $60.20 ÷ 7 = $8.60 for 1 pound."
           },
           {
             "level": "easy",
             "points": 1,
-            "question": "For a train, d = 60t: d are the miles, t the hours. After how many hours are there 540 miles?",
+            "question": "For a pump, d = 30m. Here d is the number of gallons, and m is the number of minutes. After how many minutes are there 270 gallons?",
             "answer": "9",
             "wrong": [
               {
                 "option": "8",
-                "text": "8 × 60 = 480. 60t = 540, so t = 540 ÷ 60 = 9."
+                "text": "8 × 30 = 240. 30m = 270, so m = 270 ÷ 30 = 9."
               },
               {
                 "option": "7",
-                "text": "That is 2 too little. 60t = 540, so t = 540 ÷ 60 = 9."
+                "text": "That is 2 too little. 30m = 270, so m = 270 ÷ 30 = 9."
               },
               {
                 "option": "18",
-                "text": "That is twice the time. 60t = 540, so t = 540 ÷ 60 = 9."
+                "text": "That is twice the time. 30m = 270, so m = 270 ÷ 30 = 9."
               }
             ],
-            "right": "9. 60t = 540, so t = 540 ÷ 60 = 9."
+            "right": "9. 30m = 270, so m = 270 ÷ 30 = 9."
           },
           {
             "level": "medium",
@@ -247,44 +329,44 @@
           {
             "level": "hard",
             "points": 6,
-            "question": "n pounds of carrots cost c = 6n dollars, and n pounds of peppers cost c = 4n dollars. Lea buys 11 pounds of carrots and pays the same for peppers. How many pounds of peppers is that?",
-            "answer": "16.5",
+            "question": "n pounds of bananas cost c = 2.20n dollars, and n pounds of grapes cost c = 0.80n dollars. Mei buys 8 pounds of bananas and pays the same for grapes. How many pounds of grapes is that?",
+            "answer": "22",
             "wrong": [
               {
-                "option": "13",
-                "text": "Divide the cost by the second price, do not add and subtract. The carrots cost 11 × $6 = $66. 4n = 66, so n = 16.5."
+                "option": "9.4",
+                "text": "Divide the cost by the second price, do not add and subtract. The bananas cost 8 × $2.20 = $17.60. 0.80n = 17.60, so n = 22."
               },
               {
-                "option": "11",
-                "text": "The two prices per weight are not equal. The carrots cost 11 × $6 = $66. 4n = 66, so n = 16.5."
+                "option": "17.6",
+                "text": "That is the cost of the bananas, in dollars. The bananas cost 8 × $2.20 = $17.60. 0.80n = 17.60, so n = 22."
               },
               {
-                "option": "16.4",
-                "text": "That is 0.1 too little. The carrots cost 11 × $6 = $66. 4n = 66, so n = 16.5."
+                "option": "8",
+                "text": "The two prices per weight are not equal. The bananas cost 8 × $2.20 = $17.60. 0.80n = 17.60, so n = 22."
               }
             ],
-            "right": "16.5. The carrots cost 11 × $6 = $66. 4n = 66, so n = 16.5."
+            "right": "22. The bananas cost 8 × $2.20 = $17.60. 0.80n = 17.60, so n = 22."
           },
           {
             "level": "hard",
             "points": 6,
-            "question": "A tank holds 520 gallons. It loses 52 gallons in 8 minutes, always at the same rate. For how many minutes has it been leaking when 429 gallons are left?",
-            "answer": "14",
+            "question": "A tank holds 550 gallons. It loses 92 gallons in 8 minutes, always at the same rate. After how many minutes are 101.5 gallons left?",
+            "answer": "39",
             "wrong": [
               {
-                "option": "66",
-                "text": "Divide what is lost, not what is left. It has lost 520 − 429 = 91 gallons. y = 6.5x gives the loss after x minutes, and 91 ÷ 6.5 = 14."
+                "option": "31",
+                "text": "Then 193.5 gallons are left. It has lost 550 − 101.5 = 448.5 gallons. y = 11.5x gives the loss after x minutes, and 448.5 ÷ 11.5 = 39."
               },
               {
-                "option": "80",
-                "text": "Then the tank is empty. It has lost 520 − 429 = 91 gallons. y = 6.5x gives the loss after x minutes, and 91 ÷ 6.5 = 14."
+                "option": "38",
+                "text": "That is 1 too little. It has lost 550 − 101.5 = 448.5 gallons. y = 11.5x gives the loss after x minutes, and 448.5 ÷ 11.5 = 39."
               },
               {
-                "option": "22",
-                "text": "Then 377 gallons are left. It has lost 520 − 429 = 91 gallons. y = 6.5x gives the loss after x minutes, and 91 ÷ 6.5 = 14."
+                "option": "47",
+                "text": "Then 9.5 gallons are left. It has lost 550 − 101.5 = 448.5 gallons. y = 11.5x gives the loss after x minutes, and 448.5 ÷ 11.5 = 39."
               }
             ],
-            "right": "14. It has lost 520 − 429 = 91 gallons. y = 6.5x gives the loss after x minutes, and 91 ÷ 6.5 = 14."
+            "right": "39. It has lost 550 − 101.5 = 448.5 gallons. y = 11.5x gives the loss after x minutes, and 448.5 ÷ 11.5 = 39."
           }
         ]
       }

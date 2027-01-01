@@ -6,12 +6,53 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "The price before the sale",
-      "text": "The original price is 100%. After a markdown you pay the rest, so the sale price is 100% minus the discount. Divide the sale price by this percent, written as a decimal. Adding the same percent to the sale price is a common mistake, because it was taken from a greater price. With tax, go back twice: first take off the tax by dividing, then the discount. If you know what you save, divide it by the percent of the discount."
+      "heading": "What did it cost at first?",
+      "text": "The **original price** is 100%. After 28% off you pay 72% of it. So divide the sale price by 0.72."
     },
     {
-      "heading": "Example",
-      "text": "After 28% off, a sofa costs $864. That is 72% of the price. $864 ÷ 0.72 = **$1,200**."
+      "heading": "Example 1: Back to the original price",
+      "text": "After 28% off, a sofa costs $864. $864 ÷ 0.72 = **$1,200**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Only the saving is known",
+      "text": "A discount of 35% takes $350 off the price of a piano. $350 ÷ 0.35 = $1,000. You pay $1,000 − $350 = **$650**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Two things together",
+      "text": "A tent and a boat are both 20% off and cost $960 together. Before, they cost $960 ÷ 0.8 = $1,200 together. The tent was $300, so the boat was $900.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: One thing is cheaper",
+      "text": "You buy 3 equal chairs, and the third one is half price. You pay $250. That is the price of 2.5 chairs. So one chair costs $250 ÷ 2.5 = **$100**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A tax after the sale",
+      "text": "A bike is 30% off. With 5% tax you pay $735. Go back twice: $735 ÷ 1.05 = $700 is the sale price, and $700 ÷ 0.7 = $1,000 is the original price.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A percent and then dollars",
+      "text": "A sofa is 15% off. At the register, another $24 is taken off. Lea pays $741. What was the original price?\n1. Undo the last step first: $741 + $24 = $765. That is the sale price.\n2. It is 85% of the original price: $765 ÷ 0.85 = **$900**.\nCheck it forward: 85% of $900 is $765, and $765 − $24 = $741.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not add 28% to the sale price. 28% of $864 is less than 28% of $1,200, so you would get too little.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Start with your original price and go through the sale. You must get the price that was paid.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Original price = sale price ÷ (1 − discount).\n- Saving known: divide it by the discount.\n- With more steps, go back from the end, one step at a time.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -20,7 +61,7 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "A backpack is marked down by 18% to $157.44. What was its original price?",
+          "question": "A suitcase is marked down by 18% to $157.44. What was its original price?",
           "answer": "$192",
           "wrong": [
             {
@@ -41,7 +82,7 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "With a coupon for 15% off, you save $54 on a lamp. What is the sale price?",
+          "question": "With a coupon for 15% off, you save $54 on a guitar. What is the sale price?",
           "answer": "$306",
           "wrong": [
             {
@@ -62,9 +103,13 @@
         {
           "level": "medium",
           "points": 3,
-          "question": "A lamp and a desk are both 25% off and cost $202.50 together. The original price of the lamp was $50. What was that of the desk?",
+          "question": "A lamp and a camera are both 25% off and cost $202.50 together. The original price of the lamp was $50. What was that of the camera?",
           "answer": "$220",
           "wrong": [
+            {
+              "option": "$165",
+              "text": "That is the sale price of the camera. $202.50 is 100% − 25% = 75% of the original price. $202.50 ÷ 0.75 = $270 for both. $270 − $50 = $220."
+            },
             {
               "option": "$215",
               "text": "That is $5 too little. $202.50 is 100% − 25% = 75% of the original price. $202.50 ÷ 0.75 = $270 for both. $270 − $50 = $220."
@@ -72,10 +117,6 @@
             {
               "option": "$152.50",
               "text": "$202.50 is a sale price, but $50 is an original price. $202.50 is 100% − 25% = 75% of the original price. $202.50 ÷ 0.75 = $270 for both. $270 − $50 = $220."
-            },
-            {
-              "option": "$270",
-              "text": "That is the original price of both together. $202.50 is 100% − 25% = 75% of the original price. $202.50 ÷ 0.75 = $270 for both. $270 − $50 = $220."
             }
           ],
           "right": "$220. $202.50 is 100% − 25% = 75% of the original price. $202.50 ÷ 0.75 = $270 for both. $270 − $50 = $220."
@@ -83,65 +124,65 @@
         {
           "level": "medium",
           "points": 3,
-          "question": "You buy 4 equal mugs, and the fourth one is 50% off. You pay $42 in all. How much is one mug without the sale?",
-          "answer": "$12",
+          "question": "You buy 5 equal shirts, and the fifth one is 60% off. You pay $70.40 in all. How much is one shirt without the sale?",
+          "answer": "$16",
           "wrong": [
-            {
-              "option": "$6",
-              "text": "That is the price of the fourth one. The fourth one costs 0.5 of a price, so you pay for 3.5. $42 ÷ 3.5 = $12."
-            },
-            {
-              "option": "$10",
-              "text": "That is $2 too little. The fourth one costs 0.5 of a price, so you pay for 3.5. $42 ÷ 3.5 = $12."
-            },
             {
               "option": "$14",
-              "text": "That is $2 too much. The fourth one costs 0.5 of a price, so you pay for 3.5. $42 ÷ 3.5 = $12."
+              "text": "That is $2 too little. The fifth one costs 0.4 of a price, so you pay for 4.4. $70.40 ÷ 4.4 = $16."
+            },
+            {
+              "option": "$14.08",
+              "text": "The fifth one costs less, so the others cost more than an equal share. The fifth one costs 0.4 of a price, so you pay for 4.4. $70.40 ÷ 4.4 = $16."
+            },
+            {
+              "option": "$6.40",
+              "text": "That is the price of the fifth one. The fifth one costs 0.4 of a price, so you pay for 4.4. $70.40 ÷ 4.4 = $16."
             }
           ],
-          "right": "$12. The fourth one costs 0.5 of a price, so you pay for 3.5. $42 ÷ 3.5 = $12."
+          "right": "$16. The fifth one costs 0.4 of a price, so you pay for 4.4. $70.40 ÷ 4.4 = $16."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "A backpack is 60% off. With 6% sales tax on the sale price, you pay $139.92. What was the original price?",
-          "answer": "$330",
+          "question": "A guitar is 10% off. With 4% sales tax on the sale price, you pay $205.92. What was the original price?",
+          "answer": "$220",
           "wrong": [
             {
-              "option": "$335",
-              "text": "That is $5 too much. First without tax: $139.92 ÷ 1.06 = $132. That is 40% of the original price: $132 ÷ 0.4 = $330."
+              "option": "$198",
+              "text": "That is the sale price without tax. First without tax: $205.92 ÷ 1.04 = $198. That is 90% of the original price: $198 ÷ 0.9 = $220."
             },
             {
-              "option": "$349.80",
-              "text": "That leaves out the tax. First without tax: $139.92 ÷ 1.06 = $132. That is 40% of the original price: $132 ÷ 0.4 = $330."
+              "option": "$215",
+              "text": "That is $5 too little. First without tax: $205.92 ÷ 1.04 = $198. That is 90% of the original price: $198 ÷ 0.9 = $220."
             },
             {
-              "option": "$331",
-              "text": "That is $1 too much. First without tax: $139.92 ÷ 1.06 = $132. That is 40% of the original price: $132 ÷ 0.4 = $330."
+              "option": "$219",
+              "text": "That is $1 too little. First without tax: $205.92 ÷ 1.04 = $198. That is 90% of the original price: $198 ÷ 0.9 = $220."
             }
           ],
-          "right": "$330. First without tax: $139.92 ÷ 1.06 = $132. That is 40% of the original price: $132 ÷ 0.4 = $330."
+          "right": "$220. First without tax: $205.92 ÷ 1.04 = $198. That is 90% of the original price: $198 ÷ 0.9 = $220."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "A camera costs $48 after 60% off. Tao says: \"It was $76.80, because 60% of $48 is $28.80.\" Is Tao right?",
-          "answer": "No, it was $120",
+          "question": "A camera costs $117 after 10% off. Sam says: \"It was $128.70, because 10% of $117 is $11.70.\" Is Sam right?",
+          "answer": "No, it was $130",
           "wrong": [
             {
-              "option": "No, it was $130",
-              "text": "That is $10 too much. Check it with the discount. $48 is 100% − 60% = 40% of the original price. $48 ÷ 0.4 = $120."
+              "option": "Yes, it was $128.70",
+              "text": "The 10% was taken from the original price: 10% of $128.70 is not $11.70. $117 is 100% − 10% = 90% of the original price. $117 ÷ 0.9 = $130."
             },
             {
-              "option": "Yes, it was $76.80",
-              "text": "The 60% was taken from the original price: 60% of $76.80 is not $28.80. $48 is 100% − 60% = 40% of the original price. $48 ÷ 0.4 = $120."
+              "option": "No, it was $127",
+              "text": "10% is not $10. $117 is 100% − 10% = 90% of the original price. $117 ÷ 0.9 = $130."
             },
             {
-              "option": "No, it was $108",
-              "text": "60% is not $60. $48 is 100% − 60% = 40% of the original price. $48 ÷ 0.4 = $120."
+              "option": "No, it was $140",
+              "text": "That is $10 too much. Check it with the discount. $117 is 100% − 10% = 90% of the original price. $117 ÷ 0.9 = $130."
             }
           ],
-          "right": "No, it was $120. $48 is 100% − 60% = 40% of the original price. $48 ÷ 0.4 = $120."
+          "right": "No, it was $130. $117 is 100% − 10% = 90% of the original price. $117 ÷ 0.9 = $130."
         }
       ]
     }

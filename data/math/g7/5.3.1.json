@@ -6,12 +6,53 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Open the parentheses last",
-      "text": "If a factor stands in front of parentheses, undo the factor first: divide both sides by it. Then the parentheses are alone, and you clear the number inside. If the parentheses are divided by a number, multiply both sides by it first. You can also expand: multiply both terms by the factor, and solve the equation with two steps. Both ways give the same solution. Watch the sign if the factor is negative, and check your solution in the first equation."
+      "heading": "First the factor, then the parentheses",
+      "text": "In −20(x − 35) = 400, the whole parentheses are multiplied by −20. So undo this factor **first**."
     },
     {
-      "heading": "Example",
-      "text": "−20(x − 35) = 400: divide by −20, so x − 35 = −20. Add 35: **x = 15**."
+      "heading": "Example 1: Divide first",
+      "text": "−20(x − 35) = 400. Divide by −20: x − 35 = −20. Add 35: **x = 15**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Expand first",
+      "text": "20(n + 7) = 60. Expand: 20n + 140 = 60. Subtract 140: 20n = −80. Divide by 20: n = −4. Dividing first gives the same: n + 7 = 3, and n = −4.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The parentheses are divided",
+      "text": "(k − 30) ÷ 12 = −4. Multiply by 12: k − 30 = −48. Add 30: **k = −18**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Decimals",
+      "text": "−45.5 = 3.5(t + 20). Divide by 3.5: −13 = t + 20. So t = **−33**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A number is missing",
+      "text": "x = 20 is the solution of 15(x + k) = −75. Divide by 15: x + k = −5. Put in 20: 20 + k = −5, so k = −25.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Two equations, one after the other",
+      "text": "12(x − 5) = 72 and −15(x + y) = 60. Which number is y?\n1. The first equation: divide by 12, so x − 5 = 6, and x = 11.\n2. The second equation: divide by −15, so x + y = −4.\n3. Put in 11: 11 + y = −4, so y = **−15**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not add 35 first in −20(x − 35) = 400. The 35 is inside the parentheses, and it is multiplied by −20, too.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put your solution in: −20 × (15 − 35) = −20 × (−20) = 400. It fits.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Undo the factor in front first: divide both sides by it.\n- If the parentheses are divided, multiply both sides.\n- Or expand first, and then solve in two steps.\n- Watch the sign if the factor is negative.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -20,128 +61,128 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "Solve 5(n − 7) = 40. What is n?",
-          "answer": "15",
+          "question": "Solve 3(m − 15) = −27. What is m?",
+          "answer": "6",
           "wrong": [
             {
-              "option": "−15",
-              "text": "The number is right, but its sign is wrong. Divide by 5: n − 7 = 8. Then add 7 to both sides: n = 15."
+              "option": "−6",
+              "text": "The number is right, but its sign is wrong. Divide by 3: m − 15 = −9. Then add 15 to both sides: m = 6."
             },
             {
-              "option": "8",
-              "text": "That is n − 7, not n alone. Divide by 5: n − 7 = 8. Then add 7 to both sides: n = 15."
+              "option": "−24",
+              "text": "After the first step m − 15 is −9. Then add 15 to both sides. Divide by 3: m − 15 = −9. Then add 15 to both sides: m = 6."
             },
             {
-              "option": "42",
-              "text": "The factor 5 is not undone by subtracting. Divide by 5. Divide by 5: n − 7 = 8. Then add 7 to both sides: n = 15."
+              "option": "7",
+              "text": "That is 1 too much. Divide by 3: m − 15 = −9. Then add 15 to both sides: m = 6."
             }
           ],
-          "right": "15. Divide by 5: n − 7 = 8. Then add 7 to both sides: n = 15."
+          "right": "6. Divide by 3: m − 15 = −9. Then add 15 to both sides: m = 6."
         },
         {
           "level": "easy",
           "points": 1,
-          "question": "What is the solution of −2(x + 3) = 24?",
-          "answer": "−15",
+          "question": "Solve −7(x + 11) = −98. What is x?",
+          "answer": "3",
           "wrong": [
             {
-              "option": "15",
-              "text": "The number is right, but its sign is wrong. Divide by −2: x + 3 = −12. Then subtract 3 from both sides: x = −15."
+              "option": "−3",
+              "text": "The number is right, but its sign is wrong. Divide by −7: x + 11 = 14. Then subtract 11 from both sides: x = 3."
             },
             {
-              "option": "23",
-              "text": "The factor −2 is not undone by subtracting. Divide by −2. Divide by −2: x + 3 = −12. Then subtract 3 from both sides: x = −15."
+              "option": "−102",
+              "text": "The factor −7 is not undone by subtracting. Divide by −7. Divide by −7: x + 11 = 14. Then subtract 11 from both sides: x = 3."
             },
             {
-              "option": "−9",
-              "text": "After the first step x + 3 is −12. Then subtract 3 from both sides. Divide by −2: x + 3 = −12. Then subtract 3 from both sides: x = −15."
+              "option": "−109",
+              "text": "The factor −7 must be undone too: divide by −7. Divide by −7: x + 11 = 14. Then subtract 11 from both sides: x = 3."
             }
           ],
-          "right": "−15. Divide by −2: x + 3 = −12. Then subtract 3 from both sides: x = −15."
+          "right": "3. Divide by −7: x + 11 = 14. Then subtract 11 from both sides: x = 3."
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "Solve (m − 14) ÷ 4 = 10. What is m?",
-          "answer": "54",
+          "question": "What is the solution of (m − 3) ÷ (−9) = −12?",
+          "answer": "111",
           "wrong": [
             {
-              "option": "−54",
-              "text": "The number is right, but its sign is wrong. Multiply by 4: m − 14 = 40. Then add 14 to both sides: m = 54."
+              "option": "−111",
+              "text": "The number is right, but its sign is wrong. Multiply by −9: m − 3 = 108. Then add 3 to both sides: m = 111."
             },
             {
-              "option": "26",
-              "text": "After the first step m − 14 is 40. Then add 14 to both sides. Multiply by 4: m − 14 = 40. Then add 14 to both sides: m = 54."
+              "option": "105",
+              "text": "After the first step m − 3 is 108. Then add 3 to both sides. Multiply by −9: m − 3 = 108. Then add 3 to both sides: m = 111."
             },
             {
-              "option": "40",
-              "text": "That is m − 14, not m alone. Multiply by 4: m − 14 = 40. Then add 14 to both sides: m = 54."
+              "option": "81",
+              "text": "Undo the division first: multiply by −9. Multiply by −9: m − 3 = 108. Then add 3 to both sides: m = 111."
             }
           ],
-          "right": "54. Multiply by 4: m − 14 = 40. Then add 14 to both sides: m = 54."
+          "right": "111. Multiply by −9: m − 3 = 108. Then add 3 to both sides: m = 111."
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "What is the solution of 1.8 = 0.2(y + 11)?",
-          "answer": "−2",
+          "question": "Solve 3.9(m − 11) = −62.4. What is m?",
+          "answer": "−5",
           "wrong": [
             {
-              "option": "2",
-              "text": "The number is right, but its sign is wrong. Divide by 0.2: y + 11 = 9. Then subtract 11 from both sides: y = −2."
+              "option": "5",
+              "text": "The number is right, but its sign is wrong. Divide by 3.9: m − 11 = −16. Then add 11 to both sides: m = −5."
             },
             {
-              "option": "9",
-              "text": "That is y + 11, not y alone. Divide by 0.2: y + 11 = 9. Then subtract 11 from both sides: y = −2."
+              "option": "−4",
+              "text": "That is 1 too much. Divide by 3.9: m − 11 = −16. Then add 11 to both sides: m = −5."
             },
             {
-              "option": "20",
-              "text": "After the first step y + 11 is 9. Then subtract 11 from both sides. Divide by 0.2: y + 11 = 9. Then subtract 11 from both sides: y = −2."
+              "option": "−27",
+              "text": "After the first step m − 11 is −16. Then add 11 to both sides. Divide by 3.9: m − 11 = −16. Then add 11 to both sides: m = −5."
             }
           ],
-          "right": "−2. Divide by 0.2: y + 11 = 9. Then subtract 11 from both sides: y = −2."
+          "right": "−5. Divide by 3.9: m − 11 = −16. Then add 11 to both sides: m = −5."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "x = 2 is the solution of −8(x + k) = 32. Which number is k?",
-          "answer": "−6",
+          "question": "The equation −9(x + k) = −9 has the solution x = −8. Find k.",
+          "answer": "9",
           "wrong": [
             {
-              "option": "6",
-              "text": "The number is right, but its sign is wrong. 32 ÷ (−8) = −4, and −4 − 2 = −6."
+              "option": "−9",
+              "text": "The number is right, but its sign is wrong. −9 ÷ (−9) = 1, and 1 − (−8) = 9."
             },
             {
               "option": "−7",
-              "text": "That is 1 too little. 32 ÷ (−8) = −4, and −4 − 2 = −6."
+              "text": "Subtract (−8), do not add it. −9 ÷ (−9) = 1, and 1 − (−8) = 9."
             },
             {
-              "option": "48",
-              "text": "−8 × k is that number. Divide it by −8, too. 32 ÷ (−8) = −4, and −4 − 2 = −6."
+              "option": "1",
+              "text": "That is x + k, not k alone. −9 ÷ (−9) = 1, and 1 − (−8) = 9."
             }
           ],
-          "right": "−6. 32 ÷ (−8) = −4, and −4 − 2 = −6."
+          "right": "9. −9 ÷ (−9) = 1, and 1 − (−8) = 9."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "Which equation has the same solution as −5(x − 8) = −20?",
-          "answer": "−5x + 40 = −20",
+          "question": "Which equation has the same solution as −4(t + 9) = −4?",
+          "answer": "t + 9 = 1",
           "wrong": [
             {
-              "option": "x + 40 = −20",
-              "text": "Here x is multiplied by −5, too. Multiply both terms by −5: −5 × (−8) = 40."
+              "option": "t + 9 = 0",
+              "text": "Divide both sides by −4, do not subtract it. Divide both sides by −4: −4 ÷ (−4) = 1."
             },
             {
-              "option": "−5x + 40 = 4",
-              "text": "The right side stays the same if you expand the left side. Multiply both terms by −5: −5 × (−8) = 40."
+              "option": "t + 9 = −1",
+              "text": "−4 ÷ (−4) is 1. Divide both sides by −4: −4 ÷ (−4) = 1."
             },
             {
-              "option": "−5x − 40 = −20",
-              "text": "−5 × (−8) is 40. Multiply both terms by −5: −5 × (−8) = 40."
+              "option": "t − 9 = 1",
+              "text": "The sign in the parentheses does not change. Divide both sides by −4: −4 ÷ (−4) = 1."
             }
           ],
-          "right": "−5x + 40 = −20. Multiply both terms by −5: −5 × (−8) = 40."
+          "right": "t + 9 = 1. Divide both sides by −4: −4 ÷ (−4) = 1."
         }
       ]
     }

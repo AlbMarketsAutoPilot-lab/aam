@@ -6,12 +6,71 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Arrows for a sum",
-      "text": "Every number of a sum is an arrow. The first arrow starts at 0. The next one starts where the last one ended. A positive number goes to the right, and a negative number goes to the left. The sum is the place where the last arrow ends. The length of an arrow is the absolute value of its number. To find a missing number, look which way you go from the first point to the second and how far. Always check how many units a mark has."
+      "heading": "A sum is a walk",
+      "text": "On a number line, every number of a sum is an arrow. Its length is the absolute value of the number. A positive number goes to the right. A negative number goes to the left."
     },
     {
-      "heading": "Example",
-      "text": "400 + (−700): go 400 to the right, then 700 to the left. You stop at **−300**. From 400 to −300 it is 700 to the left, so −700 was added."
+      "heading": "Example 1: Two arrows",
+      "text": "In the picture, you see 400 + (−700). The first arrow starts at 0 and ends at 400. The second one starts there and goes 700 to the left. You stop at **−300**.",
+      "kind": "example",
+      "pic": {
+        "kind": "iline",
+        "lo": -500,
+        "hi": 600,
+        "st": 100,
+        "lab": 5,
+        "pts": [],
+        "jp": [
+          [
+            0,
+            400
+          ],
+          [
+            400,
+            -300
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: Twice to the left",
+      "text": "−400 + (−700): both arrows go to the left. You stop at **−1,100**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Count the marks",
+      "text": "Every mark is 50, and an arrow starts at −350. It goes 9 marks to the right. That adds 9 × 50 = 450. After 350 units you are at 0, and 100 are left. The sum is 100.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Which number was added?",
+      "text": "You are at 400, and then you are at −300. To get there, you go to the left, first 400 to reach 0 and then 300 more. That is 700 to the left. So −700 was added.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Three arrows",
+      "text": "−900 + 600 + (−400): from 0 go to −900, then 600 to the right to −300, then 400 to the left to **−700**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: There and back",
+      "text": "You start at −150. You make a jump. Then you make a second jump, twice as long, in the other direction. You stop at −650. Which number did the first jump add?\n1. Together, both jumps lead 500 to the left.\n2. The second jump goes back the whole first jump, and then the same length once more.\n3. So the first jump is 500 long. The end is to the left of the start, so the second jump goes to the left, and the first one goes to the right.\n4. The first jump adds **500**. Check: −150 + 500 = 350, and 350 + (−1,000) = −650.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The second arrow starts where the first one ends, not at 0.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Does the sum lie on the correct side of the first number? If you add a negative number, it must be to the left.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Positive: to the right. Negative: to the left.\n- The sum is where the last arrow ends.\n- To find a missing number, look for the way from the first point to the second.",
+      "kind": "sum"
     }
   ],
   "sets": [

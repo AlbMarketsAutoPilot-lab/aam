@@ -6,12 +6,53 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Two rows that are equal",
-      "text": "The tiles on the left and on the right have the same value. A blue tile is x, a yellow tile is 1. Red tiles are the opposites: −x and −1. You may do the same on both sides, and they stay equal. A 1 and a −1 make 0, so add opposite tiles to clear the small tiles on the left. Then share the right side equally among the tiles with x. If the tiles with x are red, find −x first and then change the sign. Equal groups on the left can be written with parentheses."
+      "heading": "Two rows of the same value",
+      "text": "The tiles on the left and the tiles on the right have the same value. Blue is x, and yellow is 1. Red tiles are the opposites: −x and −1.\nYou may do the same on both sides. They stay equal."
     },
     {
-      "heading": "Example",
-      "text": "2 tiles with x and 20 with −1 equal 40 with 1: 2x = 60, so **x = 30**."
+      "heading": "Example 1: Read the tiles",
+      "text": "12 tiles with x and 5 with −1 on the left, and 19 with 1 on the right: **12x − 5 = 19**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Clear the small tiles",
+      "text": "To clear 20 tiles with −1, add 20 tiles with 1 on both sides. On the left, they make zero pairs and go away.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Share equally",
+      "text": "2 tiles with x and 20 with −1 equal 40 with 1. Add 20: 2x = 60. Now share the 60 tiles equally between the two x: **x = 30**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Red tiles with −x",
+      "text": "3 tiles with −x and 15 with 1 equal 51 with 1. Take away 15: −3x = 36. So −x is 12, and **x = −12**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Equal groups",
+      "text": "Left: 3 groups, and each has one x and 15 tiles with 1. Right: 75 tiles with 1. That is 3(x + 15) = 75. Each group has the value 25, so x = 10.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Zero pairs on both sides",
+      "text": "Left: 6 tiles with x, 2 with −x and 15 with 1. Right: 3 with 1 and 24 with −1. Which number is x?\n1. On the left, take away 2 zero pairs: 4x + 15.\n2. On the right, take away 3 zero pairs: −21.\n3. 4x + 15 = −21. Take away 15 on both sides: 4x = −36.\n4. Share equally: **x = −9**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "If you add tiles on one side only, the two sides are not equal any more.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put your number in place of each x tile, and count both sides.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- A tile and its opposite make 0.\n- First clear the small tiles at the x tiles.\n- Then share the other side equally.\n- Red x tiles: find −x first, then change the sign.",
+      "kind": "sum"
     }
   ],
   "sets": [

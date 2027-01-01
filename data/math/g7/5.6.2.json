@@ -6,12 +6,71 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "From two steps to a graph",
-      "text": "Solve the inequality first: clear the number that stands alone, and then the number at the letter. If you multiply or divide by a negative number, turn the sign around. Draw the graph from the last line. An open circle leaves the number out, a closed one takes it in. The arrow shows the side of the solutions. At the circle both sides are equal, so you can use this number to check your work, or to find a number that is missing."
+      "heading": "Two steps to the graph",
+      "text": "1. Clear the number that stands alone.\n2. Divide or multiply. With a negative number, turn the sign around.\n3. Draw the last line."
     },
     {
-      "heading": "Example",
-      "text": "−20x − 50 > 350: −20x > 400, so **x < −20**. Open circle at −20, arrow to the left."
+      "heading": "Example 1: Open, to the left",
+      "text": "−20x − 50 > 350. Add 50: −20x > 400. Divide by −20: **x < −20**. Open circle at −20, arrow to the left.",
+      "kind": "example",
+      "pic": {
+        "kind": "ray",
+        "lo": -23,
+        "hi": -17,
+        "lab": 2,
+        "at": -20,
+        "open": true,
+        "dir": -1
+      }
+    },
+    {
+      "heading": "Example 2: Closed, to the right",
+      "text": "14n + 30 ≥ −250. Subtract 30: 14n ≥ −280. So n ≥ −20. Closed circle at −20, arrow to the right.",
+      "kind": "example",
+      "pic": {
+        "kind": "ray",
+        "lo": -23,
+        "hi": -17,
+        "lab": 2,
+        "at": -20,
+        "open": false,
+        "dir": 1
+      }
+    },
+    {
+      "heading": "Example 3: Between two integers",
+      "text": "−10t + 25 < 190. Subtract 25: −10t < 165. Divide by −10: t > −16.5. The circle stands halfway between −17 and −16.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Check a graph",
+      "text": "For −15y − 20 ≤ 100, somebody draws a closed circle at −8 and an arrow to the left. Solve it: −15y ≤ 120, so y ≥ −8. The arrow must go to the right.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A missing number",
+      "text": "The graph of 3x + ___ < 20 has an open circle at 15. At the circle, both sides are equal: 45 + ___ = 20. So the number is −25.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: The number at the letter is missing",
+      "text": "The graph of ax + 30 ≤ −70 has a closed circle at 20 and an arrow to the right. Which number is a?\n1. At the circle, both sides are equal: 20a + 30 = −70.\n2. 20a = −100, so a = **−5**.\n3. Test the arrow: −5x ≤ −100 gives x ≥ 20. The sign turns, so the arrow goes to the right. It fits.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not read the side of the arrow from the first line. It can turn around on the way.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Take 0, if it is not the number at the circle. Is the first inequality true for 0? Then 0 must lie under the arrow.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Solve in two steps, then draw.\n- Open for < and >, closed for ≤ and ≥.\n- At the circle, both sides are equal.",
+      "kind": "sum"
     }
   ],
   "sets": [

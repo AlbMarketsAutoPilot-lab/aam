@@ -7,11 +7,52 @@
   "intro": [
     {
       "heading": "The distance is a difference",
-      "text": "The distance between two numbers is the absolute value of their difference: |a − b|. It does not matter which number comes first. If 0 lies between the numbers, you can add their distances from 0; on the same side of 0, subtract them. Two numbers have the same distance from a point, one on the left and one on the right. To go a part of the way, find the whole distance, divide it, and count from the start."
+      "text": "The distance between two numbers on a number line is the absolute value of their difference: |a − b|. It works for integers, fractions and decimals. It does not matter which number comes first."
     },
     {
-      "heading": "Example",
-      "text": "From −20.6 to 10.3 it is |−20.6 − 10.3| = **30.9**. One third of the way is 10.3, so you reach −20.6 + 10.3 = −10.3."
+      "heading": "Example 1: Different sides of 0",
+      "text": "From −20.6 to 10.3 it is |−20.6 − 10.3| = |−30.9| = **30.9**. You can also add the two distances from 0: 20.6 + 10.3.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: The same side of 0",
+      "text": "From −20.6 to −12.45 it is |−20.6 − (−12.45)| = |−20.6 + 12.45| = **8.15**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Fractions",
+      "text": "How far is −10 1/2 from 2 3/4? The distance is |−10 1/2 − 2 3/4|. 10 1/2 + 2 3/4 = **13 1/4**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Two points are possible",
+      "text": "Which numbers are 30.5 units from 12.2? Go to both sides: 12.2 − 30.5 = −18.3, and 12.2 + 30.5 = 42.7. So it is **−18.3 or 42.7**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A part of the way",
+      "text": "Start at −20.6 and go one third of the way to 10.3.\n1. The whole way is 30.9.\n2. One third of it is 30.9 ÷ 3 = 10.3.\n3. From the start: −20.6 + 10.3 = **−10.3**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Twice as far",
+      "text": "C lies between A and B. It is twice as far from A as from B. A is −15.5, and B is 20.5. Where is C?\n1. The whole way from A to B is 15.5 + 20.5 = 36.\n2. It has 3 equal parts: 2 parts from A to C and 1 part from C to B. One part is 36 ÷ 3 = 12.\n3. C is 2 parts from A: −15.5 + 24 = **8.5**.\nCheck: from C to B it is 20.5 − 8.5 = 12. That is half of 24.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "|a + b| is not the distance. For −20.6 and 10.3 it would be 10.3, and that is too little.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Sketch a number line with 0. If 0 lies between the points, the distance is greater than both distances from 0.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Distance = |a − b|.\n- 0 in between: add the distances from 0. The same side: subtract them.\n- For a part of the way, find the whole way first.",
+      "kind": "sum"
     }
   ],
   "sets": [

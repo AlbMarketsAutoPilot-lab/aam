@@ -6,12 +6,53 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "How wrong is it?",
-      "text": "The error is the difference between the measured or estimated value and the real one. It does not matter which one is greater. The percent error compares the error with the real value: divide the error by the real value and write it as a percent. A small error can be a great percent if the thing itself is small. If the percent error is known, take that percent of the real value to see how far the measured one can be away. For an area, compare the two areas."
+      "heading": "How good is a guess?",
+      "text": "Nobody measures perfectly. The **error** is the difference between the guess and the real value. The **percent error** compares it with the real value:\npercent error = error ÷ real value"
     },
     {
-      "heading": "Example",
-      "text": "A guess is 833, and the real value is 800. The error is 33. 33 ÷ 800 = 0.04125, so the percent error is **4.125%**."
+      "heading": "Example 1: A guess that is too high",
+      "text": "The guess is 833 meters, and the real length is 800. The error is 33. 33 ÷ 800 = 0.04125, so the percent error is **4.125%**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A scale",
+      "text": "A bag really weighs 40 kilograms, and the scale shows 39.4. The error is 0.6. 0.6 ÷ 40 = 0.015, so it is **1.5%**. It does not matter that the scale shows too little.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Small things, great percents",
+      "text": "2 centimeters too much on a book of 10 is an error of 20%. 2 centimeters too much on a table of 200 is only 1%.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: What can the scale show?",
+      "text": "The percent error is at most 4%, and a box weighs 200 kilograms. 4% of 200 is 8. So the scale can show any weight from 192 to 208 kilograms.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: An area",
+      "text": "The side of a square is 100 centimeters, but Lea measures 90. The real area is 10,000, and the wrong one is 8,100. The error is 1,900, and that is 19%. The error of the side is only 10%.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Two guesses for one thing",
+      "text": "Mei guesses that a tower is 387 meters high. That is 14% too low. Sam guesses 477 meters. What is Sam's percent error?\n1. Mei's guess is 86% of the real height: 387 ÷ 0.86 = 450 meters.\n2. Sam's error is 477 − 450 = 27 meters.\n3. 27 ÷ 450 = 0.06, so Sam's percent error is **6%**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Never divide by the guess. The real value is 100%.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Take the percent of the real value. You must get the error back.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Error: the difference, always positive.\n- Percent error = error ÷ real value.\n- A guess that is 14% too low is 86% of the real value.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -149,12 +190,53 @@
   "us": {
     "intro": [
       {
-        "heading": "How wrong is it?",
-        "text": "The error is the difference between the measured or estimated value and the real one. It does not matter which one is greater. The percent error compares the error with the real value: divide the error by the real value and write it as a percent. A small error can be a great percent if the thing itself is small. If the percent error is known, take that percent of the real value to see how far the measured one can be away. For an area, compare the two areas."
+        "heading": "How good is a guess?",
+        "text": "Nobody measures perfectly. The **error** is the difference between the guess and the real value. The **percent error** compares it with the real value:\npercent error = error ÷ real value"
       },
       {
-        "heading": "Example",
-        "text": "A guess is 833, and the real value is 800. The error is 33. 33 ÷ 800 = 0.04125, so the percent error is **4.125%**."
+        "heading": "Example 1: A guess that is too high",
+        "text": "The guess is 833 yards, and the real length is 800. The error is 33. 33 ÷ 800 = 0.04125, so the percent error is **4.125%**.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: A scale",
+        "text": "A bag really weighs 50 pounds, and the scale shows 49.1. The error is 0.9. 0.9 ÷ 50 = 0.018, so it is **1.8%**. It does not matter that the scale shows too little.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: Small things, great percents",
+        "text": "2 inches too much on a book of 10 is an error of 20%. 2 inches too much on a table of 200 is only 1%.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: What can the scale show?",
+        "text": "The percent error is at most 4%, and a box weighs 300 pounds. 4% of 300 is 12. So the scale can show any weight from 288 to 312 pounds.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: An area",
+        "text": "The side of a square is 100 inches, but Lea measures 90. The real area is 10,000, and the wrong one is 8,100. The error is 1,900, and that is 19%. The error of the side is only 10%.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 6: Two guesses for one thing",
+        "text": "Mei guesses that a tower is 473 feet high. That is 14% too low. Sam guesses 583 feet. What is Sam's percent error?\n1. Mei's guess is 86% of the real height: 473 ÷ 0.86 = 550 feet.\n2. Sam's error is 583 − 550 = 33 feet.\n3. 33 ÷ 550 = 0.06, so Sam's percent error is **6%**.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "Never divide by the guess. The real value is 100%.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Take the percent of the real value. You must get the error back.",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Error: the difference, always positive.\n- Percent error = error ÷ real value.\n- A guess that is 14% too low is 86% of the real value.",
+        "kind": "sum"
       }
     ],
     "sets": [

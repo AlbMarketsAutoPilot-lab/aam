@@ -93,7 +93,7 @@ export function checkT2(q0: Question, id: string): boolean | null {
     if (/^Machine A/.test(s)) { const d = n[0] / n[1] - 60 / n[2]; return pred((o) => { const m = /^Machine ([AB]), by (\d+) per minute$/.exec(o)!; return near(m[1] === "A" ? d : -d, +m[2]); }); }
     if (/people per square/.test(s)) return best((o) => { const v = nums(o); return v[0] / v[1]; }, /fewest/.test(s));
     if (/plan A/.test(s)) return val(n[1] / (n[0] - n[2]));
-    if (/ walks /.test(s)) { const t = (n[3] / n[0]) * n[1]; return val(n[3] - (t / n[2]) * n[0]); }
+    if (/ (walks|runs) \d+ \w+ in \d+ minutes, and/.test(s)) { const t = (n[3] / n[0]) * n[1]; return val(n[3] - (t / n[2]) * n[0]); }
   }
   if (c === "2.1.4") {
     if (/ needs .* for .*\. (How|There)/.test(s)) return val((n[0] * n[2]) / n[1]);
@@ -178,7 +178,7 @@ export function checkT2(q0: Question, id: string): boolean | null {
     const p = col(tab!), k = ratio(p); expect(Number.isNaN(k)).toBe(false);
     if (/Write the equation|goes on/.test(s)) return G(/y = ([\d.]+)\?/) ? val(+g[0] / k) : (G(/x = ([\d.]+)\?/), val(+g[0] * k));
     let a = "x", b = "y";
-    if (G(/^(\w) are the (\w+), (\w) the (\w+)\./)) { expect([g[1], g[3]]).toEqual(tab!.heads.map((h) => h.toLowerCase())); [a, b] = [g[0], g[2]]; } else if (G(/gives the (\w+) (\w) for (\w) (\w+)\?/)) { expect([g[3], g[0]]).toEqual(tab!.heads.map((h) => h.toLowerCase())); [a, b] = [g[2], g[1]]; }
+    if (G(/^(\w) (\w+) belong to (\w) (\w+)\./)) { expect([g[1], g[3]]).toEqual(tab!.heads.map((h) => h.toLowerCase())); [a, b] = [g[0], g[2]]; } else if (G(/gives the (\w+) (\w) for (\w) (\w+)\?/)) { expect([g[3], g[0]]).toEqual(tab!.heads.map((h) => h.toLowerCase())); [a, b] = [g[2], g[1]]; }
     return pred((o) => { const f = eqn(o, a, b); return p.every(([x, y]) => near(solveY(f, x), y, 1e-6)); });
   }
   if (c === "2.5.1") {
@@ -200,7 +200,7 @@ export function checkT2(q0: Question, id: string): boolean | null {
     if (q.optionPics) { const m = /(?:k|y) = ([\d.]+)(?:x|\?)/.exec(s)!, k = +m[1]; return pred((o) => { const l = opl(o); return propP(l) && near(l[1][1] / l[1][0], k); }); }
     const L = pl!.lns!, m = /line ([AB])\?/.exec(s), l = m ? L.find((x) => x.n === m[1])!.p : L[0].p; expect(propP(l)).toBe(true); let k = l[1][1] / l[1][0], a = "x", b = "y";
     if (/twice|half|3 times/.test(s)) k *= /twice/.test(s) ? 2 : /half/.test(s) ? 0.5 : 3; else if (G(/that is ([\d.]+) (?:greater|more)/)) k += +g[0];
-    if (G(/gives the \w+ (\w) for (\w) /)) [a, b] = [g[1], g[0]]; else if (G(/^(\w) are the \w+, (\w) the/)) [a, b] = [g[0], g[1]];
+    if (G(/gives the \w+ (\w) for (\w) /)) [a, b] = [g[1], g[0]]; else if (G(/^(\w) \w+ belong to (\w) /)) [a, b] = [g[0], g[1]];
     if (pl!.xl) expect([pl!.xl, pl!.yl]).toEqual([a, b]);
     return pred((o) => near(constOf(o, a, b), k));
   }

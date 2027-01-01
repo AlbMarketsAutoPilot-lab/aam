@@ -7,11 +7,52 @@
   "intro": [
     {
       "heading": "Simplify before you multiply",
-      "text": "Decide on the sign first. Then multiply numerator by numerator and denominator by denominator. It is easier if you first divide a numerator and a denominator by a common factor. Write mixed numbers as improper fractions. In a power of a fraction, both the numerator and the denominator are repeated factors. For a missing factor, divide the product by the known factor. Multiply before you add or subtract."
+      "text": "Decide on the sign first. Then multiply numerator by numerator and denominator by denominator. It is easier if you first divide a numerator and a denominator by a common factor."
     },
     {
-      "heading": "Example",
-      "text": "−14/11 × (−11/28): 11 cancels, and 14/28 is 1/2. Two negative factors make a positive product: **1/2**."
+      "heading": "Example 1: Simplify first",
+      "text": "−14/11 × (−11/28): 11 is above and below, so it cancels. 14 goes into 28 twice. So 1/2 is left. Two negative factors make a positive product: **1/2**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Mixed numbers",
+      "text": "−10 1/2 × 1 1/7 = −21/2 × 8/7. Simplify: 21 ÷ 7 = 3, and 8 ÷ 2 = 4. The product is **−12**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Powers",
+      "text": "(−2/7)³ means three factors: −2/7 × (−2/7) × (−2/7). Three negative factors make the product negative: **−8/343**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Multiply before you add",
+      "text": "−1/7 × (−1/2) − (−3/14): first the product: 1/14. Then 1/14 + 3/14 = 4/14 = **2/7**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A missing factor",
+      "text": "−5/11 × n = 10/33. Divide the product by the known factor: multiply by the reciprocal. 10/33 × (−11/5) = **−2/3**. The reciprocal of −5/11 is −11/5. It keeps the sign.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: First the number, then its square",
+      "text": "−7/8 × a = 7/10. What is a × a?\n1. a = 7/10 × (−8/7) = −8/10 = −4/5.\n2. a × a = −4/5 × (−4/5) = **16/25**.\nThe product of a number with itself is never negative.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "You may only cancel a factor above with a factor below. Two numerators do not cancel.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put the factor back: −7/8 × (−4/5) = 28/40, and that is 7/10. It fits.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- First the sign, then simplify, then multiply.\n- The reciprocal keeps the sign.\n- An odd power of a negative fraction is negative, and an even power is positive.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -20,128 +61,128 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "Work out 1/4 × (−2/3).",
-          "answer": "−1/6",
+          "question": "Find 7/10 × (−3/7).",
+          "answer": "−3/10",
           "wrong": [
             {
-              "option": "1/6",
-              "text": "An odd count of negative factors makes the product negative. One negative number makes the product negative: 1/4 × 2/3 = 1/6, so the product is −1/6."
+              "option": "3/10",
+              "text": "An odd count of negative factors makes the product negative. One negative number makes the product negative: 7/10 × 3/7 = 3/10, so the product is −3/10."
             },
             {
-              "option": "−3/8",
-              "text": "That turns the second fraction around. One negative number makes the product negative: 1/4 × 2/3 = 1/6, so the product is −1/6."
+              "option": "19/70",
+              "text": "That adds the numbers instead of multiplying them. One negative number makes the product negative: 7/10 × 3/7 = 3/10, so the product is −3/10."
             },
             {
-              "option": "0",
-              "text": "That is 1/6 too much. One negative number makes the product negative: 1/4 × 2/3 = 1/6, so the product is −1/6."
+              "option": "−1/7",
+              "text": "That adds the numerators. One negative number makes the product negative: 7/10 × 3/7 = 3/10, so the product is −3/10."
             }
           ],
-          "right": "−1/6. One negative number makes the product negative: 1/4 × 2/3 = 1/6, so the product is −1/6."
+          "right": "−3/10. One negative number makes the product negative: 7/10 × 3/7 = 3/10, so the product is −3/10."
         },
         {
           "level": "easy",
           "points": 1,
-          "question": "What is −7/10 × (−3/7)?",
-          "answer": "3/10",
+          "question": "Work out −5/8 × (−4/7).",
+          "answer": "5/14",
           "wrong": [
             {
-              "option": "−3/10",
-              "text": "An even count of negative factors makes the product positive. Two negative numbers make the product positive: 7/10 × 3/7 = 3/10."
+              "option": "−5/14",
+              "text": "An even count of negative factors makes the product positive. Two negative numbers make the product positive: 5/8 × 4/7 = 5/14."
             },
             {
-              "option": "1/7",
-              "text": "That adds the numerators. Two negative numbers make the product positive: 7/10 × 3/7 = 3/10."
+              "option": "1 11/56",
+              "text": "That adds instead of multiplying. Two negative numbers make the product positive: 5/8 × 4/7 = 5/14."
             },
             {
-              "option": "−1 9/70",
-              "text": "That adds the numbers instead of multiplying them. Two negative numbers make the product positive: 7/10 × 3/7 = 3/10."
+              "option": "1 3/32",
+              "text": "That turns the second fraction around. Two negative numbers make the product positive: 5/8 × 4/7 = 5/14."
             }
           ],
-          "right": "3/10. Two negative numbers make the product positive: 7/10 × 3/7 = 3/10."
+          "right": "5/14. Two negative numbers make the product positive: 5/8 × 4/7 = 5/14."
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "Work out 1 2/3 × (−4 3/4).",
-          "answer": "−7 11/12",
+          "question": "Find −3 3/5 × (−4 1/2).",
+          "answer": "16 1/5",
           "wrong": [
             {
-              "option": "7 11/12",
-              "text": "An odd count of negative factors makes the product negative. One negative number makes the product negative: 1 2/3 × 4 3/4 = 7 11/12, so the product is −7 11/12."
+              "option": "−16 1/5",
+              "text": "An even count of negative factors makes the product positive. Two negative numbers make the product positive: 3 3/5 × 4 1/2 = 16 1/5."
             },
             {
-              "option": "−8",
-              "text": "That is 1/12 too little. One negative number makes the product negative: 1 2/3 × 4 3/4 = 7 11/12, so the product is −7 11/12."
+              "option": "12",
+              "text": "That leaves out the fractions. Two negative numbers make the product positive: 3 3/5 × 4 1/2 = 16 1/5."
             },
             {
-              "option": "−3 1/12",
-              "text": "That adds the numbers instead of multiplying them. One negative number makes the product negative: 1 2/3 × 4 3/4 = 7 11/12, so the product is −7 11/12."
+              "option": "12 3/10",
+              "text": "That multiplies only the wholes together and the fractions together. Two negative numbers make the product positive: 3 3/5 × 4 1/2 = 16 1/5."
             }
           ],
-          "right": "−7 11/12. One negative number makes the product negative: 1 2/3 × 4 3/4 = 7 11/12, so the product is −7 11/12."
+          "right": "16 1/5. Two negative numbers make the product positive: 3 3/5 × 4 1/2 = 16 1/5."
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "Which number x makes −2/5 × x = 1/4 true?",
-          "answer": "−5/8",
+          "question": "Which number m makes 2/3 × m = −1/9 true?",
+          "answer": "−1/6",
           "wrong": [
             {
-              "option": "5/8",
-              "text": "Check the signs: put the number into the equation. 1/4 ÷ (−2/5) = −5/8. Check: −2/5 × (−5/8) = 1/4."
+              "option": "1/6",
+              "text": "Check the signs: put the number into the equation. −1/9 ÷ 2/3 = −1/6. Check: 2/3 × (−1/6) = −1/9."
             },
             {
-              "option": "13/20",
-              "text": "Divide by −2/5, do not subtract it. 1/4 ÷ (−2/5) = −5/8. Check: −2/5 × (−5/8) = 1/4."
+              "option": "−2/27",
+              "text": "Divide by 2/3, do not multiply. −1/9 ÷ 2/3 = −1/6. Check: 2/3 × (−1/6) = −1/9."
             },
             {
-              "option": "−1/10",
-              "text": "Divide by −2/5, do not multiply. 1/4 ÷ (−2/5) = −5/8. Check: −2/5 × (−5/8) = 1/4."
+              "option": "0",
+              "text": "That is 1/6 too much. −1/9 ÷ 2/3 = −1/6. Check: 2/3 × (−1/6) = −1/9."
             }
           ],
-          "right": "−5/8. 1/4 ÷ (−2/5) = −5/8. Check: −2/5 × (−5/8) = 1/4."
+          "right": "−1/6. −1/9 ÷ 2/3 = −1/6. Check: 2/3 × (−1/6) = −1/9."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "Work out −(1 1/3)⁴.",
-          "answer": "−3 13/81",
+          "question": "What is (−3/4)³?",
+          "answer": "−27/64",
           "wrong": [
             {
-              "option": "3 13/81",
-              "text": "The minus sign stands outside the parentheses: take the opposite at the end. 4/3 × 4/3 × 4/3 × 4/3 = 3 13/81, and the sign is negative."
+              "option": "27/64",
+              "text": "3 negative factors make the product negative. 3/4 × 3/4 × 3/4 = 27/64, and the sign is negative."
             },
             {
-              "option": "−3 4/27",
-              "text": "That is 1/81 too much. 4/3 × 4/3 × 4/3 × 4/3 = 3 13/81, and the sign is negative."
+              "option": "−2 1/4",
+              "text": "The denominator is a factor 3 times, not times 3. 3/4 × 3/4 × 3/4 = 27/64, and the sign is negative."
             },
             {
-              "option": "−5 1/3",
-              "text": "An exponent counts equal factors; it is not a factor. 4/3 × 4/3 × 4/3 × 4/3 = 3 13/81, and the sign is negative."
+              "option": "−13/32",
+              "text": "That is 1/64 too much. 3/4 × 3/4 × 3/4 = 27/64, and the sign is negative."
             }
           ],
-          "right": "−3 13/81. 4/3 × 4/3 × 4/3 × 4/3 = 3 13/81, and the sign is negative."
+          "right": "−27/64. 3/4 × 3/4 × 3/4 = 27/64, and the sign is negative."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "Work out −1/3 × (−1/4) − 3/4.",
-          "answer": "−2/3",
+          "question": "What is −2/3 × (−3/4) + 3/10?",
+          "answer": "4/5",
           "wrong": [
             {
-              "option": "2/3",
-              "text": "The number is right, but its sign is wrong. −1/3 × (−1/4) = 1/12, and 1/12 − 3/4 = −2/3."
+              "option": "−4/5",
+              "text": "The number is right, but its sign is wrong. −2/3 × (−3/4) = 1/2, and 1/2 + 3/10 = 4/5."
             },
             {
-              "option": "−5/6",
-              "text": "Check the sign of the product. −1/3 × (−1/4) = 1/12, and 1/12 − 3/4 = −2/3."
+              "option": "3/10",
+              "text": "Multiply before you add or subtract. −2/3 × (−3/4) = 1/2, and 1/2 + 3/10 = 4/5."
             },
             {
-              "option": "−1",
-              "text": "That is 1/3 too little. −1/3 × (−1/4) = 1/12, and 1/12 − 3/4 = −2/3."
+              "option": "1/5",
+              "text": "The last step is an addition. −2/3 × (−3/4) = 1/2, and 1/2 + 3/10 = 4/5."
             }
           ],
-          "right": "−2/3. −1/3 × (−1/4) = 1/12, and 1/12 − 3/4 = −2/3."
+          "right": "4/5. −2/3 × (−3/4) = 1/2, and 1/2 + 3/10 = 4/5."
         }
       ]
     }

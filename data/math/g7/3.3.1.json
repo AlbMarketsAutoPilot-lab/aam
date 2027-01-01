@@ -6,12 +6,53 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Write the percent equation",
-      "text": "Part = percent × whole. Read the story and decide what each number is. The whole is what the percent is taken of; it stands after the word \"of\". Put a letter where a number is missing and write the percent as a decimal. If the whole is missing, divide the part by the decimal. If the percent is missing, divide the part by the whole. If only the rest is given, subtract the known percents from 100% first, to see which percent belongs to it."
+      "heading": "From a story to an equation",
+      "text": "In every percent story there are a part, a percent and a whole: **part = percent × whole**. Put a letter for the number that is missing."
     },
     {
-      "heading": "Example",
-      "text": "1,404 of the fans, or 39%, are teens. 1,404 = 0.39n, so n = 1,404 ÷ 0.39 = **3,600**."
+      "heading": "Example 1: The whole is missing",
+      "text": "1,404 fans in a hall, or 39% of all, are teens. 1,404 = 0.39n, so n = 1,404 ÷ 0.39 = **3,600** fans.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: The percent is missing",
+      "text": "A player hits 1,083 of 1,900 throws. d = 1,083 ÷ 1,900 = 0.57, and that is **57%**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Dollars",
+      "text": "A company spends 1.5% of its income on paper. That is $615. 0.015n = $615, so n = $615 ÷ 0.015 = **$41,000**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: The percent of the last group",
+      "text": "In a zoo, 48% of the animals are birds and 22% are fish. The other 1,500 are mammals. 100% − 48% − 22% = 30%. So 0.3n = 1,500, and n = 5,000 animals. The birds are 48% of 5,000: **2,400**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: More than 100%",
+      "text": "This year 6,210 guests come. That is 115% of last year's number. n = 6,210 ÷ 1.15 = 5,400. So there are 6,210 − 5,400 = **810** more than last year.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A percent of the rest",
+      "text": "28% of the students of a big school walk. 25% of the others come by bike, and the last 2,160 take the bus. How many students are there?\n1. The others are 100% − 28% = 72% of all.\n2. 25% of them come by bike, so 75% of them take the bus. 0.75 × 72% = 54% of all.\n3. 0.54n = 2,160, so n = 2,160 ÷ 0.54 = **4,000** students.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "In Example 6, 28% and 25% cannot be added. The 25% belong to the others only.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put your number into the story and go through it once more. Do you get the numbers that are given?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- The whole stands after the word \"of\".\n- Whole missing: divide the part by the decimal.\n- If only the rest is known, find its percent first.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -83,7 +124,7 @@
         {
           "level": "medium",
           "points": 3,
-          "question": "A family pays 32.5% of its income for rent. That is $2,340. What is its income for the same time?",
+          "question": "A family saves 32.5% of its income. That is $2,340. What is its income for the same time?",
           "answer": "$7,200",
           "wrong": [
             {

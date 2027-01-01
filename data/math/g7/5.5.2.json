@@ -6,12 +6,71 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Turn the sign, then draw",
-      "text": "Get the letter alone by multiplying or dividing both sides. If you multiply or divide by a negative number, turn the sign around. Only then draw the graph, from the last line and not from the first one. An open circle leaves the number out, a closed one takes it in. The arrow goes to the right for greater numbers and to the left for lesser ones. Test a number under the arrow in the first inequality: it must make it true."
+      "heading": "Draw the last line",
+      "text": "1. Get the letter alone: multiply or divide both sides.\n2. If you do it with a negative number, turn the sign around.\n3. Draw the graph of the **last** line."
     },
     {
-      "heading": "Example",
-      "text": "−5x ≤ 100: divide by −5, so **x ≥ −20**. Closed circle at −20, arrow to the right."
+      "heading": "Example 1: It turns",
+      "text": "−5x ≤ 100. Divide by −5 and turn the sign around: **x ≥ −20**. Closed circle at −20, arrow to the right.",
+      "kind": "example",
+      "pic": {
+        "kind": "ray",
+        "lo": -23,
+        "hi": -17,
+        "lab": 2,
+        "at": -20,
+        "open": false,
+        "dir": 1
+      }
+    },
+    {
+      "heading": "Example 2: It stays",
+      "text": "15n < −180. Divide by 15: n < −12. Open circle at −12, arrow to the left.",
+      "kind": "example",
+      "pic": {
+        "kind": "ray",
+        "lo": -15,
+        "hi": -9,
+        "lab": 2,
+        "at": -12,
+        "open": true,
+        "dir": -1
+      }
+    },
+    {
+      "heading": "Example 3: Multiply",
+      "text": "y ÷ (−11) > 2. Multiply by −11: y < −22. Open circle at −22, arrow to the left.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Between two integers",
+      "text": "−14t ≥ −91. Divide by −14: t ≤ 6 1/2. The closed circle stands halfway between 6 and 7.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Which inequality?",
+      "text": "A graph has an open circle at 15 and an arrow to the right: x > 15. Does −13x < −195 belong to it? Divide by −13 and turn the sign: x > 15. Yes. And 13x < 195 gives x < 15. No.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: The number at the letter is missing",
+      "text": "The graph shows the solutions of kx ≤ −90. It has a closed circle at 18 and an arrow to the right. Which number is k?\n1. At the circle, both sides are equal: k × 18 = −90. So k = −5.\n2. Test the arrow: −5x ≤ −90 gives x ≥ 18. The sign turns, and the arrow goes to the right. It fits: **k = −5**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The sign in the first inequality does not show the side of the arrow. In −5x ≤ 100, you see ≤, but the arrow goes to the right.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Take a number under the arrow. Put it into the first inequality. It must be true.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Solve first, and draw then.\n- Negative factor or divisor: the sign turns around.\n- At the circle, both sides of the inequality are equal.",
+      "kind": "sum"
     }
   ],
   "sets": [

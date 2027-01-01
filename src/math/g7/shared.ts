@@ -17,7 +17,7 @@ export { type Cand, cm, D, form, gcd, type Gen, I, NB, type R, re, type RC, S, t
 export { dec, M, nb, tq } from "../g6/expr";
 export { alt } from "../g6/shared";
 
-const C = (id: string, intro: GkChapter["intro"], quiz: GkChapter["quiz"]): GkChapter => ({ ...C6(id, intro, quiz), id: `g7-${id}` });
+export const C = (id: string, intro: GkChapter["intro"], quiz: GkChapter["quiz"]): GkChapter => ({ ...C6(id, intro, quiz), id: `g7-${id}` });
 export const makers = <T extends string>(quiz: Record<T, GkChapter["quiz"]>, intro: Record<T, IntroPart[]>) => makers6(quiz, intro, C);
 
 // ---- texts: amounts stay beside their units, 1 has the singular, short expressions stay on one line ----

@@ -6,12 +6,48 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Can it be a fraction?",
-      "text": "A rational number can be written as a fraction of two integers. Integers are rational, and so are all decimals that end: read the digits as tenths or hundredths. A decimal that goes on forever is rational only if the same group of digits repeats. You get it when you divide the numerator by the denominator. Decimals that never end and never repeat, such as π, are not rational. A fraction repeats if its denominator, in simplest form, has a prime factor other than 2 and 5."
+      "heading": "What is a rational number?",
+      "text": "A number is **rational** if you can write it as a fraction of two integers. The word comes from \"ratio\". Integers are rational: −7 = −7/1. Decimals that end are rational: 0.49 = 49/100.\nWhen you divide two integers, the decimal ends or the same digits repeat forever. So repeating decimals are rational, too. Decimals that never end and never repeat are **not rational**. A famous one is π = 3.14159…"
     },
     {
-      "heading": "Example",
-      "text": "8/27 = 0.296296…: the digits 296 repeat, and 27 has the prime factor 3. But 0.90900900090000… has no group that repeats, so it is **not rational**."
+      "heading": "Example 1: Divide until the digits repeat",
+      "text": "8 ÷ 27 = 0.296296296… The group 296 repeats forever. So 8/27 is a **repeating decimal**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A pattern is not enough",
+      "text": "0.90900900090000… has a pattern: each time there is one more zero. But no group of digits repeats in the same way. So this number is not rational.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Which fraction repeats?",
+      "text": "Look at the denominator in simplest form. 7/90 repeats, because 90 has the prime factor 3. But 9/90 is 1/10, and that is 0.1: it ends.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: From a decimal to a quotient",
+      "text": "−10.5 has tenths: −105/10. Divide both numbers by 5: **−21/2**. So −10.5 is the quotient of −21 and 2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A repeating decimal as a fraction",
+      "text": "Ninths and ninety-ninths help you:\n- 1/9 = 0.111…, so 0.555… = 5/9.\n- 1/99 = 0.0101…, so 0.6161… = 61/99.\nWhich fraction is equal to 7.0606…?\n1. 0.0606… is 6/99. In simplest form that is 2/33.\n2. So the number is 7 2/33.\n3. As one fraction: 7 × 33 + 2 = 233, so it is **233/33**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "0.6161… is a little more than 0.61. So it is not 61/100.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Divide the numerator by the denominator. You must get the decimal back.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Rational means: a fraction of two integers.\n- Decimals that end or repeat are rational.\n- Decimals that never end and never repeat are not rational.\n- One repeating digit: ninths. A group of two: ninety-ninths.",
+      "kind": "sum"
     }
   ],
   "sets": [

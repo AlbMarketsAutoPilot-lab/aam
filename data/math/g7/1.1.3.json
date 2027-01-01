@@ -6,12 +6,48 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "What does 0 mean here?",
-      "text": "Integers count in two directions from 0. So first ask what 0 stands for: par in golf, the lobby, or the moment when something starts. Below it, before it or under par is negative. On a number line, less means farther to the left. For negative integers, the one farther from 0 is less, and its opposite is greater. When you count floors or numbers from a negative to a positive one, 0 counts, too."
+      "heading": "What does 0 stand for?",
+      "text": "Integers count in two directions from 0. So first ask what 0 means in the story. In golf, 0 is par. In a building, it is the ground floor or the lobby. For a rocket, it is the moment when it lifts off. Everything below it or before it is negative.\nOn a number line, less means farther to the left. So −950 is less than −940, although 950 looks greater."
     },
     {
-      "heading": "Example",
-      "text": "A mine has levels from −950 to 0. There are 950 levels below the ground, and level 0 makes one more: **951**. Level −950 is lower than level −940."
+      "heading": "Example 1: Golf",
+      "text": "In golf, the lowest score wins. Four players have the scores +30, −20, 0 and −25. The lowest number is −25, because it is the farthest to the left. This player wins.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Less than an opposite",
+      "text": "Which integer is 40 less than the opposite of −500? The opposite of −500 is 500. And 40 less is 500 − 40 = **460**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: How many levels?",
+      "text": "A mine has levels from −950 up to 0. There are 950 levels below 0, and level 0 makes one more: 951 levels.\nIf a building goes from −10 to 100, count three groups: 10 floors below 0, floor 0, and 100 floors above it. That makes 10 + 1 + 100 = **111**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Before and after",
+      "text": "A show starts at time 0. The doors open at −600 seconds, and the first song ends 850 seconds after that. From −600 to 0 it takes 600 seconds, and 850 − 600 = 250 seconds are left. So the song ends at 250 seconds.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Find the top floor first",
+      "text": "A building has 130 floors, numbered without a gap, from −9 to the top. The elevator starts at the top floor and goes 125 floors down. Where does it stop?\n1. Below 0 are 9 floors, and floor 0 is one more. So 130 − 9 − 1 = 120 floors are above 0. The top floor is 120.\n2. 120 floors down lead to floor 0.\n3. 125 − 120 = 5 more floors lead to floor −5.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Two negative numbers turn the order around: if m < n and both are negative, then m is farther from 0. So |m| > |n|.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Count a small example with your fingers: from −2 to 3 there are the floors −2, −1, 0, 1, 2, 3. That is 2 + 1 + 3, and not 2 + 3.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- First find out what 0 stands for.\n- Less means farther to the left, also for negative numbers.\n- From a negative to a positive number, 0 counts, too.",
+      "kind": "sum"
     }
   ],
   "sets": [

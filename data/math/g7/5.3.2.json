@@ -6,12 +6,53 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Every line follows",
-      "text": "A solution is a chain of equations that all have the same solution. From one line to the next, the same thing is done to both sides. To fill a gap, look at the line before it and the line after it, and ask what was done. If parentheses are expanded, every term gets the factor. If you know the solution, you can put it into any line and check it. A mistake in one line goes on in all the lines after it, so look for the first line that does not fit."
+      "heading": "A chain of equations",
+      "text": "A solution is a chain of equations. All of them have the **same solution**. From one line to the next, the same thing is done to both sides."
     },
     {
-      "heading": "Example",
-      "text": "50x + 80 = 430; 50x = ___; x = 7. Subtract 80 from both sides: the gap is **350**."
+      "heading": "Example 1: A gap in the chain",
+      "text": "50x + 80 = 430; 50x = ___; x = 7. From the first line to the second, 80 is subtracted: the gap is **350**. From the third line, you get the same: 50 × 7 = 350.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: What was done?",
+      "text": "From −25n = 200 to n = −8: both sides were divided by −25. From k − 110 = 30 to k = 140: 110 was added on both sides.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Expand",
+      "text": "−20(m + 9) = 60; −20m + ___ = 60. Every term gets the factor: −20 × 9 = **−180**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: The first mistake",
+      "text": "Ana solves 12(y − 5) = 36.\n- Step 1: 12y − 60 = 36\n- Step 2: 12y = −24\n- Step 3: y = −2\nStep 2 is wrong: 60 must be added, and that gives 96. Step 3 follows from the wrong line, but the first mistake is in Step 2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Use the solution",
+      "text": "15t + ___ = −10; 15t = −30; t = −2. The sum −30 + ___ must be −10. So the gap is 20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: The factor is missing",
+      "text": "a(x − 7) = 60 becomes ax − 84 = 60. Which number is x?\n1. Expand the first line: a × x − a × 7. So a × 7 = 84, and a = 12.\n2. Put it into the second line: 12x − 84 = 60.\n3. Add 84: 12x = 144. Divide by 12: **x = 12**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A mistake in one line goes on in all lines after it. So always look for the **first** line that does not fit.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put the solution into every line of the chain. It must fit each one.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Both sides get the same step.\n- For a gap, look at the line before and at the line after it.\n- When you expand, every term gets the factor.",
+      "kind": "sum"
     }
   ],
   "sets": [

@@ -6,12 +6,53 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Back to the start",
-      "text": "Here you know the number after a change and look for the one before. The number before is always 100%. After an increase, the new number is more than 100% of it, after a decrease less than 100%. Write this percent as a decimal and divide by it. Never take the percent of the new number: it was taken from the old one. If you know only the change, divide it by its percent. After two changes, go back one step at a time, the last one first."
+      "heading": "How many were there before?",
+      "text": "You know the number **after** a change and look for the number before. The number before is 100%.\n- After an increase of 28%, the new number is 128% of it.\n- After a decrease of 28%, the new number is 72% of it.\nWrite this percent as a decimal and **divide**."
     },
     {
-      "heading": "Example",
-      "text": "After an increase of 28%, there are 8,960 birds. 8,960 ÷ 1.28 = 7,000, so there were **7,000 birds**."
+      "heading": "Example 1: After an increase",
+      "text": "After an increase of 28%, there are 8,960 birds. 8,960 ÷ 1.28 = **7,000** birds before.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: After a decrease",
+      "text": "A store sold 35% of its pens and has 2,600 left. 65% are left. 2,600 ÷ 0.65 = **4,000** pens before.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The equation",
+      "text": "The number of bikes fell by 15% to 5,100. So 85% of the old number n is 5,100: 0.85n = 5,100, and n = 6,000.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Only the change is known",
+      "text": "The number of trees fell by 30%. That was 1,500 trees fewer. 1,500 are 30%, so before there were 1,500 ÷ 0.3 = 5,000. Now there are 5,000 − 1,500 = 3,500.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Two changes, one step at a time",
+      "text": "A club grew by 25% in the first year and lost 20% in the second. Now it has 4,000 members. Go back from the end: 4,000 ÷ 0.8 = 5,000, and 5,000 ÷ 1.25 = 4,000. So it is as large as at the start.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Only the difference is known",
+      "text": "An app gained 40% new users in May and lost 15% of all its users in June. Now it has 950 more users than at the start. How many were there at the start?\n1. Multiply the factors: 1.4 × 0.85 = 1.19. So now there are 119% of the first number.\n2. The 950 users more are 19%.\n3. 950 ÷ 0.19 = **5,000** users at the start.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not take 28% away from 8,960. The 28% were a percent of the old number, not of the new one.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Start with your number and make the change. You must get the number of the story.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Before = after ÷ (1 + percent), or after ÷ (1 − percent).\n- If only the change is known, divide it by its percent.\n- Two changes: multiply the factors, or go back one step at a time.",
+      "kind": "sum"
     }
   ],
   "sets": [

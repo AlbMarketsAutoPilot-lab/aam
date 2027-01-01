@@ -7,11 +7,52 @@
   "intro": [
     {
       "heading": "Does it go in?",
-      "text": "A factor of a term goes into it without a remainder. Check two things: the number must go into the number, and each letter must be in the term often enough. So 1, single letters, and products of them can be factors. A sum has factors too: a number is a factor of a sum if it goes into every term. If you write the sum as a number times parentheses, the sum in the parentheses is also a factor. A letter that is not in every term is not one."
+      "text": "A **factor** of a term goes into it without a remainder. Check two things:\n- Does the number go into the number?\n- Is each letter in the term, and often enough?"
     },
     {
-      "heading": "Example",
-      "text": "100x has the factors 4, 25x and 50, but not 200. **100x + 300 has the factor x + 3.**"
+      "heading": "Example 1: Factors of a term",
+      "text": "100x has the factors 4, 25x and 50. 200 is not a factor, because it is greater than 100. 25x² is not one either, because 100x has only one x.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Two letters",
+      "text": "90xy has the factors 45, 6x, 30y and xy. 7y is not a factor, because 7 does not go into 90.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Common factors",
+      "text": "140m and 210mn: 10, 35 and 70m go into both. 14n goes into 210mn, but not into 140m, because there is no n.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Factors of a sum",
+      "text": "A number is a factor of a sum if it goes into every term. 15x + 300 has the factors 3, 5 and 15. And because 15x + 300 = 15(x + 20), the sum **x + 20** is a factor, too.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Only one of two sums",
+      "text": "Which number goes into 140x + 84, but not into 150x + 90? 4 goes into 140 and 84, but not into 150. So it is 4. The number 2 goes into both sums.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: How many factors?",
+      "text": "Which whole numbers are factors of 220x + 330? How many are there?\n1. Such a number must go into 220 and into 330. So it must go into their greatest common factor, 110.\n2. Find all factors of 110 in pairs: 1 and 110, 2 and 55, 5 and 22, 10 and 11.\n3. These are **8** numbers.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "1 is a factor of everything, and every number is a factor of itself. Do not forget these two when you count.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Divide every term by the factor. If you get a fraction or a letter below the line, it is not a factor.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Number into number, letter into letter.\n- A factor of a sum must go into every term.\n- The sum in the parentheses is a factor, too.\n- All common factors are factors of the greatest one.",
+      "kind": "sum"
     }
   ],
   "sets": [

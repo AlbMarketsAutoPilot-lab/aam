@@ -6,12 +6,53 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Put the number in",
-      "text": "To find the value of an expression, write the number in place of the letter. A letter right after a number means \"times\". If the number is negative, put it in parentheses, so that its sign does not get lost. Then follow the usual order: parentheses first, then multiply, and add or subtract at the end. Subtracting a negative number is the same as adding its opposite. If the factor in front of the letter is negative, a greater number gives a smaller value."
+      "heading": "A number for the letter",
+      "text": "An **expression** such as 4x − 9 has no value yet. It gets one when you know x. Write the number in place of the letter, and work it out. A letter right after a number means \"times\": 4x is 4 × x."
     },
     {
-      "heading": "Example",
-      "text": "60x − 45 for x = −20: 60 × (−20) − 45 = −1,200 − 45 = **−1,245**."
+      "heading": "Example 1: A negative number",
+      "text": "60x − 45 for x = −20. Put −20 in parentheses: 60 × (−20) − 45 = −1,200 − 45 = **−1,245**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: The letter comes second",
+      "text": "50 − 30n for n = 4. Multiply first: 30 × 4 = 120. Then 50 − 120 = **−70**. Do not start with 50 − 30.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Decimals and fractions",
+      "text": "- −5.5a + 1.5 for a = −4: −5.5 × (−4) = 22, and 22 + 1.5 = **23.5**.\n- −2/3 y + 1 1/3 for y = 20: −2/3 × 20 = −13 1/3, and −13 1/3 + 1 1/3 = **−12**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: With parentheses",
+      "text": "−20(m + 5) + 45 for m = −13. First the parentheses: −13 + 5 = −8. Then −20 × (−8) = 160, and 160 + 45 = **205**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The value is known",
+      "text": "The value of −15y + 20 is 95. Which number is y? Go back step by step: −15y is 95 − 20 = 75. So y = 75 ÷ (−15) = −5.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: One number of the expression is covered",
+      "text": "For x = −4, the expression 25x + c has the value 30. What is its value for x = 6?\n1. For x = −4, 25x is −100. So −100 + c = 30, and c = 130.\n2. For x = 6: 25 × 6 + 130 = 150 + 130 = **280**.\nThere is a shorter way: x grows by 10, so the value grows by 25 × 10 = 250. And 30 + 250 = 280.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A minus sign before a negative number: −15 × (−4) is 60, not −60. Put negative numbers in parentheses, and no sign gets lost.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Is the number before the letter negative? Then a greater x gives a smaller value.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Write the number for the letter, in parentheses if it is negative.\n- Parentheses first, then multiply, then add or subtract.\n- If the value is known, go back with the opposite steps.",
+      "kind": "sum"
     }
   ],
   "sets": [

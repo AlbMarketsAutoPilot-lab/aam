@@ -6,12 +6,53 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Rules of a difference",
-      "text": "a − b is the same as a + (−b): only the second number changes its sign. The difference is positive when the first number is greater, and negative when it is less. With two negative numbers it depends on which is farther to the right. If you swap the numbers, the difference changes its sign: b − a = −(a − b). Subtracting a negative number makes a number greater; subtracting a positive one makes it less."
+      "heading": "What a difference tells you",
+      "text": "A difference a − b is the same as the sum a + (−b). From this one rule, all others follow."
     },
     {
-      "heading": "Example",
-      "text": "−640 − 710 = −640 + (−710). And if a − b = −1,350, then b − a = **1,350**. Subtracting −710 from a number makes it 710 greater."
+      "heading": "Example 1: Write it as a sum",
+      "text": "- −640 − 710 = −640 + (−710)\n- −640 − (−710) = −640 + 710\nOnly the second number changes its sign.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Positive or negative?",
+      "text": "A difference is positive when the first number is greater. It is negative when the first number is less.\n- 500 − (−300) is positive, because 500 is greater than −300.\n- −500 − 300 is negative, because −500 is less than 300.\n- −500 − (−300) is negative, because −500 is farther to the left.\nWith two negative numbers, it depends: −300 − (−500) is positive.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Swap the numbers",
+      "text": "If a − b = −1,350, then b − a = **1,350**. Swapping gives the opposite.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Greater or less than before?",
+      "text": "- a − 400 is 400 less than a.\n- a − (−400) is 400 greater than a.\nSo a − b is greater than a when b is negative.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Find the mistake",
+      "text": "Someone writes −640 − (−710) = −1,350. Here −710 was added and not subtracted. The right way: −640 + 710 = **70**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Use one difference twice",
+      "text": "x − y = −900. What is (y − x) − (x − y)?\n1. y − x is the opposite of x − y. So y − x = 900.\n2. Now subtract: 900 − (−900) = 900 + 900 = **1,800**.\nYou never need to know x and y.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Two negative numbers can have a positive difference, a negative difference, or 0. Their signs alone are not enough.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Try small numbers that fit: x = 1 and y = 10 give x − y = −9 and y − x = 9.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- a − b = a + (−b).\n- The first number is greater: positive. The first number is less: negative.\n- b − a = −(a − b).",
+      "kind": "sum"
     }
   ],
   "sets": [

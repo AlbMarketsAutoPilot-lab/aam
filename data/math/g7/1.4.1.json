@@ -6,12 +6,66 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Subtract the other way",
-      "text": "Subtracting goes the opposite way of adding. To subtract a positive number, go to the left. To subtract a negative number, go to the right. In a picture with two arrows, the first one ends at the first number, and the second one takes the other number away. A − B is negative when A is to the left of B. The distance between two points is the absolute value of their difference, so it is never negative."
+      "heading": "Subtracting goes the other way",
+      "text": "To add a positive number, go to the right. Subtracting is the opposite of adding. So:\n- To subtract a positive number, go to the **left**.\n- To subtract a negative number, go to the **right**."
     },
     {
-      "heading": "Example",
-      "text": "300 − (−400): start at 300 and go 400 to the right, to **700**. 300 − 800 goes 800 to the left, to −500."
+      "heading": "Example 1: Subtract a positive number",
+      "text": "300 − 800: start at 300 and go 800 to the left. You pass 0 and stop at **−500**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Subtract a negative number",
+      "text": "300 − (−400): the picture shows it. Start at 300. Subtracting 400 would go to the left, so subtracting −400 goes 400 to the right. You stop at **700**.\nThink of a debt: if somebody takes away your debt of $400, you have $400 more.",
+      "kind": "example",
+      "pic": {
+        "kind": "iline",
+        "lo": -100,
+        "hi": 800,
+        "st": 100,
+        "lab": 4,
+        "pts": [],
+        "jp": [
+          [
+            0,
+            300
+          ],
+          [
+            300,
+            700
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 3: Read a difference",
+      "text": "A is −600 and B is −150. Then A − B = −600 − (−150). Start at −600 and go 150 to the right: **−450**. A difference A − B is negative when A is to the left of B.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: The distance",
+      "text": "How far apart are −600 and 250? The distance is |−600 − 250| = |−850| = **850**. The bars make sure that a distance is never negative.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: From point to point",
+      "text": "A − B = −700, B − C = 250, and C = −100. Where is A?\n1. B − C = 250 means: B is 250 to the right of C. So B is at −100 + 250 = 150.\n2. A − B = −700 means: A is 700 to the left of B. So A is at 150 − 700 = **−550**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "300 − (−400) is not −100. Two signs stand side by side, but they have different jobs: the first one means \"subtract\", and the second one belongs to the number.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Add back: the result plus the number that you subtracted must be the first number. 700 + (−400) = 300. It is right.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Subtract a positive number: go left. Subtract a negative number: go right.\n- A − B is negative when A is to the left of B.\n- The distance of two points is the absolute value of their difference.",
+      "kind": "sum"
     }
   ],
   "sets": [

@@ -277,7 +277,7 @@ export function checkT1(q0: Question): boolean | null {
   if (G(/^(?:Which story fits|For which story do you calculate) (.+)\?$/)) { const { a, op, b } = parts(g[0]); expect(op).toBe("÷"); return pred((o) => { const m = /^A (debt|loss|prize|gain|win|profit) of \$(\d+) is shared equally by (\d+) \w+$/.exec(o); if (!m) { expect(/^\d+ \w+ (?:have|win|lose|make|get) a \w+ of \$\d+ each$/.test(o), o).toBe(true); return false; } return Number(m[2]) * (/debt|loss/.test(m[1]) ? -1 : 1) === a && Number(m[3]) === b; }); }
   if (/deeper every minute/.test(s) && G(/(−[\d.]+) ÷ \((−[\d.]+)\) = (\d+)/)) { const [a, b, c] = g.map(num); expect(near(a / b, c) && n.some((x) => near(x, -b)) && n.filter((x) => near(x, a)).length === 2, s).toBe(true); return is(`It has moved for ${c} minutes`); }
   // several steps
-  if (/^A cake needs/.test(s)) return val(n[1] - n[0] * n[2]);
+  if (/^A pot of soup needs/.test(s)) return val(n[1] - n[0] * n[2]);
   if (/ of juice and fills \d+ jugs/.test(s)) return val(n[0] - n[1] * n[2]);
   if (/^\d+ friends buy tickets for/.test(s)) return val(n[1] + n[2] / n[0]);
   if (/^A ticket costs .* friends each buy one, and they share/.test(s)) return val(n[0] + n[2] / n[1]);

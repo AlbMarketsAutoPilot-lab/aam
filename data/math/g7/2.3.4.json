@@ -6,12 +6,53 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Is it in proportion?",
-      "text": "Two amounts are in proportion when their ratio stays the same. Find the value for one, such as the price of one piece or the speed, for each pair and compare. If both amounts are multiplied by the same number, the ratio stays. If both grow by the same number, it changes. With three amounts, all three must be multiplied by the same number."
+      "heading": "Is the ratio the same?",
+      "text": "Two drinks taste the same if their ratios are equal. Two offers are equally good if their unit prices are equal. So find the value for **one**, and compare."
     },
     {
-      "heading": "Example",
-      "text": "23 seats in 1 row, 69 seats in 3 rows. 69 ÷ 3 = 23, so it is always 23 seats per row, and **the ratios form a proportion**."
+      "heading": "Example 1: Seats in rows",
+      "text": "In one hall, 3 rows have 69 seats. In another hall, 7 rows have 161 seats. 69 ÷ 3 = 23, and 161 ÷ 7 = 23. It is always 23 seats per row, so the ratios form a proportion.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Does it taste the same?",
+      "text": "Drink A has 9 liters of water for 20 spoons of syrup, and drink B has 14 liters for 35 spoons. 9 ÷ 20 = 0.45, and 14 ÷ 35 = 0.4 liters per spoon. The values are not equal, so the drinks do not taste the same.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The same speed?",
+      "text": "A train goes 275 kilometers in 2.5 hours, and another goes 550 kilometers in 5 hours. 275 ÷ 2.5 = 110, and 550 ÷ 5 = 110. Both go **110** kilometers per hour.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Make a picture smaller",
+      "text": "A flag is 90 centimeters long and 60 centimeters wide. Its length is cut by 30 centimeters. That is 1/3 of the length. So 1/3 of the width must be cut, too: 20 centimeters. The new flag is 60 by 40, and 60/40 = 90/60.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Three amounts",
+      "text": "A mix has 10 liters of blue, 4 liters of white and 6 liters of red. In which mix is the color the same? 25 blue, 10 white and 15 red fit: each number is 2.5 times as great. 20 blue, 14 white and 16 red do not fit: 10 was added each time.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Get the same color",
+      "text": "Zoe mixes 10 liters of blue paint with 4 liters of white paint. Ben has mixed 35 liters of blue with 6 liters of white. How much white must Ben add to get the same color?\n1. Zoe takes 10 ÷ 4 = 2.5 liters of blue for 1 liter of white.\n2. For 35 liters of blue, Ben needs 35 ÷ 2.5 = 14 liters of white.\n3. 6 are there already, so 14 − 6 = **8** liters are missing.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The same difference does not mean the same ratio. 10 and 4 have the difference 6, and so have 8 and 2, but the colors are not the same.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Multiply back: value for one × number = amount, for every pair.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Find the value for one in each pair, and compare.\n- All amounts must be multiplied by the same number.\n- Adding the same number to all amounts changes the ratio.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -20,23 +61,23 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "Punch: Mei takes 7.5 liters of water for 6 oranges, and Kai 12 for 16. Do the two ratios form a proportion?",
-          "answer": "No, it is 1.25 and 0.75 liters per orange",
+          "question": "Punch: Mei takes 7.5 liters of water for 6 juice cans, and Kai 12 for 16. Do the two ratios form a proportion?",
+          "answer": "No, it is 1.25 and 0.75 liters per juice can",
           "wrong": [
             {
-              "option": "Yes, both have 1.25 liters per orange",
+              "option": "Yes, both have 1.25 liters per juice can",
               "text": "That is right only for Mei. Mei: 7.5 ÷ 6 = 1.25. Kai: 12 ÷ 16 = 0.75."
             },
             {
-              "option": "No, it is 0.75 and 1.25 liters per orange",
+              "option": "No, it is 0.75 and 1.25 liters per juice can",
               "text": "The two numbers are switched. Mei: 7.5 ÷ 6 = 1.25. Kai: 12 ÷ 16 = 0.75."
             },
             {
-              "option": "Yes, both have 0.75 liters per orange",
+              "option": "Yes, both have 0.75 liters per juice can",
               "text": "That is right only for Kai. Mei: 7.5 ÷ 6 = 1.25. Kai: 12 ÷ 16 = 0.75."
             }
           ],
-          "right": "No, it is 1.25 and 0.75 liters per orange. Mei: 7.5 ÷ 6 = 1.25. Kai: 12 ÷ 16 = 0.75."
+          "right": "No, it is 1.25 and 0.75 liters per juice can. Mei: 7.5 ÷ 6 = 1.25. Kai: 12 ÷ 16 = 0.75."
         },
         {
           "level": "easy",
@@ -149,12 +190,53 @@
   "us": {
     "intro": [
       {
-        "heading": "Is it in proportion?",
-        "text": "Two amounts are in proportion when their ratio stays the same. Find the value for one, such as the price of one piece or the speed, for each pair and compare. If both amounts are multiplied by the same number, the ratio stays. If both grow by the same number, it changes. With three amounts, all three must be multiplied by the same number."
+        "heading": "Is the ratio the same?",
+        "text": "Two drinks taste the same if their ratios are equal. Two offers are equally good if their unit prices are equal. So find the value for **one**, and compare."
       },
       {
-        "heading": "Example",
-        "text": "23 seats in 1 row, 69 seats in 3 rows. 69 ÷ 3 = 23, so it is always 23 seats per row, and **the ratios form a proportion**."
+        "heading": "Example 1: Seats in rows",
+        "text": "In one hall, 3 rows have 69 seats. In another hall, 7 rows have 161 seats. 69 ÷ 3 = 23, and 161 ÷ 7 = 23. It is always 23 seats per row, so the ratios form a proportion.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: Does it taste the same?",
+        "text": "Drink A has 9 cups of water for 20 spoons of syrup, and drink B has 14 cups for 35 spoons. 9 ÷ 20 = 0.45, and 14 ÷ 35 = 0.4 cups per spoon. The values are not equal, so the drinks do not taste the same.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: The same speed?",
+        "text": "A train goes 175 miles in 2.5 hours, and another goes 350 miles in 5 hours. 175 ÷ 2.5 = 70, and 350 ÷ 5 = 70. Both go **70** miles per hour.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: Make a picture smaller",
+        "text": "A flag is 90 inches long and 60 inches wide. Its length is cut by 30 inches. That is 1/3 of the length. So 1/3 of the width must be cut, too: 20 inches. The new flag is 60 by 40, and 60/40 = 90/60.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: Three amounts",
+        "text": "A mix has 10 gallons of blue, 4 gallons of white and 6 gallons of red. In which mix is the color the same? 25 blue, 10 white and 15 red fit: each number is 2.5 times as great. 20 blue, 14 white and 16 red do not fit: 10 was added each time.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 6: Get the same color",
+        "text": "Zoe mixes 10 gallons of blue paint with 4 gallons of white paint. Ben has mixed 35 gallons of blue with 6 gallons of white. How much white must Ben add to get the same color?\n1. Zoe takes 10 ÷ 4 = 2.5 gallons of blue for 1 gallon of white.\n2. For 35 gallons of blue, Ben needs 35 ÷ 2.5 = 14 gallons of white.\n3. 6 are there already, so 14 − 6 = **8** gallons are missing.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "The same difference does not mean the same ratio. 10 and 4 have the difference 6, and so have 8 and 2, but the colors are not the same.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Multiply back: value for one × number = amount, for every pair.",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Find the value for one in each pair, and compare.\n- All amounts must be multiplied by the same number.\n- Adding the same number to all amounts changes the ratio.",
+        "kind": "sum"
       }
     ],
     "sets": [

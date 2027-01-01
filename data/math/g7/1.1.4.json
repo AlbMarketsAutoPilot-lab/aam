@@ -6,12 +6,74 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "From spaces to units",
-      "text": "Sometimes only one integer on a number line is known. Count the spaces from 0 to it and divide: then you know how many units one space has. Now count the spaces to the other point, and multiply. Go to the left for negative integers. Between two points on different sides of 0, add the distances from 0. For the point halfway, take half of the distance and count it from the left point. A distance from a point can go to the left or to the right."
+      "heading": "One known number is enough",
+      "text": "Sometimes a number line shows only 0 and one integer. That is enough to find all the others. Find out how many units one space has. Then count the spaces."
     },
     {
-      "heading": "Example",
-      "text": "5 spaces lead from 0 to 1,000, so one space is **200** units. A point 3 spaces to the left of 0 is at −600. From −600 to 1,000 it is 1,600."
+      "heading": "Example 1: The size of one space",
+      "text": "In the picture, 4 spaces lead from 0 to A, and A is 1,000. So one space is 1,000 ÷ 4 = 250 units. B is 3 spaces to the left of 0. So B is −3 × 250, and that is −750.",
+      "kind": "example",
+      "pic": {
+        "kind": "iline",
+        "lo": -1000,
+        "hi": 1250,
+        "st": 250,
+        "lab": 4,
+        "pts": [
+          [
+            0,
+            ""
+          ],
+          [
+            1000,
+            "A"
+          ],
+          [
+            -750,
+            "B"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: How far apart?",
+      "text": "From B to A there are 7 spaces. 7 × 250 = **1,750** units. You can also add both distances from 0: 750 + 1,000 = 1,750.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Halfway",
+      "text": "Which integer is halfway between −900 and 400?\n1. They are 900 + 400 = 1,300 units apart.\n2. Half of it is 650.\n3. From −900, go 650 to the right: **−250**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Two answers",
+      "text": "A point is 300 units away from −120. It can lie to the left or to the right. To the left, you reach −420. To the right, you first need 120 to get to 0, and 300 − 120 = 180 are left. So it is **−420 or 180**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Three times as far",
+      "text": "0 lies between A and B, A is on the left, and A is 3 times as far from 0 as B. They are 1,200 units apart. The distance has 3 + 1 = 4 equal parts, so one part is 1,200 ÷ 4 = 300. B is at 300, and A is at −900.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: The same step again",
+      "text": "B is halfway between A and C. A is −850, and B is −300. Which integer is C, and which is its opposite?\n1. From A to B it is 850 − 300 = 550 to the right.\n2. From B to C it is 550 again. 300 of them lead to 0, and 550 − 300 = 250 are left. So C is 250.\n3. The opposite of C is **−250**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Count the spaces between the marks, not the marks. From 0 to the 4th mark there are 4 spaces.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Look at the side: a point to the left of 0 must be negative.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- One space = known distance ÷ number of spaces.\n- Halfway means half of the whole distance from each end.\n- \"So many units away\" can go to both sides.",
+      "kind": "sum"
     }
   ],
   "sets": [

@@ -7,11 +7,70 @@
   "intro": [
     {
       "heading": "Solve first, then draw",
-      "text": "First get the letter alone by adding or subtracting on both sides. Then draw the solutions on a number line. The circle stands at the number. It is open for < and >, because the number itself is not a solution. It is closed for ≤ and ≥, because the number belongs to it. The arrow goes to the right for greater numbers and to the left for lesser ones. If the letter stands on the right side, turn the whole inequality before you draw."
+      "text": "The solutions of an inequality can be shown on a number line.\n1. Get the letter alone.\n2. Draw a circle at the number: **open** for < and >, **closed** for ≤ and ≥.\n3. Draw the arrow: to the right for greater numbers, and to the left for lesser ones."
     },
     {
-      "heading": "Example",
-      "text": "x − 40 ≥ −10: add 40, so **x ≥ 30**. Closed circle at 30, arrow to the right."
+      "heading": "Example 1: Closed, to the right",
+      "text": "x − 40 ≥ −10. Add 40: **x ≥ 30**. The circle at 30 is closed, because 30 is a solution.",
+      "kind": "example",
+      "pic": {
+        "kind": "ray",
+        "lo": 27,
+        "hi": 33,
+        "lab": 2,
+        "at": 30,
+        "open": false,
+        "dir": 1
+      }
+    },
+    {
+      "heading": "Example 2: Open, to the left",
+      "text": "n + 35 < 15. Subtract 35: n < −20. The circle at −20 is open, and the arrow goes to the left.",
+      "kind": "example",
+      "pic": {
+        "kind": "ray",
+        "lo": -23,
+        "hi": -17,
+        "lab": 2,
+        "at": -20,
+        "open": true,
+        "dir": -1
+      }
+    },
+    {
+      "heading": "Example 3: The letter on the right",
+      "text": "−50 ≥ y − 20. Add 20: −30 ≥ y, and that is y ≤ −30. So the arrow goes to the **left**. Turn the inequality around before you draw.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Between two integers",
+      "text": "t + 20 > 42 1/2. So t > 22 1/2. The circle stands between 22 and 23. 23 is the first integer on the graph.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Check a graph",
+      "text": "For x + 25 ≤ 40, somebody draws an open circle at 15 and an arrow to the left. The solutions are x ≤ 15. So the arrow is right, but the circle must be closed.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A missing number, and a new inequality",
+      "text": "The graph of x + a > 15 has an open circle at −25 and an arrow to the right. What is the least integer that makes x + a > 30 true?\n1. At the circle, both sides are equal: −25 + a = 15. So a = 40.\n2. The new inequality: x + 40 > 30, so x > −10.\n3. −10 does not fit, so the least integer is **−9**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The sign and the arrow look alike only if the letter stands on the left.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Take a number under the arrow and put it into the first inequality. It must be true.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Solve first, and draw the last line.\n- Open: < or >. Closed: ≤ or ≥.\n- Greater: to the right. Less: to the left.",
+      "kind": "sum"
     }
   ],
   "sets": [

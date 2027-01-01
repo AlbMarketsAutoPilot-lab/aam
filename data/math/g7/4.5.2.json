@@ -7,11 +7,52 @@
   "intro": [
     {
       "heading": "Pull out a factor",
-      "text": "To factor means to write a sum as a product. Find the greatest common factor of all the terms, divide every term by it, and put the results in parentheses. You can also take out a negative number: then every sign changes. Or take out a fraction: dividing by a fraction is multiplying by its reciprocal. An expression is factored completely if the terms in the parentheses have no common factor but 1. Both parts of the product are factors: the number and the sum."
+      "text": "To **factor** an expression means to write a sum as a product. It is the distributive property backward.\n1. Find the greatest common factor of all terms.\n2. Divide every term by it.\n3. Write the results in parentheses."
     },
     {
-      "heading": "Example",
-      "text": "130x − 390y + 260: the greatest common factor is 130. **130(x − 3y + 2)**."
+      "heading": "Example 1: Three terms",
+      "text": "130x − 390y + 260: the greatest common factor is 130. So it is **130(x − 3y + 2)**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Take out a negative number",
+      "text": "−330x + 150 with the factor −30: −330x ÷ (−30) = 11x, and 150 ÷ (−30) = −5. So it is **−30(11x − 5)**. Every sign has changed.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Take out a fraction",
+      "text": "−3 3/4 n + 2 1/2 with the factor −5/4. Dividing by a fraction is multiplying by its reciprocal: 15/4 × 4/5 = 3, and 5/2 × 4/5 = 2. So it is −5/4(3n − 2).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Completely?",
+      "text": "160p + 240q = 8(20p + 30q). This is true, but 20 and 30 still have the common factor 10. Factored completely, it is **80(2p + 3q)**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The factors of a sum",
+      "text": "160p + 240q = 80(2p + 3q) has two factors: 80 and 2p + 3q. So 2p + 3q is a factor of the sum, too.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Use a value that you know",
+      "text": "The value of 3x − 8y is 12. What is the value of −60x + 160y + 400?\n1. You do not know x and y. But −60x + 160y = −20(3x − 8y).\n2. 3x − 8y is 12, so −20 × 12 = −240.\n3. −240 + 400 = **160**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "If you take out a whole term, a 1 is left, not a 0: 25x + 25 = 25(x + 1).",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Multiply again. Every term of the sum must come back, with its sign.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Take out the greatest common factor.\n- With a negative factor, all signs in the parentheses change.\n- Factored completely: the terms in the parentheses share only 1.",
+      "kind": "sum"
     }
   ],
   "sets": [

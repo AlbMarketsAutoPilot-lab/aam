@@ -6,12 +6,53 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "From a graph to an equation",
-      "text": "A straight line through (0, 0) has the equation y = kx. Choose a point where the line meets the grid exactly, and read both numbers on the axes. Divide y by x to get k. Do not just count spaces, because one space can stand for 5 or 10. A steeper line has a greater k."
+      "heading": "Read k from a line",
+      "text": "A straight line through (0, 0) has the equation y = kx. You need only one point to find k.\n1. Look for a point where the line meets the grid exactly.\n2. Read x and y on the axes.\n3. Divide: k = y ÷ x."
     },
     {
-      "heading": "Example",
-      "text": "The line goes through (0, 0) and (30, 1,110). 1,110 ÷ 30 = 37, so the equation is **y = 37x**."
+      "heading": "Example 1: One point is enough",
+      "text": "The line goes through (0, 0) and (30, 1,110). 1,110 ÷ 30 = 37, so the equation is **y = 37x**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Do not only count spaces",
+      "text": "A line goes 2 spaces across and 3 spaces up. One space across is 10, and one space up is 50. So the point is (20, 150), and k = 150 ÷ 20 = **7.5**. Counting spaces would give 1.5, and that is wrong here.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: k is a fraction",
+      "text": "The line goes through (45, 20). k = 20/45 = 4/9. The equation is y = 4/9 x. The line is not very steep: y is always less than x.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Letters of a story",
+      "text": "Across are t minutes, and up are p pages. The line goes through (20, 700). 700 ÷ 20 = 35, so **p = 35t**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Steeper means a greater k",
+      "text": "y = 2.8x is steeper than y = 1.9x. If a line must have a constant that is 3 greater than 1.9, it is y = 4.9x.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: How far apart are two lines?",
+      "text": "Line A goes through (0, 0) and (20, 90). Line B goes through (0, 0) and (30, 75). How much higher is line A than line B at x = 50?\n1. A: 90 ÷ 20 = 4.5, so y = 4.5x.\n2. B: 75 ÷ 30 = 2.5, so y = 2.5x.\n3. At x = 50, A is at 225, and B is at 125.\n4. 225 − 125 = **100**. You can also take 50 × (4.5 − 2.5).",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "k is y ÷ x. If you divide x by y, you get the constant of the other direction.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Take a second point of the line. Your equation must fit it, too.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Choose a point on a crossing of the grid.\n- Read the numbers on the axes, then divide y by x.\n- The steeper line has the greater k.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -66,7 +107,7 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "h are the hours, d the dollars. Which equation fits?",
+          "question": "h hours belong to d dollars. Which equation fits?",
           "answer": "d = 3h",
           "wrong": [
             {

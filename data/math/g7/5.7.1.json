@@ -6,12 +6,53 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Tidy up, then solve",
-      "text": "Make the side with the letter as short as possible. Expand the parentheses: the factor multiplies every term inside. Put like terms together. Then it is an inequality with two steps: clear the number that stands alone, and divide by the number at the letter. Turn the sign around only if you divide or multiply by a negative number, not when you subtract. If you check steps, look for the first one that does not follow from the line before."
+      "heading": "Make it short first",
+      "text": "A long inequality becomes an easy one if you **simplify** it first.\n1. Expand the parentheses: the factor multiplies every term inside.\n2. Put like terms together.\n3. Solve it with two steps."
     },
     {
-      "heading": "Example",
-      "text": "10x − 40 − 30x < 360: −20x − 40 < 360, so −20x < 400 and **x > −20**."
+      "heading": "Example 1: Like terms",
+      "text": "10x − 40 − 30x < 360. 10x − 30x = −20x. So −20x − 40 < 360, and −20x < 400. Divide by −20: **x > −20**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Parentheses",
+      "text": "−15(n + 4) + 20 ≥ 110. Expand: −15n − 60 + 20 = −15n − 40. So −15n ≥ 150, and n ≤ −10.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Both",
+      "text": "14(k − 2) − 24k > 72. Expand: 14k − 28 − 24k = −10k − 28. So −10k > 100, and k < −10.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: The first mistake",
+      "text": "−20(m − 3) + 5 < 125. Step 1: −20m + 65 < 125. Step 2: −20m < 60. Step 3: m < −3. The first mistake is in Step 3: the sign must turn around, so m > −3.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A story",
+      "text": "A party costs $90 for the room. Each guest costs $13 for food and $4 for drinks. At most $500 can be paid. 90 + 13g + 4g ≤ 500, so 17g ≤ 410. 410 ÷ 17 is a little more than 24, so 24 guests are possible.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A perimeter",
+      "text": "A rectangle is 15 longer than it is wide. Its perimeter must be less than 141. What is the greatest whole number for the width?\n1. The width is w, and the length is w + 15. 2w + 2(w + 15) < 141.\n2. Expand and put together: 4w + 30 < 141. So 4w < 111.\n3. 111 ÷ 4 = 27.75, so w < 27.75. The greatest whole number is **27**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Expanding, adding and subtracting never turn the sign. Only the last step can do it.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put your number into the **first** line. Mistakes in the steps are found there.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Expand, put together, clear the number, divide.\n- Turn the sign only if you divide or multiply by a negative number.\n- In stories, think about the greatest or the least whole number.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -20,128 +61,128 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "Solve −6k − 20 − 3k > 16. Which solutions are right?",
-          "answer": "k < −4",
+          "question": "Which numbers y make 3y − 4 − 11y ≥ 44 true?",
+          "answer": "y ≤ −6",
           "wrong": [
             {
-              "option": "k > −4",
-              "text": "You divide or multiply by a negative number, so the sign turns around. Put like terms together: −9k − 20 > 16. Add 20 to both sides: −9k > 36. Then divide by −9 and turn the sign around: k < −4."
+              "option": "y ≥ −6",
+              "text": "You divide or multiply by a negative number, so the sign turns around. Put like terms together: −8y − 4 ≥ 44. Add 4 to both sides: −8y ≥ 48. Then divide by −8 and turn the sign around: y ≤ −6."
             },
             {
-              "option": "k > 45",
-              "text": "−9k means −9 times k, so subtracting −9 does not help. Put like terms together: −9k − 20 > 16. Add 20 to both sides: −9k > 36. Then divide by −9 and turn the sign around: k < −4."
+              "option": "y > −6",
+              "text": "You divide or multiply by a negative number, so the sign turns around. Put like terms together: −8y − 4 ≥ 44. Add 4 to both sides: −8y ≥ 48. Then divide by −8 and turn the sign around: y ≤ −6."
             },
             {
-              "option": "k < 45",
-              "text": "−9k means −9 times k, so subtracting −9 does not help. Put like terms together: −9k − 20 > 16. Add 20 to both sides: −9k > 36. Then divide by −9 and turn the sign around: k < −4."
+              "option": "y < −6",
+              "text": "The sign is ≥, so −6 is a solution, too. Put like terms together: −8y − 4 ≥ 44. Add 4 to both sides: −8y ≥ 48. Then divide by −8 and turn the sign around: y ≤ −6."
             }
           ],
-          "right": "k < −4. Put like terms together: −9k − 20 > 16. Add 20 to both sides: −9k > 36. Then divide by −9 and turn the sign around: k < −4."
+          "right": "y ≤ −6. Put like terms together: −8y − 4 ≥ 44. Add 4 to both sides: −8y ≥ 48. Then divide by −8 and turn the sign around: y ≤ −6."
         },
         {
           "level": "easy",
           "points": 1,
-          "question": "Solve 3(y − 8) − 8 ≤ −20. Which solutions are right?",
-          "answer": "y ≤ 4",
+          "question": "Which numbers n make −4(n − 4) − 3 > −35 true?",
+          "answer": "n < 12",
           "wrong": [
             {
-              "option": "y ≤ 12",
-              "text": "The 8 does not belong to the factor in front of the parentheses. Expand: 3y − 24 − 8 ≤ −20. Like terms: 3y − 32 ≤ −20. Add 32 to both sides: 3y ≤ 12. Then divide by 3: y ≤ 4."
+              "option": "n > 7",
+              "text": "The factor −4 multiplies −4, too. Expand: −4n + 16 − 3 > −35. Like terms: −4n + 13 > −35. Subtract 13 from both sides: −4n > −48. Then divide by −4 and turn the sign around: n < 12."
             },
             {
-              "option": "y ≥ 12",
-              "text": "The 8 does not belong to the factor in front of the parentheses. Expand: 3y − 24 − 8 ≤ −20. Like terms: 3y − 32 ≤ −20. Add 32 to both sides: 3y ≤ 12. Then divide by 3: y ≤ 4."
+              "option": "n < 7",
+              "text": "The factor −4 multiplies −4, too. Expand: −4n + 16 − 3 > −35. Like terms: −4n + 13 > −35. Subtract 13 from both sides: −4n > −48. Then divide by −4 and turn the sign around: n < 12."
             },
             {
-              "option": "y ≥ 4",
-              "text": "The sign turns only for a negative factor, not because the other side is negative. Expand: 3y − 24 − 8 ≤ −20. Like terms: 3y − 32 ≤ −20. Add 32 to both sides: 3y ≤ 12. Then divide by 3: y ≤ 4."
+              "option": "n > 12",
+              "text": "You divide or multiply by a negative number, so the sign turns around. Expand: −4n + 16 − 3 > −35. Like terms: −4n + 13 > −35. Subtract 13 from both sides: −4n > −48. Then divide by −4 and turn the sign around: n < 12."
             }
           ],
-          "right": "y ≤ 4. Expand: 3y − 24 − 8 ≤ −20. Like terms: 3y − 32 ≤ −20. Add 32 to both sides: 3y ≤ 12. Then divide by 3: y ≤ 4."
+          "right": "n < 12. Expand: −4n + 16 − 3 > −35. Like terms: −4n + 13 > −35. Subtract 13 from both sides: −4n > −48. Then divide by −4 and turn the sign around: n < 12."
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "Solve 7(n + 7) + 9n ≥ −31. Which solutions are right?",
-          "answer": "n ≥ −5",
+          "question": "Solve 4(y − 3) − 3y ≤ −2. Which solutions are right?",
+          "answer": "y ≤ 10",
           "wrong": [
             {
-              "option": "n < −5",
-              "text": "The sign turns only for a negative factor, not because the other side is negative. Expand: 7n + 49 + 9n ≥ −31. Like terms: 16n + 49 ≥ −31. Subtract 49 from both sides: 16n ≥ −80. Then divide by 16: n ≥ −5."
+              "option": "y ≥ 10",
+              "text": "The sign turns only for a negative factor, not because the other side is negative. Expand: 4y − 12 − 3y ≤ −2. Like terms: y − 12 ≤ −2. Add 12 to both sides: y ≤ 10."
             },
             {
-              "option": "n > −5",
-              "text": "The sign is ≥, so −5 is a solution, too. Expand: 7n + 49 + 9n ≥ −31. Like terms: 16n + 49 ≥ −31. Subtract 49 from both sides: 16n ≥ −80. Then divide by 16: n ≥ −5."
+              "option": "y ≥ −14",
+              "text": "The first step is to add 12 to both sides. Expand: 4y − 12 − 3y ≤ −2. Like terms: y − 12 ≤ −2. Add 12 to both sides: y ≤ 10."
             },
             {
-              "option": "n ≤ −5",
-              "text": "The sign turns only for a negative factor, not because the other side is negative. Expand: 7n + 49 + 9n ≥ −31. Like terms: 16n + 49 ≥ −31. Subtract 49 from both sides: 16n ≥ −80. Then divide by 16: n ≥ −5."
+              "option": "y ≤ −14",
+              "text": "The first step is to add 12 to both sides. Expand: 4y − 12 − 3y ≤ −2. Like terms: y − 12 ≤ −2. Add 12 to both sides: y ≤ 10."
             }
           ],
-          "right": "n ≥ −5. Expand: 7n + 49 + 9n ≥ −31. Like terms: 16n + 49 ≥ −31. Subtract 49 from both sides: 16n ≥ −80. Then divide by 16: n ≥ −5."
+          "right": "y ≤ 10. Expand: 4y − 12 − 3y ≤ −2. Like terms: y − 12 ≤ −2. Add 12 to both sides: y ≤ 10."
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "What are the solutions of −1.5(t + 10) − 12 > −13.5?",
-          "answer": "t < −9",
+          "question": "Which inequality has the solutions y ≥ 5?",
+          "answer": "9y + 8 − 2y ≥ 43",
           "wrong": [
             {
-              "option": "t ≥ −9",
-              "text": "You divide or multiply by a negative number, so the sign turns around. Expand: −1.5t − 15 − 12 > −13.5. Like terms: −1.5t − 27 > −13.5. Add 27 to both sides: −1.5t > 13.5. Then divide by −1.5 and turn the sign around: t < −9."
+              "option": "9y + 8 − 2y ≥ −27",
+              "text": "Its solutions are y ≥ −5. Put like terms together: 7y + 8 ≥ 43. Subtract 8 from both sides: 7y ≥ 35. Then divide by 7: y ≥ 5."
             },
             {
-              "option": "t > −9",
-              "text": "You divide or multiply by a negative number, so the sign turns around. Expand: −1.5t − 15 − 12 > −13.5. Like terms: −1.5t − 27 > −13.5. Add 27 to both sides: −1.5t > 13.5. Then divide by −1.5 and turn the sign around: t < −9."
+              "option": "9y + 8 − 2y ≤ −27",
+              "text": "Its solutions are y ≤ −5. Put like terms together: 7y + 8 ≥ 43. Subtract 8 from both sides: 7y ≥ 35. Then divide by 7: y ≥ 5."
             },
             {
-              "option": "t ≤ −9",
-              "text": "The sign is >, so −9 is not a solution. Expand: −1.5t − 15 − 12 > −13.5. Like terms: −1.5t − 27 > −13.5. Add 27 to both sides: −1.5t > 13.5. Then divide by −1.5 and turn the sign around: t < −9."
+              "option": "9y + 8 − 2y ≤ 43",
+              "text": "Its solutions are y ≤ 5. Put like terms together: 7y + 8 ≥ 43. Subtract 8 from both sides: 7y ≥ 35. Then divide by 7: y ≥ 5."
             }
           ],
-          "right": "t < −9. Expand: −1.5t − 15 − 12 > −13.5. Like terms: −1.5t − 27 > −13.5. Add 27 to both sides: −1.5t > 13.5. Then divide by −1.5 and turn the sign around: t < −9."
+          "right": "9y + 8 − 2y ≥ 43. Put like terms together: 7y + 8 ≥ 43. Subtract 8 from both sides: 7y ≥ 35. Then divide by 7: y ≥ 5."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "Tao solves −6(y − 3) − 3 ≥ 69. Step 1: −6y + 15 ≥ 69. Step 2: −6y ≥ 54. Step 3: y ≥ −9. In which step is the first mistake?",
-          "answer": "Step 3",
+          "question": "Kai solves −2(y + 5) − 12 ≤ −30. Step 1: −2y − 2 ≤ −30. Step 2: −2y ≤ −28. Step 3: y ≥ 14. In which step is the first mistake?",
+          "answer": "Step 1",
           "wrong": [
             {
-              "option": "Step 1",
-              "text": "Step 1 is right: −6 × (−3) − 3 = 15. Dividing by −6 turns the sign around."
+              "option": "Step 2",
+              "text": "Step 2 is right: adding or subtracting does not turn the sign around. −2 × 5 is −10, not 10."
             },
             {
-              "option": "Step 2",
-              "text": "Step 2 is right: adding or subtracting does not turn the sign around. Dividing by −6 turns the sign around."
+              "option": "Step 3",
+              "text": "Step 3 is right: you divide by −2, so the sign turns around. −2 × 5 is −10, not 10."
             },
             {
               "option": "No step is wrong",
-              "text": "Look again: one of the steps has a mistake. Dividing by −6 turns the sign around."
+              "text": "Look again: one of the steps has a mistake. −2 × 5 is −10, not 10."
             }
           ],
-          "right": "Step 3. Dividing by −6 turns the sign around."
+          "right": "Step 1. −2 × 5 is −10, not 10."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "Sam has $41. Every week Sam earns $6 with a newspaper and $7 with a dog. After how many weeks is it at least $389 for the first time?",
-          "answer": "27",
+          "question": "Ana has $72. Every week Ana earns $9 with a newspaper and $5 with a dog. After how many weeks is it at least $191 for the first time?",
+          "answer": "9",
           "wrong": [
             {
-              "option": "28",
-              "text": "Check: 41 + 13 × 27 = 392, and that fits. 6n + 7n + 41 ≥ 389, so 13n ≥ 348. 348 ÷ 13 is between 26 and 27, so it is 27."
+              "option": "8",
+              "text": "Check: 72 + 14 × 8 = 184, and that is too little. 9n + 5n + 72 ≥ 191, so 14n ≥ 119. 119 ÷ 14 is between 8 and 9, so it is 9."
             },
             {
-              "option": "58",
-              "text": "The $7 for the dog must be counted, too. 6n + 7n + 41 ≥ 389, so 13n ≥ 348. 348 ÷ 13 is between 26 and 27, so it is 27."
+              "option": "7",
+              "text": "That is 2 too little. 9n + 5n + 72 ≥ 191, so 14n ≥ 119. 119 ÷ 14 is between 8 and 9, so it is 9."
             },
             {
-              "option": "30",
-              "text": "The $41 at the start must be counted, too. 6n + 7n + 41 ≥ 389, so 13n ≥ 348. 348 ÷ 13 is between 26 and 27, so it is 27."
+              "option": "14",
+              "text": "The $72 at the start must be counted, too. 9n + 5n + 72 ≥ 191, so 14n ≥ 119. 119 ÷ 14 is between 8 and 9, so it is 9."
             }
           ],
-          "right": "27. 6n + 7n + 41 ≥ 389, so 13n ≥ 348. 348 ÷ 13 is between 26 and 27, so it is 27."
+          "right": "9. 9n + 5n + 72 ≥ 191, so 14n ≥ 119. 119 ÷ 14 is between 8 and 9, so it is 9."
         }
       ]
     }

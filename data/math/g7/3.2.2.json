@@ -6,12 +6,53 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Compare in dollars",
-      "text": "A coupon with a percent and a coupon with dollars can only be compared for a price. Change the percent into dollars for this price, and then compare what you save. The higher the price, the better the coupon with the percent. Look closely: does it count for all things or only for one? Is there a limit? If a second percent is taken from the lower price, it saves less than it seems, and the two percents cannot simply be added."
+      "heading": "Which coupon saves more?",
+      "text": "\"20% off\" and \"$15 off\" are two different kinds of numbers. Change the percent into dollars **for your price**, and then compare."
     },
     {
-      "heading": "Example",
-      "text": "A bike costs $900. 15% off saves $135. $120 off saves $120. **The first coupon is better by $15.**"
+      "heading": "Example 1: Percent against dollars",
+      "text": "A bike costs $900. Coupon A, 15% off, saves $135. Coupon B, $120 off, saves $120. **Coupon A is better by $15.**",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: When are both equal?",
+      "text": "For which price is 12% off the same as $96 off? 0.12 × p = $96, so p = $96 ÷ 0.12 = **$800**. For a higher price, the percent is better. For a lower price, the dollars are better.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: \"Pay only\" and fractions",
+      "text": "A sofa costs $1,000. \"Pay only 70%\" means 30% off: $300. \"1/4 off\" means 25% off: $250. Change every offer into what you save, and then compare.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Only one thing is cheaper",
+      "text": "Three chairs cost $200 each. Coupon A: the third chair is 60% off. That saves $120. Coupon B: 25% off all three. That saves 25% of $600, and that is $150. B is better by $30.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Two steps, and a limit",
+      "text": "30% off and then 10% off the lower price of $1,000: first $700, then $630. That saves $370, not $400. And \"30% off, but never more than $50\" saves only $50 here.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Does the order matter?",
+      "text": "For a table that costs $600 you may use two coupons: 15% off and $40 off. How much less do you pay if the $40 coupon comes last?\n1. Percent first: 85% of $600 is $510. Then $510 − $40 = $470.\n2. Dollars first: $600 − $40 = $560. Then 85% of $560 is $476.\n3. The difference is $476 − $470 = **$6**.\nWhy? If the dollars come first, the percent is taken from a price that is $40 lower. 15% of $40 is $6.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Two percents one after the other cannot be added. The second one is taken from the lower price.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Subtract both savings from the price. The better coupon must leave the lower price.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Change every offer into dollars for the price in the question.\n- High prices are good for the percent.\n- Look for words such as \"only one\", \"then\" and \"never more than\".",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -20,7 +61,7 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "A suitcase costs $176. Coupon A: 40% off. Coupon B: $66 off. Which coupon saves more, and how much more?",
+          "question": "A camera costs $176. Coupon A: 40% off. Coupon B: $66 off. Which coupon saves more, and how much more?",
           "answer": "Coupon A, by $4.40",
           "wrong": [
             {
@@ -41,7 +82,7 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "A guitar costs $75. With which coupon do you pay the least?",
+          "question": "A skateboard costs $75. With which coupon do you pay the least?",
           "answer": "2/5 off",
           "wrong": [
             {
@@ -104,7 +145,7 @@
         {
           "level": "hard",
           "points": 6,
-          "question": "A backpack costs $75. Coupon A: 45% off. Coupon B: 40% off, then 5% off the lower price. Which coupon is better, and by how much?",
+          "question": "A lamp costs $75. Coupon A: 45% off. Coupon B: 40% off, then 5% off the lower price. Which coupon is better, and by how much?",
           "answer": "Coupon A, by $1.50",
           "wrong": [
             {

@@ -7,11 +7,52 @@
   "intro": [
     {
       "heading": "Rules that always work",
-      "text": "Commutative: the order can change, in a sum or in a product. Associative: the parentheses can move, in a sum or in a product. Distributive: a factor in front of a sum multiplies each term. These rules also work with negative numbers, decimals and letters. They do not work for subtracting and dividing, but you can add the opposite instead of subtracting. Use the rules to put numbers side by side that fit well, such as opposites or numbers that make 10 or 100."
+      "text": "- **Commutative property**: the order can change. 30 + n = n + 30, and 30 × n = n × 30.\n- **Associative property**: the parentheses can move. (n + 30) + 40 = n + (30 + 40), and (n × 30) × 40 = n × (30 × 40).\n- **Distributive property**: 30(n + 40) = 30n + 1,200.\nThese rules also work with negative numbers, decimals and letters."
     },
     {
-      "heading": "Example",
-      "text": "(−0.5 × 780) × 200: first −0.5 × 200 = −100, then −100 × 780 = **−78,000**."
+      "heading": "Example 1: Which rule is it?",
+      "text": "(−35 × n) × 2 = −35 × (n × 2): the order is the same, and only the parentheses have moved. So it is the associative property of multiplication.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A rule for every step",
+      "text": "−40 + (x + 40) = −40 + (40 + x): the order has changed (commutative). = (−40 + 40) + x: the parentheses have moved (associative). = 0 + x = x.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Put good partners together",
+      "text": "(−0.5 × 780) × 200: first −0.5 × 200 = −100. Then −100 × 780 = **−78,000**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A sum",
+      "text": "−65.3 + 120 + (−34.7): first −65.3 + (−34.7) = −100. Then −100 + 120 = **20**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: It does not work for − and ÷",
+      "text": "n − 30 is not 30 − n, and n ÷ 30 is not 30 ÷ n. But you can add the opposite: n − 30 = n + (−30) = −30 + n.\nAnd with a letter: −5/6 × (k × 120) = (−5/6 × 120) × k = −100k.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: The distributive property backward",
+      "text": "What is −46 × 83 + (−46) × 17 + 900?\n1. Both products have the factor −46. So write it once: −46 × (83 + 17).\n2. 83 + 17 = 100, and −46 × 100 = −4,600.\n3. −4,600 + 900 = **−3,700**.\nNo long multiplication was needed.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The commutative property changes the order. The associative property changes only the parentheses. Look closely at what has moved.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Look for partners before you calculate: opposites, sums of 10 or 100, products such as 4 × 25.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Order: commutative. Parentheses: associative. Factor times a sum: distributive.\n- The rules work for + and ×, not for − and ÷.\n- The distributive property also works backward.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -20,128 +61,128 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "−5 × (p + 10) = −5 × p + (−5) × 10. Which property is this?",
-          "answer": "Distributive property",
+          "question": "−7 + (4 + k) = (−7 + 4) + k. Which property is this?",
+          "answer": "Associative property of addition",
           "wrong": [
             {
               "option": "Commutative property of addition",
-              "text": "Then the numbers of a sum would change places. It multiplies each term of a sum by the factor."
-            },
-            {
-              "option": "Commutative property of multiplication",
-              "text": "Then two factors would change places. It multiplies each term of a sum by the factor."
+              "text": "Then the numbers of a sum would change places. It changes which numbers are added first."
             },
             {
               "option": "Associative property of multiplication",
-              "text": "Then only the parentheses in a product would move. It multiplies each term of a sum by the factor."
+              "text": "Then only the parentheses in a product would move. It changes which numbers are added first."
+            },
+            {
+              "option": "Commutative property of multiplication",
+              "text": "Then two factors would change places. It changes which numbers are added first."
             }
           ],
-          "right": "Distributive property. It multiplies each term of a sum by the factor."
+          "right": "Associative property of addition. It changes which numbers are added first."
         },
         {
           "level": "easy",
           "points": 1,
-          "question": "Find the example of the associative property of addition.",
-          "answer": "−11 + (6 + p) = (−11 + 6) + p",
+          "question": "Which equation is an example of the commutative property of multiplication?",
+          "answer": "(n + 13) × (−13) = −13 × (n + 13)",
           "wrong": [
             {
-              "option": "(p × (−4)) × 6 = p × (−4 × 6)",
-              "text": "This one moves the parentheses in a product. It is the associative property of multiplication. It changes which numbers are added first."
+              "option": "−2 × (5 × n) = (−2 × 5) × n",
+              "text": "This one moves the parentheses in a product. It is the associative property of multiplication. It changes the order of the factors."
             },
             {
-              "option": "(p + (−5)) × (−4) = −4 × (p + (−5))",
-              "text": "This one swaps two factors. It is the commutative property of multiplication. It changes which numbers are added first."
+              "option": "n + (−12) = −12 + n",
+              "text": "This one swaps two numbers that are added. It is the commutative property of addition. It changes the order of the factors."
             },
             {
-              "option": "−2p + 11 = 11 + (−2p)",
-              "text": "This one swaps two numbers that are added. It is the commutative property of addition. It changes which numbers are added first."
+              "option": "−15 × (n + 7) = −15 × n + (−15) × 7",
+              "text": "This one multiplies each term of a sum. It is the distributive property. It changes the order of the factors."
             }
           ],
-          "right": "−11 + (6 + p) = (−11 + 6) + p. It changes which numbers are added first."
+          "right": "(n + 13) × (−13) = −13 × (n + 13). It changes the order of the factors."
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "Step 1: (−11 × x) × 7 = 7 × (−11 × x). Step 2: = (7 × (−11)) × x. Step 3: = −77x. Which rule is used in step 1?",
-          "answer": "Commutative property of multiplication",
+          "question": "Step 1: −22 + (y + 22) = −22 + (22 + y). Step 2: = (−22 + 22) + y. Step 3: = 0 + y. Which rule is used in step 1?",
+          "answer": "Commutative property of addition",
           "wrong": [
             {
-              "option": "Associative property of multiplication",
-              "text": "In this step no parentheses move in a product. The two factors change places."
+              "option": "Associative property of addition",
+              "text": "In this step no parentheses move in a sum. y and 22 change places."
+            },
+            {
+              "option": "Opposite numbers add up to 0",
+              "text": "In this step the opposite numbers are not added yet. y and 22 change places."
             },
             {
               "option": "Distributive property",
-              "text": "No sum is multiplied by a factor here. The two factors change places."
-            },
-            {
-              "option": "Commutative property of addition",
-              "text": "In this step no numbers of a sum change places. The two factors change places."
+              "text": "No sum is multiplied by a factor here. y and 22 change places."
             }
           ],
-          "right": "Commutative property of multiplication. The two factors change places."
+          "right": "Commutative property of addition. y and 22 change places."
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "Which number is −5.2 + 83 + (−4.8)? Look for two numbers that fit together.",
-          "answer": "73",
+          "question": "Which number is −13.3 + 11 + (−26.7)? Look for two numbers that fit together.",
+          "answer": "−29",
           "wrong": [
             {
-              "option": "−73",
-              "text": "The number is right, but its sign is wrong. −5.2 + (−4.8) = −10, and −10 + 83 = 73."
+              "option": "29",
+              "text": "The number is right, but its sign is wrong. −13.3 + (−26.7) = −40, and −40 + 11 = −29."
             },
             {
-              "option": "−93",
-              "text": "83 is positive. −5.2 + (−4.8) = −10, and −10 + 83 = 73."
+              "option": "51",
+              "text": "The two decimals are negative: together −40. −13.3 + (−26.7) = −40, and −40 + 11 = −29."
             },
             {
-              "option": "72.9",
-              "text": "That is 0.1 too little. −5.2 + (−4.8) = −10, and −10 + 83 = 73."
+              "option": "24.4",
+              "text": "Both decimals are negative, so add them first. −13.3 + (−26.7) = −40, and −40 + 11 = −29."
             }
           ],
-          "right": "73. −5.2 + (−4.8) = −10, and −10 + 83 = 73."
+          "right": "−29. −13.3 + (−26.7) = −40, and −40 + 11 = −29."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "Which equation is not true for every number t?",
-          "answer": "(t − 8) − 4 = t − (8 − 4)",
+          "question": "Three equations are always true, whatever y is. Which one is not?",
+          "answer": "9 − (y + 10) = 9 − y + 10",
           "wrong": [
             {
-              "option": "(t × (−6)) × (−3) = t × (−6 × (−3))",
-              "text": "This is always true: it is the associative property of multiplication. In a difference the parentheses cannot move."
+              "option": "y + (−6) = −6 + y",
+              "text": "This is always true: it is the commutative property of addition. 10 is subtracted too."
             },
             {
-              "option": "t × (−10) = −10 × t",
-              "text": "This is always true: it is the commutative property of multiplication. In a difference the parentheses cannot move."
+              "option": "−8 × (y + 7) = −8 × y + (−8) × 7",
+              "text": "This is always true: it is the distributive property. 10 is subtracted too."
             },
             {
-              "option": "t + (−11) = −11 + t",
-              "text": "This is always true: it is the commutative property of addition. In a difference the parentheses cannot move."
+              "option": "y × (−6) = −6 × y",
+              "text": "This is always true: it is the commutative property of multiplication. 10 is subtracted too."
             }
           ],
-          "right": "(t − 8) − 4 = t − (8 − 4). In a difference the parentheses cannot move."
+          "right": "9 − (y + 10) = 9 − y + 10. 10 is subtracted too."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "Change the order and the parentheses in −1/2 × (n × 10). Which expression do you get?",
-          "answer": "−5n",
+          "question": "Change the order and the parentheses in −1/8 × (n × 72). Which expression do you get?",
+          "answer": "−9n",
           "wrong": [
             {
-              "option": "−1/2 n − 5",
-              "text": "There is no sum here, so each factor counts only once. −1/2 × 10 = −5, so it is −5n."
+              "option": "−1/8 n − 9",
+              "text": "There is no sum here, so each factor counts only once. −1/8 × 72 = −9, so it is −9n."
             },
             {
-              "option": "10n − 1/2",
-              "text": "Everything here is multiplied, nothing is added. −1/2 × 10 = −5, so it is −5n."
+              "option": "9n",
+              "text": "−1/8 × 72 is −9. Look at the signs. −1/8 × 72 = −9, so it is −9n."
             },
             {
-              "option": "−10n",
-              "text": "Divide by 2 too. −1/2 × 10 = −5, so it is −5n."
+              "option": "72n − 1/8",
+              "text": "Everything here is multiplied, nothing is added. −1/8 × 72 = −9, so it is −9n."
             }
           ],
-          "right": "−5n. −1/2 × 10 = −5, so it is −5n."
+          "right": "−9n. −1/8 × 72 = −9, so it is −9n."
         }
       ]
     }

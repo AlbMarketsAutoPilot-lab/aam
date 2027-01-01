@@ -6,12 +6,48 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Two sides, one distance",
-      "text": "Opposite integers are on different sides of 0 and equally far from it. Their distance from 0 is the absolute value: |x| is never negative. So |x| = x for 0 and for positive numbers, and |x| = −x for 0 and for negative ones. To find how far apart two numbers are, look at the signs. On different sides of 0, add the absolute values. On the same side, subtract them. All integers with an absolute value less than a number n lie between −n and n, and 0 is one of them."
+      "heading": "Two sides of 0",
+      "text": "Integers are the whole numbers and their opposites: … −3, −2, −1, 0, 1, 2, 3 … Two opposite integers, such as −700 and 700, are on different sides of 0 and equally far from it.\nThe distance of a number from 0 is its **absolute value**. We write it with two bars: |−700| = 700 and |700| = 700. A distance is never negative."
     },
     {
-      "heading": "Example",
-      "text": "−700 and 700 are opposites. Both have the absolute value 700, and they are **1,400** apart. −700 and −650 are only 50 apart, on the same side of 0."
+      "heading": "Example 1: A letter between the bars",
+      "text": "Let n = −650. Then |n| = 650. That is the opposite of n, so here |n| = −n. This looks strange, but −n is the opposite of a negative number, and that is positive.\n- For positive numbers and for 0: |n| = n.\n- For negative numbers and for 0: |n| = −n.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: How far apart are opposites?",
+      "text": "−700 is 700 units to the left of 0, and 700 is 700 units to the right. Together that is 700 + 700 = **1,400** units.\nSo, if you know that two opposites are 1,400 units apart, take half: they are −700 and 700.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The same side or different sides?",
+      "text": "- −700 and 650 are on different sides of 0. Add the distances: 700 + 650 = 1,350.\n- −700 and −650 are on the same side. Subtract the distances: 700 − 650 = 50.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Count them all",
+      "text": "Which integers have an absolute value less than 4? They lie between −4 and 4: −3, −2, −1, 0, 1, 2, 3. These are 3 negative ones, 3 positive ones, and 0. So count 3 + 3 + 1.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Several letters",
+      "text": "a and b are opposites, and a is negative. c is halfway between 0 and b. All three absolute values together are 1,000. Which number is c?\n1. c is half as far from 0 as b. Call this distance one part.\n2. Then b is 2 parts from 0, and a is 2 parts from 0, too. That makes 2 + 2 + 1 = 5 parts.\n3. One part is 1,000 ÷ 5 = 200.\n4. a is negative, so b is positive, and so is c: **c = 200**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "\"Less than 4\" does not include 4 itself. And do not forget 0: it is an integer, too, and |0| = 0.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Draw a short number line with 0 in the middle. Put both numbers on it. You see at once if you must add or subtract the distances.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- The absolute value is the distance from 0, and it is never negative.\n- Opposites have the same absolute value.\n- Different sides of 0: add the distances. Same side: subtract them.",
+      "kind": "sum"
     }
   ],
   "sets": [

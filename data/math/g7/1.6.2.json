@@ -7,11 +7,74 @@
   "intro": [
     {
       "heading": "Equal jumps",
-      "text": "3 × (−500) means three jumps of −500 from 0. Every jump goes to the left, so they end at a negative number. What is −3 × (−500)? It is the opposite of 3 × (−500), so it is equally far from 0, on the other side. If you turn the sign of one factor around, the product goes to the other side of 0. If you turn both around, it stays. If a figure does not start at 0, add the jumps to the number where it starts."
+      "text": "A product is a walk with equal jumps. 3 × (−500) means three jumps of −500, and each jump goes to the left."
     },
     {
-      "heading": "Example",
-      "text": "3 jumps of −500 end at **−1,500**. So −3 × (−500) is 1,500 to the right of 0. Starting at 1,000, 3 jumps of −500 end at −500."
+      "heading": "Example 1: Jumps to the left",
+      "text": "In the picture, you see 3 × (−500). The jumps end at −500, −1,000 and **−1,500**.",
+      "kind": "example",
+      "pic": {
+        "kind": "iline",
+        "lo": -2000,
+        "hi": 500,
+        "st": 500,
+        "lab": 1,
+        "pts": [],
+        "jp": [
+          [
+            0,
+            -500
+          ],
+          [
+            -500,
+            -1000
+          ],
+          [
+            -1000,
+            -1500
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: The opposite",
+      "text": "What is −3 × (−500)? It is the opposite of 3 × (−500). So it is equally far from 0, on the other side: 1,500.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Turn the signs",
+      "text": "- Turn the sign of one factor, and the product goes to the other side of 0.\n- Turn the signs of both factors, and the product stays. So −3 × 500 = 3 × (−500).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: How many jumps?",
+      "text": "How many jumps of −25 go from 0 to −1,000? 1,000 ÷ 25 = **40** jumps.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Start at another number",
+      "text": "Start at 800 and make 6 jumps of −300. The jumps together are 6 × (−300) = −1,800. And 800 + (−1,800) = **−1,000**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: When for the first time?",
+      "text": "You start at 250 and make jumps of −60. After how many jumps are you at a number less than −200 for the first time?\n1. From 250 to −200 it is 450 units.\n2. 450 ÷ 60 = 7.5. So 7 jumps are not enough.\n3. After 8 jumps, you are at 250 − 480 = −230. That is less than −200. So it takes 8 jumps.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not stop at 0. From 250 to −200, the way is 250 and then 200 more.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Write down where you are after each jump: 190, 130, 70, 10, −50, −110, −170, −230.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- n × (−a): n jumps to the left.\n- −n × (−a) is the opposite of n × (−a), so it is to the right of 0.\n- If you do not start at 0, add the start.",
+      "kind": "sum"
     }
   ],
   "sets": [

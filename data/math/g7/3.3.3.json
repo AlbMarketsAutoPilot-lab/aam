@@ -6,12 +6,53 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Three kinds of percents",
-      "text": "Sales tax is a percent of the price, and it is added. A tip is a percent of the bill, and it is added too. A commission is a percent of a sale, and the seller earns it, sometimes on top of a fixed pay. To find the rate, divide by the price or the sale. To go back from a total with tax, remember that the total is more than 100% of the price: divide by the decimal of it. If a commission starts above a limit, take the percent only of the part above it."
+      "heading": "Percents and money",
+      "text": "- **Sales tax** is a percent of the price. It is added.\n- A **commission** is a percent of a sale. The seller earns it."
     },
     {
-      "heading": "Example",
-      "text": "A house is sold for $620,000 with a commission of 3.25%. 0.0325 × $620,000 = **$20,150**."
+      "heading": "Example 1: A commission",
+      "text": "A house is sold for $620,000, and the commission is 3.25%. 0.0325 × $620,000 = **$20,150**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A total with tax",
+      "text": "A boat costs $5,000 without tax, and the sales tax is 7.75%. The tax is 0.0775 × $5,000 = $387.50. The total is **$5,387.50**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Find the rate",
+      "text": "An agent sells a farm for $800,000 and gets $44,000. 44,000 ÷ 800,000 = 0.055, so the commission is **5.5%**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Back to the price",
+      "text": "With a 5% tax, a piano costs $1,260. The price is 100%, and the total is 105% of it. So the price is $1,260 ÷ 1.05 = **$1,200**. Do not take 5% off $1,260: the tax was a percent of the price.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Only above a limit",
+      "text": "Zoe earns $700 a week plus 8% of the sales above $4,000. This week Zoe earns $1,100. The commission is $1,100 − $700 = $400. $400 ÷ 0.08 = $5,000 is the part above the limit. So the sales are $4,000 + $5,000 = **$9,000**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Two kinds of pay",
+      "text": "Seller A gets $540 a week plus 2% of all sales. Seller B gets no fixed pay, but 8% of all sales. For which sales do both earn the same?\n1. For every dollar of sales, B gets 8% and A gets 2%. So B gets 6% more.\n2. These 6% must make up for the $540: 0.06 × s = $540.\n3. s = $540 ÷ 0.06 = **$9,000**. Check: A gets $540 + $180 = $720, and B gets 0.08 × $9,000 = $720.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "\"Above $4,000\" means that the first $4,000 bring no commission at all.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Work forward with your result: price, tax, total. Do you get the number of the story?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Total = price + tax.\n- From the total back to the price: divide by 1 plus the tax rate as a decimal.\n- Rate = commission ÷ sale.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -41,7 +82,7 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "The sales tax is 7.5%. A lamp costs $220 without tax. What is the total?",
+          "question": "The sales tax is 7.5%. A suitcase costs $220 without tax. What is the total?",
           "answer": "$236.50",
           "wrong": [
             {
@@ -104,7 +145,7 @@
         {
           "level": "hard",
           "points": 6,
-          "question": "With a sales tax of 6%, a camera costs $190.80 in all. What is the price without tax?",
+          "question": "With a sales tax of 6%, a tent costs $190.80 in all. What is the price without tax?",
           "answer": "$180",
           "wrong": [
             {

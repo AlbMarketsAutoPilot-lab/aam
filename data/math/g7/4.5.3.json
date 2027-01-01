@@ -7,11 +7,52 @@
   "intro": [
     {
       "heading": "The greatest one they share",
-      "text": "The greatest common factor is the greatest number that goes into all the numbers. Write them as products of primes and take the primes they share. Or start with any common factor, divide, and go on until nothing is shared. For terms with letters, do the numbers first. Then take every letter that is in all the terms, as often as it is in the term that has it least. In stories about equal groups with nothing left over, it gives the greatest number of groups."
+      "text": "The **greatest common factor** is the greatest number that goes into all the numbers."
     },
     {
-      "heading": "Example",
-      "text": "390xy and 520x: 390 = 130 × 3 and 520 = 130 × 4, and both have x. It is **130x**."
+      "heading": "Example 1: With primes",
+      "text": "588 and 504: 588 = 2 × 2 × 3 × 7 × 7, and 504 = 2 × 2 × 2 × 3 × 3 × 7. They share 2 × 2 × 3 × 7 = **84**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Step by step",
+      "text": "300 and 480: both can be divided by 10, and that gives 30 and 48. Both of these can be divided by 6: 5 and 8. They share nothing more. So it is 10 × 6 = **60**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Three numbers",
+      "text": "250, 300 and 450: 50 goes into all three, and then 5, 6 and 9 are left. They share only 1, so it is **50**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Terms with letters",
+      "text": "390xy and 520x: the numbers share 130. Both terms have x, but only one has y. So it is **130x**.\nFor 200a²b and 300ab³, take each letter as often as it is in the term that has it least: 100ab.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Which number can it be?",
+      "text": "The greatest common factor of 250 and n is 50. Can n be 500? No: 250 goes into 500, so they share 250. Can n be 350? 250 = 50 × 5 and 350 = 50 × 7. Yes.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Boxes to sell",
+      "text": "A baker packs 280 cookies and 350 candies. Every box gets the same, nothing is left, and there are as many boxes as possible. Each box sells for $4.50. How much money is that in all?\n1. The number of boxes must go into 280 and 350. The greatest common factor is 70, so there are 70 boxes.\n2. 70 × $4.50 = **$315**.\nIn each box there are 280 ÷ 70 = 4 cookies and 350 ÷ 70 = 5 candies.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The greatest common factor is never greater than the smallest of the numbers.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Divide all numbers by it. Do the results still share a number greater than 1? Then go on.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Use primes, or divide by common factors step by step.\n- Letters: only those that are in every term.\n- \"As many equal groups as possible\" asks for the greatest common factor.",
+      "kind": "sum"
     }
   ],
   "sets": [

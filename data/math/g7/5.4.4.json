@@ -6,12 +6,71 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Read the circle and the arrow",
-      "text": "The graph shows all the solutions at once. An open circle leaves the number out, a closed circle takes it in. The arrow never ends. \"At least\" and \"not less than\" take the number in and go to the right. \"At most\" and \"not greater than\" take it in and go to the left. \"More than\" and \"below\" leave it out. An integer next to the circle is the first one on the graph, if the circle stands between two integers. If you add the same to every number, the whole graph moves."
+      "heading": "Read the graph",
+      "text": "The graph shows all the solutions at once. The arrow never ends.\n- Open circle: the number is left out.\n- Closed circle: the number is taken in."
     },
     {
-      "heading": "Example",
-      "text": "\"n is not less than −30\" means **n ≥ −30**: closed circle, arrow to the right."
+      "heading": "Example 1: Words for the graph",
+      "text": "\"n is not less than −30\" means n can be −30 or greater: **n ≥ −30**. Closed circle, arrow to the right.\n\"At most\" and \"not greater than\" mean ≤. \"More than\" means >. \"Below\" and \"fewer than\" mean <.",
+      "kind": "example",
+      "pic": {
+        "kind": "ray",
+        "lo": -33,
+        "hi": -27,
+        "lab": 2,
+        "at": -30,
+        "open": false,
+        "dir": 1
+      }
+    },
+    {
+      "heading": "Example 2: A story",
+      "text": "\"It never got as warm as 25 degrees.\" So every temperature was less than 25: open circle at 25, arrow to the left.",
+      "kind": "example",
+      "pic": {
+        "kind": "ray",
+        "lo": 22,
+        "hi": 28,
+        "lab": 2,
+        "at": 25,
+        "open": true,
+        "dir": -1
+      }
+    },
+    {
+      "heading": "Example 3: The number stands first",
+      "text": "20 ≥ k says: 20 is greater than or equal to k. So k ≤ 20, and the arrow goes to the left.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Integers on the graph",
+      "text": "The graph has an open circle at 15 and an arrow to the right. The least integer on it is 16, because 15 is left out. With a closed circle it would be 15. And for x > 15 1/2, it is 16, too.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Move the graph",
+      "text": "Add 20 to every number of x < −12. Each number moves 20 to the right, so the circle moves, too: y < 8. Open stays open, and the arrow keeps its side.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A graph and a second rule",
+      "text": "A graph has a closed circle at −18 and an arrow to the right. How many integers on it are also less than −9 1/2?\n1. The graph shows x ≥ −18. So −18 is the first integer.\n2. Less than −9 1/2: the last one is −10.\n3. From −18 to −10 there are −10 − (−18) + 1 = **9** integers.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "\"Not less than\" sounds like \"less\", but it means greater than or equal to.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Take a number under the arrow, and ask if the sentence is true for it. Then do the same with the number at the circle.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- \"At least\", \"not less than\": ≥, closed, to the right.\n- \"At most\", \"not greater than\": ≤, closed, to the left.\n- \"More than\", \"above\": >, open. \"Less than\", \"below\": <, open.",
+      "kind": "sum"
     }
   ],
   "sets": [

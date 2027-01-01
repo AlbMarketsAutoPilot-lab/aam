@@ -6,12 +6,48 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Two rules for the sign",
-      "text": "Rule 1: if both signs are the same, add the absolute values and keep the sign. Rule 2: if the signs are different, subtract the absolute values and take the sign of the number farther from 0. So the sum of a positive and a negative number can be positive, negative or 0: it depends on their distances from 0. Two opposites always make 0. When you check a calculation, look at two things: was the right operation used, and is the sign right?"
+      "heading": "Think before you calculate",
+      "text": "Often you can tell the sign of a sum without the exact result. Look at two things: the signs, and which number is farther from 0."
     },
     {
-      "heading": "Example",
-      "text": "−900 + 750 = −(900 − 750), because −900 is farther from 0. But −900 + (−750) = −(900 + 750). And −900 + 900 is **0**."
+      "heading": "Example 1: Write it with positive numbers",
+      "text": "- −900 + (−750) = −(900 + 750). Both are negative: add, and the result is negative.\n- −900 + 750 = −(900 − 750). The signs are different: subtract, and −900 is farther from 0.\n- 900 + (−750) = 900 − 750. Now the positive number is farther from 0.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Positive, negative or 0?",
+      "text": "- −510 + 640 is positive, because 640 is farther from 0.\n- 510 + (−640) is negative, because −640 is farther from 0.\n- −640 + |−640| = −640 + 640 = 0. A number and its opposite always make 0.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: With letters",
+      "text": "p is negative and q is positive. Is p + q positive? You cannot know it yet. But if you also know that |p| > |q|, the negative number is farther from 0, and the sum is negative.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Find the mistake",
+      "text": "Someone writes −900 + 750 = 150. The size is right, because 900 − 750 = 150. But the sign is wrong: it must be −150. Someone else writes −1,650. Here the numbers were added, although the signs are different.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The greatest possible sum",
+      "text": "|a| = 800, |b| = 500 and |c| = 200. Exactly two of the three numbers are negative. What is the greatest possible value of a + b + c?\n1. The sum is greatest when the one positive number is as great as possible. So a = 800.\n2. Then b = −500 and c = −200. Together they are −700.\n3. 800 + (−700) = **100**.\nFor the least sum, the positive number must be as small as possible: 200 + (−1,300) = **−1,100**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "\"The sum of two integers is negative\" does not mean that both are negative. One can be positive, if the other one is farther from 0.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Test a rule with small numbers, for example −5 and 3, and then −3 and 5.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Same signs: the sum has this sign.\n- Different signs: the number farther from 0 decides.\n- Opposites make 0.",
+      "kind": "sum"
     }
   ],
   "sets": [

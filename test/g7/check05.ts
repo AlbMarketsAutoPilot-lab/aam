@@ -169,7 +169,7 @@ export function checkT5(q: Question, id: string): boolean | null {
   for (const [re, f] of IN) if ((m = re.exec(s))) { const z = solve(f(m)); ok(z); return only((o) => same(solve(o), z)); }
   for (const [re, f] of WH) if (re.test(s)) { const z = solve(f(s.match(/\d+(?:\.\d+)?/g)!)); worked(right.slice(A.length + 2), /[a-z] ≤|[a-z] ≥/.test(right) ? z : undefined); return only((o) => num(o) === (up(z.q) ? least(z) : greatest(z))); }
   if ((m = /shows that [a-z] is (.+) (−?\d+)\?$/.exec(s)) || (m = /^All numbers [a-z] are (.+) (−?\d+)\. Which graph/.exec(s))) { expect(REL[m[1]], m[1]).toBeTruthy(); return graph({ q: REL[m[1]], n: num(m[2]) }); }
-  if ((m = /^Ice cream must be kept at (−?\d+) degrees? or colder/.exec(s))) return graph({ q: "≤", n: num(m[1]) });
+  if ((m = /^A snow machine works only at (−?\d+) degrees? or colder/.exec(s))) return graph({ q: "≤", n: num(m[1]) });
   if ((m = /^It never got as cold as (−?\d+) degrees?/.exec(s))) return graph({ q: ">", n: num(m[1]) });
   if ((m = /a player with (−?\d+) or more points stays in/.exec(s))) return graph({ q: "≥", n: num(m[1]) });
   if ((m = /score falls below (−?\d+) is out/.exec(s))) return graph({ q: "<", n: num(m[1]) });
