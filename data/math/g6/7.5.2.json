@@ -6,12 +6,58 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Count with a plan",
-      "text": "A face is a flat side, an edge is where two faces meet, and a vertex is a corner. Do not count one by one: use the base. A prism has its corners twice, at the top and at the bottom, and edges at the top, at the bottom, and between them. A pyramid has the corners of its base and the tip, and as many edges up to the tip as around the base. To go backward, ask how often the sides of the base are counted. The dashed lines in a picture are hidden edges. They count, too."
+      "heading": "Faces, edges, vertices",
+      "text": "Faces are the flat sides of a solid. Edges are the lines where two faces meet. Vertices are the corners."
     },
     {
-      "heading": "Example",
-      "text": "A prism with a base of 200 sides has 202 faces, 600 edges, and 400 vertices."
+      "heading": "Example 1: A prism",
+      "text": "The picture shows a prism. Its base has 6 sides.\n- Vertices: 6 at the top and 6 at the bottom, 2 × 6 = 12.\n- Edges: 6 at the top, 6 at the bottom and 6 between them, 3 × 6 = 18.\n- Faces: 6 rectangles and 2 bases, 6 + 2 = 8.",
+      "kind": "example",
+      "pic": {
+        "kind": "solid6",
+        "s": "prism",
+        "n": 6
+      }
+    },
+    {
+      "heading": "Example 2: A pyramid",
+      "text": "A pyramid on a base with 40 sides has 40 corners and a tip: 40 + 1 = **41** vertices. It has 40 triangles and 1 base: 41 faces. It has 40 edges at the base and 40 that go up: 2 × 40 = **80** edges.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Go backward",
+      "text": "A prism has 150 edges. 3 × n = 150, so its base has 150 ÷ 3 = **50** sides.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A rule for all",
+      "text": "For every solid with flat faces like these, faces + vertices = edges + 2. A solid has 60 vertices and 90 edges. 90 + 2 = 92, so it has 92 − 60 = **32** faces.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Cut off a corner",
+      "text": "If you cut a small corner off a prism, a new triangle appears. So there is 1 face more. The old corner is gone, but 3 new ones appear.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Two solids with the same base",
+      "text": "A prism and a pyramid have equal bases. Together they have 100 edges. How many vertices do they have together?\n1. The prism has 3 edges for each side of the base, the pyramid has 2. That is 5 together.\n2. The base has 100 ÷ 5 = 20 sides.\n3. Vertices: 2 × 20 = 40 and 20 + 1 = 21. Together: 40 + 21 = **61**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Count the hidden edges and corners, too. In the picture, they are dashed.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Use the rule: faces + vertices must be 2 more than the edges. For the prism in Example 1: 8 + 12 = 18 + 2.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Prism with n sides at the base: n + 2 faces, 3n edges, 2n vertices.\n- Pyramid: n + 1 faces, 2n edges, n + 1 vertices.\n- Faces + vertices = edges + 2.",
+      "kind": "sum"
     }
   ],
   "sets": [

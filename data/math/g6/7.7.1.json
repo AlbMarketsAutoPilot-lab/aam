@@ -6,12 +6,60 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "One base and its triangles",
-      "text": "A square pyramid has 5 faces: one square and four equal triangles. The base of each triangle is a side of the square. The height of the triangle goes from the tip down the middle of the face. It is not the height of the pyramid inside. Find the square, find one triangle, take it four times, and add. A pyramid with 4 equal triangles has no square at all. For a roof, the square at the bottom does not count. If a pyramid stands on a cube, the faces between them are hidden."
+      "heading": "One square and four triangles",
+      "text": "A square pyramid has 5 faces: the square at the bottom and 4 equal triangles. For the triangles you need their own height. It runs on the slanted face, from the edge of the base to the tip."
     },
     {
-      "heading": "Example",
-      "text": "A square of 100 by 100 units and four triangles of 7,000 square units make 38,000 square units."
+      "heading": "Example 1: The whole surface",
+      "text": "In the picture, the base edge is 10 and the height of each triangle is 12. The square: 10 × 10 = 100. One triangle: 10 × 12 ÷ 2 = 60, and four are 240. Together: 100 + 240 = **340**.",
+      "kind": "example",
+      "pic": {
+        "kind": "solid6",
+        "s": "spyr",
+        "b": 10,
+        "h": 12,
+        "k": 0,
+        "L": 0,
+        "lab": {
+          "b": "10",
+          "h": "12"
+        }
+      }
+    },
+    {
+      "heading": "Example 2: Only the triangles",
+      "text": "A roof is a pyramid on a square with sides of 20 meters. Each triangle is 15 meters high. 4 × 20 × 15 ÷ 2 = **600** square meters. The bottom is not a part of the roof.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The height is missing",
+      "text": "The surface is 1,500 square centimeters, and the base edge is 30 centimeters. The square has 900, so the triangles have 600. One has 150, and its height is 2 × 150 ÷ 30 = **10** centimeters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A cube with a pyramid on top",
+      "text": "The cube shows only 5 squares, because the pyramid covers its top. The pyramid shows only its 4 triangles. With the edge 20 and triangles 25 high: 5 × 400 = 2,000 and 4 × 20 × 25 ÷ 2 = 1,000. Together: 2,000 + 1,000 = **3,000**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Two pyramids, base to base",
+      "text": "Two equal square pyramids are glued together at their squares. Each one had a surface of 800 square centimeters, and the base edge is 10 centimeters. What is the surface of the new solid?\n1. One square: 10 × 10 = 100.\n2. The triangles of one pyramid: 800 − 100 = 700.\n3. Both squares are hidden now, so it is 2 × 700 = **1,400**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The height of the triangle is not the height of the pyramid. The pyramid is lower, because its height goes straight up inside.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Which faces can you touch from outside? Count only these.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Surface = square + 4 triangles.\n- One triangle: base edge × its height ÷ 2.\n- Faces that are glued together do not count.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -396,12 +444,60 @@
   "us": {
     "intro": [
       {
-        "heading": "One base and its triangles",
-        "text": "A square pyramid has 5 faces: one square and four equal triangles. The base of each triangle is a side of the square. The height of the triangle goes from the tip down the middle of the face. It is not the height of the pyramid inside. Find the square, find one triangle, take it four times, and add. A pyramid with 4 equal triangles has no square at all. For a roof, the square at the bottom does not count. If a pyramid stands on a cube, the faces between them are hidden."
+        "heading": "One square and four triangles",
+        "text": "A square pyramid has 5 faces: the square at the bottom and 4 equal triangles. For the triangles you need their own height. It runs on the slanted face, from the edge of the base to the tip."
       },
       {
-        "heading": "Example",
-        "text": "A square of 100 by 100 units and four triangles of 7,000 square units make 38,000 square units."
+        "heading": "Example 1: The whole surface",
+        "text": "In the picture, the base edge is 10 and the height of each triangle is 12. The square: 10 × 10 = 100. One triangle: 10 × 12 ÷ 2 = 60, and four are 240. Together: 100 + 240 = **340**.",
+        "kind": "example",
+        "pic": {
+          "kind": "solid6",
+          "s": "spyr",
+          "b": 10,
+          "h": 12,
+          "k": 0,
+          "L": 0,
+          "lab": {
+            "b": "10",
+            "h": "12"
+          }
+        }
+      },
+      {
+        "heading": "Example 2: Only the triangles",
+        "text": "A roof is a pyramid on a square with sides of 30 feet. Each triangle is 20 feet high. 4 × 30 × 20 ÷ 2 = **1,200** square feet. The bottom is not a part of the roof.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: The height is missing",
+        "text": "The surface is 2,000 square inches, and the base edge is 20 inches. The square has 400, so the triangles have 1,600. One has 400, and its height is 2 × 400 ÷ 20 = **40** inches.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: A cube with a pyramid on top",
+        "text": "The cube shows only 5 squares, because the pyramid covers its top. The pyramid shows only its 4 triangles. With the edge 20 and triangles 25 high: 5 × 400 = 2,000 and 4 × 20 × 25 ÷ 2 = 1,000. Together: 2,000 + 1,000 = **3,000**.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: Two pyramids, base to base",
+        "text": "Two equal square pyramids are glued together at their squares. Each one had a surface of 800 square inches, and the base edge is 10 inches. What is the surface of the new solid?\n1. One square: 10 × 10 = 100.\n2. The triangles of one pyramid: 800 − 100 = 700.\n3. Both squares are hidden now, so it is 2 × 700 = **1,400**.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "The height of the triangle is not the height of the pyramid. The pyramid is lower, because its height goes straight up inside.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Which faces can you touch from outside? Count only these.",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Surface = square + 4 triangles.\n- One triangle: base edge × its height ÷ 2.\n- Faces that are glued together do not count.",
+        "kind": "sum"
       }
     ],
     "sets": [

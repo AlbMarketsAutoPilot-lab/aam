@@ -6,12 +6,65 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "All about the box",
-      "text": "The volume of a rectangular prism is length times width times height. If one edge is missing, divide the volume by the product of the other two. The surface area of a cube helps, too: divide it by 6 to get one face, find the edge, and multiply it three times. The area of a face is the product of two edges, so a known edge gives you the other one. If one edge grows by a percent, the volume grows by the same percent. If two edges change, take one step after the other."
+      "heading": "Three edges, one volume",
+      "text": "Volume = length × width × height. With decimals it works the same way. And if the volume is known, divide to get a missing edge."
     },
     {
-      "heading": "Example",
-      "text": "Edges of 100, 50, and 2 units make 10,000 cubic units."
+      "heading": "Example 1: Decimals",
+      "text": "2.5 × 4 × 6.5 = 10 × 6.5 = **65** cubic meters. Multiply first what gives an easy number.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A missing edge",
+      "text": "In the picture, the volume is 360. 10 × 8 = 80, and 360 ÷ 80 = **4.5**. That is the height.",
+      "kind": "example",
+      "pic": {
+        "kind": "prism",
+        "cols": [
+          [
+            10,
+            4.5
+          ]
+        ],
+        "w": 8,
+        "u": "",
+        "ask": "h"
+      }
+    },
+    {
+      "heading": "Example 3: From the surface to the volume of a cube",
+      "text": "A cube has a surface of 2,400 square centimeters. One face has 2,400 ÷ 6 = 400, and 20 × 20 = 400. So the edge is 20, and the volume is 20 × 20 × 20 = **8,000** cubic centimeters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Changes in percent",
+      "text": "A box of 200 cubic units gets 10% longer and 50% lower. Longer: 200 × 1.1 = 220. Lower: 220 × 0.5 = **110**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Two faces are known",
+      "text": "A box is 20 meters long. Its top has 200 square meters, and its front has 300. The width is 200 ÷ 20 = 10, and the height is 300 ÷ 20 = 15. The volume is 20 × 10 × 15 = **3,000** cubic meters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Pour the water",
+      "text": "A box of 50 by 20 by 10 centimeters is full of water. It is poured into an empty tank with a bottom of 40 by 50 centimeters. How high does the water stand?\n1. The water: 50 × 20 × 10 = 10,000 cubic centimeters.\n2. The bottom of the tank: 40 × 50 = 2,000.\n3. 10,000 ÷ 2,000 = **5** centimeters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Surface is measured in square units, volume in cubic units. Do not mix them.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Multiply your three edges once more. Do you get the volume?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Volume = length × width × height.\n- Missing edge = volume ÷ the product of the other two.\n- Water keeps its volume when it is poured.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -342,12 +395,65 @@
   "us": {
     "intro": [
       {
-        "heading": "All about the box",
-        "text": "The volume of a rectangular prism is length times width times height. If one edge is missing, divide the volume by the product of the other two. The surface area of a cube helps, too: divide it by 6 to get one face, find the edge, and multiply it three times. The area of a face is the product of two edges, so a known edge gives you the other one. If one edge grows by a percent, the volume grows by the same percent. If two edges change, take one step after the other."
+        "heading": "Three edges, one volume",
+        "text": "Volume = length × width × height. With decimals it works the same way. And if the volume is known, divide to get a missing edge."
       },
       {
-        "heading": "Example",
-        "text": "Edges of 100, 50, and 2 units make 10,000 cubic units."
+        "heading": "Example 1: Decimals",
+        "text": "1.5 × 8 × 2.5 = 12 × 2.5 = **30** cubic feet. Multiply first what gives an easy number.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: A missing edge",
+        "text": "In the picture, the volume is 360. 10 × 8 = 80, and 360 ÷ 80 = **4.5**. That is the height.",
+        "kind": "example",
+        "pic": {
+          "kind": "prism",
+          "cols": [
+            [
+              10,
+              4.5
+            ]
+          ],
+          "w": 8,
+          "u": "",
+          "ask": "h"
+        }
+      },
+      {
+        "heading": "Example 3: From the surface to the volume of a cube",
+        "text": "A cube has a surface of 600 square inches. One face has 600 ÷ 6 = 100, and 10 × 10 = 100. So the edge is 10, and the volume is 10 × 10 × 10 = **1,000** cubic inches.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: Changes in percent",
+        "text": "A box of 200 cubic units gets 10% longer and 50% lower. Longer: 200 × 1.1 = 220. Lower: 220 × 0.5 = **110**.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: Two faces are known",
+        "text": "A box is 25 feet long. Its top has 250 square feet, and its front has 200. The width is 250 ÷ 25 = 10, and the height is 200 ÷ 25 = 8. The volume is 25 × 10 × 8 = **2,000** cubic feet.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 6: Pour the water",
+        "text": "A box of 20 by 10 by 12 inches is full of water. It is poured into an empty tank with a bottom of 30 by 20 inches. How high does the water stand?\n1. The water: 20 × 10 × 12 = 2,400 cubic inches.\n2. The bottom of the tank: 30 × 20 = 600.\n3. 2,400 ÷ 600 = **4** inches.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "Surface is measured in square units, volume in cubic units. Do not mix them.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Multiply your three edges once more. Do you get the volume?",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Volume = length × width × height.\n- Missing edge = volume ÷ the product of the other two.\n- Water keeps its volume when it is poured.",
+        "kind": "sum"
       }
     ],
     "sets": [

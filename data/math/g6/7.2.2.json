@@ -7,11 +7,123 @@
   "intro": [
     {
       "heading": "Multiply, then take half",
-      "text": "For the area of a triangle, multiply the base by the height and divide by 2. To go backward, double the area first. Then divide by the length you know. Check which height belongs to which side: the slanted sides are not heights. In a right triangle, the two short sides make the right angle, so each is the height of the other. With the area you can then find the height to the long side. For the same area and the same base, a triangle needs a height twice as long as a parallelogram."
+      "text": "The area of a triangle is base × height ÷ 2. If the area is known, go backward: first double it, then divide."
     },
     {
-      "heading": "Example",
-      "text": "An area of 40,000 square units with a base of 800 units has a height of 100 units."
+      "heading": "Example 1: Find the area",
+      "text": "The base is 20 centimeters, and the height is 12.5 centimeters. 20 × 12.5 = 250, and 250 ÷ 2 = **125** square centimeters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Find the height",
+      "text": "A triangle has an area of 300 square meters and a base of 40 meters. Base times height is twice the area: 600. 600 ÷ 40 = **15** meters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Mixed numbers",
+      "text": "2 1/2 centimeters by 3 1/3 centimeters: 5/2 × 10/3 = 50/6, and half of it is 50/12, or **4 1/6** square centimeters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A right triangle",
+      "text": "In the picture, the sides 6 and 8 make a right angle, so the area is 6 × 8 ÷ 2 = 24. The long side is 10. Now take it as the base: its height is 2 × 24 ÷ 10 = **4.8**.",
+      "kind": "example",
+      "pic": {
+        "kind": "afig",
+        "polys": [
+          [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                8,
+                0
+              ],
+              [
+                0,
+                6
+              ]
+            ],
+            0
+          ]
+        ],
+        "dims": [
+          {
+            "a": [
+              0,
+              0
+            ],
+            "b": [
+              8,
+              0
+            ],
+            "t": "8",
+            "at": "s"
+          },
+          {
+            "a": [
+              0,
+              0
+            ],
+            "b": [
+              0,
+              6
+            ],
+            "t": "6",
+            "at": "w"
+          },
+          {
+            "a": [
+              0,
+              6
+            ],
+            "b": [
+              8,
+              0
+            ],
+            "t": "10",
+            "at": "n"
+          }
+        ],
+        "rt": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              0
+            ],
+            [
+              0,
+              6
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 5: The height grows",
+      "text": "A triangle has an area of 100 square meters and a base of 20 meters. Another triangle has the same base, but it is 3 meters higher. What is its area?\n1. The first height: 2 × 100 ÷ 20 = 10 meters.\n2. The second height: 10 + 3 = 13 meters.\n3. Its area: 20 × 13 ÷ 2 = **130** square meters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "When you look for a missing length, double the area first. Without this step, your answer is only half of the right one.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put your length back into the rule. Do you get the area from the text?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Area = base × height ÷ 2.\n- Missing length = 2 × area ÷ the other length.\n- In a right triangle, the two short sides are base and height.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -395,11 +507,123 @@
     "intro": [
       {
         "heading": "Multiply, then take half",
-        "text": "For the area of a triangle, multiply the base by the height and divide by 2. To go backward, double the area first. Then divide by the length you know. Check which height belongs to which side: the slanted sides are not heights. In a right triangle, the two short sides make the right angle, so each is the height of the other. With the area you can then find the height to the long side. For the same area and the same base, a triangle needs a height twice as long as a parallelogram."
+        "text": "The area of a triangle is base × height ÷ 2. If the area is known, go backward: first double it, then divide."
       },
       {
-        "heading": "Example",
-        "text": "An area of 40,000 square units with a base of 800 units has a height of 100 units."
+        "heading": "Example 1: Find the area",
+        "text": "The base is 30 inches, and the height is 8.5 inches. 30 × 8.5 = 255, and 255 ÷ 2 = **127.5** square inches.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: Find the height",
+        "text": "A triangle has an area of 200 square feet and a base of 16 feet. Base times height is twice the area: 400. 400 ÷ 16 = **25** feet.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: Mixed numbers",
+        "text": "1 1/2 inches by 3 2/3 inches: 3/2 × 11/3 = 33/6, and half of it is 33/12, or **2 3/4** square inches.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: A right triangle",
+        "text": "In the picture, the sides 6 and 8 make a right angle, so the area is 6 × 8 ÷ 2 = 24. The long side is 10. Now take it as the base: its height is 2 × 24 ÷ 10 = **4.8**.",
+        "kind": "example",
+        "pic": {
+          "kind": "afig",
+          "polys": [
+            [
+              [
+                [
+                  0,
+                  0
+                ],
+                [
+                  8,
+                  0
+                ],
+                [
+                  0,
+                  6
+                ]
+              ],
+              0
+            ]
+          ],
+          "dims": [
+            {
+              "a": [
+                0,
+                0
+              ],
+              "b": [
+                8,
+                0
+              ],
+              "t": "8",
+              "at": "s"
+            },
+            {
+              "a": [
+                0,
+                0
+              ],
+              "b": [
+                0,
+                6
+              ],
+              "t": "6",
+              "at": "w"
+            },
+            {
+              "a": [
+                0,
+                6
+              ],
+              "b": [
+                8,
+                0
+              ],
+              "t": "10",
+              "at": "n"
+            }
+          ],
+          "rt": [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                8,
+                0
+              ],
+              [
+                0,
+                6
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Example 5: The height grows",
+        "text": "A triangle has an area of 150 square feet and a base of 30 feet. Another triangle has the same base, but it is 4 feet higher. What is its area?\n1. The first height: 2 × 150 ÷ 30 = 10 feet.\n2. The second height: 10 + 4 = 14 feet.\n3. Its area: 30 × 14 ÷ 2 = **210** square feet.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "When you look for a missing length, double the area first. Without this step, your answer is only half of the right one.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Put your length back into the rule. Do you get the area from the text?",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Area = base × height ÷ 2.\n- Missing length = 2 × area ÷ the other length.\n- In a right triangle, the two short sides are base and height.",
+        "kind": "sum"
       }
     ],
     "sets": [

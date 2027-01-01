@@ -6,12 +6,199 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Two trapezoids make a parallelogram",
-      "text": "A trapezoid has two parallel sides. They are its bases, and the distance between them is the height. Turn a second, equal trapezoid upside down and put it beside the first one. Both together are a parallelogram. Its base is the sum of the two parallel sides. So one trapezoid is half of this sum times the height. You can also cut a trapezoid into two triangles, or into a rectangle and triangles, and add the parts. It is always as large as a rectangle that is as long as the mean of the parallel sides."
+      "heading": "Two parallel sides",
+      "text": "A trapezoid has two parallel sides with different lengths. The distance between them is the height. There are many ways to see its area.\nArea = (one parallel side + the other one) × height ÷ 2"
     },
     {
-      "heading": "Example",
-      "text": "Parallel sides of 300 and 700 units and a height of 100 units make 50,000 square units."
+      "heading": "Example 1: Two equal trapezoids",
+      "text": "Put two equal trapezoids together, one of them turned around. You get a parallelogram. In the picture its base is 10 + 6 = 16, and its height is 5. 16 × 5 = 80. One trapezoid is half of it: **40** square units.",
+      "kind": "example",
+      "pic": {
+        "kind": "afig",
+        "polys": [
+          [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                10,
+                0
+              ],
+              [
+                8,
+                5
+              ],
+              [
+                2,
+                5
+              ]
+            ],
+            0
+          ],
+          [
+            [
+              [
+                10,
+                0
+              ],
+              [
+                16,
+                0
+              ],
+              [
+                18,
+                5
+              ],
+              [
+                8,
+                5
+              ]
+            ],
+            1
+          ]
+        ],
+        "dims": [
+          {
+            "a": [
+              0,
+              0
+            ],
+            "b": [
+              10,
+              0
+            ],
+            "t": "10",
+            "at": "s"
+          },
+          {
+            "a": [
+              10,
+              0
+            ],
+            "b": [
+              16,
+              0
+            ],
+            "t": "6",
+            "at": "s"
+          },
+          {
+            "a": [
+              2,
+              5
+            ],
+            "b": [
+              2,
+              0
+            ],
+            "t": "5",
+            "at": "e",
+            "dash": true
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: Two triangles",
+      "text": "A diagonal cuts a trapezoid into two triangles. Both have the same height. With the parallel sides 30 and 20 and the height 10: 30 × 10 ÷ 2 = 150 and 20 × 10 ÷ 2 = 100. Together: 150 + 100 = **250**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The side in the middle",
+      "text": "A rectangle with the same height and the same area is as long as the number in the middle of both sides. For 30 and 20, that is (30 + 20) ÷ 2 = **25**. And 25 × 10 = 250.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: One side grows",
+      "text": "One parallel side gets 4 longer, and the height is 50. Then the area grows by a triangle with the base 4 and the height 50: 4 × 50 ÷ 2 = **100**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: From one triangle to the whole",
+      "text": "A diagonal cuts a trapezoid into two triangles. The blue one has an area of 120 and the parallel side 20. The other parallel side is 30. How large is the trapezoid?\n1. The height: 2 × 120 ÷ 20 = 12.\n2. The other triangle has the same height: 30 × 12 ÷ 2 = 180.\n3. Both together: 120 + 180 = **300**.",
+      "kind": "example",
+      "pic": {
+        "kind": "afig",
+        "polys": [
+          [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                20,
+                0
+              ],
+              [
+                5,
+                12
+              ]
+            ],
+            0
+          ],
+          [
+            [
+              [
+                20,
+                0
+              ],
+              [
+                35,
+                12
+              ],
+              [
+                5,
+                12
+              ]
+            ],
+            1
+          ]
+        ],
+        "dims": [
+          {
+            "a": [
+              0,
+              0
+            ],
+            "b": [
+              20,
+              0
+            ],
+            "t": "20",
+            "at": "s"
+          },
+          {
+            "a": [
+              5,
+              12
+            ],
+            "b": [
+              35,
+              12
+            ],
+            "t": "30",
+            "at": "n"
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not use the slanted sides. Only the parallel sides and the height count.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "The area must lie between two rectangles: one with the short side and one with the long side.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Add the parallel sides, multiply by the height, divide by 2.\n- Cut a figure into parts if you forget the rule.\n- Both triangles of a trapezoid have the same height.",
+      "kind": "sum"
     }
   ],
   "sets": [

@@ -7,11 +7,112 @@
   "intro": [
     {
       "heading": "Half of a parallelogram",
-      "text": "Two equal triangles make a parallelogram with the same base and the same height. So the area of a triangle is half of base times height. The base can be any side. The height goes from the opposite corner straight to the line of the base, at a right angle. Sometimes it stands outside the triangle. A triangle that reaches across a whole rectangle takes exactly half of it. And if a line from the top corner cuts the base into parts, it shares the area in the same way, because the height is the same."
+      "text": "Cut a parallelogram along its diagonal. You get two equal triangles. So a triangle is half of a parallelogram with the same base and the same height.\nArea of a triangle = base × height ÷ 2"
     },
     {
-      "heading": "Example",
-      "text": "A triangle with a base of 900 units and a height of 100 units has an area of 45,000 square units."
+      "heading": "Example 1: Base and height",
+      "text": "In the picture, the base is 12 and the height is 5. 12 × 5 = 60, and half of it is **30** square units.",
+      "kind": "example",
+      "pic": {
+        "kind": "afig",
+        "polys": [
+          [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                12,
+                0
+              ],
+              [
+                4,
+                5
+              ]
+            ],
+            0
+          ]
+        ],
+        "dims": [
+          {
+            "a": [
+              0,
+              0
+            ],
+            "b": [
+              12,
+              0
+            ],
+            "t": "12",
+            "at": "s"
+          },
+          {
+            "a": [
+              4,
+              5
+            ],
+            "b": [
+              4,
+              0
+            ],
+            "t": "5",
+            "at": "e",
+            "dash": true
+          }
+        ],
+        "rt": [
+          [
+            [
+              4,
+              0
+            ],
+            [
+              12,
+              0
+            ],
+            [
+              4,
+              5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: The height stands outside",
+      "text": "Sometimes the top of a triangle is not above its base. Then the height stands beside the triangle. The rule is the same. With the base 10 and the height 30, the area is 10 × 30 ÷ 2 = **150**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The same height",
+      "text": "Two triangles stand side by side and have the same tip. Their bases are 3 and 5, and together they have an area of 200. They have the same height, so the area is shared like the bases. 3 + 5 = 8 parts, and one part is 200 ÷ 8 = 25. The areas are 3 × 25 = **75** and 5 × 25 = **125**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Cut a triangle into equal parts",
+      "text": "Divide the base of a triangle into 4 equal pieces, and draw lines to the tip. All 4 small triangles have the same base and the same height. So they have the same area, although they look different.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: From a small part to the whole",
+      "text": "A diagonal cuts a parallelogram into two triangles. One of them is cut into 4 parts with equal bases. One small part has an area of 25. How large is the parallelogram?\n1. The triangle has 4 such parts: 4 × 25 = 100.\n2. The parallelogram is twice as large: 2 × 100 = **200**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not forget to divide by 2. Base times height is the area of the parallelogram.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Draw the rectangle around the triangle. The triangle must be half of it, or less if the tip stands outside.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Area = base × height ÷ 2.\n- The height makes a right angle with the base.\n- Same base and same height: same area.",
+      "kind": "sum"
     }
   ],
   "sets": [

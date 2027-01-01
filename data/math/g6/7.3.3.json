@@ -6,12 +6,130 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Cut it into known shapes",
-      "text": "Many figures are made of rectangles, triangles, and parallelograms. Cut the figure with straight lines into such parts. Write the area of each part, and add them. Take half only for the triangles. Sometimes a length is not written, but you can find it: subtract the height of the wall from the whole height to get the height of the roof. A kite is made of two triangles with the same base, so its area is half of the product of its two diagonals. If the whole area is known, subtract the parts you know."
+      "heading": "Put together from simple figures",
+      "text": "A house, an arrow or a kite is not one simple figure. But you can cut it into rectangles and triangles. Find the area of every part, and add."
     },
     {
-      "heading": "Example",
-      "text": "A square of 100 by 100 units with a triangle of 3,000 square units on top has 13,000 square units."
+      "heading": "Example 1: A house",
+      "text": "In the picture, the rectangle is 20 by 10: 20 × 10 = 200. The triangle on top has the base 20 and the height 6: 20 × 6 ÷ 2 = 60. Together: 200 + 60 = **260**.",
+      "kind": "example",
+      "pic": {
+        "kind": "afig",
+        "polys": [
+          [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                20,
+                0
+              ],
+              [
+                20,
+                10
+              ],
+              [
+                0,
+                10
+              ]
+            ],
+            0
+          ],
+          [
+            [
+              [
+                0,
+                10
+              ],
+              [
+                20,
+                10
+              ],
+              [
+                10,
+                16
+              ]
+            ],
+            1
+          ]
+        ],
+        "dims": [
+          {
+            "a": [
+              0,
+              0
+            ],
+            "b": [
+              20,
+              0
+            ],
+            "t": "20",
+            "at": "s"
+          },
+          {
+            "a": [
+              0,
+              0
+            ],
+            "b": [
+              0,
+              10
+            ],
+            "t": "10",
+            "at": "w"
+          },
+          {
+            "a": [
+              10,
+              16
+            ],
+            "b": [
+              10,
+              10
+            ],
+            "t": "6",
+            "at": "e",
+            "dash": true
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: The whole height is given",
+      "text": "A wall is 30 meters wide. It is 20 meters high at the tip, but only 12 meters at the sides. The triangle is 20 − 12 = 8 meters high. 30 × 12 = 360 and 30 × 8 ÷ 2 = 120. Together: 360 + 120 = **480** square meters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A kite",
+      "text": "The short diagonal cuts a kite into two triangles with the same base. With the base 30 centimeters and the heights 20 and 50 centimeters, the area is 30 × 70 ÷ 2 = **1,050** square centimeters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A missing height",
+      "text": "The whole figure has 500 square meters. The rectangle is 20 by 20 meters, that is 400. So the triangle has 100 square meters. Its base is 20 meters, and its height is 2 × 100 ÷ 20 = **10** meters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: How high is it at the tip?",
+      "text": "A wall is a rectangle with a triangle on top. Both are 20 meters wide. The rectangle has 300 square meters, and the triangle has 50.\n1. The rectangle is 300 ÷ 20 = 15 meters high.\n2. The triangle is 2 × 50 ÷ 20 = 5 meters high.\n3. The tip is at 15 + 5 = **20** meters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not use the height of the whole figure for the triangle. First subtract the height of the rectangle.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Draw the cuts into the figure. Is every part counted once?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Cut the figure into parts that you know.\n- Find lengths that are not written: add or subtract.\n- Add the areas.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -686,12 +804,130 @@
   "us": {
     "intro": [
       {
-        "heading": "Cut it into known shapes",
-        "text": "Many figures are made of rectangles, triangles, and parallelograms. Cut the figure with straight lines into such parts. Write the area of each part, and add them. Take half only for the triangles. Sometimes a length is not written, but you can find it: subtract the height of the wall from the whole height to get the height of the roof. A kite is made of two triangles with the same base, so its area is half of the product of its two diagonals. If the whole area is known, subtract the parts you know."
+        "heading": "Put together from simple figures",
+        "text": "A house, an arrow or a kite is not one simple figure. But you can cut it into rectangles and triangles. Find the area of every part, and add."
       },
       {
-        "heading": "Example",
-        "text": "A square of 100 by 100 units with a triangle of 3,000 square units on top has 13,000 square units."
+        "heading": "Example 1: A house",
+        "text": "In the picture, the rectangle is 20 by 10: 20 × 10 = 200. The triangle on top has the base 20 and the height 6: 20 × 6 ÷ 2 = 60. Together: 200 + 60 = **260**.",
+        "kind": "example",
+        "pic": {
+          "kind": "afig",
+          "polys": [
+            [
+              [
+                [
+                  0,
+                  0
+                ],
+                [
+                  20,
+                  0
+                ],
+                [
+                  20,
+                  10
+                ],
+                [
+                  0,
+                  10
+                ]
+              ],
+              0
+            ],
+            [
+              [
+                [
+                  0,
+                  10
+                ],
+                [
+                  20,
+                  10
+                ],
+                [
+                  10,
+                  16
+                ]
+              ],
+              1
+            ]
+          ],
+          "dims": [
+            {
+              "a": [
+                0,
+                0
+              ],
+              "b": [
+                20,
+                0
+              ],
+              "t": "20",
+              "at": "s"
+            },
+            {
+              "a": [
+                0,
+                0
+              ],
+              "b": [
+                0,
+                10
+              ],
+              "t": "10",
+              "at": "w"
+            },
+            {
+              "a": [
+                10,
+                16
+              ],
+              "b": [
+                10,
+                10
+              ],
+              "t": "6",
+              "at": "e",
+              "dash": true
+            }
+          ]
+        }
+      },
+      {
+        "heading": "Example 2: The whole height is given",
+        "text": "A wall is 40 feet wide. It is 30 feet high at the tip, but only 20 feet at the sides. The triangle is 30 − 20 = 10 feet high. 40 × 20 = 800 and 40 × 10 ÷ 2 = 200. Together: 800 + 200 = **1,000** square feet.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: A kite",
+        "text": "The short diagonal cuts a kite into two triangles with the same base. With the base 20 inches and the heights 15 and 45 inches, the area is 20 × 60 ÷ 2 = **600** square inches.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: A missing height",
+        "text": "The whole figure has 1,100 square feet. The rectangle is 30 by 30 feet, that is 900. So the triangle has 200 square feet. Its base is 25 feet, and its height is 2 × 200 ÷ 25 = **16** feet.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: How high is it at the tip?",
+        "text": "A wall is a rectangle with a triangle on top. Both are 50 feet wide. The rectangle has 1,000 square feet, and the triangle has 250.\n1. The rectangle is 1,000 ÷ 50 = 20 feet high.\n2. The triangle is 2 × 250 ÷ 50 = 10 feet high.\n3. The tip is at 20 + 10 = **30** feet.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "Do not use the height of the whole figure for the triangle. First subtract the height of the rectangle.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Draw the cuts into the figure. Is every part counted once?",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Cut the figure into parts that you know.\n- Find lengths that are not written: add or subtract.\n- Add the areas.",
+        "kind": "sum"
       }
     ],
     "sets": [
@@ -700,23 +936,23 @@
           {
             "level": "easy",
             "points": 1,
-            "question": "How many square inches is the whole area?",
-            "answer": "93.5",
+            "question": "What is the whole area, in square inches?",
+            "answer": "261.25",
             "wrong": [
               {
-                "option": "96.25",
-                "text": "Take half for the triangle, not for the rectangle. Rectangle: 11 × 5.5 = 60.5. Triangle: 11 × 6 ÷ 2 = 33. 60.5 + 33 = 93.5."
+                "option": "211.375",
+                "text": "Take half only once. Rectangle: 19 × 8.5 = 161.5. Triangle: 19 × 10.5 ÷ 2 = 99.75. 161.5 + 99.75 = 261.25."
               },
               {
-                "option": "126.5",
-                "text": "The orange part is a triangle: take half of it. Rectangle: 11 × 5.5 = 60.5. Triangle: 11 × 6 ÷ 2 = 33. 60.5 + 33 = 93.5."
+                "option": "361",
+                "text": "The orange part is a triangle: take half of it. Rectangle: 19 × 8.5 = 161.5. Triangle: 19 × 10.5 ÷ 2 = 99.75. 161.5 + 99.75 = 261.25."
               },
               {
-                "option": "104.5",
-                "text": "Check the two parts again. Rectangle: 11 × 5.5 = 60.5. Triangle: 11 × 6 ÷ 2 = 33. 60.5 + 33 = 93.5."
+                "option": "280.25",
+                "text": "Take half for the triangle, not for the rectangle. Rectangle: 19 × 8.5 = 161.5. Triangle: 19 × 10.5 ÷ 2 = 99.75. 161.5 + 99.75 = 261.25."
               }
             ],
-            "right": "93.5. Rectangle: 11 × 5.5 = 60.5. Triangle: 11 × 6 ÷ 2 = 33. 60.5 + 33 = 93.5.",
+            "right": "261.25. Rectangle: 19 × 8.5 = 161.5. Triangle: 19 × 10.5 ÷ 2 = 99.75. 161.5 + 99.75 = 261.25.",
             "pic": {
               "kind": "afig",
               "polys": [
@@ -727,16 +963,16 @@
                       0
                     ],
                     [
-                      11,
+                      19,
                       0
                     ],
                     [
-                      11,
-                      5.5
+                      19,
+                      8.5
                     ],
                     [
                       0,
-                      5.5
+                      8.5
                     ]
                   ],
                   0
@@ -745,15 +981,15 @@
                   [
                     [
                       0,
-                      5.5
+                      8.5
                     ],
                     [
-                      11,
-                      5.5
+                      19,
+                      8.5
                     ],
                     [
-                      7.15,
-                      11.5
+                      12.35,
+                      19
                     ]
                   ],
                   1
@@ -766,10 +1002,10 @@
                     0
                   ],
                   "b": [
-                    11,
+                    19,
                     0
                   ],
-                  "t": "11 in.",
+                  "t": "19 in.",
                   "at": "s"
                 },
                 {
@@ -779,21 +1015,21 @@
                   ],
                   "b": [
                     0,
-                    5.5
+                    8.5
                   ],
-                  "t": "5.5 in.",
+                  "t": "8.5 in.",
                   "at": "w"
                 },
                 {
                   "a": [
-                    7.15,
-                    11.5
+                    12.35,
+                    19
                   ],
                   "b": [
-                    7.15,
-                    5.5
+                    12.35,
+                    8.5
                   ],
-                  "t": "6 in.",
+                  "t": "10.5 in.",
                   "at": "w",
                   "dash": true
                 }
@@ -803,23 +1039,23 @@
           {
             "level": "easy",
             "points": 1,
-            "question": "Find the area of the kite in square feet.",
-            "answer": "612",
+            "question": "How many square inches is the area of this kite?",
+            "answer": "825",
             "wrong": [
               {
-                "option": "306",
-                "text": "Take half only once. The long diagonal is 24 + 27 = 51. It is the sum of the heights of two triangles with the base 24. 24 × 51 ÷ 2 = 612."
+                "option": "792",
+                "text": "Check the long diagonal again. The long diagonal is 21 + 29 = 50. It is the sum of the heights of two triangles with the base 33. 33 × 50 ÷ 2 = 825."
               },
               {
-                "option": "75",
-                "text": "Multiply the two diagonals, then take half. The long diagonal is 24 + 27 = 51. It is the sum of the heights of two triangles with the base 24. 24 × 51 ÷ 2 = 612."
+                "option": "83",
+                "text": "Multiply the two diagonals, then take half. The long diagonal is 21 + 29 = 50. It is the sum of the heights of two triangles with the base 33. 33 × 50 ÷ 2 = 825."
               },
               {
-                "option": "288",
-                "text": "That is only the left triangle. The long diagonal is 24 + 27 = 51. It is the sum of the heights of two triangles with the base 24. 24 × 51 ÷ 2 = 612."
+                "option": "815",
+                "text": "That is 10 too little. The long diagonal is 21 + 29 = 50. It is the sum of the heights of two triangles with the base 33. 33 × 50 ÷ 2 = 825."
               }
             ],
-            "right": "612. The long diagonal is 24 + 27 = 51. It is the sum of the heights of two triangles with the base 24. 24 × 51 ÷ 2 = 612.",
+            "right": "825. The long diagonal is 21 + 29 = 50. It is the sum of the heights of two triangles with the base 33. 33 × 50 ÷ 2 = 825.",
             "pic": {
               "kind": "afig",
               "polys": [
@@ -830,12 +1066,12 @@
                       0
                     ],
                     [
-                      24,
-                      12
+                      21,
+                      16.5
                     ],
                     [
-                      24,
-                      -12
+                      21,
+                      -16.5
                     ]
                   ],
                   0
@@ -843,16 +1079,16 @@
                 [
                   [
                     [
-                      24,
-                      12
+                      21,
+                      16.5
                     ],
                     [
-                      51,
+                      50,
                       0
                     ],
                     [
-                      24,
-                      -12
+                      21,
+                      -16.5
                     ]
                   ],
                   0
@@ -865,36 +1101,36 @@
                     0
                   ],
                   "b": [
-                    24,
+                    21,
                     0
                   ],
-                  "t": "24 ft",
+                  "t": "21 in.",
                   "at": "n",
                   "dash": true
                 },
                 {
                   "a": [
-                    24,
+                    21,
                     0
                   ],
                   "b": [
-                    51,
+                    50,
                     0
                   ],
-                  "t": "27 ft",
+                  "t": "29 in.",
                   "at": "n",
                   "dash": true
                 },
                 {
                   "a": [
-                    51,
-                    -12
+                    50,
+                    -16.5
                   ],
                   "b": [
-                    51,
-                    12
+                    50,
+                    16.5
                   ],
-                  "t": "24 ft",
+                  "t": "33 in.",
                   "at": "e",
                   "off": 16
                 }
@@ -902,16 +1138,16 @@
               "rt": [
                 [
                   [
-                    24,
+                    21,
                     0
                   ],
                   [
-                    51,
+                    50,
                     0
                   ],
                   [
-                    24,
-                    -12
+                    21,
+                    -16.5
                   ]
                 ]
               ]
@@ -921,22 +1157,22 @@
             "level": "medium",
             "points": 3,
             "question": "What is the area of the arrow, in square feet?",
-            "answer": "405",
+            "answer": "642",
             "wrong": [
               {
-                "option": "297",
-                "text": "Do not take half for the rectangle. Rectangle: 24 × 9 = 216. Triangle: 21 × 18 ÷ 2 = 189. 216 + 189 = 405."
+                "option": "497",
+                "text": "Do not take half for the rectangle. Rectangle: 29 × 10 = 290. Triangle: 32 × 22 ÷ 2 = 352. 290 + 352 = 642."
               },
               {
-                "option": "378",
-                "text": "The tip is a triangle with its own base. Rectangle: 24 × 9 = 216. Triangle: 21 × 18 ÷ 2 = 189. 216 + 189 = 405."
+                "option": "290",
+                "text": "That is only the rectangle. Rectangle: 29 × 10 = 290. Triangle: 32 × 22 ÷ 2 = 352. 290 + 352 = 642."
               },
               {
-                "option": "216",
-                "text": "That is only the rectangle. Rectangle: 24 × 9 = 216. Triangle: 21 × 18 ÷ 2 = 189. 216 + 189 = 405."
+                "option": "400",
+                "text": "The base of the triangle is 32, not 10. Rectangle: 29 × 10 = 290. Triangle: 32 × 22 ÷ 2 = 352. 290 + 352 = 642."
               }
             ],
-            "right": "405. Rectangle: 24 × 9 = 216. Triangle: 21 × 18 ÷ 2 = 189. 216 + 189 = 405.",
+            "right": "642. Rectangle: 29 × 10 = 290. Triangle: 32 × 22 ÷ 2 = 352. 290 + 352 = 642.",
             "pic": {
               "kind": "afig",
               "polys": [
@@ -944,19 +1180,19 @@
                   [
                     [
                       0,
-                      6
+                      11
                     ],
                     [
-                      24,
-                      6
+                      29,
+                      11
                     ],
                     [
-                      24,
-                      15
+                      29,
+                      21
                     ],
                     [
                       0,
-                      15
+                      21
                     ]
                   ],
                   0
@@ -964,16 +1200,16 @@
                 [
                   [
                     [
-                      24,
+                      29,
                       0
                     ],
                     [
-                      42,
-                      10.5
+                      51,
+                      16
                     ],
                     [
-                      24,
-                      21
+                      29,
+                      32
                     ]
                   ],
                   1
@@ -983,13 +1219,13 @@
                 {
                   "a": [
                     0,
-                    6
+                    11
                   ],
                   "b": [
                     0,
-                    15
+                    21
                   ],
-                  "t": "9 ft",
+                  "t": "10 ft",
                   "at": "w"
                 },
                 {
@@ -998,36 +1234,36 @@
                     0
                   ],
                   "b": [
-                    24,
+                    29,
                     0
                   ],
-                  "t": "24 ft",
+                  "t": "29 ft",
                   "at": "s",
                   "off": 12
                 },
                 {
                   "a": [
-                    24,
+                    29,
                     0
                   ],
                   "b": [
-                    42,
+                    51,
                     0
                   ],
-                  "t": "18 ft",
+                  "t": "22 ft",
                   "at": "s",
                   "off": 12
                 },
                 {
                   "a": [
-                    42,
+                    51,
                     0
                   ],
                   "b": [
-                    42,
-                    21
+                    51,
+                    32
                   ],
-                  "t": "21 ft",
+                  "t": "32 ft",
                   "at": "e",
                   "off": 14
                 }
@@ -1037,23 +1273,23 @@
           {
             "level": "medium",
             "points": 3,
-            "question": "How many square feet does this wall have?",
-            "answer": "129.5",
+            "question": "Find the area of this wall in square inches.",
+            "answer": "104",
             "wrong": [
               {
-                "option": "148",
-                "text": "Check the two parts again. The triangle is 8.5 − 5.5 = 3 high. Rectangle: 18.5 × 5.5 = 101.75. Triangle: 18.5 × 3 ÷ 2 = 27.75. 101.75 + 27.75 = 129.5."
+                "option": "146.25",
+                "text": "The triangle is only 9.5 − 6.5 = 3 high. The triangle is 9.5 − 6.5 = 3 high. Rectangle: 13 × 6.5 = 84.5. Triangle: 13 × 3 ÷ 2 = 19.5. 84.5 + 19.5 = 104."
               },
               {
-                "option": "157.25",
-                "text": "Take half for the triangle. The triangle is 8.5 − 5.5 = 3 high. Rectangle: 18.5 × 5.5 = 101.75. Triangle: 18.5 × 3 ÷ 2 = 27.75. 101.75 + 27.75 = 129.5."
+                "option": "117",
+                "text": "Check the two parts again. The triangle is 9.5 − 6.5 = 3 high. Rectangle: 13 × 6.5 = 84.5. Triangle: 13 × 3 ÷ 2 = 19.5. 84.5 + 19.5 = 104."
               },
               {
-                "option": "180.375",
-                "text": "The triangle is only 8.5 − 5.5 = 3 high. The triangle is 8.5 − 5.5 = 3 high. Rectangle: 18.5 × 5.5 = 101.75. Triangle: 18.5 × 3 ÷ 2 = 27.75. 101.75 + 27.75 = 129.5."
+                "option": "123.5",
+                "text": "That is a rectangle up to the top. The triangle is 9.5 − 6.5 = 3 high. Rectangle: 13 × 6.5 = 84.5. Triangle: 13 × 3 ÷ 2 = 19.5. 84.5 + 19.5 = 104."
               }
             ],
-            "right": "129.5. The triangle is 8.5 − 5.5 = 3 high. Rectangle: 18.5 × 5.5 = 101.75. Triangle: 18.5 × 3 ÷ 2 = 27.75. 101.75 + 27.75 = 129.5.",
+            "right": "104. The triangle is 9.5 − 6.5 = 3 high. Rectangle: 13 × 6.5 = 84.5. Triangle: 13 × 3 ÷ 2 = 19.5. 84.5 + 19.5 = 104.",
             "pic": {
               "kind": "afig",
               "polys": [
@@ -1064,16 +1300,16 @@
                       0
                     ],
                     [
-                      18.5,
+                      13,
                       0
                     ],
                     [
-                      18.5,
-                      5.5
+                      13,
+                      6.5
                     ],
                     [
                       0,
-                      5.5
+                      6.5
                     ]
                   ],
                   0
@@ -1082,15 +1318,15 @@
                   [
                     [
                       0,
-                      5.5
+                      6.5
                     ],
                     [
-                      18.5,
-                      5.5
+                      13,
+                      6.5
                     ],
                     [
-                      9.25,
-                      8.5
+                      6.5,
+                      9.5
                     ]
                   ],
                   1
@@ -1103,10 +1339,10 @@
                     0
                   ],
                   "b": [
-                    18.5,
+                    13,
                     0
                   ],
-                  "t": "18.5 ft",
+                  "t": "13 in.",
                   "at": "s"
                 },
                 {
@@ -1116,21 +1352,21 @@
                   ],
                   "b": [
                     0,
-                    5.5
+                    6.5
                   ],
-                  "t": "5.5 ft",
+                  "t": "6.5 in.",
                   "at": "w"
                 },
                 {
                   "a": [
-                    18.5,
+                    13,
                     0
                   ],
                   "b": [
-                    18.5,
-                    8.5
+                    13,
+                    9.5
                   ],
-                  "t": "8.5 ft",
+                  "t": "9.5 in.",
                   "at": "e",
                   "off": 16
                 }
@@ -1140,23 +1376,23 @@
           {
             "level": "hard",
             "points": 6,
-            "question": "What is the area of both parts, in square feet?",
-            "answer": "126",
+            "question": "Both parts are equal. How many square feet are they?",
+            "answer": "28",
             "wrong": [
               {
-                "option": "27",
-                "text": "Multiply the base and the height. The upright side is the base: 6. The height of one part goes straight across: 10.5. 6 × 10.5 = 63, and 2 × 63 = 126."
+                "option": "17.5",
+                "text": "The slanted side is not the height, and there are two parts. The upright side is the base: 3.5. The height of one part goes straight across: 4. 3.5 × 4 = 14, and 2 × 14 = 28."
               },
               {
-                "option": "336",
-                "text": "That is the whole rectangle around the figure. The upright side is the base: 6. The height of one part goes straight across: 10.5. 6 × 10.5 = 63, and 2 × 63 = 126."
+                "option": "35",
+                "text": "The slanted side is not the height. The upright side is the base: 3.5. The height of one part goes straight across: 4. 3.5 × 4 = 14, and 2 × 14 = 28."
               },
               {
-                "option": "132",
-                "text": "Check the multiplication again. The upright side is the base: 6. The height of one part goes straight across: 10.5. 6 × 10.5 = 63, and 2 × 63 = 126."
+                "option": "31.5",
+                "text": "Check the multiplication again. The upright side is the base: 3.5. The height of one part goes straight across: 4. 3.5 × 4 = 14, and 2 × 14 = 28."
               }
             ],
-            "right": "126. The upright side is the base: 6. The height of one part goes straight across: 10.5. 6 × 10.5 = 63, and 2 × 63 = 126.",
+            "right": "28. The upright side is the base: 3.5. The height of one part goes straight across: 4. 3.5 × 4 = 14, and 2 × 14 = 28.",
             "pic": {
               "kind": "afig",
               "polys": [
@@ -1164,19 +1400,19 @@
                   [
                     [
                       0,
-                      10
+                      3
                     ],
                     [
-                      10.5,
+                      4,
                       0
                     ],
                     [
-                      10.5,
-                      6
+                      4,
+                      3.5
                     ],
                     [
                       0,
-                      16
+                      6.5
                     ]
                   ],
                   0
@@ -1184,20 +1420,20 @@
                 [
                   [
                     [
-                      10.5,
+                      4,
                       0
                     ],
                     [
-                      21,
-                      10
+                      8,
+                      3
                     ],
                     [
-                      21,
-                      16
+                      8,
+                      6.5
                     ],
                     [
-                      10.5,
-                      6
+                      4,
+                      3.5
                     ]
                   ],
                   1
@@ -1207,13 +1443,13 @@
                 {
                   "a": [
                     0,
-                    10
+                    3
                   ],
                   "b": [
                     0,
-                    16
+                    6.5
                   ],
-                  "t": "6 ft",
+                  "t": "3.5 ft",
                   "at": "w"
                 },
                 {
@@ -1222,36 +1458,36 @@
                     0
                   ],
                   "b": [
-                    10.5,
+                    4,
                     0
                   ],
-                  "t": "10.5 ft",
+                  "t": "4 ft",
                   "at": "s",
                   "off": 8
                 },
                 {
                   "a": [
-                    10.5,
+                    4,
                     0
                   ],
                   "b": [
-                    21,
+                    8,
                     0
                   ],
-                  "t": "10.5 ft",
+                  "t": "4 ft",
                   "at": "s",
                   "off": 8
                 },
                 {
                   "a": [
-                    21,
-                    10
+                    8,
+                    3
                   ],
                   "b": [
-                    10.5,
+                    4,
                     0
                   ],
-                  "t": "14.5 ft",
+                  "t": "5 ft",
                   "at": "e"
                 }
               ]
@@ -1260,23 +1496,23 @@
           {
             "level": "hard",
             "points": 6,
-            "question": "Area: 722 square feet. How high is the triangle?",
-            "answer": "16",
+            "question": "Area: 290 square inches. How high is the triangle?",
+            "answer": "15",
             "wrong": [
               {
+                "option": "13",
+                "text": "Check it with the whole area again. The rectangle is 20 × 7 = 140. So the triangle has 290 − 140 = 150. Its height is 2 × 150 ÷ 20 = 15."
+              },
+              {
                 "option": "14",
-                "text": "Check it with the whole area again. The rectangle is 38 × 11 = 418. So the triangle has 722 − 418 = 304. Its height is 2 × 304 ÷ 38 = 16."
+                "text": "Check it with the whole area again. The rectangle is 20 × 7 = 140. So the triangle has 290 − 140 = 150. Its height is 2 × 150 ÷ 20 = 15."
               },
               {
-                "option": "8",
-                "text": "Double the area of the triangle before you divide. The rectangle is 38 × 11 = 418. So the triangle has 722 − 418 = 304. Its height is 2 × 304 ÷ 38 = 16."
-              },
-              {
-                "option": "15",
-                "text": "Check it with the whole area again. The rectangle is 38 × 11 = 418. So the triangle has 722 − 418 = 304. Its height is 2 × 304 ÷ 38 = 16."
+                "option": "16",
+                "text": "Check it with the whole area again. The rectangle is 20 × 7 = 140. So the triangle has 290 − 140 = 150. Its height is 2 × 150 ÷ 20 = 15."
               }
             ],
-            "right": "16. The rectangle is 38 × 11 = 418. So the triangle has 722 − 418 = 304. Its height is 2 × 304 ÷ 38 = 16.",
+            "right": "15. The rectangle is 20 × 7 = 140. So the triangle has 290 − 140 = 150. Its height is 2 × 150 ÷ 20 = 15.",
             "pic": {
               "kind": "afig",
               "polys": [
@@ -1287,16 +1523,16 @@
                       0
                     ],
                     [
-                      38,
+                      20,
                       0
                     ],
                     [
-                      38,
-                      11
+                      20,
+                      7
                     ],
                     [
                       0,
-                      11
+                      7
                     ]
                   ],
                   0
@@ -1305,15 +1541,15 @@
                   [
                     [
                       0,
-                      11
+                      7
                     ],
                     [
-                      38,
-                      11
+                      20,
+                      7
                     ],
                     [
-                      13.3,
-                      27
+                      7,
+                      22
                     ]
                   ],
                   1
@@ -1326,10 +1562,10 @@
                     0
                   ],
                   "b": [
-                    38,
+                    20,
                     0
                   ],
-                  "t": "38 ft",
+                  "t": "20 in.",
                   "at": "s"
                 },
                 {
@@ -1339,19 +1575,19 @@
                   ],
                   "b": [
                     0,
-                    11
+                    7
                   ],
-                  "t": "11 ft",
+                  "t": "7 in.",
                   "at": "w"
                 },
                 {
                   "a": [
-                    13.3,
-                    27
+                    7,
+                    22
                   ],
                   "b": [
-                    13.3,
-                    11
+                    7,
+                    7
                   ],
                   "t": "?",
                   "at": "e",

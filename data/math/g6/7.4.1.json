@@ -6,12 +6,130 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Add parts or take parts away",
-      "text": "If a part is cut out of a figure, find the whole area first, then subtract the part that is missing. Always subtract areas, never lengths. Equal corners that are cut off are triangles: two of them make a small square. A frame is the outer rectangle without the inner one. The inner one is shorter by the width of the frame on both sides, so subtract the width twice. For three parts, add the three areas. To compare a part with the whole, divide the areas and write a percent."
+      "heading": "Take away what is missing",
+      "text": "Sometimes it is easier to start with a large rectangle and to subtract the parts that are not there.\nArea that is left = whole area − parts that are cut out"
     },
     {
-      "heading": "Example",
-      "text": "A rectangle of 100,000 square units with a hole of 9,000 square units has 91,000 square units left."
+      "heading": "Example 1: A triangle is cut out",
+      "text": "In the picture, the rectangle is 20 by 12: 20 × 12 = 240. The white triangle has the base 20 and the height 5: 20 × 5 ÷ 2 = 50. Blue: 240 − 50 = **190**.",
+      "kind": "example",
+      "pic": {
+        "kind": "afig",
+        "polys": [
+          [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                20,
+                0
+              ],
+              [
+                20,
+                12
+              ],
+              [
+                0,
+                12
+              ]
+            ],
+            0
+          ],
+          [
+            [
+              [
+                0,
+                12
+              ],
+              [
+                20,
+                12
+              ],
+              [
+                10,
+                7
+              ]
+            ],
+            2
+          ]
+        ],
+        "dims": [
+          {
+            "a": [
+              0,
+              0
+            ],
+            "b": [
+              20,
+              0
+            ],
+            "t": "20",
+            "at": "s"
+          },
+          {
+            "a": [
+              0,
+              0
+            ],
+            "b": [
+              0,
+              12
+            ],
+            "t": "12",
+            "at": "w"
+          },
+          {
+            "a": [
+              10,
+              12
+            ],
+            "b": [
+              10,
+              7
+            ],
+            "t": "5",
+            "at": "e",
+            "dash": true
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: Four corners",
+      "text": "A square has sides of 20 centimeters. At each corner a right triangle with short sides of 6 centimeters is cut off. One corner is 6 × 6 ÷ 2 = 18, and four are 72. 20 × 20 − 72 = 400 − 72 = **328** square centimeters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A frame",
+      "text": "A frame is 50 by 40 centimeters outside and 5 centimeters wide. Inside it is 50 − 10 = 40 by 40 − 10 = 30. 50 × 40 = 2,000 and 40 × 30 = 1,200. The frame has 2,000 − 1,200 = **800** square centimeters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A missing height",
+      "text": "A rectangle has 1,000 square meters. After a triangle is cut out, 900 are left. So the triangle has 100. Its base is 20 meters, and its height is 2 × 100 ÷ 20 = **10** meters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Which percent is left?",
+      "text": "From a sheet of 50 by 20 centimeters, 4 right triangles with short sides of 10 and 5 centimeters are cut off.\n1. The sheet: 50 × 20 = 1,000.\n2. One triangle: 10 × 5 ÷ 2 = 25. All four: 4 × 25 = 100.\n3. Left: 1,000 − 100 = 900. 900 ÷ 1,000 = 0.9, and that is **90%**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A frame has two sides, left and right. So subtract its width two times.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "The area that is left must be smaller than the whole. Is it?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Whole minus missing parts.\n- Count how many equal parts are cut out.\n- For a percent, divide by the whole area.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -20,23 +138,23 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "What is the area of the blue part, in square centimeters?",
-          "answer": "964",
+          "question": "How many square meters are blue?",
+          "answer": "1,118",
           "wrong": [
             {
-              "option": "196",
-              "text": "That is the white triangle. Rectangle: 40 × 29 = 1,160. Triangle: 28 × 14 ÷ 2 = 196. 1,160 − 196 = 964."
+              "option": "902",
+              "text": "The white part is a triangle: take half. Rectangle: 46 × 29 = 1,334. Triangle: 24 × 18 ÷ 2 = 216. 1,334 − 216 = 1,118."
             },
             {
-              "option": "768",
-              "text": "The white part is a triangle: take half. Rectangle: 40 × 29 = 1,160. Triangle: 28 × 14 ÷ 2 = 196. 1,160 − 196 = 964."
+              "option": "1,226",
+              "text": "Take half only once. Rectangle: 46 × 29 = 1,334. Triangle: 24 × 18 ÷ 2 = 216. 1,334 − 216 = 1,118."
             },
             {
-              "option": "384",
-              "text": "The rectangle is not cut in half. Rectangle: 40 × 29 = 1,160. Triangle: 28 × 14 ÷ 2 = 196. 1,160 − 196 = 964."
+              "option": "1,550",
+              "text": "Subtract the white part, do not add it. Rectangle: 46 × 29 = 1,334. Triangle: 24 × 18 ÷ 2 = 216. 1,334 − 216 = 1,118."
             }
           ],
-          "right": "964. Rectangle: 40 × 29 = 1,160. Triangle: 28 × 14 ÷ 2 = 196. 1,160 − 196 = 964.",
+          "right": "1,118. Rectangle: 46 × 29 = 1,334. Triangle: 24 × 18 ÷ 2 = 216. 1,334 − 216 = 1,118.",
           "pic": {
             "kind": "afig",
             "polys": [
@@ -47,11 +165,11 @@
                     0
                   ],
                   [
-                    40,
+                    46,
                     0
                   ],
                   [
-                    40,
+                    46,
                     29
                   ],
                   [
@@ -64,16 +182,16 @@
               [
                 [
                   [
-                    6.6,
-                    10.2
+                    12.1,
+                    7.48
                   ],
                   [
-                    34.6,
-                    10.2
+                    36.1,
+                    7.48
                   ],
                   [
-                    18.36,
-                    24.2
+                    22.18,
+                    25.48
                   ]
                 ],
                 2
@@ -86,10 +204,10 @@
                   29
                 ],
                 "b": [
-                  40,
+                  46,
                   29
                 ],
-                "t": "40 cm",
+                "t": "46 m",
                 "at": "n"
               },
               {
@@ -101,31 +219,31 @@
                   0,
                   29
                 ],
-                "t": "29 cm",
+                "t": "29 m",
                 "at": "w"
               },
               {
                 "a": [
-                  6.6,
-                  10.2
+                  12.1,
+                  7.48
                 ],
                 "b": [
-                  34.6,
-                  10.2
+                  36.1,
+                  7.48
                 ],
-                "t": "28 cm",
+                "t": "24 m",
                 "at": "s"
               },
               {
                 "a": [
-                  18.36,
-                  24.2
+                  22.18,
+                  25.48
                 ],
                 "b": [
-                  18.36,
-                  10.2
+                  22.18,
+                  7.48
                 ],
-                "t": "14 cm",
+                "t": "18 m",
                 "at": "e",
                 "dash": true
               }
@@ -136,58 +254,58 @@
           "level": "easy",
           "points": 1,
           "question": "4 equal corners are cut off. What area is blue?",
-          "answer": "350",
+          "answer": "1,346",
           "wrong": [
             {
-              "option": "60",
-              "text": "That adds lengths. Find the area. Square: 20 × 20 = 400. One corner: 5 × 5 ÷ 2 = 12.5, all four: 50. 400 − 50 = 350 square meters."
+              "option": "576",
+              "text": "Subtract areas, not lengths. Square: 38 × 38 = 1,444. One corner: 7 × 7 ÷ 2 = 24.5, all four: 98. 1,444 − 98 = 1,346 square centimeters."
             },
             {
-              "option": "400",
-              "text": "That is the whole square. Square: 20 × 20 = 400. One corner: 5 × 5 ÷ 2 = 12.5, all four: 50. 400 − 50 = 350 square meters."
+              "option": "124",
+              "text": "That adds lengths. Find the area. Square: 38 × 38 = 1,444. One corner: 7 × 7 ÷ 2 = 24.5, all four: 98. 1,444 − 98 = 1,346 square centimeters."
             },
             {
-              "option": "450",
-              "text": "Subtract the corners, do not add them. Square: 20 × 20 = 400. One corner: 5 × 5 ÷ 2 = 12.5, all four: 50. 400 − 50 = 350 square meters."
+              "option": "1,542",
+              "text": "Subtract the corners, do not add them. Square: 38 × 38 = 1,444. One corner: 7 × 7 ÷ 2 = 24.5, all four: 98. 1,444 − 98 = 1,346 square centimeters."
             }
           ],
-          "right": "350. Square: 20 × 20 = 400. One corner: 5 × 5 ÷ 2 = 12.5, all four: 50. 400 − 50 = 350 square meters.",
+          "right": "1,346. Square: 38 × 38 = 1,444. One corner: 7 × 7 ÷ 2 = 24.5, all four: 98. 1,444 − 98 = 1,346 square centimeters.",
           "pic": {
             "kind": "afig",
             "polys": [
               [
                 [
                   [
-                    5,
+                    7,
                     0
                   ],
                   [
-                    15,
+                    31,
                     0
                   ],
                   [
-                    20,
-                    5
+                    38,
+                    7
                   ],
                   [
-                    20,
-                    15
+                    38,
+                    31
                   ],
                   [
-                    15,
-                    20
+                    31,
+                    38
                   ],
                   [
-                    5,
-                    20
-                  ],
-                  [
-                    0,
-                    15
+                    7,
+                    38
                   ],
                   [
                     0,
-                    5
+                    31
+                  ],
+                  [
+                    0,
+                    7
                   ]
                 ],
                 0
@@ -199,12 +317,12 @@
                     0
                   ],
                   [
-                    5,
+                    7,
                     0
                   ],
                   [
                     0,
-                    5
+                    7
                   ]
                 ],
                 2
@@ -212,15 +330,15 @@
               [
                 [
                   [
-                    20,
+                    38,
                     0
                   ],
                   [
-                    20,
-                    5
+                    38,
+                    7
                   ],
                   [
-                    15,
+                    31,
                     0
                   ]
                 ],
@@ -229,16 +347,16 @@
               [
                 [
                   [
-                    20,
-                    20
+                    38,
+                    38
                   ],
                   [
-                    15,
-                    20
+                    31,
+                    38
                   ],
                   [
-                    20,
-                    15
+                    38,
+                    31
                   ]
                 ],
                 2
@@ -247,15 +365,15 @@
                 [
                   [
                     0,
-                    20
+                    38
                   ],
                   [
                     0,
-                    15
+                    31
                   ],
                   [
-                    5,
-                    20
+                    7,
+                    38
                   ]
                 ],
                 2
@@ -268,46 +386,46 @@
                   0
                 ],
                 "b": [
-                  20,
+                  38,
                   0
                 ],
-                "t": "20 m",
+                "t": "38 cm",
                 "at": "s"
               },
               {
                 "a": [
                   0,
-                  20
+                  38
                 ],
                 "b": [
-                  5,
-                  20
+                  7,
+                  38
                 ],
-                "t": "5 m",
+                "t": "7 cm",
                 "at": "n"
               },
               {
                 "a": [
                   0,
-                  15
+                  31
                 ],
                 "b": [
                   0,
-                  20
+                  38
                 ],
-                "t": "5 m",
+                "t": "7 cm",
                 "at": "w"
               },
               {
                 "a": [
-                  20,
+                  38,
                   0
                 ],
                 "b": [
-                  20,
-                  20
+                  38,
+                  38
                 ],
-                "t": "20 m",
+                "t": "38 cm",
                 "at": "e"
               }
             ]
@@ -316,23 +434,23 @@
         {
           "level": "medium",
           "points": 3,
-          "question": "What is the area of the blue frame, in square meters?",
-          "answer": "155",
+          "question": "What is the area of the blue frame, in square centimeters?",
+          "answer": "854",
           "wrong": [
             {
-              "option": "153",
-              "text": "That is the white part. The white part is 22 − 2 × 2.5 = 17 long and 14 − 2 × 2.5 = 9 high: 17 × 9 = 153. 22 × 14 = 308, and 308 − 153 = 155."
+              "option": "952",
+              "text": "Check the corners again. The white part is 47 − 2 × 7 = 33 long and 28 − 2 × 7 = 14 high: 33 × 14 = 462. 47 × 28 = 1,316, and 1,316 − 462 = 854."
             },
             {
-              "option": "308",
-              "text": "That is the frame with the white part. The white part is 22 − 2 × 2.5 = 17 long and 14 − 2 × 2.5 = 9 high: 17 × 9 = 153. 22 × 14 = 308, and 308 − 153 = 155."
+              "option": "1,050",
+              "text": "That counts the four corners twice. The white part is 47 − 2 × 7 = 33 long and 28 − 2 × 7 = 14 high: 33 × 14 = 462. 47 × 28 = 1,316, and 1,316 − 462 = 854."
             },
             {
-              "option": "167.5",
-              "text": "Check the corners again. The white part is 22 − 2 × 2.5 = 17 long and 14 − 2 × 2.5 = 9 high: 17 × 9 = 153. 22 × 14 = 308, and 308 − 153 = 155."
+              "option": "1,316",
+              "text": "That is the frame with the white part. The white part is 47 − 2 × 7 = 33 long and 28 − 2 × 7 = 14 high: 33 × 14 = 462. 47 × 28 = 1,316, and 1,316 − 462 = 854."
             }
           ],
-          "right": "155. The white part is 22 − 2 × 2.5 = 17 long and 14 − 2 × 2.5 = 9 high: 17 × 9 = 153. 22 × 14 = 308, and 308 − 153 = 155.",
+          "right": "854. The white part is 47 − 2 × 7 = 33 long and 28 − 2 × 7 = 14 high: 33 × 14 = 462. 47 × 28 = 1,316, and 1,316 − 462 = 854.",
           "pic": {
             "kind": "afig",
             "polys": [
@@ -343,16 +461,16 @@
                     0
                   ],
                   [
-                    22,
+                    47,
                     0
                   ],
                   [
-                    22,
-                    14
+                    47,
+                    28
                   ],
                   [
                     0,
-                    14
+                    28
                   ]
                 ],
                 0
@@ -360,20 +478,20 @@
               [
                 [
                   [
-                    2.5,
-                    2.5
+                    7,
+                    7
                   ],
                   [
-                    19.5,
-                    2.5
+                    40,
+                    7
                   ],
                   [
-                    19.5,
-                    11.5
+                    40,
+                    21
                   ],
                   [
-                    2.5,
-                    11.5
+                    7,
+                    21
                   ]
                 ],
                 2
@@ -386,10 +504,10 @@
                   0
                 ],
                 "b": [
-                  22,
+                  47,
                   0
                 ],
-                "t": "22 m",
+                "t": "47 cm",
                 "at": "s"
               },
               {
@@ -399,34 +517,34 @@
                 ],
                 "b": [
                   0,
-                  14
+                  28
                 ],
-                "t": "14 m",
+                "t": "28 cm",
                 "at": "w"
               },
               {
                 "a": [
-                  22,
+                  47,
                   0
                 ],
                 "b": [
-                  22,
-                  2.5
+                  47,
+                  7
                 ],
-                "t": "2.5 m",
+                "t": "7 cm",
                 "at": "e",
                 "off": 6
               },
               {
                 "a": [
-                  22,
-                  11.5
+                  47,
+                  21
                 ],
                 "b": [
-                  22,
-                  14
+                  47,
+                  28
                 ],
-                "t": "2.5 m",
+                "t": "7 cm",
                 "at": "e",
                 "off": 6
               }
@@ -437,22 +555,22 @@
           "level": "medium",
           "points": 3,
           "question": "Which percent of the whole rectangle is orange?",
-          "answer": "12.5%",
+          "answer": "15%",
           "wrong": [
             {
-              "option": "17.5%",
-              "text": "Check the division again. Triangle: 9 × 6 ÷ 2 = 27. Rectangle: 18 × 12 = 216. 27 ÷ 216 = 0.125 = 12.5%."
+              "option": "30%",
+              "text": "Take half for the triangle. Triangle: 8 × 6 ÷ 2 = 24. Rectangle: 16 × 10 = 160. 24 ÷ 160 = 0.15 = 15%."
             },
             {
-              "option": "50%",
-              "text": "That compares only the lengths. Triangle: 9 × 6 ÷ 2 = 27. Rectangle: 18 × 12 = 216. 27 ÷ 216 = 0.125 = 12.5%."
+              "option": "24%",
+              "text": "That is the area of the triangle, not a percent. Triangle: 8 × 6 ÷ 2 = 24. Rectangle: 16 × 10 = 160. 24 ÷ 160 = 0.15 = 15%."
             },
             {
-              "option": "27%",
-              "text": "That is the area of the triangle, not a percent. Triangle: 9 × 6 ÷ 2 = 27. Rectangle: 18 × 12 = 216. 27 ÷ 216 = 0.125 = 12.5%."
+              "option": "20%",
+              "text": "Check the division again. Triangle: 8 × 6 ÷ 2 = 24. Rectangle: 16 × 10 = 160. 24 ÷ 160 = 0.15 = 15%."
             }
           ],
-          "right": "12.5%. Triangle: 9 × 6 ÷ 2 = 27. Rectangle: 18 × 12 = 216. 27 ÷ 216 = 0.125 = 12.5%.",
+          "right": "15%. Triangle: 8 × 6 ÷ 2 = 24. Rectangle: 16 × 10 = 160. 24 ÷ 160 = 0.15 = 15%.",
           "pic": {
             "kind": "afig",
             "polys": [
@@ -463,16 +581,16 @@
                     0
                   ],
                   [
-                    18,
+                    16,
                     0
                   ],
                   [
-                    18,
-                    12
+                    16,
+                    10
                   ],
                   [
                     0,
-                    12
+                    10
                   ]
                 ],
                 0
@@ -480,16 +598,16 @@
               [
                 [
                   [
-                    4.95,
-                    4.08
+                    4.4,
+                    2.72
                   ],
                   [
-                    13.95,
-                    4.08
+                    12.4,
+                    2.72
                   ],
                   [
-                    8.73,
-                    10.08
+                    7.76,
+                    8.72
                   ]
                 ],
                 1
@@ -499,13 +617,13 @@
               {
                 "a": [
                   0,
-                  12
+                  10
                 ],
                 "b": [
-                  18,
-                  12
+                  16,
+                  10
                 ],
-                "t": "18 cm",
+                "t": "16 m",
                 "at": "n"
               },
               {
@@ -515,33 +633,33 @@
                 ],
                 "b": [
                   0,
-                  12
+                  10
                 ],
-                "t": "12 cm",
+                "t": "10 m",
                 "at": "w"
               },
               {
                 "a": [
-                  4.95,
-                  4.08
+                  4.4,
+                  2.72
                 ],
                 "b": [
-                  13.95,
-                  4.08
+                  12.4,
+                  2.72
                 ],
-                "t": "9 cm",
+                "t": "8 m",
                 "at": "s"
               },
               {
                 "a": [
-                  8.73,
-                  10.08
+                  7.76,
+                  8.72
                 ],
                 "b": [
-                  8.73,
-                  4.08
+                  7.76,
+                  2.72
                 ],
-                "t": "6 cm",
+                "t": "6 m",
                 "at": "e",
                 "dash": true
               }
@@ -551,23 +669,23 @@
         {
           "level": "hard",
           "points": 6,
-          "question": "How many square meters is this rocket?",
-          "answer": "1,200",
+          "question": "How many square centimeters is this rocket?",
+          "answer": "1,092",
           "wrong": [
             {
-              "option": "1,116",
-              "text": "The left part gets as wide as 30. Trapezoid: (30 + 18) × 14 ÷ 2 = 336. Rectangle: 38 × 18 = 684. Triangle: 18 × 20 ÷ 2 = 180. 336 + 684 + 180 = 1,200."
+              "option": "903",
+              "text": "The triangle at the tip is missing. Trapezoid: (28 + 21) × 12 ÷ 2 = 294. Rectangle: 29 × 21 = 609. Triangle: 21 × 18 ÷ 2 = 189. 294 + 609 + 189 = 1,092."
             },
             {
-              "option": "864",
-              "text": "The trapezoid at the left end is missing. Trapezoid: (30 + 18) × 14 ÷ 2 = 336. Rectangle: 38 × 18 = 684. Triangle: 18 × 20 ÷ 2 = 180. 336 + 684 + 180 = 1,200."
+              "option": "1,281",
+              "text": "Take half for the triangle. Trapezoid: (28 + 21) × 12 ÷ 2 = 294. Rectangle: 29 × 21 = 609. Triangle: 21 × 18 ÷ 2 = 189. 294 + 609 + 189 = 1,092."
             },
             {
-              "option": "1,296",
-              "text": "At the left end, the rocket is 30 wide. Trapezoid: (30 + 18) × 14 ÷ 2 = 336. Rectangle: 38 × 18 = 684. Triangle: 18 × 20 ÷ 2 = 180. 336 + 684 + 180 = 1,200."
+              "option": "1,134",
+              "text": "The left part is a trapezoid, not a rectangle. Trapezoid: (28 + 21) × 12 ÷ 2 = 294. Rectangle: 29 × 21 = 609. Triangle: 21 × 18 ÷ 2 = 189. 294 + 609 + 189 = 1,092."
             }
           ],
-          "right": "1,200. Trapezoid: (30 + 18) × 14 ÷ 2 = 336. Rectangle: 38 × 18 = 684. Triangle: 18 × 20 ÷ 2 = 180. 336 + 684 + 180 = 1,200.",
+          "right": "1,092. Trapezoid: (28 + 21) × 12 ÷ 2 = 294. Rectangle: 29 × 21 = 609. Triangle: 21 × 18 ÷ 2 = 189. 294 + 609 + 189 = 1,092.",
           "pic": {
             "kind": "afig",
             "polys": [
@@ -578,16 +696,16 @@
                     0
                   ],
                   [
-                    14,
-                    6
+                    12,
+                    3.5
                   ],
                   [
-                    14,
-                    24
+                    12,
+                    24.5
                   ],
                   [
                     0,
-                    30
+                    28
                   ]
                 ],
                 1
@@ -595,20 +713,20 @@
               [
                 [
                   [
-                    14,
-                    6
+                    12,
+                    3.5
                   ],
                   [
-                    52,
-                    6
+                    41,
+                    3.5
                   ],
                   [
-                    52,
-                    24
+                    41,
+                    24.5
                   ],
                   [
-                    14,
-                    24
+                    12,
+                    24.5
                   ]
                 ],
                 0
@@ -616,16 +734,16 @@
               [
                 [
                   [
-                    52,
-                    6
+                    41,
+                    3.5
                   ],
                   [
-                    72,
-                    15
+                    59,
+                    14
                   ],
                   [
-                    52,
-                    24
+                    41,
+                    24.5
                   ]
                 ],
                 1
@@ -639,21 +757,21 @@
                 ],
                 "b": [
                   0,
-                  30
+                  28
                 ],
-                "t": "30 m",
+                "t": "28 cm",
                 "at": "w"
               },
               {
                 "a": [
-                  52,
-                  6
+                  41,
+                  3.5
                 ],
                 "b": [
-                  52,
-                  24
+                  41,
+                  24.5
                 ],
-                "t": "18 m",
+                "t": "21 cm",
                 "at": "w",
                 "dash": true
               },
@@ -663,36 +781,36 @@
                   0
                 ],
                 "b": [
-                  14,
+                  12,
                   0
                 ],
-                "t": "14 m",
+                "t": "12 cm",
                 "at": "s",
                 "off": 8
               },
               {
                 "a": [
-                  14,
+                  12,
                   0
                 ],
                 "b": [
-                  52,
+                  41,
                   0
                 ],
-                "t": "38 m",
+                "t": "29 cm",
                 "at": "s",
                 "off": 8
               },
               {
                 "a": [
-                  52,
+                  41,
                   0
                 ],
                 "b": [
-                  72,
+                  59,
                   0
                 ],
-                "t": "20 m",
+                "t": "18 cm",
                 "at": "s",
                 "off": 8
               }
@@ -702,23 +820,23 @@
         {
           "level": "hard",
           "points": 6,
-          "question": "Blue: 539 square meters. How high is the triangle?",
-          "answer": "10",
+          "question": "Blue: 866 square meters. How high is the triangle?",
+          "answer": "17",
           "wrong": [
             {
-              "option": "7",
-              "text": "Work with the areas first. Rectangle: 37 × 17 = 629. Triangle: 629 − 539 = 90. Its height is 2 × 90 ÷ 18 = 10."
+              "option": "15",
+              "text": "Check it with the areas again. Rectangle: 37 × 28 = 1,036. Triangle: 1,036 − 866 = 170. Its height is 2 × 170 ÷ 20 = 17."
             },
             {
-              "option": "8",
-              "text": "Check it with the areas again. Rectangle: 37 × 17 = 629. Triangle: 629 − 539 = 90. Its height is 2 × 90 ÷ 18 = 10."
+              "option": "16",
+              "text": "Check it with the areas again. Rectangle: 37 × 28 = 1,036. Triangle: 1,036 − 866 = 170. Its height is 2 × 170 ÷ 20 = 17."
             },
             {
-              "option": "9",
-              "text": "Check it with the areas again. Rectangle: 37 × 17 = 629. Triangle: 629 − 539 = 90. Its height is 2 × 90 ÷ 18 = 10."
+              "option": "11",
+              "text": "Work with the areas first. Rectangle: 37 × 28 = 1,036. Triangle: 1,036 − 866 = 170. Its height is 2 × 170 ÷ 20 = 17."
             }
           ],
-          "right": "10. Rectangle: 37 × 17 = 629. Triangle: 629 − 539 = 90. Its height is 2 × 90 ÷ 18 = 10.",
+          "right": "17. Rectangle: 37 × 28 = 1,036. Triangle: 1,036 − 866 = 170. Its height is 2 × 170 ÷ 20 = 17.",
           "pic": {
             "kind": "afig",
             "polys": [
@@ -734,11 +852,11 @@
                   ],
                   [
                     37,
-                    17
+                    28
                   ],
                   [
                     0,
-                    17
+                    28
                   ]
                 ],
                 0
@@ -746,16 +864,16 @@
               [
                 [
                   [
-                    10.45,
-                    4.76
+                    9.35,
+                    7.48
                   ],
                   [
-                    28.45,
-                    4.76
+                    29.35,
+                    7.48
                   ],
                   [
-                    18.01,
-                    14.76
+                    17.75,
+                    24.48
                   ]
                 ],
                 2
@@ -765,11 +883,11 @@
               {
                 "a": [
                   0,
-                  17
+                  28
                 ],
                 "b": [
                   37,
-                  17
+                  28
                 ],
                 "t": "37 m",
                 "at": "n"
@@ -781,31 +899,31 @@
                 ],
                 "b": [
                   0,
-                  17
+                  28
                 ],
-                "t": "17 m",
+                "t": "28 m",
                 "at": "w"
               },
               {
                 "a": [
-                  10.45,
-                  4.76
+                  9.35,
+                  7.48
                 ],
                 "b": [
-                  28.45,
-                  4.76
+                  29.35,
+                  7.48
                 ],
-                "t": "18 m",
+                "t": "20 m",
                 "at": "s"
               },
               {
                 "a": [
-                  18.01,
-                  14.76
+                  17.75,
+                  24.48
                 ],
                 "b": [
-                  18.01,
-                  4.76
+                  17.75,
+                  7.48
                 ],
                 "t": "?",
                 "at": "e",
@@ -820,12 +938,130 @@
   "us": {
     "intro": [
       {
-        "heading": "Add parts or take parts away",
-        "text": "If a part is cut out of a figure, find the whole area first, then subtract the part that is missing. Always subtract areas, never lengths. Equal corners that are cut off are triangles: two of them make a small square. A frame is the outer rectangle without the inner one. The inner one is shorter by the width of the frame on both sides, so subtract the width twice. For three parts, add the three areas. To compare a part with the whole, divide the areas and write a percent."
+        "heading": "Take away what is missing",
+        "text": "Sometimes it is easier to start with a large rectangle and to subtract the parts that are not there.\nArea that is left = whole area − parts that are cut out"
       },
       {
-        "heading": "Example",
-        "text": "A rectangle of 100,000 square units with a hole of 9,000 square units has 91,000 square units left."
+        "heading": "Example 1: A triangle is cut out",
+        "text": "In the picture, the rectangle is 20 by 12: 20 × 12 = 240. The white triangle has the base 20 and the height 5: 20 × 5 ÷ 2 = 50. Blue: 240 − 50 = **190**.",
+        "kind": "example",
+        "pic": {
+          "kind": "afig",
+          "polys": [
+            [
+              [
+                [
+                  0,
+                  0
+                ],
+                [
+                  20,
+                  0
+                ],
+                [
+                  20,
+                  12
+                ],
+                [
+                  0,
+                  12
+                ]
+              ],
+              0
+            ],
+            [
+              [
+                [
+                  0,
+                  12
+                ],
+                [
+                  20,
+                  12
+                ],
+                [
+                  10,
+                  7
+                ]
+              ],
+              2
+            ]
+          ],
+          "dims": [
+            {
+              "a": [
+                0,
+                0
+              ],
+              "b": [
+                20,
+                0
+              ],
+              "t": "20",
+              "at": "s"
+            },
+            {
+              "a": [
+                0,
+                0
+              ],
+              "b": [
+                0,
+                12
+              ],
+              "t": "12",
+              "at": "w"
+            },
+            {
+              "a": [
+                10,
+                12
+              ],
+              "b": [
+                10,
+                7
+              ],
+              "t": "5",
+              "at": "e",
+              "dash": true
+            }
+          ]
+        }
+      },
+      {
+        "heading": "Example 2: Four corners",
+        "text": "A square has sides of 30 inches. At each corner a right triangle with short sides of 10 inches is cut off. One corner is 10 × 10 ÷ 2 = 50, and four are 200. 30 × 30 − 200 = 900 − 200 = **700** square inches.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: A frame",
+        "text": "A frame is 30 by 20 inches outside and 2 inches wide. Inside it is 30 − 4 = 26 by 20 − 4 = 16. 30 × 20 = 600 and 26 × 16 = 416. The frame has 600 − 416 = **184** square inches.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: A missing height",
+        "text": "A rectangle has 2,000 square feet. After a triangle is cut out, 1,700 are left. So the triangle has 300. Its base is 30 feet, and its height is 2 × 300 ÷ 30 = **20** feet.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: Which percent is left?",
+        "text": "From a sheet of 25 by 20 inches, 5 right triangles with short sides of 5 and 4 inches are cut off.\n1. The sheet: 25 × 20 = 500.\n2. One triangle: 5 × 4 ÷ 2 = 10. All five: 5 × 10 = 50.\n3. Left: 500 − 50 = 450. 450 ÷ 500 = 0.9, and that is **90%**.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "A frame has two sides, left and right. So subtract its width two times.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "The area that is left must be smaller than the whole. Is it?",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Whole minus missing parts.\n- Count how many equal parts are cut out.\n- For a percent, divide by the whole area.",
+        "kind": "sum"
       }
     ],
     "sets": [

@@ -6,12 +6,129 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "One product, three numbers",
-      "text": "The area of a parallelogram is base times height. If you know the area and one of the two lengths, divide to find the other. A side always goes with the height that makes a right angle with it. With two pairs, use the complete pair to find the area first, then divide by the other number. A rhombus has 4 equal sides: divide its perimeter by 4 to get one side. Change mixed numbers into fractions before you multiply. If a path crosses a figure, subtract its area."
+      "heading": "Base times height",
+      "text": "To find the area of a parallelogram, multiply a side by the height that belongs to it. If the area is known, divide to find the missing length."
     },
     {
-      "heading": "Example",
-      "text": "An area of 60,000 square units with a base of 300 units has a height of 200 units."
+      "heading": "Example 1: Decimals",
+      "text": "A parallelogram has a base of 12.5 meters and a height of 8 meters. 12.5 × 8 = **100** square meters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Mixed numbers",
+      "text": "The base is 2 1/2 centimeters, and the height is 1 1/3 centimeters. 5/2 × 4/3 = 20/6, and that is **3 1/3** square centimeters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Two bases, one area",
+      "text": "In the picture, one side is 10 and its height is 6. So the area is 10 × 6 = 60. The other side is 8. Its height must give the same area: 60 ÷ 8 = **7.5**.",
+      "kind": "example",
+      "pic": {
+        "kind": "afig",
+        "polys": [
+          [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                10,
+                0
+              ],
+              [
+                15.29,
+                6
+              ],
+              [
+                5.29,
+                6
+              ]
+            ],
+            0
+          ]
+        ],
+        "dims": [
+          {
+            "a": [
+              0,
+              0
+            ],
+            "b": [
+              10,
+              0
+            ],
+            "t": "10",
+            "at": "s"
+          },
+          {
+            "a": [
+              10,
+              6
+            ],
+            "b": [
+              10,
+              0
+            ],
+            "t": "6",
+            "at": "e",
+            "dash": true
+          },
+          {
+            "a": [
+              0,
+              0
+            ],
+            "b": [
+              5.29,
+              6
+            ],
+            "t": "8",
+            "at": "w"
+          }
+        ],
+        "rt": [
+          [
+            [
+              10,
+              6
+            ],
+            [
+              5.29,
+              6
+            ],
+            [
+              10,
+              0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 4: A rhombus",
+      "text": "All four sides of a rhombus are equal. The perimeter is 100 meters, so one side is 100 ÷ 4 = 25 meters. The area is 500 square meters, so the height is 500 ÷ 25 = **20** meters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The same area in another shape",
+      "text": "A rhombus has a perimeter of 80 meters and a height of 15 meters. A rectangle has the same area, and it is 25 meters long. How wide is it?\n1. One side of the rhombus: 80 ÷ 4 = 20 meters.\n2. The area: 20 × 15 = 300 square meters.\n3. The width: 300 ÷ 25 = **12** meters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A picture often shows three lengths, but you need only two. Take a side and the height with a right angle to it.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "The height is never longer than the slanted side beside it. If yours is, look again.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Area = base × height.\n- Missing height = area ÷ base.\n- Side of a rhombus = perimeter ÷ 4.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -423,12 +540,129 @@
   "us": {
     "intro": [
       {
-        "heading": "One product, three numbers",
-        "text": "The area of a parallelogram is base times height. If you know the area and one of the two lengths, divide to find the other. A side always goes with the height that makes a right angle with it. With two pairs, use the complete pair to find the area first, then divide by the other number. A rhombus has 4 equal sides: divide its perimeter by 4 to get one side. Change mixed numbers into fractions before you multiply. If a path crosses a figure, subtract its area."
+        "heading": "Base times height",
+        "text": "To find the area of a parallelogram, multiply a side by the height that belongs to it. If the area is known, divide to find the missing length."
       },
       {
-        "heading": "Example",
-        "text": "An area of 60,000 square units with a base of 300 units has a height of 200 units."
+        "heading": "Example 1: Decimals",
+        "text": "A parallelogram has a base of 7.5 feet and a height of 4 feet. 7.5 × 4 = **30** square feet.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: Mixed numbers",
+        "text": "The base is 3 1/2 inches, and the height is 2 2/3 inches. 7/2 × 8/3 = 56/6, and that is **9 1/3** square inches.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: Two bases, one area",
+        "text": "In the picture, one side is 10 and its height is 6. So the area is 10 × 6 = 60. The other side is 8. Its height must give the same area: 60 ÷ 8 = **7.5**.",
+        "kind": "example",
+        "pic": {
+          "kind": "afig",
+          "polys": [
+            [
+              [
+                [
+                  0,
+                  0
+                ],
+                [
+                  10,
+                  0
+                ],
+                [
+                  15.29,
+                  6
+                ],
+                [
+                  5.29,
+                  6
+                ]
+              ],
+              0
+            ]
+          ],
+          "dims": [
+            {
+              "a": [
+                0,
+                0
+              ],
+              "b": [
+                10,
+                0
+              ],
+              "t": "10",
+              "at": "s"
+            },
+            {
+              "a": [
+                10,
+                6
+              ],
+              "b": [
+                10,
+                0
+              ],
+              "t": "6",
+              "at": "e",
+              "dash": true
+            },
+            {
+              "a": [
+                0,
+                0
+              ],
+              "b": [
+                5.29,
+                6
+              ],
+              "t": "8",
+              "at": "w"
+            }
+          ],
+          "rt": [
+            [
+              [
+                10,
+                6
+              ],
+              [
+                5.29,
+                6
+              ],
+              [
+                10,
+                0
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Example 4: A rhombus",
+        "text": "All four sides of a rhombus are equal. The perimeter is 200 feet, so one side is 200 ÷ 4 = 50 feet. The area is 2,000 square feet, so the height is 2,000 ÷ 50 = **40** feet.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: The same area in another shape",
+        "text": "A rhombus has a perimeter of 120 feet and a height of 20 feet. A rectangle has the same area, and it is 40 feet long. How wide is it?\n1. One side of the rhombus: 120 ÷ 4 = 30 feet.\n2. The area: 30 × 20 = 600 square feet.\n3. The width: 600 ÷ 40 = **15** feet.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "A picture often shows three lengths, but you need only two. Take a side and the height with a right angle to it.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "The height is never longer than the slanted side beside it. If yours is, look again.",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Area = base × height.\n- Missing height = area ÷ base.\n- Side of a rhombus = perimeter ÷ 4.",
+        "kind": "sum"
       }
     ],
     "sets": [

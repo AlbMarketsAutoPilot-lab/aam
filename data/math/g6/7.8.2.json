@@ -6,12 +6,48 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Which volume is it?",
-      "text": "Tanks, pits, slabs, and cartons are often rectangular prisms. Their volume is length times width times height. Read which numbers belong to the outside and which to the inside: walls take space on both sides, the bottom only once. If a tank is filled to a part of its height, take this part of the volume. If you know the volume and the bottom, divide to find the depth. For packing, count how many pieces fit along each edge. For truckloads, round up. Keep fractions exact."
+      "heading": "Tanks, pits and boxes",
+      "text": "Volume tells how much space is in a thing. In a story, find the three lengths first. Then look what else happens: a part is full, something has a price, or something is packed."
     },
     {
-      "heading": "Example",
-      "text": "A pit of 100 by 20 by 1/2 units has a volume of 1,000 cubic units."
+      "heading": "Example 1: Only partly full",
+      "text": "A tank is 2 1/2 meters long, 2 meters wide and 1 meter high. 5/2 × 2 × 1 = 5 cubic meters. It is 3/5 full: 3/5 × 5 = **3** cubic meters of water.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: How high does the water stand?",
+      "text": "The bottom of an aquarium is 50 by 20 centimeters. 15,000 cubic centimeters of water are in it. 50 × 20 = 1,000, and 15,000 ÷ 1,000 = **15** centimeters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Pack small boxes",
+      "text": "Divide along each edge. A carton is 10 by 6 by 4, and the small boxes are 2 1/2 by 1 1/2 by 1/2. 10 ÷ 2 1/2 = 4, 6 ÷ 1 1/2 = 4 and 4 ÷ 1/2 = 8. So 4 × 4 × 8 = **128** fit in.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Thick walls",
+      "text": "A box without a lid is 20 long, 10 wide and 8 high outside. Its walls and its bottom are 1/2 thick. Inside it is 20 − 1 = 19 long, 10 − 1 = 9 wide and 8 − 1/2 = 7 1/2 high.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A stone in the water",
+      "text": "The bottom of a tank is 40 by 25 centimeters. The water stands 12 1/2 centimeters high. Mei puts a stone into it, and now it stands 15 centimeters high. What is the volume of the stone?\n1. The water rises by 15 − 12 1/2 = 2 1/2 centimeters.\n2. The bottom has 40 × 25 = 1,000 square centimeters.\n3. The stone: 1,000 × 2 1/2 = **2,500** cubic centimeters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Thick walls: left and right both take space, so subtract two times. But without a lid, only the bottom takes from the height.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Does the unit fit? A volume is in cubic units, a height is not.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Volume = bottom × height.\n- Height = volume ÷ bottom.\n- Things that are bought or driven away are rounded up.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -149,12 +185,48 @@
   "us": {
     "intro": [
       {
-        "heading": "Which volume is it?",
-        "text": "Tanks, pits, slabs, and cartons are often rectangular prisms. Their volume is length times width times height. Read which numbers belong to the outside and which to the inside: walls take space on both sides, the bottom only once. If a tank is filled to a part of its height, take this part of the volume. If you know the volume and the bottom, divide to find the depth. For packing, count how many pieces fit along each edge. For truckloads, round up. Keep fractions exact."
+        "heading": "Tanks, pits and boxes",
+        "text": "Volume tells how much space is in a thing. In a story, find the three lengths first. Then look what else happens: a part is full, something has a price, or something is packed."
       },
       {
-        "heading": "Example",
-        "text": "A pit of 100 by 20 by 1/2 units has a volume of 1,000 cubic units."
+        "heading": "Example 1: Only partly full",
+        "text": "A tank is 4 1/2 feet long, 2 feet wide and 2 feet high. 9/2 × 2 × 2 = 18 cubic feet. It is 2/3 full: 2/3 × 18 = **12** cubic feet of water.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: How high does the water stand?",
+        "text": "The bottom of an aquarium is 20 by 10 inches. 2,500 cubic inches of water are in it. 20 × 10 = 200, and 2,500 ÷ 200 = **12.5** inches.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: Pack small boxes",
+        "text": "Divide along each edge. A carton is 10 by 6 by 4, and the small boxes are 2 1/2 by 1 1/2 by 1/2. 10 ÷ 2 1/2 = 4, 6 ÷ 1 1/2 = 4 and 4 ÷ 1/2 = 8. So 4 × 4 × 8 = **128** fit in.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: Thick walls",
+        "text": "A box without a lid is 20 long, 10 wide and 8 high outside. Its walls and its bottom are 1/2 thick. Inside it is 20 − 1 = 19 long, 10 − 1 = 9 wide and 8 − 1/2 = 7 1/2 high.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: A stone in the water",
+        "text": "The bottom of a tank is 20 by 15 inches. The water stands 7 1/2 inches high. Mei puts a stone into it, and now it stands 9 inches high. What is the volume of the stone?\n1. The water rises by 9 − 7 1/2 = 1 1/2 inches.\n2. The bottom has 20 × 15 = 300 square inches.\n3. The stone: 300 × 1 1/2 = **450** cubic inches.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "Thick walls: left and right both take space, so subtract two times. But without a lid, only the bottom takes from the height.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Does the unit fit? A volume is in cubic units, a height is not.",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Volume = bottom × height.\n- Height = volume ÷ bottom.\n- Things that are bought or driven away are rounded up.",
+        "kind": "sum"
       }
     ],
     "sets": [

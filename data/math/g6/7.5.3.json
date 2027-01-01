@@ -6,12 +6,48 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Look for the clues",
-      "text": "Every solid has clues. Rectangles on the sides and two equal bases: a prism. Triangles that meet at a tip and one base: a pyramid. The base gives the name: a pentagonal prism has pentagons as bases. Circles tell you about round solids: a cylinder has two, a cone has one, and a sphere has no flat face. If you only get numbers, try the solids one after the other. For a sentence about every prism, one prism that does not fit is enough to make it wrong."
+      "heading": "Solid riddles",
+      "text": "Somebody describes a solid, and you find its name. Ask these questions:\n- Is there something round? Then it is a sphere, a cylinder or a cone.\n- Are there two equal, parallel bases? Then it is a prism.\n- Is there one base, and triangles that meet in a tip? Then it is a pyramid."
     },
     {
-      "heading": "Example",
-      "text": "A solid with 1 base of 100 sides and 100 triangles is a pyramid."
+      "heading": "Example 1: Round solids",
+      "text": "\"I have two equal circles and a curved side.\" That is a cylinder. \"I have one circle and a tip.\" That is a cone. \"I am round everywhere.\" That is a sphere.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: The base gives the name",
+      "text": "\"I have 2 pentagons and 5 rectangles.\" It is a prism, and the base has 5 sides: a pentagonal prism.\n- 3 sides: triangular. 5: pentagonal. 6: hexagonal.\n- 7: heptagonal. 8: octagonal. 10: decagonal.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Numbers help",
+      "text": "\"I have 200 edges and 101 vertices.\" For a pyramid on a base with n sides there are 2n edges and n + 1 vertices. 2 × 100 = 200 and 100 + 1 = 101. So it is a pyramid.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: How many more?",
+      "text": "\"I am a prism with 50 more edges than faces.\" There are 3n edges and n + 2 faces. Try n = 26: 3 × 26 = 78 and 26 + 2 = 28. The difference is 78 − 28 = **50**. So the base has 26 sides.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Two solids in one riddle",
+      "text": "\"I am a prism. I have as many faces as a pyramid on a base with 50 sides.\" Which base do I have?\n1. The pyramid has 50 + 1 = 51 faces.\n2. A prism has 2 faces more than its base has sides.\n3. 51 − 2 = 49, so my base has **49** sides.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A cube is a prism, too: its bases are squares. And a pyramid can have a triangle as its base. Then all 4 faces are triangles.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Count all faces, edges and vertices of your solid. Does every sentence of the riddle fit?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Prism: two bases. Pyramid: one base and a tip.\n- The base gives the first name.\n- Prism: n + 2 faces, 3n edges, 2n vertices. Pyramid: n + 1, 2n, n + 1.",
+      "kind": "sum"
     }
   ],
   "sets": [

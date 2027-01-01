@@ -6,12 +6,144 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Step by step",
-      "text": "Long problems have several shapes. Read slowly and draw each shape with its lengths. Write down which areas you add and which you take away: windows, ponds, and flower beds are taken away. A path around a rectangle makes it longer and wider on both sides, so add its width twice. Find each area, then put them together. Only at the end multiply by the price or by the number of equal things. Then ask yourself if your answer makes sense: the part cannot be greater than the whole."
+      "heading": "Long stories about areas",
+      "text": "A pond with a path, a wall with windows, a floor with corners: make a drawing first. Then decide which parts are added and which ones are subtracted."
     },
     {
-      "heading": "Example",
-      "text": "A field of 90,000 square units with a pond of 2,000 square units has 88,000 square units of land."
+      "heading": "Example 1: A wall with windows",
+      "text": "A wall is a rectangle, 20 by 10 meters, with a triangle 5 meters high on top. Windows take 30 square meters. 20 × 10 = 200 and 20 × 5 ÷ 2 = 50. 200 + 50 − 30 = **220** square meters to paint.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A strip all around",
+      "text": "A pond is 30 by 20 meters, and a path 5 meters wide goes all around it. With the path it is 40 by 30 meters: 1,200. The pond has 600. The path has 1,200 − 600 = **600** square meters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A floor in two parts",
+      "text": "Look at the picture. Cut the floor into two rectangles. Left: 10 × 20 = 200. Right: the length is 30 − 10 = 20, so 20 × 12 = 240. Together: 200 + 240 = **440**. If one square meter costs $10, the floor costs $4,400.",
+      "kind": "example",
+      "pic": {
+        "kind": "afig",
+        "polys": [
+          [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                30,
+                0
+              ],
+              [
+                30,
+                12
+              ],
+              [
+                10,
+                12
+              ],
+              [
+                10,
+                20
+              ],
+              [
+                0,
+                20
+              ]
+            ],
+            0
+          ]
+        ],
+        "dims": [
+          {
+            "a": [
+              0,
+              0
+            ],
+            "b": [
+              30,
+              0
+            ],
+            "t": "30",
+            "at": "s"
+          },
+          {
+            "a": [
+              0,
+              0
+            ],
+            "b": [
+              0,
+              20
+            ],
+            "t": "20",
+            "at": "w"
+          },
+          {
+            "a": [
+              0,
+              20
+            ],
+            "b": [
+              10,
+              20
+            ],
+            "t": "10",
+            "at": "n"
+          },
+          {
+            "a": [
+              30,
+              0
+            ],
+            "b": [
+              30,
+              12
+            ],
+            "t": "12",
+            "at": "e"
+          }
+        ],
+        "cuts": [
+          [
+            [
+              10,
+              0
+            ],
+            [
+              10,
+              12
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 4: Many equal things",
+      "text": "One flag has 300 square centimeters, and 50 are cut out. For 20 flags: 20 × 250 = **5,000** square centimeters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: How many tiles?",
+      "text": "A pool is 10 by 5 meters. A path 1 meter wide goes all around it. It is covered with square tiles with sides of 20 centimeters.\n1. With the path: 12 × 7 = 84. The path has 84 − 50 = 34 square meters.\n2. Tiles along 1 meter: 100 ÷ 20 = 5. For 1 square meter: 5 × 5 = 25 tiles.\n3. In all: 34 × 25 = **850** tiles.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A path goes along both sides. So each length gets longer by two widths of the path.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Go back to the story. Did you use the door, the pond or the lake in the right way: plus or minus?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Draw it and write all lengths.\n- Add what belongs to it, subtract what does not.\n- Find the price or the number of things at the end.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -233,12 +365,144 @@
   "us": {
     "intro": [
       {
-        "heading": "Step by step",
-        "text": "Long problems have several shapes. Read slowly and draw each shape with its lengths. Write down which areas you add and which you take away: windows, ponds, and flower beds are taken away. A path around a rectangle makes it longer and wider on both sides, so add its width twice. Find each area, then put them together. Only at the end multiply by the price or by the number of equal things. Then ask yourself if your answer makes sense: the part cannot be greater than the whole."
+        "heading": "Long stories about areas",
+        "text": "A pond with a path, a wall with windows, a floor with corners: make a drawing first. Then decide which parts are added and which ones are subtracted."
       },
       {
-        "heading": "Example",
-        "text": "A field of 90,000 square units with a pond of 2,000 square units has 88,000 square units of land."
+        "heading": "Example 1: A wall with windows",
+        "text": "A wall is a rectangle, 40 by 20 feet, with a triangle 10 feet high on top. Windows take 100 square feet. 40 × 20 = 800 and 40 × 10 ÷ 2 = 200. 800 + 200 − 100 = **900** square feet to paint.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: A strip all around",
+        "text": "A pond is 50 by 30 feet, and a path 5 feet wide goes all around it. With the path it is 60 by 40 feet: 2,400. The pond has 1,500. The path has 2,400 − 1,500 = **900** square feet.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: A floor in two parts",
+        "text": "Look at the picture. Cut the floor into two rectangles. Left: 10 × 20 = 200. Right: the length is 30 − 10 = 20, so 20 × 12 = 240. Together: 200 + 240 = **440**. If one square foot costs $10, the floor costs $4,400.",
+        "kind": "example",
+        "pic": {
+          "kind": "afig",
+          "polys": [
+            [
+              [
+                [
+                  0,
+                  0
+                ],
+                [
+                  30,
+                  0
+                ],
+                [
+                  30,
+                  12
+                ],
+                [
+                  10,
+                  12
+                ],
+                [
+                  10,
+                  20
+                ],
+                [
+                  0,
+                  20
+                ]
+              ],
+              0
+            ]
+          ],
+          "dims": [
+            {
+              "a": [
+                0,
+                0
+              ],
+              "b": [
+                30,
+                0
+              ],
+              "t": "30",
+              "at": "s"
+            },
+            {
+              "a": [
+                0,
+                0
+              ],
+              "b": [
+                0,
+                20
+              ],
+              "t": "20",
+              "at": "w"
+            },
+            {
+              "a": [
+                0,
+                20
+              ],
+              "b": [
+                10,
+                20
+              ],
+              "t": "10",
+              "at": "n"
+            },
+            {
+              "a": [
+                30,
+                0
+              ],
+              "b": [
+                30,
+                12
+              ],
+              "t": "12",
+              "at": "e"
+            }
+          ],
+          "cuts": [
+            [
+              [
+                10,
+                0
+              ],
+              [
+                10,
+                12
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Example 4: Many equal things",
+        "text": "One flag has 200 square inches, and 50 are cut out. For 20 flags: 20 × 150 = **3,000** square inches.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: How many tiles?",
+        "text": "A pool is 30 by 20 feet. A path 2 feet wide goes all around it. It is covered with square tiles with sides of 4 inches.\n1. With the path: 34 × 24 = 816. The path has 816 − 600 = 216 square feet.\n2. Tiles along 1 foot: 12 ÷ 4 = 3. For 1 square foot: 3 × 3 = 9 tiles.\n3. In all: 216 × 9 = **1,944** tiles.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "A path goes along both sides. So each length gets longer by two widths of the path.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Go back to the story. Did you use the door, the pond or the lake in the right way: plus or minus?",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Draw it and write all lengths.\n- Add what belongs to it, subtract what does not.\n- Find the price or the number of things at the end.",
+        "kind": "sum"
       }
     ],
     "sets": [

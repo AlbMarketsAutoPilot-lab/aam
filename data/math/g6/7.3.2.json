@@ -7,11 +7,128 @@
   "intro": [
     {
       "heading": "Add, multiply, take half",
-      "text": "Add the two parallel sides, multiply the sum by the height, and divide by 2. The slanted sides are not needed for the area. To go backward, double the area first. Divide it by the height, and you get the sum of the parallel sides. Divide it by this sum, and you get the height. If you know the perimeter and the slanted sides, subtract them: the parallel sides are left, and only their sum counts. If one parallel side is a number of times as long as the other, think of the sum as equal parts."
+      "text": "Area of a trapezoid = (sum of the parallel sides) × height ÷ 2\nIf the area is known, double it first. Then divide."
     },
     {
-      "heading": "Example",
-      "text": "Parallel sides of 100 and 900 units and a height of 200 units make 100,000 square units."
+      "heading": "Example 1: Find the area",
+      "text": "The parallel sides are 12.5 and 7.5 centimeters, and the height is 30 centimeters. 12.5 + 7.5 = 20, and 20 × 30 ÷ 2 = **300** square centimeters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Find the height",
+      "text": "In the picture, the parallel sides are 14 and 6, and the area is 70. Double it: 140. The parallel sides together are 14 + 6 = 20. So the height is 140 ÷ 20 = **7**.",
+      "kind": "example",
+      "pic": {
+        "kind": "afig",
+        "polys": [
+          [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                14,
+                0
+              ],
+              [
+                9,
+                7
+              ],
+              [
+                3,
+                7
+              ]
+            ],
+            0
+          ]
+        ],
+        "dims": [
+          {
+            "a": [
+              0,
+              0
+            ],
+            "b": [
+              14,
+              0
+            ],
+            "t": "14",
+            "at": "s"
+          },
+          {
+            "a": [
+              3,
+              7
+            ],
+            "b": [
+              9,
+              7
+            ],
+            "t": "6",
+            "at": "n"
+          },
+          {
+            "a": [
+              3,
+              7
+            ],
+            "b": [
+              3,
+              0
+            ],
+            "t": "?",
+            "at": "e",
+            "dash": true
+          }
+        ],
+        "rt": [
+          [
+            [
+              3,
+              0
+            ],
+            [
+              14,
+              0
+            ],
+            [
+              3,
+              7
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 3: Find a side",
+      "text": "The area is 1,000 square meters, the height is 20 meters, and one parallel side is 30 meters. 2 × 1,000 ÷ 20 = 100 meters are both sides together. 100 − 30 = **70** meters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: The perimeter is known",
+      "text": "A trapezoid has a perimeter of 100 meters. Its slanted sides are 15 meters each, and it is 12 meters high. The parallel sides together are 100 − 30 = 70 meters. The area is 70 × 12 ÷ 2 = **420** square meters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: One side is longer by a known length",
+      "text": "A trapezoid has an area of 600 square meters and a height of 20 meters. One parallel side is 10 meters longer than the other one.\n1. Both sides together: 2 × 600 ÷ 20 = 60 meters.\n2. Take the 10 extra meters away: 60 − 10 = 50. Now both sides are equal: 50 ÷ 2 = 25 meters.\n3. The longer side: 25 + 10 = **35** meters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Add the parallel sides before you multiply. 14 + 6 × 7 is not the same as (14 + 6) × 7.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put all lengths back into the rule. Do you get the area?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Area = sum of the parallel sides × height ÷ 2.\n- Backward: first times 2, then divide.\n- The slanted sides belong only to the perimeter.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -404,11 +521,128 @@
     "intro": [
       {
         "heading": "Add, multiply, take half",
-        "text": "Add the two parallel sides, multiply the sum by the height, and divide by 2. The slanted sides are not needed for the area. To go backward, double the area first. Divide it by the height, and you get the sum of the parallel sides. Divide it by this sum, and you get the height. If you know the perimeter and the slanted sides, subtract them: the parallel sides are left, and only their sum counts. If one parallel side is a number of times as long as the other, think of the sum as equal parts."
+        "text": "Area of a trapezoid = (sum of the parallel sides) × height ÷ 2\nIf the area is known, double it first. Then divide."
       },
       {
-        "heading": "Example",
-        "text": "Parallel sides of 100 and 900 units and a height of 200 units make 100,000 square units."
+        "heading": "Example 1: Find the area",
+        "text": "The parallel sides are 15.5 and 24.5 inches, and the height is 20 inches. 15.5 + 24.5 = 40, and 40 × 20 ÷ 2 = **400** square inches.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: Find the height",
+        "text": "In the picture, the parallel sides are 14 and 6, and the area is 70. Double it: 140. The parallel sides together are 14 + 6 = 20. So the height is 140 ÷ 20 = **7**.",
+        "kind": "example",
+        "pic": {
+          "kind": "afig",
+          "polys": [
+            [
+              [
+                [
+                  0,
+                  0
+                ],
+                [
+                  14,
+                  0
+                ],
+                [
+                  9,
+                  7
+                ],
+                [
+                  3,
+                  7
+                ]
+              ],
+              0
+            ]
+          ],
+          "dims": [
+            {
+              "a": [
+                0,
+                0
+              ],
+              "b": [
+                14,
+                0
+              ],
+              "t": "14",
+              "at": "s"
+            },
+            {
+              "a": [
+                3,
+                7
+              ],
+              "b": [
+                9,
+                7
+              ],
+              "t": "6",
+              "at": "n"
+            },
+            {
+              "a": [
+                3,
+                7
+              ],
+              "b": [
+                3,
+                0
+              ],
+              "t": "?",
+              "at": "e",
+              "dash": true
+            }
+          ],
+          "rt": [
+            [
+              [
+                3,
+                0
+              ],
+              [
+                14,
+                0
+              ],
+              [
+                3,
+                7
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Example 3: Find a side",
+        "text": "The area is 2,000 square feet, the height is 40 feet, and one parallel side is 45 feet. 2 × 2,000 ÷ 40 = 100 feet are both sides together. 100 − 45 = **55** feet.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: The perimeter is known",
+        "text": "A trapezoid has a perimeter of 150 feet. Its slanted sides are 25 feet each, and it is 24 feet high. The parallel sides together are 150 − 50 = 100 feet. The area is 100 × 24 ÷ 2 = **1,200** square feet.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: One side is longer by a known length",
+        "text": "A trapezoid has an area of 900 square feet and a height of 30 feet. One parallel side is 20 feet longer than the other one.\n1. Both sides together: 2 × 900 ÷ 30 = 60 feet.\n2. Take the 20 extra feet away: 60 − 20 = 40. Now both sides are equal: 40 ÷ 2 = 20 feet.\n3. The longer side: 20 + 20 = **40** feet.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "Add the parallel sides before you multiply. 14 + 6 × 7 is not the same as (14 + 6) × 7.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Put all lengths back into the rule. Do you get the area?",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Area = sum of the parallel sides × height ÷ 2.\n- Backward: first times 2, then divide.\n- The slanted sides belong only to the perimeter.",
+        "kind": "sum"
       }
     ],
     "sets": [

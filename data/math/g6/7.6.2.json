@@ -6,12 +6,62 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Two triangles, three rectangles",
-      "text": "A triangular prism has 5 faces: two equal triangles and three rectangles. Each rectangle is as long as the prism, and as wide as one side of the triangle. So you can take all three at once: multiply the perimeter of the triangle by the length of the prism. For the two triangles together, multiply base by height: half and half make a whole. Then add. In a net you see all five faces side by side. In a story, check if all faces are needed: a tent may have no floor."
+      "heading": "Two triangles and three rectangles",
+      "text": "A triangular prism has 5 faces: two equal triangles and three rectangles. Each rectangle has one side of the triangle and the length of the prism.\nSurface area = both triangles + perimeter of the triangle × length"
     },
     {
-      "heading": "Example",
-      "text": "A triangle with a perimeter of 100 units and a length of 700 units make 70,000 square units of rectangles."
+      "heading": "Example 1: A right triangle as base",
+      "text": "In the picture, the triangle has the sides 6, 8 and 10, and the prism is 20 long. Both triangles: 2 × 6 × 8 ÷ 2 = 48. The rectangles: (6 + 8 + 10) × 20 = 480. Together: 48 + 480 = **528**.",
+      "kind": "example",
+      "pic": {
+        "kind": "solid6",
+        "s": "wedge",
+        "b": 8,
+        "h": 6,
+        "k": 0,
+        "L": 20,
+        "lab": {
+          "b": "8",
+          "h": "6",
+          "r": "10",
+          "L": "20"
+        }
+      }
+    },
+    {
+      "heading": "Example 2: Two equal sides",
+      "text": "The triangle has a base of 10 centimeters, two sides of 13 centimeters and a height of 12 centimeters. The prism is 50 centimeters long. 2 × 10 × 12 ÷ 2 = 120 and (10 + 13 + 13) × 50 = 1,800. Together: 120 + 1,800 = **1,920** square centimeters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A tent without a floor",
+      "text": "The front is a triangle, 3 meters wide and 2 meters high. The roof sides are 2.5 by 4 meters. 2 × 3 × 2 ÷ 2 = 6 and 2 × 2.5 × 4 = 20. 6 + 20 = **26** square meters of cloth.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: The length is missing",
+      "text": "The surface is 1,000. Both triangles together are 100, so the rectangles are 900. The perimeter of the triangle is 45. The length is 900 ÷ 45 = **20**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A box cut in two",
+      "text": "A box is cut along the diagonal of its front. You get two equal triangular prisms. How much less surface does one of them have than the box? The front is 3 by 4, its diagonal is 5, and the box is 100 long.\n1. The box: 2 × (3 × 4 + 3 × 100 + 4 × 100) = 1,424.\n2. One prism: 3 × 4 + (3 + 4 + 5) × 100 = 1,212.\n3. The difference: 1,424 − 1,212 = **212**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "One prism is not half of the surface of the box, because the cut makes a new face.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Count: 2 triangles, 3 rectangles. Did you leave out the floor only if the text says so?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- 5 faces: 2 triangles and 3 rectangles.\n- Both triangles together are base × height.\n- All rectangles together: perimeter × length.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -331,12 +381,62 @@
   "us": {
     "intro": [
       {
-        "heading": "Two triangles, three rectangles",
-        "text": "A triangular prism has 5 faces: two equal triangles and three rectangles. Each rectangle is as long as the prism, and as wide as one side of the triangle. So you can take all three at once: multiply the perimeter of the triangle by the length of the prism. For the two triangles together, multiply base by height: half and half make a whole. Then add. In a net you see all five faces side by side. In a story, check if all faces are needed: a tent may have no floor."
+        "heading": "Two triangles and three rectangles",
+        "text": "A triangular prism has 5 faces: two equal triangles and three rectangles. Each rectangle has one side of the triangle and the length of the prism.\nSurface area = both triangles + perimeter of the triangle × length"
       },
       {
-        "heading": "Example",
-        "text": "A triangle with a perimeter of 100 units and a length of 700 units make 70,000 square units of rectangles."
+        "heading": "Example 1: A right triangle as base",
+        "text": "In the picture, the triangle has the sides 6, 8 and 10, and the prism is 20 long. Both triangles: 2 × 6 × 8 ÷ 2 = 48. The rectangles: (6 + 8 + 10) × 20 = 480. Together: 48 + 480 = **528**.",
+        "kind": "example",
+        "pic": {
+          "kind": "solid6",
+          "s": "wedge",
+          "b": 8,
+          "h": 6,
+          "k": 0,
+          "L": 20,
+          "lab": {
+            "b": "8",
+            "h": "6",
+            "r": "10",
+            "L": "20"
+          }
+        }
+      },
+      {
+        "heading": "Example 2: Two equal sides",
+        "text": "The triangle has a base of 16 inches, two sides of 10 inches and a height of 6 inches. The prism is 50 inches long. 2 × 16 × 6 ÷ 2 = 96 and (16 + 10 + 10) × 50 = 1,800. Together: 96 + 1,800 = **1,896** square inches.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: A tent without a floor",
+        "text": "The front is a triangle, 8 feet wide and 3 feet high. The roof sides are 5 by 10 feet. 2 × 8 × 3 ÷ 2 = 24 and 2 × 5 × 10 = 100. 24 + 100 = **124** square feet of cloth.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: The length is missing",
+        "text": "The surface is 1,000. Both triangles together are 100, so the rectangles are 900. The perimeter of the triangle is 45. The length is 900 ÷ 45 = **20**.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: A box cut in two",
+        "text": "A box is cut along the diagonal of its front. You get two equal triangular prisms. How much less surface does one of them have than the box? The front is 3 by 4, its diagonal is 5, and the box is 100 long.\n1. The box: 2 × (3 × 4 + 3 × 100 + 4 × 100) = 1,424.\n2. One prism: 3 × 4 + (3 + 4 + 5) × 100 = 1,212.\n3. The difference: 1,424 − 1,212 = **212**.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "One prism is not half of the surface of the box, because the cut makes a new face.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Count: 2 triangles, 3 rectangles. Did you leave out the floor only if the text says so?",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- 5 faces: 2 triangles and 3 rectangles.\n- Both triangles together are base × height.\n- All rectangles together: perimeter × length.",
+        "kind": "sum"
       }
     ],
     "sets": [

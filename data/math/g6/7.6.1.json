@@ -6,12 +6,64 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Wrap the box",
-      "text": "The surface area is the area of all faces together, as if you wrap the box in paper. A box has 6 faces in 3 pairs: top and bottom, front and back, left and right. Find one face of each pair, add them, and double the sum. In a cube all 6 faces are equal squares. A box without a top has only 5 faces. Faces that are glued together are inside and do not count. To find a missing edge, subtract the faces you know. Surface area is measured in square units, not in cubic units."
+      "heading": "All six faces",
+      "text": "The surface area is the area of all faces together. A box has three pairs of equal faces: bottom and top, front and back, left and right."
     },
     {
-      "heading": "Example",
-      "text": "A cube with edges of 100 units has 6 faces of 10,000 square units: 60,000 square units."
+      "heading": "Example 1: A box",
+      "text": "In the picture, the box is 10 long, 5 wide and 6 high. The faces are 10 × 5 = 50, 10 × 6 = 60 and 5 × 6 = 30. Each one comes twice: 2 × (50 + 60 + 30) = **280**.",
+      "kind": "example",
+      "pic": {
+        "kind": "prism",
+        "cols": [
+          [
+            10,
+            6
+          ]
+        ],
+        "w": 5,
+        "u": ""
+      }
+    },
+    {
+      "heading": "Example 2: A cube",
+      "text": "A cube has edges of 20 centimeters. One face is 20 × 20 = 400, and there are 6: 6 × 400 = **2,400** square centimeters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A box without a top",
+      "text": "It is 50 by 40 centimeters at the bottom and 10 centimeters high. Bottom: 2,000. Sides: 2 × 50 × 10 = 1,000 and 2 × 40 × 10 = 800. Together: 2,000 + 1,000 + 800 = **3,800** square centimeters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Edges twice as long",
+      "text": "Each face gets 2 times as long and 2 times as wide. So its area is 2 × 2 = 4 times as large. If the surface was 250, it is now 4 × 250 = **1,000**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Cubes in a row",
+      "text": "3 cubes are glued in a row. Outside you see 4 long sides with 3 squares and 2 ends: 4 × 3 + 2 = 14 squares. Where the cubes touch, no surface is left.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Paint a room",
+      "text": "A room is 6 meters long, 5 meters wide and 3 meters high. The ceiling and the four walls are painted. One can covers 20 square meters.\n1. Ceiling: 6 × 5 = 30.\n2. Walls: 2 × 6 × 3 = 36 and 2 × 5 × 3 = 30.\n3. Together: 30 + 36 + 30 = 96. 4 cans cover only 80, so it takes **5** cans.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Read which faces are missing. A box without a top has 5 faces, and a room is not painted on the floor.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Count your faces: a whole box has 6.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Three different faces, each one twice.\n- Cube: 6 times one face.\n- No top or no floor: leave that face out.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -342,12 +394,64 @@
   "us": {
     "intro": [
       {
-        "heading": "Wrap the box",
-        "text": "The surface area is the area of all faces together, as if you wrap the box in paper. A box has 6 faces in 3 pairs: top and bottom, front and back, left and right. Find one face of each pair, add them, and double the sum. In a cube all 6 faces are equal squares. A box without a top has only 5 faces. Faces that are glued together are inside and do not count. To find a missing edge, subtract the faces you know. Surface area is measured in square units, not in cubic units."
+        "heading": "All six faces",
+        "text": "The surface area is the area of all faces together. A box has three pairs of equal faces: bottom and top, front and back, left and right."
       },
       {
-        "heading": "Example",
-        "text": "A cube with edges of 100 units has 6 faces of 10,000 square units: 60,000 square units."
+        "heading": "Example 1: A box",
+        "text": "In the picture, the box is 10 long, 5 wide and 6 high. The faces are 10 × 5 = 50, 10 × 6 = 60 and 5 × 6 = 30. Each one comes twice: 2 × (50 + 60 + 30) = **280**.",
+        "kind": "example",
+        "pic": {
+          "kind": "prism",
+          "cols": [
+            [
+              10,
+              6
+            ]
+          ],
+          "w": 5,
+          "u": ""
+        }
+      },
+      {
+        "heading": "Example 2: A cube",
+        "text": "A cube has edges of 30 inches. One face is 30 × 30 = 900, and there are 6: 6 × 900 = **5,400** square inches.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: A box without a top",
+        "text": "It is 20 by 10 inches at the bottom and 8 inches high. Bottom: 200. Sides: 2 × 20 × 8 = 320 and 2 × 10 × 8 = 160. Together: 200 + 320 + 160 = **680** square inches.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: Edges twice as long",
+        "text": "Each face gets 2 times as long and 2 times as wide. So its area is 2 × 2 = 4 times as large. If the surface was 250, it is now 4 × 250 = **1,000**.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: Cubes in a row",
+        "text": "3 cubes are glued in a row. Outside you see 4 long sides with 3 squares and 2 ends: 4 × 3 + 2 = 14 squares. Where the cubes touch, no surface is left.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 6: Paint a room",
+        "text": "A room is 20 feet long, 15 feet wide and 10 feet high. The ceiling and the four walls are painted. One can covers 300 square feet.\n1. Ceiling: 20 × 15 = 300.\n2. Walls: 2 × 20 × 10 = 400 and 2 × 15 × 10 = 300.\n3. Together: 300 + 400 + 300 = 1,000. 3 cans cover only 900, so it takes **4** cans.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "Read which faces are missing. A box without a top has 5 faces, and a room is not painted on the floor.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Count your faces: a whole box has 6.",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Three different faces, each one twice.\n- Cube: 6 times one face.\n- No top or no floor: leave that face out.",
+        "kind": "sum"
       }
     ],
     "sets": [

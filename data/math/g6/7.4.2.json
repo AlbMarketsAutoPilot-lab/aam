@@ -6,12 +6,73 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Lengths from coordinates",
-      "text": "On a coordinate plane you find lengths by counting spaces or with the coordinates. On a line that goes across, subtract the x-coordinates. On a line that goes up, subtract the y-coordinates. If one number is negative and the other positive, the line goes through 0: add the two distances from 0. Then use the area of the shape. If a triangle has no side on a grid line, draw a rectangle around it and subtract the three empty corners. Each of them is a right triangle."
+      "heading": "Corners with numbers",
+      "text": "On the coordinate plane, the corners tell you all lengths. Points with the same y-coordinate lie on a horizontal line. The distance is the difference of the x-coordinates."
     },
     {
-      "heading": "Example",
-      "text": "From −500 to 200 there are 700 units. With a height of 100 units, a parallelogram has 70,000 square units."
+      "heading": "Example 1: A triangle",
+      "text": "Look at the picture. One side goes from (−3, −2) to (5, −2). It is 3 + 5 = 8 units long. The tip is at (1, 4), so the height is 2 + 4 = 6. The area is 8 × 6 ÷ 2 = **24** square units.",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 6,
+        "y": 5,
+        "pts": [],
+        "loop": [
+          [
+            -3,
+            -2
+          ],
+          [
+            5,
+            -2
+          ],
+          [
+            1,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: A parallelogram",
+      "text": "The corners are (−20, 0), (10, 0), (15, 10) and (−15, 10). The base is 20 + 10 = 30, and the height is 10. The area is 30 × 10 = **300**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A kite",
+      "text": "The diagonals of a kite are 20 and 15 units long and make a right angle. The kite is half of the rectangle around it: 20 × 15 ÷ 2 = **150**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: No side on a grid line",
+      "text": "Draw a rectangle around the triangle, and subtract the corners that are empty. If the rectangle is 10 × 10 = 100 and the three corners are 20, 25 and 15 together, that is 100 − 60 = **40**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A missing coordinate",
+      "text": "Two corners are (0, 1) and (10, 1). The third one is higher, and the area is 100. The height is 2 × 100 ÷ 10 = 20. So its y-coordinate is 1 + 20 = **21**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A trapezoid",
+      "text": "The corners are (−10, −5), (20, −5), (15, 15) and (−5, 15).\n1. The lower side: 10 + 20 = 30. The upper side: 5 + 15 = 20.\n2. The height: 5 + 15 = 20.\n3. The area: (30 + 20) × 20 ÷ 2 = **500**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "From −3 to 5 it is 8 units, not 2. The two numbers lie on different sides of 0, so add the distances from 0.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Make a small drawing with the points. Does your height go straight up, and not along a slanted side?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Same y: the side is horizontal. Same x: it is vertical.\n- Different signs: add. Same signs: subtract.\n- Then use the rule of the figure.",
+      "kind": "sum"
     }
   ],
   "sets": [

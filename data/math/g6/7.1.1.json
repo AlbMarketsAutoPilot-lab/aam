@@ -6,12 +6,122 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "A rectangle in disguise",
-      "text": "Cut a triangle off one side of a parallelogram and move it to the other side. You get a rectangle with the same base and the same height, so the area is base times height. The height is the straight distance between two parallel sides, at a right angle. It is not the slanted side. Any side can be the base, also an upright one, but each side has its own height. If a figure leans more and keeps its base and height, the area stays the same. Its slanted sides get longer, and so does the perimeter."
+      "heading": "Cut, move, and it is a rectangle",
+      "text": "A parallelogram looks slanted, but it hides a rectangle. Cut off the triangle on one side and move it to the other side. Now you have a rectangle with the same base and the same height.\nArea of a parallelogram = base × height"
     },
     {
-      "heading": "Example",
-      "text": "A parallelogram with a base of 500 units and a height of 200 units has an area of 100,000 square units."
+      "heading": "Example 1: Base and height",
+      "text": "In the picture, the base is 10 and the height is 6. The area is 10 × 6 = **60** square units. The height is the dashed line. It makes a right angle with the base.",
+      "kind": "example",
+      "pic": {
+        "kind": "afig",
+        "polys": [
+          [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                10,
+                0
+              ],
+              [
+                13,
+                6
+              ],
+              [
+                3,
+                6
+              ]
+            ],
+            0
+          ]
+        ],
+        "dims": [
+          {
+            "a": [
+              0,
+              0
+            ],
+            "b": [
+              10,
+              0
+            ],
+            "t": "10",
+            "at": "s"
+          },
+          {
+            "a": [
+              3,
+              6
+            ],
+            "b": [
+              3,
+              0
+            ],
+            "t": "6",
+            "at": "e",
+            "dash": true
+          }
+        ],
+        "rt": [
+          [
+            [
+              3,
+              0
+            ],
+            [
+              10,
+              0
+            ],
+            [
+              3,
+              6
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: The slanted side is not the height",
+      "text": "The slanted side of this parallelogram is a little longer than 6. You do not need it. Who multiplies the base and the slanted side gets too much.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Push it to the side",
+      "text": "Four sticks make a rectangle, 10 by 8. Push the top stick to the side. The sticks keep their lengths, so the perimeter stays the same. But the frame gets lower, so the area gets smaller.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Slide the top side",
+      "text": "If the top side slides to the right, and the height stays the same, the area stays the same, too. Only the slanted sides get longer.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Two changes",
+      "text": "The area is 100. The base gets 3 times as long, and the height is only half of the old one. 100 × 3 = 300, and 300 ÷ 2 = **150**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: How much is lost?",
+      "text": "A frame of 4 sticks is a rectangle, 50 long and 30 high. It leans until it is only 20 high. By how much does the area get smaller?\n1. Before: 50 × 30 = 1,500.\n2. After: 50 × 20 = 1,000. The base is still 50.\n3. The difference is 1,500 − 1,000 = **500** square units.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The height is the shortest way from the base to the opposite side. It can stand inside or outside.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Look for the right angle. Only two lengths with a right angle between them may be multiplied.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Area = base × height.\n- Every side can be the base, but each one has its own height.\n- The same base and the same height give the same area.",
+      "kind": "sum"
     }
   ],
   "sets": [

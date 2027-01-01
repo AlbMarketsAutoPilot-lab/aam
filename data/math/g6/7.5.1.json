@@ -6,12 +6,149 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Unfold the solid",
-      "text": "Cut a solid along some edges and lay it flat: this is a net. It shows every face once. A prism has two equal bases, and all its other faces are rectangles. A pyramid has one base, and all its other faces are triangles. So count the faces of a net and look at their shapes. The net of a cube has 6 equal squares, but not every shape of 6 squares can be folded into a cube: no two squares may land on the same face. In a row, the square after the next one is the opposite face."
+      "heading": "Unfold it",
+      "text": "A net is a solid that is unfolded flat. Every face of the solid is in the net exactly once. If you fold the net, you get the solid again."
     },
     {
-      "heading": "Example",
-      "text": "A prism with a base of 100 sides has 2 bases and 100 rectangles."
+      "heading": "Example 1: Name the solid",
+      "text": "The picture shows a net with 1 square and 4 triangles. The triangles meet in one tip, so it is a square pyramid.\n- Two equal bases and rectangles between them: a prism.\n- One base and triangles around it: a pyramid.",
+      "kind": "example",
+      "pic": {
+        "kind": "afig",
+        "polys": [
+          [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                6,
+                0
+              ],
+              [
+                6,
+                6
+              ],
+              [
+                0,
+                6
+              ]
+            ],
+            1
+          ],
+          [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                6,
+                0
+              ],
+              [
+                3,
+                -7
+              ]
+            ],
+            0
+          ],
+          [
+            [
+              [
+                6,
+                0
+              ],
+              [
+                6,
+                6
+              ],
+              [
+                13,
+                3
+              ]
+            ],
+            0
+          ],
+          [
+            [
+              [
+                0,
+                6
+              ],
+              [
+                6,
+                6
+              ],
+              [
+                3,
+                13
+              ]
+            ],
+            0
+          ],
+          [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                6
+              ],
+              [
+                -7,
+                3
+              ]
+            ],
+            0
+          ]
+        ],
+        "dims": [],
+        "net": true
+      }
+    },
+    {
+      "heading": "Example 2: How many faces?",
+      "text": "A prism whose base has 20 sides has 2 bases and 20 rectangles. Its net has 20 + 2 = **22** faces. A pyramid on the same base has 20 triangles and 1 base: **21** faces.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Nets of a cube",
+      "text": "A cube has 6 equal squares. But not every shape of 6 squares is a net. A row of 4 squares goes once around the cube. One square above the row and one below it close the top and the bottom.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Opposite faces",
+      "text": "In a row of squares, the faces that are 2 places apart are opposite each other. In the row A, B, C, D, face A is opposite C, and face B is opposite D.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The volume from a net",
+      "text": "A net has two rectangles of 10 by 4, and the box is 5 high. The volume is 10 × 4 × 5 = **200** cubic units.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: All edges of a box",
+      "text": "A net has 2 rectangles of 20 by 10, 2 rectangles of 20 by 15 and 2 rectangles of 10 by 15. How long are all edges of the box together?\n1. The box is 20 long, 10 wide and 15 high.\n2. Each of these lengths comes 4 times at a box.\n3. 20 + 10 + 15 = 45, and 4 × 45 = **180** units.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Two squares of a net can land on the same place. Then another side of the cube stays open, and it is not a net.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Count the faces of the net. Does the solid have the same number?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Every face comes exactly once.\n- Prism: 2 bases and rectangles. Pyramid: 1 base and triangles.\n- Fold in your head, one face after the other.",
+      "kind": "sum"
     }
   ],
   "sets": [
