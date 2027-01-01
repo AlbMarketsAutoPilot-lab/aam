@@ -7,11 +7,87 @@
   "intro": [
     {
       "heading": "From a rule to a line",
-      "text": "To graph a rule, choose some values of x, find y for each, and draw the points. Then join them. If y gets greater as x gets greater, the line goes up. If you take x away from a number, the line goes down. To test a point, put its x into the rule: you must get its y. To test a rule, try it with two points of the line, not with only one. In a story, x is what you choose, such as hours or boxes, and y is what comes out. Where two lines meet, both have the same x and the same y. After that point the steeper line is higher."
+      "text": "To graph a rule, choose some x, find each y, draw the points, and join them. Rule: y = x + 1.\n- x = 0: y = 1\n- x = 2: y = 3\n- x = 5: y = 6\nThe line goes up, because y gets greater when x gets greater.",
+      "pic": {
+        "kind": "plane",
+        "x": 10,
+        "y": 6,
+        "lns": [
+          {
+            "p": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                5,
+                6
+              ]
+            ]
+          }
+        ]
+      }
     },
     {
-      "heading": "Example",
-      "text": "Rule y = 100 − x: for x = 40, y = 60, so (40, 60) is on the line."
+      "heading": "Example 1: A line that goes down",
+      "text": "Rule: y = 100 − x. For x = 40, y = 60. For x = 50, y = 50. The more you take away, the less is left.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Is the point on the line?",
+      "text": "Is (40, 90) on the line of y = x + 50? Put in x: 40 + 50 = **90**. Yes. Is (90, 40)? No: 90 + 50 is not 40.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Where does it start?",
+      "text": "On the y-axis, x is 0. So y = 7 × x + 50 starts at (0, 50).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A story",
+      "text": "A taxi costs $6, plus $3 for each mile. x is the miles, and y is the dollars: y = 6 + 3 × x. For 20 miles, it is 6 + 60 = **66** dollars.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Two lines",
+      "text": "Ben has $50 and saves $5 each week. Eva has $0 and saves $15 each week. Each week Eva gets $10 closer. So after 50 ÷ 10 = 5 weeks their lines meet: both have $75.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: One is finished",
+      "text": "Ben and Eva have 700 cards each. Eva gives away 50 each week, and Ben gives away 20. When Eva has none left, how many does Ben have?\n1. Eva: 700 ÷ 50 = 14 weeks.\n2. In 14 weeks Ben gives away 14 × 20 = 280.\n3. Ben has 700 − 280 = **420** left.\nThe question does not ask for the 14 weeks. But you need them.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "One point that fits is not enough. Two rules can share one point. Test at least two points.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Does the line go up or down? Does your rule do the same?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- x is what you choose, and y is what comes out.\n- Where two lines meet, both have the same x and the same y.\n- The steeper line grows faster.",
+      "kind": "sum"
     }
   ],
   "sets": [

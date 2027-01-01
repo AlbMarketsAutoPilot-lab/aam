@@ -7,11 +7,73 @@
   "intro": [
     {
       "heading": "Look across, place by place",
-      "text": "Two patterns can be compared place by place: the first number with the first, the second with the second. If both start at 0, compare their steps: when one step is some times the other, so are all the numbers. If both add the same amount, the pattern that starts ahead stays ahead by the same amount. If they start together but add different amounts, their difference grows at each step. The start is the first number, so the tenth number comes after nine steps. A pattern with a greater step can catch up. Ask how much closer it gets at each step."
+      "text": "Compare the first number with the first one, the second with the second one, and so on.\nPattern A: start at 0, add 30. Pattern B: start at 0, add 600.\n- A: 0, 30, 60, 90\n- B: 0, 600, 1,200, 1,800\nB is always 20 times A, because 600 is 20 times 30.",
+      "pic": {
+        "kind": "plane",
+        "x": 0,
+        "y": 0,
+        "bare": true,
+        "tab": {
+          "head": [
+            "Pattern A",
+            "Pattern B"
+          ],
+          "rows": [
+            [
+              30,
+              600
+            ],
+            [
+              60,
+              1200
+            ],
+            [
+              90,
+              1800
+            ]
+          ]
+        }
+      }
     },
     {
-      "heading": "Example",
-      "text": "Start at 0. A adds 30, B adds 600: B is always 20 times A."
+      "heading": "Example 1: The same step",
+      "text": "A: start at 0, add 13. B: start at 50, add 13. B is ahead by 50 at the start, and it stays 50 ahead.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: The same start",
+      "text": "Both start at 20. A adds 13, and B adds 24. Each time B gets 24 − 13 = 11 farther ahead: 11, 22, 33, and so on.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The 20th number",
+      "text": "The start is the 1st number. So the 20th number comes after 19 steps, not after 20. A starts at 20 and adds 13: 20 + 19 × 13 = **267**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Catch up",
+      "text": "A starts at 100 and adds 10. B starts at 0 and adds 30. Each time B gets 20 closer. 100 ÷ 20 = 5, so after 5 steps both are at 150.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Together in one place",
+      "text": "A: start at 0, add 13. B: start at 0, add 20. In one place the two numbers add up to 363. What are they?\n1. In each step, the two together grow by 13 + 20 = 33.\n2. 363 ÷ 33 = 11. So it is after 11 steps.\n3. A: 11 × 13 = 143. B: 11 × 20 = 220. Check: 143 + 220 = **363**.\nYou do not need to write down all the numbers.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "\"B is 11 more than A\" can be true in one place and wrong in the next. Look at more than one place.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Write the first three numbers of both patterns, one under the other. Is your sentence true for all of them?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Both start at 0: compare the steps.\n- The difference changes by the difference of the steps.\n- After the start, the nth number needs one step fewer.",
+      "kind": "sum"
     }
   ],
   "sets": [

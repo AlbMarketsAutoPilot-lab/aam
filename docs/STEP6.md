@@ -144,4 +144,5 @@ npx vitest run test/math-ten.test.ts test/math-chapters.test.ts test/math-gramma
 | Grade 5, Topic 12 | written 1 Jan 2027; the whole grade is tested and approved together |
 | Grade 5, Topic 13 | written 1 Jan 2027; the whole grade is tested and approved together |
 | Grade 5, Topic 14 | written 1 Jan 2027; the whole grade is tested and approved together |
-| Grade 5, Topic 15 | next |
+| Grade 5, Topic 15 | written 1 Jan 2027; the whole grade is tested and approved together |
+| Grade 5, Topic 16 | next |

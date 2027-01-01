@@ -7,11 +7,89 @@
   "intro": [
     {
       "heading": "Read the line, fill the table",
-      "text": "Each point of a graph gives one row of a table. Look at the names of the axes: the one going across belongs to the first column, the one going up to the second. To fill in the second number, go right to the first number, then up to the line, and read across. To fill in the first number, start on the axis going up, go right to the line, and then down. Check the scale: a point between two marks stands for a number between them. If the table goes further than the graph, find how much the line goes up or down for each one more, and do not forget the start."
+      "text": "Each point of a graph is one row of a table. This line shows how far a van drives.\n- Go right to 2, up to the line, and across: 140. So the row is 2 and 140.\n- Go right to 4: 280. So the row is 4 and 280.\nThe axis going across belongs to the first column. The axis going up belongs to the second column.",
+      "pic": {
+        "kind": "plane",
+        "x": 8,
+        "y": 6,
+        "sy": 70,
+        "xl": "Hours",
+        "yl": "Kilometers",
+        "lns": [
+          {
+            "p": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                70
+              ],
+              [
+                2,
+                140
+              ],
+              [
+                3,
+                210
+              ],
+              [
+                4,
+                280
+              ],
+              [
+                5,
+                350
+              ],
+              [
+                6,
+                420
+              ]
+            ]
+          }
+        ]
+      }
     },
     {
-      "heading": "Example",
-      "text": "The line passes a point halfway between 1,000 and 2,000: write 1,500 liters in the table."
+      "heading": "Example 1: The first number is missing",
+      "text": "The row says ___ and 210. Start on the axis going up, at 210. Go right to the line, and then down: 3.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Between two marks",
+      "text": "Is a point halfway between 1,000 and 2,000? Then it stands for **1,500**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Further than the graph",
+      "text": "How far is the van after 30 hours? Each hour it drives 70 kilometers. 30 × 70 = **2,100** kilometers.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A start that is not 0",
+      "text": "A plant is 7 centimeters tall and grows 2 centimeters each week. After 30 weeks it is 7 + 30 × 2 = **67** centimeters tall.\nAnd when is it 47 centimeters tall? Take the start away: 47 − 7 = 40. Then divide: 40 ÷ 2 = 20 weeks.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A graph and a table",
+      "text": "The graph shows the van. A table shows a bus: 3 hours and 165 kilometers, 5 hours and 275 kilometers. They start together on the same road. How far apart are they after 30 hours?\n1. The van: 70 kilometers each hour. Read it at 1 hour, or divide.\n2. The bus: 165 ÷ 3 = 55 kilometers each hour.\n3. Each hour, the van gets 70 − 55 = 15 kilometers farther ahead.\n4. After 30 hours: 30 × 15 = **450** kilometers.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "One space does not always stand for 1. Look at the marks before you read.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Say the row in words: \"After 4 hours, 280 kilometers.\" With a tank it could be: \"After 4 minutes, 90 liters.\"",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Across is the first column, up is the second column.\n- Look for what is added for each one more.\n- The start counts once.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -559,11 +637,89 @@
     "intro": [
       {
         "heading": "Read the line, fill the table",
-        "text": "Each point of a graph gives one row of a table. Look at the names of the axes: the one going across belongs to the first column, the one going up to the second. To fill in the second number, go right to the first number, then up to the line, and read across. To fill in the first number, start on the axis going up, go right to the line, and then down. Check the scale: a point between two marks stands for a number between them. If the table goes further than the graph, find how much the line goes up or down for each one more, and do not forget the start."
+        "text": "Each point of a graph is one row of a table. This line shows how far a van drives.\n- Go right to 2, up to the line, and across: 110. So the row is 2 and 110.\n- Go right to 4: 220. So the row is 4 and 220.\nThe axis going across belongs to the first column. The axis going up belongs to the second column.",
+        "pic": {
+          "kind": "plane",
+          "x": 8,
+          "y": 6,
+          "sy": 55,
+          "xl": "Hours",
+          "yl": "Miles",
+          "lns": [
+            {
+              "p": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  55
+                ],
+                [
+                  2,
+                  110
+                ],
+                [
+                  3,
+                  165
+                ],
+                [
+                  4,
+                  220
+                ],
+                [
+                  5,
+                  275
+                ],
+                [
+                  6,
+                  330
+                ]
+              ]
+            }
+          ]
+        }
       },
       {
-        "heading": "Example",
-        "text": "The line passes a point halfway between 1,000 and 2,000: write 1,500 gallons in the table."
+        "heading": "Example 1: The first number is missing",
+        "text": "The row says ___ and 165. Start on the axis going up, at 165. Go right to the line, and then down: 3.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: Between two marks",
+        "text": "Is a point halfway between 1,000 and 2,000? Then it stands for **1,500**.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: Further than the graph",
+        "text": "How far is the van after 30 hours? Each hour it drives 55 miles. 30 × 55 = **1,650** miles.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: A start that is not 0",
+        "text": "A plant is 7 inches tall and grows 2 inches each week. After 30 weeks it is 7 + 30 × 2 = **67** inches tall.\nAnd when is it 47 inches tall? Take the start away: 47 − 7 = 40. Then divide: 40 ÷ 2 = 20 weeks.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: A graph and a table",
+        "text": "The graph shows the van. A table shows a bus: 3 hours and 126 miles, 5 hours and 210 miles. They start together on the same road. How far apart are they after 30 hours?\n1. The van: 55 miles each hour. Read it at 1 hour, or divide.\n2. The bus: 126 ÷ 3 = 42 miles each hour.\n3. Each hour, the van gets 55 − 42 = 13 miles farther ahead.\n4. After 30 hours: 30 × 13 = **390** miles.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "One space does not always stand for 1. Look at the marks before you read.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Say the row in words: \"After 4 hours, 220 miles.\" With a tank it could be: \"After 4 minutes, 90 gallons.\"",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Across is the first column, up is the second column.\n- Look for what is added for each one more.\n- The start counts once.",
+        "kind": "sum"
       }
     ],
     "sets": [

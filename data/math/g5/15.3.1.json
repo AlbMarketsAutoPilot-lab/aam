@@ -7,11 +7,64 @@
   "intro": [
     {
       "heading": "Two patterns, one point",
-      "text": "Two patterns can make points. The first number of pattern x and the first number of pattern y make the first point, the second numbers make the second point, and so on. Go right for x, then up for y, and look at the scale: one space can stand for more than 1. From point to point you always go right by the step of pattern x and up by the step of pattern y, so the points lie in a line. To go further than the graph, count the steps. Then ask what is true of every point: is y some times x, some more than x, or do the two always make the same sum?"
+      "text": "Two patterns can make points. Pattern x: start at 2, add 2. Pattern y: start at 1, add 1.\n- First numbers: 2 and 1, the point (2, 1)\n- Second numbers: 4 and 2, the point (4, 2)\n- Third numbers: 6 and 3, the point (6, 3)\nGo right for x and up for y. The points lie in a line.",
+      "pic": {
+        "kind": "plane",
+        "x": 10,
+        "y": 6,
+        "pts": [
+          [
+            2,
+            1,
+            "A"
+          ],
+          [
+            4,
+            2,
+            "B"
+          ],
+          [
+            6,
+            3,
+            "C"
+          ]
+        ]
+      }
     },
     {
-      "heading": "Example",
-      "text": "x: start at 0, add 40. y: start at 0, add 70. The third point is (80, 140)."
+      "heading": "Example 1: From point to point",
+      "text": "You always go 2 right and 1 up. These are the two steps of the patterns.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Further than the graph",
+      "text": "Pattern x: start at 0, add 40. Pattern y: start at 0, add 70. Where is the point with the x-coordinate 800? 800 ÷ 40 = 20 steps. So y is 20 × 70 = **1,400**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: What is true for every point?",
+      "text": "For (2, 1), (4, 2), and (6, 3): x is 2 times y. \"x is 1 more than y\" fits only the first point.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Two equal coordinates",
+      "text": "Pattern x: start at 60, add 13. Pattern y: start at 0, add 25. One point has the same number twice. Which number?\n1. At the start, x is 60 ahead.\n2. In each step, y gets 25 − 13 = 12 closer.\n3. 60 ÷ 12 = 5 steps.\n4. x: 60 + 5 × 13 = 125. y: 5 × 25 = 125. The point is (125, 125).\nThis is like a race: one has a head start, and the other one is faster.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Look at the scale. One space on the way up can stand for 5, 10, or more.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put a ruler on your points. If one point is not on the line, work it out again.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- x comes from the first pattern, y from the second one.\n- The steps of the patterns are the way from point to point.\n- Count steps to go further.",
+      "kind": "sum"
     }
   ],
   "sets": [

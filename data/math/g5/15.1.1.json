@@ -7,11 +7,47 @@
   "intro": [
     {
       "heading": "Do every step of the rule",
-      "text": "A rule tells how to get from each number of a pattern to the next one. Some rules have two steps. Do them in order, one after the other, and use the last number you found, not the first one. To find a missing number, use the rule on the number before it. To find the first number, go backward: start with the last step and do the opposite. Adding undoes subtracting, and dividing undoes multiplying. To find a rule, test it on every step of the pattern, because many rules fit the first step only. With decimals, line up the points. With fractions, use the same denominator."
+      "text": "A rule tells how to get from each number to the next one. Some rules have two steps. Rule: multiply by 10, then add 6. Start at 4.\n1. 4 × 10 = 40, and 40 + 6 = **46**\n2. 46 × 10 = 460, and 460 + 6 = **466**\nThe pattern is 4, 46, 466. Always use the last number that you found, not the first one."
     },
     {
-      "heading": "Example",
-      "text": "Multiply by 10, then add 6: after 40 comes 40 × 10 + 6 = 406."
+      "heading": "Example 1: The order of the steps",
+      "text": "\"Add 6, then multiply by 10\" is another rule. 4 + 6 = 10, and 10 × 10 = 100. So do the steps in the order of the words.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Go backward",
+      "text": "Rule: subtract 20, then multiply by 11. The second number is 110. What is the first one?\nStart with the last step, and do the opposite: 110 ÷ 11 = 10. Then 10 + 20 = **30**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Find the rule",
+      "text": "3, 33, 363: is it \"add 30\"? That fits only the first step. Multiply by 11 fits both. Test every step.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Decimals and fractions",
+      "text": "Rule: add 0.35. 2.9 + 0.35 = **3.25**: line up the points. Rule: add 1/8. Use the same denominator.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A number is missing in the rule",
+      "text": "Rule: multiply by ___, then add 11. The pattern starts with 2, 25. What comes next?\n1. Take back the last step: 25 − 11 = 14.\n2. 2 times which number is 14? 14 ÷ 2 = 7. So multiply by 7.\n3. Now go on: 25 × 7 = 175, and 175 + 11 = **186**.\nThe first two numbers tell you the rule. After that, you need the whole rule for every step.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The numbers of such a pattern do not grow by the same amount. So do not only add the last difference again.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Start at the first number once more and go through the whole pattern. Do you come to the same numbers?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Both steps, each time, in the right order.\n- Backward: last step first, and the opposite.\n- A rule must fit every step.",
+      "kind": "sum"
     }
   ],
   "sets": [

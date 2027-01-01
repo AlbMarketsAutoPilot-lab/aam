@@ -5,35 +5,18 @@
 // y = 5 × (x + 2) and stories; two patterns compared (times, a fraction of, more than, a growing difference, the same number);
 // their graphs; lines that go down and lines that meet; rules from tables of stories; tables filled from a graph. 15.4.2 has
 // units: Metric (liters, kilometers, centimeters) and US (gallons, miles, inches). Introductions use numbers past the quizzes. ====
+import { builder } from "./build";
+import { EXTRA15, THIRD15 } from "./extra15";
+import { INTRO15, INTRO15_US } from "./intro15";
+import { ap, ASK, bare, eq, eqTab, fSlips, ft, how2, type L, LIN, line, list, low, nb, on, one, ORD, type R, rows, say, some, type St, stepSlips, twoOp, twoStep, xy } from "./line15";
 import { type GkChapter, int, pick, type Rnd, shuffled } from "../gk";
-import type { IntroPart, Question } from "../course";
-import { by, C, type Cand, cm, d3q, D3, form, type Gen, I, nq, Q6, re, type TCand, tq, vq, who, X } from "./shared";
-import { alt, apart, cap, GX, GY, lets, more, NB, op, type Plane, pl, pq, type Pt, same, SW } from "./plane14";
+import type { Question } from "../course";
+import { type Cand, cm, d3q, D3, form, type Gen, nq, Q6, re, type TCand, tq, vq, who, X } from "./shared";
+import { alt, apart, cap, f, GX, GY, lets, more, NB, op, pl, type Plane, pq, type Pt, same, SW, t,  } from "./plane14";
 
-const ORD = ["first", "second", "third", "fourth", "fifth", "sixth"];
-const nb = (s: string) => s.replace(/ /g, NB);
-const list = (l: (number | string)[]) => l.map((v) => (typeof v === "number" ? cm(v) : v)).join(`,${NB}`);
-/** a table alone, or beside a graph */
-const bare = (head: [string, string], rows: Pt[], ask?: Pt): Partial<Question> => ({ pic: { kind: "plane", x: 0, y: 0, bare: true, tab: { head, rows, ...(ask ? { ask } : {}) } } });
-const xy: [string, string] = ["x", "y"];
-/** n different numbers from lo to hi, in order */
-const some = (rnd: Rnd, lo: number, hi: number, n: number) => shuffled(rnd, Array.from({ length: hi - lo + 1 }, (_, i) => lo + i)).slice(0, n).sort((a, b) => a - b);
 
 // ======================= 15.1.1: number patterns from a rule =======================
 /** a rule with two steps; `mf`: multiply first */
-type St = { m: number; c: number; s: 1 | -1; mf: boolean };
-const ap = (r: St, v: number) => (r.mf ? r.m * v + r.s * r.c : r.m * (v + r.s * r.c));
-const sgn = (r: St) => (r.s > 0 ? "+" : "−");
-const say = (r: St) => { const a = `${r.s > 0 ? "add" : "subtract"} ${r.c}`; return r.mf ? `multiply by ${r.m}, then ${a}` : `${a}, then multiply by ${r.m}`; };
-const how2 = (r: St, v: number) => { const k = r.mf ? r.m * v : v + r.s * r.c; return r.mf ? `${cm(v)} ${X} ${r.m} = ${cm(k)}, and ${cm(k)} ${sgn(r)} ${r.c} = ${cm(ap(r, v))}` : `${cm(v)} ${sgn(r)} ${r.c} = ${cm(k)}, and ${cm(k)} ${X} ${r.m} = ${cm(ap(r, v))}`; };
-const run = (r: St, a: number, n: number) => { const l = [a]; while (l.length < n) l.push(ap(r, l[l.length - 1])); return l; };
-const grows = (l: number[]) => l.every((v, i) => v > 0 && (i === 0 || v > l[i - 1] + 1));
-const twoStep = (rnd: Rnd, n: number, mm = 5): [St, number[]] => re(() => {
-  const r: St = { m: int(rnd, 2, mm), c: int(rnd, 1, 9), s: pick(rnd, [1, -1] as const), mf: rnd() < 0.6 }, l = run(r, int(rnd, 2, 12), n);
-  return grows(l) && l[n - 1] < 5000 ? [r, l] as [St, number[]] : undefined;
-});
-/** the slips of one step from v */
-const stepSlips = (r: St, v: number): Cand[] => [[r.m * v, `That leaves out "${r.s > 0 ? "add" : "subtract"} ${r.c}."`], [ap({ ...r, mf: !r.mf }, v), "That does the two steps in the wrong order."], [ap({ ...r, s: r.s > 0 ? -1 : 1 }, v), `That ${r.s > 0 ? "subtracts" : "adds"} ${r.c}; the rule says ${r.s > 0 ? "add" : "subtract"}.`], [v + r.s * r.c, `That leaves out "multiply by ${r.m}."`]];
 const pNext: Gen = (rnd, level) => {
   const [r, l] = twoStep(rnd, 4), v = l[2], c: Cand[] = [[2 * v - l[1], "That adds the last difference again; use the rule."], ...stepSlips(r, v)];
   return nq(level, `Rule: ${say(r)}. ${form(rnd, "Which number comes next", "What is the next number")}: ${list(l.slice(0, 3))},${NB}___?`, l[3], shuffled(rnd, c), `${how2(r, v)}.`);
@@ -77,20 +60,6 @@ const pRule: Gen = (rnd, level) => re(() => {
 
 // ======================= 15.2.1: a table for two variables =======================
 /** a rule for a table: its words, y for an x, the worked line, the way back, the slips for y */
-type R = { t: string; f: (x: number) => number; xs: number[]; how: (x: number) => string; back: (x: number) => string; bs: (x: number) => Cand[]; sl: (x: number) => Cand[] };
-const one = (rnd: Rnd): R => {
-  const k = int(rnd, 0, 2);
-  if (k === 0) { const c = int(rnd, 7, 38), f = (x: number) => x - c; return { t: `x − ${c}`, f, xs: some(rnd, c + 3, c + 60, 4), how: (x) => `${x} − ${c} = ${f(x)}`, back: (x) => `${f(x)} + ${c} = ${x}`, bs: (x) => [[f(x) - c, `That subtracts ${c}; go backward and add.`]], sl: (x) => [[x + c, `That adds ${c}; the rule says subtract.`], [f(x) + 10, "Regroup: that is 10 too much."]] }; }
-  if (k === 1) { const c = int(rnd, 3, 12), f = (x: number) => x / c; return { t: `x ÷ ${c}`, f, xs: some(rnd, 4, 20, 4).map((x) => x * c), how: (x) => `${x} ÷ ${c} = ${f(x)}`, back: (x) => `${f(x)} ${X} ${c} = ${x}`, bs: (x) => [[f(x) + c, `That adds ${c}; the opposite of dividing is multiplying.`]], sl: (x) => [[x - c, `That subtracts ${c}; the rule says divide.`], [x * c, `That multiplies by ${c}; the rule says divide.`]] }; }
-  const c = int(rnd, 40, 90), f = (x: number) => c - x; return { t: `${c} − x`, f, xs: some(rnd, 3, c - 5, 4), how: (x) => `${c} − ${x} = ${f(x)}`, back: (x) => `${c} − ${f(x)} = ${x}`, bs: (x) => [[c + f(x), `That adds; ${c} is the whole.`]], sl: (x) => [[c + x, "That adds; the rule says subtract."], [f(x) + 10, "Regroup: that is 10 too much."]] };
-};
-const twoOp = (rnd: Rnd): R => {
-  const k = int(rnd, 0, 2), m = int(rnd, 3, 9), c = int(rnd, 2, 9);
-  if (k === 0) { const f = (x: number) => m * (x + c); return { t: `${m} ${X} (x + ${c})`, f, xs: some(rnd, 1, 16, 4), how: (x) => `${x} + ${c} = ${x + c}, and ${m} ${X} ${x + c} = ${f(x)}`, back: (x) => `${f(x)} ÷ ${m} = ${x + c}, and ${x + c} − ${c} = ${x}`, bs: (x) => [[x + c, `Take away ${c} too.`], [f(x) - c, `That takes away ${c}, but does not divide by ${m}.`]], sl: (x) => [[m * x + c, `Do the parentheses first: that multiplies only x by ${m}.`], [m * x, `That leaves out + ${c}.`], [m + x + c, "That adds all three numbers."]] }; }
-  if (k === 1) { const f = (x: number) => m * (x - c); return { t: `${m} ${X} (x − ${c})`, f, xs: some(rnd, c + 1, c + 15, 4), how: (x) => `${x} − ${c} = ${x - c}, and ${m} ${X} ${x - c} = ${f(x)}`, back: (x) => `${f(x)} ÷ ${m} = ${x - c}, and ${x - c} + ${c} = ${x}`, bs: (x) => [[x - c, `Add ${c} too.`], [f(x) + c, `That adds ${c}, but does not divide by ${m}.`]], sl: (x) => [[m * x - c, `Do the parentheses first: that multiplies only x by ${m}.`], [m * x, `That leaves out − ${c}.`], [m * (x + c), `That adds ${c}; the rule says subtract.`]] }; }
-  const f = (x: number) => x / m + c; return { t: `x ÷ ${m} + ${c}`, f, xs: some(rnd, 2, 15, 4).map((x) => x * m), how: (x) => `${x} ÷ ${m} = ${x / m}, and ${x / m} + ${c} = ${f(x)}`, back: (x) => `${f(x)} − ${c} = ${x / m}, and ${x / m} ${X} ${m} = ${x}`, bs: (x) => [[x / m, `Multiply by ${m} too.`], [f(x) * m, `Take away ${c} before you multiply.`]], sl: (x) => [[x / m, `That leaves out + ${c}.`], [x + c, `That leaves out ÷ ${m}.`], [x / m - c, `That subtracts ${c}; the rule says add.`]] };
-};
-const rows = (r: R): Pt[] => r.xs.map((x) => [x, r.f(x)]);
 const tOut = (mk: (rnd: Rnd) => R): Gen => (rnd, level) => {
   const r = mk(rnd), i = int(rnd, 0, 3), x = r.xs[i], o = r.xs[(i + 1) % 4];
   return nq(level, form(rnd, `The table follows ${nb(`y = ${r.t}`)}. Which y is missing?`, `Use ${nb(`y = ${r.t}`)} to complete the table. What is the missing y?`), r.f(x), shuffled(rnd, [...r.sl(x), [r.f(o), `That is y for x = ${o}.`]]), `${r.how(x)}.`, 1, bare(xy, rows(r), [i, 1]));
@@ -212,10 +181,6 @@ const vOn: Gen = (rnd, level) => {
   return pq(level, `${s.replace("K", String(k))} On a graph, x is the number of ${a} and y is the number of ${b}. Which point belongs on it?`, [x, k * x], shuffled(rnd, [[[k * x, x], `That says ${k * x} ${a} and only ${x} ${b}.`], [[x, k + x], "That adds; multiply the two numbers."], [[x, k * (x + 1)], `${k * (x + 1)} ${b} need ${x + 1} ${a}.`], [[k, x], `That says ${k} ${a} and ${x} ${b}.`]] as [Pt, string][]), `${x} ${X} ${k} = ${k * x}.`);
 };
 /** rules that make points on the small grid */
-type L = { t: string; f: (x: number) => number };
-const LIN = (): L[] => [...[5, 6, 7, 8, 9].map((c) => ({ t: `${c} − x`, f: (x: number) => c - x })), ...[1, 2, 3, 4].map((c) => ({ t: `x − ${c}`, f: (x: number) => x - c })), ...[1, 2, 3].map((c) => ({ t: `x + ${c}`, f: (x: number) => x + c })), ...[2, 3].map((c) => ({ t: `x ÷ ${c}`, f: (x: number) => x / c })), ...[2, 3].map((c) => ({ t: `${c} ${X} x`, f: (x: number) => c * x })), { t: `2 ${X} x + 1`, f: (x: number) => 2 * x + 1 }, { t: `2 ${X} x − 1`, f: (x: number) => 2 * x - 1 }];
-const on = (r: L): Pt[] => Array.from({ length: GX + 1 }, (_, x): Pt => [x, r.f(x)]).filter(([, y]) => Number.isInteger(y) && y >= 0 && y <= GY);
-const eq = (r: L) => nb(`y = ${r.t}`);
 const vNot: Gen = (rnd, level) => {
   const [r, l, i] = re(() => {
     const r = pick(rnd, LIN().filter((z) => !/\+|×/.test(z.t))), p = on(r); if (p.length < 4) return undefined;
@@ -253,9 +218,6 @@ const vOnward: Gen = (rnd, level) => {
 
 // ======================= 15.4.1: the rule of a table in a story =======================
 /** [first column, second column, story, one thing, lowest and greatest number for each] */
-const EQ: [string, string, string, string, number, number][] = [["Tables", "Chairs", "A hall has the same number of chairs at each table.", "table", 4, 12], ["Teams", "Players", "Every team has the same number of players.", "team", 5, 15], ["Vans", "Children", "Every van takes the same number of children to camp.", "van", 6, 14], ["Shelves", "Books", "Each shelf holds the same number of books.", "shelf", 12, 32], ["Hours", "Dollars", "A gardener earns the same for each hour.", "hour", 11, 25]];
-const eqTab = (rnd: Rnd, n = 3) => { const s = pick(rnd, EQ), k = int(rnd, s[4], s[5]), xs = re(() => { const l = some(rnd, 2, 11, n); return l.some((v, i) => i && v - l[i - 1] > 1) && !l.includes(k) ? l : undefined; }); return { s, k, xs, r: xs.map((x): Pt => [x, k * x]) }; };
-const low = (t: string) => t.toLowerCase();
 /** [columns, story, operation] for a rule with one step */
 const OPS: [string, string, "+" | "−" | "×" | "÷"][] = [["Tom's age", "Ana's age", "+"], ["Price", "Sale price", "−"], ["Cookies", "Boxes", "÷"], ["Bikes", "Wheels", "×"], ["Boxes", "Crayons", "×"], ["Players", "Teams", "÷"]];
 const WORD = { "+": "Add", "−": "Subtract", "×": "Multiply by", "÷": "Divide by" } as const;
@@ -297,25 +259,6 @@ const wFits: Gen = (rnd, level) => {
 };
 
 // ======================= 15.4.2: a table from a graph =======================
-let US = false;
-const t = (m: string, us: string) => (US ? us : m);
-type Fx = { xh: string; yh: string; s: string; s0: boolean; lo: number; hi: number };
-const FX = (): Fx[] => [
-  { xh: "Minutes", yh: t("Liters", "Gallons"), s: "the water in a tank", s0: true, lo: 2, hi: 200 }, { xh: "Hours", yh: t("Kilometers", "Miles"), s: "how far a truck drives", s0: false, lo: 40, hi: 90 },
-  { xh: "Weeks", yh: t("Centimeters", "Inches"), s: "the height of a plant", s0: true, lo: 1, hi: 6 }, { xh: "Boxes", yh: t("Kilograms", "Pounds"), s: "the weight of equal boxes", s0: false, lo: 2, hi: 40 },
-];
-type F = { c: Fx; a: number; d: number; h: number; K: number; y: (x: number) => number; head: string; ax: Omit<Plane, "tab" | "kind"> };
-/** a line, its start and step in half spaces */
-const line = (rnd: Rnd): F => {
-  const c = pick(rnd, FX());
-  const [a, d, K, h] = re(() => { const h = pick(rnd, US ? [1, 2, 3, 5, 10, 15, 20, 25] : [1, 2, 5, 10, 15, 20, 25, 50]), a = c.s0 ? int(rnd, 1, 5) : 0, d = int(rnd, 1, 4), K = Math.min(8, Math.floor((GY * 2 - a) / d)); return K >= 3 && d * h >= c.lo && d * h <= c.hi ? [a, d, K, h] : undefined; });
-  const y = (x: number) => (a + d * x) * h;
-  return { c, a, d, h, K, y, head: `The graph shows ${c.s}.`, ax: { x: 8, y: GY, sy: 2 * h, xl: c.xh, yl: c.yh, lns: [{ p: Array.from({ length: K + 1 }, (_, i): Pt => [i, y(i)]) }] } };
-};
-const ft = (f: F, r: Pt[], ask?: Pt): Partial<Question> => ({ pic: { kind: "plane", ...f.ax, tab: { head: [f.c.xh, f.c.yh], rows: r, ...(ask ? { ask } : {}) } } as Plane });
-const ASK = (rnd: Rnd) => form(rnd, "Which number is missing in the table?", "What is the missing number in the table?");
-const fSlips = (f: F, x: number): Cand[] => [[f.y(x + 1), `That is for ${x + 1} on the axis going across.`], [f.y(x - 1), `That is for ${x - 1} on the axis going across.`], [f.y(x) / f.h / 2, `That counts the spaces; each stands for ${2 * f.h}.`], [f.y(x) + 2 * f.h, "That is one space too high."]];
-/** y read on a line (half: 0) or halfway between two (half: 1) */
 const fRead = (half: number): Gen => (rnd, level) => {
   const [f, x] = re(() => { const f = line(rnd), l = Array.from({ length: f.K }, (_, i) => i + 1).filter((v) => (f.a + f.d * v) % 2 === half); return l.length ? [f, pick(rnd, l)] as const : undefined; });
   const xs = [...some(rnd, 0, f.K, Math.min(4, f.K + 1)).filter((v) => v !== x).slice(0, 3), x].sort((p, q) => p - q), v = f.y(x), c = fSlips(f, x);
@@ -349,23 +292,10 @@ const T15 = {
   fr: Q6(wRule, wEach, wPred, wBack, wFee, alt(wEq, wFits)),
   tg: Q6(fRead(0), fBack, fRead(1), fBad, fPast, fEmpty),
 };
-const intros = (): Record<keyof typeof T15, IntroPart[]> => ({
-  np: I("Do every step of the rule", "A rule tells how to get from each number of a pattern to the next one. Some rules have two steps. Do them in order, one after the other, and use the last number you found, not the first one. To find a missing number, use the rule on the number before it. To find the first number, go backward: start with the last step and do the opposite. Adding undoes subtracting, and dividing undoes multiplying. To find a rule, test it on every step of the pattern, because many rules fit the first step only. With decimals, line up the points. With fractions, use the same denominator.", `Multiply by 10, then add 6: after 40 comes 40 ${X} 10 + 6 = 406.`),
-  ct: I("Put x into the rule", "Two variables, x and y, can belong together by a rule. Take the x of a row and put it into the rule in place of the letter. Work out the parentheses first, then multiply or divide, then add or subtract, and write y beside x. If x is missing, start with y and undo the steps in the opposite order. Rows can skip numbers, so do not just go on from the row above. In a story, ask what stays the same: an amount at the start counts once, and an amount for each one is multiplied. When no rule is given, find one that fits every row.", `Rule y = 20 ${X} (x + 50): for x = 30, y = 20 ${X} 80 = 1,600.`),
-  cp: I("Look across, place by place", "Two patterns can be compared place by place: the first number with the first, the second with the second. If both start at 0, compare their steps: when one step is some times the other, so are all the numbers. If both add the same amount, the pattern that starts ahead stays ahead by the same amount. If they start together but add different amounts, their difference grows at each step. The start is the first number, so the tenth number comes after nine steps. A pattern with a greater step can catch up. Ask how much closer it gets at each step.", `Start at 0. A adds 30, B adds 600: B is always 20 times A.`),
-  gr: I("Two patterns, one point", "Two patterns can make points. The first number of pattern x and the first number of pattern y make the first point, the second numbers make the second point, and so on. Go right for x, then up for y, and look at the scale: one space can stand for more than 1. From point to point you always go right by the step of pattern x and up by the step of pattern y, so the points lie in a line. To go further than the graph, count the steps. Then ask what is true of every point: is y some times x, some more than x, or do the two always make the same sum?", "x: start at 0, add 40. y: start at 0, add 70. The third point is (80, 140)."),
-  gv: I("From a rule to a line", "To graph a rule, choose some values of x, find y for each, and draw the points. Then join them. If y gets greater as x gets greater, the line goes up. If you take x away from a number, the line goes down. To test a point, put its x into the rule: you must get its y. To test a rule, try it with two points of the line, not with only one. In a story, x is what you choose, such as hours or boxes, and y is what comes out. Where two lines meet, both have the same x and the same y. After that point the steeper line is higher.", "Rule y = 100 − x: for x = 40, y = 60, so (40, 60) is on the line."),
-  fr: I("Find what stays the same", "A table in a story often hides a rule. Look across each row, from the first number to the second, not only down the columns. Try one operation: does the same number work in every row? A rule that fits only one row is not the rule. When each one has the same amount, divide to find the amount for 1. Then multiply to go further than the table, or divide to go back. Sometimes there is also a fee that is paid once. Then look how much is added for each one more. Take that part away, and the fee is left.", `50 crates hold 5,000 plums: 5,000 ÷ 50 = 100 in each. Then 70 crates hold 7,000.`),
-  tg: I("Read the line, fill the table", `Each point of a graph gives one row of a table. Look at the names of the axes: the one going across belongs to the first column, the one going up to the second. To fill in the second number, go right to the first number, then up to the line, and read across. To fill in the first number, start on the axis going up, go right to the line, and then down. Check the scale: a point between two marks stands for a number between them. If the table goes further than the graph, find how much the line goes up or down for each one more, and do not forget the start.`, `The line passes a point halfway between 1,000 and 2,000: write 1,500 ${t("liters", "gallons")} in the table.`),
-});
-const IM = intros(); US = true; const IU = intros(); US = false;
 /** every number past 999 in a question, an option or a correction is written with commas */
 const big = (x: string) => x.replace(/(^|[^\d.,])(\d{4,})(?!\d)/g, (_, a: string, n: string) => a + cm(Number(n)));
-const commas = (quiz: GkChapter["quiz"]): GkChapter["quiz"] => (rnd) => quiz(rnd).map((q) => ({ ...q, question: big(q.question), answer: big(q.answer), right: big(q.right), wrong: q.wrong.map((w) => ({ ...w, option: big(w.option), text: big(w.text) })) }));
-const usQuiz = (quiz: GkChapter["quiz"]): GkChapter["quiz"] => (rnd) => { US = true; try { return quiz(rnd); } finally { US = false; } };
 let J = 0; // small strides through the seed, as in Topic 8
-const CH = (id: string, k: keyof typeof T15): GkChapter => { J = (J % 10) + 1; return C(id, IM[k], commas(by(J, T15[k]))); };
-const CM2 = (id: string, k: keyof typeof T15): GkChapter => { const c = CH(id, k); return { ...c, us: { intro: IU[k], quiz: C(id, IU[k], usQuiz(commas(by(J + 3, T15[k])))).quiz } }; };
+const { CH, CU: CM2 } = builder({ T: T15, intro: INTRO15, introUS: INTRO15_US, extra: EXTRA15, third: THIRD15, stride: () => (J = (J % 10) + 1), after: (q) => ({ ...q, question: big(q.question), answer: big(q.answer), right: big(q.right), wrong: q.wrong.map((w) => ({ ...w, option: big(w.option), text: big(w.text) })) }) });
 export const CHAPTERS: GkChapter[] = [
   CH("15.1.1", "np"),
   CH("15.2.1", "ct"), CH("15.2.2", "cp"),

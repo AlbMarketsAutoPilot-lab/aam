@@ -7,11 +7,73 @@
   "intro": [
     {
       "heading": "Find what stays the same",
-      "text": "A table in a story often hides a rule. Look across each row, from the first number to the second, not only down the columns. Try one operation: does the same number work in every row? A rule that fits only one row is not the rule. When each one has the same amount, divide to find the amount for 1. Then multiply to go further than the table, or divide to go back. Sometimes there is also a fee that is paid once. Then look how much is added for each one more. Take that part away, and the fee is left."
+      "text": "A table in a story often hides a rule. Look across each row, not only down. Here 50 crates hold 5,000 plums, and 70 crates hold 7,000. In each row: plums ÷ crates = 100. So there are 100 plums in each crate.",
+      "pic": {
+        "kind": "plane",
+        "x": 0,
+        "y": 0,
+        "bare": true,
+        "tab": {
+          "head": [
+            "Crates",
+            "Plums"
+          ],
+          "rows": [
+            [
+              50,
+              5000
+            ],
+            [
+              70,
+              7000
+            ],
+            [
+              80,
+              8000
+            ]
+          ]
+        }
+      }
     },
     {
-      "heading": "Example",
-      "text": "50 crates hold 5,000 plums: 5,000 ÷ 50 = 100 in each. Then 70 crates hold 7,000."
+      "heading": "Example 1: Go further",
+      "text": "How many plums are in 90 crates? 90 × 100 = **9,000**. How many crates hold 3,000 plums? 3,000 ÷ 100 = **30**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Test every row",
+      "text": "3 and 39, 5 and 65: is it \"add 36\"? 3 + 36 = 39, but 5 + 36 = 41, not 65. \"Multiply by 13\" fits both rows.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: One number is wrong",
+      "text": "2 bags: 62 nuts. 3 bags: 93 nuts. 4 bags: 142 nuts. Three rows, but only two fit: 62 ÷ 2 = 31 and 93 ÷ 3 = 31. So the last number should be 4 × 31 = **124**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A fee that is paid once",
+      "text": "3 hours cost $110, and 4 hours cost $130. One hour more costs $20 more. 3 hours are 3 × 20 = 60 dollars. But it costs $110. So the fee is 110 − 60 = **50** dollars.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Back from the price",
+      "text": "Somebody pays $350 in the same shop. How many hours is that?\n1. The price for one hour is $20, and the fee is $50.\n2. Take the fee away first: 350 − 50 = 300.\n3. 300 ÷ 20 = **15** hours.\nCheck: 50 + 15 × 20 = 350.\nIf you divide 350 by 20, you get 17.5. That is wrong, because the fee is not for hours.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "When there is a fee, twice as many hours do not cost twice as much.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put your rule into every row of the table. All of them must fit.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Look for what is the same in every row.\n- Find the amount for 1, and then multiply or divide.\n- Take a fee away before you divide.",
+      "kind": "sum"
     }
   ],
   "sets": [

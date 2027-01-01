@@ -7,11 +7,73 @@
   "intro": [
     {
       "heading": "Put x into the rule",
-      "text": "Two variables, x and y, can belong together by a rule. Take the x of a row and put it into the rule in place of the letter. Work out the parentheses first, then multiply or divide, then add or subtract, and write y beside x. If x is missing, start with y and undo the steps in the opposite order. Rows can skip numbers, so do not just go on from the row above. In a story, ask what stays the same: an amount at the start counts once, and an amount for each one is multiplied. When no rule is given, find one that fits every row."
+      "text": "A rule can bind two numbers together: x and y. Look at y = 20 × (x + 50). Put the x of the row into the rule:\n- x = 30: y = 20 × 80 = 1,600\n- x = 100: y = 20 × 150 = 3,000\nWork out the parentheses first. Then write y beside its x.",
+      "pic": {
+        "kind": "plane",
+        "x": 0,
+        "y": 0,
+        "bare": true,
+        "tab": {
+          "head": [
+            "x",
+            "y"
+          ],
+          "rows": [
+            [
+              30,
+              1600
+            ],
+            [
+              50,
+              2000
+            ],
+            [
+              100,
+              3000
+            ]
+          ]
+        }
+      }
     },
     {
-      "heading": "Example",
-      "text": "Rule y = 20 × (x + 50): for x = 30, y = 20 × 80 = 1,600."
+      "heading": "Example 1: x is missing",
+      "text": "y = x ÷ 13, and y is 20. Undo it: 20 × 13 = 260. So x is **260**.\nWith two steps, undo the last one first. y = 11 × (x + 7), and y is 220. 220 ÷ 11 = 20, and 20 − 7 = **13**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A story with a start",
+      "text": "A club costs $75 to join, and then $20 for each month. After 20 months it is 75 + 20 × 20 = **475** dollars. The $75 is paid once. The $20 is paid each month.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Things get fewer",
+      "text": "A roll has 500 stickers. A class uses 20 each day. After 13 days there are 500 − 13 × 20 = **240**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Which rule fits?",
+      "text": "The table has x = 1 and y = 40, x = 2 and y = 60. Is it y = 40 × x? No, that gives 80 for x = 2. y = 20 × (x + 1) fits both.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A number is missing in the rule",
+      "text": "The rule is y = ___ × (x − 20). One row says x = 31 and y = 143. What is y for x = 50?\n1. Inside the parentheses: 31 − 20 = 11.\n2. 11 times which number is 143? 143 ÷ 11 = 13.\n3. The rule is y = 13 × (x − 20). For x = 50: 13 × 30 = **390**.\nOne complete row is enough to find one missing number.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Rows can skip numbers. Do not just go on from the row above. Put x into the rule.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put your x into the rule again. Does the y of the table come out?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Parentheses first.\n- To find x, undo the steps, last one first.\n- A start counts once. \"For each\" is multiplied.",
+      "kind": "sum"
     }
   ],
   "sets": [
