@@ -7,11 +7,68 @@
   "intro": [
     {
       "heading": "Powers of ten at work",
-      "text": "1 kilometer (km) = 1,000 meters (m), 1 meter = 100 centimeters (cm), 1 centimeter = 10 millimeters (mm). Each step is a power of ten, so you can write it with an exponent: from kilometers to meters, multiply by ten to the third power. Divide to get a bigger unit, multiply to get a smaller one. To see between which whole numbers a length lies, change both of them into the small unit."
+      "text": "- 1 kilometer (km) = 1,000 meters (m)\n- 1 meter = 100 centimeters (cm)\n- 1 centimeter = 10 millimeters (mm)\nAll these numbers are powers of ten: 10 = 10¹, 100 = 10², 1,000 = 10³. So you can write a change of units with an exponent. From kilometers to meters: × 10³. From millimeters to centimeters: ÷ 10¹.",
+      "pic": {
+        "kind": "table",
+        "head": [
+          "kilometers",
+          "meters"
+        ],
+        "rows": [
+          [
+            "1",
+            1000
+          ],
+          [
+            "2",
+            2000
+          ],
+          [
+            "3",
+            3000
+          ],
+          [
+            "4",
+            4000
+          ]
+        ],
+        "comma": true
+      }
     },
     {
-      "heading": "Example",
-      "text": "200 meters are 20,000 centimeters, or 200,000 millimeters."
+      "heading": "Example 1: With an exponent",
+      "text": "107 meters in centimeters: 107 × 10² = **10,700**. The digits move 2 places to the left.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Add first, then change",
+      "text": "Two parts of a path are 64,300 and 37,700 meters long. 64,300 + 37,700 = 102,000, and 102,000 ÷ 1,000 = **102** kilometers.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Between two whole numbers",
+      "text": "Between which whole meters does 1,385 centimeters lie? 13 meters are 1,300, and 14 meters are 1,400 centimeters. So it lies between 13 and 14 meters. 15 centimeters are missing to 14 meters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: All the way around",
+      "text": "A field is 11 meters 20 centimeters long, and its width is 2 meters less. How far is it around the field, in centimeters?\n1. Length: 1,120 centimeters.\n2. Width: 1,120 − 200 = 920 centimeters.\n3. One long and one short side: 1,120 + 920 = 2,040.\n4. There are two of each: 2 × 2,040 = **4,080** centimeters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "\"2 meters less\" is not the width. It is only the difference. Work out the width first.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Count the zeros: × 1,000 and × 10³ must give the same.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- To a bigger unit: divide. To a smaller unit: multiply.\n- 10¹, 10², 10³: the exponent tells how many places the digits move.\n- Add and subtract only in the same unit.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -152,11 +209,68 @@
     "intro": [
       {
         "heading": "One step or two",
-        "text": "1 foot (ft) = 12 inches (in.), 1 yard (yd) = 3 feet, 1 mile (mi) = 1,760 yards = 5,280 feet. Some changes need two steps. From yards to inches, multiply by 3 to get feet, then by 12 to get inches. To go back, divide by 12, then by 3. Divide to get a bigger unit, multiply to get a smaller one. To see between which whole numbers a length lies, change both of them into the small unit."
+        "text": "- 1 foot (ft) = 12 inches (in.)\n- 1 yard (yd) = 3 feet = 36 inches\n- 1 mile (mi) = 1,760 yards = 5,280 feet\nSometimes one step is enough, and sometimes you need two. From yards to inches: first yards to feet (× 3), then feet to inches (× 12). On the way back: ÷ 12, then ÷ 3.",
+        "pic": {
+          "kind": "table",
+          "head": [
+            "yards",
+            "inches"
+          ],
+          "rows": [
+            [
+              "1",
+              36
+            ],
+            [
+              "2",
+              72
+            ],
+            [
+              "3",
+              108
+            ],
+            [
+              "4",
+              144
+            ]
+          ],
+          "comma": true
+        }
       },
       {
-        "heading": "Example",
-        "text": "200 yards are 600 feet, or 7,200 inches."
+        "heading": "Example 1: Two steps",
+        "text": "111 yards in inches: 111 × 3 = 333 feet, and 333 × 12 = **3,996** inches.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: Add first, then change",
+        "text": "Two ropes are 619 and 593 inches long. 619 + 593 = 1,212, and 1,212 ÷ 12 = **101** feet.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: Between two whole numbers",
+        "text": "Between which whole feet does 165 inches lie? 13 feet are 156, and 14 feet are 168 inches. So it lies between 13 and 14 feet. 3 inches are missing to 14 feet.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: All the way around",
+        "text": "A field is 31 feet 4 inches long, and its width is 2 feet less. How far is it around the field, in inches?\n1. Length: 31 × 12 + 4 = 376 inches.\n2. Width: 376 − 24 = 352 inches.\n3. One long and one short side: 376 + 352 = 728.\n4. There are two of each: 2 × 728 = **1,456** inches.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "\"2 feet less\" is not the width. It is only the difference. Work out the width first.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Go back: divide where you multiplied. Do you get the first number again?",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- To a bigger unit: divide. To a smaller unit: multiply.\n- For two steps, write down the unit after each step.\n- Add and subtract only in the same unit.",
+        "kind": "sum"
       }
     ],
     "sets": [

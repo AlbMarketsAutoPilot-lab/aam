@@ -6,11 +6,15 @@
 // place; unit fraction ÷ whole number; both kinds side by side, where the usual mistake is to mix them up; and stories with
 // all four operations. 9.1.1, 9.2.2, 9.7.1 and 9.8.1 have units: Metric (kilometers, meters, kilograms, liters) and US
 // (miles, yards, pounds, quarts), each with its own numbers. Only unit fractions are divisors or are divided, as the
-// standard says. Introductions write the operations in words and use elevenths, thirteenths and greater numbers.
+// standard says. The introductions (intro09.ts) use elevenths, thirteenths and greater numbers; extra09.ts has the extra hard
+// and the levels' own third questions.
+import { builder } from "./build";
+import { EXTRA9, THIRD9 } from "./extra09";
+import { INTRO9, INTRO9_US } from "./intro09";
 import { type GkChapter, int, pick, type Rnd, shuffled } from "../gk";
-import type { IntroPart, Level, Question } from "../course";
+import type { Level, Question } from "../course";
 import type { CountPic } from "../../render/art-count";
-import { by, C, type Cand, cm, D, form, type Gen, I, noBan, Q6, re, type TCand, tq, vq, who, X } from "./shared";
+import { type Cand, cm, D, form, type Gen, Q6, re, type TCand, tq, vq, who, X } from "./shared";
 import { add, ans, F, gcd, grid, K, line, M, mul, num, type R, type RC, red, S, SF, small, sub, top, two, v } from "./frac08";
 
 let US = false;
@@ -348,26 +352,8 @@ const T9 = {
   um: Q6(umCol, umEq, umStrip, umLine, umHow, umRed), uw: Q6(uwDiv, uwMul, uwBlank, uwNum, uwTwo, uwLeast),
   am: Q6(amWhich, amVal, amSide, amBlank, amThen, amShare), nb: Q6(nbWhich, nbVal, nbEnd, nbDist, nbFar, nbPoint), bo: Q6(boVal, boPick, boBlank, boTrue, boTwo, boScale),
   wp: Q6(wpFit, wpPart, wpWhich, wpHow, wpMoney, wpBeds), al: Q6(alSum, alPart, alWhich, alLeft, alBags, alLoaf),
-};
-const IM: Record<keyof typeof T9, IntroPart[]> = {
-  fd: I("Sharing gives a fraction", "When 5 pies are shared equally by 11 people, cut each pie into 11 equal parts. Every person gets one part of each pie: 5 parts of 1/11, so 5/11 of a pie. That means 5 divided by 11 is 5/11. What is shared is the numerator, and the number of equal shares is the denominator. If a share is written in simplest form, find an equal fraction with the number of things as its numerator. To compare two groups, find the share in each group first, then subtract.", "10 pies for 22 people: 10/22, or 5/11 of a pie each."),
-  rd: I("A fraction is a division", "The line in a fraction means divided by. So 6/13 is 6 divided by 13, and 13 divided by 6 is another number. If the first number is greater than the second, the quotient is greater than 1. 60 divided by 13: 13 goes in 4 times, and 8 are left. The 8 are divided by 13 too, so the quotient is 4 8/13. To go back, multiply the whole number by the denominator and add the numerator: 4 times 13 and 8 make 60. If a number is missing, look for equal fractions.", "37 divided by 11 is 37/11, or 3 4/11."),
-  md: I("Share the remainder too", "In many stories the remainder can be divided as well. 28 pies for 13 families: each family gets 2 pies, and 2 pies are left. These 2 pies are cut and shared, 2/13 of a pie for each family. So each gets 2 2/13 pies. The quotient is between 2 and 3. Check it: 13 times 2 2/13 is 28. Read the story to the end. Sometimes you must first multiply to find how much there is in all, or subtract what is used before the sharing begins.", "50 divided by 11 is 50/11, or 4 6/11."),
-  wm: I("How many parts fit?", "A whole number divided by a unit fraction asks how many of these parts fit in it. Think of a number line with hops of 1/11. From 0 to 1 there are 11 hops. From 0 to 3 there are 3 times 11 hops, so 33. That means 3 divided by 1/11 is 33. The answer is greater than 3, because the parts are smaller than 1. Strips work the same way: count the parts in one strip, then multiply by the number of strips. If you know all the hops, divide them by the wholes to find the hops in 1.", "2 divided by 1/13 is 26 hops."),
-  wa: I("Count the parts in squares", "Draw every whole as a square and cut it into equal columns and rows. With 7 columns and 3 rows a square has 21 small parts, and each part is 1/21. Two such squares have 42 parts, so 2 divided by 1/21 is 42. A column is 1/7 of the square: it is greater, so fewer columns fit. Smaller parts give a greater quotient. If you know all the parts, divide by the parts in one square to find how many squares there are.", "4 squares with 21 parts each have 84 parts."),
-  wu: I("Multiply by the denominator", "One whole has 11 parts of 1/11. So 50 wholes have 50 times 11 parts, and 50 divided by 1/11 is 550. To divide a whole number by a unit fraction, multiply it by the denominator. The quotient is greater than the number you started with. If the fraction is missing, ask: how many parts are in each whole? If two divisions come in one expression, divide first and then add or subtract. Two divisions can have the same quotient: 26 divided by 1/11 and 22 divided by 1/13.", "60 divided by 1/13 is 60 times 13, so 780."),
-  um: I("Cut a part into parts", "Cut a square into 11 columns; one column is 1/11. Now cut this column into 3 equal parts. How great is one of them? Cut all the other columns in the same way: the square has 11 times 3 parts, so 33. One part is 1/33 of the square, and 1/11 divided by 3 is 1/33. The answer is less than 1/11, because it is a part of a part. If you take 2 of these parts, you have 2/33. On a number line, divide the way from 0 to 1/11 into 3 equal hops.", "1/13 divided by 2 is 1/26."),
-  uw: I("Multiply the denominators", "To divide a unit fraction by a whole number, multiply the denominator by it. 1/13 divided by 4 is 1/52, because 52 such parts make 1 whole. It is the same as 1/4 of 1/13. The quotient is smaller than the fraction you started with. If a number is missing, ask which number times the one you know gives the denominator of the quotient. Work out parentheses first. To compare unit fractions, look at the denominators: the greater the denominator, the smaller the fraction.", "1/11 divided by 7 is 1/77."),
-  am: I("Two kinds of division", "Look at what is divided. If whole squares are divided into small parts, you count parts: 3 divided by 1/22 is 66. If one column is divided, you look for the size of a part: 1/11 divided by 2 is 1/22 of the square. The first answer is greater than 1, the second is less than 1. The area of a rectangle also leads to a division: the area divided by one side gives the other side. An area of 2 and a side of 1/11 give a side of 22.", "1/13 divided by 3 is 1/39, and 3 divided by 1/13 is 39."),
-  nb: I("Number of hops, length of a hop", "A number line shows both kinds of division. How many hops of 1/11 lead to 4? That is 4 divided by 1/11: 44 hops. How long is one hop if 4 equal hops lead to 1/11? That is 1/11 divided by 4: 1/44. So read first what you know, the length of a hop or the number of hops. From one point to another, find the distance first. If you know one hop, you can find where any number of hops ends.", "2 equal hops to 1/13: each hop is 1/26 long."),
-  bo: I("Which number is divided?", "12 divided by 1/11 and 1/11 divided by 12 look alike, but they are different. How many elevenths are in 12 wholes? Many: 132. One eleventh shared into 12 parts gives very small parts: 1/132. So before you divide, ask if the answer will be greater than 1 or less than 1. In both you multiply 11 by 12, but the second answer is a unit fraction. If a number is missing, multiply or divide to find it, and then check it.", "2 divided by 1/13 is 26, and 1/13 divided by 2 is 1/26."),
-  wp: I("Find the kind of story", "Ask two questions. What is divided, and what do you look for? If you know the size of a part, you look for how many parts there are: 5 meals, with 1/11 of a meal for each cat, are enough for 55 cats. If you know the number of parts, you look for their size: 1/11 of a cake for 5 people is 1/55 of the cake for each. Then read the question again. Maybe each part has a price, or some parts are used. Then there is one more step: multiply.", "1/13 shared by 4 is 1/52."),
-  al: I("Choose the operation", "Tell the story in your own words, then choose. Two amounts go together: add. Something is taken away or compared: subtract. A part of an amount or equal groups: multiply. How many parts fit, or equal sharing: divide. Many stories have two steps. Write down what each number you find means. 4 3/11 and 1 8/11 are 6 together, and 6 divided by 1/11 is 66. At the end, estimate: is the answer about as great as it should be?", "5 divided by 1/13 is 65, and 65 times 1/11 is 5 10/11."),
-};
-const usQuiz = (quiz: GkChapter["quiz"]): GkChapter["quiz"] => (rnd) => { US = true; try { return quiz(rnd); } finally { US = false; } };
-let J = 0; // small strides through the seed, as in Topic 8
-const CH = (id: string, k: keyof typeof T9): GkChapter => { J = (J % 10) + 1; return C(id, IM[k], noBan(IM[k], by(J, T9[k]))); };
-const CU = (id: string, k: keyof typeof T9): GkChapter => { const c = CH(id, k); return { ...c, us: { intro: c.intro, quiz: C(id, c.intro, usQuiz(noBan(c.intro, by(J + 3, T9[k])))).quiz } }; };
+};let J = 0; // small strides through the seed, as in Topic 8
+const { CH, CU } = builder({ T: T9, intro: INTRO9, introUS: INTRO9_US, extra: EXTRA9, third: THIRD9, stride: () => (J = (J % 10) + 1), setUS: (on) => { US = on; } });
 export const CHAPTERS: GkChapter[] = [
   CU("9.1.1", "fd"),
   CH("9.2.1", "rd"), CU("9.2.2", "md"),

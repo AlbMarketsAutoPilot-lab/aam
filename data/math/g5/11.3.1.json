@@ -7,11 +7,58 @@
   "intro": [
     {
       "heading": "Cut it into prisms",
-      "text": "A compound figure is made of rectangular prisms. Cut it into parts, find the volume of each part, and add. The parts must not overlap. Look at the labels: each part has its own length and height, and here all the parts have the same width. Sometimes a label gives the whole length; subtract the part you know to find the other one. If you know the whole volume and one part, subtract to find the other part. A hole works the other way: take its volume away from the whole block."
+      "text": "This figure is not a prism, but it is made of two prisms. The dashed line shows them.\n1. Left part: 10 × 8 × 4 = 320 cubic centimeters.\n2. Right part: 6 × 8 × 13 = 624 cubic centimeters.\n3. Add: 320 + 624 = **944** cubic centimeters.\nEach part has its own length and its own height. The width is the same for both.",
+      "pic": {
+        "kind": "prism",
+        "cols": [
+          [
+            10,
+            4
+          ],
+          [
+            6,
+            13
+          ]
+        ],
+        "w": 8,
+        "u": "cm",
+        "parts": true
+      }
     },
     {
-      "heading": "Example",
-      "text": "Parts of 2,000 and 3,000 cubic centimeters make a figure of 5,000 cubic centimeters."
+      "heading": "Example 1: A label for the whole length",
+      "text": "Sometimes a label gives the length of the whole figure: 22 cm. One part is 9 cm long. Then the other part is 22 − 9 = 13 cm long. Find this number first.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Work backward",
+      "text": "You know the whole volume and one part. Subtract to get the other part. Then divide it by its length and its width to get its height.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A hole",
+      "text": "A block is 14 cm long, 11 cm wide and 5 cm tall. A hole of 6 cm by 2 cm goes from the top to the bottom.\nBlock: 14 × 11 × 5 = 770. Hole: 6 × 2 × 5 = 60. What is left: 770 − 60 = **710** cubic centimeters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Fill the gap",
+      "text": "Look at the figure above again. How much is missing to make it a full prism that is 13 cm tall everywhere?\n1. The gap is above the low part. It is 10 cm long and 8 cm wide.\n2. Its height is 13 − 4 = 9 cm.\n3. Volume of the gap: 10 × 8 × 9 = **720** cubic centimeters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not use the greatest height for the whole figure. The low part would be too tall.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "The volume of the figure must be less than the full prism around it, and greater than each of its parts.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Cut the figure into prisms that do not overlap.\n- Find length, width and height of every part.\n- Add the parts. Take holes away.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -235,11 +282,58 @@
     "intro": [
       {
         "heading": "Cut it into prisms",
-        "text": "A compound figure is made of rectangular prisms. Cut it into parts, find the volume of each part, and add. The parts must not overlap. Look at the labels: each part has its own length and height, and here all the parts have the same width. Sometimes a label gives the whole length; subtract the part you know to find the other one. If you know the whole volume and one part, subtract to find the other part. A hole works the other way: take its volume away from the whole block."
+        "text": "This figure is not a prism, but it is made of two prisms. The dashed line shows them.\n1. Left part: 11 × 9 × 3 = 297 cubic inches.\n2. Right part: 5 × 9 × 14 = 630 cubic inches.\n3. Add: 297 + 630 = **927** cubic inches.\nEach part has its own length and its own height. The width is the same for both.",
+        "pic": {
+          "kind": "prism",
+          "cols": [
+            [
+              11,
+              3
+            ],
+            [
+              5,
+              14
+            ]
+          ],
+          "w": 9,
+          "u": "in.",
+          "parts": true
+        }
       },
       {
-        "heading": "Example",
-        "text": "Parts of 2,000 and 3,000 cubic inches make a figure of 5,000 cubic inches."
+        "heading": "Example 1: A label for the whole length",
+        "text": "Sometimes a label gives the length of the whole figure: 24 in. One part is 11 in. long. Then the other part is 24 − 11 = 13 in. long. Find this number first.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: Work backward",
+        "text": "You know the whole volume and one part. Subtract to get the other part. Then divide it by its length and its width to get its height.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: A hole",
+        "text": "A block is 13 in. long, 12 in. wide and 6 in. tall. A hole of 5 in. by 3 in. goes from the top to the bottom.\nBlock: 13 × 12 × 6 = 936. Hole: 5 × 3 × 6 = 90. What is left: 936 − 90 = **846** cubic inches.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: Fill the gap",
+        "text": "Look at the figure above again. How much is missing to make it a full prism that is 14 in. tall everywhere?\n1. The gap is above the low part. It is 11 in. long and 9 in. wide.\n2. Its height is 14 − 3 = 11 in.\n3. Volume of the gap: 11 × 9 × 11 = **1,089** cubic inches.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "Do not use the greatest height for the whole figure. The low part would be too tall.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "The volume of the figure must be less than the full prism around it, and greater than each of its parts.",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Cut the figure into prisms that do not overlap.\n- Find length, width and height of every part.\n- Add the parts. Take holes away.",
+        "kind": "sum"
       }
     ],
     "sets": [

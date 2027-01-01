@@ -6,12 +6,68 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Read the plot, then calculate",
-      "text": "A line plot tells you two things: the amount under each mark, and how many times it comes. 3 X's over 7/10 are 3 times 7/10, so 2 1/10 in all. Then use what you know about fractions. How many parts of 1/10 are in it? Divide by 1/10: 21 parts. What is a part of it? Multiply by the fraction. What does it cost? Multiply by the price for 1 whole. If everything were shared equally, add all the X's and divide by the number of X's, not by the number of marks. From the first to the last X, count spaces, not marks."
+      "heading": "Read, then work it out",
+      "text": "Every X stands for one thing. The mark below it tells how great this thing is. So 3 X's over 7/10 mean: 3 things with 7/10 meter each.\nTogether they have 3 × 7/10 = 21/10 = 2 1/10 meters.",
+      "pic": {
+        "kind": "flplot",
+        "q": 10,
+        "from": 3,
+        "to": 11,
+        "xs": [
+          2,
+          1,
+          0,
+          0,
+          3,
+          0,
+          1,
+          0,
+          1
+        ],
+        "w": "meters",
+        "of": "pieces",
+        "flat": true
+      }
     },
     {
-      "heading": "Example",
-      "text": "9/10, 9/10 and 3/10 make 2 1/10. Shared equally by 3, each one has 7/10."
+      "heading": "Example 1: From the first X to the last X",
+      "text": "The first X is over 3/10, and the last one is over 1 1/10. The distance is 1 1/10 − 3/10 = **4/5** meters. Look for the X's, not for the ends of the line.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Cut into small parts",
+      "text": "4 X's are over 1 3/10. All this wire is cut into parts of 1/10 meter. How many parts are there?\n1. All of it: 4 × 1 3/10 = 5 1/5 meters.\n2. Every meter has 10 parts: 5 1/5 × 10 = **52** parts.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Take a part",
+      "text": "2/11 of these 5 1/5 meters are used. \"Of\" means multiply: 2/11 × 5 1/5 = 52/55 meters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: The same amount for each one",
+      "text": "The line plot has 11 X's, and the total is 12 1/10 meters. Now everybody gets the same. 12 1/10 ÷ 11 = **1 1/10** meters.\nDivide by the number of X's, not by the number of marks with an X.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: All as long as the longest",
+      "text": "5 pieces have 7 7/10 meters in all. The longest one has 1 9/10 meters. How much is missing so that all 5 are as long as the longest?\n1. Then there would be 5 × 1 9/10 meters.\n2. Take away what is there already: that leaves **1 4/5** meters.\nYou could also add up what every single piece is missing. Try both ways!",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "If a mark has 3 X's, its number counts three times. Do not add it only once.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "An equal share must be between the smallest and the greatest amount in the plot.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- X's over a mark × the mark = the amount in this column.\n- Add all the columns to get the total.\n- Total ÷ number of X's = equal share.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -191,12 +247,68 @@
   "us": {
     "intro": [
       {
-        "heading": "Read the plot, then calculate",
-        "text": "A line plot tells you two things: the amount under each mark, and how many times it comes. 3 X's over 7/10 are 3 times 7/10, so 2 1/10 in all. Then use what you know about fractions. How many parts of 1/10 are in it? Divide by 1/10: 21 parts. What is a part of it? Multiply by the fraction. What does it cost? Multiply by the price for 1 whole. If everything were shared equally, add all the X's and divide by the number of X's, not by the number of marks. From the first to the last X, count spaces, not marks."
+        "heading": "Read, then work it out",
+        "text": "Every X stands for one thing. The mark below it tells how great this thing is. So 3 X's over 7/10 mean: 3 things with 7/10 yard each.\nTogether they have 3 × 7/10 = 21/10 = 2 1/10 yards.",
+        "pic": {
+          "kind": "flplot",
+          "q": 10,
+          "from": 3,
+          "to": 11,
+          "xs": [
+            2,
+            1,
+            0,
+            0,
+            3,
+            0,
+            1,
+            0,
+            1
+          ],
+          "w": "yards",
+          "of": "pieces",
+          "flat": true
+        }
       },
       {
-        "heading": "Example",
-        "text": "9/10, 9/10 and 3/10 make 2 1/10. Shared equally by 3, each one has 7/10."
+        "heading": "Example 1: From the first X to the last X",
+        "text": "The first X is over 3/10, and the last one is over 1 1/10. The distance is 1 1/10 − 3/10 = **4/5** yards. Look for the X's, not for the ends of the line.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: Cut into small parts",
+        "text": "4 X's are over 1 7/10. All this wire is cut into parts of 1/10 yard. How many parts are there?\n1. All of it: 4 × 1 7/10 = 6 4/5 yards.\n2. Every yard has 10 parts: 6 4/5 × 10 = **68** parts.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: Take a part",
+        "text": "2/11 of these 6 4/5 yards are used. \"Of\" means multiply: 2/11 × 6 4/5 = 1 13/55 yards.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: The same amount for each one",
+        "text": "The line plot has 11 X's, and the total is 14 3/10 yards. Now everybody gets the same. 14 3/10 ÷ 11 = **1 3/10** yards.\nDivide by the number of X's, not by the number of marks with an X.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: All as long as the longest",
+        "text": "5 pieces have 6 9/10 yards in all. The longest one has 1 7/10 yards. How much is missing so that all 5 are as long as the longest?\n1. Then there would be 5 × 1 7/10 yards.\n2. Take away what is there already: that leaves **1 3/5** yards.\nYou could also add up what every single piece is missing. Try both ways!",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "If a mark has 3 X's, its number counts three times. Do not add it only once.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "An equal share must be between the smallest and the greatest amount in the plot.",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- X's over a mark × the mark = the amount in this column.\n- Add all the columns to get the total.\n- Total ÷ number of X's = equal share.",
+        "kind": "sum"
       }
     ],
     "sets": [

@@ -6,12 +6,65 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Number of hops, length of a hop",
-      "text": "A number line shows both kinds of division. How many hops of 1/11 lead to 4? That is 4 divided by 1/11: 44 hops. How long is one hop if 4 equal hops lead to 1/11? That is 1/11 divided by 4: 1/44. So read first what you know, the length of a hop or the number of hops. From one point to another, find the distance first. If you know one hop, you can find where any number of hops ends."
+      "heading": "Number of hops or length of a hop",
+      "text": "A number line shows both kinds of division.\n- You know how long one hop is, and you look for the **number** of hops. How many hops of 1/11 lead to 4? 4 ÷ 1/11 = 44 hops.\n- You know the number of hops, and you look for the **length** of a hop. 4 equal hops lead to 1/11. How long is each one? 1/11 ÷ 4 = 1/44.",
+      "pic": {
+        "kind": "fline",
+        "n": 11,
+        "to": 4,
+        "from": 0,
+        "hops": 11,
+        "step": 1
+      }
     },
     {
-      "heading": "Example",
-      "text": "2 equal hops to 1/13: each hop is 1/26 long."
+      "heading": "Example 1: From one point to another",
+      "text": "How many hops of 1/13 lead from 2 to 7?\n1. The way is 7 − 2 = 5 wholes long.\n2. 5 ÷ 1/13 = 5 × 13 = **65** hops.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Go on with the same hops",
+      "text": "Point A is at 1/11, and 2 equal hops lead to it. Where do 5 of these hops end?\nOne hop is 1/11 ÷ 2 = 1/22. 5 hops end at **5/22**.",
+      "kind": "example",
+      "pic": {
+        "kind": "fline",
+        "n": 22,
+        "to": 1,
+        "from": 0,
+        "hops": 2,
+        "step": 1,
+        "pts": [
+          [
+            2,
+            "A"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 3: Compare two hops",
+      "text": "2 equal hops lead from 0 to 1/11. On another line, 3 equal hops lead from 0 to 1/11. How much longer is a hop on the first line?\n1. First line: 1/11 ÷ 2 = 1/22.\n2. Second line: 1/11 ÷ 3 = 1/33.\n3. Subtract: 1/22 − 1/33 = 3/66 − 2/66 = **1/66**.\nThe line with fewer hops has the longer hops.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Between two points",
+      "text": "The way from 1/12 to 1/11 is cut into 2 equal hops. How long is one hop?\nFirst find the length of the way: 1/11 − 1/12 = 12/132 − 11/132 = 1/132. Then divide: 1/132 ÷ 2 = **1/264**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The point where a hop ends and the length of a hop are only the same for the first hop from 0.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Number of hops × length of one hop = the whole way. 44 × 1/11 = 4, and 4 × 1/44 = 1/11.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- First find how long the way is: end − start.\n- Way ÷ length of a hop = number of hops.\n- Way ÷ number of hops = length of a hop.",
+      "kind": "sum"
     }
   ],
   "sets": [

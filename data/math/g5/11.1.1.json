@@ -7,11 +7,248 @@
   "intro": [
     {
       "heading": "Fill the space with cubes",
-      "text": "Volume is the space a solid takes up. A cube with edges 1 unit long is a unit cube: its volume is 1 cubic unit. When unit cubes fill a prism with no gaps and no overlaps, the number of cubes is the volume. Do not count one by one: some cubes are hidden. Find how many cubes lie in one layer, then multiply by the number of layers. If only the bottom layer and one column are there, you still know enough: the column tells how many layers the prism will have. The same cubes can be built into other prisms: the shape changes, the volume does not."
+      "text": "Volume is the space that a solid takes up. A cube with edges of 1 unit is a **unit cube**. Its volume is 1 cubic unit.\nFill a prism with unit cubes, without gaps. The number of cubes is its volume.\nSome cubes are hidden. So do not count them one by one. Count by layers:\n1. One layer of this prism has 5 × 2 = 10 cubes.\n2. There are 4 layers.\n3. The volume is 10 × 4 = **40** cubic units.",
+      "pic": {
+        "kind": "build",
+        "cells": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            3
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            1,
+            0,
+            3
+          ],
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            1
+          ],
+          [
+            2,
+            0,
+            2
+          ],
+          [
+            2,
+            0,
+            3
+          ],
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            1
+          ],
+          [
+            3,
+            0,
+            2
+          ],
+          [
+            3,
+            0,
+            3
+          ],
+          [
+            4,
+            0,
+            0
+          ],
+          [
+            4,
+            0,
+            1
+          ],
+          [
+            4,
+            0,
+            2
+          ],
+          [
+            4,
+            0,
+            3
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            1,
+            1,
+            3
+          ],
+          [
+            2,
+            1,
+            0
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            2,
+            1,
+            2
+          ],
+          [
+            2,
+            1,
+            3
+          ],
+          [
+            3,
+            1,
+            0
+          ],
+          [
+            3,
+            1,
+            1
+          ],
+          [
+            3,
+            1,
+            2
+          ],
+          [
+            3,
+            1,
+            3
+          ],
+          [
+            4,
+            1,
+            0
+          ],
+          [
+            4,
+            1,
+            1
+          ],
+          [
+            4,
+            1,
+            2
+          ],
+          [
+            4,
+            1,
+            3
+          ]
+        ],
+        "mid": true
+      }
     },
     {
-      "heading": "Example",
-      "text": "A layer of 10 rows of 10 cubes has 100 cubes. 20 such layers make a prism of 2,000 cubic units."
+      "heading": "Example 1: Any direction works",
+      "text": "You can also cut the same prism into slices from the front to the back. A front slice has 5 × 4 = 20 cubes, and there are 2 slices: 2 × 20 = 40. The volume is the same.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Only a part is built",
+      "text": "The bottom layer has 7 × 6 = 42 cubes, and one column is 8 cubes tall. That is enough to know the full prism: 42 × 8 = **336** cubic units.\nHow many cubes are missing? 42 cubes and 7 more in the column are there: 49. So 336 − 49 = 287 are missing.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Use the same cubes again",
+      "text": "You have 40 cubes and want layers of 8 cubes. 40 ÷ 8 = 5 layers. The prism looks different, but its volume is still 40 cubic units.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: The layers change",
+      "text": "A prism has 7 layers with 25 cubes each. You take 3 cubes out of every layer, and then you put 1 full layer of 25 cubes on top. What is the volume now?\n1. One layer has 25 − 3 = 22 cubes now. 7 layers have 7 × 22 = 154 cubes.\n2. The new layer has all its 25 cubes: 154 + 25 = **179** cubic units.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not count the squares on the outside. They tell you about the faces, not about the space inside. A cube at a corner shows 3 squares, but it is only 1 cube.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Count in layers, and then again in slices. Is it the same number?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Volume = number of unit cubes.\n- Cubes in one layer × number of layers.\n- Hidden cubes count, too.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -21,22 +258,22 @@
           "level": "easy",
           "points": 1,
           "question": "Each cube in this prism has a volume of 1 cubic unit. What is the volume of the whole prism, in cubic units?",
-          "answer": "40",
+          "answer": "32",
           "wrong": [
             {
-              "option": "28",
-              "text": "That counts only the cubes that show. Each layer has 5 × 2 = 10 cubes, and there are 4 layers: 10 × 4 = 40."
+              "option": "40",
+              "text": "That is one layer too many. Each layer has 4 × 2 = 8 cubes, and there are 4 layers: 8 × 4 = 32."
             },
             {
-              "option": "10",
-              "text": "That is one layer only. Each layer has 5 × 2 = 10 cubes, and there are 4 layers: 10 × 4 = 40."
+              "option": "33",
+              "text": "That is 1 too much. Each layer has 4 × 2 = 8 cubes, and there are 4 layers: 8 × 4 = 32."
             },
             {
-              "option": "38",
-              "text": "That counts the squares on the faces you see. Each layer has 5 × 2 = 10 cubes, and there are 4 layers: 10 × 4 = 40."
+              "option": "34",
+              "text": "That is 2 too much. Each layer has 4 × 2 = 8 cubes, and there are 4 layers: 8 × 4 = 32."
             }
           ],
-          "right": "40. Each layer has 5 × 2 = 10 cubes, and there are 4 layers: 10 × 4 = 40.",
+          "right": "32. Each layer has 4 × 2 = 8 cubes, and there are 4 layers: 8 × 4 = 32.",
           "shuffle": true,
           "pic": {
             "kind": "build",
@@ -122,26 +359,6 @@
                 3
               ],
               [
-                4,
-                0,
-                0
-              ],
-              [
-                4,
-                0,
-                1
-              ],
-              [
-                4,
-                0,
-                2
-              ],
-              [
-                4,
-                0,
-                3
-              ],
-              [
                 0,
                 1,
                 0
@@ -218,26 +435,6 @@
               ],
               [
                 3,
-                1,
-                3
-              ],
-              [
-                4,
-                1,
-                0
-              ],
-              [
-                4,
-                1,
-                1
-              ],
-              [
-                4,
-                1,
-                2
-              ],
-              [
-                4,
                 1,
                 3
               ]
@@ -248,45 +445,45 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "Each layer of a prism has 30 unit cubes, and the prism is 4 layers tall. What is its volume, in cubic units?",
-          "answer": "120",
+          "question": "Each layer of a prism has 25 unit cubes, and the prism is 4 layers tall. What is its volume, in cubic units?",
+          "answer": "100",
           "wrong": [
             {
-              "option": "34",
-              "text": "That adds; every layer has all its cubes, so multiply. 4 layers of 30 cubes: 30 × 4 = 120."
+              "option": "29",
+              "text": "That adds; every layer has all its cubes, so multiply. 4 layers of 25 cubes: 25 × 4 = 100."
             },
             {
-              "option": "90",
-              "text": "That is one layer too few. 4 layers of 30 cubes: 30 × 4 = 120."
+              "option": "125",
+              "text": "That is one layer too many. 4 layers of 25 cubes: 25 × 4 = 100."
             },
             {
-              "option": "110",
-              "text": "That is 10 too little. 4 layers of 30 cubes: 30 × 4 = 120."
+              "option": "104",
+              "text": "That is one cube too many in each layer. 4 layers of 25 cubes: 25 × 4 = 100."
             }
           ],
-          "right": "120. 4 layers of 30 cubes: 30 × 4 = 120.",
+          "right": "100. 4 layers of 25 cubes: 25 × 4 = 100.",
           "shuffle": true
         },
         {
           "level": "medium",
           "points": 3,
           "question": "Here is the bottom layer of a prism and one column of its full height. What is the volume of the full prism, in cubic units?",
-          "answer": "75",
+          "answer": "48",
           "wrong": [
             {
-              "option": "19",
-              "text": "That counts the cubes that are there already. Each layer has 5 × 3 = 15 cubes, and there are 5 layers: 15 × 5 = 75."
+              "option": "15",
+              "text": "That counts the cubes that are there already. Each layer has 3 × 4 = 12 cubes, and there are 4 layers: 12 × 4 = 48."
             },
             {
-              "option": "56",
-              "text": "Those are the cubes that are still missing. Each layer has 5 × 3 = 15 cubes, and there are 5 layers: 15 × 5 = 75."
+              "option": "33",
+              "text": "Those are the cubes that are still missing. Each layer has 3 × 4 = 12 cubes, and there are 4 layers: 12 × 4 = 48."
             },
             {
               "option": "60",
-              "text": "That leaves out one layer. Each layer has 5 × 3 = 15 cubes, and there are 5 layers: 15 × 5 = 75."
+              "text": "That is one layer too many. Each layer has 3 × 4 = 12 cubes, and there are 4 layers: 12 × 4 = 48."
             }
           ],
-          "right": "75. Each layer has 5 × 3 = 15 cubes, and there are 5 layers: 15 × 5 = 75.",
+          "right": "48. Each layer has 3 × 4 = 12 cubes, and there are 4 layers: 12 × 4 = 48.",
           "shuffle": true,
           "pic": {
             "kind": "build",
@@ -307,83 +504,63 @@
                 0
               ],
               [
+                0,
+                1,
+                0
+              ],
+              [
+                1,
+                1,
+                0
+              ],
+              [
+                2,
+                1,
+                0
+              ],
+              [
+                0,
+                2,
+                0
+              ],
+              [
+                1,
+                2,
+                0
+              ],
+              [
+                2,
+                2,
+                0
+              ],
+              [
+                0,
                 3,
-                0,
-                0
-              ],
-              [
-                4,
-                0,
                 0
               ],
               [
                 0,
-                1,
-                0
-              ],
-              [
-                1,
-                1,
-                0
-              ],
-              [
-                2,
-                1,
-                0
-              ],
-              [
                 3,
-                1,
-                0
-              ],
-              [
-                4,
-                1,
-                0
-              ],
-              [
-                0,
-                2,
-                0
-              ],
-              [
-                0,
-                2,
                 1
               ],
               [
                 0,
-                2,
+                3,
                 2
               ],
               [
                 0,
-                2,
+                3,
                 3
               ],
               [
-                0,
-                2,
-                4
-              ],
-              [
                 1,
-                2,
-                0
-              ],
-              [
-                2,
-                2,
-                0
-              ],
-              [
                 3,
-                2,
                 0
               ],
               [
-                4,
                 2,
+                3,
                 0
               ]
             ],
@@ -393,23 +570,23 @@
         {
           "level": "medium",
           "points": 3,
-          "question": "The slice of cubes on the right side is taken off this prism. What volume is left, in cubic units?",
-          "answer": "18",
+          "question": "The top layer of cubes is taken off this prism. What volume is left, in cubic units?",
+          "answer": "24",
           "wrong": [
             {
-              "option": "24",
-              "text": "That is the prism before. The prism has 4 × 2 × 3 = 24 cubes, and 2 × 3 = 6 come off: 24 − 6 = 18."
+              "option": "8",
+              "text": "Those are the cubes taken off. The prism has 4 × 2 × 4 = 32 cubes, and 4 × 2 = 8 come off: 32 − 8 = 24."
             },
             {
-              "option": "23",
-              "text": "That takes off one cube only. The prism has 4 × 2 × 3 = 24 cubes, and 2 × 3 = 6 come off: 24 − 6 = 18."
+              "option": "16",
+              "text": "That takes off two of them. The prism has 4 × 2 × 4 = 32 cubes, and 4 × 2 = 8 come off: 32 − 8 = 24."
             },
             {
-              "option": "19",
-              "text": "That is 1 too much. The prism has 4 × 2 × 3 = 24 cubes, and 2 × 3 = 6 come off: 24 − 6 = 18."
+              "option": "32",
+              "text": "That is the prism before. The prism has 4 × 2 × 4 = 32 cubes, and 4 × 2 = 8 come off: 32 − 8 = 24."
             }
           ],
-          "right": "18. The prism has 4 × 2 × 3 = 24 cubes, and 2 × 3 = 6 come off: 24 − 6 = 18.",
+          "right": "24. The prism has 4 × 2 × 4 = 32 cubes, and 4 × 2 = 8 come off: 32 − 8 = 24.",
           "shuffle": true,
           "pic": {
             "kind": "build",
@@ -430,6 +607,11 @@
                 2
               ],
               [
+                0,
+                0,
+                3
+              ],
+              [
                 1,
                 0,
                 0
@@ -443,6 +625,11 @@
                 1,
                 0,
                 2
+              ],
+              [
+                1,
+                0,
+                3
               ],
               [
                 2,
@@ -460,6 +647,11 @@
                 2
               ],
               [
+                2,
+                0,
+                3
+              ],
+              [
                 3,
                 0,
                 0
@@ -475,6 +667,11 @@
                 2
               ],
               [
+                3,
+                0,
+                3
+              ],
+              [
                 0,
                 1,
                 0
@@ -490,6 +687,11 @@
                 2
               ],
               [
+                0,
+                1,
+                3
+              ],
+              [
                 1,
                 1,
                 0
@@ -503,6 +705,11 @@
                 1,
                 1,
                 2
+              ],
+              [
+                1,
+                1,
+                3
               ],
               [
                 2,
@@ -520,6 +727,11 @@
                 2
               ],
               [
+                2,
+                1,
+                3
+              ],
+              [
                 3,
                 1,
                 0
@@ -533,6 +745,11 @@
                 3,
                 1,
                 2
+              ],
+              [
+                3,
+                1,
+                3
               ]
             ],
             "mid": true
@@ -542,22 +759,22 @@
           "level": "hard",
           "points": 6,
           "question": "Here is the bottom layer of a prism and one column of its full height. How many more unit cubes does the full prism need?",
-          "answer": "30",
+          "answer": "33",
           "wrong": [
             {
-              "option": "48",
-              "text": "That is the whole prism; some cubes are there already. The prism has 4 × 4 × 3 = 48 cubes, and 16 + 2 = 18 are there: 48 − 18 = 30."
+              "option": "15",
+              "text": "Those are the cubes that are there already. The prism has 3 × 4 × 4 = 48 cubes, and 12 + 3 = 15 are there: 48 − 15 = 33."
+            },
+            {
+              "option": "21",
+              "text": "That leaves out one layer. The prism has 3 × 4 × 4 = 48 cubes, and 12 + 3 = 15 are there: 48 − 15 = 33."
             },
             {
               "option": "32",
-              "text": "The 2 cubes on top of the bottom layer are there already too. The prism has 4 × 4 × 3 = 48 cubes, and 16 + 2 = 18 are there: 48 − 18 = 30."
-            },
-            {
-              "option": "31",
-              "text": "The corner cube at the bottom is counted once, not twice. The prism has 4 × 4 × 3 = 48 cubes, and 16 + 2 = 18 are there: 48 − 18 = 30."
+              "text": "That is 1 too little. The prism has 3 × 4 × 4 = 48 cubes, and 12 + 3 = 15 are there: 48 − 15 = 33."
             }
           ],
-          "right": "30. The prism has 4 × 4 × 3 = 48 cubes, and 16 + 2 = 18 are there: 48 − 18 = 30.",
+          "right": "33. The prism has 3 × 4 × 4 = 48 cubes, and 12 + 3 = 15 are there: 48 − 15 = 33.",
           "shuffle": true,
           "pic": {
             "kind": "build",
@@ -578,11 +795,6 @@
                 0
               ],
               [
-                3,
-                0,
-                0
-              ],
-              [
                 0,
                 1,
                 0
@@ -598,11 +810,6 @@
                 0
               ],
               [
-                3,
-                1,
-                0
-              ],
-              [
                 0,
                 2,
                 0
@@ -614,11 +821,6 @@
               ],
               [
                 2,
-                2,
-                0
-              ],
-              [
-                3,
                 2,
                 0
               ],
@@ -638,17 +840,17 @@
                 2
               ],
               [
+                0,
+                3,
+                3
+              ],
+              [
                 1,
                 3,
                 0
               ],
               [
                 2,
-                3,
-                0
-              ],
-              [
-                3,
                 3,
                 0
               ]
@@ -659,23 +861,23 @@
         {
           "level": "hard",
           "points": 6,
-          "question": "Lea counts only the cubes that show in this picture: 24. How many cubes were not counted?",
-          "answer": "12",
+          "question": "Mei counts only the cubes that show in this picture: 33. How many cubes were not counted?",
+          "answer": "15",
           "wrong": [
             {
-              "option": "9",
-              "text": "That is one layer. The prism has 3 × 3 × 4 = 36 cubes, so 36 − 24 = 12 were not counted."
+              "option": "48",
+              "text": "That is the volume of the whole prism. The prism has 6 × 4 × 2 = 48 cubes, so 48 − 33 = 15 were not counted."
             },
             {
-              "option": "36",
-              "text": "That is the volume of the whole prism. The prism has 3 × 3 × 4 = 36 cubes, so 36 − 24 = 12 were not counted."
+              "option": "24",
+              "text": "That is one layer. The prism has 6 × 4 × 2 = 48 cubes, so 48 − 33 = 15 were not counted."
             },
             {
-              "option": "15",
-              "text": "That takes one layer from the cubes that show. The prism has 3 × 3 × 4 = 36 cubes, so 36 − 24 = 12 were not counted."
+              "option": "17",
+              "text": "Some of those cubes show at the edges. The prism has 6 × 4 × 2 = 48 cubes, so 48 − 33 = 15 were not counted."
             }
           ],
-          "right": "12. The prism has 3 × 3 × 4 = 36 cubes, so 36 − 24 = 12 were not counted.",
+          "right": "15. The prism has 6 × 4 × 2 = 48 cubes, so 48 − 33 = 15 were not counted.",
           "shuffle": true,
           "pic": {
             "kind": "build",
@@ -691,16 +893,6 @@
                 1
               ],
               [
-                0,
-                0,
-                2
-              ],
-              [
-                0,
-                0,
-                3
-              ],
-              [
                 1,
                 0,
                 0
@@ -709,16 +901,6 @@
                 1,
                 0,
                 1
-              ],
-              [
-                1,
-                0,
-                2
-              ],
-              [
-                1,
-                0,
-                3
               ],
               [
                 2,
@@ -731,14 +913,34 @@
                 1
               ],
               [
-                2,
+                3,
                 0,
-                2
+                0
               ],
               [
-                2,
+                3,
                 0,
-                3
+                1
+              ],
+              [
+                4,
+                0,
+                0
+              ],
+              [
+                4,
+                0,
+                1
+              ],
+              [
+                5,
+                0,
+                0
+              ],
+              [
+                5,
+                0,
+                1
               ],
               [
                 0,
@@ -751,16 +953,6 @@
                 1
               ],
               [
-                0,
-                1,
-                2
-              ],
-              [
-                0,
-                1,
-                3
-              ],
-              [
                 1,
                 1,
                 0
@@ -769,16 +961,6 @@
                 1,
                 1,
                 1
-              ],
-              [
-                1,
-                1,
-                2
-              ],
-              [
-                1,
-                1,
-                3
               ],
               [
                 2,
@@ -791,14 +973,34 @@
                 1
               ],
               [
-                2,
+                3,
                 1,
-                2
+                0
               ],
               [
-                2,
+                3,
                 1,
-                3
+                1
+              ],
+              [
+                4,
+                1,
+                0
+              ],
+              [
+                4,
+                1,
+                1
+              ],
+              [
+                5,
+                1,
+                0
+              ],
+              [
+                5,
+                1,
+                1
               ],
               [
                 0,
@@ -811,16 +1013,6 @@
                 1
               ],
               [
-                0,
-                2,
-                2
-              ],
-              [
-                0,
-                2,
-                3
-              ],
-              [
                 1,
                 2,
                 0
@@ -829,16 +1021,6 @@
                 1,
                 2,
                 1
-              ],
-              [
-                1,
-                2,
-                2
-              ],
-              [
-                1,
-                2,
-                3
               ],
               [
                 2,
@@ -851,14 +1033,94 @@
                 1
               ],
               [
+                3,
                 2,
+                0
+              ],
+              [
+                3,
                 2,
-                2
+                1
+              ],
+              [
+                4,
+                2,
+                0
+              ],
+              [
+                4,
+                2,
+                1
+              ],
+              [
+                5,
+                2,
+                0
+              ],
+              [
+                5,
+                2,
+                1
+              ],
+              [
+                0,
+                3,
+                0
+              ],
+              [
+                0,
+                3,
+                1
+              ],
+              [
+                1,
+                3,
+                0
+              ],
+              [
+                1,
+                3,
+                1
               ],
               [
                 2,
+                3,
+                0
+              ],
+              [
                 2,
-                3
+                3,
+                1
+              ],
+              [
+                3,
+                3,
+                0
+              ],
+              [
+                3,
+                3,
+                1
+              ],
+              [
+                4,
+                3,
+                0
+              ],
+              [
+                4,
+                3,
+                1
+              ],
+              [
+                5,
+                3,
+                0
+              ],
+              [
+                5,
+                3,
+                1
               ]
             ],
             "mid": true

@@ -7,11 +7,73 @@
   "intro": [
     {
       "heading": "Sixty, not a hundred",
-      "text": "1 minute (min) = 60 seconds (s), 1 hour (h) = 60 minutes, 1 day = 24 hours, 1 week = 7 days. Time does not go by tens: the decimal part of an hour is a part of 60 minutes. One tenth of an hour is 6 minutes. To change minutes into hours, divide by 60 and write what is left as a fraction of an hour. For two steps, such as hours to seconds, multiply twice. To compare times, write all of them in the smallest unit. In a story, first find the whole time in minutes, then change it into hours."
+      "text": "- 1 minute (min) = 60 seconds (s)\n- 1 hour (h) = 60 minutes\n- 1 day = 24 hours\n- 1 week = 7 days\nTime does not go by tens. Half an hour is 30 minutes, not 50. One tenth of an hour is 6 minutes, because 60 ÷ 10 = 6.",
+      "pic": {
+        "kind": "table",
+        "head": [
+          "hours",
+          "minutes"
+        ],
+        "rows": [
+          [
+            "1",
+            60
+          ],
+          [
+            "2",
+            120
+          ],
+          [
+            "3",
+            180
+          ],
+          [
+            "4",
+            240
+          ]
+        ],
+        "comma": true
+      }
     },
     {
-      "heading": "Example",
-      "text": "601 minutes are 10 hours and 1 minute, or 10 1/60 hours."
+      "heading": "Example 1: To the smaller unit",
+      "text": "How many minutes are 11 3/4 hours? 11 × 60 = 660, and 3/4 of 60 is 45. Together: **705** minutes.\nWith decimals: 11.3 hours are 11 hours and 3 × 6 = 18 minutes.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: To the bigger unit",
+      "text": "665 minutes: 11 hours are 660 minutes. 5 minutes are left, and 5/60 = 1/12. So it is **11 1/12** hours.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Two steps",
+      "text": "How many seconds are 11 hours? 11 hours are 660 minutes, and 660 × 60 = **39,600** seconds.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Days, hours, minutes",
+      "text": "1,500 minutes: 1 day is 24 × 60 = 1,440 minutes. 60 minutes are left. So it is 1 day 1 hour.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: With breaks",
+      "text": "There are 8 songs in a concert. Each one takes 1/10 hour, and between two songs there is a break of 2 minutes. How long is it from the first song to the end of the last one?\n1. One song: 1/10 of 60 is 6 minutes. All songs: 8 × 6 = 48 minutes.\n2. How many breaks? After the last song there is no break. So there are 7 breaks: 7 × 2 = 14 minutes.\n3. Together: 48 + 14 = **62** minutes.\nDraw it: song, break, song, break, song … It begins and ends with a song.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "1 hour 20 minutes is not 1.2 hours. 0.2 hour is only 12 minutes.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Is your answer a sensible time? A song cannot take 6 hours.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- 60 seconds, 60 minutes, 24 hours, 7 days.\n- Fractions and decimals of an hour: take the part of 60.\n- Between things in a row there is one break less than things.",
+      "kind": "sum"
     }
   ],
   "sets": [

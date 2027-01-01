@@ -11,75 +11,17 @@
 // system ("customary" or "metric") keeps its title, and its other version practices the same skill in the other system, as
 // in Grade 4: the fraction chapters use fractions of metric units too, the decimal chapters decimals of US units (halves,
 // fourths, eighths, tenths). Options use abbreviations only where three amounts stand in one option. ====
+import { builder } from "./build";
+import { EXTRA12, THIRD12 } from "./extra12";
+import { INTRO12, INTRO12_US } from "./intro12";
+import { type Kind, type Un, MM, CE, ME, KM, ML, LI, MG, GR, KG, IN, FT, YD, MI, FO, CU, PT, QT, GA, OZ, LB, TN, SE, MN, HR, DY, WK, KW, an, pl, A, AA, B, type Pr, P_, TRI, sys, pairs, pr, wf, one, wfT, alt, sw, say, type VC, uq, FR, N, NA, mode, part, type Xa, okP, xa, xk, tail, downWhy, upWhy, downSlips, t } from "./unit12";
 import { cap, type GkChapter, int, pick, type Rnd, shuffled } from "../gk";
-import type { IntroPart, Level, Question } from "../course";
-import { by, C, type Cand, cm, D, form, type Gen, I, noBan, nq, Q6, re, type TCand, tq, vq, who, X } from "./shared";
+import type { Level, Question } from "../course";
+import { type Cand, cm, D, form, type Gen, nq, Q6, re, type TCand, tq, vq, who, X } from "./shared";
 import { gcd, type R, S, two, v } from "./frac08";
 
 // ---- the units; v is the size in the kind's smallest unit ----
-let US = false;
-type Kind = "L" | "V" | "W";
-type Un = { s: string; p: string; ab: string; v: number };
-const u_ = (s: string, ab: string, v: number, p = `${s}s`): Un => ({ s, p, ab, v });
-const MM = u_("millimeter", "mm", 1), CE = u_("centimeter", "cm", 10), ME = u_("meter", "m", 1000), KM = u_("kilometer", "km", 1_000_000);
-const ML = u_("milliliter", "mL", 1), LI = u_("liter", "L", 1000);
-const MG = u_("milligram", "mg", 1), GR = u_("gram", "g", 1000), KG = u_("kilogram", "kg", 1_000_000);
-const IN = u_("inch", "in.", 1, "inches"), FT = u_("foot", "ft", 12, "feet"), YD = u_("yard", "yd", 36), MI = u_("mile", "mi", 63360);
-const FO = u_("fluid ounce", "fl oz", 1), CU = u_("cup", "c", 8), PT = u_("pint", "pt", 16), QT = u_("quart", "qt", 32), GA = u_("gallon", "gal", 128);
-const OZ = u_("ounce", "oz", 1), LB = u_("pound", "lb", 16), TN = u_("ton", "T", 32000);
-const SE = u_("second", "s", 1), MN = u_("minute", "min", 60), HR = u_("hour", "h", 3600), DY = u_("day", "days", 86400), WK = u_("week", "weeks", 604800);
-const KW = (k: Kind) => (k === "L" ? "length" : k === "V" ? "volume" : US ? "weight" : "mass");
-const an = (u: Un) => (/^(inch|ounce|hour)/.test(u.s) ? `an ${u.s}` : `a ${u.s}`);
-const pl = (n: number, w: string, ws = `${w}s`) => `${cm(n)} ${n === 1 ? w : ws}`;
-/** "1 foot", "1,250 meters" */
-const A = (n: number, u: Un) => pl(n, u.s, u.p);
-/** "4 yards 2 feet", without the units there are none of */
-const AA = (...l: [number, Un][]) => l.filter(([n]) => n).map(([n, u]) => A(n, u)).join(" ");
-/** short, for options with several amounts: "4 yd 2 ft" */
-const B = (n: number | string, u: Un) => `${typeof n === "number" ? cm(n) : n} ${u.ab}`;
-
-type Pr = { b: Un; s: Un; f: number; lo: number; hi: number };
-const P_ = (b: Un, s: Un, lo: number, hi: number): Pr => ({ b, s, f: b.v / s.v, lo, hi });
-const PAIRS: Record<"m" | "u", Record<Kind, Pr[]>> = {
-  m: { L: [P_(ME, CE, 12, 95), P_(KM, ME, 12, 90), P_(CE, MM, 25, 99), P_(ME, MM, 11, 60)], V: [P_(LI, ML, 12, 95)], W: [P_(KG, GR, 12, 95), P_(GR, MG, 4, 60)] },
-  u: {
-    L: [P_(FT, IN, 12, 60), P_(YD, FT, 35, 200), P_(YD, IN, 6, 40), P_(MI, YD, 4, 12), P_(MI, FT, 4, 12)],
-    V: [P_(GA, QT, 15, 90), P_(QT, PT, 25, 90), P_(PT, CU, 25, 90), P_(CU, FO, 12, 60), P_(QT, CU, 12, 60), P_(GA, CU, 6, 40), P_(GA, PT, 8, 60)],
-    W: [P_(LB, OZ, 12, 60), P_(TN, LB, 4, 30)],
-  },
-};
-/** three units, each a whole number of the next */
-const TRI: Record<"m" | "u", Record<Kind, [Un, Un, Un][]>> = {
-  m: { L: [[ME, CE, MM], [KM, ME, CE]], V: [], W: [[KG, GR, MG]] },
-  u: { L: [[YD, FT, IN]], V: [[GA, QT, CU], [GA, QT, PT], [QT, PT, CU]], W: [[TN, LB, OZ]] },
-};
-const sys = () => (US ? "u" : "m");
-const pairs = (k: Kind) => PAIRS[sys()][k];
-const pr = (rnd: Rnd, k: Kind, ok: (p: Pr) => boolean = () => true) => pick(rnd, pairs(k).filter(ok));
-/** the factor children mix up with the right one */
-const WF: Record<number, number> = { 10: 100, 100: 10, 1000: 100, 12: 10, 3: 12, 36: 12, 1760: 5280, 5280: 1760, 4: 2, 2: 4, 8: 16, 16: 8, 32: 16, 2000: 1000, 60: 100, 24: 60, 7: 5 };
-const wf = (p: Pr) => WF[p.f];
-const one = (p: { b: Un; s: Un; f: number }) => `1 ${p.b.s} is ${A(p.f, p.s)}`;
-const wfT = (p: Pr) => `There are ${cm(p.f)} ${p.s.p} in 1 ${p.b.s}, not ${cm(wf(p))}.`;
-const alt = (...f: Gen[]): Gen => (rnd, level) => pick(rnd, f)(rnd, level);
-/** one maker for Metric, one for US */
-const sw = (m: Gen, u: Gen): Gen => (rnd, level) => (US ? u : m)(rnd, level);
-
-/** a thing that long, that full or that heavy */
-const say = (rnd: Rnd, k: Kind, p: Pr, t: string) => {
-  if (k === "L") return p.b.v >= 60000 ? form(rnd, `A trail is ${t} long.`, `A road is ${t} long.`, `A bike path is ${t} long.`) : p.b === CE ? form(rnd, `A strip of paper is ${t} long.`, `A shell necklace is ${t} long.`) : form(rnd, `A rope is ${t} long.`, `A fence is ${t} long.`, `A roll of tape is ${t} long.`);
-  if (k === "V") return p.b === CU || p.b === PT ? form(rnd, `A pot holds ${t} of soup.`, `A pitcher holds ${t} of tea.`) : form(rnd, `A tank holds ${t} of water.`, `A barrel holds ${t} of apple juice.`);
-  if (p.b === GR) return form(rnd, `A sample of sand has a mass of ${t}.`, `A pile of salt has a mass of ${t}.`);
-  if (p.b === TN) return form(rnd, `A load of bricks weighs ${t}.`, `The boxes on a ship weigh ${t}.`);
-  return US ? form(rnd, `A crate weighs ${t}.`, `A sack of rice weighs ${t}.`) : form(rnd, `A crate has a mass of ${t}.`, `A sack of rice has a mass of ${t}.`);
-};
-type VC = [string, number, string];
-/** An answer with units: slips of another size than the answer's and each other's; the first is always used. */
-const uq = (rnd: Rnd, level: Level, q: string, a: string, val: number, cands: VC[], why: string): Question | undefined => {
-  const ok = cands.filter(([o, x], i) => x > 0 && o !== a && Math.abs(x - val) > 1e-9 && cands.findIndex(([f, y]) => f === o || Math.abs(y - x) < 1e-9) === i).map(([o, , t]): TCand => [o, t]);
-  return ok.length < 3 ? undefined : tq(level, q, a, [ok[0], ...shuffled(rnd, ok.slice(1))], why);
-};
-
+let US = false; // the same as sys.us in build.ts
 // ======================= whole amounts =======================
 const wUp = (k: Kind): Gen => (rnd, level) => {
   const p = pr(rnd, k), n = int(rnd, p.lo, p.hi), x = n * p.f;
@@ -157,34 +99,6 @@ const wDiff = (k: Kind): Gen => (rnd, level) => {
 };
 
 // ======================= fractions and decimals of a unit =======================
-let FR = true; // set by fr() and dec()
-/** a whole number, a fraction or mixed number in simplest form, or a decimal ("" when it needs more than 3 places) */
-const N = (r: R): string => { if (FR) return S(r); const x = v(r), y = Math.round(x * 1000); return Math.abs(x * 1000 - y) > 1e-9 ? "" : `${cm(Math.floor(y / 1000))}${y % 1000 ? `.${String(y % 1000).padStart(3, "0").replace(/0+$/, "")}` : ""}`; };
-/** "3/4 foot", "2 3/4 feet", "0.75 feet" */
-const NA = (r: R, u: Un) => `${N(r)} ${v(r) === 1 || (FR && v(r) < 1) ? u.s : u.p}`;
-const mode = (fr: boolean, g: Gen): Gen => (rnd, level) => { FR = fr; try { return g(rnd, level); } finally { FR = true; } };
-const DEN: Record<number, number[]> = { 10: [2, 5, 10], 100: [2, 4, 5, 10, 20], 1000: [2, 4, 5, 8, 10], 12: [2, 3, 4, 6, 12], 3: [3], 36: [2, 3, 4, 6, 9, 12], 1760: [2, 4, 5, 8, 10], 5280: [2, 3, 4, 5, 8, 10], 4: [2, 4], 2: [2], 8: [2, 4, 8], 16: [2, 4, 8, 16], 32: [2, 4, 8], 2000: [2, 4, 5, 8, 10], 60: [2, 3, 4, 5, 6, 10, 12] };
-const DDEN: Record<number, number[]> = { 12: [2, 4], 36: [2, 4], 1760: [2, 4, 5, 10], 5280: [2, 4, 5, 10], 4: [2, 4], 2: [2], 8: [2, 4, 8], 16: [2, 4, 8], 32: [2, 4, 8], 2000: [2, 4, 5, 10], 60: [2, 4, 5, 10] };
-/** a part below 1 of the bigger unit that is a whole number of the smaller one */
-const part = (rnd: Rnd, f: number): R => {
-  if (!FR && f % 10 === 0 && !DDEN[f]) return re(() => { const t = f === 1000 ? int(rnd, 1, 199) * 5 : int(rnd, 1, f - 1); return [t, f] as R; });
-  const n = pick(rnd, FR ? DEN[f] : DDEN[f]);
-  return re(() => { const t = int(rnd, 1, n - 1); return gcd(t, n) === 1 ? [t, n] : undefined; });
-};
-/** pairs whose bigger unit has parts in this mode, and an amount w + part */
-type Xa = { p: Pr; w: number; r: R; n: number; c: number; x: number };
-const okP = (p: Pr) => p.f !== 7 && (FR || p.f !== 3);
-const xa = (rnd: Rnd, p: Pr, lo = 1, hi = 9): Xa => { const w = int(rnd, lo, p.b === MI ? Math.min(hi, 4) : hi), [t, n] = part(rnd, p.f), c = (t * p.f) / n; return { p, w, r: [w * n + t, n], n: t, c, x: w * p.f + c }; };
-const xk = (rnd: Rnd, k: Kind, lo = 1, hi = 9, ok: (p: Pr) => boolean = () => true) => xa(rnd, pr(rnd, k, (p) => okP(p) && ok(p)), lo, hi);
-/** the digits after the point: 2.05 → 5, 2.5 → 5, 2.25 → 25 */
-const tail = (r: R) => Number(N(r).split(".")[1] ?? 0);
-const downWhy = ({ p, w, r, c, x }: Xa) => (FR ? `${w ? `${A(w, p.b)} is ${A(w * p.f, p.s)}, and ` : ""}${N([c, p.f])} of ${an(p.b)} is ${A(c, p.s)}${w ? `: ${cm(w * p.f)} + ${cm(c)} = ${cm(x)}` : ""}.` : `${one(p)}, so multiply: ${N(r)} ${X} ${cm(p.f)} = ${cm(x)}.`);
-const upWhy = ({ p, w, r, c, x }: Xa) => (FR ? `${cm(p.f)} ${p.s.p} make 1 ${p.b.s}. ${w ? `Take out ${A(w, p.b)}: ${A(c, p.s)} ${c === 1 ? "is" : "are"} left, and that` : `${A(c, p.s)}`} is ${S([c, p.f])} of ${an(p.b)}.` : `${one(p)}, so divide: ${cm(x)} ${D} ${cm(p.f)} = ${N(r)}.`);
-const downSlips = ({ p, w, r, n, c, x }: Xa): Cand[] => [
-  ...(w ? [[w * p.f, `That leaves out the part after ${A(w, p.b)}.`] as Cand] : []),
-  FR ? [w * p.f + n, `${N([c, p.f])} of ${an(p.b)} is ${A(c, p.s)}, not ${n}.`] : [w * p.f + tail(r), `0.${N(r).split(".")[1]} of ${an(p.b)} is ${A(c, p.s)}, not ${cm(tail(r))}.`],
-  [v(r) * wf(p), wfT(p)], ...(!US && p.f >= 10 ? [[x * 10, "That is 10 times too many."], [x / 10, "That is 10 times too few."]] as Cand[] : []), [x + p.f, `That is 1 ${p.b.s} too much.`], [x - p.f, `That is 1 ${p.b.s} too little.`],
-];
 const xDown = (k: Kind): Gen => (rnd, level) => {
   const a = re(() => { const a = xk(rnd, k); return a.x >= 4 ? a : undefined; }), { p, r, x } = a;
   return nq(level, `${say(rnd, k, p, NA(r, p.b))} ${form(rnd, `How many ${p.s.p} is that?`, `What is that in ${p.s.p}?`)}`, x, downSlips(a), downWhy(a), p.f >= 100 ? 10 : 1);
@@ -311,7 +225,6 @@ const tMach: Gen = (rnd, level) => {
 };
 
 // ======================= stories with more steps =======================
-const t = <Y,>(m: Y, us: Y): Y => (US ? us : m);
 const usd = (n: number) => `$${cm(n)}`;
 /** dollars: whole amounts, their slips in dollars too */
 const dq = (rnd: Rnd, level: Level, q: string, a: number, cands: Cand[], why: string) => {
@@ -429,33 +342,8 @@ const T12 = {
   sb: Q6(bDrink, bBooks, bTap, bCook, alt(bBoard, bShops), bLamps),
   sc: Q6(cMean, cBuy, cPipe, cFit, cLine, cHas),
 };
-const EQ = (k: Kind) => ({ L: t("1 kilometer (km) = 1,000 meters (m), 1 meter = 100 centimeters (cm), 1 centimeter = 10 millimeters (mm).", "1 foot (ft) = 12 inches (in.), 1 yard (yd) = 3 feet, 1 mile (mi) = 1,760 yards = 5,280 feet."), V: t("1 liter (L) = 1,000 milliliters (mL).", "1 cup (c) = 8 fluid ounces (fl oz), 1 pint (pt) = 2 cups, 1 quart (qt) = 2 pints, 1 gallon (gal) = 4 quarts."), W: t("1 kilogram (kg) = 1,000 grams (g), 1 gram = 1,000 milligrams (mg).", "1 pound (lb) = 16 ounces (oz), 1 ton (T) = 2,000 pounds.") })[k];
-const intros = (): Record<keyof typeof T12, IntroPart[]> => ({
-  L1: I("Bigger unit, smaller number", `${EQ("L")} To change a small unit into a bigger one, divide: you need fewer big units. To change a big unit into a smaller one, multiply. For two steps, go through the unit in between. You can also open one big unit into small ones: the length stays the same. To put lengths in order, write all of them in the smallest unit first. A big number does not always mean a long length: look at the unit.`, t("30,000 centimeters are 300 meters.", "3,600 inches are 300 feet, or 100 yards.")),
-  L2: I("Parts of a unit", `${EQ("L")} When a length does not make whole ${t("meters", "feet")}, the rest is a fraction. Write what is left over the number that makes a whole one, then simplify. To go back, find the fraction of ${t("100 centimeters", "12 inches")} and add it to the whole ${t("meters", "feet")}. Be careful: ${t("5 centimeters are 5/100 of a meter, not 5/10", "7 inches are 7/12 of a foot, not 7/10")}. The bottom number tells how many small units make one big unit.`, t("2,007 centimeters are 20 7/100 meters.", "247 inches are 20 feet and 7 inches, or 20 7/12 feet.")),
-  V1: I("Full measures", `${EQ("V")} ${t("To change milliliters into liters, divide by 1,000; to change liters into milliliters, multiply by 1,000.", "To change a small unit into a bigger one, divide; into a smaller one, multiply. From gallons to cups, go step by step: gallons, quarts, pints, cups.")} Think first: will there be more units or fewer? The bigger the unit, the fewer you need. One big unit can be opened into small ones and the volume stays the same. To compare, write every volume in the smallest unit.`, t("200,000 milliliters are 200 liters.", "100 gallons are 400 quarts, 800 pints, or 1,600 cups.")),
-  V2: I("Parts of a full measure", `${EQ("V")} A volume that is not a whole number of ${t("liters", "gallons, quarts, or cups")} can be written with a fraction. The small units left over go on top, and the number of small units in one big unit goes at the bottom. Then simplify. To change a mixed number into the smaller unit, change the whole part, change the fraction part, and add. In a story, first find the total in the small unit, then change it once at the end.`, t("20,003 milliliters are 20 3/1,000 liters.", "323 fluid ounces are 40 cups and 3 fluid ounces, or 40 3/8 cups.")),
-  W1: I("Heavy and light units", `${EQ("W")} To change a small unit into a bigger one, divide; to change a big unit into a smaller one, multiply. Before you work, ask: more units or fewer? ${t("A gram is light, so many grams make a kilogram.", "An ounce is light, so many ounces make a pound.")} When someone's work looks strange, check two things: the step (multiply or divide) and the number of small units in the big one. To put amounts in order, write them all in the smallest unit.`, t("200,000 grams are 200 kilograms.", "1,600 ounces are 100 pounds.")),
-  W2: I("Parts of a heavy unit", `${EQ("W")} What is left over after the whole ${t("kilograms", "pounds")} is a fraction of ${t("a kilogram", "a pound")}. Put the ${t("grams", "ounces")} left on top and ${t("1,000", "16")} at the bottom, then simplify. ${t("3 grams are 3/1,000 of a kilogram.", "3 ounces are 3/16 of a pound, not 3/10.")} To go the other way, find that fraction of ${t("1,000 grams", "16 ounces")}. When things are made several times, multiply the whole amount, also its fraction part.`, t("20,003 grams are 20 3/1,000 kilograms.", "323 ounces are 20 pounds and 3 ounces, or 20 3/16 pounds.")),
-  l1: I(t("Powers of ten at work", "One step or two"), `${EQ("L")} ${t("Each step is a power of ten, so you can write it with an exponent: from kilometers to meters, multiply by ten to the third power.", "Some changes need two steps. From yards to inches, multiply by 3 to get feet, then by 12 to get inches. To go back, divide by 12, then by 3.")} Divide to get a bigger unit, multiply to get a smaller one. To see between which whole numbers a length lies, change both of them into the small unit.`, t("200 meters are 20,000 centimeters, or 200,000 millimeters.", "200 yards are 600 feet, or 7,200 inches.")),
-  l2: I("Lengths with a decimal point", `${EQ("L")} ${t("The units are powers of ten, so the digits stay and only the decimal point moves: 1 place for a factor of 10, 2 places for 100, 3 places for 1,000. To a bigger unit it moves left, to a smaller unit right. A zero can hold an empty place: 7 centimeters are 0.07 meters.", "A decimal part of a foot is a part of 12 inches, not of 10: half a foot is 6 inches. So multiply the decimal by 12. To go back, divide the inches by 12.")} To put lengths in order, write all of them in one unit.`, t("20 meters and 7 centimeters are 20.07 meters.", "20 feet and 6 inches are 20.5 feet.")),
-  v1: I(t("Liters and milliliters", "Small and big measures"), `${EQ("V")} ${t("A thousand is ten to the third power, so multiply or divide by that power of ten.", "Some changes need more steps: from gallons to cups, multiply by 4 to get quarts, then by 4 again. To go back, divide.")} Divide to get a bigger unit, multiply to get a smaller one. Add two amounts in the same unit before you change it. If an amount lies between two whole numbers, change both of them into the small unit and compare. Check someone's work by asking: should there be more units or fewer?`, t("300 liters are 300,000 milliliters.", "200 gallons are 800 quarts, or 3,200 cups.")),
-  v2: I("Volumes with a decimal point", `${EQ("V")} ${t("The factor is 1,000, so the decimal point moves 3 places: left from milliliters to liters, right from liters to milliliters. Fill empty places with zeros: 7 milliliters are 0.007 liters.", "A decimal part of a gallon is a part of 4 quarts, and a decimal part of a cup is a part of 8 fluid ounces. Multiply the decimal by that number. To go back, divide.")} In stories, change everything into the small unit first, then multiply, add, or subtract. Change back at the end if the question asks for it.`, t("20 liters and 7 milliliters are 20.007 liters.", "20 gallons and 2 quarts are 20.5 gallons.")),
-  w1: I(t("Grams by the thousand", "Ounces, pounds, tons"), `${EQ("W")} ${t("A thousand is ten to the third power, so from kilograms to grams you multiply by that power, and from grams to kilograms you divide by it.", "From tons to ounces there are two steps: multiply by 2,000 to get pounds, then by 16 to get ounces. To go back, divide.")} A bigger unit means a smaller number. If you add two amounts, use the same unit for both. To see between which whole numbers an amount lies, change both numbers into the small unit.`, t("300 kilograms are 300,000 grams.", "200 pounds are 3,200 ounces.")),
-  w2: I(t("Masses with a decimal point", "Weights with a decimal point"), `${EQ("W")} ${t("The factor is 1,000, so the decimal point moves 3 places: left to a bigger unit, right to a smaller one. Zeros hold the empty places: 7 grams are 0.007 kilograms.", "A decimal part of a pound is a part of 16 ounces, not of 10: half a pound is 8 ounces. Multiply the decimal by 16. To go back, divide the ounces by 16.")} Write all amounts in one unit before you compare, add, or subtract them.`, t("20 kilograms and 7 grams are 20.007 kilograms.", "20 pounds and 8 ounces are 20.5 pounds.")),
-  tm: I("Sixty, not a hundred", "1 minute (min) = 60 seconds (s), 1 hour (h) = 60 minutes, 1 day = 24 hours, 1 week = 7 days. Time does not go by tens: the decimal part of an hour is a part of 60 minutes. One tenth of an hour is 6 minutes. To change minutes into hours, divide by 60 and write what is left as a fraction of an hour. For two steps, such as hours to seconds, multiply twice. To compare times, write all of them in the smallest unit. In a story, first find the whole time in minutes, then change it into hours.", "601 minutes are 10 hours and 1 minute, or 10 1/60 hours."),
-  sa: I("Change, then solve", `Long stories mix units. Read the end first: which unit does the question ask for? Write down what you know, and change the units so that they match. ${EQ("L")} ${EQ("W")} Then go step by step: multiply for equal groups, add the parts, subtract what is used, and divide to share or to count how many fit. Work in the small unit as long as you can: the numbers stay whole.`, t("40 pieces of 50 centimeters are 2,000 centimeters, or 20 meters.", "40 pieces of 18 inches are 720 inches, or 20 yards.")),
-  sb: I("Plan the steps", `Before you calculate, make a plan. What is one day, one shelf, one recipe? Then what are all of them? Change units where two amounts must match. ${EQ("V")} ${EQ("W")} For things that stand in a line with equal spaces, count the spaces first: there is one more thing than spaces. When you compare two shops, find the price for the same amount in both. At the end, look at the unit of your answer.`, t("50 glasses of 200 milliliters are 10,000 milliliters, or 10 liters.", "50 glasses of 16 fluid ounces are 800 fluid ounces, or 25 quarts.")),
-  sc: I("Say it exactly", `A number without its unit says little. Be precise: say what the number counts, in which unit, and for how many things. Check each line of the work: is the number of small units right, is the step right? If things must fit, the answer is a whole number, and the rest is room left over. If you must buy enough, take one more pack when something is missing. ${EQ("L")} Never say "about right" when you can say how much is left or missing.`, t("A shelf 3 meters long holds 14 boxes of 21 centimeters. 6 centimeters are left.", "A shelf 10 feet long holds 5 boxes of 23 inches. 5 inches are left.")),
-});
-const IM = intros(); US = true; const IU = intros(); US = false;
-/** "6 in." at the end of a sentence has one period only */
-const dot = (t: string) => t.replace(/in\.\.(?=\s|$)/g, "in.");
-const neat = (q: Question): Question => ({ ...q, right: dot(q.right), wrong: q.wrong.map((w) => ({ ...w, text: dot(w.text) })) });
-const run = (us: boolean, quiz: GkChapter["quiz"]): GkChapter["quiz"] => (rnd) => { US = us; try { return quiz(rnd).map(neat); } finally { US = false; } };
 let J = 0; // small strides through the seed, as in Topic 8
-const CH = (id: string, k: keyof typeof T12): GkChapter => { J = (J % 10) + 1; return C(id, IM[k], by(J, noBan(IM[k], run(false, T12[k])))); };
-const CM2 = (id: string, k: keyof typeof T12): GkChapter => { const c = CH(id, k); return { ...c, us: { intro: IU[k], quiz: C(id, IU[k], by(J + 3, noBan(IU[k], run(true, T12[k])))).quiz } }; };
+const { CH, CU: CM2 } = builder({ T: T12, intro: INTRO12, introUS: INTRO12_US, extra: EXTRA12, third: THIRD12, stride: () => (J = (J % 10) + 1), setUS: (on) => { US = on; } });
 export const CHAPTERS: GkChapter[] = [
   CM2("12.1.1", "L1"), CM2("12.1.2", "L2"), CM2("12.2.1", "V1"), CM2("12.2.2", "V2"), CM2("12.3.1", "W1"), CM2("12.3.2", "W2"),
   CM2("12.4.1", "l1"), CM2("12.4.2", "l2"), CM2("12.5.1", "v1"), CM2("12.5.2", "v2"), CM2("12.6.1", "w1"), CM2("12.6.2", "w2"),

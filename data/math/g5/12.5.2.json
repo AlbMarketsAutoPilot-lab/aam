@@ -7,11 +7,68 @@
   "intro": [
     {
       "heading": "Volumes with a decimal point",
-      "text": "1 liter (L) = 1,000 milliliters (mL). The factor is 1,000, so the decimal point moves 3 places: left from milliliters to liters, right from liters to milliliters. Fill empty places with zeros: 7 milliliters are 0.007 liters. In stories, change everything into the small unit first, then multiply, add, or subtract. Change back at the end if the question asks for it."
+      "text": "- 1 liter (L) = 1,000 milliliters (mL)\nThe number is 1,000. So the decimal point moves 3 places: to the right from liters to milliliters, and to the left from milliliters to liters. Zeros fill the empty places.",
+      "pic": {
+        "kind": "table",
+        "head": [
+          "liters",
+          "milliliters"
+        ],
+        "rows": [
+          [
+            "1",
+            1000
+          ],
+          [
+            "2",
+            2000
+          ],
+          [
+            "3",
+            3000
+          ],
+          [
+            "4",
+            4000
+          ]
+        ],
+        "comma": true
+      }
     },
     {
-      "heading": "Example",
-      "text": "20 liters and 7 milliliters are 20.007 liters."
+      "heading": "Example 1: To the smaller unit",
+      "text": "11.06 liters: the point moves 3 places to the right, and a zero fills the last place. That is **11,060** milliliters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: To the bigger unit",
+      "text": "85 milliliters: the point moves 3 places to the left: **0.085** liter. That is less than one tenth of a liter.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Put volumes in order",
+      "text": "0.7 liter, 690 milliliters, and 0.75 liter: in milliliters they are 700, 690, and 750. So 690 milliliters is the least.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Whole bottles only",
+      "text": "11 children get 330 milliliters of water each. A bottle holds 1.2 liters. How many bottles are needed?\n1. All together: 11 × 330 = 3,630 milliliters.\n2. One bottle: 1,200 milliliters.\n3. 3 bottles hold 3,600 milliliters: 30 are missing. So you need **4** bottles.\nYou cannot buy a part of a bottle. So go up to the next whole number.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "3 liters 50 milliliters are 3.05 liters, not 3.5 liters.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Would one bottle less be enough? If yes, your answer is too great.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- 3 places to the right, or 3 places to the left.\n- Change everything into the small unit, then calculate.\n- Things you can only buy whole: go up to the next whole number.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -152,11 +209,68 @@
     "intro": [
       {
         "heading": "Volumes with a decimal point",
-        "text": "1 cup (c) = 8 fluid ounces (fl oz), 1 pint (pt) = 2 cups, 1 quart (qt) = 2 pints, 1 gallon (gal) = 4 quarts. A decimal part of a gallon is a part of 4 quarts, and a decimal part of a cup is a part of 8 fluid ounces. Multiply the decimal by that number. To go back, divide. In stories, change everything into the small unit first, then multiply, add, or subtract. Change back at the end if the question asks for it."
+        "text": "- 1 cup (c) = 8 fluid ounces (fl oz)\n- 1 pint (pt) = 2 cups\n- 1 quart (qt) = 2 pints = 4 cups\n- 1 gallon (gal) = 4 quarts = 16 cups\nA decimal part of a gallon is a part of 4 quarts, 8 pints, or 16 cups. 0.5 gallon is half of it, 0.25 gallon is a fourth, and 0.75 gallon is three fourths.",
+        "pic": {
+          "kind": "table",
+          "head": [
+            "gallons",
+            "quarts"
+          ],
+          "rows": [
+            [
+              "1",
+              4
+            ],
+            [
+              "2",
+              8
+            ],
+            [
+              "3",
+              12
+            ],
+            [
+              "4",
+              16
+            ]
+          ],
+          "comma": true
+        }
       },
       {
-        "heading": "Example",
-        "text": "20 gallons and 2 quarts are 20.5 gallons."
+        "heading": "Example 1: To the smaller unit",
+        "text": "11.75 gallons in quarts: 11 × 4 = 44, and 0.75 of 4 is 3. That is **47** quarts.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: To the bigger unit",
+        "text": "90 quarts in gallons: 22 gallons are 88 quarts. 2 quarts are left, and that is half a gallon: **22.5** gallons.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: Put volumes in order",
+        "text": "0.5 gallon, 3 pints, and 1.25 quarts: in cups they are 8, 6, and 5. So 1.25 quarts is the least.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: Whole bottles only",
+        "text": "11 children get 14 fluid ounces of water each. A bottle holds 1.25 quarts. How many bottles are needed?\n1. All together: 11 × 14 = 154 fluid ounces.\n2. One bottle: 1.25 × 32 = 40 fluid ounces.\n3. 3 bottles hold 120: too little. 4 bottles hold 160. So you need **4** bottles.\nYou cannot buy a part of a bottle. So go up to the next whole number.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "3 gallons 2 quarts are 3.5 gallons, not 3.2 gallons.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Would one bottle less be enough? If yes, your answer is too great.",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Multiply the decimal part by 4, 8, or 16.\n- Change everything into the small unit, then calculate.\n- Things you can only buy whole: go up to the next whole number.",
+        "kind": "sum"
       }
     ],
     "sets": [

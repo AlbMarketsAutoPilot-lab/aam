@@ -7,11 +7,58 @@
   "intro": [
     {
       "heading": "Cut a part into parts",
-      "text": "Cut a square into 11 columns; one column is 1/11. Now cut this column into 3 equal parts. How great is one of them? Cut all the other columns in the same way: the square has 11 times 3 parts, so 33. One part is 1/33 of the square, and 1/11 divided by 3 is 1/33. The answer is less than 1/11, because it is a part of a part. If you take 2 of these parts, you have 2/33. On a number line, divide the way from 0 to 1/11 into 3 equal hops."
+      "text": "The square is cut into 11 columns. One column is blue: it is 1/11 of the square. Now cut this column into 3 equal parts. How great is one of them?\nTo find out, cut all the other columns in the same way. Now the square has 11 × 3 = 33 equal parts. One of them is 1/33 of the square.\nSo 1/11 ÷ 3 = **1/33**. It is less than 1/11, because it is a part of a part.",
+      "pic": {
+        "kind": "fgrid",
+        "a": 1,
+        "n": 11,
+        "b": 3,
+        "m": 3
+      }
     },
     {
-      "heading": "Example",
-      "text": "1/13 divided by 2 is 1/26."
+      "heading": "Example 1: On a strip",
+      "text": "A strip has 13 equal parts, and one of them is blue. Cut the blue part into 2 pieces. 13 × 2 = 26 pieces of this size make the whole strip. So each piece is **1/26**.",
+      "kind": "example",
+      "pic": {
+        "kind": "fbar",
+        "bars": [
+          {
+            "n": 13,
+            "k": 1
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: On a number line",
+      "text": "Divide the way from 0 to 1/11 into 4 equal hops. 11 × 4 = 44 of these hops lead to 1. So each hop is 1/44 long.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Take more than one piece",
+      "text": "A column of 1/11 is cut into 6 equal parts, and you color 4 of them red. Each part is 1/66 of the square. 4 parts are 4/66 = **2/33**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Two columns, two kinds of parts",
+      "text": "A square has 11 equal columns. The first column is cut into 2 equal parts, and the second one into 3 equal parts. You color one part of each column. What part of the square is that?\n1. First column: 1/11 ÷ 2 = 1/22.\n2. Second column: 1/11 ÷ 3 = 1/33.\n3. Together: 1/22 + 1/33 = 3/66 + 2/66 = **5/66**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not add: 1/11 cut into 3 parts is not 1/14. Every one of the 11 columns has 3 parts, so you must multiply.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Is your answer smaller than the part you started with? And do 3 pieces make the column again? 3 × 1/33 = 3/33 = 1/11.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Unit fraction ÷ whole number: cut a part into equal parts.\n- Cut the other parts in the same way, and count the pieces in the whole.\n- More pieces means smaller pieces.",
+      "kind": "sum"
     }
   ],
   "sets": [

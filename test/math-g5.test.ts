@@ -20,6 +20,10 @@ import { checkExtra5 } from "./g5/extra05";
 import { checkExtra6 } from "./g5/extra06";
 import { checkExtra7 } from "./g5/extra07";
 import { checkExtra8 } from "./g5/extra08";
+import { checkExtra9 } from "./g5/extra09";
+import { checkExtra10 } from "./g5/extra10";
+import { checkExtra11 } from "./g5/extra11";
+import { checkExtra12 } from "./g5/extra12";
 import ch113 from "../data/math/g5/1.1.3.json";
 import { mtExtra, mtThird } from "../src/math/g5/extra01";
 import { checkT2 } from "./g5/check02";
@@ -136,7 +140,7 @@ describe("Grade 5 chapters", () => {
   }, 7_200_000); // the full check (MATH_ALL=1) takes 25 to 45 minutes per grade
 
   it("the extra hard question and the levels' own third ones: 4 different answers, one right (worked out again)", () => {
-    const EXTRA: Record<string, ((q: Question, id: string) => boolean) | undefined> = { "1": checkExtra1, "2": checkExtra2, "3": checkExtra3, "4": checkExtra4, "5": checkExtra5, "6": checkExtra6, "7": checkExtra7, "8": checkExtra8 };
+    const EXTRA: Record<string, ((q: Question, id: string) => boolean) | undefined> = { "1": checkExtra1, "2": checkExtra2, "3": checkExtra3, "4": checkExtra4, "5": checkExtra5, "6": checkExtra6, "7": checkExtra7, "8": checkExtra8, "9": checkExtra9, "10": checkExtra10, "11": checkExtra11, "12": checkExtra12 };
     // 1.1.3 has its own maker outside G5; its extra and third questions are checked here all the same
     const own113 = { id: "g5-1.1.3", us: undefined, intro: ch113.intro, extra: mtExtra, third: mtThird };
     for (const c of [...CHECKED, own113]) {

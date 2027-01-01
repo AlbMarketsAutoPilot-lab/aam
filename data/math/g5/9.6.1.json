@@ -6,12 +6,50 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Two kinds of division",
-      "text": "Look at what is divided. If whole squares are divided into small parts, you count parts: 3 divided by 1/22 is 66. If one column is divided, you look for the size of a part: 1/11 divided by 2 is 1/22 of the square. The first answer is greater than 1, the second is less than 1. The area of a rectangle also leads to a division: the area divided by one side gives the other side. An area of 2 and a side of 1/11 give a side of 22."
+      "heading": "Two kinds of division in one square",
+      "text": "Look at what is divided.\n- Whole squares are divided into small parts. You **count** parts: how many?\n- One blue column is divided into small parts. You look for the **size** of a part: how great?\nIn this square 11 columns and 2 rows make 22 small parts.\n3 such squares have 3 ÷ 1/22 = 66 small parts. And one small part of the blue column is 1/11 ÷ 2 = 1/22 of the square.",
+      "pic": {
+        "kind": "fgrid",
+        "a": 1,
+        "n": 11,
+        "b": 2,
+        "m": 2
+      }
     },
     {
-      "heading": "Example",
-      "text": "1/13 divided by 3 is 1/39, and 3 divided by 1/13 is 39."
+      "heading": "Example 1: Greater than 1 or less than 1?",
+      "text": "3 ÷ 1/13 = **39**, because 13 thirteenths fit into every whole. 1/13 ÷ 3 = **1/39**, because one thirteenth is cut again. The same numbers, but a very different answer.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Area and side",
+      "text": "Area = length × width. So area ÷ width = length.\nA strip has an area of 2 square units and a width of 1/11 unit. Its length is 2 ÷ 1/11 = **22** units. It is long and thin.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The area is a unit fraction",
+      "text": "Another strip has an area of 1/14 square unit and a length of 4 units. Its width is 1/14 ÷ 4 = 1/56 unit.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Two strips with the same length",
+      "text": "Strip A has an area of 3 square units and is 1/11 unit wide. Strip B is as long as strip A, but its area is only 1/2 square unit. How wide is strip B?\n1. Length of strip A: 3 ÷ 1/11 = 33 units.\n2. Strip B is 33 units long, too.\n3. Width of strip B: 1/2 ÷ 33 = **1/66** unit.\nHere both kinds of division are in one story.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Always ask what is divided. It comes first in the division: 3 ÷ 1/22 starts with 3 squares, 1/22 ÷ 3 starts with one small part.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Check an area with a multiplication: 22 × 1/11 = 2.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Whole ÷ unit fraction: many parts, greater than 1.\n- Unit fraction ÷ whole: a tiny part, less than 1.\n- Area ÷ one side = the other side.",
+      "kind": "sum"
     }
   ],
   "sets": [

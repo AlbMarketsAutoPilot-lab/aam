@@ -6,12 +6,73 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "What is a frequency?",
-      "text": "A frequency table has two rows. The first row shows a number, and the row under it shows its frequency: how many times this number comes. If 14 is in the row \"Apples\" and 20 is its frequency, then 20 trees have 14 apples each. Do not mix up the two rows! The most frequent number has the greatest frequency. Add all the frequencies to find how many trees there are. Multiply a number by its frequency to find how many apples these trees have together. If a frequency is missing, work backward: subtract from the sum, or divide."
+      "heading": "How often? That is the frequency",
+      "text": "A frequency table says how often something comes. In the first row is the number, and next to it is its frequency.\nLook at the table. Under 12 is the frequency 14: 14 boxes have 12 crayons each.\nNow there are two kinds of numbers. Always ask: is this a number of crayons, or a number of boxes?",
+      "pic": {
+        "kind": "freq",
+        "head": [
+          "Crayons",
+          "Frequency"
+        ],
+        "rows": [
+          [
+            "12",
+            14
+          ],
+          [
+            "13",
+            16
+          ],
+          [
+            "14",
+            15
+          ],
+          [
+            "15",
+            13
+          ]
+        ]
+      }
     },
     {
-      "heading": "Example",
-      "text": "Under 15 the frequency is 20: 20 trees with 15 apples each have 300 apples."
+      "heading": "Example 1: The most frequent number",
+      "text": "The greatest frequency is 16. It belongs to 13 crayons. So **13** is the most frequent number of crayons. The answer is 13, not 16.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Compare",
+      "text": "How many more boxes have 13 crayons than 15 crayons? Compare the frequencies: 16 − 13 = 3 boxes.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: All the crayons of one kind",
+      "text": "How many crayons are in all the boxes with 12 crayons? 14 boxes with 12 each: 14 × 12 = **168** crayons.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A frequency is missing",
+      "text": "All the frequencies together make the number of all boxes. If there are 60 boxes, and the other frequencies make 43, then the missing one is 60 − 43 = **17**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: From the frequency to the things",
+      "text": "There are 50 boxes in all. The frequency of 14 crayons is missing, and the others make 35. How many crayons are in all the boxes with 14 crayons?\n1. The missing frequency: 50 − 35 = 15 boxes.\n2. Each of them has 14 crayons: 15 × 14 = **210** crayons.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The greatest number in the table is not the most frequent one. Look at the frequencies to find what comes most often.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Read your answer with its word: \"13 crayons\", \"16 boxes\". Does it fit the question?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Frequency = how many times.\n- Add all frequencies: how many groups there are.\n- Frequency × number = how many things in these groups.",
+      "kind": "sum"
     }
   ],
   "sets": [

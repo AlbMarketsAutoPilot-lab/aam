@@ -7,11 +7,118 @@
   "intro": [
     {
       "heading": "Count layer by layer",
-      "text": "Some figures are not prisms: they look like stairs or towers. Their volume is still the number of unit cubes. Go layer by layer, from the bottom to the top. Under every cube you see there are cubes down to the ground, so every column has a cube in the bottom layer. Add the layers. To find how many cubes are missing for a full prism, work out the prism and subtract the figure. A tunnel or a hole works the same way: the full prism minus the cubes taken out. Taking cubes out never changes the others."
+      "text": "Some figures are not prisms. They look like stairs or towers. Their volume is still the number of unit cubes.\nThere are no gaps under the cubes. So below every cube you see there are more cubes, down to the ground.\nCount these stairs from the bottom:\n1. Bottom layer: 8 cubes.\n2. Second layer: 4 cubes.\n3. Third layer: 2 cubes.\nTogether: 8 + 4 + 2 = **14** cubic units.",
+      "pic": {
+        "kind": "build",
+        "cells": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            2,
+            1,
+            0
+          ],
+          [
+            3,
+            1,
+            0
+          ]
+        ],
+        "mid": true
+      }
     },
     {
-      "heading": "Example",
-      "text": "Layers of 200, 150, and 50 cubes: the figure has a volume of 400 cubic units."
+      "heading": "Example 1: Count by columns",
+      "text": "You can also look at the columns from above. Each row of the stairs has columns with 3, 2, 1 and 1 cube: 7 cubes. There are 2 rows: 2 × 7 = 14. The same number again!",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Fill it up",
+      "text": "How many more cubes make a full prism, 4 long, 2 wide and 3 tall? The full prism has 4 × 2 × 3 = 24 cubes. 24 − 14 = **10** cubes are missing.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Take something out",
+      "text": "A block is 10 cubes long, 6 wide and 8 tall. A tunnel 2 wide and 3 tall goes through the whole length.\nBlock: 10 × 6 × 8 = 480. Tunnel: 10 × 2 × 3 = 60. What is left: 480 − 60 = **420** cubic units.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: One more cube on every column",
+      "text": "Put 1 more cube on top of every column of the stairs. What is the new volume?\n1. How many columns are there? As many as there are cubes in the bottom layer: 8.\n2. Each column gets 1 cube: 14 + 8 = **22** cubic units.\nThe stairs keep their form. They are only 1 cube taller everywhere.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not count only the cubes you can see. A tall column in the back hides nothing, but it stands on cubes that you must count.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "The volume must be less than the full prism around the figure.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Go layer by layer, from the bottom to the top.\n- Every column has one cube in the bottom layer.\n- Missing cubes = full prism − figure.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -21,22 +128,22 @@
           "level": "easy",
           "points": 1,
           "question": "What is the volume of this figure made of unit cubes, in cubic units? There are no gaps under the cubes.",
-          "answer": "7",
+          "answer": "13",
           "wrong": [
             {
-              "option": "12",
-              "text": "That is a full prism around the figure. Count by layers from the bottom: 3 + 2 + 2 = 7."
-            },
-            {
               "option": "9",
-              "text": "That counts the second layer twice. Count by layers from the bottom: 3 + 2 + 2 = 7."
+              "text": "That counts only the cubes that show. Count by layers from the bottom: 6 + 5 + 2 = 13."
             },
             {
-              "option": "8",
-              "text": "That is 1 too much. Count by layers from the bottom: 3 + 2 + 2 = 7."
+              "option": "6",
+              "text": "That is the bottom layer only. Count by layers from the bottom: 6 + 5 + 2 = 13."
+            },
+            {
+              "option": "18",
+              "text": "That is a full prism around the figure. Count by layers from the bottom: 6 + 5 + 2 = 13."
             }
           ],
-          "right": "7. Count by layers from the bottom: 3 + 2 + 2 = 7.",
+          "right": "13. Count by layers from the bottom: 6 + 5 + 2 = 13.",
           "shuffle": true,
           "pic": {
             "kind": "build",
@@ -48,6 +155,26 @@
               ],
               [
                 0,
+                0,
+                1
+              ],
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                1
+              ],
+              [
+                2,
+                0,
+                0
+              ],
+              [
+                0,
                 1,
                 0
               ],
@@ -75,6 +202,16 @@
                 1,
                 1,
                 2
+              ],
+              [
+                2,
+                1,
+                0
+              ],
+              [
+                2,
+                1,
+                1
               ]
             ],
             "mid": true
@@ -83,146 +220,23 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "There are no gaps under these unit cubes. How many are in the bottom layer?",
-          "answer": "7",
+          "question": "There are no gaps under these unit cubes. How many are in the second layer from the bottom?",
+          "answer": "4",
           "wrong": [
             {
-              "option": "6",
-              "text": "That is the second layer. Every column has one cube in the bottom layer, also the tall ones: 7."
+              "option": "3",
+              "text": "That is 1 too little. Every column 2 or more cubes tall has one cube in the second layer: 4."
             },
             {
-              "option": "1",
-              "text": "Those are the cubes with nothing on top of them. Every column has one cube in the bottom layer, also the tall ones: 7."
+              "option": "8",
+              "text": "That is the bottom layer. Every column 2 or more cubes tall has one cube in the second layer: 4."
             },
-            {
-              "option": "19",
-              "text": "That is the whole figure. Every column has one cube in the bottom layer, also the tall ones: 7."
-            }
-          ],
-          "right": "7. Every column has one cube in the bottom layer, also the tall ones: 7.",
-          "shuffle": true,
-          "pic": {
-            "kind": "build",
-            "cells": [
-              [
-                0,
-                0,
-                0
-              ],
-              [
-                0,
-                0,
-                1
-              ],
-              [
-                0,
-                0,
-                2
-              ],
-              [
-                1,
-                0,
-                0
-              ],
-              [
-                1,
-                0,
-                1
-              ],
-              [
-                1,
-                0,
-                2
-              ],
-              [
-                0,
-                1,
-                0
-              ],
-              [
-                0,
-                1,
-                1
-              ],
-              [
-                0,
-                1,
-                2
-              ],
-              [
-                1,
-                1,
-                0
-              ],
-              [
-                1,
-                1,
-                1
-              ],
-              [
-                1,
-                1,
-                2
-              ],
-              [
-                0,
-                2,
-                0
-              ],
-              [
-                0,
-                2,
-                1
-              ],
-              [
-                0,
-                2,
-                2
-              ],
-              [
-                1,
-                2,
-                0
-              ],
-              [
-                1,
-                2,
-                1
-              ],
-              [
-                1,
-                2,
-                2
-              ],
-              [
-                2,
-                2,
-                0
-              ]
-            ],
-            "mid": true
-          }
-        },
-        {
-          "level": "medium",
-          "points": 3,
-          "question": "What is the volume of this figure made of unit cubes, in cubic units? There are no gaps under the cubes.",
-          "answer": "14",
-          "wrong": [
             {
               "option": "12",
-              "text": "That counts only the cubes that show. Count by layers from the bottom: 5 + 5 + 4 = 14."
-            },
-            {
-              "option": "27",
-              "text": "That is a full prism around the figure. Count by layers from the bottom: 5 + 5 + 4 = 14."
-            },
-            {
-              "option": "19",
-              "text": "That counts the second layer twice. Count by layers from the bottom: 5 + 5 + 4 = 14."
+              "text": "That is the whole figure. Every column 2 or more cubes tall has one cube in the second layer: 4."
             }
           ],
-          "right": "14. Count by layers from the bottom: 5 + 5 + 4 = 14.",
+          "right": "4. Every column 2 or more cubes tall has one cube in the second layer: 4.",
           "shuffle": true,
           "pic": {
             "kind": "build",
@@ -238,109 +252,6 @@
                 1
               ],
               [
-                0,
-                1,
-                0
-              ],
-              [
-                0,
-                1,
-                1
-              ],
-              [
-                0,
-                1,
-                2
-              ],
-              [
-                0,
-                2,
-                0
-              ],
-              [
-                0,
-                2,
-                1
-              ],
-              [
-                0,
-                2,
-                2
-              ],
-              [
-                1,
-                2,
-                0
-              ],
-              [
-                1,
-                2,
-                1
-              ],
-              [
-                1,
-                2,
-                2
-              ],
-              [
-                2,
-                2,
-                0
-              ],
-              [
-                2,
-                2,
-                1
-              ],
-              [
-                2,
-                2,
-                2
-              ]
-            ],
-            "mid": true
-          }
-        },
-        {
-          "level": "medium",
-          "points": 3,
-          "question": "There are no gaps under these unit cubes. Kai glues 3 such figures together. What is the new volume, in cubic units?",
-          "answer": "96",
-          "wrong": [
-            {
-              "option": "32",
-              "text": "That is one figure only. Count by layers from the bottom: 12 + 11 + 9 = 32. 3 figures: 32 × 3 = 96."
-            },
-            {
-              "option": "35",
-              "text": "That adds 3; there are 3 figures of 32 cubes. Count by layers from the bottom: 12 + 11 + 9 = 32. 3 figures: 32 × 3 = 96."
-            },
-            {
-              "option": "97",
-              "text": "That is 1 too much. Count by layers from the bottom: 12 + 11 + 9 = 32. 3 figures: 32 × 3 = 96."
-            }
-          ],
-          "right": "96. Count by layers from the bottom: 12 + 11 + 9 = 32. 3 figures: 32 × 3 = 96.",
-          "shuffle": true,
-          "pic": {
-            "kind": "build",
-            "cells": [
-              [
-                0,
-                0,
-                0
-              ],
-              [
-                0,
-                0,
-                1
-              ],
-              [
-                0,
-                0,
-                2
-              ],
-              [
                 1,
                 0,
                 0
@@ -351,29 +262,220 @@
                 1
               ],
               [
-                1,
-                0,
-                2
-              ],
-              [
                 2,
                 0,
                 0
-              ],
-              [
-                2,
-                0,
-                1
-              ],
-              [
-                2,
-                0,
-                2
               ],
               [
                 3,
                 0,
                 0
+              ],
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                0
+              ],
+              [
+                1,
+                1,
+                1
+              ],
+              [
+                2,
+                1,
+                0
+              ],
+              [
+                3,
+                1,
+                0
+              ]
+            ],
+            "mid": true
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "This figure is built of unit cubes. There are no gaps under the cubes. What is its volume, in cubic units?",
+          "answer": "16",
+          "wrong": [
+            {
+              "option": "11",
+              "text": "That counts only the cubes that show. Count by layers from the bottom: 10 + 6 = 16."
+            },
+            {
+              "option": "10",
+              "text": "That is the bottom layer only. Count by layers from the bottom: 10 + 6 = 16."
+            },
+            {
+              "option": "24",
+              "text": "That is a full prism around the figure. Count by layers from the bottom: 10 + 6 = 16."
+            }
+          ],
+          "right": "16. Count by layers from the bottom: 10 + 6 = 16.",
+          "shuffle": true,
+          "pic": {
+            "kind": "build",
+            "cells": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                0
+              ],
+              [
+                1,
+                1,
+                1
+              ],
+              [
+                2,
+                1,
+                0
+              ],
+              [
+                3,
+                1,
+                0
+              ],
+              [
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                2,
+                1
+              ],
+              [
+                1,
+                2,
+                0
+              ],
+              [
+                1,
+                2,
+                1
+              ],
+              [
+                2,
+                2,
+                0
+              ],
+              [
+                2,
+                2,
+                1
+              ],
+              [
+                3,
+                2,
+                0
+              ],
+              [
+                3,
+                2,
+                1
+              ]
+            ],
+            "mid": true
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "There are no gaps under these unit cubes. Tao glues 4 such figures together. What is the new volume, in cubic units?",
+          "answer": "120",
+          "wrong": [
+            {
+              "option": "130",
+              "text": "That is 10 too much. Count by layers from the bottom: 12 + 12 + 6 = 30. 4 figures: 30 × 4 = 120."
+            },
+            {
+              "option": "140",
+              "text": "That is 20 too much. Count by layers from the bottom: 12 + 12 + 6 = 30. 4 figures: 30 × 4 = 120."
+            },
+            {
+              "option": "150",
+              "text": "That is 30 too much. Count by layers from the bottom: 12 + 12 + 6 = 30. 4 figures: 30 × 4 = 120."
+            }
+          ],
+          "right": "120. Count by layers from the bottom: 12 + 12 + 6 = 30. 4 figures: 30 × 4 = 120.",
+          "shuffle": true,
+          "pic": {
+            "kind": "build",
+            "cells": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                1
+              ],
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                1
+              ],
+              [
+                2,
+                0,
+                0
+              ],
+              [
+                2,
+                0,
+                1
+              ],
+              [
+                3,
+                0,
+                0
+              ],
+              [
+                3,
+                0,
+                1
               ],
               [
                 0,
@@ -492,23 +594,23 @@
         {
           "level": "hard",
           "points": 6,
-          "question": "There are no gaps under these unit cubes. How many more make a full prism 4 cubes long, 3 wide, and 3 tall?",
+          "question": "There are no gaps under these unit cubes. How many more make a full prism 4 cubes long, 3 wide, and 4 tall?",
           "answer": "6",
           "wrong": [
             {
-              "option": "4",
-              "text": "That finishes the top layer only. The prism has 4 × 3 × 3 = 36 cubes. Count by layers from the bottom: 11 + 11 + 8 = 30. 36 − 30 = 6."
+              "option": "3",
+              "text": "That finishes the top layer only. The prism has 4 × 3 × 4 = 48 cubes. Count by layers from the bottom: 12 + 12 + 9 + 9 = 42. 48 − 42 = 6."
             },
             {
               "option": "5",
-              "text": "That is 1 too little. The prism has 4 × 3 × 3 = 36 cubes. Count by layers from the bottom: 11 + 11 + 8 = 30. 36 − 30 = 6."
+              "text": "That is 1 too little. The prism has 4 × 3 × 4 = 48 cubes. Count by layers from the bottom: 12 + 12 + 9 + 9 = 42. 48 − 42 = 6."
             },
             {
-              "option": "3",
-              "text": "That is 3 too little. The prism has 4 × 3 × 3 = 36 cubes. Count by layers from the bottom: 11 + 11 + 8 = 30. 36 − 30 = 6."
+              "option": "48",
+              "text": "That is the full prism; some cubes are there already. The prism has 4 × 3 × 4 = 48 cubes. Count by layers from the bottom: 12 + 12 + 9 + 9 = 42. 48 − 42 = 6."
             }
           ],
-          "right": "6. The prism has 4 × 3 × 3 = 36 cubes. Count by layers from the bottom: 11 + 11 + 8 = 30. 36 − 30 = 6.",
+          "right": "6. The prism has 4 × 3 × 4 = 48 cubes. Count by layers from the bottom: 12 + 12 + 9 + 9 = 42. 48 − 42 = 6.",
           "shuffle": true,
           "pic": {
             "kind": "build",
@@ -524,6 +626,16 @@
                 1
               ],
               [
+                0,
+                0,
+                2
+              ],
+              [
+                0,
+                0,
+                3
+              ],
+              [
                 1,
                 0,
                 0
@@ -534,12 +646,42 @@
                 1
               ],
               [
+                1,
+                0,
+                2
+              ],
+              [
+                1,
+                0,
+                3
+              ],
+              [
                 2,
                 0,
                 0
               ],
               [
                 2,
+                0,
+                1
+              ],
+              [
+                2,
+                0,
+                2
+              ],
+              [
+                2,
+                0,
+                3
+              ],
+              [
+                3,
+                0,
+                0
+              ],
+              [
+                3,
                 0,
                 1
               ],
@@ -559,6 +701,11 @@
                 2
               ],
               [
+                0,
+                1,
+                3
+              ],
+              [
                 1,
                 1,
                 0
@@ -574,6 +721,11 @@
                 2
               ],
               [
+                1,
+                1,
+                3
+              ],
+              [
                 2,
                 1,
                 0
@@ -587,6 +739,11 @@
                 2,
                 1,
                 2
+              ],
+              [
+                2,
+                1,
+                3
               ],
               [
                 3,
@@ -599,11 +756,6 @@
                 1
               ],
               [
-                3,
-                1,
-                2
-              ],
-              [
                 0,
                 2,
                 0
@@ -619,6 +771,11 @@
                 2
               ],
               [
+                0,
+                2,
+                3
+              ],
+              [
                 1,
                 2,
                 0
@@ -634,6 +791,11 @@
                 2
               ],
               [
+                1,
+                2,
+                3
+              ],
+              [
                 2,
                 2,
                 0
@@ -649,6 +811,11 @@
                 2
               ],
               [
+                2,
+                2,
+                3
+              ],
+              [
                 3,
                 2,
                 0
@@ -657,11 +824,6 @@
                 3,
                 2,
                 1
-              ],
-              [
-                3,
-                2,
-                2
               ]
             ],
             "mid": true
@@ -670,23 +832,23 @@
         {
           "level": "hard",
           "points": 6,
-          "question": "A prism of unit cubes is 5 cubes long, 4 cubes wide, and 5 cubes tall. The cube at each of its corners is taken away. What volume is left, in cubic units?",
-          "answer": "92",
+          "question": "A prism of unit cubes is 8 cubes long, 7 cubes wide, and 4 cubes tall. A tunnel 2 cubes wide and 3 cubes tall goes through its whole length. What volume is left, in cubic units?",
+          "answer": "176",
           "wrong": [
             {
-              "option": "88",
-              "text": "A prism has 12 edges, but 8 corners. The prism has 5 × 4 × 5 = 100 cubes and 8 corners: 100 − 8 = 92."
+              "option": "48",
+              "text": "That is the volume of the tunnel. The prism has 8 × 7 × 4 = 224 cubes, the tunnel 2 × 3 × 8 = 48: 224 − 48 = 176."
             },
             {
-              "option": "100",
-              "text": "That is the full prism. The prism has 5 × 4 × 5 = 100 cubes and 8 corners: 100 − 8 = 92."
+              "option": "166",
+              "text": "That is 10 too little. The prism has 8 × 7 × 4 = 224 cubes, the tunnel 2 × 3 × 8 = 48: 224 − 48 = 176."
             },
             {
-              "option": "96",
-              "text": "A prism has 8 corners: 4 at the top and 4 at the bottom. The prism has 5 × 4 × 5 = 100 cubes and 8 corners: 100 − 8 = 92."
+              "option": "156",
+              "text": "That is 20 too little. The prism has 8 × 7 × 4 = 224 cubes, the tunnel 2 × 3 × 8 = 48: 224 − 48 = 176."
             }
           ],
-          "right": "92. The prism has 5 × 4 × 5 = 100 cubes and 8 corners: 100 − 8 = 92.",
+          "right": "176. The prism has 8 × 7 × 4 = 224 cubes, the tunnel 2 × 3 × 8 = 48: 224 − 48 = 176.",
           "shuffle": true
         }
       ]

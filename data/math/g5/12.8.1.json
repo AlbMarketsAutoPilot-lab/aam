@@ -7,11 +7,68 @@
   "intro": [
     {
       "heading": "Change, then solve",
-      "text": "Long stories mix units. Read the end first: which unit does the question ask for? Write down what you know, and change the units so that they match. 1 kilometer (km) = 1,000 meters (m), 1 meter = 100 centimeters (cm), 1 centimeter = 10 millimeters (mm). 1 kilogram (kg) = 1,000 grams (g), 1 gram = 1,000 milligrams (mg). Then go step by step: multiply for equal groups, add the parts, subtract what is used, and divide to share or to count how many fit. Work in the small unit as long as you can: the numbers stay whole."
+      "text": "Long stories mix their units. Here is a plan:\n1. Read the end. Which unit does the question ask for?\n2. Write down what you know, with its units.\n3. Change the units so that they match.\n4. Calculate step by step.",
+      "pic": {
+        "kind": "table",
+        "head": [
+          "kilograms",
+          "grams"
+        ],
+        "rows": [
+          [
+            "1",
+            1000
+          ],
+          [
+            "2",
+            2000
+          ],
+          [
+            "3",
+            3000
+          ],
+          [
+            "4",
+            4000
+          ]
+        ],
+        "comma": true
+      }
     },
     {
-      "heading": "Example",
-      "text": "40 pieces of 50 centimeters are 2,000 centimeters, or 20 meters."
+      "heading": "Example 1: A price for a part",
+      "text": "Nuts cost $22 for each kilogram. You buy 1,500 grams. That is 1 1/2 kilograms: 22 + 11 = **33** dollars.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Equal pieces",
+      "text": "41 pieces of 55 centimeters are 41 × 55 = 2,255 centimeters, or 22 meters 55 centimeters.\nWork in the small unit as long as you can. Then the numbers stay whole.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: How long does it take?",
+      "text": "A turtle walks 4 meters each minute. How long does it need for 220 meters, there and back? There and back: 440 meters. 440 ÷ 4 = **110** minutes.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Buy whole cans",
+      "text": "11 chairs need 300 milliliters of paint each. A can holds 1 liter and costs $13. How much does the paint cost?\n1. All the chairs: 11 × 300 = 3,300 milliliters.\n2. 3 cans hold 3,000 milliliters: too little. So 4 cans are needed.\n3. 4 × 13 = **52** dollars.\nYou must pay for the whole can, also when some paint is left over.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not round up for each chair. Add all the paint first, because one can is used for several chairs.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Read the question once more. Is your answer dollars, minutes, or grams?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Same unit first, then calculate.\n- \"There and back\" is two times the way.\n- Whole cans: go up to the next whole number, then multiply by the price.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -155,11 +212,68 @@
     "intro": [
       {
         "heading": "Change, then solve",
-        "text": "Long stories mix units. Read the end first: which unit does the question ask for? Write down what you know, and change the units so that they match. 1 foot (ft) = 12 inches (in.), 1 yard (yd) = 3 feet, 1 mile (mi) = 1,760 yards = 5,280 feet. 1 pound (lb) = 16 ounces (oz), 1 ton (T) = 2,000 pounds. Then go step by step: multiply for equal groups, add the parts, subtract what is used, and divide to share or to count how many fit. Work in the small unit as long as you can: the numbers stay whole."
+        "text": "Long stories mix their units. Here is a plan:\n1. Read the end. Which unit does the question ask for?\n2. Write down what you know, with its units.\n3. Change the units so that they match.\n4. Calculate step by step.",
+        "pic": {
+          "kind": "table",
+          "head": [
+            "pounds",
+            "ounces"
+          ],
+          "rows": [
+            [
+              "1",
+              16
+            ],
+            [
+              "2",
+              32
+            ],
+            [
+              "3",
+              48
+            ],
+            [
+              "4",
+              64
+            ]
+          ],
+          "comma": true
+        }
       },
       {
-        "heading": "Example",
-        "text": "40 pieces of 18 inches are 720 inches, or 20 yards."
+        "heading": "Example 1: A price for a part",
+        "text": "Nuts cost $22 for each pound. You buy 24 ounces. That is 1 1/2 pounds: 22 + 11 = **33** dollars.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: Equal pieces",
+        "text": "41 pieces of 14 inches are 41 × 14 = 574 inches, or 47 feet 10 inches.\nWork in the small unit as long as you can. Then the numbers stay whole.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: How long does it take?",
+        "text": "A turtle walks 4 yards each minute. How long does it need for 220 yards, there and back? There and back: 440 yards. 440 ÷ 4 = **110** minutes.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: Buy whole cans",
+        "text": "11 chairs need 2 cups of paint each. A can holds 1 gallon and costs $26. How much does the paint cost?\n1. All the chairs: 11 × 2 = 22 cups.\n2. 1 can holds 16 cups: too little. So 2 cans are needed.\n3. 2 × 26 = **52** dollars.\nYou must pay for the whole can, also when some paint is left over.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "Do not round up for each chair. Add all the paint first, because one can is used for several chairs.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Read the question once more. Is your answer dollars, minutes, or ounces?",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Same unit first, then calculate.\n- \"There and back\" is two times the way.\n- Whole cans: go up to the next whole number, then multiply by the price.",
+        "kind": "sum"
       }
     ],
     "sets": [

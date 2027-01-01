@@ -6,12 +6,65 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Each X is one group",
-      "text": "In this line plot each X stands for one crate, and the number under it tells how many melons are in the crate. 3 X's over 11 mean 3 crates with 11 melons each, so 33 melons, not 3. For all the melons, do this for every mark and add. \"At least 12\" means 12 or more, \"at most 12\" means 12 or fewer; \"more than\" and \"fewer than\" leave out the number itself. For a fraction of the crates, the denominator is the number of all X's. To give every crate the same number, find all the melons first, then divide by the number of crates."
+      "heading": "One X is one whole group",
+      "text": "The line plot shows the apples in each basket. One X is not one apple. It is one basket.\n- 3 X's over 14 mean: 3 baskets have 14 apples each.\n- To find the number of baskets, count the X's.\n- To find the number of apples, multiply: 3 × 14 = **42** apples in these baskets.",
+      "pic": {
+        "kind": "flplot",
+        "q": 1,
+        "from": 12,
+        "to": 17,
+        "xs": [
+          0,
+          0,
+          3,
+          2,
+          0,
+          1
+        ],
+        "w": "apples",
+        "of": "baskets",
+        "flat": true
+      }
     },
     {
-      "heading": "Example",
-      "text": "2 X's over 11 and 1 X over 14: 36 melons in 3 crates, or 12 in each if they are shared equally."
+      "heading": "Example 1: All the apples",
+      "text": "There are 3 baskets with 14 apples, 2 baskets with 15 and 1 basket with 17.\n3 × 14 + 2 × 15 + 1 × 17 = 42 + 30 + 17 = **89** apples.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: At least, at most",
+      "text": "\"At least 15\" means 15 or more: 15 counts. That is 2 + 1 = 3 baskets. \"More than 15\" does not count 15: only 1 basket.\n\"At most 15\" means 15 or less. \"Fewer than 15\" does not count 15.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: What part of the baskets?",
+      "text": "There are 6 baskets, and 3 of them have 14 apples: 3/6, or one half of the baskets.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: The same number in each",
+      "text": "4 baskets have 12, 12, 16 and 20 apples. You move apples until all have the same number. 12 + 12 + 16 + 20 = 60, and 60 ÷ 4 = **15** apples in each.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Something is taken out",
+      "text": "You take 2 apples out of every basket with more than 14 apples. How many apples are left in all the baskets?\n1. All the apples: 89.\n2. Baskets with more than 14 apples: 2 + 1 = 3.\n3. Taken out: 3 × 2 = 6 apples.\n4. Left: 89 − 6 = **83** apples.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not add 14 + 15 + 17. That is as if there were only one basket of each kind.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "How many X's are there? How many things? The number of things must be much greater when the groups are big.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Count the X's: how many groups.\n- X's × number below: how many things.\n- Look at the words \"at least\", \"at most\", \"more than\" and \"fewer than\".",
+      "kind": "sum"
     }
   ],
   "sets": [

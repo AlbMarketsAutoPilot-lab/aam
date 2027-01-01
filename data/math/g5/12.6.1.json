@@ -7,11 +7,68 @@
   "intro": [
     {
       "heading": "Grams by the thousand",
-      "text": "1 kilogram (kg) = 1,000 grams (g), 1 gram = 1,000 milligrams (mg). A thousand is ten to the third power, so from kilograms to grams you multiply by that power, and from grams to kilograms you divide by it. A bigger unit means a smaller number. If you add two amounts, use the same unit for both. To see between which whole numbers an amount lies, change both numbers into the small unit."
+      "text": "- 1 kilogram (kg) = 1,000 grams (g)\n- 1 gram = 1,000 milligrams (mg)\nBoth steps are 1,000, and 1,000 is 10³. So kilograms to grams is × 10³, and grams to kilograms is ÷ 10³.",
+      "pic": {
+        "kind": "table",
+        "head": [
+          "kilograms",
+          "grams"
+        ],
+        "rows": [
+          [
+            "1",
+            1000
+          ],
+          [
+            "2",
+            2000
+          ],
+          [
+            "3",
+            3000
+          ],
+          [
+            "4",
+            4000
+          ]
+        ],
+        "comma": true
+      }
     },
     {
-      "heading": "Example",
-      "text": "300 kilograms are 300,000 grams."
+      "heading": "Example 1: With an exponent",
+      "text": "109 kilograms: 109 × 10³ = **109,000** grams.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Add, then change",
+      "text": "Two sacks have masses of 48,600 and 53,400 grams. 48,600 + 53,400 = 102,000, and that is **102** kilograms.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: What is missing?",
+      "text": "You need 13 kilograms of flour and have 11 kilograms 150 grams. 850 grams are missing to 12 kilograms, and then 1 kilogram more: **1,850** grams.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: How many times as heavy?",
+      "text": "A watermelon is 10 times as heavy as a lemon. Together they have a mass of 1 kilogram 430 grams. What is the mass of the watermelon?\n1. Think of equal parts. The lemon is 1 part, and the watermelon is 10 parts. Together: 11 parts.\n2. 1,430 ÷ 11 = 130 grams is one part.\n3. The watermelon: 10 × 130 = **1,300** grams.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "\"10 times as heavy\" makes 11 parts together, not 10. Do not forget the small thing.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Add both things again. Do you get the amount in the story?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- To a bigger unit: divide. To a smaller unit: multiply.\n- Same unit first, then add or subtract.\n- \"Times as heavy\": count the equal parts.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -152,11 +209,68 @@
     "intro": [
       {
         "heading": "Ounces, pounds, tons",
-        "text": "1 pound (lb) = 16 ounces (oz), 1 ton (T) = 2,000 pounds. From tons to ounces there are two steps: multiply by 2,000 to get pounds, then by 16 to get ounces. To go back, divide. A bigger unit means a smaller number. If you add two amounts, use the same unit for both. To see between which whole numbers an amount lies, change both numbers into the small unit."
+        "text": "- 1 pound (lb) = 16 ounces (oz)\n- 1 ton (T) = 2,000 pounds\nFrom tons to ounces there are two steps: tons to pounds (× 2,000), then pounds to ounces (× 16). On the way back, divide two times.",
+        "pic": {
+          "kind": "table",
+          "head": [
+            "pounds",
+            "ounces"
+          ],
+          "rows": [
+            [
+              "1",
+              16
+            ],
+            [
+              "2",
+              32
+            ],
+            [
+              "3",
+              48
+            ],
+            [
+              "4",
+              64
+            ]
+          ],
+          "comma": true
+        }
       },
       {
-        "heading": "Example",
-        "text": "200 pounds are 3,200 ounces."
+        "heading": "Example 1: Two steps",
+        "text": "11 tons: 11 × 2,000 = 22,000 pounds, and 22,000 × 16 = **352,000** ounces.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: Add, then change",
+        "text": "Two sacks weigh 777 and 839 ounces. 777 + 839 = 1,616, and 1,616 ÷ 16 = **101** pounds.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: What is missing?",
+        "text": "You need 13 pounds of flour and have 11 pounds 5 ounces. 11 ounces are missing to 12 pounds, and then 1 pound more: **27** ounces.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: How many times as heavy?",
+        "text": "A watermelon is 10 times as heavy as a pear. Together they weigh 4 pounds 13 ounces. How much does the watermelon weigh?\n1. Think of equal parts. The pear is 1 part, and the watermelon is 10 parts. Together: 11 parts.\n2. 4 × 16 + 13 = 77 ounces, and 77 ÷ 11 = 7 ounces is one part.\n3. The watermelon: 10 × 7 = **70** ounces.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "\"10 times as heavy\" makes 11 parts together, not 10. Do not forget the small thing.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Add both things again. Do you get the amount in the story?",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- To a bigger unit: divide. To a smaller unit: multiply.\n- Same unit first, then add or subtract.\n- \"Times as heavy\": count the equal parts.",
+        "kind": "sum"
       }
     ],
     "sets": [

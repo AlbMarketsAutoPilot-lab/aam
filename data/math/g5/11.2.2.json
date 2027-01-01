@@ -6,12 +6,54 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Two ways to the volume",
-      "text": "The volume of a rectangular prism is length times width times height. Length times width is the area of the base, so the volume is also the area of the base times the height. In a cube all edges are equal: use the same number as a factor 3 times. Volume is measured in cubic units, such as cubic centimeters or cubic meters. To find a missing edge, divide the volume by the other two edges. If a prism gets twice as long and nothing else changes, its volume is twice as great."
+      "heading": "Length × width × height",
+      "text": "You do not need to see the cubes. The length and the width tell you how many cubes lie in one layer. The height tells you how many layers there are.\nVolume = length × width × height.\nThis prism: 17 × 6 × 9 = **918** cubic centimeters.",
+      "pic": {
+        "kind": "prism",
+        "cols": [
+          [
+            17,
+            9
+          ]
+        ],
+        "w": 6,
+        "u": "cm"
+      }
     },
     {
-      "heading": "Example",
-      "text": "A prism 20 cm long, 20 cm wide, and 30 cm tall has a volume of 12,000 cubic centimeters."
+      "heading": "Example 1: Start with the base",
+      "text": "The area of the base is length × width. So you can also say: volume = area of the base × height.\nA prism has a base of 84 square centimeters and is 13 cm tall: 84 × 13 = **1,092** cubic centimeters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A cube",
+      "text": "All the edges of a cube are equal. The edge is 11 cm: 11 × 11 × 11 = **1,331** cubic centimeters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Find an edge",
+      "text": "The volume is 1,386 cubic centimeters. The prism is 11 cm long and 9 cm wide. How tall is it?\n1. The base: 11 × 9 = 99.\n2. How many layers? 1,386 ÷ 99 = **14**. It is 14 cm tall.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Two solids with the same volume",
+      "text": "A cube has edges of 12 cm. A prism has the same volume. It is 16 cm long and 9 cm wide. How tall is it?\n1. Volume of the cube: 12 × 12 × 12 = 1,728.\n2. Base of the prism: 16 × 9 = 144.\n3. Height: 1,728 ÷ 144 = **12** cm.\nDo not try to keep the sum of the edges. Only the volume must stay the same.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- Lengths have centimeters, areas have square centimeters, and volumes have cubic centimeters.\n- 11 × 3 is not the volume of a cube. Use the edge three times as a factor: 11 × 11 × 11.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put your answer back into length × width × height. Do you get the volume again?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Volume = length × width × height.\n- Volume = area of the base × height.\n- Missing edge = volume ÷ (the other two edges multiplied).",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -189,12 +231,54 @@
   "us": {
     "intro": [
       {
-        "heading": "Two ways to the volume",
-        "text": "The volume of a rectangular prism is length times width times height. Length times width is the area of the base, so the volume is also the area of the base times the height. In a cube all edges are equal: use the same number as a factor 3 times. Volume is measured in cubic units, such as cubic inches or cubic feet. To find a missing edge, divide the volume by the other two edges. If a prism gets twice as long and nothing else changes, its volume is twice as great."
+        "heading": "Length × width × height",
+        "text": "You do not need to see the cubes. The length and the width tell you how many cubes lie in one layer. The height tells you how many layers there are.\nVolume = length × width × height.\nThis prism: 18 × 7 × 11 = **1,386** cubic inches.",
+        "pic": {
+          "kind": "prism",
+          "cols": [
+            [
+              18,
+              11
+            ]
+          ],
+          "w": 7,
+          "u": "in."
+        }
       },
       {
-        "heading": "Example",
-        "text": "A prism 20 in. long, 20 in. wide, and 30 in. tall has a volume of 12,000 cubic inches."
+        "heading": "Example 1: Start with the base",
+        "text": "The area of the base is length × width. So you can also say: volume = area of the base × height.\nA prism has a base of 76 square inches and is 14 in. tall: 76 × 14 = **1,064** cubic inches.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: A cube",
+        "text": "All the edges of a cube are equal. The edge is 13 in.: 13 × 13 × 13 = **2,197** cubic inches.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: Find an edge",
+        "text": "The volume is 1,584 cubic inches. The prism is 11 in. long and 9 in. wide. How tall is it?\n1. The base: 11 × 9 = 99.\n2. How many layers? 1,584 ÷ 99 = **16**. It is 16 in. tall.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: Two solids with the same volume",
+        "text": "A cube has edges of 12 in. A prism has the same volume. It is 18 in. long and 8 in. wide. How tall is it?\n1. Volume of the cube: 12 × 12 × 12 = 1,728.\n2. Base of the prism: 18 × 8 = 144.\n3. Height: 1,728 ÷ 144 = **12** in.\nDo not try to keep the sum of the edges. Only the volume must stay the same.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "- Lengths have inches, areas have square inches, and volumes have cubic inches.\n- 13 × 3 is not the volume of a cube. Use the edge three times as a factor: 13 × 13 × 13.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Put your answer back into length × width × height. Do you get the volume again?",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Volume = length × width × height.\n- Volume = area of the base × height.\n- Missing edge = volume ÷ (the other two edges multiplied).",
+        "kind": "sum"
       }
     ],
     "sets": [

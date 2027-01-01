@@ -6,12 +6,68 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "One X for each measurement",
-      "text": "First choose the marks. Every measurement must be on a mark: for fifths and halves, use tenths, because 10 is the least common multiple of 5 and 2. Then put one X over its mark for each measurement. Equal fractions share a mark: 8/10 and 4/5 are the same place. Sometimes you must calculate first, for example subtract what was taken away or divide a total into equal parts. At the end, check: there are as many X's as measurements, and each mark has as many X's as the list says. If one X is missing and you know the total, add the X's you see and subtract."
+      "heading": "From a list to a line plot",
+      "text": "A list of measurements is hard to read. In a line plot you see at once what comes often.\n1. Draw a number line from the smallest to the greatest measurement.\n2. Put a mark for every step, for example every 1/10 meter.\n3. Draw one X over the right mark for every measurement in the list.\nAt the end, count: there must be as many X's as measurements.",
+      "pic": {
+        "kind": "flplot",
+        "q": 10,
+        "from": 0,
+        "to": 8,
+        "xs": [
+          0,
+          1,
+          0,
+          2,
+          0,
+          3,
+          0,
+          1,
+          0
+        ],
+        "w": "meters",
+        "of": "pieces",
+        "flat": true
+      }
     },
     {
-      "heading": "Example",
-      "text": "The list 2/5, 7/10, 4/10 needs a mark every 1/10. Two X's go over 2/5 and one over 7/10."
+      "heading": "Example 1: Different names for the same amount",
+      "text": "A list in meters: 3/10, 1/2, 9/10, 5/10, 1/2. Over which mark do most of the X's go?\n5/10 = 1/2. So 5/10 and 1/2 are the same amount, and there are 3 X's over this mark.\nWrite every measurement in simplest form first. Then you do not miss one.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Which marks do you need?",
+      "text": "Some measurements are in halves, and some are in fifths. A mark every 1/2 is not enough, and a mark every 1/5 is not enough. Use the least common multiple of 2 and 5: a mark every **1/10**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Work out the X first",
+      "text": "23 liters of syrup are filled equally into 5 cans. 23 ÷ 5 = 4 3/5. So there are 5 X's over 4 3/5.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: One X is missing",
+      "text": "3 X's are over 7/10, and one more X is missing. Together all 4 have 3 meters.\n3 × 7/10 = 2 1/10, and 3 − 2 1/10 = **9/10**. The last X goes there.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Two X's are missing",
+      "text": "A line plot shows 7 2/5 meters, but all the pieces together have 9 3/5 meters. Two X's are missing, and both belong over the same mark.\n1. What is missing: 9 3/5 − 7 2/5 = 2 1/5.\n2. This is for two pieces. One piece: 2 1/5 ÷ 2 = **1 1/10**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "An X is not one meter. An X means: one thing has this measurement.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Count the X's and count the list. Is it the same number?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- One measurement, one X.\n- Equal fractions go over the same mark: 5/10 and 1/2.\n- If the total is known, take away what you see.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -210,12 +266,68 @@
   "us": {
     "intro": [
       {
-        "heading": "One X for each measurement",
-        "text": "First choose the marks. Every measurement must be on a mark: for fifths and halves, use tenths, because 10 is the least common multiple of 5 and 2. Then put one X over its mark for each measurement. Equal fractions share a mark: 8/10 and 4/5 are the same place. Sometimes you must calculate first, for example subtract what was taken away or divide a total into equal parts. At the end, check: there are as many X's as measurements, and each mark has as many X's as the list says. If one X is missing and you know the total, add the X's you see and subtract."
+        "heading": "From a list to a line plot",
+        "text": "A list of measurements is hard to read. In a line plot you see at once what comes often.\n1. Draw a number line from the smallest to the greatest measurement.\n2. Put a mark for every step, for example every 1/10 yard.\n3. Draw one X over the right mark for every measurement in the list.\nAt the end, count: there must be as many X's as measurements.",
+        "pic": {
+          "kind": "flplot",
+          "q": 10,
+          "from": 0,
+          "to": 8,
+          "xs": [
+            0,
+            1,
+            0,
+            2,
+            0,
+            3,
+            0,
+            1,
+            0
+          ],
+          "w": "yards",
+          "of": "pieces",
+          "flat": true
+        }
       },
       {
-        "heading": "Example",
-        "text": "The list 2/5, 7/10, 4/10 needs a mark every 1/10. Two X's go over 2/5 and one over 7/10."
+        "heading": "Example 1: Different names for the same amount",
+        "text": "A list in yards: 1/5, 7/10, 2/10, 1/5, 9/10. Over which mark do most of the X's go?\n2/10 = 1/5. So 2/10 and 1/5 are the same amount, and there are 3 X's over this mark.\nWrite every measurement in simplest form first. Then you do not miss one.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: Which marks do you need?",
+        "text": "Some measurements are in halves, and some are in fifths. A mark every 1/2 is not enough, and a mark every 1/5 is not enough. Use the least common multiple of 2 and 5: a mark every **1/10**.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: Work out the X first",
+        "text": "28 quarts of syrup are filled equally into 5 cans. 28 ÷ 5 = 5 3/5. So there are 5 X's over 5 3/5.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: One X is missing",
+        "text": "3 X's are over 9/10, and one more X is missing. Together all 4 have 4 yards.\n3 × 9/10 = 2 7/10, and 4 − 2 7/10 = **1 3/10**. The last X goes there.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: Two X's are missing",
+        "text": "A line plot shows 6 1/2 yards, but all the pieces together have 9 1/10 yards. Two X's are missing, and both belong over the same mark.\n1. What is missing: 9 1/10 − 6 1/2 = 2 3/5.\n2. This is for two pieces. One piece: 2 3/5 ÷ 2 = **1 3/10**.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "An X is not one yard. An X means: one thing has this measurement.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Count the X's and count the list. Is it the same number?",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- One measurement, one X.\n- Equal fractions go over the same mark: 5/10 and 1/2.\n- If the total is known, take away what you see.",
+        "kind": "sum"
       }
     ],
     "sets": [

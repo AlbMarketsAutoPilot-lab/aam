@@ -6,12 +6,69 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Check the steps",
-      "text": "Before you believe an answer, work it out yourself. With line plots, some mistakes come again and again. Someone adds each mark once, but 3 X's mean three times. Someone counts the X's, but wants the total of the amounts. Someone divides by the number of marks, but every X is one share. Someone forgets that \"at least\" counts the number itself and \"more than\" does not. Try each mistake: which one gives the wrong answer you see? If none does and your answer is the same, there is no mistake. In long problems, write down every step."
+      "heading": "Which X's belong to the question?",
+      "text": "First find the X's that count. The small words decide.\n- \"More than 7/10\" does not count 7/10. \"At least 7/10\" counts it.\n- \"Less than 7/10\" does not count it. \"At most 7/10\" does.\nHere 4 X's are at least 7/10, but only 1 X is more than 7/10.",
+      "pic": {
+        "kind": "flplot",
+        "q": 10,
+        "from": 0,
+        "to": 9,
+        "xs": [
+          0,
+          0,
+          2,
+          0,
+          1,
+          0,
+          0,
+          3,
+          0,
+          1
+        ],
+        "w": "liters",
+        "of": "cans",
+        "flat": true
+      }
     },
     {
-      "heading": "Example",
-      "text": "Two X's over 3/10 and one over 9/10 make 1 1/2, not 1 1/5."
+      "heading": "Example 1: Check the work of someone else",
+      "text": "There are 3 X's over 9/10 and 1 X over 1 1/10. Somebody says: the total is 2 liters. What went wrong?\nEvery mark was added only once. Right is 3 × 9/10 + 1 1/10 = 2 7/10 + 1 1/10 = **3 4/5** liters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Common mistakes",
+      "text": "- Every mark is added once, but there are more X's.\n- The X's are counted, but the question asks for the amounts.\n- The total is divided by the number of marks, but every X is one share.\n- The last X is forgotten.\nWork it out yourself first. Then look for the mistake that gives the other number.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: How much is needed?",
+      "text": "A cook needs 6 1/2 liters of soup, and the pots have 3 4/5 liters. 6 1/2 − 3 4/5 = **2 7/10** liters are needed.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Sell it in small parts",
+      "text": "4 3/10 liters are sold in parts of 1/10 liter for $3 each. 4 3/10 × 10 = 43 parts, and 43 × $3 = **$129**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Some are emptied into the others",
+      "text": "5 cans stand on a table. 2 of them have more than 7/10 liter, and together they have 2 1/10 liters. They are emptied equally into the other cans. How much more does each of the others get?\n1. The other cans: 5 − 2 = 3.\n2. Share: 2 1/10 ÷ 3 = **7/10** liter.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "One word can change everything. Put a finger on the number in the question: does it count, too?",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Split all the X's into two groups, \"counts\" and \"does not count\". Together they must be all the X's.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- First choose the X's, then calculate.\n- Every X counts, not every mark.\n- To find a mistake, work out the right answer first.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -270,12 +327,69 @@
   "us": {
     "intro": [
       {
-        "heading": "Check the steps",
-        "text": "Before you believe an answer, work it out yourself. With line plots, some mistakes come again and again. Someone adds each mark once, but 3 X's mean three times. Someone counts the X's, but wants the total of the amounts. Someone divides by the number of marks, but every X is one share. Someone forgets that \"at least\" counts the number itself and \"more than\" does not. Try each mistake: which one gives the wrong answer you see? If none does and your answer is the same, there is no mistake. In long problems, write down every step."
+        "heading": "Which X's belong to the question?",
+        "text": "First find the X's that count. The small words decide.\n- \"More than 7/10\" does not count 7/10. \"At least 7/10\" counts it.\n- \"Less than 7/10\" does not count it. \"At most 7/10\" does.\nHere 4 X's are at least 7/10, but only 1 X is more than 7/10.",
+        "pic": {
+          "kind": "flplot",
+          "q": 10,
+          "from": 0,
+          "to": 9,
+          "xs": [
+            0,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            3,
+            0,
+            1
+          ],
+          "w": "quarts",
+          "of": "cans",
+          "flat": true
+        }
       },
       {
-        "heading": "Example",
-        "text": "Two X's over 3/10 and one over 9/10 make 1 1/2, not 1 1/5."
+        "heading": "Example 1: Check the work of someone else",
+        "text": "There are 3 X's over 1 3/10 and 1 X over 9/10. Somebody says: the total is 2 1/5 quarts. What went wrong?\nEvery mark was added only once. Right is 3 × 1 3/10 + 9/10 = 3 9/10 + 9/10 = **4 4/5** quarts.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: Common mistakes",
+        "text": "- Every mark is added once, but there are more X's.\n- The X's are counted, but the question asks for the amounts.\n- The total is divided by the number of marks, but every X is one share.\n- The last X is forgotten.\nWork it out yourself first. Then look for the mistake that gives the other number.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: How much is needed?",
+        "text": "A cook needs 7 1/2 quarts of soup, and the pots have 4 4/5 quarts. 7 1/2 − 4 4/5 = **2 7/10** quarts are needed.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: Sell it in small parts",
+        "text": "5 7/10 quarts are sold in parts of 1/10 quart for $3 each. 5 7/10 × 10 = 57 parts, and 57 × $3 = **$171**.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: Some are emptied into the others",
+        "text": "5 cans stand on a table. 2 of them have more than 7/10 quart, and together they have 2 7/10 quarts. They are emptied equally into the other cans. How much more does each of the others get?\n1. The other cans: 5 − 2 = 3.\n2. Share: 2 7/10 ÷ 3 = **9/10** quart.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "One word can change everything. Put a finger on the number in the question: does it count, too?",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Split all the X's into two groups, \"counts\" and \"does not count\". Together they must be all the X's.",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- First choose the X's, then calculate.\n- Every X counts, not every mark.\n- To find a mistake, work out the right answer first.",
+        "kind": "sum"
       }
     ],
     "sets": [

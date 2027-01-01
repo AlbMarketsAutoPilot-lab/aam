@@ -6,12 +6,249 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Write the volume",
-      "text": "A layer of a prism has length times width cubes, and there are as many layers as the prism is tall. So the volume is length times width times height. You can also start with a slice standing in front (length times height) or at the side (width times height), then multiply by the number of slices. Parentheses show which two edges you multiply first. The volume stays the same, because factors can be grouped and ordered as you like. But adding two edges in place of multiplying them gives another number."
+      "heading": "Write the volume as an expression",
+      "text": "This prism is 5 cubes long, 2 wide and 4 tall. Its volume is 5 × 2 × 4.\nParentheses show how you count:\n- (5 × 2) × 4: 4 layers with 5 × 2 cubes each.\n- (5 × 4) × 2: 2 front slices with 5 × 4 cubes each.\n- (2 × 4) × 5: 5 side slices with 2 × 4 cubes each.\nAll three have the value **40**. You may change the order and the groups of the factors.",
+      "pic": {
+        "kind": "build",
+        "cells": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            3
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            1,
+            0,
+            3
+          ],
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            1
+          ],
+          [
+            2,
+            0,
+            2
+          ],
+          [
+            2,
+            0,
+            3
+          ],
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            1
+          ],
+          [
+            3,
+            0,
+            2
+          ],
+          [
+            3,
+            0,
+            3
+          ],
+          [
+            4,
+            0,
+            0
+          ],
+          [
+            4,
+            0,
+            1
+          ],
+          [
+            4,
+            0,
+            2
+          ],
+          [
+            4,
+            0,
+            3
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            1,
+            1,
+            3
+          ],
+          [
+            2,
+            1,
+            0
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            2,
+            1,
+            2
+          ],
+          [
+            2,
+            1,
+            3
+          ],
+          [
+            3,
+            1,
+            0
+          ],
+          [
+            3,
+            1,
+            1
+          ],
+          [
+            3,
+            1,
+            2
+          ],
+          [
+            3,
+            1,
+            3
+          ],
+          [
+            4,
+            1,
+            0
+          ],
+          [
+            4,
+            1,
+            1
+          ],
+          [
+            4,
+            1,
+            2
+          ],
+          [
+            4,
+            1,
+            3
+          ]
+        ],
+        "mid": true
+      }
     },
     {
-      "heading": "Example",
-      "text": "A prism 20 cubes long, 15 wide, and 10 tall: a layer has 300 cubes, and 10 layers have 3,000."
+      "heading": "Example 1: Which one is wrong?",
+      "text": "(5 + 2) × 4 is wrong. A layer has 5 × 2 cubes, not 5 + 2. Two edges of a layer are multiplied.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A missing factor",
+      "text": "A prism of 462 cubes has the volume 7 × ___ × 6. Multiply what you know: 7 × 6 = 42. Then divide: 462 ÷ 42 = **11**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The prism grows",
+      "text": "The prism above gets 3 cubes longer. Now its length is 5 + 3, and the other edges stay: (5 + 3) × 2 × 4 = 64.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: The prism gets smaller on two sides",
+      "text": "A prism is 10 cubes long, 4 wide and 9 tall. The right slice and the top layer are taken away. Which expression gives what is left?\n- Without the right slice the length is 10 − 1.\n- Without the top layer the height is 9 − 1.\n- The width is still 4.\nSo it is (10 − 1) × 4 × (9 − 1) = **288**.\nSomeone writes 10 × 4 × 9 − 4 × 9 − 10 × 4 = 284. What is wrong? The cubes at the top right edge belong to the slice AND to the layer. This expression takes them away two times.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "In 5 + 3 × 2 × 4 the multiplication comes first. Without parentheses this is not the longer prism.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Work out the value of the expression and compare it with the number of cubes, layer by layer.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Volume = length × width × height, in any order.\n- Parentheses show one layer or one slice.\n- If an edge changes, change only this factor.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -21,22 +258,22 @@
           "level": "easy",
           "points": 1,
           "question": "Which expression gives the volume of this prism, in unit cubes?",
-          "answer": "5 × 2 × 3",
+          "answer": "6 × 2 × 3",
           "wrong": [
             {
-              "option": "5 + 2 + 3",
-              "text": "That adds the edges. Length 5, width 2, height 3: 5 × 2 × 3 = 30 cubes."
+              "option": "6 + 2 + 3",
+              "text": "That adds the edges. Length 6, width 2, height 3: 6 × 2 × 3 = 36 cubes."
             },
             {
-              "option": "(5 + 2) × 3",
-              "text": "A layer has 5 × 2 cubes, not 5 + 2. Length 5, width 2, height 3: 5 × 2 × 3 = 30 cubes."
+              "option": "6 × 2 × 4",
+              "text": "The prism has 3 layers. Length 6, width 2, height 3: 6 × 2 × 3 = 36 cubes."
             },
             {
-              "option": "5 × 2 × 4",
-              "text": "The prism has 3 layers. Length 5, width 2, height 3: 5 × 2 × 3 = 30 cubes."
+              "option": "6 × 2",
+              "text": "That is one layer only. Length 6, width 2, height 3: 6 × 2 × 3 = 36 cubes."
             }
           ],
-          "right": "5 × 2 × 3. Length 5, width 2, height 3: 5 × 2 × 3 = 30 cubes.",
+          "right": "6 × 2 × 3. Length 6, width 2, height 3: 6 × 2 × 3 = 36 cubes.",
           "pic": {
             "kind": "build",
             "cells": [
@@ -116,6 +353,21 @@
                 2
               ],
               [
+                5,
+                0,
+                0
+              ],
+              [
+                5,
+                0,
+                1
+              ],
+              [
+                5,
+                0,
+                2
+              ],
+              [
                 0,
                 1,
                 0
@@ -187,6 +439,21 @@
               ],
               [
                 4,
+                1,
+                2
+              ],
+              [
+                5,
+                1,
+                0
+              ],
+              [
+                5,
+                1,
+                1
+              ],
+              [
+                5,
                 1,
                 2
               ]
@@ -197,23 +464,23 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "This prism is made of 2 equal layers lying one on another. Which expression counts its cubes this way?",
-          "answer": "(5 × 4) × 2",
+          "question": "This prism is made of 2 equal slices standing one behind another. Which expression counts its cubes this way?",
+          "answer": "(5 × 3) × 2",
           "wrong": [
             {
-              "option": "(5 × 4) + 2",
-              "text": "That adds 2 cubes; there are 2 layers. One layer has 5 × 4 = 20 cubes, and there are 2: 20 × 2 = 40."
+              "option": "(5 × 3) + 2",
+              "text": "That adds 2 cubes; there are 2 slices. One slice has 5 × 3 = 15 cubes, and there are 2: 15 × 2 = 30."
             },
             {
-              "option": "(5 × 4) × 1",
-              "text": "There are 2 layers. One layer has 5 × 4 = 20 cubes, and there are 2: 20 × 2 = 40."
+              "option": "(5 + 3) × 2",
+              "text": "One slice has 5 × 3 cubes, not 5 + 3. One slice has 5 × 3 = 15 cubes, and there are 2: 15 × 2 = 30."
             },
             {
-              "option": "(5 + 4) × 2",
-              "text": "One layer has 5 × 4 cubes, not 5 + 4. One layer has 5 × 4 = 20 cubes, and there are 2: 20 × 2 = 40."
+              "option": "(5 × 3) × 1",
+              "text": "There are 2 slices. One slice has 5 × 3 = 15 cubes, and there are 2: 15 × 2 = 30."
             }
           ],
-          "right": "(5 × 4) × 2. One layer has 5 × 4 = 20 cubes, and there are 2: 20 × 2 = 40.",
+          "right": "(5 × 3) × 2. One slice has 5 × 3 = 15 cubes, and there are 2: 15 × 2 = 30.",
           "pic": {
             "kind": "build",
             "cells": [
@@ -228,6 +495,11 @@
                 1
               ],
               [
+                0,
+                0,
+                2
+              ],
+              [
                 1,
                 0,
                 0
@@ -236,6 +508,11 @@
                 1,
                 0,
                 1
+              ],
+              [
+                1,
+                0,
+                2
               ],
               [
                 2,
@@ -248,6 +525,11 @@
                 1
               ],
               [
+                2,
+                0,
+                2
+              ],
+              [
                 3,
                 0,
                 0
@@ -256,6 +538,11 @@
                 3,
                 0,
                 1
+              ],
+              [
+                3,
+                0,
+                2
               ],
               [
                 4,
@@ -268,6 +555,11 @@
                 1
               ],
               [
+                4,
+                0,
+                2
+              ],
+              [
                 0,
                 1,
                 0
@@ -278,6 +570,11 @@
                 1
               ],
               [
+                0,
+                1,
+                2
+              ],
+              [
                 1,
                 1,
                 0
@@ -286,6 +583,11 @@
                 1,
                 1,
                 1
+              ],
+              [
+                1,
+                1,
+                2
               ],
               [
                 2,
@@ -298,6 +600,11 @@
                 1
               ],
               [
+                2,
+                1,
+                2
+              ],
+              [
                 3,
                 1,
                 0
@@ -306,6 +613,11 @@
                 3,
                 1,
                 1
+              ],
+              [
+                3,
+                1,
+                2
               ],
               [
                 4,
@@ -318,104 +630,9 @@
                 1
               ],
               [
-                0,
-                2,
-                0
-              ],
-              [
-                0,
-                2,
-                1
-              ],
-              [
-                1,
-                2,
-                0
-              ],
-              [
-                1,
-                2,
-                1
-              ],
-              [
-                2,
-                2,
-                0
-              ],
-              [
-                2,
-                2,
-                1
-              ],
-              [
-                3,
-                2,
-                0
-              ],
-              [
-                3,
-                2,
-                1
-              ],
-              [
                 4,
-                2,
-                0
-              ],
-              [
-                4,
-                2,
-                1
-              ],
-              [
-                0,
-                3,
-                0
-              ],
-              [
-                0,
-                3,
-                1
-              ],
-              [
                 1,
-                3,
-                0
-              ],
-              [
-                1,
-                3,
-                1
-              ],
-              [
-                2,
-                3,
-                0
-              ],
-              [
-                2,
-                3,
-                1
-              ],
-              [
-                3,
-                3,
-                0
-              ],
-              [
-                3,
-                3,
-                1
-              ],
-              [
-                4,
-                3,
-                0
-              ],
-              [
-                4,
-                3,
-                1
+                2
               ]
             ],
             "mid": true
@@ -425,22 +642,22 @@
           "level": "medium",
           "points": 3,
           "question": "Which expression gives the volume of this prism, in unit cubes?",
-          "answer": "6 × (2 × 3)",
+          "answer": "3 × 5 × 4",
           "wrong": [
             {
-              "option": "6 × (2 + 3)",
-              "text": "A side slice has 2 × 3 cubes, not 2 + 3. The volume is 6 × 2 × 3 = 36, but this gives 30. 6 × (2 × 3) = 36. The volume is 6 × 2 × 3 = 36."
+              "option": "5 × (4 + 3)",
+              "text": "A side slice has 4 × 3 cubes, not 4 + 3. The volume is 5 × 4 × 3 = 60, but this gives 35. 3 × 5 × 4 = 60. The volume is 5 × 4 × 3 = 60."
             },
             {
-              "option": "(6 + 2) × 3",
-              "text": "A layer has 6 × 2 cubes, not 6 + 2. The volume is 6 × 2 × 3 = 36, but this gives 24. 6 × (2 × 3) = 36. The volume is 6 × 2 × 3 = 36."
+              "option": "(5 × 4) + 3",
+              "text": "There are 3 layers, so multiply by 3. The volume is 5 × 4 × 3 = 60, but this gives 23. 3 × 5 × 4 = 60. The volume is 5 × 4 × 3 = 60."
             },
             {
-              "option": "(6 × 2) + 3",
-              "text": "There are 3 layers, so multiply by 3. The volume is 6 × 2 × 3 = 36, but this gives 15. 6 × (2 × 3) = 36. The volume is 6 × 2 × 3 = 36."
+              "option": "(5 + 4) × 3",
+              "text": "A layer has 5 × 4 cubes, not 5 + 4. The volume is 5 × 4 × 3 = 60, but this gives 27. 3 × 5 × 4 = 60. The volume is 5 × 4 × 3 = 60."
             }
           ],
-          "right": "6 × (2 × 3). 6 × (2 × 3) = 36. The volume is 6 × 2 × 3 = 36.",
+          "right": "3 × 5 × 4. 3 × 5 × 4 = 60. The volume is 5 × 4 × 3 = 60.",
           "pic": {
             "kind": "build",
             "cells": [
@@ -520,21 +737,6 @@
                 2
               ],
               [
-                5,
-                0,
-                0
-              ],
-              [
-                5,
-                0,
-                1
-              ],
-              [
-                5,
-                0,
-                2
-              ],
-              [
                 0,
                 1,
                 0
@@ -610,18 +812,153 @@
                 2
               ],
               [
-                5,
-                1,
+                0,
+                2,
                 0
               ],
               [
-                5,
-                1,
+                0,
+                2,
                 1
               ],
               [
-                5,
+                0,
+                2,
+                2
+              ],
+              [
                 1,
+                2,
+                0
+              ],
+              [
+                1,
+                2,
+                1
+              ],
+              [
+                1,
+                2,
+                2
+              ],
+              [
+                2,
+                2,
+                0
+              ],
+              [
+                2,
+                2,
+                1
+              ],
+              [
+                2,
+                2,
+                2
+              ],
+              [
+                3,
+                2,
+                0
+              ],
+              [
+                3,
+                2,
+                1
+              ],
+              [
+                3,
+                2,
+                2
+              ],
+              [
+                4,
+                2,
+                0
+              ],
+              [
+                4,
+                2,
+                1
+              ],
+              [
+                4,
+                2,
+                2
+              ],
+              [
+                0,
+                3,
+                0
+              ],
+              [
+                0,
+                3,
+                1
+              ],
+              [
+                0,
+                3,
+                2
+              ],
+              [
+                1,
+                3,
+                0
+              ],
+              [
+                1,
+                3,
+                1
+              ],
+              [
+                1,
+                3,
+                2
+              ],
+              [
+                2,
+                3,
+                0
+              ],
+              [
+                2,
+                3,
+                1
+              ],
+              [
+                2,
+                3,
+                2
+              ],
+              [
+                3,
+                3,
+                0
+              ],
+              [
+                3,
+                3,
+                1
+              ],
+              [
+                3,
+                3,
+                2
+              ],
+              [
+                4,
+                3,
+                0
+              ],
+              [
+                4,
+                3,
+                1
+              ],
+              [
+                4,
+                3,
                 2
               ]
             ],
@@ -631,45 +968,45 @@
         {
           "level": "medium",
           "points": 3,
-          "question": "A prism of 128 unit cubes has the volume 8 × ___ × 4. What number goes in the blank?",
+          "question": "A prism of 196 unit cubes has the volume 7 × ___ × 7. What number goes in the blank?",
           "answer": "4",
           "wrong": [
             {
               "option": "3",
-              "text": "8 × 3 × 4 = 96, too few. 8 × 4 = 32, and 128 ÷ 32 = 4."
+              "text": "7 × 3 × 7 = 147, too few. 7 × 7 = 49, and 196 ÷ 49 = 4."
             },
             {
-              "option": "16",
-              "text": "That is 4 × 4; divide by 4 too. 8 × 4 = 32, and 128 ÷ 32 = 4."
+              "option": "2",
+              "text": "That is 2 too little. 7 × 7 = 49, and 196 ÷ 49 = 4."
             },
             {
-              "option": "32",
-              "text": "That is 8 × 4; divide by 8 too. 8 × 4 = 32, and 128 ÷ 32 = 4."
+              "option": "28",
+              "text": "That is 4 × 7; divide by 7 too. 7 × 7 = 49, and 196 ÷ 49 = 4."
             }
           ],
-          "right": "4. 8 × 4 = 32, and 128 ÷ 32 = 4.",
+          "right": "4. 7 × 7 = 49, and 196 ÷ 49 = 4.",
           "shuffle": true
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "The volume of this prism is (2 × 4) × 6 unit cubes. What does 2 × 4 count?",
-          "answer": "The cubes in the right slice",
+          "question": "The volume of this prism is (5 × 3) × 4 unit cubes. What does 5 × 3 count?",
+          "answer": "The cubes in the front slice",
           "wrong": [
             {
               "option": "All the cubes of the prism",
-              "text": "All the cubes are (2 × 4) × 6. The prism is 6 cubes long, 2 wide, and 4 tall, so the right slice is 2 by 4."
-            },
-            {
-              "option": "The cubes in the front slice",
-              "text": "That slice has 6 × 4 cubes. The prism is 6 cubes long, 2 wide, and 4 tall, so the right slice is 2 by 4."
+              "text": "All the cubes are (5 × 3) × 4. The prism is 5 cubes long, 4 wide, and 3 tall, so the front slice is 5 by 3."
             },
             {
               "option": "The cubes in the bottom layer",
-              "text": "That layer has 6 × 2 cubes. The prism is 6 cubes long, 2 wide, and 4 tall, so the right slice is 2 by 4."
+              "text": "That layer has 5 × 4 cubes. The prism is 5 cubes long, 4 wide, and 3 tall, so the front slice is 5 by 3."
+            },
+            {
+              "option": "The cubes in the right slice",
+              "text": "That slice has 4 × 3 cubes. The prism is 5 cubes long, 4 wide, and 3 tall, so the front slice is 5 by 3."
             }
           ],
-          "right": "The cubes in the right slice. The prism is 6 cubes long, 2 wide, and 4 tall, so the right slice is 2 by 4.",
+          "right": "The cubes in the front slice. The prism is 5 cubes long, 4 wide, and 3 tall, so the front slice is 5 by 3.",
           "pic": {
             "kind": "build",
             "cells": [
@@ -689,11 +1026,6 @@
                 2
               ],
               [
-                0,
-                0,
-                3
-              ],
-              [
                 1,
                 0,
                 0
@@ -707,11 +1039,6 @@
                 1,
                 0,
                 2
-              ],
-              [
-                1,
-                0,
-                3
               ],
               [
                 2,
@@ -729,11 +1056,6 @@
                 2
               ],
               [
-                2,
-                0,
-                3
-              ],
-              [
                 3,
                 0,
                 0
@@ -747,11 +1069,6 @@
                 3,
                 0,
                 2
-              ],
-              [
-                3,
-                0,
-                3
               ],
               [
                 4,
@@ -769,31 +1086,6 @@
                 2
               ],
               [
-                4,
-                0,
-                3
-              ],
-              [
-                5,
-                0,
-                0
-              ],
-              [
-                5,
-                0,
-                1
-              ],
-              [
-                5,
-                0,
-                2
-              ],
-              [
-                5,
-                0,
-                3
-              ],
-              [
                 0,
                 1,
                 0
@@ -809,11 +1101,6 @@
                 2
               ],
               [
-                0,
-                1,
-                3
-              ],
-              [
                 1,
                 1,
                 0
@@ -827,11 +1114,6 @@
                 1,
                 1,
                 2
-              ],
-              [
-                1,
-                1,
-                3
               ],
               [
                 2,
@@ -849,69 +1131,184 @@
                 2
               ],
               [
+                3,
+                1,
+                0
+              ],
+              [
+                3,
+                1,
+                1
+              ],
+              [
+                3,
+                1,
+                2
+              ],
+              [
+                4,
+                1,
+                0
+              ],
+              [
+                4,
+                1,
+                1
+              ],
+              [
+                4,
+                1,
+                2
+              ],
+              [
+                0,
                 2,
-                1,
-                3
-              ],
-              [
-                3,
-                1,
                 0
               ],
               [
-                3,
-                1,
+                0,
+                2,
                 1
               ],
               [
-                3,
+                0,
+                2,
+                2
+              ],
+              [
                 1,
+                2,
+                0
+              ],
+              [
+                1,
+                2,
+                1
+              ],
+              [
+                1,
+                2,
+                2
+              ],
+              [
+                2,
+                2,
+                0
+              ],
+              [
+                2,
+                2,
+                1
+              ],
+              [
+                2,
+                2,
                 2
               ],
               [
                 3,
-                1,
-                3
-              ],
-              [
-                4,
-                1,
+                2,
                 0
               ],
               [
-                4,
-                1,
+                3,
+                2,
                 1
               ],
               [
-                4,
-                1,
+                3,
+                2,
                 2
               ],
               [
                 4,
-                1,
-                3
-              ],
-              [
-                5,
-                1,
+                2,
                 0
               ],
               [
-                5,
-                1,
+                4,
+                2,
                 1
               ],
               [
-                5,
-                1,
+                4,
+                2,
                 2
               ],
               [
-                5,
+                0,
+                3,
+                0
+              ],
+              [
+                0,
+                3,
+                1
+              ],
+              [
+                0,
+                3,
+                2
+              ],
+              [
                 1,
-                3
+                3,
+                0
+              ],
+              [
+                1,
+                3,
+                1
+              ],
+              [
+                1,
+                3,
+                2
+              ],
+              [
+                2,
+                3,
+                0
+              ],
+              [
+                2,
+                3,
+                1
+              ],
+              [
+                2,
+                3,
+                2
+              ],
+              [
+                3,
+                3,
+                0
+              ],
+              [
+                3,
+                3,
+                1
+              ],
+              [
+                3,
+                3,
+                2
+              ],
+              [
+                4,
+                3,
+                0
+              ],
+              [
+                4,
+                3,
+                1
+              ],
+              [
+                4,
+                3,
+                2
               ]
             ],
             "mid": true
@@ -921,22 +1318,22 @@
           "level": "hard",
           "points": 6,
           "question": "This prism is made 2 cubes longer. Which expression gives the new volume, in unit cubes?",
-          "answer": "(5 + 2) × 3 × 4",
+          "answer": "(6 + 2) × 2 × 5",
           "wrong": [
             {
-              "option": "5 × 3 × 4 + 2",
-              "text": "That adds 2 cubes, not 2 slices. The width 3 and the height 4 stay; the length is 5 + 2."
+              "option": "6 × 2 × 5 + 2",
+              "text": "That adds 2 cubes, not 2 slices. The width 2 and the height 5 stay; the length is 6 + 2."
             },
             {
-              "option": "5 + 2 × 3 × 4",
-              "text": "Without parentheses, the multiplication comes first. The width 3 and the height 4 stay; the length is 5 + 2."
+              "option": "6 + 2 × 2 × 5",
+              "text": "Without parentheses, the multiplication comes first. The width 2 and the height 5 stay; the length is 6 + 2."
             },
             {
-              "option": "5 × 3 × (4 + 2)",
-              "text": "That makes the prism taller, not longer. The width 3 and the height 4 stay; the length is 5 + 2."
+              "option": "6 × 2 × (5 + 2)",
+              "text": "That makes the prism taller, not longer. The width 2 and the height 5 stay; the length is 6 + 2."
             }
           ],
-          "right": "(5 + 2) × 3 × 4. The width 3 and the height 4 stay; the length is 5 + 2.",
+          "right": "(6 + 2) × 2 × 5. The width 2 and the height 5 stay; the length is 6 + 2.",
           "pic": {
             "kind": "build",
             "cells": [
@@ -961,6 +1358,11 @@
                 3
               ],
               [
+                0,
+                0,
+                4
+              ],
+              [
                 1,
                 0,
                 0
@@ -981,6 +1383,11 @@
                 3
               ],
               [
+                1,
+                0,
+                4
+              ],
+              [
                 2,
                 0,
                 0
@@ -999,6 +1406,11 @@
                 2,
                 0,
                 3
+              ],
+              [
+                2,
+                0,
+                4
               ],
               [
                 3,
@@ -1021,6 +1433,11 @@
                 3
               ],
               [
+                3,
+                0,
+                4
+              ],
+              [
                 4,
                 0,
                 0
@@ -1041,6 +1458,36 @@
                 3
               ],
               [
+                4,
+                0,
+                4
+              ],
+              [
+                5,
+                0,
+                0
+              ],
+              [
+                5,
+                0,
+                1
+              ],
+              [
+                5,
+                0,
+                2
+              ],
+              [
+                5,
+                0,
+                3
+              ],
+              [
+                5,
+                0,
+                4
+              ],
+              [
                 0,
                 1,
                 0
@@ -1061,6 +1508,11 @@
                 3
               ],
               [
+                0,
+                1,
+                4
+              ],
+              [
                 1,
                 1,
                 0
@@ -1081,6 +1533,11 @@
                 3
               ],
               [
+                1,
+                1,
+                4
+              ],
+              [
                 2,
                 1,
                 0
@@ -1099,6 +1556,11 @@
                 2,
                 1,
                 3
+              ],
+              [
+                2,
+                1,
+                4
               ],
               [
                 3,
@@ -1121,124 +1583,59 @@
                 3
               ],
               [
-                4,
-                1,
-                0
-              ],
-              [
-                4,
-                1,
-                1
-              ],
-              [
-                4,
-                1,
-                2
-              ],
-              [
-                4,
-                1,
-                3
-              ],
-              [
-                0,
-                2,
-                0
-              ],
-              [
-                0,
-                2,
-                1
-              ],
-              [
-                0,
-                2,
-                2
-              ],
-              [
-                0,
-                2,
-                3
-              ],
-              [
-                1,
-                2,
-                0
-              ],
-              [
-                1,
-                2,
-                1
-              ],
-              [
-                1,
-                2,
-                2
-              ],
-              [
-                1,
-                2,
-                3
-              ],
-              [
-                2,
-                2,
-                0
-              ],
-              [
-                2,
-                2,
-                1
-              ],
-              [
-                2,
-                2,
-                2
-              ],
-              [
-                2,
-                2,
-                3
-              ],
-              [
                 3,
-                2,
-                0
-              ],
-              [
-                3,
-                2,
-                1
-              ],
-              [
-                3,
-                2,
-                2
-              ],
-              [
-                3,
-                2,
-                3
+                1,
+                4
               ],
               [
                 4,
-                2,
+                1,
                 0
               ],
               [
                 4,
-                2,
+                1,
                 1
               ],
               [
                 4,
-                2,
+                1,
                 2
               ],
               [
                 4,
-                2,
+                1,
                 3
+              ],
+              [
+                4,
+                1,
+                4
+              ],
+              [
+                5,
+                1,
+                0
+              ],
+              [
+                5,
+                1,
+                1
+              ],
+              [
+                5,
+                1,
+                2
+              ],
+              [
+                5,
+                1,
+                3
+              ],
+              [
+                5,
+                1,
+                4
               ]
             ],
             "mid": true

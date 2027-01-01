@@ -7,61 +7,18 @@
 // fractions (cut into unit fractions, a part of a column, the same amount for each one, prices); which mistake someone
 // made; and frequency tables (new in the course), read, completed and made from lists, with groups such as 20–29.
 // 10.2.1, 10.3.1 and 10.4.1 have units: Metric (meters, liters, kilograms) and US (yards, quarts, pounds), each with its
-// own numbers. Introductions use tenths and whole numbers from 11 on. ====
+// own numbers. data10.ts has the data, intro10.ts the introductions (tenths, and whole numbers from 11 on), extra10.ts the
+// extra hard and the levels' own third questions. ====
+import { builder } from "./build";
+import { sum, alt, type Cmp, hits, flip, incl, grp, type W, N, at, cnt, tab, cap, freqPic, tSrc, type Mk, LP, FT, th, allHow, col, hasCol, type Fc, fc, type Fp, ts, cols, fplot, V, amt, of, fpic, rough, listF, FH, FL, fsrc, fHow, big, one, T, vals, kAt, fN_, fT, small5, listW, LH } from "./data10";
+import { EXTRA10, THIRD10 } from "./extra10";
+import { INTRO10, INTRO10_US } from "./intro10";
 import { type GkChapter, int, pick, type Rnd, shuffled } from "../gk";
-import type { IntroPart, Level, Question } from "../course";
+import type { Level, Question } from "../course";
 import type { CountPic } from "../../render/art-count";
-import { by, C, type Cand, cm, D, form, type Gen, I, noBan, Q6, re, type TCand, tq, who, X } from "./shared";
+import { type Cand, cm, D, form, type Gen, Q6, re, type TCand, tq, who, X } from "./shared";
 import { add, ans, gcd, K, mul, num, type R, type RC, red, S, small, sub, v } from "./frac08";
 
-const sum = (a: number[]) => a.reduce((x, y) => x + y, 0);
-/** one of two or three question types in the same place of the quiz */
-const alt = (...f: Gen[]): Gen => (rnd, level) => pick(rnd, f)(rnd, level);
-type Cmp = "at least" | "at most" | "more than" | "less than" | "fewer than";
-const hits = (w: Cmp, x: number, t: number) => (w === "at least" ? x >= t : w === "at most" ? x <= t : w === "more than" ? x > t : x < t);
-/** the same words with the number itself counted the other way */
-const flip = (w: Cmp): Cmp => (w === "at least" ? "more than" : w === "more than" ? "at least" : w === "at most" ? "less than" : "at most");
-const incl = (w: Cmp, t: string) => (w === "at least" || w === "at most" ? `"${w[0].toUpperCase()}${w.slice(1)} ${t}" counts ${t} too.` : `"${w[0].toUpperCase()}${w.slice(1)} ${t}" does not count ${t} itself.`);
-
-// ======================= whole numbers: things in groups (line plots and frequency tables) =======================
-type G = { e: string; es: string; o: string; os: string; at: string; in: string; sell?: boolean; cut?: boolean };
-const GR: G[] = [
-  { e: "bag", es: "bags", o: "marble", os: "marbles", at: "in each bag", in: "in", sell: true },
-  { e: "tray", es: "trays", o: "muffin", os: "muffins", at: "on each tray", in: "on", sell: true, cut: true },
-  { e: "box", es: "boxes", o: "book", os: "books", at: "in each box", in: "in", sell: true },
-  { e: "plate", es: "plates", o: "pancake", os: "pancakes", at: "on each plate", in: "on", sell: true, cut: true },
-  { e: "game", es: "games", o: "goal", os: "goals", at: "in each game", in: "in" },
-  { e: "nest", es: "nests", o: "egg", os: "eggs", at: "in each nest", in: "in" },
-  { e: "page", es: "pages", o: "photo", os: "photos", at: "on each page", in: "on" },
-];
-const grp = (rnd: Rnd, ok: (g: G) => boolean = () => true) => pick(rnd, GR.filter(ok));
-/** xs[i] groups have from + i things */
-type W = { from: number; xs: number[] };
-const N = (P: W) => sum(P.xs), T = (P: W) => sum(P.xs.map((k, i) => k * (P.from + i))), vals = (P: W) => P.xs.flatMap((k, i) => (k ? [P.from + i] : []));
-const at = (P: W, n: number) => P.xs[n - P.from] ?? 0;
-const cnt = (P: W, w: Cmp, t: number) => sum(P.xs.filter((_, i) => hits(w, P.from + i, t)));
-const plot = (rnd: Rnd, ok: (P: W) => boolean = () => true): W => re(() => {
-  const P = { from: int(rnd, 0, 4), xs: Array.from({ length: int(rnd, 6, 8) }, () => (rnd() < 0.2 ? 0 : int(rnd, 1, 5))) };
-  if (P.from === 0) P.xs[0] = 0;
-  return vals(P).length >= 4 && P.xs[P.xs.length - 1] > 0 && N(P) >= 9 && N(P) <= 20 && ok(P) ? P : undefined;
-});
-const tab = (rnd: Rnd, hi = 12, ok: (P: W) => boolean = () => true): W => re(() => {
-  const P = { from: int(rnd, 1, 6), xs: Array.from({ length: int(rnd, 5, 6) }, () => int(rnd, 2, hi)) };
-  return ok(P) ? P : undefined;
-});
-const cap = (s: string) => s[0].toUpperCase() + s.slice(1);
-type Src = { g: G; P: W; head: string; ex: Partial<Question>; where: string };
-const wSrc = (g: G, P: W): Src => ({ g, P, head: `The line plot shows the ${g.os} ${g.at}.`, where: "line plot", ex: { pic: { kind: "flplot", q: 1, from: P.from, to: P.from + P.xs.length - 1, xs: P.xs, w: g.os, of: g.es, flat: true } } });
-const freqPic = (g: G, P: W, ask?: number): CountPic => ({ kind: "freq", head: [cap(g.os), "Frequency"], rows: P.xs.map((k, i): [string, number] => [String(P.from + i), k]), ...(ask !== undefined ? { ask } : {}) });
-const tSrc = (g: G, P: W, ask?: number): Src => ({ g, P, head: `The frequency table shows the ${g.os} ${g.at}.`, where: "table", ex: { pic: freqPic(g, P, ask) } });
-type Mk = (rnd: Rnd, g?: (g: G) => boolean, ok?: (P: W) => boolean) => Src;
-const LP: Mk = (rnd, g, ok) => wSrc(grp(rnd, g), plot(rnd, ok));
-const FT: Mk = (rnd, g, ok) => tSrc(grp(rnd, g), tab(rnd, 12, ok));
-const th = (g: G, n: number) => `${n} ${n === 1 ? g.o : g.os}`;
-const allHow = (P: W) => `${vals(P).map((x) => `${at(P, x)} ${X} ${x}`).join(" + ")} = ${T(P)}`;
-/** a number of things with enough groups: for a column */
-const col = (rnd: Rnd, P: W, lo = 2) => pick(rnd, vals(P).filter((x) => x >= 2 && at(P, x) >= lo));
-const hasCol = (lo = 2, n = 1) => (P: W) => vals(P).filter((x) => x >= 2 && at(P, x) >= lo).length >= n;
 
 const wCmp = (mk: Mk): Gen => (rnd, level) => {
   const w = pick<Cmp>(rnd, ["at least", "at most", "more than", "fewer than"]);
@@ -143,9 +100,6 @@ const mMiss: Gen = (rnd, level) => {
 };
 
 // ======================= frequency tables from lists =======================
-const small5 = (rnd: Rnd): W => re(() => { const P = { from: int(rnd, 2, 14), xs: Array.from({ length: 4 }, () => int(rnd, 1, 5)) }; return N(P) >= 10 && N(P) <= 14 && new Set(P.xs).size >= 3 ? P : undefined; });
-const listW = (rnd: Rnd, P: W) => shuffled(rnd, P.xs.flatMap((k, i) => Array.from({ length: k }, () => P.from + i)));
-const LH = (g: G, l: number[]) => `These are the numbers of ${g.os} ${g.at}: ${l.join(", ")}.`;
 const cOne: Gen = (rnd, level) => {
   const g = grp(rnd), P = small5(rnd), t = pick(rnd, vals(P)), k = at(P, t), n = at(P, t + 1) || at(P, t - 1);
   return num(level, `${LH(g, listW(rnd, P))} ${form(rnd, `In a frequency table, what is the frequency of ${t}?`, `Which frequency goes under ${t} in a frequency table?`)}`, k, [[t, "That is the number itself, not how often it comes."], [n, `That is the frequency of ${at(P, t + 1) ? t + 1 : t - 1}.`], [N(P), "That counts the whole list."], [k + 1, "That is one too many."]], `${t} is in the list ${k} ${k === 1 ? "time" : "times"}.`);
@@ -185,32 +139,6 @@ const cMore: Gen = (rnd, level) => {
 };
 
 // ======================= line plots with fractions =======================
-let US = false;
-type Fc = { e: string; es: string; p: string; u: string; us: string; st: string };
-const c_ = (e: string, p: string, m: string, y: string, st: string): Fc => ({ e, es: e === "box" ? "boxes" : `${e}s`, p, u: US ? y : m, us: `${US ? y : m}s`, st });
-const fc = (rnd: Rnd) => pick(rnd, [c_("piece", "of", "meter", "yard", "ribbon"), c_("piece", "of", "meter", "yard", "wire"), c_("jug", "with", "liter", "quart", "juice"), c_("can", "with", "liter", "quart", "paint"), c_("bag", "of", "kilogram", "pound", "rice"), c_("box", "of", "kilogram", "pound", "clay")]);
-/** xs[i] X's over (from + i)/q, 9 marks from a whole number on */
-type Fp = { q: number; from: number; xs: number[] };
-const ts = (F: Fp) => F.xs.flatMap((k, i) => Array.from({ length: k }, () => F.from + i)), fN_ = (F: Fp) => sum(F.xs), fT = (F: Fp): R => [sum(ts(F)), F.q];
-const cols = (F: Fp) => F.xs.flatMap((k, i) => (k ? [F.from + i] : [])), kAt = (F: Fp, t: number) => F.xs[t - F.from] ?? 0;
-const fplot = (rnd: Rnd, lo: number, hi: number, ok: (F: Fp) => boolean = () => true, q0?: number): Fp => re(() => {
-  const q = q0 ?? pick(rnd, [8, 6]), from = q * pick(rnd, US ? [0, 2] : [0, 1]), xs = Array.from({ length: 9 }, (_, i) => (from + i === 0 || rnd() < 0.45 ? 0 : int(rnd, 1, 3))), F = { q, from, xs };
-  return sum(xs) >= lo && sum(xs) <= hi && cols(F).length >= 3 && ok(F) ? F : undefined;
-});
-const V = (F: Fp, t: number) => S([t, F.q]);
-const amt = (c: Fc, r: R) => `${S(r)} ${v(r) <= 1 ? c.u : c.us}`;
-const of = (c: Fc, F: Fp, t: number) => `${c.es} ${c.p} ${amt(c, [t, F.q])}`;
-const fpic = (c: Fc, F: Fp): Partial<Question> => ({ pic: { kind: "flplot", q: F.q, from: F.from, to: F.from + 8, xs: F.xs, w: c.us, of: "amounts", flat: true } });
-/** a measurement as people write it down: 6/8 for 3/4 now and then */
-const rough = (rnd: Rnd, F: Fp, t: number, p = 0.5) => { const w = Math.floor(t / F.q), r = t % F.q, d = pick(rnd, F.q === 8 ? [8, 4] : [6]); return r && rnd() < p && (r * d) % F.q === 0 ? `${w ? `${w} ` : ""}${(r * d) / F.q}/${d}` : V(F, t); };
-const listF = (rnd: Rnd, F: Fp) => shuffled(rnd, ts(F)).map((t) => rough(rnd, F, t)).join(", ");
-const FH = (c: Fc) => `The line plot shows the ${c.us} of ${c.st} in each ${c.e}.`;
-const FL = (c: Fc, p: string, n: number, l: string) => `${p} measures ${n} ${c.es} of ${c.st}, in ${c.us}: ${l}.`;
-/** the data as a picture or as a list to make a line plot from */
-const fsrc = (rnd: Rnd, c: Fc, F: Fp): [string, Partial<Question>] => (rnd() < 0.5 ? [FH(c), fpic(c, F)] : [`${FL(c, who(rnd), fN_(F), listF(rnd, F))} Make a line plot of the data.`, {}]);
-const fHow = (F: Fp, l = cols(F)) => { const tot: R = [sum(l.map((t) => t * kAt(F, t))), F.q]; return l.length === 1 && kAt(F, l[0]) === 1 ? S(tot) : `${l.map((t) => (kAt(F, t) === 1 ? V(F, t) : `${kAt(F, t)} ${X} ${V(F, t)}`)).join(" + ")} = ${S(tot)}`; };
-const big = (F: Fp) => cols(F).filter((t) => kAt(F, t) >= 2);
-const one = (F: Fp): R => [1, F.q];
 
 // ---- 10.2.1 make line plots ----
 const kOver: Gen = (rnd, level) => {
@@ -334,20 +262,8 @@ const T10 = {
   f2: Q6(wCmp(FT), mOr, wAll(FT), alt(wFrac(FT), wTwo(FT)), alt(mShare, mMoney), mMiss),
   fc: Q6(cOne, cRow, cWrong, cLeft, cGroup, cMore),
   cr: Q6(rTrue, rSide, rTotal, rNeed, alt(rShare, rMore), rSell),
-};
-const IM: Record<keyof typeof T10, IntroPart[]> = {
-  wh: I("Each X is one group", "In this line plot each X stands for one crate, and the number under it tells how many melons are in the crate. 3 X's over 11 mean 3 crates with 11 melons each, so 33 melons, not 3. For all the melons, do this for every mark and add. \"At least 12\" means 12 or more, \"at most 12\" means 12 or fewer; \"more than\" and \"fewer than\" leave out the number itself. For a fraction of the crates, the denominator is the number of all X's. To give every crate the same number, find all the melons first, then divide by the number of crates.", "2 X's over 11 and 1 X over 14: 36 melons in 3 crates, or 12 in each if they are shared equally."),
-  mk: I("One X for each measurement", "First choose the marks. Every measurement must be on a mark: for fifths and halves, use tenths, because 10 is the least common multiple of 5 and 2. Then put one X over its mark for each measurement. Equal fractions share a mark: 8/10 and 4/5 are the same place. Sometimes you must calculate first, for example subtract what was taken away or divide a total into equal parts. At the end, check: there are as many X's as measurements, and each mark has as many X's as the list says. If one X is missing and you know the total, add the X's you see and subtract.", "The list 2/5, 7/10, 4/10 needs a mark every 1/10. Two X's go over 2/5 and one over 7/10."),
-  ci: I("Read the plot, then calculate", "A line plot tells you two things: the amount under each mark, and how many times it comes. 3 X's over 7/10 are 3 times 7/10, so 2 1/10 in all. Then use what you know about fractions. How many parts of 1/10 are in it? Divide by 1/10: 21 parts. What is a part of it? Multiply by the fraction. What does it cost? Multiply by the price for 1 whole. If everything were shared equally, add all the X's and divide by the number of X's, not by the number of marks. From the first to the last X, count spaces, not marks.", "9/10, 9/10 and 3/10 make 2 1/10. Shared equally by 3, each one has 7/10."),
-  f1: I("What is a frequency?", "A frequency table has two rows. The first row shows a number, and the row under it shows its frequency: how many times this number comes. If 14 is in the row \"Apples\" and 20 is its frequency, then 20 trees have 14 apples each. Do not mix up the two rows! The most frequent number has the greatest frequency. Add all the frequencies to find how many trees there are. Multiply a number by its frequency to find how many apples these trees have together. If a frequency is missing, work backward: subtract from the sum, or divide.", "Under 15 the frequency is 20: 20 trees with 15 apples each have 300 apples."),
-  f2: I("Two or more steps", "Plan before you calculate. For all the things in a table, multiply each number by its frequency, then add the products. Never add the top row alone: it shows each number only once. For a fraction, the denominator is the sum of all the frequencies. For equal shares, divide all the things by the sum of the frequencies; the answer can be a mixed number. If a frequency is missing and you know how many things there are, find how many are missing first, then divide by the number above it. \"At least\" and \"at most\" count the number itself.", "13 with frequency 20 and 16 with frequency 10: 260 and 160 make 420 things in 30 groups, so 14 each."),
-  fc: I("From a list to a table", "Write every number of the list once in the top row, in order. Go through the list and make a tally mark for each number; cross it out in the list. Then count the marks: that is the frequency. Check: the frequencies together are as many as the numbers in the list. If one is missing or wrong, the sum shows it. When there are many different numbers, use groups such as 70–79 and 80–89. The first and the last number both belong to the group: 70 and 79 are in 70–79, but 80 is in the next group.", "The list 71, 79, 80, 70, 84: the group 70–79 has 3 numbers, and 80–89 has 2."),
-  cr: I("Check the steps", "Before you believe an answer, work it out yourself. With line plots, some mistakes come again and again. Someone adds each mark once, but 3 X's mean three times. Someone counts the X's, but wants the total of the amounts. Someone divides by the number of marks, but every X is one share. Someone forgets that \"at least\" counts the number itself and \"more than\" does not. Try each mistake: which one gives the wrong answer you see? If none does and your answer is the same, there is no mistake. In long problems, write down every step.", "Two X's over 3/10 and one over 9/10 make 1 1/2, not 1 1/5."),
-};
-const usQuiz = (quiz: GkChapter["quiz"]): GkChapter["quiz"] => (rnd) => { US = true; try { return quiz(rnd); } finally { US = false; } };
-let J = 0; // small strides through the seed, as in Topic 8
-const CH = (id: string, k: keyof typeof T10): GkChapter => { J = (J % 10) + 1; return C(id, IM[k], noBan(IM[k], by(J, T10[k]))); };
-const CU = (id: string, k: keyof typeof T10): GkChapter => { const c = CH(id, k); return { ...c, us: { intro: c.intro, quiz: C(id, c.intro, usQuiz(noBan(c.intro, by(J + 3, T10[k])))).quiz } }; };
+};let J = 0; // small strides through the seed, as in Topic 8
+const { CH, CU } = builder({ T: T10, intro: INTRO10, introUS: INTRO10_US, extra: EXTRA10, third: THIRD10, stride: () => (J = (J % 10) + 1) });
 export const CHAPTERS: GkChapter[] = [
   CH("10.1.1", "wh"),
   CU("10.2.1", "mk"),

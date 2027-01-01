@@ -7,11 +7,68 @@
   "intro": [
     {
       "heading": "Say it exactly",
-      "text": "A number without its unit says little. Be precise: say what the number counts, in which unit, and for how many things. Check each line of the work: is the number of small units right, is the step right? If things must fit, the answer is a whole number, and the rest is room left over. If you must buy enough, take one more pack when something is missing. 1 kilometer (km) = 1,000 meters (m), 1 meter = 100 centimeters (cm), 1 centimeter = 10 millimeters (mm). Never say \"about right\" when you can say how much is left or missing."
+      "text": "\"The answer is 12.\" 12 what? A number without its unit says little. Always say what the number counts, and in which unit.\n- 1 kilometer (km) = 1,000 meters (m)\n- 1 meter = 100 centimeters (cm)\n- 1 centimeter = 10 millimeters (mm)\nChoose the unit that fits. A pen is about 14 centimeters long. Nobody says 0.00014 kilometer.",
+      "pic": {
+        "kind": "table",
+        "head": [
+          "meters",
+          "centimeters"
+        ],
+        "rows": [
+          [
+            "1",
+            100
+          ],
+          [
+            "2",
+            200
+          ],
+          [
+            "3",
+            300
+          ],
+          [
+            "4",
+            400
+          ]
+        ],
+        "comma": true
+      }
     },
     {
-      "heading": "Example",
-      "text": "A shelf 3 meters long holds 14 boxes of 21 centimeters. 6 centimeters are left."
+      "heading": "Example 1: What is left?",
+      "text": "A shelf is 3 meters long. Boxes of 43 centimeters stand on it. 300 ÷ 43 is 6, and 6 × 43 = 258. So 6 boxes fit, and 42 centimeters are left. There is no space for one more box.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Enough, or too little?",
+      "text": "You need 11 pieces of 70 centimeters and have 8 meters. 11 × 70 = 770 centimeters, and you have 800. It is enough: 30 centimeters are left over.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Find the first mistake",
+      "text": "Read the work line by line. Ask at each line: is the number of small units right? Is the step right? Stop at the first wrong line.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Equal spaces",
+      "text": "Two windows, each 110 centimeters wide, are in a wall of 5 meters 50 centimeters. All the spaces are equal: between the windows and at both ends. How wide is each space?\n1. The windows: 2 × 110 = 220 centimeters.\n2. What is left: 550 − 220 = 330 centimeters.\n3. Count the spaces: left end, middle, right end. That is 3.\n4. 330 ÷ 3 = **110** centimeters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "With a space at both ends, there is one more space than things. Without them, there is one less. Make a small drawing.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put the things and the spaces together again. Do you get the whole length?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Say the number, the unit, and what it counts.\n- Say exactly how much is left or missing.\n- Count the spaces in a drawing.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -151,11 +208,68 @@
     "intro": [
       {
         "heading": "Say it exactly",
-        "text": "A number without its unit says little. Be precise: say what the number counts, in which unit, and for how many things. Check each line of the work: is the number of small units right, is the step right? If things must fit, the answer is a whole number, and the rest is room left over. If you must buy enough, take one more pack when something is missing. 1 foot (ft) = 12 inches (in.), 1 yard (yd) = 3 feet, 1 mile (mi) = 1,760 yards = 5,280 feet. Never say \"about right\" when you can say how much is left or missing."
+        "text": "\"The answer is 12.\" 12 what? A number without its unit says little. Always say what the number counts, and in which unit.\n- 1 foot (ft) = 12 inches (in.)\n- 1 yard (yd) = 3 feet = 36 inches\n- 1 mile (mi) = 1,760 yards = 5,280 feet\nChoose the unit that fits. A pen is about 6 inches long. Nobody says 0.0001 mile.",
+        "pic": {
+          "kind": "table",
+          "head": [
+            "feet",
+            "inches"
+          ],
+          "rows": [
+            [
+              "1",
+              12
+            ],
+            [
+              "2",
+              24
+            ],
+            [
+              "3",
+              36
+            ],
+            [
+              "4",
+              48
+            ]
+          ],
+          "comma": true
+        }
       },
       {
-        "heading": "Example",
-        "text": "A shelf 10 feet long holds 5 boxes of 23 inches. 5 inches are left."
+        "heading": "Example 1: What is left?",
+        "text": "A shelf is 10 feet long. Boxes of 23 inches stand on it. 120 ÷ 23 is 5, and 5 × 23 = 115. So 5 boxes fit, and 5 inches are left. There is no space for one more box.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: Enough, or too little?",
+        "text": "You need 11 pieces of 7 inches and have 6 feet. 11 × 7 = 77 inches, and you have only 72. It is not enough: 5 inches are missing.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: Find the first mistake",
+        "text": "Read the work line by line. Ask at each line: is the number of small units right? Is the step right? Stop at the first wrong line.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: Equal spaces",
+        "text": "Two windows, each 39 inches wide, are in a wall of 14 feet. All the spaces are equal: between the windows and at both ends. How wide is each space?\n1. The windows: 2 × 39 = 78 inches.\n2. What is left: 168 − 78 = 90 inches.\n3. Count the spaces: left end, middle, right end. That is 3.\n4. 90 ÷ 3 = **30** inches.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "With a space at both ends, there is one more space than things. Without them, there is one less. Make a small drawing.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Put the things and the spaces together again. Do you get the whole length?",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Say the number, the unit, and what it counts.\n- Say exactly how much is left or missing.\n- Count the spaces in a drawing.",
+        "kind": "sum"
       }
     ],
     "sets": [

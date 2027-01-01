@@ -7,11 +7,68 @@
   "intro": [
     {
       "heading": "Masses with a decimal point",
-      "text": "1 kilogram (kg) = 1,000 grams (g), 1 gram = 1,000 milligrams (mg). The factor is 1,000, so the decimal point moves 3 places: left to a bigger unit, right to a smaller one. Zeros hold the empty places: 7 grams are 0.007 kilograms. Write all amounts in one unit before you compare, add, or subtract them."
+      "text": "- 1 kilogram (kg) = 1,000 grams (g)\n- 1 gram = 1,000 milligrams (mg)\nThe decimal point moves 3 places: to the right for a smaller unit, and to the left for a bigger one. 0.1 kilogram is 100 grams, 0.01 kilogram is 10 grams, and 0.001 kilogram is 1 gram.",
+      "pic": {
+        "kind": "table",
+        "head": [
+          "kilograms",
+          "grams"
+        ],
+        "rows": [
+          [
+            "1",
+            1000
+          ],
+          [
+            "2",
+            2000
+          ],
+          [
+            "3",
+            3000
+          ],
+          [
+            "4",
+            4000
+          ]
+        ],
+        "comma": true
+      }
     },
     {
-      "heading": "Example",
-      "text": "20 kilograms and 7 grams are 20.007 kilograms."
+      "heading": "Example 1: To the smaller unit",
+      "text": "11.03 kilograms: 3 places to the right. That is **11,030** grams.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: To the bigger unit",
+      "text": "95 grams: 3 places to the left, with a zero in the tenths place: **0.095** kilogram.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Compare",
+      "text": "Which is heavier, 1.3 kilograms or 1,290 grams? 1.3 kilograms are 1,300 grams. That is 10 grams more.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: The empty jar",
+      "text": "A jar full of jam has a mass of 1.19 kilograms. When half of the jam is eaten, it has a mass of 0.69 kilogram. What is the mass of the empty jar?\n1. What is gone is half of the jam: 1.19 − 0.69 = 0.5 kilogram.\n2. The other half is still in the jar. It has the same mass.\n3. The empty jar: 0.69 − 0.5 = 0.19 kilogram, or **190** grams.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "2 kilograms 7 grams are 2.007 kilograms, not 2.7 kilograms. And when half of the jam is gone, the jar itself is still whole.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Empty jar and all the jam together: do they give the full jar?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- 3 places to the right, or 3 places to the left.\n- Write all amounts in one unit before you compare them.\n- The difference between full and half full is half of what was in it.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -152,11 +209,68 @@
     "intro": [
       {
         "heading": "Weights with a decimal point",
-        "text": "1 pound (lb) = 16 ounces (oz), 1 ton (T) = 2,000 pounds. A decimal part of a pound is a part of 16 ounces, not of 10: half a pound is 8 ounces. Multiply the decimal by 16. To go back, divide the ounces by 16. Write all amounts in one unit before you compare, add, or subtract them."
+        "text": "- 1 pound (lb) = 16 ounces (oz)\n- 1 ton (T) = 2,000 pounds\nA decimal part of a pound is a part of 16 ounces, not of 10. 0.5 pound is 8 ounces, 0.25 pound is 4 ounces, and 0.125 pound is 2 ounces.",
+        "pic": {
+          "kind": "table",
+          "head": [
+            "pounds",
+            "ounces"
+          ],
+          "rows": [
+            [
+              "1",
+              16
+            ],
+            [
+              "2",
+              32
+            ],
+            [
+              "3",
+              48
+            ],
+            [
+              "4",
+              64
+            ]
+          ],
+          "comma": true
+        }
       },
       {
-        "heading": "Example",
-        "text": "20 pounds and 8 ounces are 20.5 pounds."
+        "heading": "Example 1: To the smaller unit",
+        "text": "11.25 pounds: 11 × 16 = 176, and 0.25 of 16 is 4. That is **180** ounces.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: To the bigger unit",
+        "text": "216 ounces: 13 pounds are 208 ounces. 8 ounces are left, and that is half a pound: **13.5** pounds.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: Compare",
+        "text": "Which is heavier, 1.5 pounds or 23 ounces? 1.5 pounds are 24 ounces. That is 1 ounce more.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: The empty jar",
+        "text": "A jar full of jam weighs 3.25 pounds. When half of the jam is eaten, it weighs 2 pounds. How much does the empty jar weigh?\n1. What is gone is half of the jam: 3.25 − 2 = 1.25 pounds.\n2. The other half is still in the jar. It weighs the same.\n3. The empty jar: 2 − 1.25 = 0.75 pound, or **12** ounces.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "2 pounds 8 ounces are 2.5 pounds, not 2.8 pounds. And when half of the jam is gone, the jar itself is still whole.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Empty jar and all the jam together: do they give the full jar?",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Multiply the decimal part by 16.\n- Write all amounts in one unit before you compare them.\n- The difference between full and half full is half of what was in it.",
+        "kind": "sum"
       }
     ],
     "sets": [

@@ -6,12 +6,69 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Two or more steps",
-      "text": "Plan before you calculate. For all the things in a table, multiply each number by its frequency, then add the products. Never add the top row alone: it shows each number only once. For a fraction, the denominator is the sum of all the frequencies. For equal shares, divide all the things by the sum of the frequencies; the answer can be a mixed number. If a frequency is missing and you know how many things there are, find how many are missing first, then divide by the number above it. \"At least\" and \"at most\" count the number itself."
+      "heading": "More than one step",
+      "text": "In a frequency table every column is a little multiplication: frequency × number. For all the things, do this for every column, and then add.",
+      "pic": {
+        "kind": "freq",
+        "head": [
+          "Crayons",
+          "Frequency"
+        ],
+        "rows": [
+          [
+            "11",
+            13
+          ],
+          [
+            "12",
+            14
+          ],
+          [
+            "14",
+            3
+          ]
+        ]
+      }
     },
     {
-      "heading": "Example",
-      "text": "13 with frequency 20 and 16 with frequency 10: 260 and 160 make 420 things in 30 groups, so 14 each."
+      "heading": "Example 1: All the crayons",
+      "text": "13 boxes have 11 crayons, 14 boxes have 12 crayons and 3 boxes have 14 crayons.\n1. 13 × 11 = 143\n2. 14 × 12 = 168\n3. 3 × 14 = 42\nTogether: 143 + 168 + 42 = **353** crayons.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Only some columns",
+      "text": "\"More than 11\" means the columns 12 and 14: 14 + 3 = 17 boxes with 168 + 42 = **210** crayons.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: How much do they cost?",
+      "text": "Every crayon of these 210 costs $2: 210 × 2 = **$420**. First find the number of crayons, and multiply by the price at the end.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A frequency is missing",
+      "text": "All the boxes together have 400 crayons. The table shows 353 of them. The column with 47 crayons in a box has no frequency yet.\n400 − 353 = 47 crayons are missing, and 47 ÷ 47 = 1. So there is one such box.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Fill them up",
+      "text": "Every box should have at least 14 crayons. How many crayons must be added?\n1. Boxes with 11 need 14 − 11 = 3 each: 13 × 3 = 39.\n2. Boxes with 12 need 14 − 12 = 2 each: 14 × 2 = 28.\n3. Boxes with 14 need nothing.\nTogether: 39 + 28 = **67** crayons.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not add the frequencies when the question asks for crayons. The frequencies count boxes.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "All the crayons ÷ all the boxes must be between the smallest and the greatest number in the table.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Read which columns the question needs.\n- Multiply in every column, then add.\n- Price, share or difference come at the end.",
+      "kind": "sum"
     }
   ],
   "sets": [

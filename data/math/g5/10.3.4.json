@@ -6,12 +6,68 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "From a list to a table",
-      "text": "Write every number of the list once in the top row, in order. Go through the list and make a tally mark for each number; cross it out in the list. Then count the marks: that is the frequency. Check: the frequencies together are as many as the numbers in the list. If one is missing or wrong, the sum shows it. When there are many different numbers, use groups such as 70–79 and 80–89. The first and the last number both belong to the group: 70 and 79 are in 70–79, but 80 is in the next group."
+      "heading": "Count the list, number by number",
+      "text": "Here are the numbers of seeds in some flowers: 21, 22, 21, 24, 22, 21, 23. Make a frequency table of them.\n1. Write every different number once, in order: 21, 22, 23, 24.\n2. Count how often each one comes, and cross it out in the list.\n3. Write the frequency: 21 comes 3 times, 22 two times, 23 once and 24 once.\n4. Check: 3 + 2 + 1 + 1 = 7. The list has 7 numbers, too.",
+      "pic": {
+        "kind": "freq",
+        "head": [
+          "Seeds",
+          "Frequency"
+        ],
+        "rows": [
+          [
+            "21",
+            3
+          ],
+          [
+            "22",
+            2
+          ],
+          [
+            "23",
+            1
+          ],
+          [
+            "24",
+            1
+          ]
+        ]
+      }
     },
     {
-      "heading": "Example",
-      "text": "The list 71, 79, 80, 70, 84: the group 70–79 has 3 numbers, and 80–89 has 2."
+      "heading": "Example 1: Find a mistake in a table",
+      "text": "A table says that 22 has the frequency 3. Count in the list: 22 comes only two times. So this frequency is wrong. The sum of the frequencies helps you: 8 is not 7.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Groups of numbers",
+      "text": "If there are many different numbers, put them into groups: 20–29, 30–39, 40–49. The number 30 belongs to 30–39, and 29 belongs to 20–29.\nWith 25, 29, 30, 38, 39 and 41 the frequencies are 2, 3 and 1.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: New numbers come",
+      "text": "3 more numbers come: 33, 40 and 36. Two of them are from 30 to 39. So the frequency of this group grows from 3 to **5**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Every frequency the same",
+      "text": "Look at the table again: the frequencies are 3, 2, 1 and 1. How many more flowers do you need at least, so that every number comes equally often?\n1. The greatest frequency is 3. So every number must come 3 times.\n2. That makes 4 × 3 = 12 flowers.\n3. There are 7 already: 12 − 7 = **5** more flowers.\nYou may not take flowers away, so 3 is the smallest frequency that works.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The frequency of 21 is 3. The number itself is 21. Do not mix them up.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Add all the frequencies. You must get the length of the list.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- One row for every different number, or for every group.\n- Count, cross out, write.\n- The frequencies together make the number of all the data.",
+      "kind": "sum"
     }
   ],
   "sets": [

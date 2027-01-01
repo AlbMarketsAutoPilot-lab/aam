@@ -7,11 +7,68 @@
   "intro": [
     {
       "heading": "Liters and milliliters",
-      "text": "1 liter (L) = 1,000 milliliters (mL). A thousand is ten to the third power, so multiply or divide by that power of ten. Divide to get a bigger unit, multiply to get a smaller one. Add two amounts in the same unit before you change it. If an amount lies between two whole numbers, change both of them into the small unit and compare. Check someone's work by asking: should there be more units or fewer?"
+      "text": "- 1 liter (L) = 1,000 milliliters (mL)\n1,000 is 10³. So from liters to milliliters you multiply by 10³, and from milliliters to liters you divide by 10³.",
+      "pic": {
+        "kind": "table",
+        "head": [
+          "liters",
+          "milliliters"
+        ],
+        "rows": [
+          [
+            "1",
+            1000
+          ],
+          [
+            "2",
+            2000
+          ],
+          [
+            "3",
+            3000
+          ],
+          [
+            "4",
+            4000
+          ]
+        ],
+        "comma": true
+      }
     },
     {
-      "heading": "Example",
-      "text": "300 liters are 300,000 milliliters."
+      "heading": "Example 1: With an exponent",
+      "text": "113 liters: 113 × 10³ = **113,000** milliliters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Many equal amounts",
+      "text": "44 glasses hold 250 milliliters each. 44 × 250 = 11,000, and 11,000 ÷ 1,000 = **11** liters.\nMultiply first, then change the unit. So you have only whole numbers.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: What is missing?",
+      "text": "A bucket holds 13 liters. There are 11 liters 200 milliliters in it. Up to 12 liters 800 milliliters are missing, and then 1 more liter: **1,800** milliliters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Two hoses",
+      "text": "A pool holds 99 liters. One hose brings 5,000 milliliters each minute, and another one brings 4,000 milliliters. Both are open. When is the pool full?\n1. Together they bring 5,000 + 4,000 = 9,000 milliliters each minute.\n2. That is 9 liters each minute.\n3. 99 ÷ 9 = **11** minutes.\nTwo hoses are faster than one. So the time must be shorter than with one hose.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not add the two times. Add what the hoses bring in one minute.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Think of one big bottle. How many of them would your answer fill?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- To a bigger unit: divide. To a smaller unit: multiply.\n- Add amounts only in the same unit.\n- Two at the same time: add what they do in one minute.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -152,11 +209,68 @@
     "intro": [
       {
         "heading": "Small and big measures",
-        "text": "1 cup (c) = 8 fluid ounces (fl oz), 1 pint (pt) = 2 cups, 1 quart (qt) = 2 pints, 1 gallon (gal) = 4 quarts. Some changes need more steps: from gallons to cups, multiply by 4 to get quarts, then by 4 again. To go back, divide. Divide to get a bigger unit, multiply to get a smaller one. Add two amounts in the same unit before you change it. If an amount lies between two whole numbers, change both of them into the small unit and compare. Check someone's work by asking: should there be more units or fewer?"
+        "text": "- 1 cup (c) = 8 fluid ounces (fl oz)\n- 1 pint (pt) = 2 cups\n- 1 quart (qt) = 2 pints = 4 cups\n- 1 gallon (gal) = 4 quarts = 16 cups\nFrom gallons to cups there are two steps: gallons to quarts (× 4), then quarts to cups (× 4). On the way back, divide two times.",
+        "pic": {
+          "kind": "table",
+          "head": [
+            "gallons",
+            "quarts"
+          ],
+          "rows": [
+            [
+              "1",
+              4
+            ],
+            [
+              "2",
+              8
+            ],
+            [
+              "3",
+              12
+            ],
+            [
+              "4",
+              16
+            ]
+          ],
+          "comma": true
+        }
       },
       {
-        "heading": "Example",
-        "text": "200 gallons are 800 quarts, or 3,200 cups."
+        "heading": "Example 1: Two steps",
+        "text": "23 gallons: 23 × 4 = 92 quarts, and 92 × 4 = **368** cups.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: Many equal amounts",
+        "text": "88 glasses hold 2 cups each. 88 × 2 = 176, and 176 ÷ 16 = **11** gallons.\nMultiply first, then change the unit. So you have only whole numbers.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: What is missing?",
+        "text": "A bucket holds 13 quarts. There are 11 quarts 3 cups in it. Up to 12 quarts 1 cup is missing, and then 1 more quart: **5** cups.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: Two hoses",
+        "text": "A pool holds 99 gallons. One hose brings 20 quarts each minute, and another one brings 16 quarts. Both are open. When is the pool full?\n1. Together they bring 20 + 16 = 36 quarts each minute.\n2. That is 9 gallons each minute.\n3. 99 ÷ 9 = **11** minutes.\nTwo hoses are faster than one. So the time must be shorter than with one hose.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "Do not add the two times. Add what the hoses bring in one minute.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Think of one big bottle. How many of them would your answer fill?",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- To a bigger unit: divide. To a smaller unit: multiply.\n- Add amounts only in the same unit.\n- Two at the same time: add what they do in one minute.",
+        "kind": "sum"
       }
     ],
     "sets": [
