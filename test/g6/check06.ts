@@ -175,7 +175,7 @@ const RULES: Record<string, Rule[]> = {
     [X("^\\w+ pays \\$# for a [a-z ]+ that is #% off\\. What was the regular price\\?$"), (m) => D(n(m[1]) / off(m[2]))],
     [X("^A sign says: #% off, now only \\$#\\. What was the price of the [a-z ]+ before\\?$"), (m) => D(n(m[2]) / off(m[1]))],
     [X("^A [a-z ]+ is #% off\\. With a coupon, \\w+ gets \\$# more off the sale price and pays \\$#\\. (?:What was the original price|How much was it before the sale)\\?$"), (m) => D((n(m[2]) + n(m[3])) / off(m[1]))],
-    [X("^\\w+ buys # equal shirts at #% off and pays \\$# in all\\. (?:What was the original price of one shirt|How much did one shirt cost before the sale)\\?$"), (m) => D(n(m[3]) / n(m[1]) / off(m[2]))],
+    [X("^\\w+ buys # equal chairs at #% off and pays \\$# in all\\. (?:What was the original price of one chair|How much did one chair cost before the sale)\\?$"), (m) => D(n(m[3]) / n(m[1]) / off(m[2]))],
     [X("^A [a-z ]+ was #% off\\. Then the store took another #% off the sale price\\. (?:Now it costs \\$#\\. What was the original price|The price is \\$# now\\. How much was it at the very beginning)\\?$"), (m) => D(n(m[3] ?? m[4]) / off(m[2]) / off(m[1]))],
     [X("^A [a-z ]+ costs \\$# after #% off\\. \\w+ adds #% of \\$# to find the original price\\. (?:How much too low is this result|By how much does \\w+ miss the right price)\\?$"), (m) => { expect([m[3], m[4]]).toEqual([m[2], m[1]]); return D(Math.round((n(m[1]) / off(m[2]) - n(m[1]) * (1 + pc(m[2]))) * 100) / 100); }],
   ],

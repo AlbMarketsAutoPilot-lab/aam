@@ -6,12 +6,85 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "First find one part",
-      "text": "Percent means out of 100, and the whole is always 100%. A picture may have any number of equal parts. Count all of them and divide 100% by this number: that is one part. Then multiply by the parts you want. Boxes in rows work the same way: all the rows together are the whole. If the number 1, or one square, is the whole, more than that is more than 100%. And if you know which percent a few parts are, find out how many parts make 100%."
+      "heading": "One whole is 100%",
+      "text": "Percent means \"out of 100\". The whole thing is always 100%. So first find out which part is the whole, and how much of it one small part is worth."
     },
     {
-      "heading": "Example",
-      "text": "A strip has 500 equal parts, and 1 part is blue. One part is 0.2%, so 0.2% is blue and 99.8% is white."
+      "heading": "Example 1: Equal parts",
+      "text": "The rectangle is cut into 20 equal parts. One part is 100% ÷ 20 = 5%. 6 parts are blue: 6 × 5% = **30%**. The white part is 100% − 30% = **70%**.",
+      "kind": "example",
+      "pic": {
+        "kind": "fgrid",
+        "a": 3,
+        "n": 4,
+        "b": 2,
+        "m": 5
+      }
+    },
+    {
+      "heading": "Example 2: Boxes of a tape diagram",
+      "text": "Look at the animals. There are 3 + 7 = 10 boxes in all, so one box is 100% ÷ 10 = 10%. Cats have 3 boxes: **30%** of the animals.",
+      "kind": "example",
+      "pic": {
+        "kind": "tdia",
+        "rows": [
+          [
+            "Cats",
+            3
+          ],
+          [
+            "Dogs",
+            7
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 3: More than one whole",
+      "text": "If one big square is 100%, then a full square and 25 of 100 small squares are 100% + 25% = **125%**. Percents can be greater than 100%.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: From a part to the whole",
+      "text": "6 parts of a strip are 25%. How many parts are 100%? 100% is 4 times as much as 25%. So it is 4 × 6 = **24** parts.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The whole changes",
+      "text": "A park has 4 boxes of oaks, 12 boxes of pines and 9 boxes of elms in a diagram. Then all the elms are cut down. What percent of the trees are oaks now?\n1. The elms are gone, so there are only 4 + 12 = 16 boxes left. They are the new 100%.\n2. Oaks are 4 of these 16 boxes, and that is 1/4.\n3. 1/4 of 100% is **25%**.\nBefore, oaks were 4 of 25 boxes, and that was only 16%.",
+      "kind": "example",
+      "pic": {
+        "kind": "tdia",
+        "rows": [
+          [
+            "Oaks",
+            4
+          ],
+          [
+            "Pines",
+            12
+          ],
+          [
+            "Elms",
+            9
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Watch out",
+      "text": "The number of blue parts is not the percent. 6 blue parts of 20 are 30%, not 6%.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Add the percents of all parts. You must get 100%.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- The whole is 100%.\n- Divide 100% by the number of parts to get one part.\n- If the whole changes, all percents change.",
+      "kind": "sum"
     }
   ],
   "sets": [

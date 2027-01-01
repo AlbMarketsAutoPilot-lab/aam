@@ -6,12 +6,53 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Before the sale",
-      "text": "You know the sale price and look for the original price. The original price is 100%. If a thing is 30% off, the sale price is only 70% of it. So divide the sale price by 0.7. Do not add 30% of the sale price: the discount was taken from a greater number. If you know how much was saved, this is the percent of the discount itself. With two discounts, go backward: undo the last one first. You can always check: take the percent off your result."
+      "heading": "Back to the first price",
+      "text": "You know the sale price and the discount. What did it cost before? The regular price is the 100%. The sale price is only a part of it."
     },
     {
-      "heading": "Example",
-      "text": "A car is 1% off and costs $9,900. That is 99% of the price, so it was $10,000."
+      "heading": "Example 1: The sale price is known",
+      "text": "A tent is 20% off and costs $320 now. That is 100% − 20% = 80% of the regular price. 320 ÷ 0.8 = **400** dollars.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: The discount is known",
+      "text": "A rug is 30% off, and you save $150. $150 is 30% of the regular price. 150 ÷ 0.3 = **500** dollars.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A coupon, too",
+      "text": "A desk is 25% off. With a coupon, Lea gets $10 more off and pays $290. Before the coupon it was 290 + 10 = 300 dollars. That is 75%: 300 ÷ 0.75 = **400** dollars.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Two discounts",
+      "text": "A coat was 50% off, and then another 10% was taken off. Now it costs $180. Go backward: 180 ÷ 0.9 = 200, and 200 ÷ 0.5 = **400** dollars.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The mistake",
+      "text": "A game is 50% off and costs $10. 50% of $10 is $5, but the regular price is not 10 + 5 = 15 dollars. It is **$20**. The 50% belong to the regular price.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A discount and a tax",
+      "text": "A bike is 40% off. With 10% sales tax on the sale price, Tao pays $330. What was the regular price?\n1. Without the tax: $330 is 110% of the sale price. 330 ÷ 1.1 = 300 dollars.\n2. $300 is 100% − 40% = 60% of the regular price.\n3. 300 ÷ 0.6 = **500** dollars.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Never add the percent to the sale price. Divide instead.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Go forward once more: 20% off $400 is $80, and 400 − 80 = 320. It fits Example 1.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- The regular price is 100%.\n- Sale price divided by the percent that is left.\n- If two things happened, undo the last one first.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -104,7 +145,7 @@
         {
           "level": "hard",
           "points": 6,
-          "question": "A bike lock was 20% off. Then the store took another 5% off the sale price. The price is $95 now. How much was it at the very beginning?",
+          "question": "A backpack was 20% off. Then the store took another 5% off the sale price. The price is $95 now. How much was it at the very beginning?",
           "answer": "$125",
           "wrong": [
             {
