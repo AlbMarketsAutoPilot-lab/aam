@@ -184,11 +184,13 @@ only what the fixes touch, then report briefly: what was read, what was found, w
 | Grade 5, Topic 16 | done, tested and merged 1 Jan 2027 |
 | Grade 5, Topic 17 | done, tested and merged 1 Jan 2027 |
 | Grade 5, tests, screens and audit | done 1 Jan 2027, merged to `main` on the owner's word; the full test passed but for an old example in `math-records.test.ts`, corrected and run again |
-| Grade 6, Topic 1 | written 1 Jan 2027 (tests and audit after Topic 8) |
-| Grade 6, Topic 2 | written 1 Jan 2027 (tests and audit after Topic 8) |
-| Grade 6, Topic 3 | written 1 Jan 2027 (tests and audit after Topic 8) |
-| Grade 6, Topic 4 | written 1 Jan 2027 (tests and audit after Topic 8) |
-| Grade 6, Topic 5 | written 1 Jan 2027 (tests and audit after Topic 8) |
-| Grade 6, Topic 6 | written 1 Jan 2027 (tests and audit after Topic 8) |
-| Grade 6, Topic 7 | written 1 Jan 2027 (tests and audit after Topic 8) |
-| Grade 6, Topic 8 | written 1 Jan 2027 (tests and audit after Topic 8) |
+| Grade 6, Topic 1 | done, tested and merged 1 Jan 2027 |
+| Grade 6, Topic 2 | done, tested and merged 1 Jan 2027 |
+| Grade 6, Topic 3 | done, tested and merged 1 Jan 2027 |
+| Grade 6, Topic 4 | done, tested and merged 1 Jan 2027 |
+| Grade 6, Topic 5 | done, tested and merged 1 Jan 2027 |
+| Grade 6, Topic 6 | done, tested and merged 1 Jan 2027 |
+| Grade 6, Topic 7 | done, tested and merged 1 Jan 2027 |
+| Grade 6, Topic 8 | done, tested and merged 1 Jan 2027 |
+| Grade 6, tests, screens and audit | done 1 Jan 2027, merged to `main` on the owner's word; 144 of 145 long tests passed, the last one (a number without its comma in 7.6.1) corrected and run again |
+| Grade 7 | next: Topic 1 |
