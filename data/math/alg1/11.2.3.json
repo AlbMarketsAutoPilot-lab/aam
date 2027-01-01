@@ -7,11 +7,71 @@
   "intro": [
     {
       "heading": "The middle of each half",
-      "text": "Put the values in order. The median cuts the list into two halves. If the number of values is odd, leave the median out of both halves. The first quartile is the middle of the lower half, and the third quartile is the middle of the upper half. The interquartile range is the distance between them. With a table of counts, imagine each value as often as it comes, and count to the middle of each half. If a number is added to each value, both quartiles move together, and their distance stays the same. A factor changes it."
+      "text": "1. Put the values in order. The **median** cuts the list into two halves. With an odd number of values, leave the median out.\n2. The **first quartile** is the middle of the lower half. The **third quartile** is the middle of the upper half.\n3. The **interquartile range**, IQR, is the third quartile minus the first one."
     },
     {
-      "heading": "Example",
-      "text": "The quartiles are −120 and 340. The distance is 340 + 120, so the interquartile range is **460**."
+      "heading": "Example 1: An odd number of values",
+      "text": "Values: 100, 120, 130, 170, 180, 200, 210. The median is 170. The halves have 3 values each. The quartiles are 120 and 200, so the IQR is 80.",
+      "kind": "example",
+      "pic": {
+        "kind": "bplot",
+        "from": 90,
+        "st": 20,
+        "boxes": [
+          [
+            100,
+            120,
+            170,
+            200,
+            210
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: An even number of values",
+      "text": "Values: 100, 120, 140, 150, 160, 190, 210, 300. Each half has 4 values. The quartiles are 130 and 200. The IQR is 70.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Negative quartiles",
+      "text": "The quartiles are −120 and 340. 340 − (−120) = 460. That is the IQR.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A table of counts",
+      "text": "100 comes 3 times, 200 comes 5 times, and 300 comes 3 times. There are 11 values, so each half has 5. The middle of a half is number 3 from its end. The quartiles are 100 and 300, and the IQR is 200.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Every value changes",
+      "text": "The quartiles are 100 and 180. Each value is multiplied by 10, and then 7 is added. The new quartiles are 1,007 and 1,807. The IQR is 800, 10 times the old one.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A missing value",
+      "text": "In order: 100, x, 150, 170, 200, 220. The first quartile is the middle of the lower half, so it is x. The third one is 200. If the IQR is 90, x = 200 − 90 = 110.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: The halves move apart",
+      "text": "A list of 20 different numbers has the quartiles 100 and 170. Each number of the lower half gets 12 less, and each number of the upper half gets 15 greater. Then all numbers are multiplied by 10. What is the new IQR?\n1. The first quartile becomes 100 − 12 = 88.\n2. The third quartile becomes 170 + 15 = 185.\n3. Their distance is 185 − 88 = 97.\n4. Times 10: the new IQR is 970.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "If the same number is added to **all** values, the IQR stays the same. Here the halves moved by different numbers.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Do both halves have the same number of values?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- IQR = third quartile − first quartile.\n- A factor changes the IQR. Adding the same number to all values does not.",
+      "kind": "sum"
     }
   ],
   "sets": [

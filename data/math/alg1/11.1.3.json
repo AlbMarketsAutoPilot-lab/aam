@@ -7,11 +7,70 @@
   "intro": [
     {
       "heading": "One dot for each value",
-      "text": "In a dot plot, each value is one dot above its number, and equal values form a stack. So the plot is the list in order. Count the dots from both ends to find the median. If the same number is added to each value, the whole plot moves. If each value is doubled, the dots are twice as far apart. To find a dot that is missing, use the mean: the mean times the number of dots is the sum of all values. Compare it with the sum of the dots you see. A dot below the mean must be made up for by dots above it."
+      "text": "In a **dot plot**, each value is one dot above its number. Equal values form a stack. So a dot plot is the list in order.\nThe mean times the number of dots is the **sum** of all values. This helps to find a missing dot."
     },
     {
-      "heading": "Example",
-      "text": "Four dots have the sum 700. With a fifth dot, the mean is 180. The new sum is 900, so the fifth dot is above **200**."
+      "heading": "Example 1: Read the stacks",
+      "text": "The dots stand for 101, 102, 102, 102, and 105. The mode is 102, because its stack is the highest. The range is 4.",
+      "kind": "example",
+      "pic": {
+        "kind": "dplot",
+        "from": 100,
+        "xs": [
+          0,
+          1,
+          3,
+          0,
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: The median",
+      "text": "There are 5 dots. The middle one is the 3rd from the left. It is above 102.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The plot moves",
+      "text": "Add 200 to each value. The whole plot moves 200 to the right. The mode is 302, and the range is still 4.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Multiply and add",
+      "text": "Each value is multiplied by 10, and then 7 is added. The mode becomes 10 × 102 + 7 = 1,027.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A missing dot",
+      "text": "Four dots have the sum 420. With one more dot, the mean is 110. The new sum is 5 × 110 = 550. So the new dot is above 550 − 420 = 130.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Balance",
+      "text": "The mean is 150. Three dots are 20 below it each, so they miss 60. Dots above 180 are 30 above the mean. So 2 of them make up for it.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Two dots above the same number",
+      "text": "Six dots have the mean 120. You add two dots above the same number, and then the mean is exactly 1 less. Where are they?\n1. The old sum is 6 × 120 = 720.\n2. The new mean is 119, and there are 8 dots. So the new sum is 8 × 119 = 952.\n3. The two dots bring 952 − 720 = 232.\n4. So each one is above 232 ÷ 2 = 116.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A dot at the new mean is not enough. The old dots still pull the mean to their side.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Work out the new mean with your dot. Does it fit?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- One value, one dot.\n- Mean × number of dots = sum.",
+      "kind": "sum"
     }
   ],
   "sets": [

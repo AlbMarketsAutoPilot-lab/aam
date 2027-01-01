@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "How far from the mean?",
-      "text": "The mean absolute deviation, or MAD, tells how far the values are from their mean on average. Find the mean first. Then take the distance of each value from it, always without a sign. Add the distances, and divide by the number of all values. A value that comes several times counts several times, and a value equal to the mean counts with the distance 0. With their signs, the differences from the mean always add up to 0. If a number is added to each value, the distances stay the same. A factor changes them."
+      "text": "The **mean absolute deviation**, MAD, tells how far the values are from their mean on average.\n1. Find the mean.\n2. Find the distance of each value from it, always without a sign.\n3. Add the distances, and divide by the number of values."
     },
     {
-      "heading": "Example",
-      "text": "Values 100, 200, and 600 have the mean 300. The distances are 200, 100, and 300, so the MAD is 600 divided by 3: **200**."
+      "heading": "Example 1: Three values",
+      "text": "Values: 100, 200, 600. The mean is 300. The distances are 200, 100, and 300. 600 ÷ 3 = 200, so the MAD is 200.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Negative values",
+      "text": "Values: −100, −40, 20. The mean is −40. The distances are 60, 0, and 60. 120 ÷ 3 = 40.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Within one MAD",
+      "text": "The mean is 500, and the MAD is 30. One MAD goes from 470 to 530. The value 525 is inside, but 540 is not.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Every value changes",
+      "text": "The MAD is 25. Each value is multiplied by 10, and then 9 is added. The new MAD is 10 × 25 = 250. The 9 does not change any distance.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Values that come often",
+      "text": "100 comes 3 times, and 140 comes once. The mean is 440 ÷ 4 = 110. The distances have the sum 3 × 10 + 30 = 60. The MAD is 60 ÷ 4 = 15.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: The signs cancel",
+      "text": "Subtract the mean from each value. All results together make 0. If they are 50, −20, and x, then x = −30. The distances are 50, 20, and 30.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Two values join",
+      "text": "8 values have the mean 200 and the MAD 12. Then the values 170 and 230 join them. What is the new MAD?\n1. 170 and 230 are both 30 away from 200. So the mean stays 200.\n2. The old distances have the sum 8 × 12 = 96.\n3. Two distances of 30 come in: 96 + 60 = 156.\n4. Now there are 10 values. 156 ÷ 10 = 15.6.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A value equal to the mean has the distance 0. It still counts as a value.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Add the differences with their signs. Do you get 0?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- MAD = sum of the distances ÷ number of values.\n- It is never negative.",
+      "kind": "sum"
     }
   ],
   "sets": [

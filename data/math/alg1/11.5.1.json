@@ -7,11 +7,87 @@
   "intro": [
     {
       "heading": "A part of what?",
-      "text": "A two-way table sorts by two questions at once. A relative frequency is a part of a whole, so ask first: a part of what? A joint relative frequency is one cell inside the table divided by the total of all. A marginal one is a total at the edge divided by the total of all. A conditional one is a cell divided by the total of its row or its column. To make a table from percents, find the size of each group first. If both rows have the same shares, there is no association, and the numbers form a proportion."
+      "text": "A two-way table sorts by two questions at once. A **relative frequency** is a part of a whole. So ask first: a part of what?\n- **Joint**: one cell divided by the total of all.\n- **Marginal**: a total at the edge divided by the total of all.\n- **Conditional**: a cell divided by the total of its row or its column."
     },
     {
-      "heading": "Example",
-      "text": "Of 2,000 people, 700 are teens, and 14 of the teens ski. That is **2%** of the teens, but only **0.7%** of all people."
+      "heading": "Example 1: Joint",
+      "text": "700 of the 2,000 people are teens, and 140 of these teens ski. 140 ÷ 2,000 = 7%. So 7% of all people are teens who ski.",
+      "kind": "example",
+      "pic": {
+        "kind": "tway",
+        "cols": [
+          "Skis",
+          "Does not",
+          "Total"
+        ],
+        "rows": [
+          "Teen",
+          "Adult",
+          "Total"
+        ],
+        "v": [
+          [
+            "140",
+            "560",
+            "700"
+          ],
+          [
+            "260",
+            "1,040",
+            "1,300"
+          ],
+          [
+            "400",
+            "1,600",
+            "2,000"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: Marginal",
+      "text": "All teens together: 700 ÷ 2,000 = 35%.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Conditional",
+      "text": "Look only at the row of the teens: 140 ÷ 700 = 20%. So 20% of the teens ski.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Make a table from percents",
+      "text": "Of 1,000 letters, 30% are big. 10% of the big ones and 40% of the small ones are late. There are 300 big and 700 small letters. Late are 30 big ones and 280 small ones.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: No association",
+      "text": "Both rows have the same shares. In the first row stand 100 and 300, in the second row 250 and x. The second number is always 3 times the first one. So x = 750.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: From percents of all",
+      "text": "In a table, 50% of all are in one row, and 7% of all are in one of its cells. 7 ÷ 50 = 14%. So 14% of this row are in the cell.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Back to one group",
+      "text": "Of 2,000 dogs, 30% are puppies, and the rest are older dogs. All together, 24% like water. Of the puppies, 10% like water. What percent of the older dogs like water?\n1. There are 600 puppies and 1,400 older dogs.\n2. 24% of 2,000 is 480. So 480 dogs like water.\n3. 10% of 600 is 60. So 60 of them are puppies.\n4. 480 − 60 = 420 are older dogs.\n5. 420 ÷ 1,400 = 30%.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not take the mean of two percents when the groups are not equally large.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Which total stands under your fraction: all, a row, or a column?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- \"Of the teens\" means: divide by the total of the teens.\n- Equal shares in both rows: no association.",
+      "kind": "sum"
     }
   ],
   "sets": [

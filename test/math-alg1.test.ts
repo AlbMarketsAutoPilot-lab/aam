@@ -32,7 +32,7 @@ const nums = (t: string) => [...t.matchAll(/\d+(?:,\d{3})*(?:\.\d+)?/g)].map((m)
 /** no-break spaces are only for the eye: the checkers read simple ones */
 const checkX = (q0: Question, id: string) => { const q = JSON.parse(JSON.stringify(q0).replace(/\u00a0/g, " ")) as Question, t = q.question, k = id.slice(5).replace("/us", ""), f = EXTRA[k.split(".")[0]]?.[k]; if (!f) throw new Error(`no checker for ${id}`); return f(q, t, nums(t)); };
 /** Calculations with roots, exponents and letters are worked out again by the checkers of each Topic. */
-const sumsRight = (t: string) => { if (!/[√∛^⁻ⁿˣ\u0305|a-zA-Z]\(|[√∛^⁻ⁿˣ\u0305|]/.test(t)) sums6(t.replace(/\u00a0/g, " ").replace(/−\(−(?=\d)/g, "(")); };
+const sumsRight = (t: string) => { if (!/[√∛^⁻ⁿˣ\u0305|a-zA-Z]\(|[√∛^⁻ⁿˣ\u0305|]/.test(t)) sums6(t.replace(/\u00a0/g, " ").replace(/−\(−(?=\d)/g, "(").replace(/([\d,]+) ÷ ([\d,]+) = (?=\d+(?:\.\d+)?%)/g, "100 × $1 ÷ $2 = ")); /* 28 ÷ 70 = 40% */ };
 
 /** numbers compared without commas, no-break spaces as spaces */
 const dc = (t: string) => t.replace(/\u00a0/g, " ").replace(/(\d),(?=\d{3})/g, "$1");

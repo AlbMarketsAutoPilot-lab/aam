@@ -7,11 +7,83 @@
   "intro": [
     {
       "heading": "Three pictures of the same data",
-      "text": "A dot plot shows every value, so you can work out everything from it: put the values in order, and count to the middle. A histogram shows only how many values are in each group. Count bar by bar to find the group of the median or of a quartile. For an estimate of the mean, take the middle of each group as often as its bar is high. A box plot shows five numbers. Each of its four parts holds about one quarter of the values, no matter how long it is. Two box plots can stand for lists of different lengths, so work out each quarter from its own count."
+      "text": "- A **dot plot** shows every value. You can work out everything from it.\n- A **histogram** shows only how many values are in each group.\n- A **box plot** shows five numbers: the least value, the first quartile, the median, the third quartile, and the greatest value. Each of its four parts holds about a quarter of the values."
     },
     {
-      "heading": "Example",
-      "text": "Middles 1,500 and 2,500 with 30 and 10 values: the sum is 70,000, and there are 40 values. The mean is about **1,750**."
+      "heading": "Example 1: Read a dot plot",
+      "text": "There are 7 dots. The dot in the middle is the 4th one, and it is above 102. So the median is 102. The quartiles are 101 and 104, so they are 3 apart.",
+      "kind": "example",
+      "pic": {
+        "kind": "dplot",
+        "from": 100,
+        "xs": [
+          1,
+          1,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: The mean from a dot plot",
+      "text": "The same dots: 100, 101, 102, 102, 103, 104, 109. The sum is 721, and 721 ÷ 7 = 103. So the mean is 1 greater than the median.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Find the group of the median",
+      "text": "A histogram has the bars 10, 30, 40, and 21. There are 101 values, so the median is number 51. The first two bars hold 40 values. So the median is in the third group.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: From groups to a box plot",
+      "text": "The groups 100–199, 200–299, and 300–399 hold 2, 2, and 7 values. The median of 11 values is number 6. So in the box plot, the median must be from 300 to 399.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Estimate the mean",
+      "text": "The middles of two groups are 150 and 250. The groups hold 30 and 10 values. The sum is about 30 × 150 + 10 × 250 = 7,000. And 7,000 ÷ 40 = 175.",
+      "kind": "example",
+      "pic": {
+        "kind": "hist",
+        "from": 100,
+        "w": 100,
+        "vals": [
+          30,
+          10
+        ],
+        "by": 5
+      }
+    },
+    {
+      "heading": "Example 6: Lists of different lengths",
+      "text": "In list A with 400 values, 90 is the third quartile. So 25% are greater: 100 values. In list B with 600 values, 90 is the median. So 50% are greater: 300 values. Together: 400 values.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: A hidden bar",
+      "text": "Groups with the middles 105, 115, and 125 hold 10, 12, and a hidden number of values. The estimated mean is 117. How high is the hidden bar?\n1. The first two bars hold 22 values. Their sum is 10 × 105 + 12 × 115 = 2,430.\n2. With the mean 117, they should have 22 × 117 = 2,574. So they are 144 too low.\n3. Each value of the last group is 125 − 117 = 8 above the mean.\n4. So the hidden bar is 144 ÷ 8 = 18 high.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A long part of a box plot does not hold more values. It is only more spread out.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Did you count values, or groups? The median is a value in the middle of all values.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Count to the middle, bar by bar.\n- For an estimate, take the middle of each group as often as its bar is high.",
+      "kind": "sum"
     }
   ],
   "sets": [

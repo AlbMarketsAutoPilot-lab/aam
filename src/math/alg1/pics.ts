@@ -22,6 +22,7 @@ export const pieces = (crv: [number, number][][], closed: [number, number][], op
 /** half planes: the boundary line through two points, `s` 1 shaded above (or on the right), `d` dashed */
 export const half2 = (hp: { p: [[number, number], [number, number]]; s: 1 | -1; d?: 1 }[], x = 5, y = 3, more: object = {}): CountPic => ({ kind: "quad4", x, y, pts: [], hp, ...more }) as CountPic;
 type P2 = [number, number];
+type P2S = [string, string];
 /** curves in a window whose grid has the steps 1 and `sy`; `pts` are marked; a function may be NaN outside its domain */
 export const curves = (fs: ((x: number) => number)[], wx: P2, wy: P2, o: { sy?: number; pts?: P2[]; n?: string[]; sm?: true } = {}): CountPic => {
   const r3 = (v: number) => Math.round(v * 1000) / 1000 + 0, one = (f: (x: number) => number): P2[] => {
@@ -37,3 +38,10 @@ export const tiles2 = (sets: number[][], names?: string[], sm?: true): CountPic 
 export const rect = (top: P2, left: P2, o: { bare?: true; open?: true } = {}): CountPic => ({ kind: "atiles", top, left, ...o }) as CountPic;
 /** an area model */
 export const model = (tops: string[], sides: string[], parts: string[][]): CountPic => ({ kind: "agrid", tops, sides, parts }) as CountPic;
+/** a dot plot: how many dots stand above each number */
+export const dplt = (from: number, xs: number[], t?: string): CountPic => ({ kind: "dplot", from, xs, ...(t ? { t } : {}) }) as CountPic;
+/** a histogram: groups `w` wide, the y-axis in steps of `by`; `ask` hides a bar */
+export const hst = (from: number, w: number, vals: number[], by: number, ask?: number, t?: string): CountPic => ({ kind: "hist", from, w, vals, by, ...(ask === undefined ? {} : { ask }), ...(t ? { t } : {}) }) as CountPic;
+export const bxp = (from: number, st: number, ...boxes: number[][]): CountPic => ({ kind: "bplot", from, st, boxes, ...(boxes.length > 1 ? { names: ["A", "B"] } : {}) }) as CountPic;
+/** a two-way table with its totals */
+export const tway = (c: P2S, r: P2S, [a, b, d, e]: number[], s = ""): CountPic => ({ kind: "tway", cols: [...c, "Total"], rows: [...r, "Total"], v: [[a, b, a + b], [d, e, d + e], [a + d, b + e, a + b + d + e]].map((w) => w.map((x) => String(x).replace(/\B(?=(\d{3})+$)/g, ",") + s)) }) as CountPic;

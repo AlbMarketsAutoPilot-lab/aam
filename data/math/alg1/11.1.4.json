@@ -7,11 +7,71 @@
   "intro": [
     {
       "heading": "The value far away",
-      "text": "An outlier is a value far away from the others. A common rule: work out 1.5 times the interquartile range. Values that lie farther than this below the first quartile or above the third quartile are outliers. What happens if you take an outlier away? The sum and the number of values both get smaller, so work out the mean again. It moves away from the outlier. The range often shrinks a lot. The median moves only a little or not at all, because the middle of the list hardly changes."
+      "text": "An **outlier** is a value far away from the others. A common rule:\n1. Find the quartiles and the interquartile range, IQR.\n2. Work out 1.5 × IQR.\n3. Values farther than this from the box are outliers."
     },
     {
-      "heading": "Example",
-      "text": "Five values have a mean of 300, so their sum is 1,500. Without the outlier 700, the sum is 800, and the mean of the four others is **200**."
+      "heading": "Example 1: See it",
+      "text": "Values: 101, 102, 104, 105, 190. The 190 is far away. With it, the range is 89. Without it, the range is 4.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: The upper limit",
+      "text": "The quartiles are 200 and 300. The IQR is 100, and 1.5 × 100 = 150. Values above 300 + 150 = 450 are outliers.",
+      "kind": "example",
+      "pic": {
+        "kind": "bplot",
+        "from": 100,
+        "st": 50,
+        "boxes": [
+          [
+            150,
+            200,
+            250,
+            300,
+            400
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 3: The lower limit",
+      "text": "With the same quartiles: 200 − 150 = 50. Values below 50 are outliers.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: The mean without the outlier",
+      "text": "Five values have a mean of 300, so the sum is 1,500. Without the outlier 700, the sum is 800. The new mean is 800 ÷ 4 = 200.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Mean and median",
+      "text": "Values: 110, 120, 130, 140, 600. The mean is 220, and the median is 130. Without the 600, the mean is 125, and so is the median. The mean fell by 95, the median only by 5.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Find the outlier",
+      "text": "Six values have the mean 200. Without the outlier, the mean is 150. The sums are 6 × 200 = 1,200 and 5 × 150 = 750. So the outlier is 1,200 − 750 = 450.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Where do outliers start?",
+      "text": "In order: 100, 110, 114, 120, 123, 126, 130, x. What is the least whole number x that is an outlier?\n1. There are 8 values, so each half has 4.\n2. Lower half: 100, 110, 114, 120. The first quartile is 112.\n3. Upper half: 123, 126, 130, x. The third quartile is 128, whatever x is.\n4. The IQR is 16, and 1.5 × 16 = 24. The limit is 128 + 24 = 152.\n5. x must be greater than 152. So x = 153.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A value exactly at the limit is not an outlier. It must be farther away.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Did you start at the end of the box, not at the median?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Limits: first quartile − 1.5 × IQR, third quartile + 1.5 × IQR.\n- An outlier pulls the mean, not the median.",
+      "kind": "sum"
     }
   ],
   "sets": [

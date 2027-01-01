@@ -7,11 +7,78 @@
   "intro": [
     {
       "heading": "Groups that fit together",
-      "text": "The groups of a histogram are equally wide, and they do not overlap. A value at a border belongs to the group that starts there. Go on with the groups until the greatest value has its place. Wide groups give few bars, narrow groups give many. If two neighbor groups are joined, add their heights. A running total counts all values so far: subtract the total before to get the bar. The height can also be a percent of all values. If you know what percent some bars are, you can find out how many values there are."
+      "text": "The groups of a histogram are **equally wide**, and they do not overlap. A value at a border belongs to the group that starts there.\nThe height of a bar is the number of values in the group, or their percent of all values."
     },
     {
-      "heading": "Example",
-      "text": "Running totals of 200 and 550: the second bar is **350** high. If 70% of all values are 140, there are **200** values."
+      "heading": "Example 1: Count a group",
+      "text": "Values: 100, 104, 109, 110, 118. The group 100–109 holds 3 values. The 110 belongs to the next group.",
+      "kind": "example",
+      "pic": {
+        "kind": "hist",
+        "from": 100,
+        "w": 10,
+        "vals": [
+          3,
+          2
+        ],
+        "by": 1
+      }
+    },
+    {
+      "heading": "Example 2: A percent",
+      "text": "A group holds 7 of 200 values. 7 ÷ 200 = 3.5%. So the bar is 3.5% high.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: How many bars?",
+      "text": "The data go from 100 to 350, and the groups are 100 wide. The groups are 100–199, 200–299, and 300–399. That makes 3 bars.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Running totals",
+      "text": "There are 20 values under 100, 70 under 200, and 75 under 300. The bars are 20, then 70 − 20 = 50, then 75 − 70 = 5.",
+      "kind": "example",
+      "pic": {
+        "kind": "hist",
+        "from": 0,
+        "w": 100,
+        "vals": [
+          20,
+          50,
+          5
+        ],
+        "by": 10
+      }
+    },
+    {
+      "heading": "Example 5: Join groups",
+      "text": "Bars of 20, 30, 15, and 25 have groups 50 wide. With groups 100 wide, join two neighbors: 20 + 30 = 50 and 15 + 25 = 40.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A hidden bar",
+      "text": "The hidden bar holds 30% of all values. The other bars hold 140 values. That is 70%, so 10% are 20 values. There are 200 values, and the bar is 60 high.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: New values come in",
+      "text": "A bar has the height 15%, and there are 200 values. Then 50 more values come in, and 45 of them are in this group. How high is the bar now?\n1. Before, the group had 15% of 200. That is 30 values.\n2. Now it has 30 + 45 = 75 values.\n3. All together, there are 200 + 50 = 250 values.\n4. 75 ÷ 250 = 30%.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Never add percents of different wholes. Go back to the numbers of values first.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Add all bars. Do you get the number of all values, or 100%?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Equal groups, no gaps, no overlap.\n- A bar is a running total minus the one before.",
+      "kind": "sum"
     }
   ],
   "sets": [

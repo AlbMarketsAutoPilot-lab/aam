@@ -7,11 +7,83 @@
   "intro": [
     {
       "heading": "Which measures can you trust?",
-      "text": "The mean and the standard deviation belong together: they use every value. They are good if the data are alike on both sides. One value far away changes both of them a lot. The median and the interquartile range belong together, too. They look only at the middle, so an outlier or a long tail hardly changes them. If the mean and the median are far apart, a tail pulls the mean to its side. To compare two groups, use the same measures for both. If one group has outliers, take the median and the interquartile range for both."
+      "text": "- **Mean** and **standard deviation** belong together. They use every value. They are good for symmetric data.\n- **Median** and **interquartile range** belong together. They look at the middle. They are good when there are outliers or a long tail."
     },
     {
-      "heading": "Example",
-      "text": "Mean 640 and median 410: a few great values pull the mean up. The data are skewed right, and **410** is the better center."
+      "heading": "Example 1: Symmetric data",
+      "text": "The bars are 2, 6, 9, 6, and 2 high. Both sides are alike, and nothing is far away. Use the mean and the standard deviation.",
+      "kind": "example",
+      "pic": {
+        "kind": "hist",
+        "from": 0,
+        "w": 10,
+        "vals": [
+          2,
+          6,
+          9,
+          6,
+          2
+        ],
+        "by": 2
+      }
+    },
+    {
+      "heading": "Example 2: A long tail",
+      "text": "The bars are 9, 7, 3, 1, and 1 high. The tail on the right pulls the mean. Use the median and the interquartile range.",
+      "kind": "example",
+      "pic": {
+        "kind": "hist",
+        "from": 0,
+        "w": 10,
+        "vals": [
+          9,
+          7,
+          3,
+          1,
+          1
+        ],
+        "by": 2
+      }
+    },
+    {
+      "heading": "Example 3: One wrong number",
+      "text": "Snow depths, in centimeters: 110, 120, 130. The last one is typed as 1,300. The median is still 120. But the mean goes from 120 to 510.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Mean and median tell the shape",
+      "text": "The mean of the weights is 640 kilograms, and the median is 410 kilograms. A few great values pull the mean up. So the data are skewed right, and the median is the better center.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Compare two groups",
+      "text": "Group A has an outlier, and group B is symmetric. Use the same measures for both: the median and the interquartile range.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Who chooses what?",
+      "text": "Bike rides, in kilometers: 100, 100, 110, 120, 220. The mode is 100, the median is 110, and the mean is 130. Someone who wants a great typical value takes the mean.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: How far apart are they?",
+      "text": "Heights of trees, in meters: 14, 90, 12, 13, 11. Mean or median: which fits better? By how much is the other one greater?\n1. The 90 is an outlier. So the median fits better.\n2. In order: 11, 12, 13, 14, 90. The median is 13.\n3. The sum is 140, and 140 ÷ 5 = 28. That is the mean.\n4. 28 − 13 = 15. The mean is 15 meters greater.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Put the values in order before you look for the median.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Is one value far away? Then do not trust the mean.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Symmetric: mean and standard deviation.\n- Outliers or a tail: median and interquartile range.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -49,13 +121,13 @@
               1
             ],
             "by": 2,
-            "t": "Javelin throw (m)"
+            "t": "Tree (m)"
           }
         },
         {
           "level": "easy",
           "points": 1,
-          "question": "Weights of suitcases, in kilograms: in a long list, the greatest value, 90, was typed as 900. Which two measures does this mistake change?",
+          "question": "Weights of boxes, in kilograms: in a long list, the greatest value, 90, was typed as 900. Which two measures does this mistake change?",
           "answer": "Range and standard deviation",
           "wrong": [
             {
@@ -76,7 +148,7 @@
         {
           "level": "medium",
           "points": 3,
-          "question": "Weights of suitcases, in kilograms: the mean is 56, and the median is 56. What fits best?",
+          "question": "Weights of boxes, in kilograms: the mean is 56, and the median is 56. What fits best?",
           "answer": "Symmetric, so use the mean",
           "wrong": [
             {
@@ -118,7 +190,7 @@
         {
           "level": "hard",
           "points": 6,
-          "question": "Weights of suitcases, in kilograms: 48, 51, 51, 46, 23, 44, 45. Which measure of center makes the typical value look least?",
+          "question": "Weights of boxes, in kilograms: 48, 51, 51, 46, 23, 44, 45. Which measure of center makes the typical value look least?",
           "answer": "The mean, 44",
           "wrong": [
             {
@@ -164,11 +236,83 @@
     "intro": [
       {
         "heading": "Which measures can you trust?",
-        "text": "The mean and the standard deviation belong together: they use every value. They are good if the data are alike on both sides. One value far away changes both of them a lot. The median and the interquartile range belong together, too. They look only at the middle, so an outlier or a long tail hardly changes them. If the mean and the median are far apart, a tail pulls the mean to its side. To compare two groups, use the same measures for both. If one group has outliers, take the median and the interquartile range for both."
+        "text": "- **Mean** and **standard deviation** belong together. They use every value. They are good for symmetric data.\n- **Median** and **interquartile range** belong together. They look at the middle. They are good when there are outliers or a long tail."
       },
       {
-        "heading": "Example",
-        "text": "Mean 640 and median 410: a few great values pull the mean up. The data are skewed right, and **410** is the better center."
+        "heading": "Example 1: Symmetric data",
+        "text": "The bars are 2, 6, 9, 6, and 2 high. Both sides are alike, and nothing is far away. Use the mean and the standard deviation.",
+        "kind": "example",
+        "pic": {
+          "kind": "hist",
+          "from": 0,
+          "w": 10,
+          "vals": [
+            2,
+            6,
+            9,
+            6,
+            2
+          ],
+          "by": 2
+        }
+      },
+      {
+        "heading": "Example 2: A long tail",
+        "text": "The bars are 9, 7, 3, 1, and 1 high. The tail on the right pulls the mean. Use the median and the interquartile range.",
+        "kind": "example",
+        "pic": {
+          "kind": "hist",
+          "from": 0,
+          "w": 10,
+          "vals": [
+            9,
+            7,
+            3,
+            1,
+            1
+          ],
+          "by": 2
+        }
+      },
+      {
+        "heading": "Example 3: One wrong number",
+        "text": "Snow depths, in inches: 10, 12, 14. The last one is typed as 140. The median is still 12. But the mean goes from 12 to 54.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: Mean and median tell the shape",
+        "text": "The mean of the weights is 840 pounds, and the median is 610 pounds. A few great values pull the mean up. So the data are skewed right, and the median is the better center.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: Compare two groups",
+        "text": "Group A has an outlier, and group B is symmetric. Use the same measures for both: the median and the interquartile range.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 6: Who chooses what?",
+        "text": "Bike rides, in miles: 101, 101, 111, 121, 226. The mode is 101, the median is 111, and the mean is 132. Someone who wants a great typical value takes the mean.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 7: How far apart are they?",
+        "text": "Heights of trees, in feet: 44, 180, 42, 43, 41. Mean or median: which fits better? By how much is the other one greater?\n1. The 180 is an outlier. So the median fits better.\n2. In order: 41, 42, 43, 44, 180. The median is 43.\n3. The sum is 350, and 350 ÷ 5 = 70. That is the mean.\n4. 70 − 43 = 27. The mean is 27 feet greater.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "Put the values in order before you look for the median.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Is one value far away? Then do not trust the mean.",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Symmetric: mean and standard deviation.\n- Outliers or a tail: median and interquartile range.",
+        "kind": "sum"
       }
     ],
     "sets": [
@@ -233,7 +377,7 @@
           {
             "level": "medium",
             "points": 3,
-            "question": "Javelin throws, in yards: the mean is 49, and the median is 65. What fits best?",
+            "question": "Heights of trees, in feet: the mean is 49, and the median is 65. What fits best?",
             "answer": "Skewed left, so use the median",
             "wrong": [
               {
@@ -275,7 +419,7 @@
           {
             "level": "hard",
             "points": 6,
-            "question": "Weights of suitcases, in pounds: 36, 33, 27, 30, 79, 35, 34, 32, 36. Someone wants the typical value to look as great as possible. Which center do they use?",
+            "question": "Weights of boxes, in pounds: 36, 33, 27, 30, 79, 35, 34, 32, 36. Someone wants the typical value to look as great as possible. Which center do they use?",
             "answer": "The mean, 38",
             "wrong": [
               {

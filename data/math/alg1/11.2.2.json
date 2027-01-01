@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "Work with the sum",
-      "text": "The mean is the sum divided by the number of values. So the sum is the mean times the number of values, and this helps with every unknown: write an equation for the sum and solve it for x. With negative values, add with the signs, and put the values in order from the most negative one. If each value is multiplied and a number is added, the mean, the median and the mode change in the same way. The range is a distance: only the factor changes it. New values above the mean make up for old values below it."
+      "text": "- **Mean**: the sum divided by the number of values.\n- **Median**: the middle of the list in order.\n- **Mode**: the value that comes most often.\n- **Range**: the greatest value minus the least one.\nThe most useful fact is: mean × number of values = **sum**."
     },
     {
-      "heading": "Example",
-      "text": "The mean of x, 3x, and 300 is 500. The sum is 1,500, so 4x = 1,200 and x = **300**."
+      "heading": "Example 1: All four",
+      "text": "Values: 100, 100, 130, 150, 220. The sum is 700, and 700 ÷ 5 = 140. The median is 130, the mode is 100, and the range is 120.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Negative values",
+      "text": "Values: −200, −50, 10, 40. The sum is −200, so the mean is −200 ÷ 4 = −50. The median is −20, the middle of −50 and 10.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A mean with x",
+      "text": "The values are x + 100, x + 200, and x + 600. The sum is 3x + 900. So the mean is x + 300.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Every value changes",
+      "text": "Each value is multiplied by 20, and then 7 is added. A median of 30 becomes 20 × 30 + 7 = 607. A range of 30 becomes 20 × 30 = 600: the 7 does not change a distance.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Find x",
+      "text": "The mean of x, 3x, and 300 is 500. The sum is 1,500. So 4x = 1,200, and x = 300.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: More tests",
+      "text": "After 10 tests, the mean is 100 points. Each new test brings 160 points. When is the mean 120? The old tests miss 10 × 20 = 200 points. Each new one has 40 more than 120. 200 ÷ 40 = 5, so it takes 5 more tests.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: As great as possible",
+      "text": "Five whole numbers are all at least 1. Their mean is 100, and their median is 60. What is the greatest number that can be among them?\n1. The sum is 5 × 100 = 500.\n2. Make the others as small as possible. The two numbers below the median can be 1 and 1.\n3. The median is 60. One more number above it must be at least 60, too.\n4. Together, they are 1 + 1 + 60 + 60 = 122.\n5. So the greatest number is 500 − 122 = 378.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "With an even number of values, the median is the middle of the two values in the middle.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put your numbers in the list. Do the mean and the median fit?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Mean × number of values = sum.\n- A number added to each value does not change the range.",
+      "kind": "sum"
     }
   ],
   "sets": [
