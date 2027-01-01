@@ -6,12 +6,55 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Areas side by side",
-      "text": "An area model shows the distributive property as a rectangle. The side stands on the left, and the length is cut into parts. The area of each part is the side times the length above it. The whole area is the sum of the parts, and it is also the side times the whole length. So a product and a sum are equivalent. If an area is missing, multiply. If a side or a length is missing, divide the area by the other one. The side can have a letter too: a letter times the same letter is a square. Areas with different letters stay apart in the sum."
+      "heading": "The distributive property as a picture",
+      "text": "A rectangle is cut into two parts. The side on the left is the same for both. The lengths are above. The area of each part is side times length. All parts together are the whole area.\nThe picture shows 30(4x + 7): the parts are 30 × 4x = 120x and 30 × 7 = **210**. So the whole area is **120x + 210**.",
+      "pic": {
+        "kind": "amod",
+        "side": "30",
+        "tops": [
+          "4x",
+          "7"
+        ],
+        "parts": [
+          "120x",
+          "210"
+        ]
+      }
     },
     {
-      "heading": "Example",
-      "text": "Side 100, parts z and 2 long: 100(z + 2) = 100z + 200"
+      "heading": "Example 1: The sides are missing",
+      "text": "The parts have the areas 200n and 300. The side is 100. Then the lengths are 200n ÷ 100 = 2n and 300 ÷ 100 = 3. The model shows **100(2n + 3)**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Three parts",
+      "text": "The side is 20, and the lengths are 5a, 6b and 15. The areas are 100a, 120b and 300: **100a + 120b + 300**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A letter at the side",
+      "text": "The side is x, and the lengths are 30x and 40. x × 30x = 30x², because x is there twice as a factor. x × 40 = 40x. The area is **30x² + 40x**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A piece is missing",
+      "text": "A rectangle is 20 units wide and 6x + 30 units long. A square with sides of 10 units is cut out of it. How great is the area that is left?\n1. The whole rectangle: 20(6x + 30) = 120x + 600.\n2. The square: 10 × 10 = 100.\n3. Left: 120x + 600 − 100 = **120x + 500**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "120x and 210 cannot be put together to 330x. One area depends on x, the other one does not.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Is each part really side times length? Multiply once more, part by part.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Area of a part = side × length above it.\n- Whole area = sum of the parts.\n- To find a length, divide the area by the side.",
+      "kind": "sum"
     }
   ],
   "sets": [

@@ -184,4 +184,5 @@ only what the fixes touch, then report briefly: what was read, what was found, w
 | Grade 5, tests, screens and audit | done 1 Jan 2027, merged to `main` on the owner's word; the full test passed but for an old example in `math-records.test.ts`, corrected and run again |
 | Grade 6, Topic 1 | written 1 Jan 2027 (tests and audit after Topic 8) |
 | Grade 6, Topic 2 | written 1 Jan 2027 (tests and audit after Topic 8) |
-| Grade 6, Topic 3 | next |
+| Grade 6, Topic 3 | written 1 Jan 2027 (tests and audit after Topic 8) |
+| Grade 6, Topic 4 | next |

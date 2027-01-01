@@ -6,12 +6,48 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Where the multiples meet",
-      "text": "A common multiple can be divided by both numbers. The least one is the least common multiple, or LCM. Write the multiples of the greater number, and stop at the first one that the other number goes into. Or use the prime factorizations: take each prime as often as it is in the number that has more of it. The product of two numbers is always a common multiple, but often not the least one. For three numbers, find the LCM of two, and then the LCM of this and the third. If you multiply the GCF and the LCM of two numbers, you get the product of the two numbers."
+      "heading": "The first multiple that both have",
+      "text": "The multiples of 30 are 30, 60, 90, 120, 150 … The multiples of 50 are 50, 100, 150 … The first number in both lists is their least common multiple, the LCM: **150**."
     },
     {
-      "heading": "Example",
-      "text": "The LCM of 200 and 300 is 600, not 60,000."
+      "heading": "Example 1: Multiples of the greater number",
+      "text": "What is the LCM of 75 and 100? Go through the multiples of 100: 75 does not go into 100 or 200, but 300 = 75 × 4. The LCM is **300**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Prime factorizations",
+      "text": "A = 2 × 2 × 17 and B = 2 × 3 × 17. Take each prime as often as it is in the number that has more of it: 2 twice, 3 once, 17 once. 2 × 2 × 3 × 17 = **204**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Three numbers",
+      "text": "What is the LCM of 20, 30 and 50? First take two: the LCM of 20 and 30 is 60. Then the LCM of 60 and 50 is **300**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: GCF and LCM together",
+      "text": "Two numbers have the GCF 17 and the LCM 102. One number is 34. 102 is 34 × 3. So 3 is what the other number has and 34 has not. 3 × 17 = **51**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Later common multiples",
+      "text": "What is the least number greater than 1,000 that both 75 and 100 go into?\n1. The LCM is 300. All common multiples are multiples of it.\n2. 300, 600 and 900 are too small.\n3. The next one is **1,200**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The product of two numbers is always a common multiple, but often not the least one: 75 × 100 = 7,500.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Divide your LCM by each number. There must be no remainder. Is there a smaller number that works, too?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- LCM: the least number that both go into.\n- With primes: take the greater number of each prime.\n- Every common multiple is a multiple of the LCM.",
+      "kind": "sum"
     }
   ],
   "sets": [

@@ -6,12 +6,48 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Every zero moves the digits",
-      "text": "A power of ten is a 1 with as many zeros as the exponent says: 10⁹ is 1,000,000,000. When you multiply a decimal by a power of ten, every digit moves that many places to the left, so the decimal point stands farther to the right. If there are no more digits, write zeros. To find the number at the start, go back: divide by the power of ten. To find the exponent, count the places. Two products with different powers of ten can be equal. Before you add or subtract, work out each product, because the powers of ten can be different."
+      "heading": "The exponent counts the places",
+      "text": "10⁷ is a 1 with 7 zeros: 10,000,000. When you multiply by 10⁷, every digit moves 7 places to the left. It looks as if the decimal point moves 7 places to the right."
     },
     {
-      "heading": "Example",
-      "text": "0.0000007 × 10⁹ = 700"
+      "heading": "Example 1: Multiply",
+      "text": "What is 0.00312 × 10⁷? Move the point 7 places to the right. After 5 places there are no more digits, so write two zeros: **31,200**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Find the exponent",
+      "text": "0.0009 × 10ⁿ = 90,000. The digit 9 moves from the ten-thousandths to the ten-thousands. Count the places of the point: **8**. So n is 8.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Find the number at the start",
+      "text": "A number times 10⁶ is 51.5. Go back: divide by 1,000,000. The point moves 6 places to the left: **0.0000515**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Add two products",
+      "text": "What is 9.9 × 10³ + 9.9 × 10⁷? The powers are different, so work out each product first: 9,900 and 99,000,000. Then 9,900 + 99,000,000 = **99,009,900**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: One part is missing",
+      "text": "0.05 × 10⁶ + n × 10² = 50,910. What is n?\n1. The first product is 50,000.\n2. 50,910 − 50,000 = 910 is left for n × 10².\n3. 910 ÷ 100 = **9.1**, so n = 9.1.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "10⁷ does not put seven zeros behind a decimal. 0.5 × 10⁷ is 5,000,000, with six zeros, because the first step only brings the 5 in front of the point.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Multiplying by 10, 100, 1,000 … makes a number greater. Dividing makes it smaller. Does your answer fit?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- The exponent of 10 tells the number of places.\n- Multiply: point to the right. Divide: point to the left.\n- Work out each product before you add or subtract.",
+      "kind": "sum"
     }
   ],
   "sets": [

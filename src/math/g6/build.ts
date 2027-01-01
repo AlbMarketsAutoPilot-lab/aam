@@ -42,18 +42,20 @@ const nice = (v: number, f: (v: number) => string, like: string) => {
   return t.includes("$") ? Math.abs(v * 100 - Math.round(v * 100)) < 1e-6 : t.includes("/") ? bottom(t) <= Math.max(60, bottom(like)) : places(t) <= Math.max(2, places(like) + 2);
 };
 export type Cn = [number, string];
+/** a correction never starts with a small letter: "k is added." → "Here k is added." */
+export const cap = (t: string) => (/^[a-z]/.test(t) ? `Here ${t}` : t);
 /** A question whose answer is a number: the right one is equally often the smallest, second, third or greatest option. `u`: the
  * step of a near miss; `below`: numbers below 0 are possible; `int`: a count, whole numbers only; `ok`: only such mistakes. */
 export const qn = (rnd: Rnd, level: Level, question: string, ans: number, cands: Cn[], why: string, o: { f?: (v: number) => string; u?: number; pic?: CountPic; below?: boolean; int?: boolean; ok?: (v: number) => boolean } = {}): Question => {
   const f = o.f ?? dec, a = clean(ans), t = f(a), whole = Number.isInteger(a) && !t.includes("$");
   const u = o.u ?? (t.includes("$") ? (Number.isInteger(a) ? 1 : 0.1) : t.includes("/") ? 1 / ratio(a)[1] : whole ? (Math.abs(a) >= 1000 ? 100 : Math.abs(a) >= 200 ? 10 : 1) : 10 ** -(/\.(\d+)/.exec(t)?.[1].length ?? 0));
   const fits = (v: number) => nice(v, f, t) && (!o.int || Number.isInteger(clean(v))) && (o.ok?.(v) ?? true);
-  return bq(rnd, level, question, a, f, cands.map(([v, x]): Cn => [clean(v), x]).filter(([v]) => fits(v)), why, (k) => { const v = clean(a + k * u); return (o.below || v > 0) && (o.ok?.(v) ?? true) ? [v, `That is ${f(clean(Math.abs(k) * u))} too ${k > 0 ? "much" : "little"}: check your work.`] : undefined; }, o.pic, o.below, [1, 0.6, 0.25, 0.1]);
+  return bq(rnd, level, question, a, f, cands.map(([v, x]): Cn => [clean(v), cap(x)]).filter(([v]) => fits(v)), why, (k) => { const v = clean(a + k * u); return (o.below || v > 0) && (o.ok?.(v) ?? true) ? [v, `That is ${f(clean(Math.abs(k) * u))} too ${k > 0 ? "much" : "little"}: check your work.`] : undefined; }, o.pic, o.below, [1, 0.6, 0.25, 0.1]);
 };
 /** the extra hard question with a number */
 export const xn = (rnd: Rnd, question: string, ans: number, cands: Cn[], why: string, o: Parameters<typeof qn>[6] = {}) => qn(rnd, "extra", question, ans, cands, why, o);
 /** the extra hard question with a text */
-export const xt = (rnd: Rnd, question: string, answer: string, cands: [string, string][], why: string, extra: Partial<Question> = {}) => tt(rnd, "extra", question, answer, cands, why, extra);
+export const xt = (rnd: Rnd, question: string, answer: string, cands: [string, string][], why: string, extra: Partial<Question> = {}) => tt(rnd, "extra", question, answer, cands.map(([o, x]): [string, string] => [o, cap(x)]), why, extra);
 
 // ---- numbers for the extra makers ----
 /** a decimal from lo to hi with exactly p places */

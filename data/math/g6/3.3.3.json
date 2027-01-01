@@ -6,12 +6,43 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Same numbers, new value",
-      "text": "Parentheses can change the value of an expression, although its numbers and signs stay the same. They say: do this first. If they stand around something that comes first anyway, nothing changes, and you can leave them out. An exponent right after parentheses belongs to everything inside them. To find where they must stand for a certain value, try each place and work out the value every time. For the greatest value, large sums should be multiplied or squared; for the least one, as little as possible."
+      "heading": "Small marks, big change",
+      "text": "Parentheses say: do this first. Put them in another place, and the same numbers give another value."
     },
     {
-      "heading": "Example",
-      "text": "100 + 2 × 10² = 300, but (100 + 2 × 10)² = 14,400."
+      "heading": "Example 1: One row of numbers, three values",
+      "text": "Look at 10 + 20 × 3².\nWithout parentheses: 3² = 9, 20 × 9 = 180, 10 + 180 = **190**.\n(10 + 20) × 3² is 30 × 9 = **270**.\n(10 + 20 × 3)² is 70² = **4,900**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Parentheses that change nothing",
+      "text": "10 + (20 × 3²) is 190 again. The product comes before the sum anyway. So you can leave these parentheses out.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Where must they stand?",
+      "text": "Put parentheses into 20 × 30 − 5² so that the value is 100. Try: (20 × 30 − 5)² is very great. 20 × (30 − 5)² is great, too. 20 × (30 − 5²) is 20 × 5 = 100. That is the right one.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: The greatest value",
+      "text": "Put one pair of parentheses into 50 × 2 + 10² so that the value is as great as possible. Try each place:\n1. (50 × 2 + 10)² is 110² = **12,100**.\n2. 50 × (2 + 10)² is 50 × 144 = **7,200**.\n3. 50 × (2 + 10²) is 50 × 102 = **5,100**.\nThe first one is the greatest.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "An exponent behind the parentheses belongs to everything inside. An exponent inside belongs only to its own number.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Have you tried every place? With three numbers there are only a few.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Parentheses change what comes first.\n- Around a product they often change nothing.\n- To compare, work out each version.",
+      "kind": "sum"
     }
   ],
   "sets": [

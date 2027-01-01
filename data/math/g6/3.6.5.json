@@ -6,12 +6,55 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "From the area to the sides",
-      "text": "Here the areas of the parts are known, and the sides are not. The side on the left belongs to every part, so it must be a common factor of all the areas. The greatest common factor makes the side as great as possible. Divide each area by the side: this is the length of its part. The whole length is the sum of these lengths. Then the whole area is the side times the whole length, written with parentheses. If every area has the same letter, the side can have this letter as well. Multiply again to check that all the areas are right."
+      "heading": "From the area back to the sides",
+      "text": "Now the areas of the parts are known, and the sides are asked for. All parts have the same side on the left. So the side must be a common factor of all the areas.\nIn the picture the areas are 60x and 210. Their GCF is **30**. So the side can be 30, and the lengths are 60x ÷ 30 = 2x and 210 ÷ 30 = 7. The whole area is **30(2x + 7)**.",
+      "pic": {
+        "kind": "amod",
+        "side": "30",
+        "tops": [
+          "2x",
+          "7"
+        ],
+        "parts": [
+          "60x",
+          "210"
+        ]
+      }
     },
     {
-      "heading": "Example",
-      "text": "Areas 200z and 300: the side is 100, the length is 2z + 3."
+      "heading": "Example 1: The side is known",
+      "text": "The side is 50, and a part has the area 450c. Its length is 450c ÷ 50 = **9c**, because 50 × 9c = 450c.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Two letters",
+      "text": "The areas are 200a and 300b. The GCF is 100. The lengths are 2a and 3b: **100(2a + 3b)**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A letter in both parts",
+      "text": "The areas are 60mn and 210m. Both have the letter m, so the side can be 30m. The lengths are 2n and 7: **30m(2n + 7)**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: How long is the upper side?",
+      "text": "The areas are 100x, 150y and 250. The side is the greatest whole number that fits, and the lengths have whole numbers, too. How long is the whole upper side for x = 20 and y = 30?\n1. The GCF of 100, 150 and 250 is 50.\n2. The lengths are 2x, 3y and 5.\n3. Put the numbers in: 40 + 90 + 5 = **135**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A common factor of two parts is not enough. It must go into every part of the rectangle.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Multiply the side by each length. You must get the areas in the picture.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- The side is a common factor of all areas.\n- Length = area ÷ side.\n- Side times the sum of the lengths is the whole area.",
+      "kind": "sum"
     }
   ],
   "sets": [

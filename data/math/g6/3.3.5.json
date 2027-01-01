@@ -6,12 +6,48 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "One step, one line",
-      "text": "Work out an expression line by line. In every line, do only one step, and copy all the rest without a change. Then all the lines have the same value. Look for the inner parentheses first. After them come the powers, then multiplying and dividing from left to right, and at the end adding and subtracting from left to right. The step that you may do last is often the first one that you read. If a line has another value than the line before it, there is a mistake in this step. A number that is missing in a line is the result of the step just done."
+      "heading": "One line for each step",
+      "text": "In a long expression it is easy to lose something. So do one step, and copy all the rest into a new line. Every line has the same value."
     },
     {
-      "heading": "Example",
-      "text": "1,000 − 2 × (1 + 9)² → 1,000 − 2 × 10² → 1,000 − 2 × 100 → 1,000 − 200"
+      "heading": "Example 1: Four lines",
+      "text": "500 − 3 × (4 + 6)²\n500 − 3 × 10²\n500 − 3 × 100\n500 − 300\n**200**\nFirst the parentheses, then the power, then the product, then the difference.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: What is the next line?",
+      "text": "90 + 10² ÷ 5 is next 90 + 100 ÷ 5. The power comes first. The 90 and the 5 stay as they are. After that comes 90 + 20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The last step",
+      "text": "In 30² + 2 × (60 − 10) the steps are 50, 900 and 100. So the last step is **900 + 100**. The last step is the one with only two numbers left.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Brackets",
+      "text": "20 + [(30 − 20)² − 40] ÷ 3: after one step 20 + [10² − 40] ÷ 3, after two steps 20 + [100 − 40] ÷ 3, after three steps **20 + 60 ÷ 3**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Go back",
+      "text": "1,000 − 5 × (n + 3)² is worked out one step at a time. The last step is 1,000 − 500. What is n?\n1. 500 is 5 × (n + 3)², so (n + 3)² = 100.\n2. 100 = 10², so n + 3 = 10.\n3. n = 7.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not write only the result of a step. 4 + 6 = 10 is right, but the next line must hold the 500, the 3 and the exponent, too.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Compare two lines: only one thing may be different.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- One step, one line.\n- Copy everything that is not used yet.\n- All lines have the same value.",
+      "kind": "sum"
     }
   ],
   "sets": [

@@ -6,12 +6,48 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Count equal factors",
-      "text": "A power is a short way to write a product of equal factors. The base is the factor, and the exponent tells how many times it is there. If the factors are mixed up, first put equal ones together and count each kind apart. A factor that is there only once needs no exponent. A fraction or a decimal as the base stands in parentheses, so that all of it is repeated. Letters work in the same way as numbers. Sometimes a factor is a power itself: then count the factors inside it too. If you make one choice after another, the numbers of choices are multiplied, so a power counts all the ways."
+      "heading": "A short way to write equal factors",
+      "text": "Writing 15 × 15 × 15 × 15 × 15 × 15 takes long. A power says the same in two numbers: 15⁶. The base 15 is the factor. The exponent 6 tells how many times it is there. We say \"15 to the sixth power\".\nA square has the exponent 2, and a cube has the exponent 3."
     },
     {
-      "heading": "Example",
-      "text": "z × z × 100 × z = 100z³"
+      "heading": "Example 1: Mixed-up factors",
+      "text": "Write 15 × 30 × 15 × 30 × 15 with exponents. Put equal factors together: 15 is there 3 times, 30 is there 2 times. That is **15³ × 30²**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Letters and a number",
+      "text": "In 40 × z × y × z × z the factor z is there 3 times. y and 40 are there once, so they need no exponent. The short form is **40yz³**. Between a number and letters no sign is written.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Fractions and decimals",
+      "text": "2/15 × 2/15 × 2/15 = (2/15)³. The parentheses show that the whole fraction is repeated. Without them only the 2 would be. In the same way, 0.15 × 0.15 is written (0.15)².",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Choices",
+      "text": "A code has 3 symbols with 40 choices each and then 2 colors with 30 choices each. Every choice multiplies the number of ways: **40³ × 30²**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Different bases, one power",
+      "text": "Write 100³ × 1,000² as one power of 10. What is the exponent?\n1. 100 = 10 × 10, so 100 holds the factor 10 two times. 100³ holds it 2 × 3 = 6 times.\n2. 1,000 holds it three times, so 1,000² holds it 3 × 2 = 6 times.\n3. Together there are 12 factors: **10¹²**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "15³ is not 15 × 3. The exponent counts factors. It is not a factor itself.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Write your power out again as a long product. Is every factor there as often as before?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Base: the factor. Exponent: how many times it is there.\n- Count each kind of factor apart.\n- A fraction or a decimal as the base stands in parentheses.",
+      "kind": "sum"
     }
   ],
   "sets": [

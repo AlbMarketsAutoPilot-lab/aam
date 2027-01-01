@@ -6,12 +6,48 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Put the numbers in",
-      "text": "To evaluate an expression, replace each letter with its number. Write the sign × again where it was left out: 100n with n = 2 is 100 times 2, not 1,002. If a letter is there several times, put the number in every time. Then use the order of operations: parentheses, powers, multiplying and dividing, adding and subtracting. An exponent belongs only to the letter right before it. So for 100n², first square n, and then multiply by 100. To compare expressions, work out each one with the same number. A power can be small for small numbers and still grow faster than all the others."
+      "heading": "Put the number in",
+      "text": "To evaluate an expression means to find its value for given numbers. Write the number in place of its letter, with the × that was not written before. Then follow the order of operations."
     },
     {
-      "heading": "Example",
-      "text": "For z = 3, 100z² is 900, not 90,000."
+      "heading": "Example 1: One letter",
+      "text": "Find 20x + 300 for x = 50. Put it in: 20 × 50 + 300. First 20 × 50 = 1,000, then 1,000 + 300 = **1,300**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Two letters",
+      "text": "Find ab − 10b for a = 40 and b = 30. ab means 40 × 30 = 1,200, and 10b means 10 × 30 = 300. 1,200 − 300 = **900**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A power",
+      "text": "Find 2y² + 50 for y = 20. The exponent belongs only to y: 20² = 400. Then 2 × 400 = 800, and 800 + 50 = **850**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Parentheses",
+      "text": "Find (p + q)² ÷ 10 for p = 35 and q = 15. First 35 + 15 = 50, then 50² = 2,500, then 2,500 ÷ 10 = **250**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A hidden number",
+      "text": "In 10x + k the letter k stands for one fixed number. For x = 20 the value is 275. What is the value for x = 50?\n1. 10 × 20 = 200, and 275 − 200 = 75. So k = 75.\n2. For x = 50 it is 10 × 50 + 75 = 500 + 75 = **575**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "20x with x = 50 is 20 × 50, not 2,050. Side by side means times.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Is every letter gone? Then do the steps in order: parentheses, powers, × and ÷, + and −.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Letters side by side are multiplied.\n- In 2y² only y is squared.\n- The same letter always stands for the same number.",
+      "kind": "sum"
     }
   ],
   "sets": [

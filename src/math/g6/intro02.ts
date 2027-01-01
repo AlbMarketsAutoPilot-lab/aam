@@ -175,8 +175,8 @@ Ana needs 0.35 seconds less than the record: −0.35. Ben needs 0.4 seconds more
 #example Example 4: From one place to the next
 The surface of a lake is 0. Mia is at {−20.5|−40.5} {meters|feet}. Ben is {3 1/4|5 1/4} {meters|feet} higher than Mia, and Ana is {1.5|2.5} {meters|feet} lower than Ben. Where is Ana?
 1. Write the fraction as a decimal: {3 1/4 is 3.25|5 1/4 is 5.25}.
-2. Ben is higher, so nearer to the surface: {20.5 − 3.25 = 17.25|40.5 − 5.25 = 35.25}. He is at {−17.25|−35.25}.
-3. Ana is deeper than Ben: {17.25 + 1.5 = 18.75|35.25 + 2.5 = 37.75}. She is at **{−18.75|−37.75}** {meters|feet}.
+2. Ben is higher, so nearer to the surface: {20.5 − 3.25 = 17.25|40.5 − 5.25 = 35.25}. Ben is at {−17.25|−35.25}.
+3. Ana is deeper than Ben: {17.25 + 1.5 = 18.75|35.25 + 2.5 = 37.75}. Ana is at **{−18.75|−37.75}** {meters|feet}.
 #watch Watch out
 "The greatest loss" asks for the negative number farthest from 0. A gain is not a loss, even if it is a large number.
 #check Check yourself
@@ -370,7 +370,7 @@ One space on the axes can be 1/4, 0.5 or 10. If one space is 1/4, then (−1 3/4
 #example Example 2: Points on the axes
 If you go 0 to the side, you stay on the y-axis: (0, −11) is on it. If you go 0 up, you stay on the x-axis: (11, 0) is there.
 #example Example 3: Find the mistake
-Ben wants to graph (−3, 1) and draws the point at (1, −3). He switched the numbers. Another usual mistake is to go to the wrong side, or to count one space too many.
+Ben wants to graph (−3, 1) and draws the point at (1, −3). The numbers are switched. Another usual mistake is to go to the wrong side, or to count one space too many.
 #example Example 4: A pattern of steps
 Look at the picture. From A to B it is 3 right and 1 up, and from B to C again. The next point is 3 right and 1 up from C.
 #example Example 5: Jump ahead

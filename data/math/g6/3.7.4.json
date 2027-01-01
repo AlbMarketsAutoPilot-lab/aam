@@ -6,12 +6,55 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Strips of boxes",
-      "text": "A strip shows an expression as boxes in a row. A box with a letter is as long as the number that the letter stands for. A box with a number has this length. Count the boxes with the letter: that is its coefficient. Add the numbers in the other boxes. Two strips are equivalent if they have the same boxes, in any order, or if their numbers have the same sum. If a strip is repeated, you can multiply the whole strip, or count all the boxes of one kind. Both ways give the same length. Boxes with different letters stay apart."
+      "heading": "Boxes in a strip",
+      "text": "A strip model shows an expression as boxes side by side. A box with x is x units long, and a box with 1 is 1 unit long. The length of the strip is the sum of its boxes. The strip in the picture has 2 boxes with x and 3 boxes with 1: **2x + 3**.",
+      "pic": {
+        "kind": "xbar",
+        "rows": [
+          [
+            "x",
+            "x",
+            "1",
+            "1",
+            "1"
+          ]
+        ]
+      }
     },
     {
-      "heading": "Example",
-      "text": "2 strips of z and 100: 2(z + 100) = 2z + 200"
+      "heading": "Example 1: The order does not matter",
+      "text": "Move the boxes around. The strip stays equally long. So two strips are equivalent if both have the same number of boxes with x and the same number of boxes with 1.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Several equal strips",
+      "text": "30 strips like the one in the picture are put end to end. That is 30(2x + 3). There are 30 × 2 = 60 boxes with x and 30 × 3 = 90 boxes with 1: **60x + 90**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A box with a greater number",
+      "text": "One strip is x, x, 40. Another one is x, x, 25 and a box with a question mark. The strips are equally long for every x. Both have 2 boxes with x, so 40 − 25 = **15** is missing.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Cut a strip",
+      "text": "20 equal strips together are 100x + 180 long. From one of them, one box with x and two boxes with 1 are cut off. How long is this strip now?\n1. One strip: 100x ÷ 20 = 5x and 180 ÷ 20 = 9. That is 5x + 9.\n2. Cut off x + 2: 5x − x = 4x and 9 − 2 = 7.\n3. The strip is now **4x + 7** long.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A box with x and a box with 1 are not the same. 2x + 3 is not 5x.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Count twice: first only the boxes with x, and then only the numbers.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Length of a strip: all boxes together.\n- Equal strips: number of strips times one strip.\n- Same boxes, any order: equivalent.",
+      "kind": "sum"
     }
   ],
   "sets": [

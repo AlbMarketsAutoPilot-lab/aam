@@ -7,11 +7,47 @@
   "intro": [
     {
       "heading": "Multiply step by step",
-      "text": "To evaluate a power, write the base as a factor as many times as the exponent says, and multiply. The exponent is never a factor itself. A number to the first power is the number itself. 1 times itself always stays 1. Change a mixed number to a fraction first, and then multiply all numerators and all denominators. For a decimal, multiply without the point, and then count the decimal places of all factors. If the base is less than 1, every new factor makes the power smaller. One more factor means multiplying by the base once more; one factor less means dividing by it."
+      "text": "To evaluate a power means to find its value. Write the base as often as the exponent says and multiply from left to right: 30³ = 30 × 30 × 30. First 30 × 30 = 900, then 900 × 30 = **27,000**.\nTwo special cases: 1 to any power is 1, and a number to the first power is the number itself."
     },
     {
-      "heading": "Example",
-      "text": "(3 1/11)² = 34/11 × 34/11, and not 9 1/121."
+      "heading": "Example 1: A mixed number",
+      "text": "What is (3 1/11)²? Change it to a fraction first: 3 1/11 = 34/11. Then 34/11 × 34/11 = 1,156/121, and that is **9 67/121**. Squaring 3 and 1/11 apart would give 9 1/121, and that is wrong.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A decimal",
+      "text": "What is (0.03)³? Multiply without the point: 3 × 3 × 3 = 27. Each factor has 2 decimal places, so the product has 6: **0.000027**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Bases less than 1",
+      "text": "(0.1)² = 0.01 and (0.1)³ = 0.001. Each new factor makes the power smaller, because you take only a part of the number before.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: One factor more or less",
+      "text": "50³ = 125,000. Then 50⁴ has one more factor 50: 125,000 × 50 = **6,250,000**. And 50² has one factor less: 125,000 ÷ 50 = 2,500.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Growing day by day",
+      "text": "On day 1, 10 people hear a joke. Each of them tells it to 10 new people on day 2, and so on. How many people have heard it after 4 days?\n1. Every day there are 10 times as many new people: 10, 100, 1,000 and 10,000.\n2. All of them have heard it, so add the days: 10 + 100 + 1,000 + 10,000 = **11,110**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "30³ is not 30 × 3 = 90. And look at what is asked: the last day, or all days together?",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Count the factors you have multiplied. There must be as many as the exponent says.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Multiply the base by itself, step by step.\n- Mixed numbers become fractions first.\n- One more factor: multiply by the base once more.",
+      "kind": "sum"
     }
   ],
   "sets": [

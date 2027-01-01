@@ -6,12 +6,48 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Share or meet again?",
-      "text": "Some stories split two amounts into equal groups with nothing left over. Then the number of groups must go into both amounts, and the greatest possible number is the GCF. Divide each amount by it to see how much is in one group. The same is true if two lengths are cut into equal pieces that are as long as possible. Other stories repeat something: two lights blink, two buses leave, or packs are bought again and again. The first time that both happen together is the LCM. To find the number of packs, divide the LCM by the size of a pack. Always read what is asked for at the end."
+      "heading": "Share, or meet again?",
+      "text": "Some word problems need the GCF and some need the LCM. First ask yourself what happens.\nThings are cut or shared into equal parts, as many or as large as possible: the GCF. Something is repeated until two things come together again: the LCM."
     },
     {
-      "heading": "Example",
-      "text": "200 pens and 300 cards fill at most 100 equal bags, each with 2 pens and 3 cards."
+      "heading": "Example 1: Equal groups",
+      "text": "There are 102 red and 170 blue beads for as many equal bracelets as possible. The GCF of 102 and 170 is 34, so there are **34** bracelets. Each one gets 102 ÷ 34 = 3 red and 170 ÷ 34 = 5 blue beads.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Together again",
+      "text": "On a trail there is a sign every 150 meters and a bench every 250 meters. Both are at the start. The LCM of 150 and 250 is **750**. So after 750 meters there is a sign and a bench again.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Packs of different sizes",
+      "text": "Cards come in packs of 30, and envelopes in packs of 50. You want equally many of both. The LCM is 150. So you need 150 ÷ 30 = **5** packs of cards and 150 ÷ 50 = 3 packs of envelopes.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A time of day",
+      "text": "Two boats leave together at 9:00 a.m. One leaves every 40 minutes, the other every 50 minutes. The LCM is 200 minutes, and that is 3 hours and 20 minutes. They leave together again at **12:20 p.m.**",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Pieces and cuts",
+      "text": "Two ropes are 170 centimeters and 255 centimeters long. Both are cut into equal pieces, as long as possible, with nothing left over. One cut takes 10 seconds. How long does it take?\n1. The GCF is 85. So the pieces are 85 centimeters long.\n2. That makes 170 ÷ 85 = 2 and 255 ÷ 85 = 3 pieces.\n3. Each rope needs one cut less than it has pieces: 1 + 2 = 3 cuts.\n4. 3 × 10 = **30** seconds.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The GCF or the LCM is often not the answer yet. Read again: are bags, pieces, packs or a time asked for?",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "The GCF is never greater than the numbers, and the LCM is never less. Which one fits the story?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Share or cut into the greatest equal parts: GCF.\n- Repeat until both meet: LCM.\n- Answer the question that is asked.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -20,133 +56,133 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "Sam has 48 pens and 36 notebooks. All gift bags must be the same, and nothing may be left over. What is the greatest number of gift bags?",
-          "answer": "12",
+          "question": "63 red beads and 45 white beads are packed into bracelets. Each bracelet gets the same, and nothing is left. How many bracelets can Lea make at most?",
+          "answer": "9",
           "wrong": [
             {
-              "option": "144",
-              "text": "That is the least common multiple; you cannot make more sets than there are things. The greatest common factor of 48 and 36 is 12."
+              "option": "3",
+              "text": "3 works too, but more are possible. The greatest common factor of 63 and 45 is 9."
             },
             {
-              "option": "24",
-              "text": "24 does not go into both numbers. The greatest common factor of 48 and 36 is 12."
+              "option": "315",
+              "text": "That is the least common multiple; you cannot make more sets than there are things. The greatest common factor of 63 and 45 is 9."
             },
             {
-              "option": "13",
-              "text": "That is 1 too much. The greatest common factor of 48 and 36 is 12."
+              "option": "18",
+              "text": "That is the difference; it does not go into both numbers. The greatest common factor of 63 and 45 is 9."
             }
           ],
-          "right": "12. The greatest common factor of 48 and 36 is 12.",
+          "right": "9. The greatest common factor of 63 and 45 is 9.",
           "shuffle": true
         },
         {
           "level": "easy",
           "points": 1,
-          "question": "On a bike route, a sign stands every 14 kilometers and a bench every 26 kilometers, and both are at the start. How many kilometers is it to the next place with both?",
-          "answer": "182",
+          "question": "Along a road there is a rest stop every 14 kilometers and a gas station every 24 kilometers. Both are at the start. After how many kilometers are both at the same place again?",
+          "answer": "168",
           "wrong": [
             {
               "option": "2",
-              "text": "That is the greatest common factor. The least common multiple of 14 and 26 is 182."
+              "text": "That is the greatest common factor. The least common multiple of 14 and 24 is 168."
             },
             {
-              "option": "40",
-              "text": "That adds the two numbers; it is not a multiple of both. The least common multiple of 14 and 26 is 182."
+              "option": "38",
+              "text": "That adds the two numbers; it is not a multiple of both. The least common multiple of 14 and 24 is 168."
             },
             {
-              "option": "168",
-              "text": "That is not a multiple of both 14 and 26. The least common multiple of 14 and 26 is 182."
+              "option": "336",
+              "text": "That works too, but it happens earlier. The least common multiple of 14 and 24 is 168."
             }
           ],
-          "right": "182. The least common multiple of 14 and 26 is 182.",
+          "right": "168. The least common multiple of 14 and 24 is 168.",
           "shuffle": true
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "Sam packs 80 soccer balls and 112 ropes into as many equal sports sets as possible, with nothing left over. How many soccer balls are in each set?",
-          "answer": "5",
-          "wrong": [
-            {
-              "option": "4",
-              "text": "That is 1 too little. The greatest common factor is 16, so there are 16 sports sets. 80 ÷ 16 = 5."
-            },
-            {
-              "option": "3",
-              "text": "That is 2 too little. The greatest common factor is 16, so there are 16 sports sets. 80 ÷ 16 = 5."
-            },
-            {
-              "option": "16",
-              "text": "That is the number of sports sets. The greatest common factor is 16, so there are 16 sports sets. 80 ÷ 16 = 5."
-            }
-          ],
-          "right": "5. The greatest common factor is 16, so there are 16 sports sets. 80 ÷ 16 = 5.",
-          "shuffle": true
-        },
-        {
-          "level": "medium",
-          "points": 3,
-          "question": "Ana has two ribbons: 45 centimeters and 120 centimeters long. Ana cuts both into equal pieces, as long as possible, with nothing left over. How many pieces are there in all?",
-          "answer": "11",
-          "wrong": [
-            {
-              "option": "3",
-              "text": "That counts only the pieces of the first one. Each piece is 15 centimeters long: 45 ÷ 15 = 3 and 120 ÷ 15 = 8 pieces."
-            },
-            {
-              "option": "8",
-              "text": "That counts only the pieces of the second one. Each piece is 15 centimeters long: 45 ÷ 15 = 3 and 120 ÷ 15 = 8 pieces."
-            },
-            {
-              "option": "10",
-              "text": "That is 1 too little. Each piece is 15 centimeters long: 45 ÷ 15 = 3 and 120 ÷ 15 = 8 pieces."
-            }
-          ],
-          "right": "11. Each piece is 15 centimeters long: 45 ÷ 15 = 3 and 120 ÷ 15 = 8 pieces.",
-          "shuffle": true
-        },
-        {
-          "level": "hard",
-          "points": 6,
-          "question": "Kai buys envelopes in packs of 16 and stamps in packs of 18, to have equally many of both. How many packs of envelopes are needed at least?",
+          "question": "108 red beads and 84 white beads make the greatest possible number of equal bracelets. How many red beads does one bracelet get?",
           "answer": "9",
           "wrong": [
             {
-              "option": "144",
-              "text": "That is the number of envelopes, not of packs. The least common multiple of 16 and 18 is 144, and 144 ÷ 16 = 9."
+              "option": "12",
+              "text": "That is the number of bracelets. The greatest common factor is 12, so there are 12 bracelets. 108 ÷ 12 = 9."
+            },
+            {
+              "option": "16",
+              "text": "That counts the white beads too. The greatest common factor is 12, so there are 12 bracelets. 108 ÷ 12 = 9."
             },
             {
               "option": "18",
-              "text": "That works too, but fewer packs are possible. The least common multiple of 16 and 18 is 144, and 144 ÷ 16 = 9."
-            },
-            {
-              "option": "17",
-              "text": "That counts the packs of stamps too. The least common multiple of 16 and 18 is 144, and 144 ÷ 16 = 9."
+              "text": "That is with only 6 bracelets; more are possible. The greatest common factor is 12, so there are 12 bracelets. 108 ÷ 12 = 9."
             }
           ],
-          "right": "9. The least common multiple of 16 and 18 is 144, and 144 ÷ 16 = 9.",
+          "right": "9. The greatest common factor is 12, so there are 12 bracelets. 108 ÷ 12 = 9.",
+          "shuffle": true
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "A floor is 84 centimeters long and 96 centimeters wide. Equal square tiles cover it, and none is cut. How many centimeters long is one side of the largest tile that fits?",
+          "answer": "12",
+          "wrong": [
+            {
+              "option": "6",
+              "text": "6 works too, but a greater length is possible. The greatest common factor of 84 and 96 is 12."
+            },
+            {
+              "option": "15",
+              "text": "That is a number of pieces, not a length. The greatest common factor of 84 and 96 is 12."
+            },
+            {
+              "option": "24",
+              "text": "24 does not go into both lengths. The greatest common factor of 84 and 96 is 12."
+            }
+          ],
+          "right": "12. The greatest common factor of 84 and 96 is 12.",
           "shuffle": true
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "Two trams leave together at 10:10 a.m. One leaves every 18 minutes, the other one every 24 minutes. When do they next leave together?",
-          "answer": "11:22 a.m.",
+          "question": "Paper plates come in packs of 10, and paper cups in packs of 22. Lea wants the same number of each. What is the least number of packs of paper plates that Lea can buy?",
+          "answer": "11",
           "wrong": [
             {
-              "option": "5:22 p.m.",
-              "text": "That is after 432 minutes, but it happens earlier. The least common multiple of 18 and 24 is 72. 72 minutes are 1 hour and 12 minutes."
+              "option": "5",
+              "text": "That is the number of packs of paper cups. The least common multiple of 10 and 22 is 110, and 110 ÷ 10 = 11."
             },
             {
-              "option": "10:52 a.m.",
-              "text": "That is after 42 minutes, which is not a multiple of both. The least common multiple of 18 and 24 is 72. 72 minutes are 1 hour and 12 minutes."
+              "option": "2",
+              "text": "That is the greatest common factor of 10 and 22, not a number of packs. The least common multiple of 10 and 22 is 110, and 110 ÷ 10 = 11."
             },
             {
-              "option": "10:16 a.m.",
-              "text": "6 is the greatest common factor, not a common multiple. The least common multiple of 18 and 24 is 72. 72 minutes are 1 hour and 12 minutes."
+              "option": "110",
+              "text": "That is the number of paper plates, not of packs. The least common multiple of 10 and 22 is 110, and 110 ÷ 10 = 11."
             }
           ],
-          "right": "11:22 a.m. The least common multiple of 18 and 24 is 72. 72 minutes are 1 hour and 12 minutes."
+          "right": "11. The least common multiple of 10 and 22 is 110, and 110 ÷ 10 = 11.",
+          "shuffle": true
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "At 7:10 a.m. two machines beep together. One beeps every 16 minutes, the other one every 20 minutes. When is the next time they beep together?",
+          "answer": "8:30 a.m.",
+          "wrong": [
+            {
+              "option": "12:30 p.m.",
+              "text": "That is after 320 minutes, but it happens earlier. The least common multiple of 16 and 20 is 80. 80 minutes are 1 hour and 20 minutes."
+            },
+            {
+              "option": "7:14 a.m.",
+              "text": "4 is the greatest common factor, not a common multiple. The least common multiple of 16 and 20 is 80. 80 minutes are 1 hour and 20 minutes."
+            },
+            {
+              "option": "7:46 a.m.",
+              "text": "That is after 36 minutes, which is not a multiple of both. The least common multiple of 16 and 20 is 80. 80 minutes are 1 hour and 20 minutes."
+            }
+          ],
+          "right": "8:30 a.m. The least common multiple of 16 and 20 is 80. 80 minutes are 1 hour and 20 minutes."
         }
       ]
     }
@@ -154,12 +190,48 @@
   "us": {
     "intro": [
       {
-        "heading": "Share or meet again?",
-        "text": "Some stories split two amounts into equal groups with nothing left over. Then the number of groups must go into both amounts, and the greatest possible number is the GCF. Divide each amount by it to see how much is in one group. The same is true if two lengths are cut into equal pieces that are as long as possible. Other stories repeat something: two lights blink, two buses leave, or packs are bought again and again. The first time that both happen together is the LCM. To find the number of packs, divide the LCM by the size of a pack. Always read what is asked for at the end."
+        "heading": "Share, or meet again?",
+        "text": "Some word problems need the GCF and some need the LCM. First ask yourself what happens.\nThings are cut or shared into equal parts, as many or as large as possible: the GCF. Something is repeated until two things come together again: the LCM."
       },
       {
-        "heading": "Example",
-        "text": "200 pens and 300 cards fill at most 100 equal bags, each with 2 pens and 3 cards."
+        "heading": "Example 1: Equal groups",
+        "text": "There are 102 red and 170 blue beads for as many equal bracelets as possible. The GCF of 102 and 170 is 34, so there are **34** bracelets. Each one gets 102 ÷ 34 = 3 red and 170 ÷ 34 = 5 blue beads.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: Together again",
+        "text": "On a trail there is a sign every 200 yards and a bench every 300 yards. Both are at the start. The LCM of 200 and 300 is **600**. So after 600 yards there is a sign and a bench again.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: Packs of different sizes",
+        "text": "Cards come in packs of 30, and envelopes in packs of 50. You want equally many of both. The LCM is 150. So you need 150 ÷ 30 = **5** packs of cards and 150 ÷ 50 = 3 packs of envelopes.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: A time of day",
+        "text": "Two boats leave together at 9:00 a.m. One leaves every 40 minutes, the other every 50 minutes. The LCM is 200 minutes, and that is 3 hours and 20 minutes. They leave together again at **12:20 p.m.**",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: Pieces and cuts",
+        "text": "Two ropes are 102 inches and 170 inches long. Both are cut into equal pieces, as long as possible, with nothing left over. One cut takes 10 seconds. How long does it take?\n1. The GCF is 34. So the pieces are 34 inches long.\n2. That makes 102 ÷ 34 = 3 and 170 ÷ 34 = 5 pieces.\n3. Each rope needs one cut less than it has pieces: 2 + 4 = 6 cuts.\n4. 6 × 10 = **60** seconds.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "The GCF or the LCM is often not the answer yet. Read again: are bags, pieces, packs or a time asked for?",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "The GCF is never greater than the numbers, and the LCM is never less. Which one fits the story?",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Share or cut into the greatest equal parts: GCF.\n- Repeat until both meet: LCM.\n- Answer the question that is asked.",
+        "kind": "sum"
       }
     ],
     "sets": [
@@ -168,133 +240,133 @@
           {
             "level": "easy",
             "points": 1,
-            "question": "Sam has 96 pens and 84 notebooks. All gift bags must be the same, and nothing may be left over. What is the greatest number of gift bags?",
-            "answer": "12",
+            "question": "Sam has 28 pens and 42 notebooks. All gift bags must be the same, and nothing may be left over. What is the greatest number of gift bags?",
+            "answer": "14",
             "wrong": [
               {
-                "option": "6",
-                "text": "6 works too, but more are possible. The greatest common factor of 96 and 84 is 12."
+                "option": "7",
+                "text": "7 works too, but more are possible. The greatest common factor of 28 and 42 is 14."
               },
               {
-                "option": "672",
-                "text": "That is the least common multiple; you cannot make more sets than there are things. The greatest common factor of 96 and 84 is 12."
+                "option": "84",
+                "text": "That is the least common multiple; you cannot make more sets than there are things. The greatest common factor of 28 and 42 is 14."
               },
               {
-                "option": "15",
-                "text": "That is how many things are in one bag. The greatest common factor of 96 and 84 is 12."
+                "option": "28",
+                "text": "28 does not go into both numbers. The greatest common factor of 28 and 42 is 14."
               }
             ],
-            "right": "12. The greatest common factor of 96 and 84 is 12.",
+            "right": "14. The greatest common factor of 28 and 42 is 14.",
             "shuffle": true
           },
           {
             "level": "easy",
             "points": 1,
-            "question": "Along a road there is a rest stop every 15 miles and a gas station every 25 miles. Both are at the start. After how many miles are both at the same place again?",
-            "answer": "75",
-            "wrong": [
-              {
-                "option": "5",
-                "text": "That is the greatest common factor. The least common multiple of 15 and 25 is 75."
-              },
-              {
-                "option": "40",
-                "text": "That adds the two numbers; it is not a multiple of both. The least common multiple of 15 and 25 is 75."
-              },
-              {
-                "option": "375",
-                "text": "That works too, but it happens earlier. The least common multiple of 15 and 25 is 75."
-              }
-            ],
-            "right": "75. The least common multiple of 15 and 25 is 75.",
-            "shuffle": true
-          },
-          {
-            "level": "medium",
-            "points": 3,
-            "question": "100 apples and 80 cookies make the greatest possible number of equal snack boxes. How many apples does one box get?",
-            "answer": "5",
-            "wrong": [
-              {
-                "option": "20",
-                "text": "That is the number of snack boxes. The greatest common factor is 20, so there are 20 snack boxes. 100 ÷ 20 = 5."
-              },
-              {
-                "option": "9",
-                "text": "That counts the cookies too. The greatest common factor is 20, so there are 20 snack boxes. 100 ÷ 20 = 5."
-              },
-              {
-                "option": "10",
-                "text": "That is with only 10 snack boxes; more are possible. The greatest common factor is 20, so there are 20 snack boxes. 100 ÷ 20 = 5."
-              }
-            ],
-            "right": "5. The greatest common factor is 20, so there are 20 snack boxes. 100 ÷ 20 = 5.",
-            "shuffle": true
-          },
-          {
-            "level": "medium",
-            "points": 3,
-            "question": "Two ribbons are 60 inches and 50 inches long. They are cut into equal pieces, as long as possible, and nothing is left. How many pieces are there in all?",
-            "answer": "11",
-            "wrong": [
-              {
-                "option": "30",
-                "text": "Add the pieces of both, do not multiply. Each piece is 10 inches long: 60 ÷ 10 = 6 and 50 ÷ 10 = 5 pieces."
-              },
-              {
-                "option": "22",
-                "text": "The pieces can be twice as long. Each piece is 10 inches long: 60 ÷ 10 = 6 and 50 ÷ 10 = 5 pieces."
-              },
-              {
-                "option": "12",
-                "text": "That is 1 too much. Each piece is 10 inches long: 60 ÷ 10 = 6 and 50 ÷ 10 = 5 pieces."
-              }
-            ],
-            "right": "11. Each piece is 10 inches long: 60 ÷ 10 = 6 and 50 ÷ 10 = 5 pieces.",
-            "shuffle": true
-          },
-          {
-            "level": "hard",
-            "points": 6,
-            "question": "Pencils come in packs of 18, and erasers in packs of 21. Ana wants the same number of each. What is the least number of packs of pencils that Ana can buy?",
-            "answer": "7",
+            "question": "One bus leaves every 24 minutes, and another one every 18 minutes. Both leave now. In how many minutes do both leave together again?",
+            "answer": "72",
             "wrong": [
               {
                 "option": "6",
-                "text": "That is the number of packs of erasers. The least common multiple of 18 and 21 is 126, and 126 ÷ 18 = 7."
+                "text": "That is the greatest common factor. The least common multiple of 24 and 18 is 72."
+              },
+              {
+                "option": "42",
+                "text": "That adds the two numbers; it is not a multiple of both. The least common multiple of 24 and 18 is 72."
+              },
+              {
+                "option": "54",
+                "text": "That is not a multiple of both 24 and 18. The least common multiple of 24 and 18 is 72."
+              }
+            ],
+            "right": "72. The least common multiple of 24 and 18 is 72.",
+            "shuffle": true
+          },
+          {
+            "level": "medium",
+            "points": 3,
+            "question": "112 red beads and 64 white beads make the greatest possible number of equal bracelets. How many red beads does one bracelet get?",
+            "answer": "7",
+            "wrong": [
+              {
+                "option": "4",
+                "text": "That is the number of white beads in one bracelet. The greatest common factor is 16, so there are 16 bracelets. 112 ÷ 16 = 7."
+              },
+              {
+                "option": "6",
+                "text": "That is 1 too little. The greatest common factor is 16, so there are 16 bracelets. 112 ÷ 16 = 7."
+              },
+              {
+                "option": "16",
+                "text": "That is the number of bracelets. The greatest common factor is 16, so there are 16 bracelets. 112 ÷ 16 = 7."
+              }
+            ],
+            "right": "7. The greatest common factor is 16, so there are 16 bracelets. 112 ÷ 16 = 7.",
+            "shuffle": true
+          },
+          {
+            "level": "medium",
+            "points": 3,
+            "question": "Two ribbons are 21 inches and 49 inches long. They are cut into equal pieces, as long as possible, and nothing is left. How many pieces are there in all?",
+            "answer": "10",
+            "wrong": [
+              {
+                "option": "7",
+                "text": "That is the length of one piece. Each piece is 7 inches long: 21 ÷ 7 = 3 and 49 ÷ 7 = 7 pieces."
               },
               {
                 "option": "3",
-                "text": "That is the greatest common factor of 18 and 21, not a number of packs. The least common multiple of 18 and 21 is 126, and 126 ÷ 18 = 7."
+                "text": "That counts only the pieces of the first one. Each piece is 7 inches long: 21 ÷ 7 = 3 and 49 ÷ 7 = 7 pieces."
               },
               {
-                "option": "5",
-                "text": "That is 2 too little. The least common multiple of 18 and 21 is 126, and 126 ÷ 18 = 7."
+                "option": "21",
+                "text": "Add the pieces of both, do not multiply. Each piece is 7 inches long: 21 ÷ 7 = 3 and 49 ÷ 7 = 7 pieces."
               }
             ],
-            "right": "7. The least common multiple of 18 and 21 is 126, and 126 ÷ 18 = 7.",
+            "right": "10. Each piece is 7 inches long: 21 ÷ 7 = 3 and 49 ÷ 7 = 7 pieces.",
             "shuffle": true
           },
           {
             "level": "hard",
             "points": 6,
-            "question": "At 3:10 p.m. two machines beep together. One beeps every 15 minutes, the other one every 36 minutes. When is the next time they beep together?",
-            "answer": "6:10 p.m.",
+            "question": "Ana buys rolls in packs of 9 and hot dogs in packs of 24, to have equally many of both. How many packs of rolls are needed at least?",
+            "answer": "8",
             "wrong": [
               {
-                "option": "4:01 p.m.",
-                "text": "That is after 51 minutes, which is not a multiple of both. The least common multiple of 15 and 36 is 180. 180 minutes are 3 hours."
+                "option": "3",
+                "text": "That is the number of packs of hot dogs. The least common multiple of 9 and 24 is 72, and 72 ÷ 9 = 8."
               },
               {
-                "option": "12:10 a.m.",
-                "text": "That is after 540 minutes, but it happens earlier. The least common multiple of 15 and 36 is 180. 180 minutes are 3 hours."
+                "option": "72",
+                "text": "That is the number of rolls, not of packs. The least common multiple of 9 and 24 is 72, and 72 ÷ 9 = 8."
               },
               {
-                "option": "3:13 p.m.",
-                "text": "3 is the greatest common factor, not a common multiple. The least common multiple of 15 and 36 is 180. 180 minutes are 3 hours."
+                "option": "24",
+                "text": "That works too, but fewer packs are possible. The least common multiple of 9 and 24 is 72, and 72 ÷ 9 = 8."
               }
             ],
-            "right": "6:10 p.m. The least common multiple of 15 and 36 is 180. 180 minutes are 3 hours."
+            "right": "8. The least common multiple of 9 and 24 is 72, and 72 ÷ 9 = 8.",
+            "shuffle": true
+          },
+          {
+            "level": "hard",
+            "points": 6,
+            "question": "At 9:05 a.m. two machines beep together. One beeps every 18 minutes, the other one every 14 minutes. When is the next time they beep together?",
+            "answer": "11:11 a.m.",
+            "wrong": [
+              {
+                "option": "9:07 a.m.",
+                "text": "2 is the greatest common factor, not a common multiple. The least common multiple of 18 and 14 is 126. 126 minutes are 2 hours and 6 minutes."
+              },
+              {
+                "option": "1:17 p.m.",
+                "text": "That is after 252 minutes, but it happens earlier. The least common multiple of 18 and 14 is 126. 126 minutes are 2 hours and 6 minutes."
+              },
+              {
+                "option": "9:37 a.m.",
+                "text": "That is after 32 minutes, which is not a multiple of both. The least common multiple of 18 and 14 is 126. 126 minutes are 2 hours and 6 minutes."
+              }
+            ],
+            "right": "11:11 a.m. The least common multiple of 18 and 14 is 126. 126 minutes are 2 hours and 6 minutes."
           }
         ]
       }

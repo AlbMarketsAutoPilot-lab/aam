@@ -7,11 +7,47 @@
   "intro": [
     {
       "heading": "Primes with exponents",
-      "text": "If a prime is in a prime factorization several times, write it once with an exponent. Only primes may be bases. To get the number back, work out each power, and then multiply. For the GCF of two numbers, take the primes that both have, each with its lesser exponent. For the LCM, take all the primes, each with its greater exponent. To compare two numbers, look at the exponents: a greater exponent means more of this factor. In a square number, every exponent is even, because the factors can be put into two equal groups."
+      "text": "In 11 × 11 × 11 × 13 × 13 the 11 is there three times and the 13 two times. With exponents that is 11³ × 13². The primes stand in order, from the least to the greatest."
     },
     {
-      "heading": "Example",
-      "text": "10,000 = 2⁴ × 5⁴"
+      "heading": "Example 1: Write it",
+      "text": "1,100 = 2 × 2 × 5 × 5 × 11, so 1,100 = **2² × 5² × 11**. 11 is there once and needs no exponent.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Find an exponent",
+      "text": "2ⁿ × 11 × 13 = 9,152. Work out the known part: 11 × 13 = 143. Then 9,152 ÷ 143 = 64, and 64 = 2⁶. So n = 6.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: GCF and LCM",
+      "text": "A = 2³ × 11² and B = 2⁵ × 11 × 13. For the GCF take the primes that both have, with the lesser exponent: **2³ × 11**. For the LCM take every prime, with the greater exponent: **2⁵ × 11² × 13**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Square numbers",
+      "text": "A square number is a number times itself, so each prime comes in pairs. In its prime factorization every exponent is even: 2⁴ × 11² = 44 × 44.\nTo take the square apart, halve each exponent: 2² × 11 = 44.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Make a square",
+      "text": "Multiply 1,694 by the least number that makes it a square number. This square is n². What is n?\n1. 1,694 = 2 × 7 × 11². 2 and 7 stand alone.\n2. Multiply by 2 × 7 = 14: now it is 2² × 7² × 11².\n3. Halve the exponents: n = 2 × 7 × 11 = **154**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "2⁵ is 2 × 2 × 2 × 2 × 2 = 32, and not 2 × 5.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Work out the powers and multiply. Do you get the number you started with?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- The exponent counts how many times a prime is there.\n- GCF: lesser exponents. LCM: greater exponents.\n- Square number: every exponent is even.",
+      "kind": "sum"
     }
   ],
   "sets": [

@@ -6,12 +6,48 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Put together what is alike",
-      "text": "Like terms have the same letter with the same exponent. Numbers without a letter are like terms too. Add or subtract the coefficients, and keep the letter as it is. A letter alone means one of it. Terms with different letters, or z and z², cannot be put together. The sign before a term belongs to it, so take it along when you change the order. Coefficients can be fractions or decimals; use what you know about adding them. If there are parentheses with a factor in front, multiply first. Then look for the like terms."
+      "heading": "Put equal things together",
+      "text": "30 apples and 20 apples are 50 apples. In the same way 30x + 20x = **50x**. Terms with the same letter and the same exponent are like terms. Add or subtract their coefficients; the letter stays."
     },
     {
-      "heading": "Example",
-      "text": "100z + 7w + z = 101z + 7w"
+      "heading": "Example 1: A term without a number",
+      "text": "60n − n = **59n**. n means 1n, so 60 − 1 = 59.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Two letters and a number",
+      "text": "50a + 90b + 30a − 40b + 100: a goes with a, and b goes with b. 50a + 30a = 80a and 90b − 40b = 50b. The result is **80a + 50b + 100**. More is not possible.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Squares",
+      "text": "20x² + 30x + 40x² + 10x = **60x² + 40x**. x² and x are not like terms, just as square tiles and sticks are different things.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Parentheses first",
+      "text": "20(x + 3) + 50x = 20x + 60 + 50x = **70x + 60**. Multiply first, and then combine.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The third side",
+      "text": "A triangle has the perimeter 100x + 90. Two of its sides are 30x + 50 and 45x + 20. How long is the third side?\n1. Add the two sides: 30x + 45x = 75x and 50 + 20 = 70. That is 75x + 70.\n2. Subtract from the perimeter, term by term: 100x − 75x = 25x and 90 − 70 = 20.\n3. The third side is **25x + 20**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "30x + 20 is not 50x. A term with x and a number are not like terms.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put in x = 1 before and after. 30 + 20 must be equal to your coefficient.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Like terms: same letters with the same exponents.\n- Combine the numbers; keep the letters.\n- x means 1x.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -20,128 +56,128 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "Combine the like terms in 20w + 11w. What do you get?",
-          "answer": "31w",
+          "question": "Combine the like terms in 20w − w. What do you get?",
+          "answer": "19w",
           "wrong": [
             {
-              "option": "31w²",
-              "text": "Like terms keep their letter: w, not w². 20 + 11 = 31, and the letter stays."
+              "option": "21w",
+              "text": "The second term is subtracted. 20 − 1 = 19, and the letter stays."
             },
             {
-              "option": "32w",
-              "text": "That is one w too many. 20 + 11 = 31, and the letter stays."
+              "option": "19w²",
+              "text": "Like terms keep their letter: w, not w². 20 − 1 = 19, and the letter stays."
             },
             {
-              "option": "9w",
-              "text": "The terms are added. 20 + 11 = 31, and the letter stays."
+              "option": "19",
+              "text": "Here w means 1w; taking it away leaves 19w. 20 − 1 = 19, and the letter stays."
             }
           ],
-          "right": "31w. 20 + 11 = 31, and the letter stays."
+          "right": "19w. 20 − 1 = 19, and the letter stays."
         },
         {
           "level": "easy",
           "points": 1,
-          "question": "Simplify 7 + 18w + 17 + 19w. Which is right?",
-          "answer": "37w + 24",
+          "question": "Simplify 5a + 2 + 15a. Which is right?",
+          "answer": "20a + 2",
           "wrong": [
             {
-              "option": "18w + 43",
-              "text": "19w belongs to the terms with w. 18w + 19w = 37w, and the numbers make 24."
+              "option": "5a + 17",
+              "text": "15a belongs to the terms with a. 5a + 15a = 20a, and the number stays."
             },
             {
-              "option": "342w + 24",
-              "text": "Like terms are added, not multiplied. 18w + 19w = 37w, and the numbers make 24."
+              "option": "20a² + 2",
+              "text": "Like terms keep their letter: a, not a². 5a + 15a = 20a, and the number stays."
             },
             {
-              "option": "61w",
-              "text": "24 has no w, so it stays apart. 18w + 19w = 37w, and the numbers make 24."
+              "option": "75a + 2",
+              "text": "Like terms are added, not multiplied. 5a + 15a = 20a, and the number stays."
             }
           ],
-          "right": "37w + 24. 18w + 19w = 37w, and the numbers make 24."
+          "right": "20a + 2. 5a + 15a = 20a, and the number stays."
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "Combine the like terms in 7s + 8t + 6s − 4t. What do you get?",
-          "answer": "13s + 4t",
+          "question": "Simplify 14a + 6b + 8a − 3b. Which is right?",
+          "answer": "22a + 3b",
           "wrong": [
             {
-              "option": "13s + 8t",
-              "text": "4t must still be subtracted. 7s + 6s = 13s and 8t − 4t = 4t."
+              "option": "22a + 6b",
+              "text": "3b must still be subtracted. 14a + 8a = 22a and 6b − 3b = 3b."
             },
             {
-              "option": "15s + 10t",
-              "text": "Add the terms with the same letter, not the ones side by side. 7s + 6s = 13s and 8t − 4t = 4t."
+              "option": "25ab",
+              "text": "Terms with a and terms with b stay apart. 14a + 8a = 22a and 6b − 3b = 3b."
             },
             {
-              "option": "13s + 12t",
-              "text": "The last term is subtracted. 7s + 6s = 13s and 8t − 4t = 4t."
+              "option": "22a + 9b",
+              "text": "The last term is subtracted. 14a + 8a = 22a and 6b − 3b = 3b."
             }
           ],
-          "right": "13s + 4t. 7s + 6s = 13s and 8t − 4t = 4t."
+          "right": "22a + 3b. 14a + 8a = 22a and 6b − 3b = 3b."
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "Simplify 7/8 x + 2 + 3/5 x. Which is right?",
-          "answer": "1 19/40 x + 2",
+          "question": "Combine the like terms in 1/6 p + 4 + 7/8 p. What do you get?",
+          "answer": "1 1/24 p + 4",
           "wrong": [
             {
-              "option": "21/40 x + 2",
-              "text": "The coefficients are added, not multiplied. 7/8 + 3/5 = 1 19/40, and the 2 stays."
+              "option": "1/6 p + 4",
+              "text": "Change the numerators too when you change the denominators. 1/6 + 7/8 = 1 1/24, and the 4 stays."
             },
             {
-              "option": "3 19/40 x",
-              "text": "2 has no x, so it stays apart. 7/8 + 3/5 = 1 19/40, and the 2 stays."
+              "option": "4/7 p + 4",
+              "text": "Fractions need a common denominator before you add them. 1/6 + 7/8 = 1 1/24, and the 4 stays."
             },
             {
-              "option": "1/4 x + 2",
-              "text": "Change the numerators too when you change the denominators. 7/8 + 3/5 = 1 19/40, and the 2 stays."
+              "option": "5 1/24 p",
+              "text": "4 has no p, so it stays apart. 1/6 + 7/8 = 1 1/24, and the 4 stays."
             }
           ],
-          "right": "1 19/40 x + 2. 7/8 + 3/5 = 1 19/40, and the 2 stays."
+          "right": "1 1/24 p + 4. 1/6 + 7/8 = 1 1/24, and the 4 stays."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "Simplify 3x² + 6x + 7x² + 4x. Which is right?",
-          "answer": "10x² + 10x",
+          "question": "Combine the like terms in 4n² + 2n + 10n² + 7n. What do you get?",
+          "answer": "14n² + 9n",
           "wrong": [
             {
-              "option": "9x² + 11x",
-              "text": "Add the terms with the same letter and the same exponent. 3 + 7 = 10 for x², and 6 + 4 = 10 for x."
+              "option": "23n²",
+              "text": "Here n² and n are not like terms. 4 + 10 = 14 for n², and 2 + 7 = 9 for n."
             },
             {
-              "option": "20x²",
-              "text": "Here x² and x are not like terms. 3 + 7 = 10 for x², and 6 + 4 = 10 for x."
+              "option": "23n³",
+              "text": "Here n² and n are not like terms. 4 + 10 = 14 for n², and 2 + 7 = 9 for n."
             },
             {
-              "option": "20x³",
-              "text": "Here x² and x are not like terms. 3 + 7 = 10 for x², and 6 + 4 = 10 for x."
+              "option": "6n² + 17n",
+              "text": "Add the terms with the same letter and the same exponent. 4 + 10 = 14 for n², and 2 + 7 = 9 for n."
             }
           ],
-          "right": "10x² + 10x. 3 + 7 = 10 for x², and 6 + 4 = 10 for x."
+          "right": "14n² + 9n. 4 + 10 = 14 for n², and 2 + 7 = 9 for n."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "Combine the like terms in 10(w + 12) + 8w. What do you get?",
-          "answer": "18w + 120",
+          "question": "Combine the like terms in 10(11x + 8) + x + 18. What do you get?",
+          "answer": "111x + 98",
           "wrong": [
             {
-              "option": "18w + 12",
-              "text": "12 is multiplied by 10 too. First 10w + 120 + 8w, and then add the terms with w."
+              "option": "111x + 26",
+              "text": "8 is multiplied by 10 too. First 110x + 80 + x + 18, and then add the like terms."
             },
             {
-              "option": "138w",
-              "text": "A term with a letter and a number are not like terms. First 10w + 120 + 8w, and then add the terms with w."
+              "option": "110x + 98",
+              "text": "Here x alone means 1x; it is added too. First 110x + 80 + x + 18, and then add the like terms."
             },
             {
-              "option": "80w + 120",
-              "text": "10w and 8w are added, not multiplied. First 10w + 120 + 8w, and then add the terms with w."
+              "option": "209x",
+              "text": "A term with a letter and a number are not like terms. First 110x + 80 + x + 18, and then add the like terms."
             }
           ],
-          "right": "18w + 120. First 10w + 120 + 8w, and then add the terms with w."
+          "right": "111x + 98. First 110x + 80 + x + 18, and then add the like terms."
         }
       ]
     }

@@ -6,12 +6,48 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Put a factor in front",
-      "text": "Factoring is multiplying backward: a sum becomes a product. Find the greatest common factor of the coefficients and the constant. Write it in front of the parentheses. Then divide each term by it, and keep the letters and the signs. A lesser common factor gives an equivalent expression too, but then it is not factored completely. If every term has the same letter, this letter can go in front as well. A square of a letter then loses one factor. Always check by multiplying again. In a rectangle, dividing the area by one side gives the other side."
+      "heading": "The way back",
+      "text": "100x + 700 has two terms. Both hold the factor 100. Write it in front, once: **100(x + 7)**. This is called factoring. It is the distributive property backward."
     },
     {
-      "heading": "Example",
-      "text": "200z + 300 = 100(2z + 3)"
+      "heading": "Example 1: The greatest common factor",
+      "text": "Factor 150n + 200. The GCF of 150 and 200 is 50. 150n ÷ 50 = 3n and 200 ÷ 50 = 4. So it is **50(3n + 4)**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Two letters",
+      "text": "60a − 270b has the GCF 30: **30(2a − 9b)**. The letters are different, so only a number can go in front.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Three terms",
+      "text": "200x + 300y + 500 = **100(2x + 3y + 5)**. The factor must go into all three terms.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A letter in front",
+      "text": "In 40xy + 300x both terms hold 20 and x. Write 20x in front: 40xy ÷ 20x = 2y and 300x ÷ 20x = 15. So it is **20x(2y + 15)**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A rectangle",
+      "text": "A rectangle has the area 150n + 200 square units. Its width is the GCF of 150 and 200. What is its perimeter?\n1. The GCF is 50, so the width is 50.\n2. 150n + 200 = 50(3n + 4), so the length is 3n + 4.\n3. Width and length together are 3n + 54. Twice that is **6n + 108**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "10(15n + 20) is equal to 150n + 200, too. But 15 and 20 still share a 5. So 10 is not the greatest common factor.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Multiply the factor back into the parentheses. Do you get the first expression?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Find the GCF and write it in front.\n- Divide each term by it.\n- A letter goes in front only if every term has it.",
+      "kind": "sum"
     }
   ],
   "sets": [

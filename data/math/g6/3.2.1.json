@@ -7,11 +7,95 @@
   "intro": [
     {
       "heading": "Break it down to primes",
-      "text": "A prime number has exactly two factors: 1 and itself. Every other whole number greater than 1 can be written as a product of primes, and there is only one such product. This is its prime factorization. You can use a factor tree: write the number as a product of two factors, and go on with each factor until only primes are left. A number in the tree is the product of the two numbers below it. The same prime can be there several times. If one prime is missing, multiply the others and divide. A number is a factor of another one if all its primes are there, often enough."
+      "text": "A prime number has exactly two factors: 1 and itself. 2, 3, 5, 7, 11, 13, 17 and 19 are the first ones. Every other whole number greater than 1 is a product of primes, and there is only one such product: its prime factorization."
     },
     {
-      "heading": "Example",
-      "text": "7,429 = 17 × 19 × 23"
+      "heading": "Example 1: A factor tree",
+      "text": "Write 1,001 as a product of primes. Begin with any two factors: 1,001 = 7 × 143. 7 is prime. 143 = 11 × 13, and both are prime. So 1,001 = **7 × 11 × 13**. In the tree each number is the product of the two below it.",
+      "kind": "example",
+      "pic": {
+        "kind": "tree",
+        "nodes": [
+          [
+            "1,001",
+            150,
+            0
+          ],
+          [
+            "7",
+            90,
+            1
+          ],
+          [
+            "143",
+            210,
+            1
+          ],
+          [
+            "11",
+            160,
+            2
+          ],
+          [
+            "13",
+            260,
+            2
+          ]
+        ],
+        "links": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: Go back to the number",
+      "text": "Which number is 2 × 5 × 7 × 11 × 13? Multiply step by step: 2 × 5 = 10, 10 × 7 = 70, 70 × 11 = 770, 770 × 13 = **10,010**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A missing prime",
+      "text": "7 × 11 × p = 1,771. Multiply what you know: 7 × 11 = 77. Then 1,771 ÷ 77 = **23**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Is it a factor?",
+      "text": "N = 2 × 2 × 5 × 11 × 13. 22 is a factor of N, because 22 = 2 × 11 and both primes are there. 121 is not: 121 = 11 × 11 needs the 11 twice.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Change one prime",
+      "text": "Take the greatest prime factor of 1,870 and put the next greater prime number in its place. What is the new product?\n1. 1,870 = 2 × 5 × 11 × 17.\n2. The next prime after 17 is 19.\n3. 2 × 5 × 11 = 110, and 110 × 19 = **2,090**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "9, 15, 21 and 39 look like primes, but they are not: 39 = 3 × 13. And 1 is not a prime number.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Multiply your primes. Do you get the number you started with?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Go on until every factor is prime.\n- The same prime can be there several times.\n- A factor of N needs all its primes inside N, often enough.",
+      "kind": "sum"
     }
   ],
   "sets": [

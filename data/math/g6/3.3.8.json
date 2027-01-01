@@ -6,12 +6,48 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Find the first wrong step",
-      "text": "Many mistakes with expressions come from the wrong order. Some go only from left to right. Some add before they multiply. Some leave out the parentheses, or multiply the base by the exponent. An exponent after parentheses belongs to the whole sum: first add, and then square. Squaring each number on its own gives too little. To find a mistake, work out the expression yourself, one step in each line, and compare the lines. The first line with another value shows the wrong step. To see how far off an answer is, subtract the lesser value from the greater one."
+      "heading": "Find the wrong step",
+      "text": "To find a mistake, work out the expression yourself, step by step, and compare. Four mistakes happen again and again."
     },
     {
-      "heading": "Example",
-      "text": "(100 + 1)² is 10,201, but 100² + 1² is 10,001."
+      "heading": "Example 1: Added first",
+      "text": "20 + 5 × 10² = 2,500 is wrong. Somebody added 20 + 5 first. Right: 10² = 100, 5 × 100 = 500, 20 + 500 = **520**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Multiplied before the power",
+      "text": "20 + 5 × 10² = 2,520 is wrong, too. Here 5 × 10 was squared. But the exponent belongs only to the 10.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Each number squared",
+      "text": "(30 + 10)² is 40² = **1,600**. It is not 30² + 10², because that is only 1,000. Add first, then square.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Parentheses forgotten",
+      "text": "90 − 2 × (10 + 20) = 90 is wrong. Somebody worked out 90 − 2 × 10 + 20. Right: 90 − 2 × 30 = **30**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Two different mistakes",
+      "text": "Kai and Lea work out 10 + 30 × (1 + 9)². Kai adds 10 + 30 first. Lea squares 1 and 9 each. How far apart are their results?\n1. Kai: 40 × 10² = **4,000**.\n2. Lea: 10 + 30 × (1 + 81) = 10 + 30 × 82 = **2,470**.\n3. 4,000 − 2,470 = **1,530**.\nThe right value is 3,010, so both are wrong.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A wrong line makes all lines after it wrong. So look for the first line that does not fit.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Which step comes first? Say it aloud before you calculate.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Parentheses, powers, × and ÷, + and −.\n- The exponent belongs to what stands right before it.\n- Square a sum as a whole, not each part.",
+      "kind": "sum"
     }
   ],
   "sets": [

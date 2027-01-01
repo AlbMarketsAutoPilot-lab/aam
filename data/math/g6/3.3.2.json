@@ -6,12 +6,48 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "From the inside out",
-      "text": "Brackets are parentheses around other parentheses. They make it easier to see what belongs together. Start with the inner parentheses. When they are done, work out the rest inside the brackets, in the usual order: powers, then multiplying and dividing, then adding and subtracting. When only one number is left in the brackets, go on outside them. It helps to write a new line after every step and to copy everything that has not changed. If a number inside the brackets is missing, first find the value of the whole brackets by undoing what is outside."
+      "heading": "Parentheses inside brackets",
+      "text": "Sometimes one pair of parentheses stands inside another one. To see which belong together, the outer pair is written as brackets: [ ]. Brackets mean the same as parentheses. Begin with the inner pair and work from the inside out."
     },
     {
-      "heading": "Example",
-      "text": "2 × [100 − (30 + 20)] = 2 × 50 = 100"
+      "heading": "Example 1: From the inside out",
+      "text": "Find 1,000 − [300 − (50 + 150)]. First 50 + 150 = 200, then 300 − 200 = 100, then 1,000 − 100 = **900**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A power inside",
+      "text": "Find 3 × [(40 − 30)² + 200]. First 40 − 30 = 10, then 10² = 100, then 100 + 200 = 300, then 3 × 300 = **900**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Inside the brackets the same order counts",
+      "text": "[20 + (30 − 10) × 4] ÷ 10: first 30 − 10 = 20, then 20 × 4 = 80, then 20 + 80 = 100, then 100 ÷ 10 = 10. In the brackets the product comes before the sum.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A missing number",
+      "text": "5 × [n − (20 + 30)] = 500. Divide by 5: the brackets are worth 100. n − 50 = 100, so n = **150**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Undo three layers",
+      "text": "10 × [600 − (n + 15)²] + 1 = 2,001. What is n?\n1. Take away 1: 10 × [ … ] = 2,000. So the brackets are worth 200.\n2. 600 − 400 = 200, so (n + 15)² is 400.\n3. 400 = 20², so n + 15 = 20 and n = 5.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not drop the brackets too early. 1,000 − [300 − 200] is 900, but 1,000 − 300 − 200 is only 500.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put your number in and work from the inside out once more.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Inner parentheses first, then the brackets.\n- Inside each pair: powers, × and ÷, + and −.\n- For a missing number, open the layers from the outside.",
+      "kind": "sum"
     }
   ],
   "sets": [

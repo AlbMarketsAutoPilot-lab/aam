@@ -6,12 +6,48 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Always the same value",
-      "text": "Two expressions are equivalent if they have the same value for every number that the letter can stand for. To find out, write both in the simplest way: multiply out parentheses, and put like terms together. If the results are the same, only in another order perhaps, the expressions are equivalent. A sum of equal letters is a product, and a product of equal letters is a power. You can also test with a number. If the values are different, the expressions are not equivalent. But one equal value is not enough to be sure: it can happen by chance."
+      "heading": "Equal for every number",
+      "text": "Two expressions are equivalent if they have the same value for every number that the letter can be. You can show it with the properties: write both in the shortest way and compare."
     },
     {
-      "heading": "Example",
-      "text": "100(z + 2) and 200 + 100z are equivalent."
+      "heading": "Example 1: Count",
+      "text": "n + n + n + n + 90 is the same as **4n + 90**, because n is added 4 times. It is not n⁴: that would be n × n × n × n.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Multiply out",
+      "text": "Are 50(y + 3) and 50y + 3 equivalent? 50(y + 3) is 50y + 150. So they are not. The 50 must multiply the 3, too.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: One number is not enough",
+      "text": "20x + 40 and 60x are both 60 for x = 1. Does that prove anything? Try x = 2: 80 and 120. One different result is enough to say **no**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Multiply, then add",
+      "text": "20(3p + 4) + 50 = 60p + 80 + 50 = **60p + 130**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Which number makes them equivalent?",
+      "text": "10(6x + 8) + 40 and 30(2x + ___) are equivalent. What is missing?\n1. The first one is 60x + 80 + 40 = 60x + 120.\n2. In the second one 30 × 2x = 60x is right already.\n3. 30 times the missing number must be 120: 120 ÷ 30 = **4**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The same value for one number does not make two expressions equivalent. They must be equal for all numbers.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put in two different numbers, for example 1 and 10. Are both sides equal both times?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Equivalent: equal for every value of the letter.\n- Multiply out and combine, then compare.\n- One number with different values shows: not equivalent.",
+      "kind": "sum"
     }
   ],
   "sets": [

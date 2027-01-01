@@ -7,11 +7,47 @@
   "intro": [
     {
       "heading": "What both numbers share",
-      "text": "A common factor goes into two numbers without a remainder. The greatest one is the greatest common factor, or GCF. You can list the factors of both numbers and compare. Or use the prime factorizations: take each prime that both numbers have, as often as both have it, and multiply. For three numbers, the factor must go into all of them. If you divide both numbers by their GCF, the results have no common factor but 1. So two multiples of a number have this number as their GCF only if nothing more is shared. The GCF is never greater than the lesser number."
+      "text": "A common factor goes into two numbers without a remainder. The greatest one is the greatest common factor, the GCF."
     },
     {
-      "heading": "Example",
-      "text": "The GCF of 200 and 300 is 100: twice 100 and three times 100."
+      "heading": "Example 1: Lists",
+      "text": "The factors of 68 are 1, 2, 4, 17, 34 and 68. The factors of 102 are 1, 2, 3, 6, 17, 34, 51 and 102. Both lists have 1, 2, 17 and 34. So the GCF is **34**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Prime factorizations",
+      "text": "A = 2 × 2 × 5 × 17 and B = 2 × 5 × 5 × 17. Take each prime as often as both numbers have it: 2 once, 5 once, 17 once. 2 × 5 × 17 = **170**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Three numbers",
+      "text": "What is the GCF of 102, 170 and 255? 17 goes into all three: 102 = 17 × 6, 170 = 17 × 10 and 255 = 17 × 15. 6, 10 and 15 have no common factor but 1. So it is **17**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Look back from the GCF",
+      "text": "Two numbers have the GCF 50 and the sum 250. The numbers are multiples of 50, and 250 = 50 × 5. 5 can be 1 + 4 or 2 + 3. So the pair is 50 and 200, or 100 and 150.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: All common factors",
+      "text": "How many common factors do 136 and 204 have? You do not need two long lists.\n1. The GCF is 68: 136 = 68 × 2 and 204 = 68 × 3.\n2. Every common factor is a factor of the GCF.\n3. The factors of 68 are 1, 2, 4, 17, 34 and 68. So there are six.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A common factor is not always the greatest. After dividing, look once more: is there still something to share?",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Divide both numbers by your GCF. The results may have no common factor but 1.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- GCF: the greatest number that goes into both.\n- With primes: take what both numbers have.\n- The GCF is never greater than the lesser number.",
+      "kind": "sum"
     }
   ],
   "sets": [

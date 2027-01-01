@@ -6,12 +6,48 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "The order of operations",
-      "text": "An expression has only one value, because everyone works in the same order. First comes what is inside parentheses. Then come the powers. Next, multiply and divide from left to right. Last, add and subtract from left to right. An exponent belongs only to what is right before it: a number, or a whole pair of parentheses. So 100 × z² and (100 × z)² are different. Inside the parentheses, the same order holds. If a number is missing, go backward: undo the last step first, and then the one before it. Or try numbers and check."
+      "heading": "One order for everybody",
+      "text": "An expression must have only one value, whoever works it out. So there is an order:\n1. what is in parentheses,\n2. powers,\n3. multiply and divide, from left to right,\n4. add and subtract, from left to right."
     },
     {
-      "heading": "Example",
-      "text": "100 + 2 × 10² = 100 + 200 = 300"
+      "heading": "Example 1: A power and a product",
+      "text": "Find 1,000 − 3 × 10². First 10² = 100, then 3 × 100 = 300, then 1,000 − 300 = **700**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Parentheses first",
+      "text": "Find 1,000 − (3 + 7)². First 3 + 7 = 10, then 10² = 100, then 1,000 − 100 = **900**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Where the exponent belongs",
+      "text": "(2 × 10)² is 20² = 400. But 2 × 10² is 2 × 100 = 200. Without parentheses the exponent belongs only to the 10.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A missing number",
+      "text": "(n + 11)² − 100 = 300. Go back from the end: 300 + 100 = 400, and 400 = 20². So n + 11 = 20, and n = 9.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The greatest number that fits",
+      "text": "n is a whole number, and 10 + 2 × (n + 30)² is less than 3,000. What is the greatest n?\n1. 2 × (n + 30)² is less than 2,990, so (n + 30)² is less than 1,495.\n2. 38² = 1,444 fits, but 39² = 1,521 is too much.\n3. n + 30 = 38, so n = 8.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not simply work from left to right. In 10 + 2 × 50 the product comes first: **110**, not 600.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Write each step in a line of its own. Then you can see which step came first.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Parentheses, powers, × and ÷, + and −.\n- The exponent belongs to what stands right before it.\n- To find a missing number, go back from the end.",
+      "kind": "sum"
     }
   ],
   "sets": [

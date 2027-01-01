@@ -60,7 +60,7 @@ A story about money or lengths often hides two or three steps. Before you calcul
 - amounts put together: add,
 - what is left, the change, a difference: subtract.
 #example Example 1: Change
-Mia buys 3 caps at $11.50 each and a scarf for $9. She pays with two bills of $50, so with $100.
+Mia buys 3 caps at $11.50 each and a scarf for $9. Mia pays with two bills of $50, so with $100.
 1. The caps: 3 × $11.50 = $34.50.
 2. Everything: $34.50 + $9 = $43.50.
 3. The change: $100 − $43.50 = **$56.50**.
@@ -592,7 +592,7 @@ A jug holds 1 1/2 {liters|quarts}, and there are 20 {liters|quarts} of tea. 20 �
 #example Example 3: Time for one
 A walker needs 22 1/2 minutes for 1 1/2 {kilometers|miles}. For one {kilometer|mile}: 22 1/2 ÷ 1 1/2 = 15 minutes. So 10 1/3 {kilometers|miles} take 15 × 10 1/3 = **155** minutes.
 #example Example 4: There and back
-Mia rides {16 1/2|13 3/4} {kilometers|miles} in 1 1/2 hours. On the way back she is {1 1/2|1 2/3} {kilometers|miles} per hour slower. How many hours does the way back take?
+Mia rides {16 1/2|13 3/4} {kilometers|miles} in 1 1/2 hours. On the way back Mia is {1 1/2|1 2/3} {kilometers|miles} per hour slower. How many hours does the way back take?
 1. The speed: {16 1/2 ÷ 1 1/2 = 11|13 3/4 ÷ 1 1/2 = 9 1/6}.
 2. Slower: {11 − 1 1/2 = 9 1/2|9 1/6 − 1 2/3 = 7 1/2}.
 3. The time: {16 1/2 ÷ 9 1/2 = 33/2 × 2/19 = **1 14/19**|13 3/4 ÷ 7 1/2 = 55/4 × 2/15 = **1 5/6**} hours.
@@ -640,7 +640,7 @@ A tank holds {55.5|44.4} {liters|gallons}. 2/3 of it is used, and then {1.25|1.1
 #example Example 2: In and out
 {11.5|13.5} {liters|gallons} flow in every minute and 1 1/2 {liters|gallons} flow out. So the tank gains {10|12} {liters|gallons} a minute. {210|276} {liters|gallons} take **{21|23}** minutes.
 #example Example 3: Go backward
-Ben gives 1/11 of his money away. Then he pays $12, and $188 is left. Start at the end: $188 + $12 = $200. That is 10/11 of the money. One eleventh is $20, so he had **$220**.
+Ben gives 1/11 of his money away. Then he pays $12, and $188 is left. Start at the end: $188 + $12 = $200. That is 10/11 of the money. One eleventh is $20, so at the start it was **$220**.
 #example Example 4: Two parts, then an amount
 Mia uses 1/3 of the water in a can, then 1/2 of the rest, and then {1.5|2.5} {liters|quarts}. {3|4} {liters|quarts} are left. How much was in the can?
 1. Before the last step: {3 + 1.5 = 4.5|4 + 2.5 = 6.5}.

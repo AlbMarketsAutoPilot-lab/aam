@@ -6,12 +6,48 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Decimals keep the order",
-      "text": "With decimals, the order of operations is the same: parentheses, powers, multiplying and dividing, adding and subtracting. When you add or subtract, write the decimal points below each other. When you multiply, count the decimal places of both factors. A square has twice as many decimal places as its base: 0.01 times itself is 0.0001. When you divide by a decimal, move the point in both numbers until you divide by a whole number. It helps to estimate first: round the numbers, and look if your result is near."
+      "heading": "The same order, with a point",
+      "text": "Decimals change nothing in the order of operations: parentheses, powers, × and ÷, + and −. You only have to place the decimal point carefully."
     },
     {
-      "heading": "Example",
-      "text": "100 + 0.01 × 7 = 100.07"
+      "heading": "Example 1: A product first",
+      "text": "Find 60.5 − 0.3 × 15. First 0.3 × 15 = 4.5, then 60.5 − 4.5 = **56**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Divide by a decimal",
+      "text": "Find (20.5 − 0.5) ÷ 0.08. First 20.5 − 0.5 = 20. Then move both points two places: 20 ÷ 0.08 = 2,000 ÷ 8 = **250**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A power",
+      "text": "Find 30 − (0.2)². (0.2)² = 0.04, with two decimal places. 30 − 0.04 = **29.96**. Line up the points and write 30 as 30.00.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Brackets",
+      "text": "Find [50.5 − (20.2 + 10.3)] × 0.5. First 20.2 + 10.3 = 30.5, then 50.5 − 30.5 = 20, then 20 × 0.5 = 10.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A missing decimal",
+      "text": "0.5 × n + (0.4)² = 30.16. What is n?\n1. (0.4)² = 0.16.\n2. Take it away: 30.16 − 0.16 = 30. So 0.5 × n = 30.\n3. 30 ÷ 0.5 = **60**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "(0.2)² is 0.04 and not 0.4. Multiply 2 × 2, and then count the places of both factors.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Estimate with whole numbers. 60.5 − 0.3 × 15 must be a little less than 60.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- The order of operations is the same for decimals.\n- × : count the decimal places. ÷ : first make the divisor a whole number.\n- + and −: line up the points.",
+      "kind": "sum"
     }
   ],
   "sets": [
