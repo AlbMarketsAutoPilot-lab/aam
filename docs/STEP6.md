@@ -203,5 +203,5 @@ only what the fixes touch, then report briefly: what was read, what was found, w
 | Grade 7, Topic 7 | done, tested and merged 1 Jan 2027 |
 | Grade 7, Topic 8 | done, tested and merged 1 Jan 2027 |
 | Grade 7, tests, screens and audit | done 1 Jan 2027, merged to `main` on the owner's word; 145 of 146 long tests passed, the last one (an estimate too far off in 3.2.3) corrected and run again |
-| Grade 8, Topic 1 | done 1 Jan 2027: 20 kinds of questions more, one new third one; its own Topic tests passed |
-| Grade 8 | next: Topic 2 |
+| Grade 8, Topics 1 to 5 | written 1 Jan 2027, their own Topic tests passed; audit, screens and long check after Topic 8 |
+| Grade 8 | next: Topic 6 |
