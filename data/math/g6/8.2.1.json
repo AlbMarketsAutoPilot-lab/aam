@@ -7,11 +7,63 @@
   "intro": [
     {
       "heading": "Four numbers for a list",
-      "text": "The mean is the fair share: add all the numbers, and divide by how many there are. The median is the middle number when the data stand in order. If there are two middle numbers, take the number halfway between them. The mode is the number that comes most often. The range is the greatest number minus the least. In a frequency table, each number counts as often as its frequency says, so multiply before you add. Always put the list in order first: then you see the median, the mode, and the range."
+      "text": "- The mean is the fair share: add all the numbers, and divide by how many there are.\n- The median is the middle number when the data stand in order.\n- The mode is the number that comes most often.\n- The range is the greatest number minus the least."
     },
     {
-      "heading": "Example",
-      "text": "The data 100, 200, 200, and 700 have a mean of 300, a median of 200, a mode of 200, and a range of 600."
+      "heading": "Example 1: All four",
+      "text": "The list is 2, 9, 4, 2, 3. The sum is 2 + 9 + 4 + 2 + 3 = 20, and 20 ÷ 5 = **4** is the mean. In order it is 2, 2, 3, 4, 9. So the median is **3**, the mode is **2**, and the range is 9 − 2 = **7**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Two numbers in the middle",
+      "text": "The list is 3, 5, 6, 90. Two numbers stand in the middle. Take the number halfway between them: (5 + 6) ÷ 2 = **5.5**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: From a table",
+      "text": "The picture shows how many pencils 20 students have. Multiply first: 5 × 1 + 10 × 2 + 5 × 3 = 40. Then divide by the number of students: 40 ÷ 20 = **2**.",
+      "kind": "example",
+      "pic": {
+        "kind": "freq",
+        "head": [
+          "Pencils",
+          "Students"
+        ],
+        "rows": [
+          [
+            "1",
+            5
+          ],
+          [
+            "2",
+            10
+          ],
+          [
+            "3",
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 4: Two groups",
+      "text": "10 ropes have a mean of 3 meters, and 30 other ropes have a mean of 5 meters. What is the mean of all ropes?\n1. The first group: 10 × 3 = 30 meters in all.\n2. The second group: 30 × 5 = 150 meters in all.\n3. All 40 ropes: 180 ÷ 40 = **4.5** meters.\nThe mean is nearer to the larger group.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "For the median, you must put the numbers in order first. The number in the middle of an unsorted list means nothing.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Mean and median always lie between the least and the greatest number. Do yours?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Mean: sum divided by count.\n- Median: the middle in order.\n- Mode: most often. Range: greatest minus least.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -175,11 +227,63 @@
     "intro": [
       {
         "heading": "Four numbers for a list",
-        "text": "The mean is the fair share: add all the numbers, and divide by how many there are. The median is the middle number when the data stand in order. If there are two middle numbers, take the number halfway between them. The mode is the number that comes most often. The range is the greatest number minus the least. In a frequency table, each number counts as often as its frequency says, so multiply before you add. Always put the list in order first: then you see the median, the mode, and the range."
+        "text": "- The mean is the fair share: add all the numbers, and divide by how many there are.\n- The median is the middle number when the data stand in order.\n- The mode is the number that comes most often.\n- The range is the greatest number minus the least."
       },
       {
-        "heading": "Example",
-        "text": "The data 100, 200, 200, and 700 have a mean of 300, a median of 200, a mode of 200, and a range of 600."
+        "heading": "Example 1: All four",
+        "text": "The list is 2, 9, 4, 2, 3. The sum is 2 + 9 + 4 + 2 + 3 = 20, and 20 ÷ 5 = **4** is the mean. In order it is 2, 2, 3, 4, 9. So the median is **3**, the mode is **2**, and the range is 9 − 2 = **7**.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: Two numbers in the middle",
+        "text": "The list is 3, 5, 6, 90. Two numbers stand in the middle. Take the number halfway between them: (5 + 6) ÷ 2 = **5.5**.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: From a table",
+        "text": "The picture shows how many pencils 20 students have. Multiply first: 5 × 1 + 10 × 2 + 5 × 3 = 40. Then divide by the number of students: 40 ÷ 20 = **2**.",
+        "kind": "example",
+        "pic": {
+          "kind": "freq",
+          "head": [
+            "Pencils",
+            "Students"
+          ],
+          "rows": [
+            [
+              "1",
+              5
+            ],
+            [
+              "2",
+              10
+            ],
+            [
+              "3",
+              5
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Example 4: Two groups",
+        "text": "10 ropes have a mean of 2 yards, and 30 other ropes have a mean of 4 yards. What is the mean of all ropes?\n1. The first group: 10 × 2 = 20 yards in all.\n2. The second group: 30 × 4 = 120 yards in all.\n3. All 40 ropes: 140 ÷ 40 = **3.5** yards.\nThe mean is nearer to the larger group.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "For the median, you must put the numbers in order first. The number in the middle of an unsorted list means nothing.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Mean and median always lie between the least and the greatest number. Do yours?",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Mean: sum divided by count.\n- Median: the middle in order.\n- Mode: most often. Range: greatest minus least.",
+        "kind": "sum"
       }
     ],
     "sets": [

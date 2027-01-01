@@ -7,11 +7,61 @@
   "intro": [
     {
       "heading": "The middle half",
-      "text": "The interquartile range tells how far the middle half of the data spreads. Put the data in order and find the median. Then find the first quartile, the middle of the lower half, and the third quartile, the middle of the upper half. If the count is odd, the median belongs to neither half. Subtract the first quartile from the third quartile. In a box plot, it is the length of the box. The least and the greatest number do not matter here, and so one number far away does not change it."
+      "text": "The interquartile range tells how far the middle half of the data spreads.\nInterquartile range = third quartile − first quartile"
     },
     {
-      "heading": "Example",
-      "text": "If the first quartile is 200 and the third quartile is 350, the interquartile range is 150."
+      "heading": "Example 1: From a list",
+      "text": "In order: 1, 2, 6, 50, 70, 88, 99. The lower half is 1, 2, 6, and its middle is 2. The upper half is 70, 88, 99, and its middle is 88. 88 − 2 = **86**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: From a box plot",
+      "text": "It is the length of the box. In the picture, the box goes from 64 to 76. The interquartile range is 76 − 64 = 12. The range goes from end to end: 84 − 60 = 24.",
+      "kind": "example",
+      "pic": {
+        "kind": "bplot",
+        "from": 60,
+        "st": 2,
+        "boxes": [
+          [
+            60,
+            64,
+            70,
+            76,
+            84
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 3: Why not the range?",
+      "text": "In 1, 20, 21, 22, 23, 24, 99, two numbers lie far away. The range is 98. But the interquartile range is 24 − 20 = **4**. It shows that most numbers lie close together.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Parts of a box plot",
+      "text": "The range is 90. The box is 35 long, and the left line is 15 long. Then the right line is 90 − 35 − 15 = **40** long.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Find a missing number",
+      "text": "In order: 10, 14, ?, 60, 70, 80, 90, 95. The interquartile range is 68. Which number is missing?\n1. Third quartile: (80 + 90) ÷ 2 = 85.\n2. First quartile: 85 − 68 = 17.\n3. It lies halfway between 14 and the missing number: 2 × 17 = 34, and 34 − 14 = **20**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Put the numbers in order first. And with an odd count, the median belongs to neither half.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "The interquartile range is never greater than the range. If it is, look for a mistake.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Third quartile minus first quartile.\n- In a box plot: the length of the box.\n- Half of the data lie in this part.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -20,158 +70,158 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "The five numbers of a box plot are 12, 17, 25, 35, and 44. What is the interquartile range?",
-          "answer": "18",
+          "question": "The five numbers of a box plot are 18, 23, 29, 47, and 58. What is the interquartile range?",
+          "answer": "24",
           "wrong": [
             {
-              "option": "8",
-              "text": "That is only the lower half of the box. The third quartile minus the first quartile: 35 − 17 = 18."
+              "option": "18",
+              "text": "That is only the upper half of the box. The third quartile minus the first quartile: 47 − 23 = 24."
             },
             {
-              "option": "26",
-              "text": "Subtract the quartiles, do not take their mean. The third quartile minus the first quartile: 35 − 17 = 18."
+              "option": "29",
+              "text": "Subtract the first quartile, not the least number. The third quartile minus the first quartile: 47 − 23 = 24."
             },
             {
-              "option": "27",
-              "text": "Subtract from the third quartile, not from the greatest number. The third quartile minus the first quartile: 35 − 17 = 18."
+              "option": "35",
+              "text": "Subtract from the third quartile, not from the greatest number. The third quartile minus the first quartile: 47 − 23 = 24."
             }
           ],
-          "right": "18. The third quartile minus the first quartile: 35 − 17 = 18."
+          "right": "24. The third quartile minus the first quartile: 47 − 23 = 24."
         },
         {
           "level": "easy",
           "points": 1,
-          "question": "In order: 12, 21, 26, 42, 50, 55, 57. Find the interquartile range.",
-          "answer": "34",
+          "question": "In order: 10, 33, 34, 36, 46, 50, 59. What is the interquartile range?",
+          "answer": "17",
           "wrong": [
             {
-              "option": "21",
-              "text": "That is only the lower half of the box. The lower half is 12, 21, 26, and its middle is 21. The upper half is 50, 55, 57, and its middle is 55. 55 − 21 = 34."
+              "option": "3",
+              "text": "That is only the lower half of the box. The lower half is 10, 33, 34, and its middle is 33. The upper half is 46, 50, 59, and its middle is 50. 50 − 33 = 17."
             },
             {
-              "option": "13",
-              "text": "That is only the upper half of the box. The lower half is 12, 21, 26, and its middle is 21. The upper half is 50, 55, 57, and its middle is 55. 55 − 21 = 34."
+              "option": "14",
+              "text": "That is only the upper half of the box. The lower half is 10, 33, 34, and its middle is 33. The upper half is 46, 50, 59, and its middle is 50. 50 − 33 = 17."
             },
             {
-              "option": "33",
-              "text": "That is 1 too little. The lower half is 12, 21, 26, and its middle is 21. The upper half is 50, 55, 57, and its middle is 55. 55 − 21 = 34."
+              "option": "16",
+              "text": "That is 1 too little. The lower half is 10, 33, 34, and its middle is 33. The upper half is 46, 50, 59, and its middle is 50. 50 − 33 = 17."
             }
           ],
-          "right": "34. The lower half is 12, 21, 26, and its middle is 21. The upper half is 50, 55, 57, and its middle is 55. 55 − 21 = 34."
+          "right": "17. The lower half is 10, 33, 34, and its middle is 33. The upper half is 46, 50, 59, and its middle is 50. 50 − 33 = 17."
         },
         {
           "level": "medium",
           "points": 3,
           "question": "What is the interquartile range?",
-          "answer": "12",
+          "answer": "45",
           "wrong": [
             {
-              "option": "4",
-              "text": "That is only the upper half of the box. It is the length of the box: 30 − 18 = 12."
+              "option": "30",
+              "text": "That is only the lower half of the box. It is the length of the box: 60 − 15 = 45."
             },
             {
-              "option": "26",
-              "text": "That is the median. It is the length of the box: 30 − 18 = 12."
+              "option": "15",
+              "text": "That is only the upper half of the box. It is the length of the box: 60 − 15 = 45."
             },
             {
-              "option": "24",
-              "text": "Subtract the quartiles, do not take their mean. It is the length of the box: 30 − 18 = 12."
+              "option": "80",
+              "text": "That is the range. Use the quartiles. It is the length of the box: 60 − 15 = 45."
             }
           ],
-          "right": "12. It is the length of the box: 30 − 18 = 12.",
+          "right": "45. It is the length of the box: 60 − 15 = 45.",
           "pic": {
             "kind": "bplot",
-            "from": 10,
-            "st": 2,
+            "from": 0,
+            "st": 5,
             "boxes": [
               [
-                12,
-                18,
-                26,
-                30,
-                40
+                5,
+                15,
+                45,
+                60,
+                85
               ]
             ],
-            "t": "Points in a game"
+            "t": "Songs on a playlist"
           }
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "Points in each game: 23, 20, 10, 28, 18, 26, 40, 9. What is the interquartile range?",
-          "answer": "13",
+          "question": "Pages in each chapter: 28, 22, 44, 16, 42, 34, 13, 25. What is the interquartile range?",
+          "answer": "19",
           "wrong": [
             {
-              "option": "31",
-              "text": "That is the range. Use the quartiles. The lower half is 9, 10, 18, 20, and its middle is 14. The upper half is 23, 26, 28, 40, and its middle is 27. 27 − 14 = 13."
+              "option": "7.5",
+              "text": "That is only the lower half of the box. The lower half is 13, 16, 22, 25, and its middle is 19. The upper half is 28, 34, 42, 44, and its middle is 38. 38 − 19 = 19."
             },
             {
-              "option": "26",
-              "text": "Subtract from the third quartile, not from the greatest number. The lower half is 9, 10, 18, 20, and its middle is 14. The upper half is 23, 26, 28, 40, and its middle is 27. 27 − 14 = 13."
+              "option": "11.5",
+              "text": "That is only the upper half of the box. The lower half is 13, 16, 22, 25, and its middle is 19. The upper half is 28, 34, 42, 44, and its middle is 38. 38 − 19 = 19."
             },
             {
-              "option": "20.5",
-              "text": "Subtract the quartiles, do not take their mean. The lower half is 9, 10, 18, 20, and its middle is 14. The upper half is 23, 26, 28, 40, and its middle is 27. 27 − 14 = 13."
+              "option": "18",
+              "text": "That is 1 too little. The lower half is 13, 16, 22, 25, and its middle is 19. The upper half is 28, 34, 42, 44, and its middle is 38. 38 − 19 = 19."
             }
           ],
-          "right": "13. The lower half is 9, 10, 18, 20, and its middle is 14. The upper half is 23, 26, 28, 40, and its middle is 27. 27 − 14 = 13."
+          "right": "19. The lower half is 13, 16, 22, 25, and its middle is 19. The upper half is 28, 34, 42, 44, and its middle is 38. 38 − 19 = 19."
         },
         {
           "level": "hard",
           "points": 6,
           "question": "What is the interquartile range?",
-          "answer": "4",
+          "answer": "3.5",
           "wrong": [
             {
-              "option": "20",
-              "text": "That is the third quartile. The lower half is 15, 16, 16, 16, and its middle is 16. The upper half is 17, 19, 21, 22, and its middle is 20. 20 − 16 = 4."
+              "option": "1",
+              "text": "That is only the upper half of the box. The lower half is 3, 4, 5, 6, and its middle is 4.5. The upper half is 7, 7, 9, 10, and its middle is 8. 8 − 4.5 = 3.5."
             },
             {
-              "option": "6",
-              "text": "Subtract from the third quartile, not from the greatest number. The lower half is 15, 16, 16, 16, and its middle is 16. The upper half is 17, 19, 21, 22, and its middle is 20. 20 − 16 = 4."
+              "option": "2.5",
+              "text": "That is only the lower half of the box. The lower half is 3, 4, 5, 6, and its middle is 4.5. The upper half is 7, 7, 9, 10, and its middle is 8. 8 − 4.5 = 3.5."
             },
             {
-              "option": "16",
-              "text": "That is the first quartile. The lower half is 15, 16, 16, 16, and its middle is 16. The upper half is 17, 19, 21, 22, and its middle is 20. 20 − 16 = 4."
+              "option": "3.4",
+              "text": "That is 0.1 too little. The lower half is 3, 4, 5, 6, and its middle is 4.5. The upper half is 7, 7, 9, 10, and its middle is 8. 8 − 4.5 = 3.5."
             }
           ],
-          "right": "4. The lower half is 15, 16, 16, 16, and its middle is 16. The upper half is 17, 19, 21, 22, and its middle is 20. 20 − 16 = 4.",
+          "right": "3.5. The lower half is 3, 4, 5, 6, and its middle is 4.5. The upper half is 7, 7, 9, 10, and its middle is 8. 8 − 4.5 = 3.5.",
           "pic": {
             "kind": "dplot",
-            "from": 15,
+            "from": 3,
             "xs": [
               1,
-              3,
-              2,
-              0,
               1,
+              1,
+              1,
+              3,
               0,
               1,
               1
             ],
-            "t": "Pages in a chapter"
+            "t": "Chairs at a table"
           }
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "A box plot starts at 20. Its range is 38, and its interquartile range is 25. The first quartile is 11 more than the least number. What is the third quartile?",
-          "answer": "56",
+          "question": "A box plot starts at 26. Its range is 15, and its interquartile range is 7. The first quartile is 6 more than the least number. At which number does the box end?",
+          "answer": "39",
           "wrong": [
             {
-              "option": "55",
-              "text": "Add again. The first quartile is 20 + 11 = 31, and 31 + 25 = 56."
+              "option": "33",
+              "text": "The box starts at the first quartile, not at the least number. The first quartile is 26 + 6 = 32, and 32 + 7 = 39."
             },
             {
-              "option": "31",
-              "text": "That is the first quartile. The first quartile is 20 + 11 = 31, and 31 + 25 = 56."
+              "option": "41",
+              "text": "That is the greatest number. The first quartile is 26 + 6 = 32, and 32 + 7 = 39."
             },
             {
-              "option": "58",
-              "text": "That is the greatest number. The first quartile is 20 + 11 = 31, and 31 + 25 = 56."
+              "option": "40",
+              "text": "Add again. The first quartile is 26 + 6 = 32, and 32 + 7 = 39."
             }
           ],
-          "right": "56. The first quartile is 20 + 11 = 31, and 31 + 25 = 56."
+          "right": "39. The first quartile is 26 + 6 = 32, and 32 + 7 = 39."
         }
       ]
     }

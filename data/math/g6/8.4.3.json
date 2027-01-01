@@ -7,11 +7,60 @@
   "intro": [
     {
       "heading": "Bars without gaps",
-      "text": "A histogram is a picture of a frequency table with groups. Each bar stands for a group of numbers, and its height is the frequency. The bars touch, because the groups follow each other on a number line. Look at the scale on the left first: a bar can end halfway between two lines. Add bars to find how many are in several groups. In a histogram you cannot see the single numbers. So you often know only the most or the least that is possible."
+      "text": "A histogram is a picture of a frequency table with groups. Each bar stands for a group, and its height is the frequency. The bars touch, because the groups follow each other on a number line."
     },
     {
-      "heading": "Example",
-      "text": "A bar of 40 over the group 200–299 can have 40 numbers above 250, or none at all."
+      "heading": "Example 1: Read the bars",
+      "text": "The picture is about points in games. The bars are 2, 6, 8 and 4 high. So there are 2 + 6 + 8 + 4 = 20 games. 20 points or more: 8 + 4 = 12 games.",
+      "kind": "example",
+      "pic": {
+        "kind": "hist",
+        "from": 0,
+        "w": 10,
+        "vals": [
+          2,
+          6,
+          8,
+          4
+        ],
+        "by": 2,
+        "t": "Points in a game"
+      }
+    },
+    {
+      "heading": "Example 2: A percent",
+      "text": "12 of the 20 games have 20 points or more. 12 ÷ 20 = 0.6, and that is 60%.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The group with the median",
+      "text": "For 20 numbers, the median lies between numbers 10 and 11. The first two bars have 2 + 6 = 8, and the first three have 16. So it is in the third bar.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: At least and at most",
+      "text": "How many games have 15 points or more? Nobody knows, because 15 lies inside a bar. At least 8 + 4 = 12, and at most 6 + 8 + 4 = 18.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: One group is taken away",
+      "text": "A histogram shows 50 ropes. 10 of them are shorter than 10 meters, and 24 measure 30 meters or more. The ropes under 10 meters are thrown away. What percent of the other ropes measure 30 meters or more?\n1. 50 − 10 = 40 ropes are left.\n2. The 24 long ropes are still there.\n3. 24 ÷ 40 = 0.6, and that is **60%**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "If things are taken away, the whole gets smaller. Divide by the new whole.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Read the scale on the left: how much is one step?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Height of the bar = frequency.\n- Single numbers are hidden.\n- Add bars, and then compare with the whole.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -233,11 +282,60 @@
     "intro": [
       {
         "heading": "Bars without gaps",
-        "text": "A histogram is a picture of a frequency table with groups. Each bar stands for a group of numbers, and its height is the frequency. The bars touch, because the groups follow each other on a number line. Look at the scale on the left first: a bar can end halfway between two lines. Add bars to find how many are in several groups. In a histogram you cannot see the single numbers. So you often know only the most or the least that is possible."
+        "text": "A histogram is a picture of a frequency table with groups. Each bar stands for a group, and its height is the frequency. The bars touch, because the groups follow each other on a number line."
       },
       {
-        "heading": "Example",
-        "text": "A bar of 40 over the group 200–299 can have 40 numbers above 250, or none at all."
+        "heading": "Example 1: Read the bars",
+        "text": "The picture is about points in games. The bars are 2, 6, 8 and 4 high. So there are 2 + 6 + 8 + 4 = 20 games. 20 points or more: 8 + 4 = 12 games.",
+        "kind": "example",
+        "pic": {
+          "kind": "hist",
+          "from": 0,
+          "w": 10,
+          "vals": [
+            2,
+            6,
+            8,
+            4
+          ],
+          "by": 2,
+          "t": "Points in a game"
+        }
+      },
+      {
+        "heading": "Example 2: A percent",
+        "text": "12 of the 20 games have 20 points or more. 12 ÷ 20 = 0.6, and that is 60%.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: The group with the median",
+        "text": "For 20 numbers, the median lies between numbers 10 and 11. The first two bars have 2 + 6 = 8, and the first three have 16. So it is in the third bar.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: At least and at most",
+        "text": "How many games have 15 points or more? Nobody knows, because 15 lies inside a bar. At least 8 + 4 = 12, and at most 6 + 8 + 4 = 18.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: One group is taken away",
+        "text": "A histogram shows 30 ropes. 5 of them are shorter than 10 yards, and 21 measure 20 yards or more. The ropes under 10 yards are thrown away. What percent of the other ropes measure 20 yards or more?\n1. 30 − 5 = 25 ropes are left.\n2. The 21 long ropes are still there.\n3. 21 ÷ 25 = 0.84, and that is **84%**.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "If things are taken away, the whole gets smaller. Divide by the new whole.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Read the scale on the left: how much is one step?",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Height of the bar = frequency.\n- Single numbers are hidden.\n- Add bars, and then compare with the whole.",
+        "kind": "sum"
       }
     ],
     "sets": [

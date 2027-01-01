@@ -7,11 +7,58 @@
   "intro": [
     {
       "heading": "Every dot counts",
-      "text": "In a dot plot, each dot stands for one thing that was counted: one game, one nest, one student. The number under the dot is its value. So count the dots to find how many, and read the line to find how much. Take care with the words: \"more than\" and \"fewer than\" leave out the number itself, \"at least\" and \"at most\" take it in. For a percent, divide the dots that fit by all the dots. For a ratio, compare two groups of dots, and write it in simplest form."
+      "text": "In a dot plot, each dot stands for one thing that was counted: one bag, one nest, one match. The number under the dot is its value.\n- To find how many things there are, count the dots.\n- To find how much one thing has, read the number under it."
     },
     {
-      "heading": "Example",
-      "text": "If 300 of 400 dots fit, that is 75 of every 100 dots."
+      "heading": "Example 1: Read the picture",
+      "text": "The picture shows apples in bags. There are 2 + 4 + 3 + 1 = 10 dots, so there are 10 bags. Above 13 there are 4 dots: 4 bags have 13 apples each.",
+      "kind": "example",
+      "pic": {
+        "kind": "dplot",
+        "from": 12,
+        "xs": [
+          2,
+          4,
+          3,
+          1
+        ],
+        "t": "Apples in a bag"
+      }
+    },
+    {
+      "heading": "Example 2: Words that matter",
+      "text": "- \"More than 13\" begins at 14: 3 + 1 = 4 bags.\n- \"At least 13\" takes 13, too: 4 + 3 + 1 = 8 bags.\n- \"Fewer than 13\" ends at 12: 2 bags.\n- \"At most 13\" takes 13, too: 2 + 4 = 6 bags.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A percent",
+      "text": "8 of the 10 bags have at least 13 apples. 8 ÷ 10 = 0.8, and that is 80%.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A ratio",
+      "text": "2 bags are under 13, and 4 are over 13. The ratio is 2:4, and that is the same as 1:2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: How many apples?",
+      "text": "How many apples are there in all the bags with more than 13 apples?\n1. 3 bags have 14 apples: 3 × 14 = 42.\n2. 1 bag has 15 apples.\n3. Together: 42 + 15 = **57** apples.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "\"How many bags\" asks for dots. \"How many apples\" asks for the numbers under the dots. If 4 dots stand above 13, that is 4 bags, but 4 × 13 = 52 apples.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Point at every dot once and count. Does your total agree with the sum of the columns?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- One dot is one thing that was counted.\n- The line shows its value.\n- \"At least\" and \"at most\" take the number itself, too.",
+      "kind": "sum"
     }
   ],
   "sets": [

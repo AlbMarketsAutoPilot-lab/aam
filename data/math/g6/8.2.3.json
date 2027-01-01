@@ -7,11 +7,47 @@
   "intro": [
     {
       "heading": "Work backward",
-      "text": "You know a measure, and one number is missing. For the mean, start with the sum: the mean times the count gives the sum of all the numbers. Subtract the numbers you know. For the range, start at one end: add the range to the least number, or subtract it from the greatest one. For a median between two middle numbers, double the median and subtract the middle number you know. In a frequency table, the distances below the mean and above the mean must balance. At the end, put your number in and check."
+      "text": "You know a measure, and a number of the list is missing. Start with the measure and go back.\n- Mean × count = sum of all numbers.\n- Least number + range = greatest number.\n- With two middle numbers: their sum is 2 × median."
     },
     {
-      "heading": "Example",
-      "text": "Three numbers with a mean of 200 have the sum 600. If two of them are 100 and 150, the third is 350."
+      "heading": "Example 1: The mean is known",
+      "text": "The list is 50, 70, 90, ? and the mean is 65. The sum must be 4 × 65 = 260. The known numbers are 50 + 70 + 90 = 210. Missing: 260 − 210 = **50**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: The range is known",
+      "text": "The least number is 12, and the range is 80. The greatest number is 12 + 80 = **92**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The median is known",
+      "text": "In order: 1, 5, ?, 90, and the median is 9. The two middle numbers are 2 × 9 = 18 together. Missing: 18 − 5 = **13**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: One more rope",
+      "text": "4 ropes have a mean of 10 meters. With one more rope, the mean is 12 meters. Before: 4 × 10 = 40. After: 5 × 12 = 60. The new rope has 60 − 40 = **20** meters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Two equal new ones",
+      "text": "6 parcels have a mean of 5 kilograms. Two more parcels have the same weight. Now the mean is 7 kilograms.\n1. Before: 6 × 5 = 30 kilograms.\n2. After: 8 × 7 = 56 kilograms.\n3. Both new parcels: 56 − 30 = 26, so each one weighs 26 ÷ 2 = **13** kilograms.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The new number is not the new mean. One number must lift the mean of all the others, so it is much greater.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put your number into the list and find the measure again. Is it right?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Go from the mean to the sum.\n- Compare the sum before and after.\n- Check with the full list.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -176,11 +212,47 @@
     "intro": [
       {
         "heading": "Work backward",
-        "text": "You know a measure, and one number is missing. For the mean, start with the sum: the mean times the count gives the sum of all the numbers. Subtract the numbers you know. For the range, start at one end: add the range to the least number, or subtract it from the greatest one. For a median between two middle numbers, double the median and subtract the middle number you know. In a frequency table, the distances below the mean and above the mean must balance. At the end, put your number in and check."
+        "text": "You know a measure, and a number of the list is missing. Start with the measure and go back.\n- Mean × count = sum of all numbers.\n- Least number + range = greatest number.\n- With two middle numbers: their sum is 2 × median."
       },
       {
-        "heading": "Example",
-        "text": "Three numbers with a mean of 200 have the sum 600. If two of them are 100 and 150, the third is 350."
+        "heading": "Example 1: The mean is known",
+        "text": "The list is 50, 70, 90, ? and the mean is 65. The sum must be 4 × 65 = 260. The known numbers are 50 + 70 + 90 = 210. Missing: 260 − 210 = **50**.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: The range is known",
+        "text": "The least number is 12, and the range is 80. The greatest number is 12 + 80 = **92**.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: The median is known",
+        "text": "In order: 1, 5, ?, 90, and the median is 9. The two middle numbers are 2 × 9 = 18 together. Missing: 18 − 5 = **13**.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: One more rope",
+        "text": "4 ropes have a mean of 10 yards. With one more rope, the mean is 13 yards. Before: 4 × 10 = 40. After: 5 × 13 = 65. The new rope has 65 − 40 = **25** yards.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: Two equal new ones",
+        "text": "6 parcels have a mean of 10 pounds. Two more parcels have the same weight. Now the mean is 15 pounds.\n1. Before: 6 × 10 = 60 pounds.\n2. After: 8 × 15 = 120 pounds.\n3. Both new parcels: 120 − 60 = 60, so each one weighs 60 ÷ 2 = **30** pounds.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "The new number is not the new mean. One number must lift the mean of all the others, so it is much greater.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Put your number into the list and find the measure again. Is it right?",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Go from the mean to the sum.\n- Compare the sum before and after.\n- Check with the full list.",
+        "kind": "sum"
       }
     ],
     "sets": [

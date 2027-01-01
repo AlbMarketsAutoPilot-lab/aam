@@ -7,11 +7,72 @@
   "intro": [
     {
       "heading": "What do the measures tell?",
-      "text": "The mean and the median are measures of center: they tell you what is typical. The mean is the fair share, and the median has half of the data on each side. The range, the interquartile range, and the mean absolute deviation are measures of variability: they tell you how much the numbers differ. A small value means that the numbers are alike. To compare two groups, ask two questions: which group has the greater center, and which group varies more? The two answers are independent."
+      "text": "Mean and median are measures of center. They tell what is typical. Range, interquartile range and mean absolute deviation are measures of variation. They tell how much the data vary."
     },
     {
-      "heading": "Example",
-      "text": "Two machines fill 500 bottles a day on average. The one with the smaller deviation works more evenly."
+      "heading": "Example 1: Two groups",
+      "text": "Fish in lake A have a mean of 90 centimeters and a mean absolute deviation of 2. Fish in lake B have a mean of 70 centimeters and a mean absolute deviation of 20. The fish in A are typically longer. The lengths in B vary more.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: The mean gives the sum",
+      "text": "10 parcels have a mean of 1.5 kilograms. Together they weigh 10 × 1.5 = **15** kilograms. From the median you cannot find the sum.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Who plays evenly?",
+      "text": "Two players have the same mean. One has a mean absolute deviation of 1, the other one of 15. The first player has nearly the same points in every game. The points of the other one go up and down.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Box plots",
+      "text": "In the picture, B has the greater median, so its numbers are typically greater. The box of A is longer, so A varies more.",
+      "kind": "example",
+      "pic": {
+        "kind": "bplot",
+        "from": 60,
+        "st": 2,
+        "boxes": [
+          [
+            60,
+            64,
+            68,
+            76,
+            80
+          ],
+          [
+            70,
+            74,
+            76,
+            78,
+            82
+          ]
+        ],
+        "names": [
+          "A",
+          "B"
+        ]
+      }
+    },
+    {
+      "heading": "Example 5: All measures together",
+      "text": "Five plants: the shortest has 20 centimeters, the range is 50, the median is 41, and the mean is 44 centimeters. How long are the other two plants together?\n1. The longest: 20 + 50 = 70.\n2. All five: 5 × 44 = 220.\n3. The other two: 220 − 20 − 41 − 70 = **89** centimeters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A greater mean does not mean that the data vary more. Center and variation are two different things.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Say it in your own words: what is typical, and how much do the data vary?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Center: mean, median.\n- Variation: range, interquartile range, mean absolute deviation.\n- Mean × count = sum.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -176,11 +237,72 @@
     "intro": [
       {
         "heading": "What do the measures tell?",
-        "text": "The mean and the median are measures of center: they tell you what is typical. The mean is the fair share, and the median has half of the data on each side. The range, the interquartile range, and the mean absolute deviation are measures of variability: they tell you how much the numbers differ. A small value means that the numbers are alike. To compare two groups, ask two questions: which group has the greater center, and which group varies more? The two answers are independent."
+        "text": "Mean and median are measures of center. They tell what is typical. Range, interquartile range and mean absolute deviation are measures of variation. They tell how much the data vary."
       },
       {
-        "heading": "Example",
-        "text": "Two machines fill 500 bottles a day on average. The one with the smaller deviation works more evenly."
+        "heading": "Example 1: Two groups",
+        "text": "Fish in lake A have a mean of 90 inches and a mean absolute deviation of 2. Fish in lake B have a mean of 70 inches and a mean absolute deviation of 20. The fish in A are typically longer. The lengths in B vary more.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: The mean gives the sum",
+        "text": "10 parcels have a mean of 2.5 pounds. Together they weigh 10 × 2.5 = **25** pounds. From the median you cannot find the sum.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: Who plays evenly?",
+        "text": "Two players have the same mean. One has a mean absolute deviation of 1, the other one of 15. The first player has nearly the same points in every game. The points of the other one go up and down.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: Box plots",
+        "text": "In the picture, B has the greater median, so its numbers are typically greater. The box of A is longer, so A varies more.",
+        "kind": "example",
+        "pic": {
+          "kind": "bplot",
+          "from": 60,
+          "st": 2,
+          "boxes": [
+            [
+              60,
+              64,
+              68,
+              76,
+              80
+            ],
+            [
+              70,
+              74,
+              76,
+              78,
+              82
+            ]
+          ],
+          "names": [
+            "A",
+            "B"
+          ]
+        }
+      },
+      {
+        "heading": "Example 5: All measures together",
+        "text": "Five plants: the shortest has 10 inches, the range is 30, the median is 22, and the mean is 24 inches. How long are the other two plants together?\n1. The longest: 10 + 30 = 40.\n2. All five: 5 × 24 = 120.\n3. The other two: 120 − 10 − 22 − 40 = **48** inches.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "A greater mean does not mean that the data vary more. Center and variation are two different things.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Say it in your own words: what is typical, and how much do the data vary?",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Center: mean, median.\n- Variation: range, interquartile range, mean absolute deviation.\n- Mean × count = sum.",
+        "kind": "sum"
       }
     ],
     "sets": [

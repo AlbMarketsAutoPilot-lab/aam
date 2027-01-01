@@ -7,11 +7,59 @@
   "intro": [
     {
       "heading": "Draw the bars",
-      "text": "To make a histogram, start with groups of the same size and their frequencies. Write the groups under the bars. Then choose steps for the scale on the left, so that the highest bar fits and the lowest one can still be read. Draw each bar as high as its frequency, and leave no gaps between groups that follow each other. The sum of all the heights is the count of the data. If you join two neighboring groups, their heights are added. Larger groups give fewer and higher bars."
+      "text": "To make a histogram, start with groups of the same size and their frequencies.\n1. Write the groups under the line.\n2. Choose steps for the scale on the left, so that the highest bar fits.\n3. Draw each bar as high as its frequency. The bars touch."
     },
     {
-      "heading": "Example",
-      "text": "The groups 200–299 and 300–399 with heights of 30 and 50 become one group 200–399 with a height of 80."
+      "heading": "Example 1: From a list",
+      "text": "The data are 105, 118, 121, 124, 109, 126, 135. Groups: 100–109 has 2, 110–119 has 1, 120–129 has 3, and 130–139 has 1. The picture shows the bars.",
+      "kind": "example",
+      "pic": {
+        "kind": "hist",
+        "from": 100,
+        "w": 10,
+        "vals": [
+          2,
+          1,
+          3,
+          1
+        ],
+        "by": 1
+      }
+    },
+    {
+      "heading": "Example 2: Which steps?",
+      "text": "The greatest frequency is 380, and there is room for 8 steps. Steps of 10 reach only 80. Steps of 50 reach 8 × 50 = 400, just enough. Steps of 100 reach 800, and then all bars are very low.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A missing bar",
+      "text": "80 numbers, and the other bars have 25, 30 and 15. 25 + 30 + 15 = 70, so the missing bar has a height of 80 − 70 = **10**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Wider groups",
+      "text": "If you put two neighbors together, add their heights. Bars of 11, 14, 20 and 3 become 11 + 14 = **25** and 20 + 3 = **23**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Squares on paper",
+      "text": "On grid paper, the highest bar is 10 squares high. It stands for 30 games. The other bars are 8 and 5 squares high. How many games are there in all?\n1. One square stands for 30 ÷ 10 = 3 games.\n2. All bars together are 10 + 8 + 5 = 23 squares.\n3. 23 × 3 = **69** games.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A group without numbers has a bar with the height 0. Leave its place empty, but do not leave it out.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Add all heights. You must get the count of the numbers in your list.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Equal groups, bars that touch.\n- Scale: the highest bar must fit.\n- The sum of all bars is the count of the data.",
+      "kind": "sum"
     }
   ],
   "sets": [

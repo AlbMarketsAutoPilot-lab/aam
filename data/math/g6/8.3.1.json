@@ -7,11 +7,47 @@
   "intro": [
     {
       "heading": "Cut the data into quarters",
-      "text": "Quartiles cut ordered data into four parts with the same count of numbers. First put the data in order, and find the median. It cuts the data into a lower and an upper half. If the count is odd, the median belongs to neither half. The first quartile is the middle of the lower half, and the third quartile is the middle of the upper half. If a half has two middle numbers, take the number halfway between them. The median itself is the second quartile."
+      "text": "Quartiles cut ordered data into four parts with the same count of numbers.\n1. Put the data in order and find the median.\n2. The first quartile is the middle of the lower half.\n3. The third quartile is the middle of the upper half."
     },
     {
-      "heading": "Example",
-      "text": "In 100, 200, 300, 400, 500, 600, 700 the median is 400, the first quartile is 200, and the third quartile is 600."
+      "heading": "Example 1: An odd count",
+      "text": "In order: 1, 2, 5, 70, 80, 90, 95. The median is **70**. It belongs to neither half. The lower half is 1, 2, 5, and its middle is **2**. The upper half is 80, 90, 95, and its middle is **90**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: An even count",
+      "text": "In order: 1, 3, 5, 9, 61, 65, 67, 71. The halves have 4 numbers each. First quartile: (3 + 5) ÷ 2 = **4**. Third quartile: (65 + 67) ÷ 2 = **66**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: From a dot plot",
+      "text": "Write one number for each dot, from left to right. Then the list is already in order, and you can find the quartiles as before.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A missing number",
+      "text": "In order: 1, 5, ?, 62, 70, 74, 80, 85. The first quartile is 8. It lies halfway between 5 and the missing number. 2 × 8 = 16, and 16 − 5 = **11**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Two numbers are missing",
+      "text": "In order: 2, 6, ?, 70, 75, 81, ?, 99. The first quartile is 7, and the third quartile is 83. How far apart are the two missing numbers?\n1. First one: 2 × 7 = 14, and 14 − 6 = 8.\n2. Second one: 2 × 83 = 166, and 166 − 81 = 85.\n3. The difference: 85 − 8 = **77**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The first quartile is not one quarter of the greatest number. It is a place in the ordered list.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Count the numbers below the first quartile and above the third quartile. Both counts must be the same.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Order first.\n- With an odd count, leave the median out of both halves.\n- Quartiles are the middles of the two halves.",
+      "kind": "sum"
     }
   ],
   "sets": [

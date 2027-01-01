@@ -7,11 +7,63 @@
   "intro": [
     {
       "heading": "Which measure fits?",
-      "text": "Look at the data first. If they lie evenly around their middle, use the mean and the mean absolute deviation: both use every number. If one number lies far away from the others, it pulls the mean to it. Then use the median and the interquartile range, because they do not follow a single number. The mode answers what is most common, and the range shows the distance between the two ends. A good summary has one measure of center and one measure of variation."
+      "text": "Look at the data first.\n- They lie evenly around their middle: use the mean and the mean absolute deviation.\n- One number lies far away: use the median and the interquartile range.\n- You want to know what comes most often: use the mode."
     },
     {
-      "heading": "Example",
-      "text": "In 200, 210, 220, 230, and 990, the 990 lies far away. The median, 220, is typical, and the mean, 370, is not."
+      "heading": "Example 1: No number is far away",
+      "text": "The data are 70, 72, 73, 75, 76. They lie close together. The mean is 366 ÷ 5 = **73.2**, and that describes them well.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: One number is far away",
+      "text": "In the picture, one dot stands far away on the right. It pulls the mean to it. The median stays in the middle of the others.",
+      "kind": "example",
+      "pic": {
+        "kind": "dplot",
+        "from": 1,
+        "xs": [
+          2,
+          3,
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "heading": "Example 3: The most popular lunch",
+      "text": "A cafeteria has lunch 1, 2 and 3. It wants to know which one is chosen most often. A mean of 1.8 tells nothing here. The mode does.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A question about half",
+      "text": "\"Were at least half of the runners slower than I?\" The median answers it, because half of the data lie on each side.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: How far is the mean off?",
+      "text": "Five people earn $16, $17, $20, $23 and $124 an hour. How much greater is the mean than the typical pay?\n1. The $124 is far away, so the typical pay is the median: $20.\n2. The mean: 16 + 17 + 20 + 23 + 124 = 200, and 200 ÷ 5 = 40. So it is $40.\n3. 40 − 20 = **20**. The mean is $20 too great.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A mean can be a number that fits nobody. Nobody in Example 5 earns about $40.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Cover the number that is farthest away. Does the mean change a lot? Then use the median.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Even data: mean and mean absolute deviation.\n- A number far away: median and interquartile range.\n- Most often: mode.",
+      "kind": "sum"
     }
   ],
   "sets": [

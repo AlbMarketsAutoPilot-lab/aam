@@ -7,11 +7,59 @@
   "intro": [
     {
       "heading": "Center, spread, and shape",
-      "text": "A distribution tells how data are spread. Look at the shape first. It is symmetric if the left side looks like the right side. It is skewed right if a long tail goes to the right, and skewed left if the tail goes to the left. The tail gives the name, not the high part. A peak is a high column, a cluster is a group of dots, and a gap is a place without dots. The tail also pulls the mean to its side. Then find the center and the spread, for example the median and the range."
+      "text": "A distribution tells how data are spread. Look at the shape first.\n- Symmetric: the left side looks like the right side.\n- Skewed right: a long tail goes to the right.\n- Skewed left: a long tail goes to the left."
     },
     {
-      "heading": "Example",
-      "text": "House prices are often skewed right: most are near $300,000, and a few cost $2,000,000."
+      "heading": "Example 1: Name the shape",
+      "text": "In the picture, most dots stand on the left, and only a few go far to the right. The long tail decides the name: skewed right.",
+      "kind": "example",
+      "pic": {
+        "kind": "dplot",
+        "from": 50,
+        "xs": [
+          5,
+          4,
+          2,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: Peak, gap, cluster",
+      "text": "The peak is the highest column. A gap is a part without dots. A cluster is a group of dots that stand close together, with gaps around it.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Mean and median",
+      "text": "In a symmetric distribution, mean and median are equal. A long tail on the right pulls the mean up, above the median. A long tail on the left pulls it down.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Describe it",
+      "text": "Name the center, the spread and the shape: \"The median is 60, the range is 15, and the distribution is symmetric.\"",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Half of it is enough",
+      "text": "A dot plot is symmetric, and the middle is at 90. There are 10 dots above 90, 6 above 89, 3 above 88, and 1 above 87. What percent of the dots stand above 92 or 93?\n1. The right side looks like the left side: 6 above 91, 3 above 92, 1 above 93.\n2. All dots: 10 + 2 × 6 + 2 × 3 + 2 × 1 = 30.\n3. 3 + 1 = 4 dots stand above 92 or 93. 4 ÷ 30 is about 0.13, and that is about **13%**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "\"Skewed right\" does not mean that most dots stand on the right. It means that the long tail goes there.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Fold the picture in the middle in your head. Do both sides fit on each other? Then it is symmetric.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Center, spread, shape.\n- The tail gives the name.\n- The mean follows the tail.",
+      "kind": "sum"
     }
   ],
   "sets": [

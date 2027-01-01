@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "From a list to dots",
-      "text": "To make a dot plot, find the least and the greatest number first. Draw a number line that starts a little before and ends a little after them, with equal steps. Then go through the list and put one dot above its number for each entry, and cross the entry out. If a number comes again, its dots grow into a column. At the end, check: there must be as many dots as numbers in the list. A number that never comes keeps its place on the line, but it has no dot."
+      "text": "To make a dot plot, go three steps.\n1. Find the least and the greatest number.\n2. Draw a number line that starts a little before and ends a little after them, with equal steps.\n3. Put one dot above its number for each number in the list."
     },
     {
-      "heading": "Example",
-      "text": "A list from 203 to 218 fits on a number line from 200 to 220."
+      "heading": "Example 1: Dot by dot",
+      "text": "The list is 31, 33, 31, 32, 31, 34. The line goes from 31 to 34. Above 31 there are 3 dots, and above 32, 33 and 34 there is 1 dot each. The picture shows it.",
+      "kind": "example",
+      "pic": {
+        "kind": "dplot",
+        "from": 31,
+        "xs": [
+          3,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: Which line?",
+      "text": "The data go from 202 to 247. A line from 200 to 250 is good. A line from 0 to 250 wastes most of the space, and a line from 210 to 250 has no place for 202.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Check it",
+      "text": "Count the numbers in the list, and count the dots. Both must be 6 in Example 1. If one is missing, compare number by number.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A plot from clues",
+      "text": "A plot has 60 dots above 1, 2 and 3. Half of them stand above 1: that is 30. 10 stand above 2. The rest, 60 − 30 − 10 = **20**, stand above 3.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The sum helps",
+      "text": "10 numbers are 4, 5 or 6, and together they are 53. 2 of them are 4. How many are 5, and how many are 6?\n1. The two fours are 8. The other 8 numbers are 53 − 8 = 45 together.\n2. If all 8 were 5, they would be 8 × 5 = 40 together. But 5 are missing.\n3. Each 6 gives 1 more than a 5. So there are **5** sixes and 3 fives.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A number without dots stays on the line. If you leave it out, the steps are not equal, and a gap disappears.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Cross out each number in the list when you draw its dot. At the end, nothing may be left.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- One number in the list, one dot.\n- Equal steps on the line.\n- As many dots as numbers.",
+      "kind": "sum"
     }
   ],
   "sets": [

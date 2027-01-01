@@ -7,11 +7,60 @@
   "intro": [
     {
       "heading": "How far from the mean?",
-      "text": "The mean absolute deviation tells how much data vary. First find the mean. Then find the distance of each number from the mean. A distance is never negative: it does not matter if a number is less or greater than the mean. At last, take the mean of these distances: add them, and divide by how many numbers there are. A number that is equal to the mean has the distance 0, and it counts, too. A small result means that the data are close to the mean."
+      "text": "The mean absolute deviation tells how much data vary. It is the mean distance from the mean.\n1. Find the mean.\n2. Find the distance of each number from the mean.\n3. Find the mean of these distances."
     },
     {
-      "heading": "Example",
-      "text": "The mean of 100, 200, and 600 is 300. The distances are 200, 100, and 300, so the mean absolute deviation is 200."
+      "heading": "Example 1: Step by step",
+      "text": "The list is 70, 80, 90, 100, 110. The mean is 450 ÷ 5 = 90. The distances are 20, 10, 0, 10 and 20. Together that is 60, and 60 ÷ 5 = **12**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: One number",
+      "text": "The mean of some ropes is 50.5 meters. One rope has 62 meters. Its distance from the mean is 62 − 50.5 = **11.5** meters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Compare two lists",
+      "text": "49, 50, 51 and 20, 50, 80 have the same mean, 50. The distances in the first list are small: 1, 0, 1. In the second list they are 30, 0, 30. So the second list varies much more.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: From a dot plot",
+      "text": "In the picture, the dots stand for 1, 2, 2, 7. The mean is 12 ÷ 4 = 3. The distances are 2, 1, 1 and 4, and 8 ÷ 4 = 2.",
+      "kind": "example",
+      "pic": {
+        "kind": "dplot",
+        "from": 1,
+        "xs": [
+          1,
+          2,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "heading": "Example 5: One number is missing",
+      "text": "Four plants have a mean of 60 centimeters. Three of them measure 50, 55 and 65 centimeters.\n1. All together: 4 × 60 = 240. The fourth plant: 240 − 50 − 55 − 65 = 70.\n2. The distances from 60: 10, 5, 5 and 10.\n3. The mean absolute deviation: 30 ÷ 4 = **7.5** centimeters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A distance is never negative. And do not forget numbers that are equal to the mean: their distance is 0, but they count when you divide.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "The distances of the numbers below the mean and of the numbers above it have the same sum.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Mean, distances, mean of the distances.\n- Small: the data lie close together.\n- Great: the data are spread out.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -163,11 +212,60 @@
     "intro": [
       {
         "heading": "How far from the mean?",
-        "text": "The mean absolute deviation tells how much data vary. First find the mean. Then find the distance of each number from the mean. A distance is never negative: it does not matter if a number is less or greater than the mean. At last, take the mean of these distances: add them, and divide by how many numbers there are. A number that is equal to the mean has the distance 0, and it counts, too. A small result means that the data are close to the mean."
+        "text": "The mean absolute deviation tells how much data vary. It is the mean distance from the mean.\n1. Find the mean.\n2. Find the distance of each number from the mean.\n3. Find the mean of these distances."
       },
       {
-        "heading": "Example",
-        "text": "The mean of 100, 200, and 600 is 300. The distances are 200, 100, and 300, so the mean absolute deviation is 200."
+        "heading": "Example 1: Step by step",
+        "text": "The list is 70, 80, 90, 100, 110. The mean is 450 ÷ 5 = 90. The distances are 20, 10, 0, 10 and 20. Together that is 60, and 60 ÷ 5 = **12**.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: One number",
+        "text": "The mean of some ropes is 60.5 yards. One rope has 75 yards. Its distance from the mean is 75 − 60.5 = **14.5** yards.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: Compare two lists",
+        "text": "49, 50, 51 and 20, 50, 80 have the same mean, 50. The distances in the first list are small: 1, 0, 1. In the second list they are 30, 0, 30. So the second list varies much more.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: From a dot plot",
+        "text": "In the picture, the dots stand for 1, 2, 2, 7. The mean is 12 ÷ 4 = 3. The distances are 2, 1, 1 and 4, and 8 ÷ 4 = 2.",
+        "kind": "example",
+        "pic": {
+          "kind": "dplot",
+          "from": 1,
+          "xs": [
+            1,
+            2,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      {
+        "heading": "Example 5: One number is missing",
+        "text": "Four plants have a mean of 20 inches. Three of them measure 14, 18 and 22 inches.\n1. All together: 4 × 20 = 80. The fourth plant: 80 − 14 − 18 − 22 = 26.\n2. The distances from 20: 6, 2, 2 and 6.\n3. The mean absolute deviation: 16 ÷ 4 = **4** inches.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "A distance is never negative. And do not forget numbers that are equal to the mean: their distance is 0, but they count when you divide.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "The distances of the numbers below the mean and of the numbers above it have the same sum.",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Mean, distances, mean of the distances.\n- Small: the data lie close together.\n- Great: the data are spread out.",
+        "kind": "sum"
       }
     ],
     "sets": [

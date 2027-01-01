@@ -7,11 +7,63 @@
   "intro": [
     {
       "heading": "Far away from the rest",
-      "text": "An outlier is a number that lies far away from the other numbers. It can be much greater or much less. In a dot plot, you see a wide gap between it and the rest. The least or the greatest number is not always an outlier: it must be far away. An outlier pulls the mean to its side and makes the range great, but the median hardly moves. To see its effect, find the mean with it and without it. Without it, the count of numbers is one less, too."
+      "text": "An outlier is a number that lies far away from the other numbers. It can be much greater or much less."
     },
     {
-      "heading": "Example",
-      "text": "In 200, 210, 220, 230, and 900, the outlier is 900."
+      "heading": "Example 1: See it",
+      "text": "In the picture, most dots stand from 61 to 64. One dot stands above 70, and there is a wide gap before it. So 70 is the outlier.",
+      "kind": "example",
+      "pic": {
+        "kind": "dplot",
+        "from": 61,
+        "xs": [
+          2,
+          3,
+          3,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: Not every end is an outlier",
+      "text": "In 51, 53, 55, 58, 60, the 60 is the greatest number. But it is close to its neighbor. This list has no outlier.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: With and without it",
+      "text": "Four ropes measure 2, 3, 4 and 91 meters. The mean is 100 ÷ 4 = **25** meters, and no rope is about that long. Without the outlier it is 9 ÷ 3 = **3** meters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A rule",
+      "text": "Many people use this rule: a number is an outlier if it is farther from the box than 1.5 times the interquartile range. With the quartiles 100 and 120, the interquartile range is 20, and 1.5 × 20 = 30. Outliers are less than 100 − 30 = **70** or greater than 120 + 30 = **150**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: From the list to the limit",
+      "text": "In order, seven fish measure 50, 52, 53, 55, 58, 60 and 61 centimeters.\n1. The lower half is 50, 52, 53: first quartile 52. The upper half is 58, 60, 61: third quartile 60.\n2. The interquartile range is 60 − 52 = 8, and 1.5 × 8 = 12.\n3. Up to 60 + 12 = **72** centimeters, a fish is not an outlier.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "An outlier is not always a mistake. First ask why it is so different, and only then take it out.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put the numbers in order. Between which neighbors is the widest gap?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Far away from all the others.\n- It pulls the mean, but hardly the median.\n- Rule: 1.5 times the interquartile range from the box.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -166,11 +218,63 @@
     "intro": [
       {
         "heading": "Far away from the rest",
-        "text": "An outlier is a number that lies far away from the other numbers. It can be much greater or much less. In a dot plot, you see a wide gap between it and the rest. The least or the greatest number is not always an outlier: it must be far away. An outlier pulls the mean to its side and makes the range great, but the median hardly moves. To see its effect, find the mean with it and without it. Without it, the count of numbers is one less, too."
+        "text": "An outlier is a number that lies far away from the other numbers. It can be much greater or much less."
       },
       {
-        "heading": "Example",
-        "text": "In 200, 210, 220, 230, and 900, the outlier is 900."
+        "heading": "Example 1: See it",
+        "text": "In the picture, most dots stand from 61 to 64. One dot stands above 70, and there is a wide gap before it. So 70 is the outlier.",
+        "kind": "example",
+        "pic": {
+          "kind": "dplot",
+          "from": 61,
+          "xs": [
+            2,
+            3,
+            3,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      {
+        "heading": "Example 2: Not every end is an outlier",
+        "text": "In 51, 53, 55, 58, 60, the 60 is the greatest number. But it is close to its neighbor. This list has no outlier.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: With and without it",
+        "text": "Four ropes measure 3, 4, 5 and 88 yards. The mean is 100 ÷ 4 = **25** yards, and no rope is about that long. Without the outlier it is 12 ÷ 3 = **4** yards.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: A rule",
+        "text": "Many people use this rule: a number is an outlier if it is farther from the box than 1.5 times the interquartile range. With the quartiles 100 and 120, the interquartile range is 20, and 1.5 × 20 = 30. Outliers are less than 100 − 30 = **70** or greater than 120 + 30 = **150**.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: From the list to the limit",
+        "text": "In order, seven fish measure 20, 22, 23, 24, 25, 26 and 29 inches.\n1. The lower half is 20, 22, 23: first quartile 22. The upper half is 25, 26, 29: third quartile 26.\n2. The interquartile range is 26 − 22 = 4, and 1.5 × 4 = 6.\n3. Up to 26 + 6 = **32** inches, a fish is not an outlier.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "An outlier is not always a mistake. First ask why it is so different, and only then take it out.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Put the numbers in order. Between which neighbors is the widest gap?",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Far away from all the others.\n- It pulls the mean, but hardly the median.\n- Rule: 1.5 times the interquartile range from the box.",
+        "kind": "sum"
       }
     ],
     "sets": [

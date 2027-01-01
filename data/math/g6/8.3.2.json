@@ -7,11 +7,61 @@
   "intro": [
     {
       "heading": "Five numbers in a picture",
-      "text": "A box plot shows five numbers: the least number, the first quartile, the median, the third quartile, and the greatest number. The box goes from the first to the third quartile, and the line in it is the median. The lines outside reach the least and the greatest number. The five numbers cut the data into four parts, and each part has about one quarter of the data. A long part does not have more data: its numbers only lie farther apart. To compare two box plots, compare the medians, the boxes, and the ends."
+      "text": "A box plot shows five numbers: the least number, the first quartile, the median, the third quartile, and the greatest number.\n- The box goes from the first to the third quartile.\n- The red line in it is the median.\n- The thin lines go to the least and the greatest number."
     },
     {
-      "heading": "Example",
-      "text": "If a box goes from 200 to 300, about half of the data are between 200 and 300."
+      "heading": "Example 1: Read the five numbers",
+      "text": "In the picture, the least number is 62, the first quartile 66, the median 70, the third quartile 78, and the greatest number 82.",
+      "kind": "example",
+      "pic": {
+        "kind": "bplot",
+        "from": 60,
+        "st": 2,
+        "boxes": [
+          [
+            62,
+            66,
+            70,
+            78,
+            82
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: Four quarters",
+      "text": "Each of the four parts has about one quarter of the data, 25%. So about half of the data lie in the box. About 75% are greater than the first quartile.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Long and short parts",
+      "text": "A long part does not have more data than a short one. In a long part, the numbers only lie farther apart.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: How many?",
+      "text": "A box plot is about 200 ropes. About how many are longer than the third quartile? That is one part: 200 ÷ 4 = **50** ropes.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: From one part to another",
+      "text": "About 70 fish are longer than the third quartile. About how many are shorter?\n1. Longer than the third quartile is one part: 70 fish.\n2. Shorter than the third quartile are three parts.\n3. 3 × 70 = **210** fish.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A box plot does not show the mean, and it does not show how many things were measured.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "To compare two box plots, look at the red lines first, and then at the lengths of the boxes.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Five numbers, four parts.\n- Every part has about 25% of the data.\n- Range: from end to end.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -309,11 +359,61 @@
     "intro": [
       {
         "heading": "Five numbers in a picture",
-        "text": "A box plot shows five numbers: the least number, the first quartile, the median, the third quartile, and the greatest number. The box goes from the first to the third quartile, and the line in it is the median. The lines outside reach the least and the greatest number. The five numbers cut the data into four parts, and each part has about one quarter of the data. A long part does not have more data: its numbers only lie farther apart. To compare two box plots, compare the medians, the boxes, and the ends."
+        "text": "A box plot shows five numbers: the least number, the first quartile, the median, the third quartile, and the greatest number.\n- The box goes from the first to the third quartile.\n- The red line in it is the median.\n- The thin lines go to the least and the greatest number."
       },
       {
-        "heading": "Example",
-        "text": "If a box goes from 200 to 300, about half of the data are between 200 and 300."
+        "heading": "Example 1: Read the five numbers",
+        "text": "In the picture, the least number is 62, the first quartile 66, the median 70, the third quartile 78, and the greatest number 82.",
+        "kind": "example",
+        "pic": {
+          "kind": "bplot",
+          "from": 60,
+          "st": 2,
+          "boxes": [
+            [
+              62,
+              66,
+              70,
+              78,
+              82
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Example 2: Four quarters",
+        "text": "Each of the four parts has about one quarter of the data, 25%. So about half of the data lie in the box. About 75% are greater than the first quartile.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: Long and short parts",
+        "text": "A long part does not have more data than a short one. In a long part, the numbers only lie farther apart.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: How many?",
+        "text": "A box plot is about 400 ropes. About how many are longer than the third quartile? That is one part: 400 ÷ 4 = **100** ropes.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: From one part to another",
+        "text": "About 90 fish are longer than the third quartile. About how many are shorter?\n1. Longer than the third quartile is one part: 90 fish.\n2. Shorter than the third quartile are three parts.\n3. 3 × 90 = **270** fish.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "A box plot does not show the mean, and it does not show how many things were measured.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "To compare two box plots, look at the red lines first, and then at the lengths of the boxes.",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Five numbers, four parts.\n- Every part has about 25% of the data.\n- Range: from end to end.",
+        "kind": "sum"
       }
     ],
     "sets": [

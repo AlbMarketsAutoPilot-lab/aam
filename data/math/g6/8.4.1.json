@@ -7,11 +7,68 @@
   "intro": [
     {
       "heading": "Groups and their frequencies",
-      "text": "A frequency table can put numbers into groups of the same size. The frequency tells how many numbers are in a group. Add the frequencies to find how many there are in all, or how many are from a certain number on. For a percent, divide by the sum of all the frequencies. For the median, count through the groups until you reach the middle. A table with groups does not show the single numbers: you know that a number is in the group, but not which one it is."
+      "text": "A frequency table can put numbers into groups of the same size. The frequency tells how many numbers are in a group."
     },
     {
-      "heading": "Example",
-      "text": "If the group 200–299 has the frequency 40, then 40 numbers are from 200 to 299."
+      "heading": "Example 1: Read the table",
+      "text": "The picture is about tickets that students sold. 2 students sold 0 to 9 tickets, 5 sold 10 to 19, and 3 sold 20 to 29. In all there are 2 + 5 + 3 = 10 students.",
+      "kind": "example",
+      "pic": {
+        "kind": "freq",
+        "head": [
+          "Tickets",
+          "Students"
+        ],
+        "rows": [
+          [
+            "0–9",
+            2
+          ],
+          [
+            "10–19",
+            5
+          ],
+          [
+            "20–29",
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: At least",
+      "text": "10 or more tickets: take the second and the third group. 5 + 3 = 8 students. That is 8 of 10, or 80%.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Where is the median?",
+      "text": "For 10 numbers, the median lies between numbers 5 and 6. The first group has 2 numbers, and with the second group there are 7. So the median is in the group 10–19.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: What you cannot know",
+      "text": "You do not see single numbers. How many students sold exactly 15 tickets? The table does not tell. And the range? The least number can be 0 to 9, the greatest 20 to 29. So the range is at most 29 − 0 = **29** and at least 20 − 9 = **11**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The greatest mean",
+      "text": "How great can the mean be at most? Then every student has the greatest number of the group.\n1. 2 × 9 = 18, 5 × 19 = 95, and 3 × 29 = 87.\n2. Together: 18 + 95 + 87 = 200.\n3. 200 ÷ 10 = **20** tickets.\nFor the least mean, take the least number of each group.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The frequency is not the number of tickets. It is the number of students.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Add all frequencies once. Is it the number of all things that were counted?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Add frequencies to find how many.\n- A group hides its single numbers.\n- \"At most\" and \"at least\" help when you do not know them.",
+      "kind": "sum"
     }
   ],
   "sets": [

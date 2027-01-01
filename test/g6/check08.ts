@@ -85,7 +85,7 @@ const GAP = "((?:\\d+|\\?)(?:, (?:\\d+|\\?))+)", GX = (s: string) => new RegExp(
 
 // ---- statistical questions: many are asked, and the answers vary ----
 const STAT = /^(How (old|long|tall|hot|fast|far|much|many [a-z]+) (are|do|will) (the (players on|students in|books in|dogs in|families in|visitors of|sunflowers in|teams of|days in|boys in|trees of|songs on|sixth graders|students|books on)|sixth graders|students|my classmates|players|pizzas)|How many (pages|pets|goals|apples|hours|points|sisters) (do|did|are on the trees|does each) ?(the (books|families|teams|students|farm)?|my classmates|players)|How many apples are on the trees|What do pizzas cost)/;
-const isStat = (t: string) => STAT.test(t) && !/^How many (students|teams|days|houses|hours a|books|players) (are|play|does|did)/.test(t);
+export const isStat = (t: string) => STAT.test(t) && !/^How many (students|teams|days|houses|hours a|books|players) (are|play|does|did)/.test(t);
 const VARY: [RegExp, (l: L) => boolean][] = [[/sisters/, (l) => Math.max(...l) < 4], [/sixth graders/, (l) => l.every((x) => x > 10 && x < 14)], [/hours do the students sleep/, (l) => l.every((x) => x > 5 && x < 11)], [/pages do the books/, (l) => l.every((x) => x > 100)], [/How old are the students/, (l) => Math.min(...l) > 4], [/grandparents/, (l) => Math.min(...l) > 30], [/days .* in a week/, (l) => Math.max(...l) < 8], [/covers/, (l) => Math.max(...l) < 3]];
 const oneAnswer = (t: string) => /^(How many (students|sixth graders|books) (are|were)|How old is|How many (sisters|hours) does (the teacher|a day)|How many pages does the first)/.test(t);
 

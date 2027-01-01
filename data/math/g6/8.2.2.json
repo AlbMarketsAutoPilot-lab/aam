@@ -7,11 +7,47 @@
   "intro": [
     {
       "heading": "What moves with the data?",
-      "text": "The mean uses every number. If one number grows, the sum grows, and the change is shared by all. The median looks only at the middle: if the greatest number gets even greater, the median does not move. The range looks only at the two ends. If you add the same amount to every number, the mean, the median, and the mode move with it, but the range stays, because both ends move together. If you multiply every number, all four measures are multiplied. For a new number, find the old sum, add it, and divide by the new count."
+      "text": "One number in a list changes. Which measures change, too?\n- The mean uses every number. So it nearly always changes.\n- The median looks only at the middle.\n- The range looks only at the two ends."
     },
     {
-      "heading": "Example",
-      "text": "The mean of 4 numbers is 500. With a fifth number, 1,000, the sum is 3,000 and the mean is 600."
+      "heading": "Example 1: Every number grows",
+      "text": "A list has the mean 80. Every number gets 5 greater. Then the mean gets 5 greater, too: 80 + 5 = **85**. If every number is doubled, the mean is doubled: 2 × 80 = **160**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: One number leaves",
+      "text": "5 numbers have a mean of 100. The number 60 is taken out. The old sum is 5 × 100 = 500. The new sum is 500 − 60 = 440. Now there are 4 numbers: 440 ÷ 4 = **110**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: One number comes",
+      "text": "3 numbers have a mean of 70, and 90 is added. 3 × 70 + 90 = 300, and 300 ÷ 4 = **75**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: The median stays",
+      "text": "In 5, 6, 7, 8, 9, the 9 becomes 99. The middle number is still 7. But the sum grows by 90, so the mean grows by 90 ÷ 5 = **18**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A wrong number",
+      "text": "The mean of 10 numbers is 62. Then somebody sees a mistake: one number is 91, not 19. What is the right mean?\n1. The right number is 91 − 19 = 72 greater.\n2. So the sum is 72 greater.\n3. 10 numbers share it: 72 ÷ 10 = 7.2.\n4. The right mean is 62 + 7.2 = **69.2**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "When a number is added or taken out, the count changes, too. Divide by the new count.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Is the new number greater than the old mean? Then the mean must go up. Is it less? Then the mean must go down.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Mean: work with the sum.\n- Median: put the new list in order.\n- Range: look at the two ends.",
+      "kind": "sum"
     }
   ],
   "sets": [
