@@ -6,12 +6,58 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Numbers with a meaning",
-      "text": "The slope tells how much y changes when x grows by 1. Its unit is the unit of y for each 1 of x. A negative slope means that y gets less. The y-intercept is the value for x = 0, the start. If you ask how much y changes, only the slope counts: multiply it by the change of x. The x for which y is 0 tells when something is used up or over. To compare two functions, compare the starts and the changes for one."
+      "heading": "What do the two numbers tell?",
+      "text": "A linear function in a story has two numbers with a meaning. In y = mx + b:\n- **The slope m** tells how much y changes when x grows by 1. Its unit is the unit of y for each 1 of x. If m is negative, y gets less.\n- **The y-intercept b** is the value of y for x = 0. That is the amount at the start."
     },
     {
-      "heading": "Example",
-      "text": "V = −700t + 9,100 is the water in a lake lock after t minutes. **700 of it flow out every minute**, 9,100 is the start, and after 13 minutes the lock is empty."
+      "heading": "Example 1: Name both meanings",
+      "text": "V = −70t + 910 is the water in a tank, in liters, after t minutes. The slope tells that 70 liters flow out every minute. The y-intercept tells that the tank holds 910 liters at the start.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Where is the zero?",
+      "text": "When is this tank empty? Then V is 0: 0 = −70t + 910. So 70t = 910 and t = 13. The tank is empty after 13 minutes. In a graph, this is the x-intercept.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: How much does it change?",
+      "text": "How much water flows out in 4 minutes? For a change, only the slope counts: 4 × 70 = 280 liters. The start plays no part in it.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Choose the unit",
+      "text": "T = −6.5k + 21 is the temperature in degrees at a height of k kilometers. The slope means: for each kilometer up, it gets 6.5 degrees colder. Its unit is degrees per kilometer, not only degrees.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Read the slope from a graph",
+      "text": "A line shows the savings of a class. It goes through (0, 40) and (6, 130). The change is 130 − 40 = 90 dollars in 6 weeks, and 90 ÷ 6 = 15. The slope means: the class saves $15 every week.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Compare two functions",
+      "text": "Plan A costs C = 9n + 80 dollars for n visits, and Plan B costs C = 14n + 50 dollars. Plan B costs less at the start, because 50 is less than 80. But each visit costs more in Plan B, because 14 is greater than 9. Compare starts with starts and slopes with slopes.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Two that end together",
+      "text": "W = −8t + 72 is the water in a barrel, in liters, after t minutes. A second barrel holds 27 liters more at the start, and both are empty at the same time. Which function fits the second barrel?\n1. The first barrel is empty after 72 ÷ 8 = 9 minutes.\n2. The second barrel starts with 72 + 27 = 99 liters.\n3. It also needs 9 minutes, so it loses 99 ÷ 9 = 11 liters every minute.\n4. So W = −11t + 99 fits.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "\"How much is there after 5 minutes?\" needs both numbers. \"How much does it change in 5 minutes?\" needs only the slope.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Say the slope in a sentence with \"every\" or \"for each\", and the y-intercept in a sentence with \"at the start\".",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Slope: the change for each 1 of x.\n- y-intercept: the value at x = 0.\n- The x for which y is 0 tells when something is used up.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -172,12 +218,58 @@
   "us": {
     "intro": [
       {
-        "heading": "Numbers with a meaning",
-        "text": "The slope tells how much y changes when x grows by 1. Its unit is the unit of y for each 1 of x. A negative slope means that y gets less. The y-intercept is the value for x = 0, the start. If you ask how much y changes, only the slope counts: multiply it by the change of x. The x for which y is 0 tells when something is used up or over. To compare two functions, compare the starts and the changes for one."
+        "heading": "What do the two numbers tell?",
+        "text": "A linear function in a story has two numbers with a meaning. In y = mx + b:\n- **The slope m** tells how much y changes when x grows by 1. Its unit is the unit of y for each 1 of x. If m is negative, y gets less.\n- **The y-intercept b** is the value of y for x = 0. That is the amount at the start."
       },
       {
-        "heading": "Example",
-        "text": "V = −700t + 9,100 is the water in a lake lock after t minutes. **700 of it flow out every minute**, 9,100 is the start, and after 13 minutes the lock is empty."
+        "heading": "Example 1: Name both meanings",
+        "text": "V = −20t + 260 is the water in a tank, in gallons, after t minutes. The slope tells that 20 gallons flow out every minute. The y-intercept tells that the tank holds 260 gallons at the start.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: Where is the zero?",
+        "text": "When is this tank empty? Then V is 0: 0 = −20t + 260. So 20t = 260 and t = 13. The tank is empty after 13 minutes. In a graph, this is the x-intercept.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: How much does it change?",
+        "text": "How much water flows out in 4 minutes? For a change, only the slope counts: 4 × 20 = 80 gallons. The start plays no part in it.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: Choose the unit",
+        "text": "T = −3.5k + 70 is the temperature in degrees at a height of k thousand feet. The slope means: for each thousand feet up, it gets 3.5 degrees colder. Its unit is degrees per thousand feet, not only degrees.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: Read the slope from a graph",
+        "text": "A line shows the savings of a class. It goes through (0, 40) and (6, 130). The change is 130 − 40 = 90 dollars in 6 weeks, and 90 ÷ 6 = 15. The slope means: the class saves $15 every week.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 6: Compare two functions",
+        "text": "Plan A costs C = 9n + 80 dollars for n visits, and Plan B costs C = 14n + 50 dollars. Plan B costs less at the start, because 50 is less than 80. But each visit costs more in Plan B, because 14 is greater than 9. Compare starts with starts and slopes with slopes.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 7: Two that end together",
+        "text": "W = −6t + 54 is the water in a barrel, in gallons, after t minutes. A second barrel holds 18 gallons more at the start, and both are empty at the same time. Which function fits the second barrel?\n1. The first barrel is empty after 54 ÷ 6 = 9 minutes.\n2. The second barrel starts with 54 + 18 = 72 gallons.\n3. It also needs 9 minutes, so it loses 72 ÷ 9 = 8 gallons every minute.\n4. So W = −8t + 72 fits.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "\"How much is there after 5 minutes?\" needs both numbers. \"How much does it change in 5 minutes?\" needs only the slope.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Say the slope in a sentence with \"every\" or \"for each\", and the y-intercept in a sentence with \"at the start\".",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Slope: the change for each 1 of x.\n- y-intercept: the value at x = 0.\n- The x for which y is 0 tells when something is used up.",
+        "kind": "sum"
       }
     ],
     "sets": [

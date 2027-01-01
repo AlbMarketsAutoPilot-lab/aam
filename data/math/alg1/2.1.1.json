@@ -6,12 +6,112 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Slope and y-intercept",
-      "text": "In y = mx + b, m is the slope and b is the y-intercept. The order of the two terms does not matter: the slope is always the number in front of x. If the line crosses the y-axis between two grid lines, take two points you can read exactly, find the slope, and calculate b. Moving a line up or down changes only b. Reflecting it across an axis changes the sign of the slope. The x-intercept is the x for which y is 0."
+      "heading": "Slope-intercept form",
+      "text": "Every line that is not vertical has an equation **y = mx + b**. It shows two things at once:\n- m is the **slope**. It is the change of y when x grows by 1.\n- b is the **y-intercept**. It is the y-value at x = 0, where the line crosses the y-axis.\nTo find the slope from two points, divide the change of y (the rise) by the change of x (the run)."
     },
     {
-      "heading": "Example",
-      "text": "The points (100, 700) and (400, 900): the rise is 200 and the run is 300, so the slope is 2/3. Then b = 700 − 200/3 = **1,900/3**."
+      "heading": "Example 1: Read the equation",
+      "text": "What are the slope and the y-intercept of y = −60 + 14x? The order of the two terms does not matter. The number in front of x is the slope, so m = 14. The number that stands alone is the y-intercept, b = −60. The signs belong to the numbers.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Read the graph",
+      "text": "Start on the y-axis: the line crosses it at −2, so b = −2. Now go to another point that you can read exactly, (4, 1). From (0, −2) to (4, 1), y changes by 3 and x by 4. So m = 3/4, and the equation is y = 3/4 x − 2.",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 3,
+        "pts": [],
+        "lns": [
+          {
+            "p": [
+              [
+                0,
+                -2
+              ],
+              [
+                4,
+                1
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Example 3: b is a fraction",
+      "text": "A line goes through (10, 70) and (40, 90). The rise is 20 and the run is 30, so the slope is 2/3. Put in the first point: 70 = 2/3 × 10 + b. That is 70 = 20/3 + b, so b = 210/3 − 20/3 = 190/3. Such a point is hard to read in a graph, but easy to calculate.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Move a line up or down",
+      "text": "y = 12x + 35 is moved 50 down. Every y-value gets 50 less: y = 12x + 35 − 50, so y = 12x − 15. The slope does not change, because the line keeps its direction.",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 3,
+        "pts": [],
+        "lns": [
+          {
+            "p": [
+              [
+                -3,
+                1
+              ],
+              [
+                0,
+                3
+              ]
+            ],
+            "n": "before"
+          },
+          {
+            "p": [
+              [
+                0,
+                -1
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            "n": "after"
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Example 5: Reflect a line",
+      "text": "Reflect y = 12x + 35 across the x-axis. Every y-value changes its sign: y = −12x − 35. Reflect it across the y-axis instead: now every x changes its sign, so y = −12x + 35. In both cases the slope changes its sign.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: The x-intercept",
+      "text": "Where does y = 15x − 120 cross the x-axis? There, y is 0: 0 = 15x − 120. So 15x = 120 and x = 8. The x-intercept is 8. Do not confuse it with the y-intercept, −120.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Move a line to the side, too",
+      "text": "The line y = 20x + 65 is moved 3 to the right and 15 up. What is its new equation?\n1. The slope stays 20.\n2. Take one point of the old line: (0, 65). It moves to (3, 80).\n3. Put this point into y = 20x + b: 80 = 60 + b, so b = 20.\n4. The new line is y = 20x + 20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A line that is moved 3 to the right does not get b + 3. Moving to the side changes b by 3 times the slope. The safe way is to move one point.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put the coordinates of a point of the line into your equation. Both sides must be equal.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- y = mx + b: slope m, y-intercept b.\n- Slope = change of y divided by change of x.\n- A move keeps the slope. A reflection across an axis changes its sign.",
+      "kind": "sum"
     }
   ],
   "sets": [

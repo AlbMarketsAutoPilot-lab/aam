@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "What stays the same?",
-      "text": "On a horizontal line, y stays the same: its equation is y = a number, and its slope is 0. On a vertical line, x stays the same: its equation is x = a number, and its slope is undefined. So look at the coordinates of two points and find the one that does not change. A line perpendicular to a horizontal line is vertical. The mirror line between two points lies in the middle between them."
+      "text": "To find the equation of a horizontal or a vertical line, look at its points and ask: which coordinate is always the same?\n- All y-coordinates are the same: the line is **horizontal**. Its equation is y = a number, and its slope is **0**.\n- All x-coordinates are the same: the line is **vertical**. Its equation is x = a number, and its slope is **undefined**."
     },
     {
-      "heading": "Example",
-      "text": "(700, 100) and (700, 900) have the same x-coordinate, so the line is **x = 700**. It is vertical."
+      "heading": "Example 1: Two points",
+      "text": "A line goes through (70, 15) and (70, 95). The x-coordinate does not change. So the line is vertical, and its equation is x = 70.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Two other points",
+      "text": "A line goes through (−30, 45) and (60, 45). Now the y-coordinate does not change. So y = 45, and the line is horizontal.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Why 0 and why undefined?",
+      "text": "For (−30, 45) and (60, 45), the slope is 0/90 = 0. For (70, 15) and (70, 95), it would be 80/0. You cannot divide by 0, so the slope is undefined.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Parallel and perpendicular",
+      "text": "What is the equation of the line through (20, 35) that is perpendicular to y = −60? The line y = −60 is horizontal, so the other one is vertical. Its points have the x-coordinate 20. So it is x = 20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The line in the middle",
+      "text": "Which line reflects the point (10, 50) onto (10, 90)? The two points lie above each other, so the mirror line is horizontal. It lies in the middle: (50 + 90) ÷ 2 = 70. So it is y = 70.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A side of a rectangle",
+      "text": "Three corners of a rectangle are (11, 20), (45, 20) and (45, 60), and its sides are parallel to the axes. The fourth corner is (11, 60). So the left side is on x = 11, and the upper side is on y = 60.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Cut a rectangle",
+      "text": "The lines x = 20, x = 80, y = 10 and y = 50 make a rectangle. A vertical line cuts it, and the left part is 3 times as large as the right part. What is its equation?\n1. The rectangle is 80 − 20 = 60 wide.\n2. Both parts have the same height, so only the widths count: 3 shares and 1 share make 4 shares. One share is 60 ÷ 4 = 15.\n3. The left part is 3 × 15 = 45 wide. Start at x = 20: 20 + 45 = 65.\n4. The equation is x = 65.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The equation of a vertical line starts with x, not with y. Look at the coordinate that stays the same, not at the direction.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put both points into your equation. They must both fit.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Same y: y = a number, slope 0.\n- Same x: x = a number, slope undefined.",
+      "kind": "sum"
     }
   ],
   "sets": [

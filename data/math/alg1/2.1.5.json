@@ -6,12 +6,102 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Compare two columns",
-      "text": "The points of a table are on one line if the change of y divided by the change of x is always the same. This number is the slope. Read the letters of the rows first: y may stand in the first row. With decimals, subtract carefully. If one column does not fit, find the three that fit together. A letter such as k in the first row is no problem: from k to k + 5, x grows by 5."
+      "heading": "Is it a line?",
+      "text": "The points of a table are on one line if the **slope** between any two of them is the same. The slope is the change of y divided by the change of x.\nIf the steps in the x-row are equal, the steps in the y-row must be equal, too. If the x-steps are not equal, compare the quotients."
     },
     {
-      "heading": "Example",
-      "text": "From x = 200 to x = 500, y falls from 990 to 390. The change of y is −600, and the change of x is 300. The slope is **−600/300**, which is −2."
+      "heading": "Example 1: Read two columns",
+      "text": "Take two columns: (20, 70) and (50, 160). The change of y is 160 − 70 = 90, and the change of x is 50 − 20 = 30. The slope is 90 ÷ 30 = 3.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: y falls",
+      "text": "From x = 20 to x = 50, y falls from 190 to 40. The change of y is 40 − 190 = −150, so the slope is −150 ÷ 30 = −5. Keep the same order in both subtractions.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Steps of different sizes",
+      "text": "The points are (0, 11), (2, 25) and (7, 60). The y-steps are 14 and 35, and the x-steps are 2 and 5. 14 ÷ 2 = 7 and 35 ÷ 5 = 7. The quotients are equal, so the points are on one line.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A column that does not fit",
+      "text": "In the table, the steps in the x-row are all 3. The steps in the y-row are 12, 15 and 9. Without the third column, from 23 to 47, y changes by 24 in two steps, and that is 12 for each. So the third y-value must be 35, not 38.",
+      "kind": "example",
+      "pic": {
+        "kind": "rtab",
+        "heads": [
+          "x",
+          "y"
+        ],
+        "rows": [
+          [
+            "2",
+            "5",
+            "8",
+            "11"
+          ],
+          [
+            "11",
+            "23",
+            "38",
+            "47"
+          ]
+        ],
+        "xy": true
+      }
+    },
+    {
+      "heading": "Example 5: y is in the first row",
+      "text": "Look at the letters before you start. If y stands in the first row, the change of the **first** row goes on top. For (x, y) = (15, 40) and (35, 50), the slope is 10/20 = 1/2, not 2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A letter in the table",
+      "text": "The points are (k, 13) and (k + 6, 43). The change of x is (k + 6) − k = 6, for every k. The change of y is 30. The slope is 30 ÷ 6 = 5.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Two missing numbers",
+      "text": "All points of this table are on one line. What is a + b?\n1. Two columns are complete: (−20, 15) and (20, 35). The slope is 20/40 = 1/2.\n2. For x = 30: from x = 20, x grows by 10, so y grows by 5. So a = 40.\n3. For y = −5: from y = 15, y falls by 20. Divide by the slope: x falls by 40. So b = −60.\n4. a + b = 40 − 60 = −20.",
+      "kind": "example",
+      "pic": {
+        "kind": "rtab",
+        "heads": [
+          "x",
+          "y"
+        ],
+        "rows": [
+          [
+            "b",
+            "−20",
+            "20",
+            "30"
+          ],
+          [
+            "−5",
+            "15",
+            "35",
+            "a"
+          ]
+        ],
+        "xy": true
+      }
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not simply go on with the last step. First look if the steps in the x-row are equal.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Calculate the slope once more from two other columns. It must be the same number.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Slope = change of y divided by change of x.\n- From the slope to a missing y: multiply. To a missing x: divide.",
+      "kind": "sum"
     }
   ],
   "sets": [

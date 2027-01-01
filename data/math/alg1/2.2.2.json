@@ -6,12 +6,78 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Put in the point",
-      "text": "To write an equation in point-slope form, you need the slope and one point. Subtract the y-coordinate from y and the x-coordinate from x. Subtracting a negative number means adding. From two points, find the slope first, and then take either point. In a story, the point is a time with its value, and the slope is the change for each one. For y = mx + b, multiply out and bring the number to the right side."
+      "heading": "Write an equation in point-slope form",
+      "text": "You need the slope m and one point (a, b). Then the equation is\ny − b = m(x − a)\nPut in the coordinates with their signs. Subtracting a negative number means adding."
     },
     {
-      "heading": "Example",
-      "text": "The slope 30 and the point (200, −500): **y + 500 = 30(x − 200)**."
+      "heading": "Example 1: Slope and a point",
+      "text": "The slope is 30, and the point is (20, 50). The equation is y − 50 = 30(x − 20).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Negative coordinates",
+      "text": "The slope is −11, and the point is (−40, −25). Then y − (−25) = −11(x − (−40)). Write it in a shorter way: y + 25 = −11(x + 40).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Two points",
+      "text": "A line goes through (30, 20) and (34, 72). The slope is 52/4 = 13. Now take either point: y − 20 = 13(x − 30) or y − 72 = 13(x − 34). Both equations are right. They show the same line.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A story",
+      "text": "A tree is 260 cm tall in the year 11 of a list, and it grows 24 cm every year. The point is (11, 260) and the slope is 24. So h − 260 = 24(t − 11). You do not need the height in the year 0.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Go on to y = mx + b",
+      "text": "y − 50 = 30(x − 20). Multiply out: y − 50 = 30x − 600. Add 50 on both sides: y = 30x − 550.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: From a graph",
+      "text": "The line goes through (−3, 2) and (1, −1). The slope is −3/4. With the first point, the equation is y − 2 = −3/4 (x + 3). You do not need the y-intercept, and here it would be a fraction.",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 3,
+        "pts": [],
+        "lns": [
+          {
+            "p": [
+              [
+                -3,
+                2
+              ],
+              [
+                1,
+                -1
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Example 7: The point on the x-axis",
+      "text": "A line goes through (12, 30) and (16, 50). Write its equation in point-slope form with the point where it meets the x-axis.\n1. The slope is 20/4 = 5.\n2. On the x-axis, y is 0. From (12, 30), y must change by −30. So x changes by −30 ÷ 5 = −6.\n3. The point is (6, 0).\n4. The equation is y − 0 = 5(x − 6), or shorter: y = 5(x − 6).",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not mix the two points: a and b must belong to the **same** point.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put the other point into your equation. It must fit, too.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- First the slope, then one point.\n- y stands with the y-coordinate, and x with the x-coordinate.\n- If the point is on the x-axis, only y stands on the left.",
+      "kind": "sum"
     }
   ],
   "sets": [

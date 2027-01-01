@@ -6,12 +6,58 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Write the slope with k",
-      "text": "Put the coordinates into the slope: the change of y over the change of x. Keep the same order above and below. Then set this fraction equal to the slope you know, multiply by the denominator, and solve for k. On a horizontal line, the two y-coordinates are equal. On a vertical line, the two x-coordinates are equal. With three points on one line, find the slope from the two points without k."
+      "heading": "A missing coordinate",
+      "text": "You know the slope of a line and two of its points, but one coordinate is missing. Call it k. Put everything into the slope formula, and you get an equation for k:\nslope = (change of y)/(change of x)\nKeep the same order above and below: if you start with the second point above, start with it below, too."
     },
     {
-      "heading": "Example",
-      "text": "(100, k) and (300, 900) with the slope 4: the change of x is 200, so the change of y is 800. So **k = 100**."
+      "heading": "Example 1: k is a y-coordinate",
+      "text": "The slope through (10, k) and (30, 90) is 4. The change of x is 30 − 10 = 20. So the change of y is 4 × 20 = 80. Then 90 − k = 80, and k = 10.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: k is an x-coordinate",
+      "text": "The slope through (k, 15) and (40, 75) is 3. The change of y is 75 − 15 = 60, so the change of x is 60 ÷ 3 = 20. Then 40 − k = 20 and k = 20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The slope is a fraction",
+      "text": "The slope through (11, 30) and (k, 50) is 2/7. The change of y is 20, and 20 ÷ 2/7 = 20 × 7/2 = 70. So x grows by 70: k = 81.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A negative slope",
+      "text": "The slope through (−30, k) and (20, −60) is −2. The change of x is 20 − (−30) = 50, so y changes by −100. Then −60 − k = −100, and k = 40. From 40 down to −60, y really falls.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Horizontal or vertical",
+      "text": "For which k is the line through (17, k) and (28, 45) horizontal? Then y does not change, so k = 45. For which k is the line through (k, 17) and (28, 45) vertical? Then x does not change, so k = 28.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Three points on one line",
+      "text": "(10, 20), (30, 60) and (k, 110) are on one line. First use the two complete points: the slope is 40/20 = 2. Then from (30, 60), y grows by 50, so x grows by 25. So k = 55.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Two missing coordinates",
+      "text": "The points (50, a), (20, 11) and (b, −19) are on a line with the slope −2/3. What is a + b?\n1. Start at (20, 11), the point with both coordinates.\n2. To x = 50, x changes by 30. So y changes by −2/3 × 30 = −20: a = −9.\n3. To y = −19, y changes by −30. So x changes by −30 ÷ (−2/3) = 45: b = 65.\n4. a + b = −9 + 65 = 56.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "For a missing y, **multiply** the change of x by the slope. For a missing x, **divide** the change of y by the slope.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put your k into the point and calculate the slope again. It must be the given one.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Write the slope with k, and solve the equation.\n- Equal y-values: horizontal. Equal x-values: vertical.",
+      "kind": "sum"
     }
   ],
   "sets": [

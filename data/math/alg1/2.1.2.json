@@ -6,12 +6,58 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "What changes, and what comes once?",
-      "text": "Look for the change for each one: it is the slope and belongs to the letter. The amount that comes only once is the start. If a change is given for several hours or pieces, divide first. If two amounts are paid for each one, add them. If the units do not fit, convert first: a change per second is 60 times as large per minute. From two readings, find the slope, and then go back to 0."
+      "heading": "A story with a start and a change",
+      "text": "Many stories have an amount at the **start** and a **change** that is the same for every hour, every piece or every mile. Such a story is a linear equation, y = mx + b:\n- The start is b. It comes only once.\n- The change for one is the slope m. It belongs to the letter.\nIf the amount gets less, the slope is negative."
     },
     {
-      "heading": "Example",
-      "text": "A machine makes 800 parts in 5 hours and has 7,000 parts at the start. The change is 160 for one hour, so **P = 160h + 7,000**."
+      "heading": "Example 1: Start and change",
+      "text": "A plant is 31 cm tall and grows 3 cm every week. Its height after w weeks is H = 3w + 31. The 3 counts for each week, and the 31 only once.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: The amount gets less",
+      "text": "A tank holds 900 liters of water, and 45 liters flow out every minute. After t minutes, V = −45t + 900. The minus sign says that the amount falls.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The change is given for several hours",
+      "text": "24 cm of snow lie on a field, and 7 cm melt every 3 hours. In one hour it is 7/3 cm. So the height after h hours is S = −7/3 h + 24. Divide the change by the time, not the time by the change.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Two amounts for each one",
+      "text": "A gym costs $110 to join. A month costs $43, and a locker costs $6 more a month. Each month costs 43 + 6 = 49 dollars. So the cost of m months is C = 49m + 110.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Units that do not fit",
+      "text": "An elevator starts at a height of 20 m and climbs 3 m every second. What is its height after t minutes? A minute has 60 seconds, so it climbs 3 × 60 = 180 m in a minute: h = 180t + 20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Two readings",
+      "text": "After 4 days a well is 39 m deep, and after 9 days it is 54 m deep. In 5 days it gets 54 − 39 = 15 m deeper, so in one day 3 m. Go back 4 days to the start: 39 − 12 = 27. So D = 3t + 27.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Back to a time of the clock",
+      "text": "Snow melts at a steady rate. At 1:10 it is 75 cm deep, and at 1:40 it is 66 cm deep. At what time is it 51 cm deep?\n1. In 30 minutes it falls by 75 − 66 = 9 cm. So it falls by 3 cm in 10 minutes.\n2. From 1:10 on, it must fall by 75 − 51 = 24 cm.\n3. That takes 24 ÷ 3 × 10 = 80 minutes. And 80 minutes after 1:10 it is **2:30**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The value of the first reading is the start only if the time is 0. In Example 6, 39 is the depth after 4 days, not at the start.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put 0 into your equation: you must get the start. Then put in 1: it must have changed once.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Slope: the change for one. y-intercept: the start.\n- Convert the units first, and divide if the change is given for several.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -149,12 +195,58 @@
   "us": {
     "intro": [
       {
-        "heading": "What changes, and what comes once?",
-        "text": "Look for the change for each one: it is the slope and belongs to the letter. The amount that comes only once is the start. If a change is given for several hours or pieces, divide first. If two amounts are paid for each one, add them. If the units do not fit, convert first: a change per second is 60 times as large per minute. From two readings, find the slope, and then go back to 0."
+        "heading": "A story with a start and a change",
+        "text": "Many stories have an amount at the **start** and a **change** that is the same for every hour, every piece or every mile. Such a story is a linear equation, y = mx + b:\n- The start is b. It comes only once.\n- The change for one is the slope m. It belongs to the letter.\nIf the amount gets less, the slope is negative."
       },
       {
-        "heading": "Example",
-        "text": "A machine makes 800 parts in 5 hours and has 7,000 parts at the start. The change is 160 for one hour, so **P = 160h + 7,000**."
+        "heading": "Example 1: Start and change",
+        "text": "A plant is 13 in. tall and grows 2 in. every week. Its height after w weeks is H = 2w + 13. The 2 counts for each week, and the 13 only once.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: The amount gets less",
+        "text": "A tank holds 700 gallons of water, and 35 gallons flow out every minute. After t minutes, V = −35t + 700. The minus sign says that the amount falls.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: The change is given for several hours",
+        "text": "9 in. of snow lie on a field, and 2 in. melt every 3 hours. In one hour it is 2/3 in. So the height after h hours is S = −2/3 h + 9. Divide the change by the time, not the time by the change.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: Two amounts for each one",
+        "text": "A gym costs $110 to join. A month costs $43, and a locker costs $6 more a month. Each month costs 43 + 6 = 49 dollars. So the cost of m months is C = 49m + 110.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: Units that do not fit",
+        "text": "An elevator starts at a height of 60 ft and climbs 11 ft every second. What is its height after t minutes? A minute has 60 seconds, so it climbs 11 × 60 = 660 ft in a minute: h = 660t + 60.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 6: Two readings",
+        "text": "After 4 days a well is 130 ft deep, and after 9 days it is 165 ft deep. In 5 days it gets 165 − 130 = 35 ft deeper, so in one day 7 ft. Go back 4 days to the start: 130 − 28 = 102. So D = 7t + 102.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 7: Back to a time of the clock",
+        "text": "Snow melts at a steady rate. At 1:10 it is 40 in. deep, and at 1:40 it is 34 in. deep. At what time is it 26 in. deep?\n1. In 30 minutes it falls by 40 − 34 = 6 in. So it falls by 1 in. in 5 minutes.\n2. From 1:10 on, it must fall by 40 − 26 = 14 in.\n3. That takes 14 × 5 = 70 minutes. And 70 minutes after 1:10 it is **2:20**.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "The value of the first reading is the start only if the time is 0. In Example 6, 130 is the depth after 4 days, not at the start.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Put 0 into your equation: you must get the start. Then put in 1: it must have changed once.",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Slope: the change for one. y-intercept: the start.\n- Convert the units first, and divide if the change is given for several.",
+        "kind": "sum"
       }
     ],
     "sets": [

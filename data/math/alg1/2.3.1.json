@@ -6,12 +6,58 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Put in 0",
-      "text": "In standard form, Ax + By = C, the intercepts are easy to find. On the x-axis, y is 0: put in 0 for y and solve for x. On the y-axis, x is 0: put in 0 for x and solve for y. The numbers in front of x and y are not the intercepts themselves. An intercept can be a fraction. In a story, an intercept tells what happens if there is nothing of the other kind."
+      "heading": "Standard form",
+      "text": "Many lines are written as **Ax + By = C**, with both letters on the left side. This is the standard form. Its intercepts are easy to find:\n- On the x-axis, y is 0. Put in 0 for y and solve for x: that is the x-intercept.\n- On the y-axis, x is 0. Put in 0 for x and solve for y: that is the y-intercept."
     },
     {
-      "heading": "Example",
-      "text": "700x − 200y = 2,800: for y = 0, 700x = 2,800, so the x-intercept is 4. For x = 0, −200y = 2,800, so the y-intercept is **−14**."
+      "heading": "Example 1: Both intercepts",
+      "text": "70x − 20y = 280. For y = 0, 70x = 280, so x = 4. For x = 0, −20y = 280, so y = −14. The line goes through (4, 0) and (0, −14).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: The numbers in front are not the intercepts",
+      "text": "In 30x + 50y = 600, the x-intercept is not 30. It is 600 ÷ 30 = 20. The y-intercept is 600 ÷ 50 = 12. The larger number in front belongs to the smaller intercept.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A fraction",
+      "text": "40x − 90y = 60. For y = 0, x = 60/40 = 3/2. For x = 0, y = −60/90 = −2/3. Intercepts can be fractions.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A story",
+      "text": "Chairs cost $20 and tables cost $70. Together they cost $840: 20c + 70t = 840. For t = 0, c = 42. That means: without any table, the money is enough for 42 chairs. For c = 0, t = 12.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: From an intercept back to the equation",
+      "text": "The x-intercept of 15x + By = 90 is easy: x = 6. Its y-intercept is 10. What is B? Put in (0, 10): B × 10 = 90, so B = 9.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A line through the origin",
+      "text": "30x + 70y = 0. For y = 0, x is 0. For x = 0, y is 0. Both intercepts are 0, and the two points are the same one. To draw the line, you need another point, such as (7, −3).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: A triangle with the axes",
+      "text": "20x + 30y = c, and c is greater than 0. The line makes a triangle with the two axes, and its area is 300 square units. What is c?\n1. The intercepts are c/20 and c/30. They are the base and the height of the triangle.\n2. The area is half of their product: c²/1,200 = 300.\n3. So c² = 360,000, and c = 600.\n4. Check: the intercepts are 30 and 20, and half of 30 × 20 = 600 is 300.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "For the **x**-intercept, **y** is 0. Many mistakes come from mixing up the two.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put the point (x, 0) into the equation: the left side must be C.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- x-intercept: C ÷ A. y-intercept: C ÷ B.\n- In a story, an intercept tells what happens without the other kind.",
+      "kind": "sum"
     }
   ],
   "sets": [

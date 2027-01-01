@@ -7,11 +7,91 @@
   "intro": [
     {
       "heading": "First the slope, then the point",
-      "text": "Find the slope of the given line: solve its equation for y, or use two points. For a parallel line, keep this slope. For a perpendicular line, turn it upside down and change its sign. Then put the new slope and the given point into y = mx + b and solve for b. The perpendicular bisector of a segment goes through its middle. In standard form, a parallel line keeps the numbers in front of x and y."
+      "text": "You look for a line through a given point that is parallel or perpendicular to another line.\n1. Find the slope of the given line. Solve its equation for y, if you must.\n2. Parallel: keep this slope. Perpendicular: turn it upside down and change its sign.\n3. Put the new slope and the point into y = mx + b and solve for b."
     },
     {
-      "heading": "Example",
-      "text": "Perpendicular to y = 1/50 x + 3 through (10, 100): the slope is −50, and 100 = −500 + b. So **y = −50x + 600**."
+      "heading": "Example 1: A parallel line",
+      "text": "Parallel to y = 15x + 40 through (10, 80). The slope is 15. Then 80 = 150 + b, so b = −70. The line is y = 15x − 70.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A perpendicular line",
+      "text": "Perpendicular to y = 1/15 x + 3 through (10, 80). The slope is −15. Then 80 = −150 + b, so b = 230. The line is y = −15x + 230.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Solve for y first",
+      "text": "Parallel to 40x − 2y = 70 through (5, 30). Solve: −2y = −40x + 70, so y = 20x − 35. The slope is 20. Then 30 = 100 + b and b = −70. The line is y = 20x − 70.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: The perpendicular line in the graph",
+      "text": "The line goes through (0, −1) and (4, 1), so its slope is 1/2. The perpendicular line through (1, 2) has the slope −2. Then 2 = −2 + b, so b = 4: y = −2x + 4.",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 3,
+        "pts": [],
+        "lns": [
+          {
+            "p": [
+              [
+                0,
+                -1
+              ],
+              [
+                4,
+                1
+              ]
+            ],
+            "n": "given"
+          },
+          {
+            "p": [
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            "n": "new"
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Example 5: The perpendicular bisector",
+      "text": "Find the perpendicular bisector of the segment from (10, 20) to (50, 40). It goes through the middle of the segment, (30, 30). The slope of the segment is 20/40 = 1/2, so the bisector has the slope −2. Then 30 = −60 + b, so y = −2x + 90.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: In standard form",
+      "text": "Parallel to 30x + 70y = 400 through (20, 10). A parallel line keeps the numbers in front of x and y. Only the right side changes: 30 × 20 + 70 × 10 = 1,300. So 30x + 70y = 1,300.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Where do they meet?",
+      "text": "A line goes through (10, 70) and is perpendicular to y = 1/3 x + 20. At which point do the two lines meet?\n1. The perpendicular slope is −3.\n2. 70 = −30 + b, so the second line is y = −3x + 100.\n3. Set the right sides equal: 1/3 x + 20 = −3x + 100. So 10/3 x = 80, and x = 24.\n4. Put it in: y = −72 + 100 = 28. The point is (24, 28). Check in the first line: 8 + 20 = 28.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not keep the old y-intercept. The new line goes through another point, so b must be calculated again.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Two things must be right: the slope, and the given point makes your equation true.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Parallel: the same slope and a new b.\n- Perpendicular: the turned slope with the other sign, and a new b.",
+      "kind": "sum"
     }
   ],
   "sets": [

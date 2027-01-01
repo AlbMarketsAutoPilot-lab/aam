@@ -6,12 +6,58 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "A point and a slope",
-      "text": "The equation y − b = m(x − a) is the point-slope form. It shows the slope m and the point (a, b) at once. Because the coordinates are subtracted, the signs in the equation are the opposite ones: x + 5 means that the x-coordinate is −5. One line has many equations in this form, one for each of its points. To compare them, solve them for y. For the y-intercept, put in 0 for x."
+      "heading": "Point-slope form",
+      "text": "The equation **y − b = m(x − a)** is the point-slope form of a line. It shows two things at once:\n- m is the slope.\n- (a, b) is a point of the line.\nWhy? For x = a and y = b, both sides are 0. So the point (a, b) is on the line."
     },
     {
-      "heading": "Example",
-      "text": "y − 700 = 1/50 (x + 300) has the slope 1/50 and goes through **(−300, 700)**."
+      "heading": "Example 1: Read slope and point",
+      "text": "y − 70 = 12(x − 30). The slope is 12, and the point is (30, 70). In the equation the x-coordinate stands in the parentheses, and the y-coordinate stands next to y.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Look at the signs",
+      "text": "y + 45 = −16(x + 20). The form has minus signs. So write y − (−45) = −16(x − (−20)). The point is (−20, −45). The signs in the equation are the opposite ones.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Go on from the point",
+      "text": "Find another point of y − 70 = 12(x − 30). Start at (30, 70). If x grows by 1, y grows by 12. So (31, 82) is on the line, too.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: The y-intercept",
+      "text": "Where does y − 15 = 4(x + 20) cross the y-axis? Put in 0 for x: y − 15 = 4 × 20 = 80. So y = 95. The y-intercept is 95, not 15.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Two equations, one line",
+      "text": "Are y − 50 = 3(x − 10) and y − 80 = 3(x − 20) the same line? Solve both for y. The first one: y = 3x − 30 + 50 = 3x + 20. The second one: y = 3x − 60 + 80 = 3x + 20. It is the same line. Each of its points gives one such equation.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Is a point on the line?",
+      "text": "Is (40, 100) on y + 20 = 4(x − 10)? Put it in. Left: 100 + 20 = 120. Right: 4 × 30 = 120. Both sides are equal, so the point is on the line.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Two equal coordinates",
+      "text": "On the line y − 41 = 11(x − 21), one point has two equal coordinates. Which number are they?\n1. If both coordinates are equal, y is the same number as x. Write x for y: x − 41 = 11(x − 21).\n2. Multiply out: x − 41 = 11x − 231.\n3. Bring x to one side: 190 = 10x, so x = 19.\n4. Check with the point (19, 19): 19 − 41 = −22 and 11 × (−2) = −22.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "x + 5 in the parentheses means that the x-coordinate is −5, because x + 5 is 0 for x = −5.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put the point into the equation. Both sides must be 0.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- y − b = m(x − a): slope m, point (a, b).\n- Put in 0 for x to get the y-intercept.",
+      "kind": "sum"
     }
   ],
   "sets": [

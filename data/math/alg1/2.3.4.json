@@ -6,12 +6,58 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Both letters on one side",
-      "text": "Standard form is Ax + By = C, and A, B and C are integers. We write A as a positive number. If there are fractions, multiply every term by a common denominator first. If there are parentheses, multiply them out. Then bring x and y to the left side and the number to the right side. In a story with two kinds of things, each kind gives one term, and C is the total."
+      "heading": "The rules of standard form",
+      "text": "The standard form of a line is Ax + By = C. We write it with these rules:\n- A, B and C are integers, so there are no fractions.\n- A is positive.\n- A, B and C have no common factor but 1."
     },
     {
-      "heading": "Example",
-      "text": "y = 7/100 x − 3: times 100, it is 100y = 7x − 300. So the standard form is **7x − 100y = 300**."
+      "heading": "Example 1: Bring x to the left",
+      "text": "y = −40x + 90. Add 40x on both sides: 40x + y = 90. All rules are kept, so this is the standard form.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A must be positive",
+      "text": "y = 15x − 80. Subtract 15x: −15x + y = −80. Now A is negative. Multiply every term by −1: 15x − y = 80. All three signs change.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A fraction",
+      "text": "y = 7/10 x − 3. Multiply **every** term by 10: 10y = 7x − 30. Then −7x + 10y = −30, and with a positive A it is 7x − 10y = 30.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Two fractions",
+      "text": "y = 1/20 x + 3/50. The smallest common denominator is 100. Multiply by it: 100y = 5x + 6. So 5x − 100y = −6.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: From point-slope form",
+      "text": "y − 12 = 30(x + 2). Multiply out: y − 12 = 30x + 60. Bring the letters to the left and the numbers to the right: −30x + y = 72. So 30x − y = −72.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A story with two kinds",
+      "text": "Small boxes hold 12 eggs and large boxes hold 30 eggs. All boxes together hold 540 eggs. With s small and g large boxes: 12s + 30g = 540. Each kind gives one term, and C is the total. Divide by the common factor 6: 2s + 5g = 90.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: From two points to one sum",
+      "text": "The line through (10, 20) and (30, 50) is written in standard form. What is A + B + C?\n1. The slope is 30/20 = 3/2.\n2. Put in the first point: 20 = 15 + b, so b = 5. The line is y = 3/2 x + 5.\n3. Multiply by 2: 2y = 3x + 10. So 3x − 2y = −10.\n4. Check the rules: A is positive, and 3, 2 and 10 have no common factor but 1.\n5. A + B + C = 3 − 2 − 10 = −9.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "When you multiply an equation by a number, multiply every term, also the number without a letter.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put a point of the line into the standard form. Both sides must be equal.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- No fractions, no common factor, and A is positive.\n- To change the sign of A, change all three signs.",
+      "kind": "sum"
     }
   ],
   "sets": [
