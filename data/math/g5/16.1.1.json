@@ -6,12 +6,108 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "The 3 angles make 180°",
-      "text": "Name a triangle by its largest angle. Acute: every angle is smaller than 90°. Right: one angle is exactly 90°. Obtuse: one angle is larger than 90°. The 3 angles of every triangle add up to 180°, so two angles tell you the third. When angles are given as \"times as large\", count equal parts and share 180° among them. On a grid, compare a corner with a square corner: two sides make one when their moves trade places and one turns around, such as right 8, up 7 and left 7, up 8."
+      "heading": "The three angles make 180°",
+      "text": "Name a triangle by its largest angle.\n- Acute: all three angles are smaller than 90°.\n- Right: one angle is exactly 90°.\n- Obtuse: one angle is larger than 90°.\nAll three angles together are always 180°.",
+      "pic": {
+        "kind": "geoMany",
+        "items": [
+          {
+            "pts": [
+              [
+                0,
+                0
+              ],
+              [
+                4,
+                0
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            "c": 0,
+            "rt": true
+          },
+          {
+            "pts": [
+              [
+                0,
+                0
+              ],
+              [
+                4,
+                0
+              ],
+              [
+                0,
+                3
+              ]
+            ],
+            "c": 1,
+            "rt": true
+          },
+          {
+            "pts": [
+              [
+                1,
+                0
+              ],
+              [
+                3,
+                0
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "c": 2,
+            "rt": true
+          }
+        ],
+        "letters": true
+      }
     },
     {
-      "heading": "Example",
-      "text": "Two angles are 12° and 11°. Together they make 23°, so 157° is left for the third angle. That is more than 90°: the triangle is obtuse."
+      "heading": "Example 1: The third angle",
+      "text": "Two angles are 100° and 13°. Together: 113°. The third one is 180 − 113 = **67** degrees. The largest angle is 100°, so the triangle is obtuse.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Do not stop at two angles",
+      "text": "Two angles are 11° and 13°. Both are small. Is the triangle acute? No! The third one is 180 − 24 = **156** degrees. It is obtuse.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Equal parts",
+      "text": "The second angle is 2 times the first, and the third is 3 times the first. 1 + 2 + 3 = 6 equal parts make 180°. One part is 180 ÷ 6 = 30°. The angles are 30°, 60°, and 90°: a right triangle.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A right angle on the grid",
+      "text": "From A, one side goes 3 right and 1 up. The other side goes 1 left and 3 up. The same two numbers trade places, and one of them turns around. That makes a square corner.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: How much larger?",
+      "text": "One angle is 13°. One of the other two is 11° larger than the other one. How large are they?\n1. Together they have 180 − 13 = 167 degrees.\n2. Take the 11 away: 167 − 11 = 156. Now both are equal.\n3. 156 ÷ 2 = **78** degrees: that is the smaller one.\n4. 78 + 11 = **89** degrees: that is the larger one.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Half of 167 is not one of the angles. They are not equal.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Add all three angles: 13 + 78 + 89 = 180. That is right.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- The three angles make 180°.\n- The largest angle gives the name.\n- Take the difference away first, and then share.",
+      "kind": "sum"
     }
   ],
   "sets": [

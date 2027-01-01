@@ -7,11 +7,164 @@
   "intro": [
     {
       "heading": "One shape, many names",
-      "text": "Start at the top and go down: every shape with 4 sides is a quadrilateral. With exactly 1 pair of parallel sides, it is a trapezoid, and no other name fits. With 2 pairs, it is a parallelogram. With 4 right angles, it is a rectangle too. With 4 equal sides, it is a rhombus too. With both, it is a square, and all 5 names fit. In a parallelogram, opposite sides are equal, and one right angle makes all 4 right. Two shapes share the names that are on both lists."
+      "text": "Start at the top and go down. Write every name that fits.\n- A trapezoid: quadrilateral, trapezoid. That is all.\n- A parallelogram: quadrilateral, parallelogram.\n- A rectangle: quadrilateral, parallelogram, rectangle.\n- A rhombus: quadrilateral, parallelogram, rhombus.\n- A square: quadrilateral, parallelogram, rectangle, rhombus, square.",
+      "pic": {
+        "kind": "geoMany",
+        "items": [
+          {
+            "pts": [
+              [
+                0,
+                0
+              ],
+              [
+                4,
+                0
+              ],
+              [
+                3,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "c": 0,
+            "ticks": true,
+            "rt": true
+          },
+          {
+            "pts": [
+              [
+                0,
+                0
+              ],
+              [
+                3,
+                0
+              ],
+              [
+                4,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "c": 1,
+            "ticks": true,
+            "rt": true
+          },
+          {
+            "pts": [
+              [
+                0,
+                0
+              ],
+              [
+                4,
+                0
+              ],
+              [
+                4,
+                2
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "c": 2,
+            "ticks": true,
+            "rt": true
+          },
+          {
+            "pts": [
+              [
+                2,
+                0
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "c": 3,
+            "ticks": true,
+            "rt": true
+          },
+          {
+            "pts": [
+              [
+                0,
+                0
+              ],
+              [
+                3,
+                0
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                0,
+                3
+              ]
+            ],
+            "c": 4,
+            "ticks": true,
+            "rt": true
+          }
+        ],
+        "letters": true,
+        "grid": true
+      }
     },
     {
-      "heading": "Example",
-      "text": "What can we call a square tile? Quadrilateral, parallelogram, rectangle, rhombus, and square. When you count the rectangles in a box, count the squares too."
+      "heading": "Example 1: Why does a square have so many names?",
+      "text": "It has 2 pairs of parallel sides, so it is a parallelogram. It has 4 right angles, so it is a rectangle. It has 4 equal sides, so it is a rhombus.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Names that two shapes share",
+      "text": "A rectangle and a rhombus that are not squares: both are quadrilaterals and parallelograms. They share nothing more.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: How many are rectangles?",
+      "text": "In a box there are 31 squares, 40 other rectangles, and 50 trapezoids. The squares count: 31 + 40 = **71** rectangles.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Count all the names",
+      "text": "Ben has 13 squares and 20 trapezoids. He writes every name on each shape. How many names does he write?\n1. A square has 5 names: 13 × 5 = 65.\n2. A trapezoid has 2 names: 20 × 2 = 40.\n3. Together: 65 + 40 = **105** names.\nSo first ask how many names one shape of each kind has. Then multiply.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A trapezoid has exactly 1 pair of parallel sides. So it is never a parallelogram, and a parallelogram is never a trapezoid.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Did you write \"quadrilateral\"? Every shape with 4 sides has this name. It is easy to forget.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Go down from the top, and write every name on your way.\n- A square has all the names but one.\n- The names above fit all the shapes below.",
+      "kind": "sum"
     }
   ],
   "sets": [

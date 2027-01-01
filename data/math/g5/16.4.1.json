@@ -7,11 +7,146 @@
   "intro": [
     {
       "heading": "Say it and prove it",
-      "text": "An argument needs a reason that is always enough. To prove a name, show what the name needs: 2 pairs of parallel sides for a parallelogram, 4 right angles for a rectangle, 4 equal sides for a rhombus, both for a square. A fact that other shapes have too is not enough. To prove that a sentence is wrong, find one shape that breaks it. Relationships also help you work: if a shape is a rectangle and a rhombus, it is a square, and its area is side times side. When groups share squares, count the squares only once."
+      "text": "\"I think so\" is not a proof. An argument needs a reason that is always enough. To prove a name, show what the name needs:\n- Parallelogram: 2 pairs of parallel sides.\n- Rectangle: 4 right angles.\n- Rhombus: 4 equal sides.\n- Square: 4 right angles and 4 equal sides.",
+      "pic": {
+        "kind": "geoMany",
+        "items": [
+          {
+            "pts": [
+              [
+                0,
+                0
+              ],
+              [
+                3,
+                0
+              ],
+              [
+                4,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "c": 0,
+            "ticks": true,
+            "rt": true
+          },
+          {
+            "pts": [
+              [
+                0,
+                0
+              ],
+              [
+                4,
+                0
+              ],
+              [
+                4,
+                2
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "c": 1,
+            "ticks": true,
+            "rt": true
+          },
+          {
+            "pts": [
+              [
+                2,
+                0
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "c": 2,
+            "ticks": true,
+            "rt": true
+          },
+          {
+            "pts": [
+              [
+                0,
+                0
+              ],
+              [
+                3,
+                0
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                0,
+                3
+              ]
+            ],
+            "c": 3,
+            "ticks": true,
+            "rt": true
+          }
+        ],
+        "letters": true,
+        "grid": true
+      }
     },
     {
-      "heading": "Example",
-      "text": "\"Every quadrilateral with 2 equal sides is a rhombus.\" Is that true? A rectangle of 30 by 40 has equal sides across from each other, but it is no rhombus. The sentence is wrong."
+      "heading": "Example 1: Is this enough?",
+      "text": "\"It has 4 equal sides, so it is a square.\" No: a rhombus has 4 equal sides, too. Something is missing: the right angles.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Only when",
+      "text": "When is a rhombus a rectangle? Only with 4 right angles. Then it is a square.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: One right angle does it",
+      "text": "A parallelogram has one right angle. The one next to it is 180 − 90 = 90 degrees. So all of them are right, and it is a rectangle.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Neither, nor",
+      "text": "There are 90 parallelograms. 50 are rectangles, 30 are rhombuses, and 20 are both. Rectangles or rhombuses: 50 + 30 − 20 = 60. So 90 − 60 = **30** are neither.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Prove it first, then work it out",
+      "text": "A rhombus has one right angle and a perimeter of 80 units. What is its area?\n1. A rhombus is a parallelogram. One right angle makes all 4 angles right.\n2. 4 equal sides and 4 right angles: it is a square.\n3. One side: 80 ÷ 4 = 20 units.\n4. The area: 20 × 20 = **400** square units.\nWithout the proof you would not know that you may multiply the two sides. In a rhombus without right angles, this is not the area!",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "One example can show that \"every\" is wrong. But one example cannot prove that \"every\" is right.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Try to find a shape that has your reason, but not your name. If there is none, your argument is good.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Say the name, and say what it needs.\n- To prove that something is wrong, show one shape.\n- First prove what it is, and then work it out.",
+      "kind": "sum"
     }
   ],
   "sets": [

@@ -7,11 +7,83 @@
   "intro": [
     {
       "heading": "Two names at once",
-      "text": "A triangle has a name for its angles (acute, right, or obtuse) and a name for its sides (scalene or isosceles; equilateral when all 3 are equal). Angles and sides go together: across from equal sides are equal angles. So two equal angles mean two equal sides, and three different angles mean three different sides. An equilateral triangle has three angles of 60°. Remember that the angles add up to 180°. On a grid, a square corner has moves that trade places, with one turned around: right 8, up 7 and left 7, up 8 also have the same length."
+      "text": "Every triangle has a name for its angles: acute, right, or obtuse. And it has a name for its sides: scalene or isosceles. If all three sides are equal, we say equilateral.\nEqual angles and equal sides go together: across from two equal sides there are two equal angles.",
+      "pic": {
+        "kind": "plane",
+        "x": 10,
+        "y": 6,
+        "pts": [
+          [
+            2,
+            1,
+            "A"
+          ],
+          [
+            6,
+            1,
+            "B"
+          ],
+          [
+            4,
+            5,
+            "C"
+          ]
+        ],
+        "loop": [
+          [
+            2,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      }
     },
     {
-      "heading": "Example",
-      "text": "Two angles are 10° and 10°. The third is 160°, so the triangle is obtuse. Two angles are equal, so two sides are equal: it is isosceles."
+      "heading": "Example 1: From the angles",
+      "text": "Two angles are 11° and 11°. The third one is 180 − 22 = **158** degrees. One angle is larger than 90°, and two are equal: obtuse and isosceles.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: From the sides",
+      "text": "All three sides are equal. Then all three angles are equal: 180 ÷ 3 = 60 degrees. So an equilateral triangle is always acute.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: What can the others be?",
+      "text": "One angle of an isosceles triangle is 100°. The others must be equal, because 100 + 100 is too much. 180 − 100 = 80, and 80 ÷ 2 = 40. They are 40° and 40°.\nIf one angle is 50°, there are two ways: 50°, 50°, 80° or 50°, 65°, 65°.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Equal parts",
+      "text": "The third angle is 18 times as large as each of the two equal angles. How large is it?\n1. Count the parts: 1 + 1 + 18 = 20 equal parts.\n2. One part: 180 ÷ 20 = 9 degrees. That is each of the equal angles.\n3. The third angle: 18 × 9 = **162** degrees.\nAnd if the third angle is 6° larger than each equal angle? Take the 6 away: 180 − 6 = 174. Now there are 3 equal angles: 174 ÷ 3 = 58. So the third one is 64°.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: On the grid",
+      "text": "Count right and up for each side. Equal sides have the same two numbers.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "\"Isosceles\" tells about the sides. \"Acute\" tells about the angles. One name cannot take the place of the other.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Do your three angles add up to 180°? Are two of them equal, if the triangle is isosceles?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- One name for the angles, one for the sides.\n- Equal sides and equal angles go together.\n- Two equal angles count twice.",
+      "kind": "sum"
     }
   ],
   "sets": [

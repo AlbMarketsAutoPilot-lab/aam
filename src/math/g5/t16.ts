@@ -7,126 +7,19 @@
 // with a missing corner; what a category has, its subcategories have too (a tree of names, which shapes must have it);
 // which fact is enough, when one shape is another, a shape that shows a mistake, groups that share the squares. A trapezoid
 // has exactly 1 pair of parallel sides (as in Grades 3 and 4). 16.1.2 has units: Metric and US. ====
+import { builder, sys } from "./build";
+import { EXTRA16, THIRD16 } from "./extra16";
+import { INTRO16, INTRO16_US } from "./intro16";
+import { add, type AK, alias, allEq, an, and, angK, bestQ, canT, card, type Cat, catOf, CATS, clear, convex, crs, DEFW, deg, dot, dots, fig, fits, FITS, fr, goes, hasW, hcf, kindA, l2, L4, len, letters, mv, nPar, nRt, on, onlyL, type P, pluralQ, prim, ptQ, pts, quad, saysA, sd, seg, side, type SK, sub, three, times, tq, tri, un } from "./geo16";
 import { type GkChapter, int, type Opt, pick, pickOne, type Rnd, shuffled } from "../gk";
-import type { IntroPart, Level, Question } from "../course";
+import type { Level, Question } from "../course";
 import { COL14, turn14 } from "../g1";
-import { KITE15, PG15 } from "../g3/t15";
-import type { CountPic, GeoShape } from "../../render/art-count";
-import { by, C, type Cand, d3q, D3, form, type Gen, I, nq, Q6, re, type TCand, tq as tq0, vq, who, X } from "./shared";
-import { alt, cap, GX, GY, op, pl, type Pt, same } from "./plane14";
+import { PG15 } from "../g3/t15";
+import { type Cand, d3q, D3, form, type Gen, nq, Q6, re, type TCand, tq as vq, who, X } from "./shared";
+import { alt, cap, GX, GY, op, pl, type Pt, same,  } from "./plane14";
 
-let US = false;
-/** `tq` for answers that are sentences too: one period, not two */
-const tq: typeof tq0 = (...a) => { const q = tq0(...a); return { ...q, right: q.right.replace(/\.\. /, ". ") }; };
-type P = Pt[];
-const sub = (a: Pt, b: Pt): Pt => [b[0] - a[0], b[1] - a[1]];
-const add = (a: Pt, b: Pt): Pt => [a[0] + b[0], a[1] + b[1]];
-const crs = (u: Pt, v: Pt) => u[0] * v[1] - u[1] * v[0];
-const dot = (u: Pt, v: Pt) => u[0] * v[0] + u[1] * v[1];
-const l2 = (u: Pt) => u[0] ** 2 + u[1] ** 2;
-const side = (p: P, i: number) => sub(p[i % p.length], p[(i + 1) % p.length]);
-const convex = (p: P) => { const s = p.map((_, i) => Math.sign(crs(side(p, i), side(p, i + 1)))); return s[0] !== 0 && s.every((x) => x === s[0]); };
-/** a move in words: [3, −1] → "right 3, down 1" */
-const mv = ([x, y]: Pt) => [x ? `${x > 0 ? "right" : "left"} ${Math.abs(x)}` : "", y ? `${y > 0 ? "up" : "down"} ${Math.abs(y)}` : ""].filter(Boolean).join(", ");
-const an = (w: string) => (/^[aeiou]/.test(w) ? `an ${w}` : `a ${w}`);
-/** "A", "A and C", "A, C, and E" */
-const and = (l: (string | number)[]) => (l.length < 3 ? l.join(" and ") : `${l.slice(0, -1).join(", ")}, and ${l[l.length - 1]}`);
-
-// ======================= figures on the coordinate plane =======================
-type AK = "acute" | "right" | "obtuse";
-type SK = "isosceles" | "scalene";
-const angK = (p: P, i: number): AK => { const n = p.length, d = dot(sub(p[i], p[(i + n - 1) % n]), sub(p[i], p[(i + 1) % n])); return d > 0 ? "acute" : d === 0 ? "right" : "obtuse"; };
-const triA = (p: P): AK => (p.some((_, i) => angK(p, i) === "right") ? "right" : p.some((_, i) => angK(p, i) === "obtuse") ? "obtuse" : "acute");
-const triS = (p: P): SK => (new Set(p.map((_, i) => l2(side(p, i)))).size < 3 ? "isosceles" : "scalene");
-/** two lengths that look different */
-const far = (a: number, b: number) => Math.min(a, b) / Math.max(a, b) < 0.82;
-/** an angle that is a right angle or clearly not one, and not too narrow */
-const clear = (u: Pt, v: Pt) => { const c = dot(u, v) ** 2 / (l2(u) * l2(v)); return c === 0 || (c > 0.05 && c < 0.85); };
-const size = (p: P): Pt => [Math.max(...p.map((v) => v[0])) - Math.min(...p.map((v) => v[0])), Math.max(...p.map((v) => v[1])) - Math.min(...p.map((v) => v[1]))];
-const fits = (p: P) => { const [w, h] = size(p); return w >= 2 && h >= 2 && w <= 9 && h <= 5; };
-/** a figure somewhere on the grid, off the axes */
-const put = (rnd: Rnd, p: P): P => { const [w, h] = size(p), x0 = Math.min(...p.map((v) => v[0])), y0 = Math.min(...p.map((v) => v[1])), dx = int(rnd, 1, GX - w), dy = int(rnd, 1, GY - h); return p.map(([x, y]): Pt => [x - x0 + dx, y - y0 + dy]); };
-const VS: P = [];
-for (let x = -6; x <= 6; x++) for (let y = -5; y <= 5; y++) if (x * x + y * y >= 4) VS.push([x, y]);
-let TRIS: Record<string, P[]> | undefined;
-/** triangles whose kinds are clear to the eye, by both names */
-const tris = () => {
-  if (TRIS) return TRIS;
-  TRIS = {};
-  for (const u of VS) for (const v of VS) {
-    const p: P = [[0, 0], u, v], l = [l2(u), l2(v), l2(sub(u, v))];
-    if (crs(u, v) < 6 || !fits(p) || l[2] < 4 || p.some((_, i) => !clear(sub(p[i], p[(i + 1) % 3]), sub(p[i], p[(i + 2) % 3])))) continue;
-    if ([[0, 1], [0, 2], [1, 2]].some(([i, j]) => l[i] !== l[j] && !far(l[i], l[j]))) continue;
-    const k = `${triA(p)}, ${triS(p)}`; (TRIS[k] ??= []).push(p);
-  }
-  return TRIS;
-};
-const tri = (rnd: Rnd, a: AK, s: SK = pick(rnd, ["isosceles", "scalene"] as const)): P => put(rnd, pick(rnd, tris()[`${a}, ${s}`]));
-type Cat = "square" | "rectangle" | "rhombus" | "parallelogram" | "trapezoid" | "quadrilateral";
-const CATS: Cat[] = ["square", "rectangle", "rhombus", "parallelogram", "trapezoid"];
-const nPar = (p: P) => [0, 1].filter((i) => crs(side(p, i), side(p, i + 2)) === 0).length;
-const nRt = (p: P) => p.filter((_, i) => angK(p, i) === "right").length;
-const allEq = (p: P) => p.every((_, i) => l2(side(p, i)) === l2(side(p, 0)));
-const catOf = (p: P): Cat => (nPar(p) === 2 ? (nRt(p) === 4 ? (allEq(p) ? "square" : "rectangle") : allEq(p) ? "rhombus" : "parallelogram") : nPar(p) === 1 ? "trapezoid" : "quadrilateral");
-/** every name that fits a shape with that best name */
-const FITS: Record<Cat, Cat[]> = { square: ["quadrilateral", "parallelogram", "rectangle", "rhombus", "square"], rectangle: ["quadrilateral", "parallelogram", "rectangle"], rhombus: ["quadrilateral", "parallelogram", "rhombus"], parallelogram: ["quadrilateral", "parallelogram"], trapezoid: ["quadrilateral", "trapezoid"], quadrilateral: ["quadrilateral"] };
-let QUADS: Record<Cat, P[]> | undefined;
-const quads = () => {
-  if (QUADS) return QUADS;
-  QUADS = { square: [], rectangle: [], rhombus: [], parallelogram: [], trapezoid: [], quadrilateral: [] };
-  for (const u of VS) for (const v of VS) {
-    if (crs(u, v) < 4 || !clear(u, v)) continue;
-    const p: P = [[0, 0], u, add(u, v), v];
-    if (fits(p) && (l2(u) === l2(v) || far(l2(u), l2(v)))) QUADS[catOf(p)].push(p);
-    // the side across from u longer or shorter, still parallel to it
-    for (const k of [0.5, 1.5, 2, 1 / 3, 2 / 3]) {
-      const w: Pt = [u[0] * k, u[1] * k], t: P = [[0, 0], u, add(v, w), v];
-      if (!w.every(Number.isInteger) || !fits(t) || !convex(t) || nPar(t) !== 1 || l2(side(t, 1)) < 4 || t.some((_, i) => !clear(side(t, i), side(t, i + 1)))) continue;
-      const a = side(t, 1), b = side(t, 3);
-      if (crs(a, b) ** 2 / (l2(a) * l2(b)) > 0.08) QUADS.trapezoid.push(t);
-    }
-  }
-  return QUADS;
-};
-/** a quadrilateral with no parallel sides, clearly */
-const plain = (rnd: Rnd): P => re(() => {
-  const p = Array.from({ length: 4 }, (): Pt => [int(rnd, 1, GX), int(rnd, 1, GY)]);
-  if (!fits(p) || !convex(p) || p.some((_, i) => l2(side(p, i)) < 4 || !clear(side(p, i), side(p, i + 1)))) return undefined;
-  return [0, 1].every((i) => crs(side(p, i), side(p, i + 2)) ** 2 / (l2(side(p, i)) * l2(side(p, i + 2))) > 0.08) ? p : undefined;
-});
-const quad = (rnd: Rnd, c: Cat): P => { if (c === "quadrilateral") return plain(rnd); const p = put(rnd, pick(rnd, quads()[c])), k = int(rnd, 0, 3); return [...p.slice(k), ...p.slice(0, k)]; };
-const L4 = ["A", "B", "C", "D"];
-const fig = (p: P): Partial<Question> => pl(p.map(([x, y], i): [number, number, string] => [x, y, L4[i]]), { loop: p });
-const on = (p: Pt) => p[0] >= 0 && p[1] >= 0 && p[0] <= GX && p[1] <= GY;
-const PARW = ["no parallel sides", "exactly 1 pair of parallel sides", "2 pairs of parallel sides"];
-const hasW = (p: P) => { const r = nRt(p), k = nPar(p); return k < 2 ? `It has ${PARW[k]}.` : `It has 2 pairs of parallel sides, ${r ? "4 right angles" : "no right angles"}, and ${allEq(p) ? "4 equal sides" : "sides that are not all equal"}.`; };
-const DEFW: Record<Cat, string> = {
-  square: "A square needs 4 right angles and 4 equal sides.", rectangle: "A rectangle needs 4 right angles.", rhombus: "A rhombus needs 4 equal sides.",
-  parallelogram: "A parallelogram needs 2 pairs of parallel sides.", trapezoid: "A trapezoid has exactly 1 pair of parallel sides.", quadrilateral: "Every shape with 4 sides is a quadrilateral.",
-};
-/** the best name of a quadrilateral */
-function bestQ(rnd: Rnd, level: Level, q: string, c: Cat, why: string, ex: Partial<Question> = {}) {
-  const o = shuffled(rnd, ([...CATS, "quadrilateral"] as Cat[]).filter((x) => x !== c));
-  return tq(level, q, c, o.map((x): TCand => [x, FITS[c].includes(x) ? "That name fits, but another one says more." : DEFW[x]]), why, ex);
-}
-/** Which point? The right one, and near points that do not work (`ok` is false), each with what is wrong with it (`bad`). */
-function ptQ(rnd: Rnd, level: Level, q: string, a: Pt, slips: Pt[], ok: (p: Pt) => boolean, bad: (p: Pt) => string, why: string, ex: Partial<Question>, given: P) {
-  const near: P = [], wide: P = [];
-  for (let x = -5; x <= 5; x++) for (let y = -4; y <= 4; y++) (Math.abs(x) < 3 && Math.abs(y) < 3 ? near : wide).push([a[0] + x, a[1] + y]);
-  const use = [...shuffled(rnd, slips), ...shuffled(rnd, near), ...shuffled(rnd, wide)].filter((p) => on(p) && !same(p, a) && !given.some((g) => same(g, p)) && !ok(p));
-  return tq(level, q, op(a), use.map((p): TCand => [op(p), bad(p)]), why, ex);
-}
-const hcf = (a: number, b: number): number => (b ? hcf(b, a % b) : Math.abs(a));
-const prim = ([x, y]: Pt): Pt => { const h = hcf(x, y); return [x / h, y / h]; };
-const times = ([x, y]: Pt, k: number): Pt => [x * k, y * k];
-/** two points of the grid, a slanted or straight side */
-const seg = (rnd: Rnd, lo = 2): [Pt, Pt] => re(() => { const a: Pt = [int(rnd, 1, GX), int(rnd, 1, GY)], u: Pt = [int(rnd, -5, 5), int(rnd, -4, 4)], b = add(a, u); return on(b) && b[0] > 0 && b[1] > 0 && l2(u) >= lo * lo && u[0] !== 0 && u[1] !== 0 && l2(u) <= 26 ? [a, b] : undefined; });
-const AT = ["A", "B", "C"];
-const pts = (p: P): [number, number, string][] => p.map(([x, y], i) => [x, y, AT[i]]);
 
 // ======================= 16.1.1: acute, right, and obtuse triangles =======================
-const kindA = (l: number[]): AK => { const m = Math.max(...l); return m > 90 ? "obtuse" : m === 90 ? "right" : "acute"; };
-const saysA = (l: number[]) => { const m = Math.max(...l), k = kindA(l); return `The largest angle is ${m}°, so the triangle is ${k}.`; };
 /** two angles whose third is clear: exactly 90° or at least 4° away from it */
 const twoA = (rnd: Rnd, k: AK): [number, number, number] => re(() => {
   const a = int(rnd, 18, 88), b = k === "right" ? 90 - a : int(rnd, 18, 88), c = 180 - a - b;
@@ -189,39 +82,31 @@ const aRatio: Gen = (rnd, level) => {
 };
 
 // ======================= 16.1.2: scalene, isosceles, and equilateral triangles (Metric and US) =======================
-const fr = (v: number) => { const w = Math.floor(v / 4), r = v % 4, f = ["", "1/4", "1/2", "3/4"][r]; return r ? `${w ? `${w} ` : ""}${f}` : String(w); };
-/** a length kept in tenths (Metric) or in quarters (US) */
-const len = (v: number) => (US ? fr(v) : D3(v * 100));
-/** the same length written another way: 2.5 → 2.50, 1/2 → 2/4 */
-const alias = (v: number) => (US ? fr(v).replace("1/2", "2/4").replace("1/4", "2/8").replace("3/4", "6/8") : v % 10 ? `${D3(v * 100)}0` : `${D3(v * 100)}.0`);
-const un = () => (US ? "inches" : "centimeters");
-const canT = (l: number[]) => 2 * Math.max(...l) < l.reduce((a, b) => a + b, 0) - 3;
-const three = (rnd: Rnd, k: SK, lo: number, hi: number): number[] => re(() => { const a = int(rnd, lo, hi), b = int(rnd, lo, hi), c = k === "isosceles" ? a : int(rnd, lo, hi); return canT([a, b, c]) && new Set([a, b, c]).size === (k === "isosceles" ? 2 : 3) ? [a, b, c] : undefined; });
 const sPick: Gen = (rnd, level) => {
-  const k = pick(rnd, ["isosceles", "scalene"] as SK[]), [lo, hi] = US ? [9, 39] : [21, 98];
+  const k = pick(rnd, ["isosceles", "scalene"] as SK[]), [lo, hi] = sys.us ? [9, 39] : [21, 98];
   // the two equal sides are written in two ways; a scalene triangle has two lengths that look alike
-  const iso = () => { const [a, b] = re(() => { const l = three(rnd, "isosceles", lo, hi); return !US || l[0] % 4 ? l : undefined; }); return shuffled(rnd, [len(a), alias(a), len(b)]); };
-  const sca = () => { const [a, b, c] = re(() => { const l = three(rnd, "scalene", lo, hi); return Math.abs(l[0] - l[1]) <= 2 && (US ? l[0] % 4 && l[1] % 4 : true) ? l : undefined; }); return shuffled(rnd, [len(a), len(b), US && rnd() < 0.3 && c % 4 ? alias(c) : len(c)]); };
+  const iso = () => { const [a, b] = re(() => { const l = three(rnd, "isosceles", lo, hi); return !sys.us || l[0] % 4 ? l : undefined; }); return shuffled(rnd, [len(a), alias(a), len(b)]); };
+  const sca = () => { const [a, b, c] = re(() => { const l = three(rnd, "scalene", lo, hi); return Math.abs(l[0] - l[1]) <= 2 && (sys.us ? l[0] % 4 && l[1] % 4 : true) ? l : undefined; }); return shuffled(rnd, [len(a), len(b), sys.us && rnd() < 0.3 && c % 4 ? alias(c) : len(c)]); };
   const f = (l: string[]) => l.join(", "), R = f(k === "isosceles" ? iso() : sca()), W = Array.from({ length: 5 }, () => f(k === "isosceles" ? sca() : iso()));
   return tq(level, form(rnd, `Sides are given in ${un()}. Which triangle is ${k}?`, `Which of these triangles is ${k}? The sides are in ${un()}.`), R, W.map((o): TCand => [o, k === "isosceles" ? "No two of these lengths are equal." : "Two of these lengths are equal; they are only written in different ways."]), k === "isosceles" ? "The isosceles triangle has two equal lengths, written in two ways." : "The scalene triangle has 3 different lengths.");
 };
 const sPer: Gen = (rnd, level) => {
-  const s = US ? re(() => { const v = int(rnd, 14, 75); return v % 4 ? v : undefined; }) : re(() => { const v = int(rnd, 34, 189); return v % 10 ? v : undefined; }), p = 3 * s;
+  const s = sys.us ? re(() => { const v = int(rnd, 14, 75); return v % 4 ? v : undefined; }) : re(() => { const v = int(rnd, 34, 189); return v % 10 ? v : undefined; }), p = 3 * s;
   return vq(level, form(rnd, `An equilateral triangle has a perimeter of ${len(p)} ${un()}. How long is each side, in ${un()}?`, `Three equal sides make a triangle with a perimeter of ${len(p)} ${un()}. How many ${un()} long is one side?`), len(s),
-    shuffled(rnd, [[len(3 * p), "Divide the perimeter by 3; do not multiply."], [len(s + (US ? 4 : 10)), "That is 1 too much."], [len(s - (US ? 4 : 10)), "That is 1 too little."], [len(2 * s), "That is the length of two sides."], [len(s + 1), "Three of these make a little more than the perimeter."]]), `All 3 sides are equal: ${len(p)} ÷ 3 = ${len(s)}.`);
+    shuffled(rnd, [[len(3 * p), "Divide the perimeter by 3; do not multiply."], [len(s + (sys.us ? 4 : 10)), "That is 1 too much."], [len(s - (sys.us ? 4 : 10)), "That is 1 too little."], [len(2 * s), "That is the length of two sides."], [len(s + 1), "Three of these make a little more than the perimeter."]]), `All 3 sides are equal: ${len(p)} ÷ 3 = ${len(s)}.`);
 };
 const sEach: Gen = (rnd, level) => {
-  const [e, b] = re(() => { const e = US ? int(rnd, 14, 60) : int(rnd, 35, 160), b = US ? int(rnd, 6, 50) : int(rnd, 15, 140); return b < e - 3 && (US ? e % 4 : e % 10) ? [e, b] : undefined; }), p = 2 * e + b;
+  const [e, b] = re(() => { const e = sys.us ? int(rnd, 14, 60) : int(rnd, 35, 160), b = sys.us ? int(rnd, 6, 50) : int(rnd, 15, 140); return b < e - 3 && (sys.us ? e % 4 : e % 10) ? [e, b] : undefined; }), p = 2 * e + b;
   return vq(level, form(rnd, `An isosceles triangle has a perimeter of ${len(p)} ${un()}. Its shortest side is ${len(b)} ${un()}. How long is each of its equal sides, in ${un()}?`, `The perimeter of an isosceles triangle is ${len(p)} ${un()}. The side that is shorter than the two equal sides is ${len(b)} ${un()}. How many ${un()} long is each equal side?`), len(e),
     [...shuffled(rnd, [[len(2 * e), "That is both equal sides together; divide by 2."], [len(b), "That is the shortest side."], [len(p - 2 * b), "The two equal sides are the long ones; take away the short side only once."], [len(p + b), "Subtract the short side from the perimeter."]] as TCand[]), [len(e + 1), "Check the subtraction again."]], `${len(p)} − ${len(b)} = ${len(2 * e)} for the two equal sides, and ${len(2 * e)} ÷ 2 = ${len(e)}.`);
 };
 const NM = ["only scalene", "only isosceles", "isosceles and equilateral", "scalene and isosceles"];
 const sNames: Gen = (rnd, level) => {
-  const n = int(rnd, 1, 3), st = US ? 6 : 1, lo = US ? 3 : 32, hi = US ? 11 : 95;
+  const n = int(rnd, 1, 3), st = sys.us ? 6 : 1, lo = sys.us ? 3 : 32, hi = sys.us ? 11 : 95;
   const l = re(() => { const a = int(rnd, lo, hi) * st, b = n === 1 ? a : int(rnd, lo, hi) * st, c = n < 3 ? a : int(rnd, lo, hi) * st; return new Set([a, b, c]).size === n && canT([a, b, c]) ? [a, c, b] : undefined; });
-  const big = (v: number) => (US ? `${fr(v / 3).replace(" ", "\u00a0")}\u00a0ft` : `${D3(v * 10)}\u00a0m`), small = (v: number) => (US ? `${v}\u00a0in.` : `${v}\u00a0cm`);
+  const big = (v: number) => (sys.us ? `${fr(v / 3).replace(" ", "\u00a0")}\u00a0ft` : `${D3(v * 10)}\u00a0m`), small = (v: number) => (sys.us ? `${v}\u00a0in.` : `${v}\u00a0cm`);
   // one of the equal sides (or one side) is in the bigger unit
-  const t = shuffled(rnd, [big(l[0]), small(l[1]), small(l[2])]), R = n === 1 ? NM[2] : n === 2 ? NM[1] : NM[0], why = `${big(l[0])} = ${small(l[0])}${US ? "" : "."} In one unit the sides are ${and(l)}. ${n === 1 ? "All 3 are equal; with at least 2 equal sides it is isosceles too." : n === 2 ? "Exactly 2 are equal." : "No two are equal."}`;
+  const t = shuffled(rnd, [big(l[0]), small(l[1]), small(l[2])]), R = n === 1 ? NM[2] : n === 2 ? NM[1] : NM[0], why = `${big(l[0])} = ${small(l[0])}${sys.us ? "" : "."} In one unit the sides are ${and(l)}. ${n === 1 ? "All 3 are equal; with at least 2 equal sides it is isosceles too." : n === 2 ? "Exactly 2 are equal." : "No two are equal."}`;
   const end = t[2].endsWith(".") ? "" : ".";
   return tq(level, form(rnd, `A triangle has sides of ${t[0]}, ${t[1]}, and ${t[2]}${end} Which names fit it?`, `The sides of a triangular ${pick(rnd, THING)} are ${t[0]}, ${t[1]}, and ${t[2]}${end} Which names fit it?`), R, shuffled(rnd, NM.filter((x) => x !== R)).map((x): TCand => [x, x === NM[3] ? "No triangle is both: scalene means no equal sides." : x === NM[2] ? "Equilateral means that all 3 sides are equal." : x === NM[1] ? (n === 1 ? "It is isosceles, but another name fits too." : "Change every side to one unit and compare.") : "Scalene means that no two sides are equal."]), why);
 };
@@ -230,13 +115,13 @@ const sPoint: Gen = (rnd, level) => {
   return ptQ(rnd, level, "AB and AC are the equal sides of isosceles triangle ABC. Which point can be C?", c, [add(a, [Math.sign(u[0]) * (Math.abs(u[0]) + Math.abs(u[1])), 0]), add(b, [u[1], u[0]]), add(a, [-u[0], u[1] + Math.sign(u[1])]), add(a, [u[0] + 1, -u[1]])], (p) => l2(sub(a, p)) === l2(u) || crs(u, sub(a, p)) === 0, (p) => `From A to that point is ${w(sub(a, p))}: another length than AB.`, `From A to B and from A to C is ${w(u)}: the same length.`, pl(pts([a, b]), { lns: [{ p: [a, b] }] }), [a, b]);
 };
 const sFence: Gen = (rnd, level) => {
-  const U = US ? 4 : 10, u = US ? "yard" : "meter", more = rnd() < 0.5;
-  const [e, d, c] = re(() => { const e = US ? int(rnd, 26, 75) : int(rnd, 62, 185), d = US ? int(rnd, 5, 20) : int(rnd, 12, 48), c = int(rnd, 3, 9), t = more ? e + d : e - d, p = 2 * e + t; return e % U && d % U && t > U * 2 && canT([e, e, t]) && (p * c) % U === 0 ? [e, d, c] : undefined; }), t = more ? e + d : e - d, p = 2 * e + t, M = (v: number) => (Number.isInteger(v / U) ? `$${v / U}` : `$${(v / U).toFixed(2)}`);
+  const U = sys.us ? 4 : 10, u = sys.us ? "yard" : "meter", more = rnd() < 0.5;
+  const [e, d, c] = re(() => { const e = sys.us ? int(rnd, 26, 75) : int(rnd, 62, 185), d = sys.us ? int(rnd, 5, 20) : int(rnd, 12, 48), c = int(rnd, 3, 9), t = more ? e + d : e - d, p = 2 * e + t; return e % U && d % U && t > U * 2 && canT([e, e, t]) && (p * c) % U === 0 ? [e, d, c] : undefined; }), t = more ? e + d : e - d, p = 2 * e + t, M = (v: number) => (Number.isInteger(v / U) ? `$${v / U}` : `$${(v / U).toFixed(2)}`);
   return vq(level, `Two sides of a triangular garden are ${len(e)} ${u}s each. The third side is ${len(d)} ${u}s ${more ? "longer" : "shorter"}. A fence costs $${c} per ${u}. How much is a fence around the garden?`, M(p * c),
     [...shuffled(rnd, [[M((e + t) * c), "That fences only one of the equal sides."], [M((3 * e) * c), `The third side is ${more ? "longer" : "shorter"} than the others.`], [M((2 * e + d) * c), `The third side is not ${len(d)}; it is ${len(d)} ${more ? "longer" : "shorter"}.`], [M((more ? 3 * e - d : 3 * e + d) * c), `The third side is ${more ? "longer" : "shorter"}, not ${more ? "shorter" : "longer"}.`], [M(2 * e * c), "That leaves out the third side."], [M((p + U) * c), `That is 1 ${u} too much.`]] as TCand[])], `The third side is ${len(e)} ${more ? "+" : "−"} ${len(d)} = ${len(t)}. The perimeter is ${len(p)} ${u}s, and ${len(p)} ${X} ${c} = ${M(p * c).slice(1)}.`);
 };
 const sWire: Gen = (rnd, level) => {
-  const [s, e] = re(() => { const s = US ? int(rnd, 17, 58) : int(rnd, 41, 155), e = US ? int(rnd, 14, 70) : int(rnd, 35, 190), t = 3 * s - 2 * e; return (US ? s % 4 : s % 10) && t > 4 && t !== e && t !== s && e !== s && canT([e, e, t]) ? [s, e] : undefined; }), t = 3 * s - 2 * e;
+  const [s, e] = re(() => { const s = sys.us ? int(rnd, 17, 58) : int(rnd, 41, 155), e = sys.us ? int(rnd, 14, 70) : int(rnd, 35, 190), t = 3 * s - 2 * e; return (sys.us ? s % 4 : s % 10) && t > 4 && t !== e && t !== s && e !== s && canT([e, e, t]) ? [s, e] : undefined; }), t = 3 * s - 2 * e;
   return vq(level, `A wire just makes an equilateral triangle with sides of ${len(s)} ${un()}. The same wire then makes an isosceles triangle with two sides of ${len(e)} ${un()}. How many ${un()} long is its third side?`, len(t),
     shuffled(rnd, [[len(s), "That is a side of the first triangle."], [len(3 * s - e > 0 ? 3 * s - e : s + 1), "Take away both equal sides, not just one."], [len(2 * e), "That is the two equal sides together."], [len(3 * s), "That is the whole wire."]]), `The wire is 3 ${X} ${len(s)} = ${len(3 * s)} long. Two sides use 2 ${X} ${len(e)} = ${len(2 * e)}, and ${len(3 * s)} − ${len(2 * e)} = ${len(t)}.`);
 };
@@ -321,15 +206,10 @@ const qRiddle: Gen = (rnd, level) => {
 
 // ======================= 16.2.2: classify quadrilaterals =======================
 /** a shape of dot paper (Grade 3's pool), turned */
-const dots = (rnd: Rnd, c: Cat): P => turn14(pick(rnd, c === "quadrilateral" ? KITE15 : (PG15 as Record<Cat, P[]>)[c]), int(rnd, 0, 7)) as P;
-const card = (rnd: Rnd, ps: P[]): CountPic => { const cs = shuffled(rnd, [0, 1, 2, 3, 4, 5]); return { kind: "geoMany", items: ps.map((p, i): GeoShape => ({ pts: p, c: cs[i], ticks: true, rt: true })), letters: true, grid: true }; };
-const LT = "ABCDEF";
-const letters = (ps: P[], f: (p: P) => boolean) => ps.map((p, i) => (f(p) ? LT[i] : "")).filter(Boolean);
-const only = (l: string[]) => (l.length === 1 ? `only ${l[0]}` : and(l));
 const kSet: Gen = (rnd, level) => {
   const k = pick(rnd, ["parallelogram", "rectangle", "rhombus"] as Cat[]), kinds: Cat[] = k === "parallelogram" ? ["parallelogram", pick(rnd, ["rectangle", "rhombus", "square"] as Cat[]), pick(rnd, ["rectangle", "rhombus"] as Cat[]), "trapezoid", pick(rnd, ["trapezoid", "quadrilateral"] as Cat[])] : [k, "square", k === "rectangle" ? "rhombus" : "rectangle", "parallelogram", pick(rnd, ["trapezoid", "quadrilateral", k] as Cat[])];
-  const ps = shuffled(rnd, kinds).map((c) => dots(rnd, c)), is = (p: P) => FITS[catOf(p)].includes(k), R = letters(ps, is), out = letters(ps, (p) => !is(p)), best = letters(ps, (p) => catOf(p) === k), sort = (l: string[]) => only([...l].sort());
-  const sq = letters(ps, (p) => is(p) && catOf(p) !== k), W: TCand[] = [[sort(best), `${only(sq).replace("only ", "")} ${sq.length > 1 ? "belong" : "belongs"} too.`], ...shuffled(rnd, out).map((x): TCand => [sort([...R, x]), `${x} does not belong.`]), ...R.map((x): TCand => [sort(R.filter((y) => y !== x)), `${x} belongs too.`])];
+  const ps = shuffled(rnd, kinds).map((c) => dots(rnd, c)), is = (p: P) => FITS[catOf(p)].includes(k), R = letters(ps, is), out = letters(ps, (p) => !is(p)), best = letters(ps, (p) => catOf(p) === k), sort = (l: string[]) => onlyL([...l].sort());
+  const sq = letters(ps, (p) => is(p) && catOf(p) !== k), W: TCand[] = [[sort(best), `${onlyL(sq).replace("only ", "")} ${sq.length > 1 ? "belong" : "belongs"} too.`], ...shuffled(rnd, out).map((x): TCand => [sort([...R, x]), `${x} does not belong.`]), ...R.map((x): TCand => [sort(R.filter((y) => y !== x)), `${x} belongs too.`])];
   return tq(level, form(rnd, `Which of these shapes are ${k}s?`, `Find every ${k}. Which shapes are they?`).replace("rhombuss", "rhombuses"), sort(R), [W[0], ...shuffled(rnd, W.slice(1))], k === "parallelogram" ? "Look for 2 pairs of parallel sides." : k === "rectangle" ? "Look for 4 right angles; a square has them too." : "Look for 4 equal sides; a square has them too.", { pic: card(rnd, ps) });
 };
 const RING = ["only in Ring 1", "only in Ring 2", "in both rings", "outside both rings"];
@@ -345,9 +225,8 @@ const kRule: Gen = (rnd, level) => {
     const W = RULE.filter((x) => letters(ps, x[1]).join() !== g.join() && letters(ps, x[1]).length > 0);
     return W.length >= 3 ? [ps, r, W] as const : undefined;
   }), g = letters(ps, r[1]), rest = letters(ps, (p) => !r[1](p));
-  return tq(level, form(rnd, `${and(g)} are in one group. The other shapes are not. What is the rule of the group?`, `Shapes ${and(g)} belong together, and the others do not. Which rule sorts them?`), r[0], shuffled(rnd, W).map(([t, f]): TCand => { const l = letters(ps, f); return [t, `That rule gives ${l.length === 5 ? "all 5 shapes" : only(l)}.`]; }), `It fits ${and(g)}, and it does not fit ${and(rest)}.`, { pic: card(rnd, ps) });
+  return tq(level, form(rnd, `${and(g)} are in one group. The other shapes are not. What is the rule of the group?`, `Shapes ${and(g)} belong together, and the others do not. Which rule sorts them?`), r[0], shuffled(rnd, W).map(([t, f]): TCand => { const l = letters(ps, f); return [t, `That rule gives ${l.length === 5 ? "all 5 shapes" : onlyL(l)}.`]; }), `It fits ${and(g)}, and it does not fit ${and(rest)}.`, { pic: card(rnd, ps) });
 };
-const deg = (l: number[]) => l.map((v) => `${v}°`).join(", ");
 const kAngles: Gen = (rnd, level) => {
   const a = re(() => { const v = int(rnd, 42, 84); return v !== 60 ? v : undefined; }), b = 180 - a, k = pick(rnd, [["parallelogram", "rectangle"], ["rhombus", "square"]]), w = b + (rnd() < 0.5 ? 10 : -10);
   const f = rnd() < 0.5, R = f ? [a, b, a, b] : [b, a, b, a];
@@ -378,7 +257,6 @@ const nNot: Gen = (rnd, level) => {
   const c = pick(rnd, ["rectangle", "rhombus", "rectangle", "rhombus", "square"] as Cat[]), d = parBy(rnd, c), bad = ([...CATS] as Cat[]).filter((x) => !FITS[c].includes(x)), R = pick(rnd, bad);
   return tq(level, form(rnd, `Two sides that meet in a parallelogram are ${d[0]} and ${d[1]} units long, with an angle of ${d[2]}° between them. Which name does NOT fit it?`, `A parallelogram has a ${d[2]}° angle between sides of ${d[0]} and ${d[1]} units. Which name is wrong for it?`), R, shuffled(rnd, FITS[c]).map((x): TCand => [x, x === "quadrilateral" ? "It has 4 sides, so that name fits." : `That name fits: it has ${{ parallelogram: "2 pairs of parallel sides", rectangle: "4 right angles", rhombus: "4 equal sides", square: "4 right angles and 4 equal sides", trapezoid: "" }[x]}.`]), `${whyBy(d)} ${DEFW[R]}`);
 };
-const pluralQ = (c: string) => (c === "rhombus" ? "rhombuses" : `${c}s`);
 const nBag: Gen = (rnd, level) => {
   const [s, t, r, z] = re(() => { const l = [int(rnd, 5, 29), int(rnd, 5, 29), int(rnd, 5, 29), int(rnd, 5, 29)]; return new Set([...l, l[0] + l[2], l[0] + l[1], l[2] + l[3]]).size === 7 ? l : undefined; }), k = pick(rnd, ["rectangle", "rhombus", "parallelogram"] as Cat[]), all = s + t + r + z, n = k === "rectangle" ? s + r : k === "rhombus" ? s + z : s + r + z;
   const how = k === "parallelogram" ? `Squares, rectangles, and rhombuses all have 2 pairs of parallel sides: ${s} + ${r} + ${z} = ${n}.` : `Every square is a ${k} too: ${s} + ${k === "rectangle" ? r : z} = ${n}.`;
@@ -400,8 +278,6 @@ const nCan: Gen = (rnd, level) => {
 };
 
 // ======================= 16.2.4: parallel sides in quadrilaterals =======================
-const sd = (i: number) => `${L4[i % 4]}${L4[(i + 1) % 4]}`;
-const goes = (p: P, i: number) => `${sd(i)} goes ${mv(side(p, i))}`;
 const pSide: Gen = (rnd, level) => {
   const c = pick(rnd, ["parallelogram", "rhombus", "rectangle", "trapezoid", "trapezoid", "trapezoid", "quadrilateral"] as Cat[]), p = quad(rnd, c), i = int(rnd, 0, 3), ok = crs(side(p, i), side(p, i + 2)) === 0, j = (i + 2) % 4, R = ok ? `side ${sd(j)}` : "no side";
   return tq(level, form(rnd, `On the grid, which side of ABCD is parallel to side ${sd(i)}?`, `Look at the grid. Side ${sd(i)} of ABCD is parallel to which side?`), R, [...shuffled(rnd, [i + 1, i + 3, i + 2]).filter((k) => `side ${sd(k)}` !== R).map((k): TCand => [`side ${sd(k)}`, k === i + 2 ? "Those two sides lean in different ways: longer, they would meet." : `Sides ${sd(i)} and ${sd(k)} meet at a corner.`]), ["no side", "One side leans in the same way."]], ok ? `${sd(i)} and ${sd(j)} lean in the same way and never meet.` : `${goes(p, i)}, and ${goes(p, j)}: they do not lean in the same way.`, fig(p));
@@ -568,23 +444,8 @@ const T16 = {
   rl: Q6(rTree, rFill, rProp, rCounter, rSum, rNot),
   ra: Q6(gProve, gWhen, gCounter, gTrue, gUse, gNone),
 };
-const intros = (): Record<keyof typeof T16, IntroPart[]> => ({
-  aa: I("The 3 angles make 180°", "Name a triangle by its largest angle. Acute: every angle is smaller than 90°. Right: one angle is exactly 90°. Obtuse: one angle is larger than 90°. The 3 angles of every triangle add up to 180°, so two angles tell you the third. When angles are given as \"times as large\", count equal parts and share 180° among them. On a grid, compare a corner with a square corner: two sides make one when their moves trade places and one turns around, such as right 8, up 7 and left 7, up 8.", "Two angles are 12° and 11°. Together they make 23°, so 157° is left for the third angle. That is more than 90°: the triangle is obtuse."),
-  ss: I("Compare the sides", `Scalene: no two sides are equal. Isosceles: at least 2 sides are equal. Equilateral: all 3 sides are equal, so it is isosceles too. Lengths can hide: write them ${US ? "with the same unit and in simplest form (6/12 is 1/2, and 12 inches are 1 foot)" : "in the same unit and with the same places (0.70 is 0.7, and 100 centimeters are 1 meter)"} before you compare. The perimeter is all 3 sides together. Take away the sides you know; if two equal sides are left, divide by 2. On a grid, two sides are equal when they cross the same numbers of spaces, such as 8 one way and 7 the other.`, `An isosceles triangle has a perimeter of 100 ${un()}, and its shortest side is 20 ${un()}. The two equal sides share 80, so each is **40** ${un()} long.`.replace(/\*\*/g, "")),
-  ct: I("Two names at once", "A triangle has a name for its angles (acute, right, or obtuse) and a name for its sides (scalene or isosceles; equilateral when all 3 are equal). Angles and sides go together: across from equal sides are equal angles. So two equal angles mean two equal sides, and three different angles mean three different sides. An equilateral triangle has three angles of 60°. Remember that the angles add up to 180°. On a grid, a square corner has moves that trade places, with one turned around: right 8, up 7 and left 7, up 8 also have the same length.", "Two angles are 10° and 10°. The third is 160°, so the triangle is obtuse. Two angles are equal, so two sides are equal: it is isosceles."),
-  nq: I("From quadrilateral to square", "A quadrilateral has 4 sides, and its 4 angles add up to 360°. A trapezoid has exactly 1 pair of parallel sides. A parallelogram has 2 pairs. Its opposite sides are equal, its opposite angles are equal, and two angles next to each other add up to 180°. So one right angle makes all 4 angles right. A rectangle is a parallelogram with 4 right angles, a rhombus one with 4 equal sides, and a square has both. The best name is the one that says the most.", "One angle of a parallelogram is 30°. The angle across from it is 30° too, and the two others are 150° each. Two sides that meet are equal, so all 4 are: it is a rhombus."),
-  cq: I("Test one rule at a time", "To sort quadrilaterals, ask: How many pairs of parallel sides? Are there 4 right angles? Are there 4 equal sides? A shape belongs to a group when it follows the rule, even if it has a better name: a square follows the rules for rectangles and for rhombuses. In a parallelogram, angles across from each other are equal, and angles next to each other add up to 180°. A fact that every shape of a group has cannot tell you more; look for a new fact. When a corner moves, test the new shape from the start.", "Is a square a parallelogram? It has 2 pairs of parallel sides, so yes. It belongs in that group, and also with the rectangles and the rhombuses."),
-  an: I("One shape, many names", "Start at the top and go down: every shape with 4 sides is a quadrilateral. With exactly 1 pair of parallel sides, it is a trapezoid, and no other name fits. With 2 pairs, it is a parallelogram. With 4 right angles, it is a rectangle too. With 4 equal sides, it is a rhombus too. With both, it is a square, and all 5 names fit. In a parallelogram, opposite sides are equal, and one right angle makes all 4 right. Two shapes share the names that are on both lists.", "What can we call a square tile? Quadrilateral, parallelogram, rectangle, rhombus, and square. When you count the rectangles in a box, count the squares too."),
-  ps: I("Same lean, never meet", "Parallel sides lean in the same way and never meet, however long they are drawn. On a grid, follow each side and write its move. Two sides are parallel when both repeat the same small step: right 7, up 11 and right 14, up 22 are parallel, because the second is the first one twice. The way back is the opposite move, left and down. In a parallelogram, opposite sides are parallel and equal, so their moves are the same. A trapezoid has exactly 1 parallel pair. Sides that meet at a corner are never parallel.", "One side goes right 12, down 11, and the side across from it goes right 24, down 22. They are parallel, but not equal: this is no parallelogram."),
-  dq: I("Copy the move", "To finish a parallelogram ABCD, use its parallel sides: the way from A to D is the same as the way from B to C. Rectangles, rhombuses, and squares are parallelograms, so this works for them too. Then check the rest: 4 right angles for a rectangle, 4 equal sides for a rhombus, both for a square. A shape cannot be drawn when the facts do not fit its name: a rectangle has only 90° angles, and opposite sides of a parallelogram are always equal. A trapezoid has exactly 1 pair of parallel sides, and it can have right angles.", "From B to C is right 11, up 12. So go right 11, up 12 from A as well, and draw D there."),
-  rl: I("A tree of shapes", "Quadrilaterals split into kinds, and the kinds split again. Rectangles and rhombuses are kinds of parallelograms, and squares are rectangles and rhombuses at once. Trapezoids are on their own branch. What is true of a kind is true of every kind below it: whatever all parallelograms have, all squares have too. It does not work upward: a rule for squares may fail for a rectangle. One shape that breaks a sentence proves that it is wrong. If groups share shapes, the shared ones are counted twice, so subtract them once.", "All parallelograms have opposite sides that are parallel. A square is a parallelogram, so its opposite sides are parallel; no need to check."),
-  ra: I("Say it and prove it", "An argument needs a reason that is always enough. To prove a name, show what the name needs: 2 pairs of parallel sides for a parallelogram, 4 right angles for a rectangle, 4 equal sides for a rhombus, both for a square. A fact that other shapes have too is not enough. To prove that a sentence is wrong, find one shape that breaks it. Relationships also help you work: if a shape is a rectangle and a rhombus, it is a square, and its area is side times side. When groups share squares, count the squares only once.", "\"Every quadrilateral with 2 equal sides is a rhombus.\" Is that true? A rectangle of 30 by 40 has equal sides across from each other, but it is no rhombus. The sentence is wrong."),
-});
-const IM = intros(); US = true; const IU = intros(); US = false;
-const usQuiz = (quiz: GkChapter["quiz"]): GkChapter["quiz"] => (rnd) => { US = true; try { return quiz(rnd); } finally { US = false; } };
 let J = 0; // small strides through the seed, as in Topic 8
-const CH = (id: string, k: keyof typeof T16): GkChapter => { J = (J % 10) + 1; return C(id, IM[k], by(J, T16[k])); };
-const CM2 = (id: string, k: keyof typeof T16): GkChapter => { const c = CH(id, k); return { ...c, us: { intro: IU[k], quiz: C(id, IU[k], usQuiz(by(J + 3, T16[k]))).quiz } }; };
+const { CH, CU: CM2 } = builder({ T: T16, intro: INTRO16, introUS: INTRO16_US, extra: EXTRA16, third: THIRD16, stride: () => (J = (J % 10) + 1) });
 export const CHAPTERS: GkChapter[] = [
   CH("16.1.1", "aa"), CM2("16.1.2", "ss"), CH("16.1.3", "ct"),
   CH("16.2.1", "nq"), CH("16.2.2", "cq"), CH("16.2.3", "an"), CH("16.2.4", "ps"), CH("16.2.5", "dq"),

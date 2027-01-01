@@ -6,12 +6,93 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Copy the move",
-      "text": "To finish a parallelogram ABCD, use its parallel sides: the way from A to D is the same as the way from B to C. Rectangles, rhombuses, and squares are parallelograms, so this works for them too. Then check the rest: 4 right angles for a rectangle, 4 equal sides for a rhombus, both for a square. A shape cannot be drawn when the facts do not fit its name: a rectangle has only 90° angles, and opposite sides of a parallelogram are always equal. A trapezoid has exactly 1 pair of parallel sides, and it can have right angles."
+      "heading": "Copy the way",
+      "text": "How can you finish a parallelogram when three corners are there? Use the parallel sides: the way from A to D is the same as the way from B to C.\nIn the picture, from B to C it is 1 right and 3 up. Do the same from A (2, 1). You come to D (3, 4).",
+      "pic": {
+        "kind": "plane",
+        "x": 10,
+        "y": 6,
+        "pts": [
+          [
+            2,
+            1,
+            "A"
+          ],
+          [
+            7,
+            2,
+            "B"
+          ],
+          [
+            8,
+            5,
+            "C"
+          ],
+          [
+            3,
+            4,
+            "D"
+          ]
+        ],
+        "loop": [
+          [
+            2,
+            1
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            8,
+            5
+          ],
+          [
+            3,
+            4
+          ]
+        ]
+      }
     },
     {
-      "heading": "Example",
-      "text": "From B to C is right 11, up 12. So go right 11, up 12 from A as well, and draw D there."
+      "heading": "Example 1: The corners go around",
+      "text": "ABCD means: A, B, C, D, one after the other, all around the shape. So D is next to C and next to A. It is across from B.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Rectangle, rhombus, and square",
+      "text": "They are parallelograms, too. So the same way works for all of them.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Which name?",
+      "text": "Join (20, 20), (30, 20), (30, 30), and (20, 30). Each side is 10 units long, and the corners are square. It is a square.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: What can not be drawn?",
+      "text": "A rectangle with an angle of 80°: no, because all 4 angles must be 90°. A trapezoid with sides that are all equal: no, because then it has 2 pairs of parallel sides.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Find the corner and move the shape",
+      "text": "A (20, 20), B (30, 21), and C (34, 30) are three corners of a parallelogram. The whole shape moves 11 right and 10 down. Where is D now?\n1. From B to C: 4 right and 9 up.\n2. The same from A: 20 + 4 = 24, and 20 + 9 = 29. So D is at (24, 29).\n3. Move D: 24 + 11 = 35, and 29 − 10 = 19. Now D is at (35, 19).\nYou can also move A, B, and C first, and then find D. You come to the same point.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not go from C the way from B to C. Start at A.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Is the way from A to B the same as the way from D to C? Then your corner is right.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- From A to D is the same as from B to C.\n- The letters go around the shape.\n- When a shape moves, every corner moves in the same way.",
+      "kind": "sum"
     }
   ],
   "sets": [

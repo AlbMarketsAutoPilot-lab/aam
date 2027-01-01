@@ -7,11 +7,89 @@
   "intro": [
     {
       "heading": "Compare the sides",
-      "text": "Scalene: no two sides are equal. Isosceles: at least 2 sides are equal. Equilateral: all 3 sides are equal, so it is isosceles too. Lengths can hide: write them in the same unit and with the same places (0.70 is 0.7, and 100 centimeters are 1 meter) before you compare. The perimeter is all 3 sides together. Take away the sides you know; if two equal sides are left, divide by 2. On a grid, two sides are equal when they cross the same numbers of spaces, such as 8 one way and 7 the other."
+      "text": "A triangle has a name for its sides.\n- Scalene: no two sides are equal.\n- Isosceles: at least two sides are equal.\n- Equilateral: all three sides are equal.\nAn equilateral triangle is isosceles, too, because it has at least two equal sides.",
+      "pic": {
+        "kind": "geoMany",
+        "items": [
+          {
+            "pts": [
+              [
+                0,
+                0
+              ],
+              [
+                4,
+                0
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            "c": 0,
+            "ticks": true
+          },
+          {
+            "pts": [
+              [
+                0,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            "c": 1,
+            "ticks": true
+          }
+        ],
+        "letters": true
+      }
     },
     {
-      "heading": "Example",
-      "text": "An isosceles triangle has a perimeter of 100 centimeters, and its shortest side is 20 centimeters. The two equal sides share 80, so each is 40 centimeters long."
+      "heading": "Example 1: Lengths can hide",
+      "text": "1.3 and 1.30 are the same length. So are 1.3 m and 130 cm. Write all the lengths in the same way, and in one unit, before you compare.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: All three are equal",
+      "text": "An equilateral triangle has sides of 20.3 centimeters. All the way around it is 3 × 20.3 = **60.9** centimeters. Go back: 60.9 ÷ 3 = 20.3.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Two are equal",
+      "text": "An isosceles triangle has two sides of 20.2 centimeters and one of 13.4 centimeters. The perimeter is 20.2 + 20.2 + 13.4 = 53.8 centimeters.\nGo back: take the third side away, 53.8 − 13.4 = 40.4. Then share it between two equal sides: 40.4 ÷ 2 = 20.2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: On a grid",
+      "text": "Side AB goes 1 right and 3 up. Side AC goes 3 right and 1 up. The same two numbers, so the two sides are equally long.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: How much longer?",
+      "text": "The perimeter is 70.3 centimeters. Each of the two equal sides is 13.1 centimeters longer than the third side. How long is the third side?\n1. Cut off the longer parts. There are two of them: 2 × 13.1 = 26.2.\n2. What is left: 70.3 − 26.2 = 44.1. Now all three sides are equal.\n3. The third side: 44.1 ÷ 3 = **14.7** centimeters.\n4. Each equal side: 14.7 + 13.1 = **27.8** centimeters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Two sides are longer, not only one. So take the longer part away twice.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Add all three sides at the end. Is the sum the perimeter of the question?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Equal sides: none, at least two, or three.\n- Same unit, same way of writing.\n- The perimeter is the sum of all three sides.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -181,11 +259,89 @@
     "intro": [
       {
         "heading": "Compare the sides",
-        "text": "Scalene: no two sides are equal. Isosceles: at least 2 sides are equal. Equilateral: all 3 sides are equal, so it is isosceles too. Lengths can hide: write them with the same unit and in simplest form (6/12 is 1/2, and 12 inches are 1 foot) before you compare. The perimeter is all 3 sides together. Take away the sides you know; if two equal sides are left, divide by 2. On a grid, two sides are equal when they cross the same numbers of spaces, such as 8 one way and 7 the other."
+        "text": "A triangle has a name for its sides.\n- Scalene: no two sides are equal.\n- Isosceles: at least two sides are equal.\n- Equilateral: all three sides are equal.\nAn equilateral triangle is isosceles, too, because it has at least two equal sides.",
+        "pic": {
+          "kind": "geoMany",
+          "items": [
+            {
+              "pts": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  4,
+                  0
+                ],
+                [
+                  1,
+                  3
+                ]
+              ],
+              "c": 0,
+              "ticks": true
+            },
+            {
+              "pts": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  2,
+                  0
+                ],
+                [
+                  1,
+                  3
+                ]
+              ],
+              "c": 1,
+              "ticks": true
+            }
+          ],
+          "letters": true
+        }
       },
       {
-        "heading": "Example",
-        "text": "An isosceles triangle has a perimeter of 100 inches, and its shortest side is 20 inches. The two equal sides share 80, so each is 40 inches long."
+        "heading": "Example 1: Lengths can hide",
+        "text": "1 1/2 and 1 2/4 are the same length. So are 1 1/2 ft and 18 in. Write all the lengths in the same way, and in one unit, before you compare.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: All three are equal",
+        "text": "An equilateral triangle has sides of 20 1/4 inches. All the way around it is 3 × 20 1/4 = **60 3/4** inches. Go back: 60 3/4 ÷ 3 = 20 1/4.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: Two are equal",
+        "text": "An isosceles triangle has two sides of 20 1/2 inches and one of 13 1/4 inches. The perimeter is 20 1/2 + 20 1/2 + 13 1/4 = 54 1/4 inches.\nGo back: take the third side away, 54 1/4 − 13 1/4 = 41. Then share it between two equal sides: 41 ÷ 2 = 20 1/2.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: On a grid",
+        "text": "Side AB goes 1 right and 3 up. Side AC goes 3 right and 1 up. The same two numbers, so the two sides are equally long.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: How much longer?",
+        "text": "The perimeter is 71 1/4 inches. Each of the two equal sides is 13 1/2 inches longer than the third side. How long is the third side?\n1. Cut off the longer parts. There are two of them: 2 × 13 1/2 = 27.\n2. What is left: 71 1/4 − 27 = 44 1/4. Now all three sides are equal.\n3. The third side: 44 1/4 ÷ 3 = **14 3/4** inches.\n4. Each equal side: 14 3/4 + 13 1/2 = **28 1/4** inches.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "Two sides are longer, not only one. So take the longer part away twice.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Add all three sides at the end. Is the sum the perimeter of the question?",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Equal sides: none, at least two, or three.\n- Same unit, same way of writing.\n- The perimeter is the sum of all three sides.",
+        "kind": "sum"
       }
     ],
     "sets": [

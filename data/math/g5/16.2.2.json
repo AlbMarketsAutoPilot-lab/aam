@@ -7,11 +7,169 @@
   "intro": [
     {
       "heading": "Test one rule at a time",
-      "text": "To sort quadrilaterals, ask: How many pairs of parallel sides? Are there 4 right angles? Are there 4 equal sides? A shape belongs to a group when it follows the rule, even if it has a better name: a square follows the rules for rectangles and for rhombuses. In a parallelogram, angles across from each other are equal, and angles next to each other add up to 180°. A fact that every shape of a group has cannot tell you more; look for a new fact. When a corner moves, test the new shape from the start."
+      "text": "To sort quadrilaterals, ask three questions. Answer them one after the other:\n1. How many pairs of parallel sides?\n2. Are there 4 right angles?\n3. Are there 4 equal sides?\nA shape belongs to a group when it follows the rule. It does not matter what else it has.",
+      "pic": {
+        "kind": "geoMany",
+        "items": [
+          {
+            "pts": [
+              [
+                0,
+                0
+              ],
+              [
+                4,
+                0
+              ],
+              [
+                3,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "c": 0,
+            "ticks": true,
+            "rt": true
+          },
+          {
+            "pts": [
+              [
+                0,
+                0
+              ],
+              [
+                3,
+                0
+              ],
+              [
+                4,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "c": 1,
+            "ticks": true,
+            "rt": true
+          },
+          {
+            "pts": [
+              [
+                0,
+                0
+              ],
+              [
+                4,
+                0
+              ],
+              [
+                4,
+                2
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "c": 2,
+            "ticks": true,
+            "rt": true
+          },
+          {
+            "pts": [
+              [
+                2,
+                0
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "c": 3,
+            "ticks": true,
+            "rt": true
+          },
+          {
+            "pts": [
+              [
+                0,
+                0
+              ],
+              [
+                3,
+                0
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                0,
+                3
+              ]
+            ],
+            "c": 4,
+            "ticks": true,
+            "rt": true
+          }
+        ],
+        "letters": true,
+        "grid": true
+      }
     },
     {
-      "heading": "Example",
-      "text": "Is a square a parallelogram? It has 2 pairs of parallel sides, so yes. It belongs in that group, and also with the rectangles and the rhombuses."
+      "heading": "Example 1: Squares count, too",
+      "text": "\"Find every rectangle.\" A rectangle needs 4 right angles. A square has 4 right angles. So every square belongs to the rectangles.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Two rings",
+      "text": "Ring 1: 4 right angles. Ring 2: 4 equal sides. A rhombus is only in Ring 2. A square is in both rings. A trapezoid is outside both of them.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Angles",
+      "text": "75°, 105°, 75°, 105°: opposite angles are equal, and two angles next to each other make 180°. So this can be a parallelogram.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: What is missing?",
+      "text": "A parallelogram has one right angle. Then all its angles are right, and it is a rectangle. To be a square, it needs 4 equal sides, too.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A rule with \"but not\"",
+      "text": "Which shapes of the picture have 4 equal sides, but not 4 right angles?\n1. First the part before \"but\": 4 equal sides. These are D and E.\n2. Now leave out the ones with 4 right angles. E is a square. So it goes out.\n3. Only D is left.\nDo it in two steps, and use a pencil. In \"one or the other, but not both\", the shapes that have both go out.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A shape can lie on its corner and be a square. Turn your head, or count the units on the grid.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Test your rule with every shape: the ones that you took and the ones that you left.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- One question after the other.\n- \"But not\" takes shapes away.\n- A square follows the rule for rectangles and the rule for rhombuses.",
+      "kind": "sum"
     }
   ],
   "sets": [

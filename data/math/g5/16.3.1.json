@@ -7,11 +7,108 @@
   "intro": [
     {
       "heading": "A tree of shapes",
-      "text": "Quadrilaterals split into kinds, and the kinds split again. Rectangles and rhombuses are kinds of parallelograms, and squares are rectangles and rhombuses at once. Trapezoids are on their own branch. What is true of a kind is true of every kind below it: whatever all parallelograms have, all squares have too. It does not work upward: a rule for squares may fail for a rectangle. One shape that breaks a sentence proves that it is wrong. If groups share shapes, the shared ones are counted twice, so subtract them once."
+      "text": "Quadrilaterals split into kinds, and the kinds split again. Think of a family tree:\n- At the top: quadrilaterals.\n- Below: trapezoids and parallelograms.\n- Below the parallelograms: rectangles and rhombuses.\n- At the bottom: squares. They are rectangles and rhombuses at the same time.\nWhat is true for a shape is true for all the kinds below it.",
+      "pic": {
+        "kind": "tree",
+        "nodes": [
+          [
+            "Quadrilateral",
+            165,
+            0
+          ],
+          [
+            "Trapezoid",
+            72,
+            1
+          ],
+          [
+            "Parallelogram",
+            250,
+            1
+          ],
+          [
+            "Rectangle",
+            180,
+            2
+          ],
+          [
+            "Rhombus",
+            320,
+            2
+          ],
+          [
+            "Square",
+            250,
+            3
+          ]
+        ],
+        "links": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      }
     },
     {
-      "heading": "Example",
-      "text": "All parallelograms have opposite sides that are parallel. A square is a parallelogram, so its opposite sides are parallel; no need to check."
+      "heading": "Example 1: Always, sometimes, never",
+      "text": "- A square is always a rhombus.\n- A rhombus is sometimes a square.\n- A trapezoid is never a parallelogram.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Down, not up",
+      "text": "In a rhombus, the lines between opposite corners make right angles. This is true for squares, too, because every square is a rhombus. It does not have to be true for rectangles.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Prove that a sentence is wrong",
+      "text": "\"Every parallelogram has right angles.\" One shape is enough to show that this is wrong: a parallelogram with an angle of 50°.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Do not count twice",
+      "text": "There are 90 rectangles and 80 rhombuses. 50 of them are squares, and they are in both groups. 90 + 80 = 170 counts the squares twice. So there are 170 − 50 = **120** shapes.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Go back from all the shapes",
+      "text": "There are 120 shapes. Each one is a rectangle or a rhombus. 90 are rectangles, and 50 are squares. How many are rhombuses?\n1. Not rectangles: 120 − 90 = 30. These are rhombuses, but not squares.\n2. The squares are rhombuses, too: 30 + 50 = **80**.\nMany people stop at 30. But every square is a rhombus!",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "\"All squares are rectangles\" is true. \"All rectangles are squares\" is not. The order of the words matters.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Draw two rings that overlap. Write the squares in the middle, and add all the parts.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Every shape is a kind of the shapes above it.\n- One shape that does not fit proves that \"every\" is wrong.\n- Squares belong to both groups: do not count them twice.",
+      "kind": "sum"
     }
   ],
   "sets": [

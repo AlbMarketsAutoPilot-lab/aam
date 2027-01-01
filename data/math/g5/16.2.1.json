@@ -7,11 +7,164 @@
   "intro": [
     {
       "heading": "From quadrilateral to square",
-      "text": "A quadrilateral has 4 sides, and its 4 angles add up to 360°. A trapezoid has exactly 1 pair of parallel sides. A parallelogram has 2 pairs. Its opposite sides are equal, its opposite angles are equal, and two angles next to each other add up to 180°. So one right angle makes all 4 angles right. A rectangle is a parallelogram with 4 right angles, a rhombus one with 4 equal sides, and a square has both. The best name is the one that says the most."
+      "text": "A quadrilateral has 4 sides. Some have special names:\n- Trapezoid: exactly 1 pair of parallel sides.\n- Parallelogram: 2 pairs of parallel sides.\n- Rectangle: a parallelogram with 4 right angles.\n- Rhombus: a parallelogram with 4 equal sides.\n- Square: 4 right angles and 4 equal sides.\nThe best name is the one that says the most.",
+      "pic": {
+        "kind": "geoMany",
+        "items": [
+          {
+            "pts": [
+              [
+                0,
+                0
+              ],
+              [
+                4,
+                0
+              ],
+              [
+                3,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "c": 0,
+            "ticks": true,
+            "rt": true
+          },
+          {
+            "pts": [
+              [
+                0,
+                0
+              ],
+              [
+                3,
+                0
+              ],
+              [
+                4,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "c": 1,
+            "ticks": true,
+            "rt": true
+          },
+          {
+            "pts": [
+              [
+                0,
+                0
+              ],
+              [
+                4,
+                0
+              ],
+              [
+                4,
+                2
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "c": 2,
+            "ticks": true,
+            "rt": true
+          },
+          {
+            "pts": [
+              [
+                2,
+                0
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "c": 3,
+            "ticks": true,
+            "rt": true
+          },
+          {
+            "pts": [
+              [
+                0,
+                0
+              ],
+              [
+                3,
+                0
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                0,
+                3
+              ]
+            ],
+            "c": 4,
+            "ticks": true,
+            "rt": true
+          }
+        ],
+        "letters": true,
+        "grid": true
+      }
     },
     {
-      "heading": "Example",
-      "text": "One angle of a parallelogram is 30°. The angle across from it is 30° too, and the two others are 150° each. Two sides that meet are equal, so all 4 are: it is a rhombus."
+      "heading": "Example 1: Four angles make 360°",
+      "text": "Three angles are 100°, 100°, and 35°. Together: 235°. The fourth one is 360 − 235 = **125** degrees.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: What a parallelogram always has",
+      "text": "Opposite sides are equal. Opposite angles are equal. Two angles next to each other make 180°.\nIf one angle is 35°, the one across from it is 35°, too. The one next to it is 180 − 35 = **145** degrees.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The perimeter",
+      "text": "A rectangle has the sides 20.4 and 30.3. All the way around: 2 × 20.4 + 2 × 30.3 = **101.4**. Go back: half of it is 50.7, and 50.7 − 20.4 = 30.3.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Two angles that are not equal",
+      "text": "In a parallelogram, angle B is 7° larger than the angle A next to it. How large are they?\n1. Together they make 180°. The question does not say that. You must know it.\n2. 180 − 7 = 173. Share it: 173 ÷ 2 = 86.5.\n3. Angle A is **86.5** degrees, and angle B is **93.5** degrees.\nAnd if B is 17 times as large as A? Then there are 18 equal parts: 180 ÷ 18 = 10. A is 10°, and B is 170°.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Two angles next to each other make 180°, not 90° and not 360°.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Add all four angles of your shape. Together they must make 360°.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- First count the parallel sides, then look at the angles and the sides.\n- Opposite: equal. Next to each other: 180° together.\n- All four angles: 360°.",
+      "kind": "sum"
     }
   ],
   "sets": [

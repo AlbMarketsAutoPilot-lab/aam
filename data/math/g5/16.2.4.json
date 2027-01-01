@@ -7,11 +7,92 @@
   "intro": [
     {
       "heading": "Same lean, never meet",
-      "text": "Parallel sides lean in the same way and never meet, however long they are drawn. On a grid, follow each side and write its move. Two sides are parallel when both repeat the same small step: right 7, up 11 and right 14, up 22 are parallel, because the second is the first one twice. The way back is the opposite move, left and down. In a parallelogram, opposite sides are parallel and equal, so their moves are the same. A trapezoid has exactly 1 parallel pair. Sides that meet at a corner are never parallel."
+      "text": "Parallel sides lean in the same way. They never meet, no matter how long you draw them. On a grid, write down the way of each side.\nIn the picture, AB goes 4 right and 2 up. From D to C it is 2 right and 1 up. Twice 2 right, 1 up is 4 right, 2 up. So AB and DC are parallel, and AB is twice as long.",
+      "pic": {
+        "kind": "plane",
+        "x": 10,
+        "y": 6,
+        "pts": [
+          [
+            2,
+            1,
+            "A"
+          ],
+          [
+            6,
+            3,
+            "B"
+          ],
+          [
+            5,
+            5,
+            "C"
+          ],
+          [
+            3,
+            4,
+            "D"
+          ]
+        ],
+        "loop": [
+          [
+            2,
+            1
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            3,
+            4
+          ]
+        ]
+      }
     },
     {
-      "heading": "Example",
-      "text": "One side goes right 12, down 11, and the side across from it goes right 24, down 22. They are parallel, but not equal: this is no parallelogram."
+      "heading": "Example 1: The small step",
+      "text": "\"20 right, 10 down\" and \"60 right, 30 down\" repeat the same small step: 2 right, 1 down. So they are parallel.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: The way back",
+      "text": "From B to C it is 10 right and 20 up. From C to B it is the opposite: 10 left and 20 down. The line is the same.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Opposite sides",
+      "text": "In a parallelogram, both pairs of opposite sides are parallel. In a trapezoid, exactly one pair is.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Three times as long",
+      "text": "A is at (20, 10), and B is at (22, 11). CD goes the same way, but it is 5 times as long. C is at (11, 20). Where is D?\n1. From A to B: 2 right, 1 up.\n2. 5 times this way: 10 right, 5 up.\n3. Start at C: 11 + 10 = 21, and 20 + 5 = 25. D is at (21, 25).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Come back home",
+      "text": "AB goes 10 right. BC goes 20 up. CD goes 13 left and 5 down. Now you are 3 left and 15 up from A. So the last side, DA, goes 3 right and 15 down.\nAll four ways together bring you back to the start.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "\"2 right, 3 up\" and \"3 right, 2 up\" are not parallel. The numbers are the same, but the lean is not.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put a ruler along one side, and slide it to the other one. Does it fit?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Parallel: the same small step.\n- Longer: multiply both numbers of the way.\n- Around a shape, you always come back.",
+      "kind": "sum"
     }
   ],
   "sets": [
