@@ -1,0 +1,195 @@
+{
+  "id": "alg2-5.1.1",
+  "number": "5.1.1",
+  "name": "Roots of integers",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Going back from a power",
+      "text": "You know that √900 = 30, because 30² = 900. A root goes back from a power. But there are more powers than squares:\n- The cube root of 27,000 is 30, because 30³ = 27,000.\n- The fourth root of 810,000 is 30, because 30 × 30 × 30 × 30 = 810,000.\nThe small number in the corner of the root sign is the **index**. It says how many equal factors you look for. A root without a small number is a square root."
+    },
+    {
+      "heading": "Example 1: A fourth root",
+      "text": "⁴√160,000\n1. Look for a number that gives 160,000 as four equal factors.\n2. 20² = 400, and 400 × 400 = 160,000. So 20 is right.\n3. ⁴√160,000 = 20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A negative number under the root",
+      "text": "∛(−8,000) = −20, because three negative factors give a negative number. Every number has a cube root. This is true for every odd index.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: When there is no real root",
+      "text": "⁴√(−160,000) is not a real number. Four equal factors never give a negative number: two and two of them make positive numbers. This is true for every even index.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Two questions that are not the same",
+      "text": "- Which real numbers solve x⁴ = 160,000? Both 20 and −20, because the fourth power of each one is positive.\n- What is the value of ⁴√160,000? Only 20. The root sign with an even index always means the root that is not negative.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The place of the minus sign",
+      "text": "In −⁴√160,000, the minus sign stands in front of the root. First take the root, and then change the sign: the value is −20. Nothing negative stands under the root, so all is fine.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A root that is not whole",
+      "text": "Where does ∛30,000 lie? 31³ = 29,791 and 32³ = 32,768. So it lies between 31 and 32.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Two steps",
+      "text": "∛n = −30. What is √(n² ÷ 900)?\n1. Go back to n: n = (−30)³ = −27,000.\n2. Square it: n² = 729,000,000. It is positive.\n3. Divide: 729,000,000 ÷ 900 = 810,000.\n4. Take the root: √810,000 = 900.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A root is not a division. The fourth root of 160,000 is not 160,000 ÷ 4.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Multiply your answer by itself as often as the index says. Do you get the number under the root?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- The index says how many equal factors you look for.\n- Odd index: every number has one real root, and it has the sign of the number.\n- Even index: a negative number has no real root.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Work out ⁵√32.",
+          "answer": "2",
+          "wrong": [
+            {
+              "option": "16",
+              "text": "A root is not half of the number. 2 × 2 × 2 × 2 × 2 = 32, so ⁵√32 = 2."
+            },
+            {
+              "option": "3",
+              "text": "3⁵ = 243. That is too much. 2 × 2 × 2 × 2 × 2 = 32, so ⁵√32 = 2."
+            },
+            {
+              "option": "4",
+              "text": "That is 2 too much: check your work. 2 × 2 × 2 × 2 × 2 = 32, so ⁵√32 = 2."
+            }
+          ],
+          "right": "2. 2 × 2 × 2 × 2 × 2 = 32, so ⁵√32 = 2."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Work out −⁶√729.",
+          "answer": "−3",
+          "wrong": [
+            {
+              "option": "−4",
+              "text": "4⁶ = 4,096, not 729. The minus sign stands in front of the root, not under it. ⁶√729 = 3, so the value is −3."
+            },
+            {
+              "option": "3",
+              "text": "The minus sign in front of the root stays. The minus sign stands in front of the root, not under it. ⁶√729 = 3, so the value is −3."
+            },
+            {
+              "option": "−2",
+              "text": "That is 1 too much: check your work. The minus sign stands in front of the root, not under it. ⁶√729 = 3, so the value is −3."
+            }
+          ],
+          "right": "−3. The minus sign stands in front of the root, not under it. ⁶√729 = 3, so the value is −3."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Which real numbers x make x⁴ = −81 true?",
+          "answer": "There are none",
+          "wrong": [
+            {
+              "option": "Only 3",
+              "text": "3⁴ = 81, not −81. 4 is even. So x⁴ is never negative, and no real number fits."
+            },
+            {
+              "option": "Only −3",
+              "text": "(−3)⁴ = 81, a positive number. 4 is even. So x⁴ is never negative, and no real number fits."
+            },
+            {
+              "option": "−3 and 3",
+              "text": "The fourth power of both numbers is 81, a positive number. 4 is even. So x⁴ is never negative, and no real number fits."
+            }
+          ],
+          "right": "There are none. 4 is even. So x⁴ is never negative, and no real number fits."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Between which two whole numbers does ⁵√73 lie?",
+          "answer": "Between 2 and 3",
+          "wrong": [
+            {
+              "option": "Between 1 and 2",
+              "text": "2⁵ = 32 is still less than 73. 2⁵ = 32 and 3⁵ = 243. 73 lies between them."
+            },
+            {
+              "option": "Between 8 and 9",
+              "text": "That is the place of the square root. Here you need 5 equal factors. 2⁵ = 32 and 3⁵ = 243. 73 lies between them."
+            },
+            {
+              "option": "Between 14 and 15",
+              "text": "Do not divide by 5. Try fifth powers. 2⁵ = 32 and 3⁵ = 243. 73 lies between them."
+            }
+          ],
+          "right": "Between 2 and 3. 2⁵ = 32 and 3⁵ = 243. 73 lies between them."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "What is the value of 8∛(−125) − 3⁴√256?",
+          "answer": "−52",
+          "wrong": [
+            {
+              "option": "−9",
+              "text": "The numbers in front of the roots multiply them. ∛(−125) = −5 and ⁴√256 = 4. So the value is −40 − 12 = −52."
+            },
+            {
+              "option": "−28",
+              "text": "Look at the sign in the middle. ∛(−125) = −5 and ⁴√256 = 4. So the value is −40 − 12 = −52."
+            },
+            {
+              "option": "28",
+              "text": "The cube root of a negative number is negative. ∛(−125) = −5 and ⁴√256 = 4. So the value is −40 − 12 = −52."
+            }
+          ],
+          "right": "−52. ∛(−125) = −5 and ⁴√256 = 4. So the value is −40 − 12 = −52."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Which of these is not a real number?",
+          "answer": "⁶√(−729)",
+          "wrong": [
+            {
+              "option": "−⁴√256",
+              "text": "The minus sign stands in front of the root. The value is −4. 6 equal factors never give a negative number, because 6 is even. So ⁶√(−729) is not real."
+            },
+            {
+              "option": "⁵√(−3,125)",
+              "text": "(−5)⁵ = −3,125, so this root is −5. 6 equal factors never give a negative number, because 6 is even. So ⁶√(−729) is not real."
+            },
+            {
+              "option": "−∛(−27)",
+              "text": "The value is 3: two minus signs. 6 equal factors never give a negative number, because 6 is even. So ⁶√(−729) is not real."
+            }
+          ],
+          "right": "⁶√(−729). 6 equal factors never give a negative number, because 6 is even. So ⁶√(−729) is not real."
+        }
+      ]
+    }
+  ]
+}

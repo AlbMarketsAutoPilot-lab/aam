@@ -1,0 +1,195 @@
+{
+  "id": "alg2-5.2.4",
+  "number": "5.2.4",
+  "name": "Simplify radical expressions using conjugates",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "The same numbers with another sign",
+      "text": "30 + √20 and 30 − √20 are **conjugates**: the same two terms, but with the other sign in the middle.\nMultiply them, and the terms with the root cancel: (30 + √20)(30 − √20) = 900 − 20 = 880. No root is left! That is how you get a root with a second term out of a denominator."
+    },
+    {
+      "heading": "Example 1: The product of conjugates",
+      "text": "(50 − √30)(50 + √30)\n1. First square minus second square: 2,500 − 30.\n2. The value is 2,470.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A denominator with two terms",
+      "text": "440/(30 + √20)\n1. Multiply above and below the line by 30 − √20.\n2. Below the line: 900 − 20 = 880.\n3. Above the line: 440(30 − √20).\n4. Simplify 440/880 to 1/2, and √20 to 2√5: (30 − 2√5)/2 = 15 − √5.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Two roots below the line",
+      "text": "30/(√50 − √20)\n1. The conjugate is √50 + √20. Below the line: 50 − 20 = 30.\n2. The 30 cancels. The answer is √50 + √20 = 5√2 + 2√5.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A root above the line, too",
+      "text": "√31/(√31 − 5)\n1. Multiply by √31 + 5. Below the line: 31 − 25 = 6.\n2. Above the line: √31(√31 + 5) = 31 + 5√31.\n3. The answer is (31 + 5√31)/6.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Two terms above and below",
+      "text": "(20 + √30)/(20 − √30)\n1. Above the line you get (20 + √30)² = 400 + 40√30 + 30 = 430 + 40√30.\n2. Below the line: 400 − 30 = 370.\n3. Divide all by 10: (43 + 4√30)/37.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A negative denominator",
+      "text": "20/(5 − √30): below the line, 25 − 30 = −5. So you get −4(5 + √30) = −20 − 4√30.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: A long sum",
+      "text": "1/(√400 + √401) + 1/(√401 + √402) + … + 1/(√440 + √441)\n1. Use the conjugate for each fraction. Each denominator becomes 1, as in 401 − 400.\n2. The fractions become √401 − √400, then √402 − √401, and so on.\n3. In the sum, nearly everything cancels. Only √441 − √400 is left.\n4. That is 21 − 20 = 1.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "For 30 + √20, do not multiply by √20 alone. Then a root stays below the line.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Is the denominator a whole number without a root? Did you divide every term above the line?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Conjugates differ only in the sign in the middle.\n- Their product is the first square minus the second square.\n- Multiply above and below the line by the conjugate.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Simplify (6 + 2√7)(6 − 2√7).",
+          "answer": "8",
+          "wrong": [
+            {
+              "option": "−8",
+              "text": "The number is right, but its sign is wrong. The middle terms cancel. 6² = 36 and (2√7)² = 28, so the product is 36 − 28 = 8."
+            },
+            {
+              "option": "−160",
+              "text": "√7 × √7 = 7. The middle terms cancel. 6² = 36 and (2√7)² = 28, so the product is 36 − 28 = 8."
+            },
+            {
+              "option": "64",
+              "text": "The signs are different, so the last product is negative. The middle terms cancel. 6² = 36 and (2√7)² = 28, so the product is 36 − 28 = 8."
+            }
+          ],
+          "right": "8. The middle terms cancel. 6² = 36 and (2√7)² = 28, so the product is 36 − 28 = 8."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "By which expression do you multiply above and below the line, so that no root stands in the denominator of 4/(4 + √2)?",
+          "answer": "4 − √2",
+          "wrong": [
+            {
+              "option": "16 − 1√2",
+              "text": "Only the sign in the middle changes. The conjugate has the other sign in the middle. The product (4 + √2)(4 − √2) has no root."
+            },
+            {
+              "option": "4 + √2",
+              "text": "(4 + √2)² still has a term with √2. The conjugate has the other sign in the middle. The product (4 + √2)(4 − √2) has no root."
+            },
+            {
+              "option": "−4 − √2",
+              "text": "That only changes both signs. In the product, a root would stay. The conjugate has the other sign in the middle. The product (4 + √2)(4 − √2) has no root."
+            }
+          ],
+          "right": "4 − √2. The conjugate has the other sign in the middle. The product (4 + √2)(4 − √2) has no root."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Which expression is equal to 9/(4 − √2) in simplest form?",
+          "answer": "(36 + 9√2)/14",
+          "wrong": [
+            {
+              "option": "(36 + √2)/14",
+              "text": "Multiply √2 by 9, too. Multiply above and below the line by (4 + √2). The denominator becomes 16 − 2 = 14."
+            },
+            {
+              "option": "(36 − 9√2)/14",
+              "text": "Multiply by the conjugate: the sign in the middle changes. Multiply above and below the line by (4 + √2). The denominator becomes 16 − 2 = 14."
+            },
+            {
+              "option": "36 + 9√2",
+              "text": "The denominator 14 must not get lost. Multiply above and below the line by (4 + √2). The denominator becomes 16 − 2 = 14."
+            }
+          ],
+          "right": "(36 + 9√2)/14. Multiply above and below the line by (4 + √2). The denominator becomes 16 − 2 = 14."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Which expression is equal to 27/(√14 + √5) in simplest form?",
+          "answer": "3√14 − 3√5",
+          "wrong": [
+            {
+              "option": "9",
+              "text": "√14 − √5 is not √9. Multiply above and below the line by (√14 − √5). The denominator becomes 14 − 5 = 9."
+            },
+            {
+              "option": "3√14 + 3√5",
+              "text": "Multiply by the conjugate: the sign in the middle changes. Multiply above and below the line by (√14 − √5). The denominator becomes 14 − 5 = 9."
+            },
+            {
+              "option": "(3√14 − 3√5)/19",
+              "text": "√14 × √14 = 14, not 196. Multiply above and below the line by (√14 − √5). The denominator becomes 14 − 5 = 9."
+            }
+          ],
+          "right": "3√14 − 3√5. Multiply above and below the line by (√14 − √5). The denominator becomes 14 − 5 = 9."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Which expression is equal to (1 + √2)/(3 − √2) in simplest form?",
+          "answer": "(5 + 4√2)/7",
+          "wrong": [
+            {
+              "option": "(7 + 4√2)/7",
+              "text": "√2 × √2 = 2. Multiply above and below the line by (3 + √2). Above the line: 3 + √2 + 3√2 + 2 = 5 + 4√2. Below the line: 9 − 2 = 7."
+            },
+            {
+              "option": "(5 + 4√2)/11",
+              "text": "The denominator is 9 − 2. Multiply above and below the line by (3 + √2). Above the line: 3 + √2 + 3√2 + 2 = 5 + 4√2. Below the line: 9 − 2 = 7."
+            },
+            {
+              "option": "(1 + 2√2)/7",
+              "text": "Multiply by the conjugate of the denominator: its sign in the middle changes. Multiply above and below the line by (3 + √2). Above the line: 3 + √2 + 3√2 + 2 = 5 + 4√2. Below the line: 9 − 2 = 7."
+            }
+          ],
+          "right": "(5 + 4√2)/7. Multiply above and below the line by (3 + √2). Above the line: 3 + √2 + 3√2 + 2 = 5 + 4√2. Below the line: 9 − 2 = 7."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "x = 3 − 2√11. What is the value of x − 35/x?",
+          "answer": "6",
+          "wrong": [
+            {
+              "option": "3",
+              "text": "This term stands there two times. Multiply above and below the line by the conjugate: 35/x = −(3 + 2√11). Then the roots cancel, and 2 × 3 is left."
+            },
+            {
+              "option": "6 − 4√11",
+              "text": "35/x is not equal to x. Use the conjugate. Multiply above and below the line by the conjugate: 35/x = −(3 + 2√11). Then the roots cancel, and 2 × 3 is left."
+            },
+            {
+              "option": "−4√11",
+              "text": "Look at which terms cancel when you subtract. Multiply above and below the line by the conjugate: 35/x = −(3 + 2√11). Then the roots cancel, and 2 × 3 is left."
+            }
+          ],
+          "right": "6. Multiply above and below the line by the conjugate: 35/x = −(3 + 2√11). Then the roots cancel, and 2 × 3 is left."
+        }
+      ]
+    }
+  ]
+}

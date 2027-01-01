@@ -1,0 +1,434 @@
+{
+  "id": "alg2-5.6.5",
+  "number": "5.6.5",
+  "name": "Find values of inverse functions from tables",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Read a table backward",
+      "text": "In a table, f takes the number in the first row to the number below it. The inverse function goes **up**:\n- For f(a), look for a in the row of x, and read down.\n- For f⁻¹(a), look for a in the row of f(x), and read the x above it."
+    },
+    {
+      "heading": "Example 1: One step",
+      "text": "Look at the table. What is f⁻¹(40)?\n1. Look for 40 in the row of f(x).\n2. Above it stands x = 20. So f⁻¹(40) is 20.",
+      "kind": "example",
+      "pic": {
+        "kind": "rtab",
+        "heads": [
+          "x",
+          "f(x)",
+          "g(x)"
+        ],
+        "rows": [
+          [
+            "10",
+            "20",
+            "30",
+            "40"
+          ],
+          [
+            "30",
+            "40",
+            "10",
+            "20"
+          ],
+          [
+            "40",
+            "30",
+            "20",
+            "10"
+          ]
+        ],
+        "xy": true
+      }
+    },
+    {
+      "heading": "Example 2: The inverse first",
+      "text": "What is g(f⁻¹(40))?\n1. Begin inside: f⁻¹(40) is 20.\n2. Read g at x = 20: it is 30.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The inverse second",
+      "text": "What is f⁻¹(g(30))?\n1. g(30) is 20.\n2. Look for 20 in the row of f(x). Above it stands x = 40. So the value is 40.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Two inverse functions",
+      "text": "What is f⁻¹(g⁻¹(40))?\n1. Look for 40 in the row of g(x): above it stands 10.\n2. Look for 10 in the row of f(x): above it stands 30. So the value is 30.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A new function",
+      "text": "h(x) = f(x) + 70. What is h⁻¹(110)?\n1. h(x) must be 110. So f(x) must be 40.\n2. The table gives x = 20.\nFirst take back the steps of h, and then use the table.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: An equation",
+      "text": "f⁻¹(x) = g(10). What is x?\n1. g(10) is 40, so f⁻¹(x) = 40.\n2. This means that f takes 40 to x. So x is f(40), and that is 20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: The inverse of a composition",
+      "text": "h(x) = f(g(x)). What is h⁻¹(10)?\n1. f must give 10. That happens at 30, so g(x) must be 30.\n2. g gives 30 at x = 20. So h⁻¹(10) is 20.\nf was the last step of h, so you take it back first.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not mix up the rows. For f⁻¹, you never look for the number in the row of x.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Go forward with your answer. Do you come back to the number in the question?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- f(a): read down. f⁻¹(a): read up.\n- Begin inside when two functions stand together.\n- For h(x) = f(g(x)), take back f first, and then g.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Use the table of f and g. What is f⁻¹(6) − g⁻¹(5)?",
+          "answer": "−2",
+          "wrong": [
+            {
+              "option": "−3",
+              "text": "That is 1 too little: check your work. f(0) = 6 and g(2) = 5. So you get 0 − 2 = −2."
+            },
+            {
+              "option": "2",
+              "text": "Look at the sign in the middle. f(0) = 6 and g(2) = 5. So you get 0 − 2 = −2."
+            },
+            {
+              "option": "1",
+              "text": "Those are the values that you look for. Read the x above them. f(0) = 6 and g(2) = 5. So you get 0 − 2 = −2."
+            }
+          ],
+          "right": "−2. f(0) = 6 and g(2) = 5. So you get 0 − 2 = −2.",
+          "pic": {
+            "kind": "rtab",
+            "heads": [
+              "x",
+              "f(x)",
+              "g(x)"
+            ],
+            "rows": [
+              [
+                "0",
+                "1",
+                "2",
+                "3",
+                "4",
+                "5"
+              ],
+              [
+                "6",
+                "7",
+                "2",
+                "1",
+                "0",
+                "4"
+              ],
+              [
+                "0",
+                "3",
+                "5",
+                "4",
+                "1",
+                "−1"
+              ]
+            ],
+            "xy": true
+          }
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "The table belongs to f and g. Find g(f⁻¹(6)).",
+          "answer": "1",
+          "wrong": [
+            {
+              "option": "0",
+              "text": "That is only f⁻¹(6). Now look up g there. f(0) = 6, so f⁻¹(6) = 0. Then g(0) = 1."
+            },
+            {
+              "option": "6",
+              "text": "That is f(0). The second step uses g. f(0) = 6, so f⁻¹(6) = 0. Then g(0) = 1."
+            },
+            {
+              "option": "2",
+              "text": "That is 1 too much: check your work. f(0) = 6, so f⁻¹(6) = 0. Then g(0) = 1."
+            }
+          ],
+          "right": "1. f(0) = 6, so f⁻¹(6) = 0. Then g(0) = 1.",
+          "pic": {
+            "kind": "rtab",
+            "heads": [
+              "x",
+              "f(x)",
+              "g(x)"
+            ],
+            "rows": [
+              [
+                "0",
+                "1",
+                "2",
+                "3",
+                "4",
+                "5"
+              ],
+              [
+                "6",
+                "5",
+                "7",
+                "−1",
+                "4",
+                "2"
+              ],
+              [
+                "1",
+                "4",
+                "2",
+                "7",
+                "−1",
+                "3"
+              ]
+            ],
+            "xy": true
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "The table belongs to f and g. Find f⁻¹(g(−2)).",
+          "answer": "1",
+          "wrong": [
+            {
+              "option": "3",
+              "text": "That is f(g(−2)). Look for 2 in the row of f(x), and read the x above it. g(−2) = 2. And f(1) = 2, so f⁻¹(2) = 1."
+            },
+            {
+              "option": "2",
+              "text": "That is only g(−2). Look for 2 in the row of f(x), and read the x above it. g(−2) = 2. And f(1) = 2, so f⁻¹(2) = 1."
+            },
+            {
+              "option": "4",
+              "text": "That is 3 too much: check your work. g(−2) = 2. And f(1) = 2, so f⁻¹(2) = 1."
+            }
+          ],
+          "right": "1. g(−2) = 2. And f(1) = 2, so f⁻¹(2) = 1.",
+          "pic": {
+            "kind": "rtab",
+            "heads": [
+              "x",
+              "f(x)",
+              "g(x)"
+            ],
+            "rows": [
+              [
+                "−3",
+                "−2",
+                "−1",
+                "0",
+                "1",
+                "2"
+              ],
+              [
+                "−4",
+                "1",
+                "−2",
+                "−1",
+                "2",
+                "3"
+              ],
+              [
+                "0",
+                "2",
+                "−1",
+                "−2",
+                "3",
+                "1"
+              ]
+            ],
+            "xy": true
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Use the table of f and g. Find f⁻¹(g⁻¹(−4)).",
+          "answer": "2",
+          "wrong": [
+            {
+              "option": "3",
+              "text": "The second step is f⁻¹(−3), not f(−3). g(−3) = −4, so g⁻¹(−4) = −3. And f(2) = −3, so f⁻¹(−3) = 2."
+            },
+            {
+              "option": "4",
+              "text": "That is 2 too much: check your work. g(−3) = −4, so g⁻¹(−4) = −3. And f(2) = −3, so f⁻¹(−3) = 2."
+            },
+            {
+              "option": "5",
+              "text": "That is 3 too much: check your work. g(−3) = −4, so g⁻¹(−4) = −3. And f(2) = −3, so f⁻¹(−3) = 2."
+            }
+          ],
+          "right": "2. g(−3) = −4, so g⁻¹(−4) = −3. And f(2) = −3, so f⁻¹(−3) = 2.",
+          "pic": {
+            "kind": "rtab",
+            "heads": [
+              "x",
+              "f(x)",
+              "g(x)"
+            ],
+            "rows": [
+              [
+                "−3",
+                "−2",
+                "−1",
+                "0",
+                "1",
+                "2"
+              ],
+              [
+                "3",
+                "1",
+                "0",
+                "−1",
+                "4",
+                "−3"
+              ],
+              [
+                "−4",
+                "2",
+                "3",
+                "1",
+                "−3",
+                "−2"
+              ]
+            ],
+            "xy": true
+          }
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "The table belongs to f and g. h(x) = f(x) + 4. What is h⁻¹(6)?",
+          "answer": "1",
+          "wrong": [
+            {
+              "option": "−2",
+              "text": "That is f(2). Look for 2 in the row of f(x), and read the x above it. h(x) must be 6: f(x) + 4 = 6. So f(x) = 2, and the table gives x = 1."
+            },
+            {
+              "option": "0",
+              "text": "That is 1 too little: check your work. h(x) must be 6: f(x) + 4 = 6. So f(x) = 2, and the table gives x = 1."
+            },
+            {
+              "option": "2",
+              "text": "That is the row of g. Here you need f. h(x) must be 6: f(x) + 4 = 6. So f(x) = 2, and the table gives x = 1."
+            }
+          ],
+          "right": "1. h(x) must be 6: f(x) + 4 = 6. So f(x) = 2, and the table gives x = 1.",
+          "pic": {
+            "kind": "rtab",
+            "heads": [
+              "x",
+              "f(x)",
+              "g(x)"
+            ],
+            "rows": [
+              [
+                "−2",
+                "−1",
+                "0",
+                "1",
+                "2",
+                "3"
+              ],
+              [
+                "5",
+                "4",
+                "−3",
+                "2",
+                "−2",
+                "−1"
+              ],
+              [
+                "−1",
+                "−2",
+                "3",
+                "0",
+                "2",
+                "−3"
+              ]
+            ],
+            "xy": true
+          }
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "The table belongs to f and g. For which x is f⁻¹(x) = g(4)?",
+          "answer": "3",
+          "wrong": [
+            {
+              "option": "2",
+              "text": "That is f⁻¹(0). If f⁻¹(x) is 0, then x is f(0). g(4) = 0, so f⁻¹(x) = 0. This means x = f(0) = 3."
+            },
+            {
+              "option": "0",
+              "text": "That is g(4), the value of f⁻¹(x). The x is f(0). g(4) = 0, so f⁻¹(x) = 0. This means x = f(0) = 3."
+            },
+            {
+              "option": "6",
+              "text": "That is f(4). Begin with g(4). g(4) = 0, so f⁻¹(x) = 0. This means x = f(0) = 3."
+            }
+          ],
+          "right": "3. g(4) = 0, so f⁻¹(x) = 0. This means x = f(0) = 3.",
+          "pic": {
+            "kind": "rtab",
+            "heads": [
+              "x",
+              "f(x)",
+              "g(x)"
+            ],
+            "rows": [
+              [
+                "0",
+                "1",
+                "2",
+                "3",
+                "4",
+                "5"
+              ],
+              [
+                "3",
+                "1",
+                "0",
+                "2",
+                "6",
+                "4"
+              ],
+              [
+                "7",
+                "1",
+                "4",
+                "5",
+                "0",
+                "3"
+              ]
+            ],
+            "xy": true
+          }
+        }
+      ]
+    }
+  ]
+}

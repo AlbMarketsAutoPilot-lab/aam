@@ -1,0 +1,195 @@
+{
+  "id": "alg2-5.6.1",
+  "number": "5.6.1",
+  "name": "Identify inverse functions",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Back to the beginning",
+      "text": "Put on your socks and then your shoes. To go back, you take off the shoes first and then the socks: opposite steps, in the opposite order. An **inverse function** does this with numbers.\nf and g are inverse functions when each one takes back the other one:\n- f(g(x)) = x for every x in the domain of g,\n- g(f(x)) = x for every x in the domain of f."
+    },
+    {
+      "heading": "Example 1: Test two functions",
+      "text": "f(x) = 20x + 60 and g(x) = (1/20)x − 3\n1. f(g(x)) = 20((1/20)x − 3) + 60. That is x − 60 + 60 = x.\n2. g(f(x)) = (1/20)(20x + 60) − 3. That is x + 3 − 3 = x.\nBoth give x, so they are inverse functions.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Nearly right is not right",
+      "text": "f(x) = 20x + 60 and g(x) = (1/20)x − 60. Here f(g(x)) is x − 1,200 + 60, and that is x − 1,140. So they are not inverse functions: the steps stand in the wrong order.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: In words",
+      "text": "f multiplies by 20, adds 50, and takes the cube. The inverse function takes the cube root, subtracts 50, and divides by 20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Cubes and roots",
+      "text": "f(x) = (x − 20)³ + 30 and g(x) = ∛(x − 30) + 20 are inverse functions. Look at the steps: f subtracts 20, takes the cube and adds 30. g subtracts 30, takes the cube root and adds 20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Fractions",
+      "text": "f(x) = 50/(x − 20) + 30. To go back, subtract 30. Then 50/(x − 20) is left. Divide 50 by it, and add 20. So g(x) = 50/(x − 30) + 20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Not for every x",
+      "text": "f(x) = x² and g(x) = √x. Is g(f(x)) always x? For x = −30, f gives 900, and g gives 30, not −30. So g takes f back only for x ≥ 0.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Its own inverse",
+      "text": "For which a is f(x) = (ax + 50)/(20x − 30) its own inverse function?\n1. Switch x and y: x(20y − 30) = ay + 50.\n2. Collect the terms with y: y(20x − a) = 30x + 50.\n3. So y = (30x + 50)/(20x − a). This is f(x) again when a = 30.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "An inverse function is not 1 divided by f(x), and it is not f(x) with other signs.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Try one number: put it into f, and the result into g. Do you get the first number back?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Inverse functions: f(g(x)) = x and g(f(x)) = x.\n- Opposite steps, in the opposite order.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "f(x) = 5x + 10 and g(x) = (1/5)x − 2. Is g the inverse function of f?",
+          "answer": "Yes, because f(g(x)) is x",
+          "wrong": [
+            {
+              "option": "No, because f(g(x)) is 25x",
+              "text": "5 × 1/5 = 1. Put g(x) into f: f(g(x)) = 5((1/5)x − 2) + 10 = x. And g(f(x)) is x, too."
+            },
+            {
+              "option": "No, because f(g(x)) is x + 10",
+              "text": "Work out 5((1/5)x − 2) + 10 once more. Put g(x) into f: f(g(x)) = 5((1/5)x − 2) + 10 = x. And g(f(x)) is x, too."
+            },
+            {
+              "option": "No, because f(g(x)) is x − 20",
+              "text": "Work out 5((1/5)x − 2) + 10 once more. Put g(x) into f: f(g(x)) = 5((1/5)x − 2) + 10 = x. And g(f(x)) is x, too."
+            }
+          ],
+          "right": "Yes, because f(g(x)) is x. Put g(x) into f: f(g(x)) = 5((1/5)x − 2) + 10 = x. And g(f(x)) is x, too."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "For which pair is f(g(x)) = x and g(f(x)) = x?",
+          "answer": "f(x) = (x − 7)³, g(x) = ∛x + 7",
+          "wrong": [
+            {
+              "option": "f(x) = 3x + 9, g(x) = x/3 + 3",
+              "text": "Here f(g(0)) is 18, not 0. g takes back every step of f, in the opposite order. So f(g(x)) = x and g(f(x)) = x."
+            },
+            {
+              "option": "f(x) = x³ + 1, g(x) = ∛x − 1",
+              "text": "Here f(g(8)) is 2, not 8. g takes back every step of f, in the opposite order. So f(g(x)) = x and g(f(x)) = x."
+            },
+            {
+              "option": "f(x) = 3x + 2, g(x) = −3x − 2",
+              "text": "Here f(g(0)) is −4, not 0. g takes back every step of f, in the opposite order. So f(g(x)) = x and g(f(x)) = x."
+            }
+          ],
+          "right": "f(x) = (x − 7)³, g(x) = ∛x + 7. g takes back every step of f, in the opposite order. So f(g(x)) = x and g(f(x)) = x."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "f multiplies x by 5, then adds 7, then takes the cube. Which steps does the inverse function take?",
+          "answer": "Take the cube root, then subtract 7, then divide by 5",
+          "wrong": [
+            {
+              "option": "Take the cube root, then divide by 5, then subtract 7",
+              "text": "The order is not right. Begin with the last step of f, and go back one by one. The inverse function goes back: opposite steps, in the opposite order."
+            },
+            {
+              "option": "Take the cube, then add 7, then multiply by 5",
+              "text": "Each step needs its opposite, too, not only the order. The inverse function goes back: opposite steps, in the opposite order."
+            },
+            {
+              "option": "Multiply by 5, then add 7, then take the cube",
+              "text": "Those are the steps of f itself. The inverse function goes back: opposite steps, in the opposite order."
+            }
+          ],
+          "right": "Take the cube root, then subtract 7, then divide by 5. The inverse function goes back: opposite steps, in the opposite order."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "f(x) = 6/(x − 1) − 7. Which function g takes every step of f back?",
+          "answer": "g(x) = 6/(x + 7) + 1",
+          "wrong": [
+            {
+              "option": "g(x) = (x − 1)/6 − 7",
+              "text": "Here f divides 6 by (x − 1). So the inverse must divide 6, too. Go back: add 7, and 6/(x − 1) is left. Divide 6 by it, and add 1."
+            },
+            {
+              "option": "g(x) = 6/(x + 7) − 1",
+              "text": "At the end, add 1. Go back: add 7, and 6/(x − 1) is left. Divide 6 by it, and add 1."
+            },
+            {
+              "option": "g(x) = 6/(x − 1) + 7",
+              "text": "The −7 at the end of f is taken back first, so it stands below the line. Go back: add 7, and 6/(x − 1) is left. Divide 6 by it, and add 1."
+            }
+          ],
+          "right": "g(x) = 6/(x + 7) + 1. Go back: add 7, and 6/(x − 1) is left. Divide 6 by it, and add 1."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "f(x) = (x + 4)² − 12 and g(x) = −4 − √(x + 12). For which x is g(f(x)) = x?",
+          "answer": "Only for x ≤ −4",
+          "wrong": [
+            {
+              "option": "Only for x ≥ −12",
+              "text": "−12 is the least value of f(x). Here you need the x that you begin with. g(f(x)) is −4 − √((x + 4)²) = −4 − |x + 4|. This is x only when x + 4 is not positive."
+            },
+            {
+              "option": "Only for x ≤ 4",
+              "text": "The square is 0 at x = −4. Look at the sign. g(f(x)) is −4 − √((x + 4)²) = −4 − |x + 4|. This is x only when x + 4 is not positive."
+            },
+            {
+              "option": "Only for x ≥ −4",
+              "text": "Here g(x) is never greater than −4. So these x do not come back. g(f(x)) is −4 − √((x + 4)²) = −4 − |x + 4|. This is x only when x + 4 is not positive."
+            }
+          ],
+          "right": "Only for x ≤ −4. g(f(x)) is −4 − √((x + 4)²) = −4 − |x + 4|. This is x only when x + 4 is not positive."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "f and g are inverse functions, and g(−8) = −11. g(x + 4) = −11. What is x?",
+          "answer": "−12",
+          "wrong": [
+            {
+              "option": "−15",
+              "text": "−11 is the value of g. Look at what goes into g. g has an inverse function, so it has the value −11 only at −8. So x + 4 = −8, and x = −12."
+            },
+            {
+              "option": "−7",
+              "text": "−11 is the value of g. Look at what goes into g. g has an inverse function, so it has the value −11 only at −8. So x + 4 = −8, and x = −12."
+            },
+            {
+              "option": "−4",
+              "text": "Solve x + 4 = −8. g has an inverse function, so it has the value −11 only at −8. So x + 4 = −8, and x = −12."
+            }
+          ],
+          "right": "−12. g has an inverse function, so it has the value −11 only at −8. So x + 4 = −8, and x = −12."
+        }
+      ]
+    }
+  ]
+}

@@ -13,6 +13,8 @@ type Win = Extract<CountPic, { kind: "win" }>;
 type V = Record<string, number>;
 const UP = "⁰¹²³⁴⁵⁶⁷⁸⁹", TOK = /\d+ \d+\/\d+|\d+(?:\.\d+)?|[⁴-⁹]√|⁻?[⁰¹²³⁴-⁹]+|[a-z√∛()+−×÷/^]/g, LET: V[] = [0, 1, 2].map((k) => Object.fromEntries([..."abcdefghijklmnopqrstuvwxyz"].map((c, i) => [c, 0.6 + ((i * 7 + 3 * k) % 11) * 0.21 + k * 0.13])));
 const known = new Map<string, unknown[]>();
+/** x to the power e; a negative number has a real root when its index is odd */
+const odd = (x: number, e: number) => { if (x >= 0 || Number.isInteger(e)) return x ** e; const d = [3, 5, 7, 9].find((n) => abs(e * n - Math.round(e * n)) < 1e-9); return d ? (Math.round(e * d) % 2 ? -1 : 1) * abs(x) ** e : NaN; };
 /** the value of an expression; NaN if it is none */
 function val(t0: string, v: V = {}): number {
   let l = known.get(t0) as string[] | undefined; if (!l) { l = t0.match(TOK) ?? []; if (l.join("").replace(/ /g, "") !== t0.replace(/ /g, "")) l = []; if (known.size > 50000) known.clear(); known.set(t0, l); }
@@ -20,10 +22,10 @@ function val(t0: string, v: V = {}): number {
   const atom = (): number => {
     const t = T[i++]; if (t === undefined) { bad = true; return NaN; }
     if (t === "(") { const x = sum(); if (T[i++] !== ")") bad = true; return x; }
-    if (t.endsWith("√")) { const x = atom(), n = t.length > 1 ? UP.indexOf(t[0]) : 2; return x ** (1 / n); } if (t === "∛") return Math.cbrt(atom());
+    if (t.endsWith("√")) { const x = atom(), n = t.length > 1 ? UP.indexOf(t[0]) : 2; return odd(x, 1 / n); } if (t === "∛") return Math.cbrt(atom());
     if (/^[a-z]$/.test(t)) { if (v[t] === undefined) bad = true; return v[t]; } const f = /^(\d+) (\d+)\/(\d+)$/.exec(t); if (f) return +f[1] + +f[2] / +f[3]; if (/^\d/.test(t)) return +t; bad = true; return NaN;
   };
-  const pw = (): number => { let x = atom(); for (;;) { const t = T[i]; if (t === "^") { i++; if (T[i] !== "(") bad = true; x = x ** atom(); } else if (t && /^⁻?[⁰¹²³⁴-⁹]+$/.test(t)) { i++; const n = Number([...t.replace("⁻", "")].map((c) => UP.indexOf(c)).join("")); x = x ** (t[0] === "⁻" ? -n : n); } else return x; } };
+  const pw = (): number => { let x = atom(); for (;;) { const t = T[i]; if (t === "^") { i++; if (T[i] !== "(") bad = true; x = odd(x, atom()); } else if (t && /^⁻?[⁰¹²³⁴-⁹]+$/.test(t)) { i++; const n = Number([...t.replace("⁻", "")].map((c) => UP.indexOf(c)).join("")); x = x ** (t[0] === "⁻" ? -n : n); } else return x; } };
   const fac = (): number => { let x = pw(); while (T[i] === "/" || (T[i] && !/^[)+−×÷^]$/.test(T[i]))) { if (T[i] === "/") { i++; x /= pw(); } else x *= pw(); } return x; };
   const prod = (): number => { const sg = () => { if (T[i] === "−") { i++; return -fac(); } return fac(); }; let x = sg(); while (T[i] === "×" || T[i] === "÷") { const o = T[i++], y = sg(); x = o === "×" ? x * y : x / y; } return x; };
   const sum = (): number => { let x = prod(); while (T[i] === "+" || T[i] === "−") { const o = T[i++], y = prod(); x = o === "+" ? x + y : x - y; } return x; };

@@ -1,0 +1,385 @@
+{
+  "id": "alg2-5.4.1",
+  "number": "5.4.1",
+  "name": "Solve radical equations",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Take the root back",
+      "text": "A **radical equation** has x under a root. To get x out, use the opposite step: a power on both sides.\n1. Leave the root alone on one side.\n2. Square both sides. For a cube root, take the cube.\n3. Solve, and check every solution."
+    },
+    {
+      "heading": "Example 1: One root",
+      "text": "√(x + 50) = 30\n1. Square: x + 50 = 900.\n2. x = 850. Check: √900 = 30.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: First leave the root alone",
+      "text": "2√(x − 40) + 20 = 80\n1. Subtract 20 and divide by 2: √(x − 40) = 30.\n2. Square: x − 40 = 900, so x = 940.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A solution that does not count",
+      "text": "√(x + 30) = x\n1. Square: x + 30 = x², so x² − x − 30 = 0.\n2. Factor: (x − 6)(x + 5) = 0. So x is 6 or −5.\n3. Check 6: √36 = 6 is right. Check −5: √25 is 5, not −5.\nOnly 6 is a solution. The other one is an **extraneous solution**. Squaring made it, because 5 and −5 have the same square.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: No solution",
+      "text": "√(x − 20) = −30 has no solution. You see it at once: a square root is never negative.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Roots on both sides",
+      "text": "√(3x − 40) = √(x + 60): square both sides, and you get 3x − 40 = x + 60. So x = 50. Check that no number under a root is negative.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: How far can you see?",
+      "text": "From a height of h meters, you see about d = √(13h) kilometers far. How high must you stand to see 130 kilometers far?\n1. √(13h) = 130\n2. Square: 13h = 16,900.\n3. h = 1,300 meters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Two roots and a number",
+      "text": "√(x + 41) − √(x − 20) = 1. Here you square two times.\n1. Leave one root alone: √(x + 41) = 1 + √(x − 20).\n2. Square. The right side has three terms: x + 41 = 1 + 2√(x − 20) + x − 20.\n3. Simplify: 60 = 2√(x − 20), so √(x − 20) = 30.\n4. Square again: x − 20 = 900, so x = 920. Check: √961 − √900 = 31 − 30 = 1.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Square the whole side, not each term alone.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put every solution into the first equation, not into the squared one.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Root alone, then the power on both sides, then solve.\n- With an even index, always check: squaring can make false solutions.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Solve 6⁴√(4x + 57) − 10 = −4.",
+          "answer": "−14",
+          "wrong": [
+            {
+              "option": "14",
+              "text": "The number is right, but its sign is wrong. Leave the root alone: ⁴√(4x + 57) = 1. Take the fourth power: 4x + 57 = 1. So x = −14."
+            },
+            {
+              "option": "−13",
+              "text": "That is 1 too much: check your work. Leave the root alone: ⁴√(4x + 57) = 1. Take the fourth power: 4x + 57 = 1. So x = −14."
+            },
+            {
+              "option": "−12",
+              "text": "That is 2 too much: check your work. Leave the root alone: ⁴√(4x + 57) = 1. Take the fourth power: 4x + 57 = 1. So x = −14."
+            }
+          ],
+          "right": "−14. Leave the root alone: ⁴√(4x + 57) = 1. Take the fourth power: 4x + 57 = 1. So x = −14."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Solve ∛(7x − 132) = −5.",
+          "answer": "1",
+          "wrong": [
+            {
+              "option": "−1",
+              "text": "The number is right, but its sign is wrong. A root with an odd index can be negative. Take the cube: 7x − 132 = −125. So x = 1."
+            },
+            {
+              "option": "0",
+              "text": "That is 1 too little: check your work. A root with an odd index can be negative. Take the cube: 7x − 132 = −125. So x = 1."
+            },
+            {
+              "option": "−2",
+              "text": "That is 3 too little: check your work. A root with an odd index can be negative. Take the cube: 7x − 132 = −125. So x = 1."
+            }
+          ],
+          "right": "1. A root with an odd index can be negative. Take the cube: 7x − 132 = −125. So x = 1."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "What are the solutions of 3⁴√(2x + 8) + 4 = −2?",
+          "answer": "No solution",
+          "wrong": [
+            {
+              "option": "Only −3",
+              "text": "Take the fourth power of the number on the right side, too. Leave the root alone: ⁴√(2x + 8) = −2. But a root with an even index is never negative. So no number fits."
+            },
+            {
+              "option": "Only −12",
+              "text": "Look at the signs. And put the number into the equation. Leave the root alone: ⁴√(2x + 8) = −2. But a root with an even index is never negative. So no number fits."
+            },
+            {
+              "option": "Every number",
+              "text": "The equation is not true for x = 5, for example. Leave the root alone: ⁴√(2x + 8) = −2. But a root with an even index is never negative. So no number fits."
+            }
+          ],
+          "right": "No solution. Leave the root alone: ⁴√(2x + 8) = −2. But a root with an even index is never negative. So no number fits."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Solve √(3x + 39) = 3√(−7x + 41).",
+          "answer": "5",
+          "wrong": [
+            {
+              "option": "−5",
+              "text": "The number is right, but its sign is wrong. Take the square of both sides: 3x + 39 = 9(−7x + 41). So x = 5. Both sides are equal there."
+            },
+            {
+              "option": "4",
+              "text": "That is 1 too little: check your work. Take the square of both sides: 3x + 39 = 9(−7x + 41). So x = 5. Both sides are equal there."
+            },
+            {
+              "option": "6",
+              "text": "That is 1 too much: check your work. Take the square of both sides: 3x + 39 = 9(−7x + 41). So x = 5. Both sides are equal there."
+            }
+          ],
+          "right": "5. Take the square of both sides: 3x + 39 = 9(−7x + 41). So x = 5. Both sides are equal there."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "A stone falls h meters in about t = √(h/5) seconds. How many seconds does a fall of 125 meters take?",
+          "answer": "5 seconds",
+          "wrong": [
+            {
+              "option": "4 seconds",
+              "text": "That is 1 second too little: check your work. 125 ÷ 5 = 25, and √25 = 5."
+            },
+            {
+              "option": "10 seconds",
+              "text": "Put the height into the formula and work it out step by step. 125 ÷ 5 = 25, and √25 = 5."
+            },
+            {
+              "option": "25 seconds",
+              "text": "Take the square root, too. 125 ÷ 5 = 25, and √25 = 5."
+            }
+          ],
+          "right": "5 seconds. 125 ÷ 5 = 25, and √25 = 5."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "What are the solutions of √(4x + 25) − 7 = x?",
+          "answer": "−6 and −4",
+          "wrong": [
+            {
+              "option": "Only −4",
+              "text": "Put x = −6 in: it fits, too. √(4x + 25) = x + 7. Square both sides: 4x + 25 = x² + 14x + 49. So x² + 10x + 24 = 0, and x can be −6 or −4. Both numbers fit in the first equation."
+            },
+            {
+              "option": "4 and 6",
+              "text": "Look at the signs: where are the factors 0? √(4x + 25) = x + 7. Square both sides: 4x + 25 = x² + 14x + 49. So x² + 10x + 24 = 0, and x can be −6 or −4. Both numbers fit in the first equation."
+            },
+            {
+              "option": "No solution",
+              "text": "Put x = −6 in: both sides are equal. √(4x + 25) = x + 7. Square both sides: 4x + 25 = x² + 14x + 49. So x² + 10x + 24 = 0, and x can be −6 or −4. Both numbers fit in the first equation."
+            }
+          ],
+          "right": "−6 and −4. √(4x + 25) = x + 7. Square both sides: 4x + 25 = x² + 14x + 49. So x² + 10x + 24 = 0, and x can be −6 or −4. Both numbers fit in the first equation."
+        }
+      ]
+    }
+  ],
+  "us": {
+    "intro": [
+      {
+        "heading": "Take the root back",
+        "text": "A **radical equation** has x under a root. To get x out, use the opposite step: a power on both sides.\n1. Leave the root alone on one side.\n2. Square both sides. For a cube root, take the cube.\n3. Solve, and check every solution."
+      },
+      {
+        "heading": "Example 1: One root",
+        "text": "√(x + 50) = 30\n1. Square: x + 50 = 900.\n2. x = 850. Check: √900 = 30.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: First leave the root alone",
+        "text": "2√(x − 40) + 20 = 80\n1. Subtract 20 and divide by 2: √(x − 40) = 30.\n2. Square: x − 40 = 900, so x = 940.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: A solution that does not count",
+        "text": "√(x + 30) = x\n1. Square: x + 30 = x², so x² − x − 30 = 0.\n2. Factor: (x − 6)(x + 5) = 0. So x is 6 or −5.\n3. Check 6: √36 = 6 is right. Check −5: √25 is 5, not −5.\nOnly 6 is a solution. The other one is an **extraneous solution**. Squaring made it, because 5 and −5 have the same square.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: No solution",
+        "text": "√(x − 20) = −30 has no solution. You see it at once: a square root is never negative.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: Roots on both sides",
+        "text": "√(3x − 40) = √(x + 60): square both sides, and you get 3x − 40 = x + 60. So x = 50. Check that no number under a root is negative.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 6: How far can you see?",
+        "text": "From a height of h feet, you see about d = √(1.5h) miles far. How high must you stand to see 30 miles far?\n1. √(1.5h) = 30\n2. Square: 1.5h = 900.\n3. h = 600 feet.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 7: Two roots and a number",
+        "text": "√(x + 41) − √(x − 20) = 1. Here you square two times.\n1. Leave one root alone: √(x + 41) = 1 + √(x − 20).\n2. Square. The right side has three terms: x + 41 = 1 + 2√(x − 20) + x − 20.\n3. Simplify: 60 = 2√(x − 20), so √(x − 20) = 30.\n4. Square again: x − 20 = 900, so x = 920. Check: √961 − √900 = 31 − 30 = 1.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "Square the whole side, not each term alone.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Put every solution into the first equation, not into the squared one.",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Root alone, then the power on both sides, then solve.\n- With an even index, always check: squaring can make false solutions.",
+        "kind": "sum"
+      }
+    ],
+    "sets": [
+      {
+        "questions": [
+          {
+            "level": "easy",
+            "points": 1,
+            "question": "Which number solves √(4x + 4) + 7 = 15?",
+            "answer": "15",
+            "wrong": [
+              {
+                "option": "1",
+                "text": "Take the square of both sides, not only of the left one. Leave the root alone: √(4x + 4) = 8. Take the square: 4x + 4 = 64. So x = 15."
+              },
+              {
+                "option": "−15",
+                "text": "The number is right, but its sign is wrong. Leave the root alone: √(4x + 4) = 8. Take the square: 4x + 4 = 64. So x = 15."
+              },
+              {
+                "option": "17",
+                "text": "Bring 4 to the other side with the other sign. Leave the root alone: √(4x + 4) = 8. Take the square: 4x + 4 = 64. So x = 15."
+              }
+            ],
+            "right": "15. Leave the root alone: √(4x + 4) = 8. Take the square: 4x + 4 = 64. So x = 15."
+          },
+          {
+            "level": "easy",
+            "points": 1,
+            "question": "Which number solves ⁵√(x − 49) = −2?",
+            "answer": "17",
+            "wrong": [
+              {
+                "option": "−17",
+                "text": "The number is right, but its sign is wrong. A root with an odd index can be negative. Take the fifth power: x − 49 = −32. So x = 17."
+              },
+              {
+                "option": "81",
+                "text": "(−2)⁵ = −32. An odd power of a negative number is negative. A root with an odd index can be negative. Take the fifth power: x − 49 = −32. So x = 17."
+              },
+              {
+                "option": "39",
+                "text": "(−2)⁵ means 5 equal factors. A root with an odd index can be negative. Take the fifth power: x − 49 = −32. So x = 17."
+              }
+            ],
+            "right": "17. A root with an odd index can be negative. Take the fifth power: x − 49 = −32. So x = 17."
+          },
+          {
+            "level": "medium",
+            "points": 3,
+            "question": "What are the solutions of 2√(x + 74) + 2 = −16?",
+            "answer": "No solution",
+            "wrong": [
+              {
+                "option": "Every number",
+                "text": "The equation is not true for x = 8, for example. Leave the root alone: √(x + 74) = −9. But a root with an even index is never negative. So no number fits."
+              },
+              {
+                "option": "Only 7",
+                "text": "For x = 7, the root is 9, not −9. Leave the root alone: √(x + 74) = −9. But a root with an even index is never negative. So no number fits."
+              },
+              {
+                "option": "Only −65",
+                "text": "Take the square of the number on the right side, too. Leave the root alone: √(x + 74) = −9. But a root with an even index is never negative. So no number fits."
+              }
+            ],
+            "right": "No solution. Leave the root alone: √(x + 74) = −9. But a root with an even index is never negative. So no number fits."
+          },
+          {
+            "level": "medium",
+            "points": 3,
+            "question": "Which number solves √(8x + 88) = 2√(−5x − 48)?",
+            "answer": "−10",
+            "wrong": [
+              {
+                "option": "−11",
+                "text": "That is 1 too little: check your work. Take the square of both sides: 8x + 88 = 4(−5x − 48). So x = −10. Both sides are equal there."
+              },
+              {
+                "option": "−12",
+                "text": "That is 2 too little: check your work. Take the square of both sides: 8x + 88 = 4(−5x − 48). So x = −10. Both sides are equal there."
+              },
+              {
+                "option": "10",
+                "text": "The number is right, but its sign is wrong. Take the square of both sides: 8x + 88 = 4(−5x − 48). So x = −10. Both sides are equal there."
+              }
+            ],
+            "right": "−10. Take the square of both sides: 8x + 88 = 4(−5x − 48). So x = −10. Both sides are equal there."
+          },
+          {
+            "level": "hard",
+            "points": 6,
+            "question": "From a height of h feet above the sea, you can see about √(1.5h) miles far. From a tower by the sea, you see 18 miles far. How high above the sea are you?",
+            "answer": "216 feet",
+            "wrong": [
+              {
+                "option": "24 feet",
+                "text": "18² means 18 × 18. √(1.5h) = 18. Square both sides: 1.5h = 324. Divide by 1.5: h = 216."
+              },
+              {
+                "option": "12 feet",
+                "text": "Square 18 first. √(1.5h) = 18. Square both sides: 1.5h = 324. Divide by 1.5: h = 216."
+              },
+              {
+                "option": "27 feet",
+                "text": "Square both sides, and then divide by 1.5. √(1.5h) = 18. Square both sides: 1.5h = 324. Divide by 1.5: h = 216."
+              }
+            ],
+            "right": "216 feet. √(1.5h) = 18. Square both sides: 1.5h = 324. Divide by 1.5: h = 216."
+          },
+          {
+            "level": "hard",
+            "points": 6,
+            "question": "What are the solutions of √(7x + 44) − 8 = x?",
+            "answer": "−5 and −4",
+            "wrong": [
+              {
+                "option": "4 and 5",
+                "text": "Look at the signs: where are the factors 0? √(7x + 44) = x + 8. Square both sides: 7x + 44 = x² + 16x + 64. So x² + 9x + 20 = 0, and x can be −5 or −4. Both numbers fit in the first equation."
+              },
+              {
+                "option": "Only −4",
+                "text": "Put x = −5 in: it fits, too. √(7x + 44) = x + 8. Square both sides: 7x + 44 = x² + 16x + 64. So x² + 9x + 20 = 0, and x can be −5 or −4. Both numbers fit in the first equation."
+              },
+              {
+                "option": "No solution",
+                "text": "Put x = −5 in: both sides are equal. √(7x + 44) = x + 8. Square both sides: 7x + 44 = x² + 16x + 64. So x² + 9x + 20 = 0, and x can be −5 or −4. Both numbers fit in the first equation."
+              }
+            ],
+            "right": "−5 and −4. √(7x + 44) = x + 8. Square both sides: 7x + 44 = x² + 16x + 64. So x² + 9x + 20 = 0, and x can be −5 or −4. Both numbers fit in the first equation."
+          }
+        ]
+      }
+    ]
+  }
+}

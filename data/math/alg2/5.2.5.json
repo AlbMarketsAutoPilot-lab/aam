@@ -1,0 +1,195 @@
+{
+  "id": "alg2-5.2.5",
+  "number": "5.2.5",
+  "name": "Simplify radical expressions with variables I",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Roots with letters",
+      "text": "A root with letters works like a root with numbers. Look for groups of equal factors:\n- √(x²⁰) = x¹⁰, because x¹⁰ × x¹⁰ = x²⁰.\n- ∛(x³⁰) = x¹⁰, because three times 10 is 30.\nSo you divide the exponent by the index. If there is a **remainder**, it stays under the root."
+    },
+    {
+      "heading": "Example 1: An exponent with a remainder",
+      "text": "∛(x³²), x is positive\n1. 32 ÷ 3 is 10, and 2 is left over.\n2. So x¹⁰ comes out, and x² stays: x¹⁰∛(x²).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Number and letters",
+      "text": "√(1,800x²¹y³⁰), x and y are positive\n1. √1,800 = 30√2.\n2. √(x²¹) = x¹⁰√x, and √(y³⁰) = y¹⁵.\n3. Together: 30x¹⁰y¹⁵√(2x).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: When x can be negative",
+      "text": "Is √(x²) always x? Put in −30: √900 = 30, not −30. So √(x²) = |x|, the **absolute value** of x.\nYou need the bars when the index is even and an odd exponent comes out. With a cube root, you never need them: ∛(x³) = x for every x.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Bars or no bars",
+      "text": "For every real number x:\n- √(x²²) is |x¹¹|. An odd exponent comes out, so the bars stay.\n- √(x²⁴) is x¹². That is never negative, so you need no bars.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Multiply first",
+      "text": "√(20x¹¹) × √(45x¹⁵), x is positive\n1. One root: √(900x²⁶).\n2. Take the root of each part: 30x¹³.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Exponents with fractions",
+      "text": "Write a root as a power: √(x²¹) is x^(21/2). Then use the rules for exponents. To multiply powers of x, add the exponents. For a power of a power, multiply them.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: The index is missing",
+      "text": "x and y are positive, and (x³²y^(b))^(1/n) = x³y⁴(x⁵y³)^(1/n). What is b?\n1. Three groups of n factors x come out, and 5 are left: 3n + 5 = 32. So n = 9.\n2. For y, four groups of 9 come out, and 3 are left: b = 39.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "√(x³⁶) is x¹⁸, not x⁶. Divide the exponent by the index. Do not take its root.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Is every exponent under the root less than the index? If not, something can still come out.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Divide each exponent by the index. The remainder stays inside.\n- Even index, odd exponent outside, and x can be negative: write bars.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "x and y are positive. Which expression is equal to ⁴√(16x⁸y⁴) in simplest form?",
+          "answer": "2x²y",
+          "wrong": [
+            {
+              "option": "2x⁴y²",
+              "text": "Divide the exponents by 4. Do not subtract 4. 2⁴ = 16. For the letters, divide the exponents by 4: 8 ÷ 4 = 2 and 4 ÷ 4 = 1."
+            },
+            {
+              "option": "4x²y",
+              "text": "The fourth root of 16 is 2. 2⁴ = 16. For the letters, divide the exponents by 4: 8 ÷ 4 = 2 and 4 ÷ 4 = 1."
+            },
+            {
+              "option": "2xy²",
+              "text": "Look at which exponent belongs to which letter. 2⁴ = 16. For the letters, divide the exponents by 4: 8 ÷ 4 = 2 and 4 ÷ 4 = 1."
+            }
+          ],
+          "right": "2x²y. 2⁴ = 16. For the letters, divide the exponents by 4: 8 ÷ 4 = 2 and 4 ÷ 4 = 1."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "x can be any real number. Simplify √(49x²).",
+          "answer": "7|x|",
+          "wrong": [
+            {
+              "option": "49|x|",
+              "text": "Take the root of 49, too: it is 7. The index 2 is even, so the result is never negative. But x is negative for negative x. So it needs the bars."
+            },
+            {
+              "option": "7x",
+              "text": "For x = −1, this would be negative. A root with an even index is never negative. The index 2 is even, so the result is never negative. But x is negative for negative x. So it needs the bars."
+            },
+            {
+              "option": "7|x²|",
+              "text": "Divide the exponent by 2: 2 ÷ 2 = 1. The index 2 is even, so the result is never negative. But x is negative for negative x. So it needs the bars."
+            }
+          ],
+          "right": "7|x|. The index 2 is even, so the result is never negative. But x is negative for negative x. So it needs the bars."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "x and y are positive. Simplify ∛(16x⁵y⁷).",
+          "answer": "2xy²∛(2x²y)",
+          "wrong": [
+            {
+              "option": "2x²y∛(2xy²)",
+              "text": "Divide the exponent by 3: the quotient goes out, and the remainder stays. 16 = 8 × 2, x⁵ = x³ × x² and y⁷ = (y²)³ × y. Each cube comes out."
+            },
+            {
+              "option": "8xy²∛(2x²y)",
+              "text": "8 leaves the root as 2. 16 = 8 × 2, x⁵ = x³ × x² and y⁷ = (y²)³ × y. Each cube comes out."
+            },
+            {
+              "option": "2xy²∛(2y)",
+              "text": "5 ÷ 3 has a remainder. So a power of x stays under the root. 16 = 8 × 2, x⁵ = x³ × x² and y⁷ = (y²)³ × y. Each cube comes out."
+            }
+          ],
+          "right": "2xy²∛(2x²y). 16 = 8 × 2, x⁵ = x³ × x² and y⁷ = (y²)³ × y. Each cube comes out."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "x is positive. Which expression is equal to ∛(25x²) × ∛(10x⁴) in simplest form?",
+          "answer": "5x²∛2",
+          "wrong": [
+            {
+              "option": "5x⁶∛2",
+              "text": "The root belongs to the letter, too. Under one root: 25 × 10 = 250, and the exponents give 2 + 4 = 6. ∛250 = ∛(125 × 2) = 5∛2, and the root of x⁶ is x²."
+            },
+            {
+              "option": "5x²∛(2x²)",
+              "text": "Add the exponents. Do not multiply them. Under one root: 25 × 10 = 250, and the exponents give 2 + 4 = 6. ∛250 = ∛(125 × 2) = 5∛2, and the root of x⁶ is x²."
+            },
+            {
+              "option": "5x²∛(2x)",
+              "text": "Add the exponents: 2 + 4 = 6. Under one root: 25 × 10 = 250, and the exponents give 2 + 4 = 6. ∛250 = ∛(125 × 2) = 5∛2, and the root of x⁶ is x²."
+            }
+          ],
+          "right": "5x²∛2. Under one root: 25 × 10 = 250, and the exponents give 2 + 4 = 6. ∛250 = ∛(125 × 2) = 5∛2, and the root of x⁶ is x²."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "x is positive. Which expression is equal to x²∛(16x²) + x²∛(54x²) in simplest form?",
+          "answer": "5x²∛(2x²)",
+          "wrong": [
+            {
+              "option": "−x²∛(2x²)",
+              "text": "Look at the sign in the middle. Simplify both terms: 2x²∛(2x²) and 3x²∛(2x²). They have the same root and the same power of x, so work out 2 + 3 = 5."
+            },
+            {
+              "option": "35x²∛(2x²)",
+              "text": "The numbers leave the root as their cube roots. Simplify both terms: 2x²∛(2x²) and 3x²∛(2x²). They have the same root and the same power of x, so work out 2 + 3 = 5."
+            },
+            {
+              "option": "5x⁴∛(2x²)",
+              "text": "Put equal terms together: the powers of x stay as they are. Simplify both terms: 2x²∛(2x²) and 3x²∛(2x²). They have the same root and the same power of x, so work out 2 + 3 = 5."
+            }
+          ],
+          "right": "5x²∛(2x²). Simplify both terms: 2x²∛(2x²) and 3x²∛(2x²). They have the same root and the same power of x, so work out 2 + 3 = 5."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "x and y can be any real numbers. Simplify ⁴√(96x⁴y⁸).",
+          "answer": "2|x|y² · ⁴√6",
+          "wrong": [
+            {
+              "option": "2|x³|y² · ⁴√6",
+              "text": "Divide the exponents by 4. Take the root of each factor: 2, x and y², and 6 stays. x can be negative, so it needs the bars."
+            },
+            {
+              "option": "16|x|y² · ⁴√6",
+              "text": "16 leaves the root as 2. Take the root of each factor: 2, x and y², and 6 stays. x can be negative, so it needs the bars."
+            },
+            {
+              "option": "2xy² · ⁴√6",
+              "text": "For negative x, this is negative. A root with an even index never is. Take the root of each factor: 2, x and y², and 6 stays. x can be negative, so it needs the bars."
+            }
+          ],
+          "right": "2|x|y² · ⁴√6. Take the root of each factor: 2, x and y², and 6 stays. x can be negative, so it needs the bars."
+        }
+      ]
+    }
+  ]
+}

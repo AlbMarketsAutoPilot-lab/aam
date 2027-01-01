@@ -1,0 +1,195 @@
+{
+  "id": "alg2-5.4.2",
+  "number": "5.4.2",
+  "name": "Solve equations with rational exponents",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Exponents that go back",
+      "text": "In x^(2/3) = 900, x has a fraction as its exponent. Take both sides to the power with the **reciprocal**: 2/3 times 3/2 is 1, so x stands alone.\nYou can also go step by step: the 2 above the line is a square, and the 3 below the line is a cube root. Take both back."
+    },
+    {
+      "heading": "Example 1: An odd number above the line",
+      "text": "x^(3/2) = 27,000\n1. Take the cube root: x^(1/2) = 30.\n2. Square: x = 900.\nThere is only one solution, because a number has only one cube root.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: An even number above the line",
+      "text": "x^(2/3) = 900\n1. The cube root of x has the square 900. So it is 30 or −30.\n2. Take the cube: x is 27,000 or −27,000.\nThere are two solutions. Do not forget the negative one!",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: No solution",
+      "text": "x^(2/3) = −900 has no real solution. A square is never negative.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: First leave the power alone",
+      "text": "5x^(3/2) − 1,000 = 39,000\n1. Add 1,000: 5x^(3/2) = 40,000.\n2. Divide by 5: x^(3/2) = 8,000.\n3. The cube root is 20, and its square is 400. So x = 400.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: More than x in the parentheses",
+      "text": "(x − 50)^(2/3) = 400\n1. The cube root of x − 50 is 20 or −20.\n2. So x − 50 is 8,000 or −8,000.\n3. x is 8,050 or −7,950.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A negative exponent",
+      "text": "x^(−1/2) = 1/30. Turn both sides upside down: x^(1/2) = 30. So x = 900.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: A quadratic equation inside",
+      "text": "x^(2/3) − 50x^(1/3) + 600 = 0\n1. x^(2/3) is the square of x^(1/3). Write u for x^(1/3): u² − 50u + 600 = 0.\n2. Factor: (u − 20)(u − 30) = 0. So u is 20 or 30.\n3. Go back to x, with the cube of u: x is 8,000 or 27,000.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not multiply both sides by 3/2. An exponent is taken back with a power.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Look at the number above the line. Is it even? Then look for a second solution.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Use the reciprocal exponent on both sides.\n- Even number above the line: two solutions, one or none.\n- Odd number above the line: exactly one, when the root exists.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "x is positive. Which number solves x^(3/5) = 8?",
+          "answer": "32",
+          "wrong": [
+            {
+              "option": "2",
+              "text": "That is only the cube root of 8. Then comes the power with 5. Take both sides to the power of 5/3. The cube root of 8 is 2, and 2⁵ = 32."
+            },
+            {
+              "option": "64",
+              "text": "Count the factors: there are 5. Take both sides to the power of 5/3. The cube root of 8 is 2, and 2⁵ = 32."
+            },
+            {
+              "option": "33",
+              "text": "That is 1 too much: check your work. Take both sides to the power of 5/3. The cube root of 8 is 2, and 2⁵ = 32."
+            }
+          ],
+          "right": "32. Take both sides to the power of 5/3. The cube root of 8 is 2, and 2⁵ = 32."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "What are the solutions of x^(2/5) = 9?",
+          "answer": "−243 and 243",
+          "wrong": [
+            {
+              "option": "Only 15",
+              "text": "The power means 5 equal factors. The fifth root of x is 3 or −3, because the numerator 2 is even. So x is 3⁵ = 243 or −243."
+            },
+            {
+              "option": "Only 243",
+              "text": "−243 is a solution, too: the numerator 2 is even, so the minus sign disappears. The fifth root of x is 3 or −3, because the numerator 2 is even. So x is 3⁵ = 243 or −243."
+            },
+            {
+              "option": "−3 and 3",
+              "text": "Those are only the square roots of 9. Then comes the power with 5. The fifth root of x is 3 or −3, because the numerator 2 is even. So x is 3⁵ = 243 or −243."
+            }
+          ],
+          "right": "−243 and 243. The fifth root of x is 3 or −3, because the numerator 2 is even. So x is 3⁵ = 243 or −243."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "x is positive. Solve 3x^(3/2) + 10 = 385.",
+          "answer": "25",
+          "wrong": [
+            {
+              "option": "10",
+              "text": "The power means 2 equal factors. First leave the power alone: x^(3/2) = 125. Take both sides to the power of 2/3: the cube root is 5, and 5² = 25."
+            },
+            {
+              "option": "125",
+              "text": "Count the factors: there are 2. First leave the power alone: x^(3/2) = 125. Take both sides to the power of 2/3: the cube root is 5, and 5² = 25."
+            },
+            {
+              "option": "26",
+              "text": "That is 1 too much: check your work. First leave the power alone: x^(3/2) = 125. Take both sides to the power of 2/3: the cube root is 5, and 5² = 25."
+            }
+          ],
+          "right": "25. First leave the power alone: x^(3/2) = 125. Take both sides to the power of 2/3: the cube root is 5, and 5² = 25."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "What are the solutions of (x + 4)^(4/3) = 81?",
+          "answer": "−31 and 23",
+          "wrong": [
+            {
+              "option": "Only 23",
+              "text": "The numerator 4 is even, so there are two solutions. The cube root of (x + 4) is 3 or −3. So x + 4 is 27 or −27, and x is −31 or 23."
+            },
+            {
+              "option": "No solution",
+              "text": "Put x = 23 in: it fits. The cube root of (x + 4) is 3 or −3. So x + 4 is 27 or −27, and x is −31 or 23."
+            },
+            {
+              "option": "−23 and 31",
+              "text": "Bring 4 to the other side with the other sign. The cube root of (x + 4) is 3 or −3. So x + 4 is 27 or −27, and x is −31 or 23."
+            }
+          ],
+          "right": "−31 and 23. The cube root of (x + 4) is 3 or −3. So x + 4 is 27 or −27, and x is −31 or 23."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "x is positive. Which number solves x^(−3/4) = 64?",
+          "answer": "1/256",
+          "wrong": [
+            {
+              "option": "1/4",
+              "text": "That is only the root. Then comes the power with 4. Turn both sides upside down: x^(3/4) = 1/64. Then take both sides to the power of 4/3: the cube root is 1/4, and the power with 4 is 1/256."
+            },
+            {
+              "option": "256",
+              "text": "The minus sign in the exponent turns the number upside down. Turn both sides upside down: x^(3/4) = 1/64. Then take both sides to the power of 4/3: the cube root is 1/4, and the power with 4 is 1/256."
+            },
+            {
+              "option": "1/16",
+              "text": "The power means 4 equal factors. Turn both sides upside down: x^(3/4) = 1/64. Then take both sides to the power of 4/3: the cube root is 1/4, and the power with 4 is 1/256."
+            }
+          ],
+          "right": "1/256. Turn both sides upside down: x^(3/4) = 1/64. Then take both sides to the power of 4/3: the cube root is 1/4, and the power with 4 is 1/256."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Solve (3x − 41)^(3/2) = 64.",
+          "answer": "19",
+          "wrong": [
+            {
+              "option": "−19",
+              "text": "The number is right, but its sign is wrong. Take both sides to the power of 2/3: 3x − 41 = 16. So x = 19."
+            },
+            {
+              "option": "15",
+              "text": "4 is only the cube root. Then comes the power with 2. Take both sides to the power of 2/3: 3x − 41 = 16. So x = 19."
+            },
+            {
+              "option": "18",
+              "text": "That is 1 too little: check your work. Take both sides to the power of 2/3: 3x − 41 = 16. So x = 19."
+            }
+          ],
+          "right": "19. Take both sides to the power of 2/3: 3x − 41 = 16. So x = 19."
+        }
+      ]
+    }
+  ]
+}

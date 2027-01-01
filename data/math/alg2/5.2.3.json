@@ -1,0 +1,195 @@
+{
+  "id": "alg2-5.2.3",
+  "number": "5.2.3",
+  "name": "Add and subtract radical expressions",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Roots are like letters",
+      "text": "You know that 30x + 20x = 50x. It is the same with roots: 30√2 + 20√2 = 50√2. You count how many √2 you have.\n**Like radicals** have the same index and the same number under the root. Only these can be added or subtracted."
+    },
+    {
+      "heading": "Example 1: Only the numbers in front change",
+      "text": "40∛5 − 70∛5 = −30∛5. The root itself stays as it is.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: First simplify",
+      "text": "√1,800 + √5,000\n1. At first, they look different. But √1,800 = 30√2.\n2. √5,000 = √(2,500 × 2) = 50√2.\n3. Now they are alike: 80√2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A whole number in between",
+      "text": "20√3 + 30 − 50√3 = 30 − 30√3. The number without a root stays alone.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Cube roots",
+      "text": "∛54,000 + ∛16,000\n1. ∛54,000 = 30∛2.\n2. 16,000 = 8,000 × 2, so the second root is 20∛2.\n3. Together: 50∛2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Numbers in front and a root to simplify",
+      "text": "20√45 − 30√20\n1. √45 = 3√5, so the first term is 60√5.\n2. √20 = 2√5, so the second term is 60√5, too.\n3. 60√5 − 60√5 = 0.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A fraction",
+      "text": "30/√5 + 20√5: the first term is (30√5)/5 = 6√5. Together, you get 26√5.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: A perimeter",
+      "text": "A rectangle has the area 1,800, and one side has the length √2,700. What is its perimeter?\n1. √2,700 = 30√3.\n2. The other side is 1,800/(30√3) = 60/√3 = 20√3.\n3. One long and one short side: 50√3.\n4. All four sides: 100√3.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "√900 + √1,600 is 30 + 40 = 70. But √2,500 is 50. So you may never add the numbers under the roots.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Simplify each root first. Maybe two roots that look different are alike.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Add and subtract only like radicals.\n- Simplify first, then add the numbers in front.\n- The number under the root never changes when you add.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Which expression is equal to 2√3 − 2⁴√3 + 9√3 − 8⁴√3 in simplest form?",
+          "answer": "11√3 − 10⁴√3",
+          "wrong": [
+            {
+              "option": "11√3 + 10⁴√3",
+              "text": "Look at the signs in front of the second kind of root. Only equal roots can be put together, like equal letters. √3: 2 + 9 = 11. ⁴√3: −2 − 8 = −10."
+            },
+            {
+              "option": "−7√3 − 10⁴√3",
+              "text": "Look at the signs in front of the square roots. Only equal roots can be put together, like equal letters. √3: 2 + 9 = 11. ⁴√3: −2 − 8 = −10."
+            },
+            {
+              "option": "11√3 + 6⁴√3",
+              "text": "Look at the signs in front of the second kind of root. Only equal roots can be put together, like equal letters. √3: 2 + 9 = 11. ⁴√3: −2 − 8 = −10."
+            }
+          ],
+          "right": "11√3 − 10⁴√3. Only equal roots can be put together, like equal letters. √3: 2 + 9 = 11. ⁴√3: −2 − 8 = −10."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Simplify ⁴√810 + ⁴√160.",
+          "answer": "5⁴√10",
+          "wrong": [
+            {
+              "option": "⁴√10",
+              "text": "Look at the sign in the middle. ⁴√810 = ⁴√(81 × 10) = 3⁴√10 and ⁴√160 = ⁴√(16 × 10) = 2⁴√10. So it is 3⁴√10 + 2⁴√10 = 5⁴√10."
+            },
+            {
+              "option": "97⁴√10",
+              "text": "Each fourth power leaves the root as its fourth root. ⁴√810 = ⁴√(81 × 10) = 3⁴√10 and ⁴√160 = ⁴√(16 × 10) = 2⁴√10. So it is 3⁴√10 + 2⁴√10 = 5⁴√10."
+            },
+            {
+              "option": "⁴√970",
+              "text": "Do not add or subtract under the root. Simplify each root first. ⁴√810 = ⁴√(81 × 10) = 3⁴√10 and ⁴√160 = ⁴√(16 × 10) = 2⁴√10. So it is 3⁴√10 + 2⁴√10 = 5⁴√10."
+            }
+          ],
+          "right": "5⁴√10. ⁴√810 = ⁴√(81 × 10) = 3⁴√10 and ⁴√160 = ⁴√(16 × 10) = 2⁴√10. So it is 3⁴√10 + 2⁴√10 = 5⁴√10."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Which expression is equal to 5√54 + 5√24 − 2√90 in simplest form?",
+          "answer": "25√6 − 6√10",
+          "wrong": [
+            {
+              "option": "19√6",
+              "text": "√6 and √10 are different roots. Only equal roots can be put together, like equal letters. √54 = √(9 × 6) = 3√6, √24 = √(4 × 6) = 2√6 and √90 = √(9 × 10) = 3√10. The first two can be put together: 15√6 + 10√6 = 25√6."
+            },
+            {
+              "option": "10√6 − 6√10",
+              "text": "The factors that come out of the roots count, too. √54 = √(9 × 6) = 3√6, √24 = √(4 × 6) = 2√6 and √90 = √(9 × 10) = 3√10. The first two can be put together: 15√6 + 10√6 = 25√6."
+            },
+            {
+              "option": "25√6 + 6√10",
+              "text": "Look at the sign in front of the last root. √54 = √(9 × 6) = 3√6, √24 = √(4 × 6) = 2√6 and √90 = √(9 × 10) = 3√10. The first two can be put together: 15√6 + 10√6 = 25√6."
+            }
+          ],
+          "right": "25√6 − 6√10. √54 = √(9 × 6) = 3√6, √24 = √(4 × 6) = 2√6 and √90 = √(9 × 10) = 3√10. The first two can be put together: 15√6 + 10√6 = 25√6."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "The sum of 3∛7 and one of these roots can be written as one root term. Which root is it?",
+          "answer": "∛189",
+          "wrong": [
+            {
+              "option": "∛81",
+              "text": "Look at what stays under the root: it must be 7. ∛189 = ∛(27 × 7) = 3∛7. So the sum is 3∛7 + 3∛7 = 6∛7."
+            },
+            {
+              "option": "∛54",
+              "text": "27 comes out as 3, but then another number stays under the root. ∛189 = ∛(27 × 7) = 3∛7. So the sum is 3∛7 + 3∛7 = 6∛7."
+            },
+            {
+              "option": "∛49",
+              "text": "49 has no cube as a factor that leaves 7. ∛189 = ∛(27 × 7) = 3∛7. So the sum is 3∛7 + 3∛7 = 6∛7."
+            }
+          ],
+          "right": "∛189. ∛189 = ∛(27 × 7) = 3∛7. So the sum is 3∛7 + 3∛7 = 6∛7."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Which expression is equal to 24/√6 + 2√216 in simplest form?",
+          "answer": "16√6",
+          "wrong": [
+            {
+              "option": "6√6",
+              "text": "The factor 6 that comes out of the root counts, too. 24/√6 = (24√6)/6 = 4√6, and 2√216 = 12√6. Now put them together."
+            },
+            {
+              "option": "−8√6",
+              "text": "Look at the sign in the middle. 24/√6 = (24√6)/6 = 4√6, and 2√216 = 12√6. Now put them together."
+            },
+            {
+              "option": "36√6",
+              "text": "24/√6 is not 24√6. Multiply above and below the line by √6. 24/√6 = (24√6)/6 = 4√6, and 2√216 = 12√6. Now put them together."
+            }
+          ],
+          "right": "16√6. 24/√6 = (24√6)/6 = 4√6, and 2√216 = 12√6. Now put them together."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "√x + √175 = 9√7. Find x.",
+          "answer": "112",
+          "wrong": [
+            {
+              "option": "4",
+              "text": "√x = 4√7, so x is not 4. √175 = √(25 × 7) = 5√7. So √x = 9√7 − 5√7 = 4√7, and x = 16 × 7 = 112."
+            },
+            {
+              "option": "28",
+              "text": "4 goes back under the root as 16. √175 = √(25 × 7) = 5√7. So √x = 9√7 − 5√7 = 4√7, and x = 16 × 7 = 112."
+            },
+            {
+              "option": "392",
+              "text": "Do not work under the roots. Simplify the second root first. √175 = √(25 × 7) = 5√7. So √x = 9√7 − 5√7 = 4√7, and x = 16 × 7 = 112."
+            }
+          ],
+          "right": "112. √175 = √(25 × 7) = 5√7. So √x = 9√7 − 5√7 = 4√7, and x = 16 × 7 = 112."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "id": "alg2-5.6.3",
+  "number": "5.6.3",
+  "name": "Find inverse functions and relations",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Switch x and y",
+      "text": "An inverse function changes input and output. So its equation comes from a simple idea:\n1. Write y for f(x).\n2. Switch x and y.\n3. Solve for y. This is f⁻¹(x).\nFor a **relation**, a set of pairs, you only switch the two numbers of each pair."
+    },
+    {
+      "heading": "Example 1: A set of pairs",
+      "text": "The inverse of {(20, 50), (30, 70), (40, 50)} is {(50, 20), (70, 30), (50, 40)}. Is it a function? No: 50 has two partners, 20 and 40.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A cubic function",
+      "text": "f(x) = (x − 20)³ + 50\n1. Switch: x = (y − 20)³ + 50.\n2. Subtract 50, and take the cube root: ∛(x − 50) = y − 20.\n3. f⁻¹(x) = ∛(x − 50) + 20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A number in front",
+      "text": "f(x) = 20x³ − 70. Switch x and y, and add 70: x + 70 = 20y³. Divide by 20 before you take the cube root: f⁻¹(x) = ∛((x + 70)/20).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A square root function",
+      "text": "f(x) = √(x − 30) + 20\n1. Switch: x = √(y − 30) + 20, so x − 20 = √(y − 30).\n2. Square: f⁻¹(x) = (x − 20)² + 30.\n3. f has only values from 20 up. So the inverse has the domain x ≥ 20. Without this, you would have a whole parabola.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A quadratic function with a part of its domain",
+      "text": "f(x) = (x − 50)² + 20 for x ≤ 50\n1. Switch: x − 20 = (y − 50)².\n2. y − 50 is the positive or the negative root. y must be at most 50, so take the negative one.\n3. f⁻¹(x) = 50 − √(x − 20).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A rational function",
+      "text": "f(x) = (20x + 30)/(x − 50)\n1. Switch: x(y − 50) = 20y + 30.\n2. Collect the terms with y: xy − 20y = 50x + 30.\n3. Factor y out, and divide: f⁻¹(x) = (50x + 30)/(x − 20).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Complete the square first",
+      "text": "f(x) = x² − 40x + 450 for x ≥ 20\n1. Here x stands two times. Complete the square: (x − 20)² + 50.\n2. Switch: x − 50 = (y − 20)².\n3. y is at least 20, so take the positive root: f⁻¹(x) = 20 + √(x − 50).",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The last step of f is taken back first. In Example 2, that is the 50, not the 20.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put one number into f, and the result into your inverse. Do you get the first number back?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Switch x and y, and then solve for y.\n- The range of f becomes the domain of the inverse.\n- For a square, the domain of f says which root counts.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "f(x) = ∛(x − 1) + 9. What is f⁻¹(x)?",
+          "answer": "(x − 9)³ + 1",
+          "wrong": [
+            {
+              "option": "x³ − 8",
+              "text": "Subtract 9 before you take the cube. Switch x and y, and then solve for y. x = ∛(y − 1) + 9, so ∛(y − 1) = x − 9, and y = (x − 9)³ + 1."
+            },
+            {
+              "option": "∛(x − 9) + 1",
+              "text": "The opposite of a cube root is a cube. Switch x and y, and then solve for y. x = ∛(y − 1) + 9, so ∛(y − 1) = x − 9, and y = (x − 9)³ + 1."
+            },
+            {
+              "option": "(x − 1)³ + 9",
+              "text": "The last step of f is taken back first. Switch x and y, and then solve for y. x = ∛(y − 1) + 9, so ∛(y − 1) = x − 9, and y = (x − 9)³ + 1."
+            }
+          ],
+          "right": "(x − 9)³ + 1. Switch x and y, and then solve for y. x = ∛(y − 1) + 9, so ∛(y − 1) = x − 9, and y = (x − 9)³ + 1."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "The relation is {(−2, 7), (0, 6), (1, −1), (3, 2)}. What is its inverse, and is the inverse a function?",
+          "answer": "{(7, −2), (6, 0), (−1, 1), (2, 3)}, a function",
+          "wrong": [
+            {
+              "option": "{(−7, 2), (−6, 0), (1, −1), (−2, −3)}, a function",
+              "text": "Switch the two numbers of each pair. The signs stay. Switch x and y in each pair. Every new x-value has only one y-value, so the inverse is a function."
+            },
+            {
+              "option": "{(2, −7), (0, −6), (−1, 1), (−3, −2)}, a function",
+              "text": "Switch the two numbers of each pair. Do not change the signs. Switch x and y in each pair. Every new x-value has only one y-value, so the inverse is a function."
+            },
+            {
+              "option": "{(−2, 7), (0, 6), (1, −1), (3, 2)}, a function",
+              "text": "That is the relation itself. Switch the two numbers of each pair. Switch x and y in each pair. Every new x-value has only one y-value, so the inverse is a function."
+            }
+          ],
+          "right": "{(7, −2), (6, 0), (−1, 1), (2, 3)}, a function. Switch x and y in each pair. Every new x-value has only one y-value, so the inverse is a function."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "f(x) = √(x − 5) − 3. Find f⁻¹(x).",
+          "answer": "(x + 3)² + 5, x ≥ −3",
+          "wrong": [
+            {
+              "option": "(x − 5)² − 3, x ≥ 5",
+              "text": "The last step of f is taken back first. Switch x and y, and then solve for y. x + 3 = √(y − 5). Square both sides, and bring −5 to the other side. The range of f is y ≥ −3, so the domain of the inverse is x ≥ −3."
+            },
+            {
+              "option": "(x + 3)² − 5, x ≥ −3",
+              "text": "At the end, add 5. Switch x and y, and then solve for y. x + 3 = √(y − 5). Square both sides, and bring −5 to the other side. The range of f is y ≥ −3, so the domain of the inverse is x ≥ −3."
+            },
+            {
+              "option": "(x + 3)² + 5, x ≥ 5",
+              "text": "Here f(x) is never less than −3. These values are the domain of the inverse. Switch x and y, and then solve for y. x + 3 = √(y − 5). Square both sides, and bring −5 to the other side. The range of f is y ≥ −3, so the domain of the inverse is x ≥ −3."
+            }
+          ],
+          "right": "(x + 3)² + 5, x ≥ −3. Switch x and y, and then solve for y. x + 3 = √(y − 5). Square both sides, and bring −5 to the other side. The range of f is y ≥ −3, so the domain of the inverse is x ≥ −3."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "f(x) = (x + 5)² − 8 for x ≤ −5. Find f⁻¹(x).",
+          "answer": "−5 − √(x + 8)",
+          "wrong": [
+            {
+              "option": "−5 + √(x + 8)",
+              "text": "Here f is given for x ≤ −5. So the values of the inverse are not greater than −5. Switch x and y, and then solve for y. (y + 5)² = x + 8. Because of y ≤ −5, only the negative root counts: y = −5 − √(x + 8)."
+            },
+            {
+              "option": "−5 − √(x − 8)",
+              "text": "The −8 at the end is taken back first: x + 8. Switch x and y, and then solve for y. (y + 5)² = x + 8. Because of y ≤ −5, only the negative root counts: y = −5 − √(x + 8)."
+            },
+            {
+              "option": "−8 − √(x + 5)",
+              "text": "The last step of f is taken back first. Switch x and y, and then solve for y. (y + 5)² = x + 8. Because of y ≤ −5, only the negative root counts: y = −5 − √(x + 8)."
+            }
+          ],
+          "right": "−5 − √(x + 8). Switch x and y, and then solve for y. (y + 5)² = x + 8. Because of y ≤ −5, only the negative root counts: y = −5 − √(x + 8)."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "f(x) = (−2x + 10)/(x − 9). What is f⁻¹(x)?",
+          "answer": "(9x + 10)/(x + 2)",
+          "wrong": [
+            {
+              "option": "(9x + 10)/(x − 2)",
+              "text": "Look at the sign of −2: collect all terms with y on one side. Switch x and y, and then solve for y. x(y − 9) = −2y + 10. Collect the terms with y: y(x + 2) = 9x + 10. Then divide."
+            },
+            {
+              "option": "(9x − 10)/(x + 2)",
+              "text": "Look at the sign of 10. Switch x and y, and then solve for y. x(y − 9) = −2y + 10. Collect the terms with y: y(x + 2) = 9x + 10. Then divide."
+            },
+            {
+              "option": "(−9x + 10)/(x + 2)",
+              "text": "The term −9x changes its side, so its sign changes. Switch x and y, and then solve for y. x(y − 9) = −2y + 10. Collect the terms with y: y(x + 2) = 9x + 10. Then divide."
+            }
+          ],
+          "right": "(9x + 10)/(x + 2). Switch x and y, and then solve for y. x(y − 9) = −2y + 10. Collect the terms with y: y(x + 2) = 9x + 10. Then divide."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "f(x) = 4(x − 6)³ + 9. Find f⁻¹(x).",
+          "answer": "∛((x − 9)/4) + 6",
+          "wrong": [
+            {
+              "option": "∛((x − 6)/4) + 9",
+              "text": "The last step of f is taken back first. Switch x and y, and then solve for y. Subtract 9, divide by 4, take the cube root, and add 6."
+            },
+            {
+              "option": "∛((x + 9)/4) + 6",
+              "text": "The 9 at the end is taken back first: x − 9. Switch x and y, and then solve for y. Subtract 9, divide by 4, take the cube root, and add 6."
+            },
+            {
+              "option": "∛(x − 9)/4 + 6",
+              "text": "The 4 stands outside of the cube. So divide by 4 before you take the cube root. Switch x and y, and then solve for y. Subtract 9, divide by 4, take the cube root, and add 6."
+            }
+          ],
+          "right": "∛((x − 9)/4) + 6. Switch x and y, and then solve for y. Subtract 9, divide by 4, take the cube root, and add 6."
+        }
+      ]
+    }
+  ]
+}

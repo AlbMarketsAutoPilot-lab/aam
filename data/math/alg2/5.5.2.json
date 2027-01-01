@@ -1,0 +1,195 @@
+{
+  "id": "alg2-5.5.2",
+  "number": "5.5.2",
+  "name": "Composition of linear and quadratic functions: find an equation",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "One function inside of another",
+      "text": "Think of two machines in a row. x goes into the machine g, and g(x) comes out. Then g(x) goes into the machine f. The result is f(g(x)), a **composition**. Sometimes you see it as (f ∘ g)(x).\nTo find its equation, put the whole expression g(x) in for x in f. Always use parentheses."
+    },
+    {
+      "heading": "Example 1: The linear function outside",
+      "text": "f(x) = 20x + 50 and g(x) = x² − 30\n1. Put g(x) in for x: 20(x² − 30) + 50.\n2. Multiply out: 20x² − 600 + 50.\n3. f(g(x)) = 20x² − 550.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: The quadratic function outside",
+      "text": "f(x) = x² + 50 and g(x) = x − 30\n1. Put g(x) in for x: (x − 30)² + 50.\n2. The square has three terms: x² − 60x + 900 + 50.\n3. f(g(x)) = x² − 60x + 950.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The order matters",
+      "text": "With the same two functions, g(f(x)) is (x² + 50) − 30 = x² + 20. That is another function. Begin with the function inside of the parentheses, close to x.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: x stands there two times",
+      "text": "f(x) = x² − 20x + 30 and g(x) = 10x + 50\n1. Put g(x) in for both x: (10x + 50)² − 20(10x + 50) + 30.\n2. Multiply out: 100x² + 1,000x + 2,500 − 200x − 1,000 + 30.\n3. f(g(x)) = 100x² + 800x + 1,530.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Take a function apart",
+      "text": "h(x) = (x − 40)² + 70 is a composition. Inside, there is g(x) = x − 40. Write x for the parentheses, and you get the outer function: f(x) = x² + 70.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A shop",
+      "text": "At a price of p dollars, a shop's income is I(p) = 100p − p² dollars. After x price cuts, the price is 50 − 10x dollars. Put this in for p: 100(50 − 10x) − (50 − 10x)² = 2,500 − 100x². So price cuts make the income smaller here.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Find the outer function",
+      "text": "g(x) = x + 20 and f(g(x)) = x² + 70x + 1,100. What is f(x)?\n1. x² must come from (x + 20)², and that is x² + 40x + 400.\n2. What is left? 30x + 700.\n3. 30x must come from 30(x + 20), and that is 30x + 600. Now 100 is left.\n4. So f(x) = x² + 30x + 100.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "f(g(x)) is not f(x) times g(x).",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put x = 1 into g, and the result into f. Does your equation give the same value?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Put the whole inner function in for every x of the outer function.\n- Use parentheses, and then multiply out.\n- f(g(x)) and g(f(x)) are usually different.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "f(x) = −3x + 5 and g(x) = x² + 3. What is f(g(x))?",
+          "answer": "−3x² − 4",
+          "wrong": [
+            {
+              "option": "−3x² + 8",
+              "text": "The −3 multiplies every term of g(x), also 3. Put x² + 3 in for x in f(x): −3(x² + 3) + 5. This gives −3x² − 4."
+            },
+            {
+              "option": "9x² − 30x + 28",
+              "text": "That is g(f(x)). Begin with the function inside of the parentheses. Put x² + 3 in for x in f(x): −3(x² + 3) + 5. This gives −3x² − 4."
+            },
+            {
+              "option": "−3x³ + 5x² − 9x + 15",
+              "text": "That is the product. Here one function goes into the other one. Put x² + 3 in for x in f(x): −3(x² + 3) + 5. This gives −3x² − 4."
+            }
+          ],
+          "right": "−3x² − 4. Put x² + 3 in for x in f(x): −3(x² + 3) + 5. This gives −3x² − 4."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "f(x) = x + 9 and g(x) = x² + 3. What is g(f(x))?",
+          "answer": "x² + 18x + 84",
+          "wrong": [
+            {
+              "option": "x³ + 9x² + 3x + 27",
+              "text": "That is the product. Here one function goes into the other one. Put x + 9 in for x in g(x): (x + 9)² + 3. This gives x² + 18x + 84."
+            },
+            {
+              "option": "x² + 12",
+              "text": "That is f(g(x)). Begin with the function inside of the parentheses. Put x + 9 in for x in g(x): (x + 9)² + 3. This gives x² + 18x + 84."
+            },
+            {
+              "option": "x² + 84",
+              "text": "(x + 9)² has a middle term: 18x. Put x + 9 in for x in g(x): (x + 9)² + 3. This gives x² + 18x + 84."
+            }
+          ],
+          "right": "x² + 18x + 84. Put x + 9 in for x in g(x): (x + 9)² + 3. This gives x² + 18x + 84."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "f(x) = x² − 4x + 3 and g(x) = 2x + 6. What is f(g(x))?",
+          "answer": "4x² + 16x + 15",
+          "wrong": [
+            {
+              "option": "4x² − 8x + 15",
+              "text": "A square of a sum has a middle term: 2 × 2 × 6 = 24. Put 2x + 6 in for x in f(x): (2x + 6)² − 4(2x + 6) + 3. This gives 4x² + 16x + 15."
+            },
+            {
+              "option": "2x² + 16x + 15",
+              "text": "Square 2, too: 2² = 4. Put 2x + 6 in for x in f(x): (2x + 6)² − 4(2x + 6) + 3. This gives 4x² + 16x + 15."
+            },
+            {
+              "option": "2x² − 8x + 12",
+              "text": "That is g(f(x)). Begin with the function inside of the parentheses. Put 2x + 6 in for x in f(x): (2x + 6)² − 4(2x + 6) + 3. This gives 4x² + 16x + 15."
+            }
+          ],
+          "right": "4x² + 16x + 15. Put 2x + 6 in for x in f(x): (2x + 6)² − 4(2x + 6) + 3. This gives 4x² + 16x + 15."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "h(x) = 3(x − 1)² + 10 is the same as f(g(x)) with g(x) = x − 1. What is f(x)?",
+          "answer": "3x² + 10",
+          "wrong": [
+            {
+              "option": "3x² − 6x + 13",
+              "text": "Replace (x − 1) by x. Do not multiply out. The inner function (x − 1) is what you put in. Write x for it: 3x² + 10."
+            },
+            {
+              "option": "3x² − 10",
+              "text": "Look at the sign of the last number. The inner function (x − 1) is what you put in. Write x for it: 3x² + 10."
+            },
+            {
+              "option": "x − 1",
+              "text": "That is g(x), the inner function. The inner function (x − 1) is what you put in. Write x for it: 3x² + 10."
+            }
+          ],
+          "right": "3x² + 10. The inner function (x − 1) is what you put in. Write x for it: 3x² + 10."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "f(x) = x² − 9 and g(x) = x − 5. Find f(g(x)) − g(f(x)).",
+          "answer": "−10x + 30",
+          "wrong": [
+            {
+              "option": "x² − 10x + 16",
+              "text": "That is only f(g(x)). Subtract g(f(x)). f(g(x)) = x² − 10x + 16 and g(f(x)) = x² − 14. Subtract all terms."
+            },
+            {
+              "option": "2x² − 10x + 2",
+              "text": "That is the sum. Here you subtract. f(g(x)) = x² − 10x + 16 and g(f(x)) = x² − 14. Subtract all terms."
+            },
+            {
+              "option": "−10x + 2",
+              "text": "The minus sign belongs to every term of g(f(x)). f(g(x)) = x² − 10x + 16 and g(f(x)) = x² − 14. Subtract all terms."
+            }
+          ],
+          "right": "−10x + 30. f(g(x)) = x² − 10x + 16 and g(f(x)) = x² − 14. Subtract all terms."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "A museum sells guided tours. At a price of p dollars, the income is I(p) = −6p² + 480p dollars. After x price cuts, the price is p(x) = 40 − 2x dollars. What is I(p(x)), the income after x price cuts?",
+          "answer": "−24x² + 9,600",
+          "wrong": [
+            {
+              "option": "24x² − 1,920x + 28,800",
+              "text": "The minus sign in front of 6p² stays. Put 40 − 2x in for p: −6(40 − 2x)² + 480(40 − 2x). This gives −24x² + 9,600."
+            },
+            {
+              "option": "−24x² − 960x + 9,600",
+              "text": "(40 − 2x)² has a middle term. Put 40 − 2x in for p: −6(40 − 2x)² + 480(40 − 2x). This gives −24x² + 9,600."
+            },
+            {
+              "option": "12x² − 960x + 40",
+              "text": "The price goes into the income, not the income into the price. Put 40 − 2x in for p: −6(40 − 2x)² + 480(40 − 2x). This gives −24x² + 9,600."
+            }
+          ],
+          "right": "−24x² + 9,600. Put 40 − 2x in for p: −6(40 − 2x)² + 480(40 − 2x). This gives −24x² + 9,600."
+        }
+      ]
+    }
+  ]
+}
