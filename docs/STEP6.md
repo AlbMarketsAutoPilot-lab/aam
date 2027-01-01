@@ -142,7 +142,7 @@ npx vitest run test/math-ten.test.ts test/math-chapters.test.ts test/math-gramma
 ```
 - Read one whole lesson of every chapter with your own eyes, its introduction and extra hard question too: no test judges the sense of a text.
 - After a full grade: `MATH_ALL=1 npx vitest run test/math-g8.test.ts` (that grade only, about 45 minutes, in the background). Grades already tested are
-  not tested again; `npm test` and `MATH_ALL=1 npm test` (every grade) run only once, after Algebra 1.
+  not tested again; `npm test` and `MATH_ALL=1 npm test` (every grade) run only once, when **all** grades are done, never in between.
 - Whole Topics in the browser: `node tools/browser/walk.cjs g7-1` opens every introduction, question and answer (Metric and US) at the 4 sizes and prints what is
   cut off, overlapping, too wide or very small (about 90 seconds per Topic; "small text" of 8 to 9 px at 320 is known and readable).
 - Browser: start `npx vite --port 5199`, then `node tools/browser/check.cjs <folder>` (320 x 568, 360 x 700, 844 x 390, 1280 x 800); it must end with
@@ -216,4 +216,4 @@ only what the fixes touch, then report briefly: what was read, what was found, w
 | Algebra 1, Topic 9 | done and tested 1 Jan 2027, not merged yet |
 | Algebra 1, Topic 10 | done and tested 1 Jan 2027, not merged yet |
 | Algebra 1, Topic 11 | done and tested 1 Jan 2027, not merged yet |
-| Algebra 1, tests, screens and audit | done 1 Jan 2027, not merged yet: every long test passed (2,000 runs per chapter, Metric and US), four parts side by side (`ALG1_TOPIC=1,7`, `4,6`, `3,8,9`, `2,5,10,11` with `ALG1_RUNS=2000`), about 17 minutes. Shared pictures changed (`src/render/art-vol.ts`, `art-func.ts`, `art-biv.ts`, `art-stat.ts`: labels make room for dots, names and the letter y); quick checks of Grades 5 to 8 passed. Open: the one full check of every grade (owner decides) |
+| Algebra 1, tests, screens and audit | done 1 Jan 2027, not merged yet: every long test passed (2,000 runs per chapter, Metric and US), four parts side by side (`ALG1_TOPIC=1,7`, `4,6`, `3,8,9`, `2,5,10,11` with `ALG1_RUNS=2000`), about 17 minutes. Shared pictures changed (`src/render/art-vol.ts`, `art-func.ts`, `art-biv.ts`, `art-stat.ts`: labels make room for dots, names and the letter y); quick checks of Grades 5 to 8 passed. |
