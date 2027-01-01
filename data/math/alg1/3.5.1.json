@@ -7,11 +7,114 @@
   "intro": [
     {
       "heading": "Dots and their trend",
-      "text": "Each dot of a scatter plot shows two numbers that belong together. If the dots rise from left to right, both numbers mostly grow together. If they fall, one gets less when the other one grows. A trend line shows this direction. It predicts a value for each x, but the real dots lie above or below it. The distance straight up or down from a dot to the line tells how wrong the prediction is."
+      "text": "Each dot of a **scatter plot** shows two numbers that belong together. Look at all the dots at once:\n- They rise from left to right: both numbers mostly grow together.\n- They fall: one number gets less when the other one grows.\n- There is no direction: the numbers have no clear connection.\nA **trend line** shows the direction. It predicts a y for each x."
     },
     {
-      "heading": "Example",
-      "text": "The line predicts 700 visitors for 90 ads. The real dot is at 1,060. So there were **360 more** visitors than predicted."
+      "heading": "Example 1: Read a dot",
+      "text": "Each dot is a day. The dot at (6, 45) tells: on this day, there were 6 hours of sun, and 45 guests came.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Name the trend",
+      "text": "The dots in the plot rise. So more hours of sun mostly go with more guests. \"Mostly\" is important, because single dots can be different.",
+      "kind": "example",
+      "pic": {
+        "kind": "scat",
+        "nx": 10,
+        "ny": 6,
+        "sx": 1,
+        "sy": 10,
+        "xl": "hours of sun",
+        "yl": "guests",
+        "pts": [
+          [
+            1,
+            1.4
+          ],
+          [
+            2,
+            0.9
+          ],
+          [
+            3,
+            2.4
+          ],
+          [
+            4,
+            1.9
+          ],
+          [
+            6,
+            4.5
+          ],
+          [
+            7,
+            3.3
+          ],
+          [
+            8,
+            5.1
+          ],
+          [
+            9,
+            4.4
+          ]
+        ],
+        "lns": [
+          {
+            "p": [
+              [
+                0,
+                0.5
+              ],
+              [
+                10,
+                5.5
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Example 3: Above and below the line",
+      "text": "A dot above the line has more guests than the line predicts. A dot below it has fewer. For a dot exactly on the line, the prediction is right.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: How wrong is the prediction?",
+      "text": "The line predicts 30 guests for 5 hours. The real dot is at 42. So there are 42 − 30 = 12 more guests than predicted. Measure straight up or down, never across.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Use the slope",
+      "text": "The line rises by 20 guests for each 4 hours. So 6 more hours go with 30 more guests, because 20 ÷ 4 × 6 = 30.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A part of the dots",
+      "text": "In a plot with 20 dots, 7 dots are above 50 guests. That is 7/20 = 35% of the days.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: A dot past the two points",
+      "text": "The trend line goes through (4, 90) and (10, 120). The dot at x = 18 lies 11 below the line. Which y does it have?\n1. The line rises by 30 for 6. So it rises by 5 for each 1.\n2. From x = 10 to x = 18 it rises by 8 × 5 = 40. So the line is at 160.\n3. The dot is 11 below it: 160 − 11 = 149.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A trend is not a rule for each single dot. Some dots can go against it.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Cover the line with your hand. Do the dots alone show the same direction?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- A dot is a pair of numbers.\n- The distance straight up or down to the line is the mistake of the prediction.",
+      "kind": "sum"
     }
   ],
   "sets": [

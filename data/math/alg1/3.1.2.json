@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "Which numbers make sense?",
-      "text": "In a story, not every number fits. The domain has all inputs that make sense: a time does not go below 0, and the story ends when something is empty, full or over. The range has all outputs that the function reaches in this time. Find both ends: put the first and the last input into the rule. If the input counts people or things, only whole numbers make sense. If it is a time or an amount of water, all numbers between the ends do."
+      "text": "In a story, not every number fits.\n- The **domain** has all inputs that make sense. A time does not go below 0, and the story ends when something is empty, full or over.\n- The **range** has all outputs that the function reaches in this time."
     },
     {
-      "heading": "Example",
-      "text": "A printer has 7,000 sheets and uses 500 an hour. It is empty after 14 hours, so the domain is 0 ≤ h ≤ 14, and the range is **0 ≤ P(h) ≤ 7,000**."
+      "heading": "Example 1: Until it is empty",
+      "text": "A tank holds 910 liters, and 70 liters flow out every minute. 910 ÷ 70 = 13, so it is empty after 13 minutes. The domain is 0 ≤ t ≤ 13. The range is 0 ≤ V(t) ≤ 910.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Count or measure?",
+      "text": "A hall has 95 seats, and a ticket costs $7. The input is a number of tickets, so only the **whole numbers** from 0 to 95 make sense. For a time or an amount of water, all numbers between the ends make sense.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A start that is not 0",
+      "text": "A hiker starts at 410 m and climbs 9 m a minute for 20 minutes. The climb is 9 × 20 = 180 m. The range is 410 ≤ A(t) ≤ 590.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Only a part of the time",
+      "text": "C(h) = 21h + 6 is the cost of a bike for h hours. You can rent it for 2 to 5 hours. The costs at the ends are 42 + 6 = 48 and 105 + 6 = 111 dollars. So 48 ≤ C(h) ≤ 111.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The values get less",
+      "text": "h(t) = 640 − 8t is the height of a kite in meters, for 10 ≤ t ≤ 30. For t = 10 it is 560, and for t = 30 it is 400. The range is 400 ≤ h(t) ≤ 560.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Read the domain from a graph",
+      "text": "A graph shows the amount of fuel in a car. It starts at (0, 48) and ends at (6, 0). The story goes from 0 to 6 hours, so the domain is 0 ≤ t ≤ 6. The range goes from 0 to 48 liters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Back from the range to the domain",
+      "text": "h(t) = 640 − 8t is the height of the kite. In one part of the story, the range is 320 ≤ h(t) ≤ 480. Which domain belongs to it?\n1. Put in the greatest height: 480 = 640 − 8t, so 8t = 160 and t = 20.\n2. Put in the least height: 320 = 640 − 8t, so 8t = 320 and t = 40.\n3. The kite sinks, so the greatest height comes first. The domain is 20 ≤ t ≤ 40.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "If the values get less, the first input gives the **greatest** output.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put both ends of the domain into the rule. You must get both ends of the range.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Domain: inputs that make sense. Range: outputs that are reached.\n- Things that you count: whole numbers only.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -150,11 +196,57 @@
     "intro": [
       {
         "heading": "Which numbers make sense?",
-        "text": "In a story, not every number fits. The domain has all inputs that make sense: a time does not go below 0, and the story ends when something is empty, full or over. The range has all outputs that the function reaches in this time. Find both ends: put the first and the last input into the rule. If the input counts people or things, only whole numbers make sense. If it is a time or an amount of water, all numbers between the ends do."
+        "text": "In a story, not every number fits.\n- The **domain** has all inputs that make sense. A time does not go below 0, and the story ends when something is empty, full or over.\n- The **range** has all outputs that the function reaches in this time."
       },
       {
-        "heading": "Example",
-        "text": "A printer has 7,000 sheets and uses 500 an hour. It is empty after 14 hours, so the domain is 0 ≤ h ≤ 14, and the range is **0 ≤ P(h) ≤ 7,000**."
+        "heading": "Example 1: Until it is empty",
+        "text": "A tank holds 260 gallons, and 20 gallons flow out every minute. 260 ÷ 20 = 13, so it is empty after 13 minutes. The domain is 0 ≤ t ≤ 13. The range is 0 ≤ V(t) ≤ 260.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: Count or measure?",
+        "text": "A hall has 95 seats, and a ticket costs $7. The input is a number of tickets, so only the **whole numbers** from 0 to 95 make sense. For a time or an amount of water, all numbers between the ends make sense.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: A start that is not 0",
+        "text": "A hiker starts at 1,350 ft and climbs 25 ft a minute for 20 minutes. The climb is 25 × 20 = 500 ft. The range is 1,350 ≤ A(t) ≤ 1,850.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: Only a part of the time",
+        "text": "C(h) = 21h + 6 is the cost of a bike for h hours. You can rent it for 2 to 5 hours. The costs at the ends are 42 + 6 = 48 and 105 + 6 = 111 dollars. So 48 ≤ C(h) ≤ 111.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: The values get less",
+        "text": "h(t) = 1,900 − 20t is the height of a kite in feet, for 10 ≤ t ≤ 30. For t = 10 it is 1,700, and for t = 30 it is 1,300. The range is 1,300 ≤ h(t) ≤ 1,700.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 6: Read the domain from a graph",
+        "text": "A graph shows the amount of fuel in a car. It starts at (0, 13) and ends at (6, 0). The story goes from 0 to 6 hours, so the domain is 0 ≤ t ≤ 6. The range goes from 0 to 13 gallons.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 7: Back from the range to the domain",
+        "text": "h(t) = 1,900 − 20t is the height of the kite. In one part of the story, the range is 900 ≤ h(t) ≤ 1,500. Which domain belongs to it?\n1. Put in the greatest height: 1,500 = 1,900 − 20t, so 20t = 400 and t = 20.\n2. Put in the least height: 900 = 1,900 − 20t, so 20t = 1,000 and t = 50.\n3. The kite sinks, so the greatest height comes first. The domain is 20 ≤ t ≤ 50.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "If the values get less, the first input gives the **greatest** output.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Put both ends of the domain into the rule. You must get both ends of the range.",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Domain: inputs that make sense. Range: outputs that are reached.\n- Things that you count: whole numbers only.",
+        "kind": "sum"
       }
     ],
     "sets": [

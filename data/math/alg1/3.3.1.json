@@ -7,11 +7,91 @@
   "intro": [
     {
       "heading": "Outside or inside?",
-      "text": "A change outside of f(x) changes the output: f(x) + 5 moves the graph 5 units up, f(x) − 5 moves it down. A change inside the parentheses changes the input: f(x − 5) moves the graph 5 units to the right, and f(x + 5) to the left. Multiplying by a number stretches: k times f(x) multiplies the slope and the y-intercept, but f(kx) multiplies only the slope. For the new rule, put the change into the rule of f and combine."
+      "text": "You can change a function in two places:\n- **Outside** of f(x), you change the output. f(x) + 5 moves the graph 5 up, and f(x) − 5 moves it 5 down.\n- **Inside** the parentheses, you change the input. f(x − 5) moves the graph 5 to the **right**, and f(x + 5) moves it 5 to the **left**."
     },
     {
-      "heading": "Example",
-      "text": "f(x) = 20x + 30. Then f(x − 100) = 20(x − 100) + 30 = 20x − 2,000 + 30, so it is **20x − 1,970**."
+      "heading": "Example 1: Move up",
+      "text": "f(x) = 20x + 30. Then g(x) = f(x) + 45 is 20x + 75. The graph moves 45 up. The slope stays 20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Move right",
+      "text": "g(x) = f(x − 4) with the same f. Put x − 4 in place of x: 20(x − 4) + 30 = 20x − 80 + 30 = 20x − 50. The graph moves 4 to the right.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Why right and not left?",
+      "text": "g(x) = f(x − 4). At x = 4, g has the value f(0). So everything that f does at 0, g does at 4, and that is 4 further to the right.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Multiply outside",
+      "text": "g(x) = 3f(x) = 3(20x + 30) = 60x + 90. Both the slope and the y-intercept are multiplied by 3.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Multiply inside",
+      "text": "g(x) = f(3x) = 20 × 3x + 30 = 60x + 30. Only the slope is multiplied. The y-intercept stays, because 3 × 0 is still 0.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Compare two graphs",
+      "text": "Both lines have the same slope, and g is 3 above f at every x. So g(x) = f(x) + 3.",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 3,
+        "pts": [],
+        "lns": [
+          {
+            "p": [
+              [
+                -2,
+                -3
+              ],
+              [
+                2,
+                -1
+              ]
+            ],
+            "n": "f"
+          },
+          {
+            "p": [
+              [
+                -2,
+                0
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            "n": "g"
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Example 7: Find the move",
+      "text": "The graph of f(x) = 15x + 20 is moved 10 up and k to the right. Now it is the graph of g(x) = 15x − 45. What is k?\n1. The move up gives 15x + 30.\n2. The move to the right puts x − k in place of x: 15(x − k) + 30 = 15x − 15k + 30.\n3. Compare the numbers without x: −15k + 30 = −45. So −15k = −75, and k = 5.\n4. Check: 15(x − 5) + 30 = 15x − 75 + 30 = 15x − 45.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Inside the parentheses, the direction is the opposite of the sign: x − 5 moves to the right.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Take one point of f, move it, and test if it is on the graph of g.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Outside: up, down, or a stretch of everything.\n- Inside: left or right, against the sign.",
+      "kind": "sum"
     }
   ],
   "sets": [

@@ -6,12 +6,116 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Move a vertical line",
-      "text": "All points on a vertical line have the same x. So if a vertical line meets a graph twice, this x has two y-values, and the graph is no function. If no vertical line meets it more than once, it is a function. Look at the ends of pieces: a closed dot belongs to the graph, an open circle does not. A horizontal line may meet the graph as often as it likes. A part of a graph can be a function even if the whole graph is not."
+      "heading": "The vertical line test",
+      "text": "All points on a vertical line have the same x. So move a vertical line over the graph from left to right:\n- If it meets the graph **more than once** somewhere, one x has two y-values. The graph is not a function.\n- If it never meets the graph more than once, the graph is a function."
     },
     {
-      "heading": "Example",
-      "text": "One piece ends at x = 100 with a closed dot, and the next one starts there with an open circle. **Only one point has x = 100**, so it is still a function."
+      "heading": "Example 1: A rising line",
+      "text": "Every vertical line meets a rising line exactly once. So the graph is a function.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A circle",
+      "text": "A vertical line through the middle of a circle meets it twice, above and below. So a circle is not a function. But its upper half alone is a function.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Two points above each other",
+      "text": "Look at the points (−3, 2) and (−3, −1). They have the same x, so they lie on one vertical line. A graph with both points is not a function.",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 3,
+        "pts": [
+          [
+            -3,
+            2,
+            ""
+          ],
+          [
+            -3,
+            -1,
+            ""
+          ]
+        ],
+        "lns": []
+      }
+    },
+    {
+      "heading": "Example 4: Closed and open ends",
+      "text": "This graph has two pieces that end at x = 1. The **closed** dot at (1, 2) belongs to the graph. The **open** circle at (1, −1) does not. So x = 1 has only one y-value, 2, and the graph is a function.",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 3,
+        "pts": [
+          [
+            1,
+            2,
+            ""
+          ]
+        ],
+        "crv": [
+          [
+            [
+              -4,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            [
+              1,
+              -1
+            ],
+            [
+              4,
+              -1
+            ]
+          ]
+        ],
+        "opn": [
+          [
+            1,
+            -1
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 5: Two closed ends",
+      "text": "If the end at (1, −1) were closed, too, x = 1 would have two y-values, 2 and −1. Then the graph would not be a function.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A horizontal line",
+      "text": "A horizontal line may meet the graph as often as it likes. In y = x², the height 1 is reached at x = −1 and at x = 1. It is still a function. It is only not one-to-one.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Two pieces that must meet",
+      "text": "A graph has two pieces: y = 10x + 7 for x ≤ 3, and y = −20x + c for x ≥ 3. For which c is the whole graph a function?\n1. x = 3 belongs to both pieces. So both must have the same y there.\n2. The first piece has y = 30 + 7 = 37 at x = 3.\n3. The second piece has −60 + c. So −60 + c = 37, and c = 97.\n4. For every other c, x = 3 would have two y-values.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Look at the signs ≤ and <. With x ≤ 3 and x > 3, only one piece has a point at x = 3, and every c is fine.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put a pencil upright on the graph and move it to the right. Does it ever touch two points?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Vertical line twice: not a function.\n- An open circle does not belong to the graph.",
+      "kind": "sum"
     }
   ],
   "sets": [

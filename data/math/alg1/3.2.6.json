@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "Say it in words",
-      "text": "In C(8) = 120, the 8 is the input and 120 is the output. Look at what each letter means, and make a sentence: 8 things cost 120 dollars. C(n + 1) has one more thing, but C(n) + 1 has one more dollar. In the same way, C(2n) is the cost of twice as many things, and 2C(n) is twice the cost. A difference such as C(9) − C(8) tells how much the value changes."
+      "text": "In C(8) = 120, the **8 is the input** and **120 is the output**. Look at what each letter means, and make a sentence. If C(n) is the cost in dollars of n shirts, then C(8) = 120 means: 8 shirts cost 120 dollars."
     },
     {
-      "heading": "Example",
-      "text": "T(d) is the number of trees after d days. T(400) − T(300) = 7,000 means: **from day 300 to day 400, 7,000 trees are planted**."
+      "heading": "Example 1: From the equation to words",
+      "text": "P(t) is the number of people in a stadium t minutes after it opens. P(25) = 610 means: after 25 minutes, 610 people are there.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: From words to the equation",
+      "text": "\"After 40 minutes, there are 975 people.\" The input is 40 and the output is 975: P(40) = 975.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A difference",
+      "text": "P(40) − P(25) = 975 − 610 = 365 means: from minute 25 to minute 40, 365 people come in. It is a change, not a number of people in the stadium.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Inside or outside?",
+      "text": "C(n + 1) is the cost of one more shirt. C(n) + 1 is one **dollar** more. In the same way, C(3n) is the cost of 3 times as many shirts, and 3C(n) is 3 times the cost.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The change for each one",
+      "text": "P(t + 1) = P(t) + 24 for every t. This says: each minute, 24 more people come in. It does not say how many people were there at the start.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Two functions",
+      "text": "C(n) is the cost and R(n) is the income for n shirts. R(70) − C(70) = 350 means: with 70 shirts, the profit is $350. R(70) = C(70) would mean: there is no profit and no loss.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Several steps at once",
+      "text": "L(d) is the number of lamps in a factory after d days. L(4) = 1,700, and for every d, L(d + 3) = L(d) + 90. What is L(19)?\n1. In words: every 3 days, there are 90 lamps more.\n2. From day 4 to day 19 it is 15 days. That is 15 ÷ 3 = 5 steps.\n3. The number grows by 5 × 90 = 450.\n4. L(19) = 1,700 + 450 = 2,150.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "C(8) is not \"C times 8\". The parentheses after the name of a function hold its input.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put the units into your sentence. Input and output have different units.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- f(input) = output.\n- A change inside the parentheses changes the input, and a change outside changes the output.",
+      "kind": "sum"
     }
   ],
   "sets": [

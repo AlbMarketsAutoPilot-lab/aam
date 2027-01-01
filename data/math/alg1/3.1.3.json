@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "One y for each x",
-      "text": "In a function, each x has exactly one y. In a list, look for an x that comes twice with different y-values. Two x-values may share one y. If this does not happen either, the function is one-to-one: each y belongs to only one x. For an equation, choose an x and solve for y. If you find two solutions, y is not a function of x. This happens with y² and |y|, because a number and its opposite give the same result."
+      "text": "In a **function**, each x has exactly one y. So look for an x that comes twice with different y-values: then it is not a function.\nTwo x-values may share one y. That is still a function. If this does not happen either, the function is **one-to-one**: each y belongs to only one x."
     },
     {
-      "heading": "Example",
-      "text": "x = y² − 100: for x = 300, y² is 400, so y is 20 or −20. **Two values of y belong to one x.**"
+      "heading": "Example 1: A list of pairs",
+      "text": "(40, 7), (50, 7), (60, 9). Each x comes only once, so it is a function. But y = 7 comes twice, so it is not one-to-one.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: An x that comes twice",
+      "text": "(40, 7), (50, 8), (40, 9). Here x = 40 has two y-values, 7 and 9. This is not a function.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: An equation",
+      "text": "Is y a function of x in y = |x − 30|? Put in any x: you get exactly one y. So it is a function. Two x-values, such as 29 and 31, have the same y = 1. That is allowed.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: An equation with y²",
+      "text": "x = y² + 60. Choose x = 160: then y² = 100, so y = 10 or y = −10. One x has two y-values. So y is not a function of x.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Arrows",
+      "text": "In an arrow diagram of a function, exactly one arrow starts at each number on the left. In a one-to-one function, no two arrows end at the same number on the right, either.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Add one pair",
+      "text": "(21, 34), (43, 55), (65, 76) is one-to-one. Which pair can you add so that it stays one-to-one? (87, 34) has an old y, and (21, 98) has an old x. (87, 98) has a new x and a new y, so this one is right.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: A letter in two pairs",
+      "text": "(20k + 3, 51), (10k + 53, 62) and (18, 73) are the pairs of a relation. For which integer k is it not a function?\n1. All three y-values are different. So it is not a function if one x comes twice.\n2. Set the first two x-values equal: 20k + 3 = 10k + 53. So 10k = 50 and k = 5.\n3. Then x = 103 has the two y-values 51 and 62.\n4. Test the third pair: 20k + 3 = 18 gives k = 3/4, and that is not an integer. 10k + 53 = 18 does not give an integer, either.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "An equal **y** is no problem. Only an equal **x** with two different y-values is one.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put your finger on each x. Can you say its y without a choice?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Function: one y for each x.\n- One-to-one: also only one x for each y.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -109,11 +155,11 @@
           "wrong": [
             {
               "option": "Arrows −5 to 3, −5 to 9, 4 to 1, 0 to 1",
-              "text": "Two arrows start at the same number, so it is no function. One arrow starts at each number on the left, and one arrow ends at each number on the right."
+              "text": "Two arrows start at the same number, so it is not a function. One arrow starts at each number on the left, and one arrow ends at each number on the right."
             },
             {
               "option": "Arrows 2 to −5, 5 to −4, 7 to −2, 5 to −5",
-              "text": "Two arrows start at the same number, so it is no function. One arrow starts at each number on the left, and one arrow ends at each number on the right."
+              "text": "Two arrows start at the same number, so it is not a function. One arrow starts at each number on the left, and one arrow ends at each number on the right."
             },
             {
               "option": "Arrows −5 to 5, −2 to 7, 9 to 7",

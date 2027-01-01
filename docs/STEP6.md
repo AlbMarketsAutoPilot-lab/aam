@@ -207,4 +207,5 @@ only what the fixes touch, then report briefly: what was read, what was found, w
 | Grade 8, tests, screens and audit | done 1 Jan 2027: every long test passed (2,000 runs per chapter, Metric and US), run as four parts side by side (`G8_TOPIC=1,8`, `2,7`, `3,4`, `5,6` with `G8_RUNS=2000`), about 9 minutes; each chapter has its own fixed seed, so this checks the same as `MATH_ALL=1` |
 | Algebra 1, Topic 1 | written, its checks passed 1 Jan 2027 |
 | Algebra 1, Topic 2 | written, its checks passed 1 Jan 2027 |
-| Algebra 1, Topic 3 | next |
+| Algebra 1, Topic 3 | written, its checks passed 1 Jan 2027 |
+| Algebra 1, Topic 4 | next |

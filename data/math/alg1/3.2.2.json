@@ -7,11 +7,112 @@
   "intro": [
     {
       "heading": "Read f(x) from a graph",
-      "text": "f(3) means: the value of f for x = 3. Go to 3 on the x-axis, then up or down to the graph, and read the height. For \"f(x) = 3\", start at 3 on the y-axis instead, go across to the graph, and read x. In f(a) − f(b), read both heights and subtract them. For f(f(a)), read f(a) first, and use the result as the next x. With two graphs, the letter tells you which one to use."
+      "text": "- **f(3)** is the height of the graph at x = 3. Go to 3 on the x-axis, then up or down to the graph, and read y.\n- For **f(x) = 3**, go the other way. Start at 3 on the y-axis, go across to the graph, and read x."
     },
     {
-      "heading": "Example",
-      "text": "The graph of f goes through (100, 40) and (40, 700). So f(100) is 40, and f(f(100)) = f(40) = **700**."
+      "heading": "Example 1: Find f(4)",
+      "text": "The line of f goes through (4, 2). So f(4) = 2. And it crosses the y-axis at −2, so f(0) = −2.",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 3,
+        "pts": [],
+        "lns": [
+          {
+            "p": [
+              [
+                0,
+                -2
+              ],
+              [
+                4,
+                2
+              ]
+            ],
+            "n": "f"
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: Solve f(x) = −1",
+      "text": "Use the same graph. Start at −1 on the y-axis and go across to the line. It is there at x = 1. So the solution is x = 1.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Add two values",
+      "text": "In this graph, f(−2) = −3 and f(4) = 2 − 0 = 2. So f(−2) + f(4) = −3 + 2 = −1. Read both heights first, and then calculate.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Two graphs",
+      "text": "In the second picture, f(3) = 3 and g(3) = −2. The letter tells you which graph to use. So f(3) − g(3) = 3 − (−2) = 5.",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 3,
+        "pts": [],
+        "lns": [
+          {
+            "p": [
+              [
+                0,
+                0
+              ],
+              [
+                3,
+                3
+              ]
+            ],
+            "n": "f"
+          },
+          {
+            "p": [
+              [
+                0,
+                1
+              ],
+              [
+                3,
+                -2
+              ]
+            ],
+            "n": "g"
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Example 5: A value of a value",
+      "text": "Find f(f(4)) in the graph of Example 1. First, f(4) = 2. Then use this 2 as the next x: f(2) = 0. So f(f(4)) = 0.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Where are two functions equal?",
+      "text": "f(x) = g(x) means that both graphs have the same height. That happens where they cross. Read the x of this point.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: A function made from f",
+      "text": "Use the graph of Example 1, and g(x) = 50f(x) + 30. For which x is g(x) = 130?\n1. Solve for f(x) first: 50f(x) + 30 = 130, so 50f(x) = 100 and f(x) = 2.\n2. Now use the graph: the height 2 is at x = 4.\n3. So g(4) = 130. Check: 50 × 2 + 30 = 130.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "f(3) and f(x) = 3 are two different questions. In the first one, 3 is the input. In the second one, 3 is the output.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Say it as a point: f(4) = 2 means that (4, 2) is on the graph.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- The number in the parentheses goes across.\n- The value of f goes up or down.",
+      "kind": "sum"
     }
   ],
   "sets": [

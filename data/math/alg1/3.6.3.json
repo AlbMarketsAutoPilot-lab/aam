@@ -7,11 +7,61 @@
   "intro": [
     {
       "heading": "A number for the correlation",
-      "text": "The correlation coefficient r is between −1 and 1. Its sign shows the direction, and its distance from 0 shows how close the dots are to one line. For r, take each x minus the mean of x, and each y minus the mean of y. Multiply these two for each point, and add the products. Then divide by √(A × B), where A and B are the sums of the squares for x and for y. Other units do not change r."
+      "text": "The **correlation coefficient r** is always between −1 and 1.\n- Its **sign** shows the direction: positive for rising dots, negative for falling dots.\n- Its **distance from 0** shows how close the dots are to one line. r = 1 and r = −1 mean: all dots lie exactly on a line.\n- r near 0 means: no linear correlation."
     },
     {
-      "heading": "Example",
-      "text": "The products add up to 600, and the squares to 400 and 2,500. √(400 × 2,500) is 1,000, so r is **600/1,000**."
+      "heading": "Example 1: Read r",
+      "text": "r = −0.95: the dots fall and lie close to a line. r = 0.3: the dots rise, but they are spread widely.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Which one is stronger?",
+      "text": "Compare r = −0.95 and r = 0.8. −0.95 is farther from 0, so it is the stronger correlation. The sign gives only the direction.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: All dots on a line",
+      "text": "(10, 70), (20, 50), (30, 30) lie on a falling line. So r = −1. The slope is −2, but r is not the slope. It can never be less than −1.",
+      "kind": "example"
+    },
+    {
+      "heading": "How to calculate r",
+      "text": "1. Find the mean of x and the mean of y.\n2. For each point, find both **deviations**: x minus its mean, and y minus its mean.\n3. Multiply the two deviations of each point, and add the products. Call this sum S.\n4. Square the deviations. A is the sum of the squares for x, and B is the sum for y.\n5. r = S ÷ √(A × B)"
+    },
+    {
+      "heading": "Example 4: The last step",
+      "text": "S = 600, A = 400 and B = 2,500. √(400 × 2,500) = √1,000,000 = 1,000. So r = 600 ÷ 1,000 = 0.6.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The deviations",
+      "text": "The x-values are 20, 50 and 80. Their mean is 50, so the deviations are −30, 0 and 30. The squares add up to 900 + 0 + 900 = 1,800. Deviations always add up to 0.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Other units",
+      "text": "If you write all lengths in other units, r does not change. Every deviation is multiplied by the same number, above and below, and this number cancels.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: The whole calculation",
+      "text": "Calculate r for (10, 32), (20, 31), (30, 34), (40, 33), (50, 35).\n1. The means are 30 and 33.\n2. The deviations are −20, −10, 0, 10, 20 for x, and −1, −2, 1, 0, 2 for y.\n3. The products are 20, 20, 0, 0 and 40. So S = 80.\n4. The squares add up to A = 400 + 100 + 0 + 100 + 400 = 1,000 and B = 1 + 4 + 1 + 0 + 4 = 10.\n5. √(1,000 × 10) = √10,000 = 100, so r = 80 ÷ 100 = 0.8.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A strong correlation does not prove a cause. r describes only the dots.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Is your r between −1 and 1? Does its sign fit the direction of the dots?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Sign: direction. Distance from 0: strength.\n- r = S ÷ √(A × B).",
+      "kind": "sum"
     }
   ],
   "sets": [

@@ -7,11 +7,87 @@
   "intro": [
     {
       "heading": "From data to dots",
-      "text": "Each pair of numbers becomes one dot: the first number goes across, the second one goes up. The number that you want to predict belongs on the y-axis. Choose a scale so that all data fit and use most of the axis. An axis does not need to start at 0. If it starts at another number, subtract this number first, and then divide by the size of a space. Times are often written as hours or years after a start."
+      "text": "Each pair of numbers becomes one dot: the first number goes across, and the second one goes up."
     },
     {
-      "heading": "Example",
-      "text": "The x-axis starts at 700, with 20 for each space. For x = 1,000, go (1,000 − 700) ÷ 20 spaces: **15** spaces."
+      "heading": "Before you draw",
+      "text": "1. What goes on which axis? The number that you want to predict goes up.\n2. Where does each axis start? It does not need to start at 0.\n3. What does one space stand for? All data must fit, and they should fill most of the axis."
+    },
+    {
+      "heading": "Example 1: Choose the axes",
+      "text": "From the size of a house, you want to predict its price. So the size goes across and the price goes up.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Draw the dots",
+      "text": "x: 2, 4, 6, 8 and y: 30, 20, 50, 60. Take each column as a dot: (2, 30), (4, 20), (6, 50) and (8, 60).",
+      "kind": "example",
+      "pic": {
+        "kind": "scat",
+        "nx": 10,
+        "ny": 6,
+        "sx": 1,
+        "sy": 10,
+        "pts": [
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            6,
+            5
+          ],
+          [
+            8,
+            6
+          ]
+        ],
+        "lns": []
+      }
+    },
+    {
+      "heading": "Example 3: Choose a scale",
+      "text": "The data go from 412 to 455, and the axis has 5 spaces. Start at 410 with 10 for each space. The axis ends at 460, so all data fit. If you start at 0, all dots are far from the corner, and you see no trend.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Count the spaces",
+      "text": "The axis starts at 700, with 20 for each space. Where is 1,000? Subtract the start: 1,000 − 700 = 300. Divide: 300 ÷ 20 = 15 spaces.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Hours after a start",
+      "text": "x is the number of hours after 7 a.m. Then 11 a.m. is x = 4, and 2 p.m. is x = 7. Small numbers are easier to draw.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Find a wrong dot",
+      "text": "The list has (4, 20), but a plot has a dot at (4, 30) and none at (4, 20). So this dot is one space too high. Compare the list and the plot dot by dot.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Find the scale first",
+      "text": "The y-axis starts at 150. The dot (3, 430) is 7 spaces above the line y = 150. How many spaces above this line is the dot (5, 590)?\n1. 7 spaces stand for 430 − 150 = 280. So one space stands for 280 ÷ 7 = 40.\n2. The second dot is 590 − 150 = 440 above the line.\n3. 440 ÷ 40 = 11 spaces.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "If an axis does not start at 0, subtract its start before you count spaces.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Count the dots. There must be as many as pairs in the list.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Across: the number that explains. Up: the number you predict.\n- Spaces = (value − start) ÷ size of a space.",
+      "kind": "sum"
     }
   ],
   "sets": [

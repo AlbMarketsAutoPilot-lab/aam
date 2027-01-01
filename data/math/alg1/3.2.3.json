@@ -7,11 +7,79 @@
   "intro": [
     {
       "heading": "What does a point say?",
-      "text": "In a graph of a story, the first number of a point is the input, such as a time, and the second one is the output, such as a price. Look at the axes first: one space can stand for 2, 20 or 100. To find a value, go up from the input to the line and then across. To find when a value is reached, go the other way. Past the end of the picture, use the rule: the start, and the change for each 1 across."
+      "text": "In the graph of a story, each point has two numbers. The first one is the input, such as a time. The second one is the output, such as a price.\nLook at the axes first: one space can stand for 2, 20 or 100."
     },
     {
-      "heading": "Example",
-      "text": "A line starts at 700 dollars and grows by 30 for each hour. After 90 hours it is at 700 + 2,700, so the price is **$3,400**."
+      "heading": "Example 1: Read a value",
+      "text": "This graph shows the cost C(h) of a boat for h hours. Go to 4 on the h-axis, up to the line, and across: C(4) = 90. So 4 hours cost $90.",
+      "kind": "example",
+      "pic": {
+        "kind": "plane",
+        "x": 6,
+        "y": 6,
+        "sy": 30,
+        "lns": [
+          {
+            "p": [
+              [
+                0,
+                30
+              ],
+              [
+                6,
+                120
+              ]
+            ]
+          }
+        ],
+        "xl": "hours",
+        "yl": "dollars"
+      }
+    },
+    {
+      "heading": "Example 2: Read the input",
+      "text": "When does the boat cost $60? Go across from 60 to the line, and down: h = 2. So C(2) = 60.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The start",
+      "text": "The line starts at (0, 30). So you pay $30 before the first hour.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: The change for each one",
+      "text": "From hour 0 to hour 4, the cost grows from 30 to 90 dollars. That is 60 dollars in 4 hours, so 60 ÷ 4 = 15. Each hour costs $15.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The change between two inputs",
+      "text": "How much more do 6 hours cost than 2 hours? Read both heights: 120 and 60. The difference is 120 − 60 = 60 dollars.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Past the end of the picture",
+      "text": "What do 20 hours cost? The picture ends before that, so use the rule: start plus change. C(20) = 15 × 20 + 30 = 330. That is $330.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Compare with another shop",
+      "text": "Another shop takes $18 for each hour and nothing at the start. For how many hours do both shops cost the same?\n1. The first shop starts at $30, and each hour costs $15.\n2. In the other shop, each hour costs 18 − 15 = 3 dollars more.\n3. After h hours, this difference has eaten up the start of 30 dollars: 3h = 30, so h = 10.\n4. Check: 15 × 10 + 30 = 180 and 18 × 10 = 180.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not count spaces without looking at the numbers of the axis. One space up is often not 1.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Say your answer as a sentence with both units: \"After 4 hours, it costs 90 dollars.\"",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Input across, output up.\n- Past the picture: start + change × input.",
+      "kind": "sum"
     }
   ],
   "sets": [

@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "Two formulas, one sequence",
-      "text": "An explicit formula gives aₙ directly from n. A recursive formula gives a₁ and the step to the next term. Both contain the difference d: in front of n in the explicit formula, and as the number that is added in the recursive one. To get a₁ from an explicit formula, put in 1 for n. To get the explicit formula, subtract d from a₁: this is the number without n. The explicit formula is faster for terms far away."
+      "text": "- An **explicit** formula gives aₙ directly from n: aₙ = dn + c.\n- A **recursive** formula gives the first term and the step: a₁ = …, aₙ = aₙ₋₁ + d.\nThe difference d is in both of them."
     },
     {
-      "heading": "Example",
-      "text": "aₙ = 300n + 50 has a₁ = 350 and d = 300. The recursive formula is **a₁ = 350, aₙ = aₙ₋₁ + 300**."
+      "heading": "Example 1: From explicit to recursive",
+      "text": "aₙ = 30n + 50. The difference is 30. For the first term, put in n = 1: 30 + 50 = 80. So a₁ = 80, aₙ = aₙ₋₁ + 30.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: From recursive to explicit",
+      "text": "a₁ = 45, aₙ = aₙ₋₁ + 20. The difference 20 stands in front of n. One step before the first term is 45 − 20 = 25. So aₙ = 20n + 25.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Negative steps",
+      "text": "a₁ = 61, aₙ = aₙ₋₁ − 30. One step before the first term is 61 + 30 = 91. So aₙ = −30n + 91. Test n = 1: −30 + 91 = 61.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Multiply out",
+      "text": "aₙ = 100 − 15(n − 1). Multiply: −15 × n and −15 × (−1) = 15. So aₙ = 100 − 15n + 15 = −15n + 115.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: As a function",
+      "text": "f(1) = 72 and f(n) = f(n − 1) + 35. It is the same as a recursive formula with other letters. So f(n) = 35n + 37.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A term far away",
+      "text": "a₁ = 45, aₙ = aₙ₋₁ + 20. What is a₂₀₀? With the recursive formula, you would need 199 steps. The explicit formula is faster: 20 × 200 + 25 = 4,025.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Two sequences",
+      "text": "One sequence is aₙ = 20n + 11. Another one is b₁ = 131, bₙ = bₙ₋₁ + 10. For which n do both have the same term?\n1. Write the second one as an explicit formula: one step before 131 is 121, so bₙ = 10n + 121.\n2. Set them equal: 20n + 11 = 10n + 121.\n3. So 10n = 110, and n = 11.\n4. Check: 220 + 11 = 231 and 110 + 121 = 231.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "In the explicit formula, the number without n is not a₁. It is one step before a₁.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Write the first three terms with both formulas. They must be the same.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- To get a₁: put in n = 1.\n- To get the number without n: a₁ − d.",
+      "kind": "sum"
     }
   ],
   "sets": [

@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "Together does not mean because",
-      "text": "Two numbers have a correlation if they rise together, or if one falls when the other one rises. This does not tell why. The first can cause the second, the second can cause the first, or a third thing can be behind both. To show a cause, you need a fair test: chance decides who gets what, and then the groups are compared. So be careful with reports that say \"makes\" or \"leads to\" when they only have a correlation."
+      "text": "Two numbers have a **correlation** if they mostly rise together, or if one falls when the other one rises. This does not tell **why**. There are three possible reasons:\n- The first thing causes the second.\n- The second thing causes the first.\n- A third thing is behind both."
     },
     {
-      "heading": "Example",
-      "text": "Large hospitals have more nurses and more lamps. **The size of the hospital is behind both**: lamps do not bring nurses."
+      "heading": "Example 1: A third thing",
+      "text": "On days with more ice cream sold, more people go swimming. Ice cream does not make people swim. Hot weather is behind both.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A real cause",
+      "text": "The longer you boil a kettle of water, the more electricity you use. Here the first thing really changes the second.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The other direction",
+      "text": "Cities with more police officers have more crimes. That does not prove that police officers cause crimes. Cities with more crimes need more officers, and large cities have more of both.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: What does r tell?",
+      "text": "r = 0.9 for the number of lamps and nurses in hospitals. It says: hospitals with more lamps mostly have more nurses. It does not say that lamps bring nurses. Large hospitals have more of both.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A fair test",
+      "text": "Does a new fertilizer make plants grow? Take 80 plants. Draw lots: 40 get it, and 40 do not. Then compare the two groups. Chance made the groups, so they differ only in the fertilizer. Such a test can show a cause.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: An unfair test",
+      "text": "If people choose themselves who takes a vitamin, the groups can differ in many ways. Maybe people who care about their health take it. Then you cannot tell what the vitamin does.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Sort by the third thing",
+      "text": "Houses with a piano are compared with houses without one. This is the mean number of rooms, in the same order. Small families: 4 and 4. Large families: 8 and 8. All of them together show a correlation. What do the numbers say?\n1. Compare inside each group: 4 and 4 are equal, and 8 and 8 are equal.\n2. So in families of the same size, the piano makes no difference.\n3. Large families more often have a piano, and they have more rooms. So only the size of the family is behind the correlation.\n4. If the means inside a group were different, the size of the family would not explain everything.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Be careful with reports that say \"makes\", \"leads to\" or \"because\" when they only have a correlation.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Ask: what else could make both numbers rise?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Correlation: how two numbers go together.\n- Cause: only a fair test shows it.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -92,7 +138,7 @@
             },
             {
               "option": "Let the older half use the app, then compare the two groups",
-              "text": "Then the groups differ in age, too, so this is no fair comparison. If chance makes the groups, they differ only in this one thing."
+              "text": "Then the groups differ in age, too, so this is not a fair comparison. If chance makes the groups, they differ only in this one thing."
             },
             {
               "option": "Let all of them use the app, then ask them if they feel a change",

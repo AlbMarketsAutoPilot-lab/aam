@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "How good is the line?",
-      "text": "A regression line is the line that fits the data best. For each data point, the residual is the real y minus the y that the line predicts. It is positive above the line and negative below it. A residual plot shows all residuals, with 0 as a line in the middle. If the dots there have no pattern, a line is a good model. If they follow a curve, it is not. The smaller the sum of the squared residuals, the better the line."
+      "text": "The **regression line** is the line that fits the data best. For each data point, the **residual** is\nreal y − predicted y\nIt is positive if the point is above the line, and negative if it is below."
     },
     {
-      "heading": "Example",
-      "text": "The line y = 30x + 700 predicts 1,000 for x = 10. The real value is 2,100, so the residual is **1,100**."
+      "heading": "Example 1: Find a residual",
+      "text": "The line y = 30x + 70 predicts 30 × 4 + 70 = 190 for x = 4. The real value is 205. The residual is 205 − 190 = 15.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A negative residual",
+      "text": "For x = 10, the line predicts 370. The real value is 348. The residual is 348 − 370 = −22. The point is 22 below the line.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Back to the real value",
+      "text": "For x = 2, the residual is −15. The line predicts 60 + 70 = 130. So the real value is 130 − 15 = 115.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A residual plot",
+      "text": "A **residual plot** shows all residuals, with 0 as a line in the middle. Here the dots lie on both sides of 0, without a pattern. So a line is a good model for the data.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A residual plot with a pattern",
+      "text": "These dots follow a curve: first below 0, then above, then below again. So the data are not linear, and a curve would fit better.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: The sum of the squares",
+      "text": "To compare two lines, square each residual and add. Line A has the residuals 1, −4 and 2: 1 + 16 + 4 = 21. Line B has 3, −3 and 3: 9 + 9 + 9 = 27. Line A is better, because its sum is less.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: A missing number in the line",
+      "text": "The data points are (1, 53), (2, 61) and (4, 90). The regression line is y = 12x + b, and its residuals add up to 0. What is b?\n1. Without b, the line gives 12, 24 and 48.\n2. Subtract them from the real values: 53 − 12 = 41, 61 − 24 = 37 and 90 − 48 = 42.\n3. Each residual is one of these numbers minus b. Their sum is 41 + 37 + 42 − 3b = 120 − 3b.\n4. This must be 0, so b = 40. The residuals are 1, −3 and 2, and together they are 0.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "It is real minus predicted, not the other way around. The order decides the sign.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Point above the line: positive. Point below the line: negative.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Residual = real y − predicted y.\n- No pattern in the residual plot: a line is a good model.",
+      "kind": "sum"
     }
   ],
   "sets": [

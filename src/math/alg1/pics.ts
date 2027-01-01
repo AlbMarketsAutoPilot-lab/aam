@@ -13,3 +13,11 @@ export const out = (a: number, ao: boolean, b: number, bo: boolean, lo: number, 
 export const spots = (a: number, b: number, lo: number, hi: number): CountPic => sP([dot(n(a)), dot(n(b))], lo, hi) as CountPic;
 /** rows of algebra tiles: "3x −2" → three tiles with x, two with −1 */
 export const tiles = (rows: [number, number][], names = ["Left", "Right"]): CountPic => ({ kind: "xbar", rows: rows.map(([a, b]) => [...Array(Math.abs(a)).fill(a < 0 ? "−x" : "x"), ...Array(Math.abs(b)).fill(b < 0 ? "−1" : "1")]), names }) as CountPic;
+/** an arrow diagram: numbers on the left and right, and the arrows by their places */
+export const arrows = (l: (number | string)[], r: (number | string)[], to: [number, number][]): CountPic => ({ kind: "arrows", l: l.map((x) => String(x).replace("-", "−")), r: r.map((x) => String(x).replace("-", "−")), to }) as CountPic;
+/** a scatter plot; dots and lines in numbers of the axes */
+export const scat = (o: { nx: number; ny: number; sx: number; sy: number; x0?: number; y0?: number; xl?: string; yl?: string }, pts: [number, number][], lns: { p: [[number, number], [number, number]]; n?: string }[] = [], lab?: string[]): CountPic => ({ kind: "scat", ...o, pts: pts.map(([x, y]) => [(x - (o.x0 ?? 0)) / o.sx, (y - (o.y0 ?? 0)) / o.sy]), ...(lab ? { lab } : {}), lns: lns.map((l) => ({ ...l, p: l.p.map(([x, y]) => [(x - (o.x0 ?? 0)) / o.sx, (y - (o.y0 ?? 0)) / o.sy]) })) }) as CountPic;
+/** pieces of a graph with closed and open ends */
+export const pieces = (crv: [number, number][][], closed: [number, number][], opn: [number, number][], x = 5, y = 3): CountPic => ({ kind: "quad4", x, y, pts: closed.map(([a, b]) => [a, b, ""]), crv, opn }) as CountPic;
+/** half planes: the boundary line through two points, `s` 1 shaded above (or on the right), `d` dashed */
+export const half2 = (hp: { p: [[number, number], [number, number]]; s: 1 | -1; d?: 1 }[], x = 5, y = 3, more: object = {}): CountPic => ({ kind: "quad4", x, y, pts: [], hp, ...more }) as CountPic;

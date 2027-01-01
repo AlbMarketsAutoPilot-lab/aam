@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "The formula for place n",
-      "text": "In an arithmetic sequence, the difference d between a term and the next one is always the same. aₙ is the term at place n, so a₁ is the first term. From the first term to place n there are n − 1 steps. So aₙ = a₁ + d(n − 1). Multiplied out, d stands in front of n, and the other number is the first term minus d. Test your formula with n = 1. If you know two terms, divide their difference by the number of steps."
+      "text": "In an **arithmetic sequence**, you always add the same number d from one term to the next. d is the **difference**. The term at place n is called aₙ, so a₁ is the first term.\nFrom the first term to place n there are n − 1 steps:\naₙ = a₁ + d(n − 1)"
     },
     {
-      "heading": "Example",
-      "text": "700, 900, 1,100, …: d is 200, and one step before 700 is 500. So **aₙ = 200n + 500**."
+      "heading": "Example 1: Find the formula",
+      "text": "70, 90, 110, … The difference is 20. So aₙ = 70 + 20(n − 1) = 70 + 20n − 20. That is aₙ = 20n + 50.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A quick way",
+      "text": "The difference stands in front of n. The other number is **one step before** the first term. For 70, 90, 110, … it is 70 − 20 = 50. So aₙ = 20n + 50 again.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The terms get less",
+      "text": "200, 170, 140, … The difference is −30. One step before the first term is 200 + 30 = 230. So aₙ = −30n + 230. Test n = 1: −30 + 230 = 200.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Fractions",
+      "text": "1/10, 4/10, 7/10, … The difference is 3/10. One step before is 1/10 − 3/10 = −2/10. So aₙ = 3/10 n − 1/5.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Two terms",
+      "text": "a₄ = 65 and a₁₀ = 155. From place 4 to place 10 there are 6 steps, and 90 ÷ 6 = 15. So d = 15. Go back 4 steps from a₄: 65 − 60 = 5. So aₙ = 15n + 5.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A story",
+      "text": "On day 1 a shop sells 31 books, and each day 20 more. One step before is 31 − 20 = 11. So aₙ = 20n + 11 books on day n. On day 6 it is 120 + 11 = 131.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: The sum of two terms",
+      "text": "The difference of an arithmetic sequence is 11, and a₃ + a₆ = 117. What is the formula?\n1. Write both with a₁: a₃ = a₁ + 2 × 11 = a₁ + 22, and a₆ = a₁ + 5 × 11 = a₁ + 55.\n2. Together: 2a₁ + 77 = 117. So 2a₁ = 40, and a₁ = 20.\n3. One step before is 20 − 11 = 9. So aₙ = 11n + 9.\n4. Check: a₃ = 42 and a₆ = 75, and 42 + 75 = 117.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The number without n is **not** the first term. Put in n = 1 to see it.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Test your formula with n = 1 and n = 2.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- d stands in front of n.\n- The other number is a₁ − d.",
+      "kind": "sum"
     }
   ],
   "sets": [

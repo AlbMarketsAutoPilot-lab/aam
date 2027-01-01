@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "The same rate everywhere",
-      "text": "A function is linear if its rate of change is always the same. Divide the change of f(x) by the change of x for each step of the table. The steps of x may be different: then the changes of f(x) must be different, too, but the quotient stays the same. If one quotient differs, the function is not linear. If a value is missing, use the slope from two complete columns to find it."
+      "text": "A function is **linear** if its rate of change is always the same. To test a table, divide the change of f(x) by the change of x, for each step."
     },
     {
-      "heading": "Example",
-      "text": "x: 100, 200, 500 and f(x): 30, 50, 110. The changes are 20 for 100 and 60 for 300. Both times the slope is **20/100**: linear."
+      "heading": "Example 1: Equal steps",
+      "text": "x: 10, 20, 30, 40 and f(x): 7, 12, 17, 22. Each x-step is 10, and each change of f(x) is 5. The rate is always 5/10 = 1/2. So f is linear.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Steps of different sizes",
+      "text": "x: 0, 2, 7 and f(x): 4, 30, 95. The changes are 26 for 2 and 65 for 5. 26 ÷ 2 = 13 and 65 ÷ 5 = 13. The rate is the same, so f is linear.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Not linear",
+      "text": "x: 0, 1, 2, 3 and f(x): 0, 1, 4, 9. The changes are 1, 3 and 5, but the x-steps are equal. So f is not linear. These are the square numbers.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Equal changes can be a trap",
+      "text": "x: 1, 2, 4, 8 and f(x): 10, 20, 30, 40. f(x) always grows by 10, but the x-steps are 1, 2 and 4. The rates are 10, 5 and 2.5. So f is **not** linear.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A missing value",
+      "text": "f is linear, f(10) = 25, f(14) = 73 and f(20) = k. The slope is 48/4 = 12. From 14 to 20 it is 6 steps, so f(x) grows by 72. So k = 145.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: One wrong pair",
+      "text": "(1, 11), (2, 22), (3, 34), (4, 44). Three of the pairs fit the slope 11. For x = 3, f(x) should be 33. So (3, 34) is the wrong pair.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: A letter in two columns",
+      "text": "f is linear, and the table has x: k, k + 10, 45 and f(x): 20, 80, 140. What is k?\n1. From the first to the second column, x grows by (k + 10) − k = 10, for every k. f(x) grows by 60, so the slope is 6.\n2. From the second to the third column, f(x) grows by 60 again. So x grows by 60 ÷ 6 = 10.\n3. k + 10 + 10 = 45, so k = 25.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not look only at the row of f(x). Equal changes there mean a line only if the x-steps are equal, too.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Calculate the rate for the whole table, from the first to the last column. It must be the same number.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Linear: change of f(x) ÷ change of x is always the same.\n- This number is the slope.",
+      "kind": "sum"
     }
   ],
   "sets": [

@@ -7,11 +7,85 @@
   "intro": [
     {
       "heading": "What goes in, what comes out",
-      "text": "A relation is a set of pairs (x, y). Its domain is the set of all x-values, and its range is the set of all y-values. Write each number only once. For a graph, look from left to right for the domain and from bottom to top for the range. If a graph goes on without end, so does its domain or range. If the domain is given, put each of its numbers into the rule to get the range. A negative factor turns the order around: the greatest x then gives the least y."
+      "text": "A **relation** is a set of pairs (x, y).\n- The **domain** is the set of all x-values.\n- The **range** is the set of all y-values.\nWrite each number only once, from the least to the greatest."
     },
     {
-      "heading": "Example",
-      "text": "y = 100x + 7 for 20 ≤ x ≤ 50: at the ends, y is 2,007 and 5,007. The range is **2,007 ≤ y ≤ 5,007**."
+      "heading": "Example 1: A list of pairs",
+      "text": "(30, 51), (−20, 64), (30, −17). The x-values are 30, −20 and 30 again, so the domain is {−20, 30}. The range is {−17, 51, 64}.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Points in a graph",
+      "text": "Look from left to right for the domain: the points have the x-values −4, −1, 2 and 4. Look from bottom to top for the range: the y-values are −2, 1 and 3. Two points have the height 1, but you write 1 only once.",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 3,
+        "pts": [
+          [
+            -4,
+            1,
+            ""
+          ],
+          [
+            -1,
+            -2,
+            ""
+          ],
+          [
+            2,
+            1,
+            ""
+          ],
+          [
+            4,
+            3,
+            ""
+          ]
+        ],
+        "lns": []
+      }
+    },
+    {
+      "heading": "Example 3: A graph without an end",
+      "text": "The graph of y = |x| goes on to the left and to the right. So its domain is all real numbers. Its lowest point is (0, 0), and it goes up without end. So its range is y ≥ 0.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Put the domain into a rule",
+      "text": "f(x) = 20x − 7, and the domain is {−3, 0, 4}. Put in each number: −60 − 7 = −67, then −7, then 80 − 7 = 73. The range is {−67, −7, 73}.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: All numbers between two ends",
+      "text": "y = 11x + 30 for −2 ≤ x ≤ 5. At the ends, y is −22 + 30 = 8 and 55 + 30 = 85. The range is 8 ≤ y ≤ 85.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A negative factor",
+      "text": "y = −11x + 30 for −2 ≤ x ≤ 5. Now the least x gives the greatest y: 22 + 30 = 52. The greatest x gives the least y: −55 + 30 = −25. The range is −25 ≤ y ≤ 52. The order is turned around.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Back from the range",
+      "text": "The domain of y = −10x + b is −3 ≤ x ≤ 4, and its range is −25 ≤ y ≤ 45. What is b?\n1. The factor −10 is negative. So the least y, −25, belongs to the greatest x, 4.\n2. Put them in: −25 = −40 + b, so b = 15.\n3. Check the other end: −10 × (−3) + 15 = 30 + 15 = 45. It fits.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The edge of a picture is not the end of the graph. If a line goes on, its domain does, too.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "The domain has only inputs, and the range has only outputs. Did you mix them up?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Domain: all x. Range: all y.\n- With a negative factor, the greatest x gives the least y.",
+      "kind": "sum"
     }
   ],
   "sets": [

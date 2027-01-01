@@ -7,11 +7,77 @@
   "intro": [
     {
       "heading": "Put in, or work back",
-      "text": "The rule tells how to get f(x) from x. If f(x) is missing, put x into the rule: parentheses first, then multiply, then add or subtract. If x is missing, set the rule equal to the output and solve for x. In g(x) = 2f(x) + 1, the input is the value f(x), so use the row of f(x). If the rule has an unknown number m, find m with a complete column first."
+      "text": "The rule tells how to get f(x) from x.\n- If **f(x)** is missing, put x into the rule.\n- If **x** is missing, set the rule equal to the output and solve for x."
     },
     {
-      "heading": "Example",
-      "text": "f(x) = 40(x − 5) + 300: for x = 105, the parentheses are 100, so f(105) = 4,000 + 300 = **4,300**."
+      "heading": "Example 1: f(x) is missing",
+      "text": "f(x) = 30x − 11. For x = −4: 30 × (−4) − 11 = −120 − 11 = −131.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Parentheses first",
+      "text": "f(x) = 20(x − 5) + 9. For x = 12, the parentheses are 12 − 5 = 7. So f(12) = 140 + 9 = 149.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: x is missing",
+      "text": "f(x) = 15x + 40, and the output is 190. So 15x + 40 = 190, then 15x = 150 and x = 10.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A fraction",
+      "text": "f(x) = 2/5 x + 31. For x = 45: 2/5 × 45 = 18, and 18 + 31 = 49. Divide by 5 first, and then multiply by 2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A function of f(x)",
+      "text": "g(x) = 2f(x) + 1. The table has the rows x, f(x) and g(x). The input of g is the value f(x), not x. If f(x) = 35, then g(x) = 70 + 1 = 71.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: The rule has an unknown number",
+      "text": "f(x) = mx + 25, and the table has f(6) = 103. So 6m + 25 = 103, then 6m = 78 and m = 13. Now you can fill in every other column: f(10) = 130 + 25 = 155.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Two unknown numbers",
+      "text": "In every column of this table, g(x) = a × f(x) + b, with the same a and b. Which number is missing?\n1. From the first to the second column, f(x) grows by 6 and g(x) by 60. So a = 60 ÷ 6 = 10.\n2. Put in the first column: 10 × 15 + b = 133. So b = 133 − 150 = −17.\n3. Test the second column: 10 × 21 − 17 = 193. It fits.\n4. The last column: 10 × 50 − 17 = 483.",
+      "kind": "example",
+      "pic": {
+        "kind": "rtab",
+        "heads": [
+          "f(x)",
+          "g(x)"
+        ],
+        "rows": [
+          [
+            "15",
+            "21",
+            "50"
+          ],
+          [
+            "133",
+            "193",
+            "?"
+          ]
+        ],
+        "xy": true
+      }
+    },
+    {
+      "heading": "Watch out",
+      "text": "In 20(x − 5) + 9, do not multiply only the x. The parentheses come first.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put the x that you found into the rule. You must get the output of the table.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Forward: parentheses, then multiply, then add.\n- Back: undo it in the opposite order.",
+      "kind": "sum"
     }
   ],
   "sets": [

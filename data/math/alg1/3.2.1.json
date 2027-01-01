@@ -6,12 +6,58 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "From the table to the rule",
-      "text": "f(x) is the output that belongs to x. For a linear function, f(x) = mx + b. The slope m is the change of the output divided by the change of x, from any column to another. The number b is f(0). If the table does not have x = 0, put one column into the rule and solve for b. Read the names of the rows first, because the outputs may stand above. Two functions with the same slope have parallel graphs."
+      "heading": "Function notation",
+      "text": "**f(x)** is the output of the function f for the input x. Read it \"f of x\". For a linear function, f(x) = mx + b.\nFrom a table to the rule:\n1. Find the slope m: divide the change of f(x) by the change of x.\n2. Find b = f(0). If the table has no column for 0, put one column into the rule and solve for b."
     },
     {
-      "heading": "Example",
-      "text": "f(100) = 900 and f(300) = 1,700: the slope is 800/200, which is 4. From 900 = 400 + b, b is 500, so **f(x) = 4x + 500**."
+      "heading": "Example 1: The table has x = 0",
+      "text": "f(0) = 13 and f(2) = 53. So b = 13. The slope is (53 − 13)/2 = 20. The rule is f(x) = 20x + 13.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: The table has no x = 0",
+      "text": "f(10) = 90 and f(30) = 170. The slope is 80/20 = 4. Put in the first column: 90 = 40 + b, so b = 50. The rule is f(x) = 4x + 50.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The outputs get less",
+      "text": "g(5) = 70 and g(9) = 14. The change is 14 − 70 = −56 in 4 steps, so the slope is −14. Then 70 = −70 + b, so b = 140. The rule is g(x) = −14x + 140.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: The slope is a fraction",
+      "text": "h(20) = 11 and h(50) = 31. The slope is 20/30 = 2/3. Then 11 = 40/3 + b, so b = 33/3 − 40/3 = −7/3. The rule is h(x) = 2/3 x − 7/3.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The rows are switched",
+      "text": "Read the names of the rows first. If f(x) stands above and x below, the change of the **first** row goes on top. For f(x): 30, 90 and x: 10, 40, the slope is 60/30 = 2, not 1/2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A story",
+      "text": "A ride of 10 minutes costs $14, and a ride of 30 minutes costs $26. The slope is 12/20 = 0.6. So each minute costs $0.60. Go back 10 minutes: 14 − 6 = 8. The rule is C(n) = 0.6n + 8.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: A second function",
+      "text": "In a table, f(1) = 24, f(3) = 48 and f(4) = 60. The linear function g has the same y-intercept, and its slope is 5 times the slope of f. What is g(−2)?\n1. The slope of f is 24/2 = 12.\n2. Go back from x = 1 to 0: the y-intercept is 24 − 12 = 12.\n3. The slope of g is 5 × 12 = 60, and its y-intercept is 12, too.\n4. g(−2) = 60 × (−2) + 12 = −120 + 12 = −108.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The first output in the table is the y-intercept only if it belongs to x = 0.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Test your rule with the last column of the table.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- f(x) is a number: the output for x.\n- Two functions with the same slope have parallel graphs.",
+      "kind": "sum"
     }
   ],
   "sets": [

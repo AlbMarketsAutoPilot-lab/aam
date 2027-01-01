@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "Equal steps",
-      "text": "A sequence is arithmetic if the difference from each term to the next is always the same. The terms can also be negative numbers or fractions. The term at place n is n − 1 steps after the first one. To find the place of a number, subtract the first term, divide by the difference, and add 1. Three terms are arithmetic if the second minus the first is equal to the third minus the second."
+      "text": "A sequence is **arithmetic** if the difference from each term to the next is always the same. The term at place n is n − 1 steps after the first one."
     },
     {
-      "heading": "Example",
-      "text": "100, 300, 500, …: for the place of 999,900, there are 999,800 to go, which is 4,999 steps of 200. So it is the term at place **5,000**."
+      "heading": "Example 1: Is it arithmetic?",
+      "text": "15, 45, 75, 105: the differences are 30, 30 and 30. Yes. And 15, 30, 60, 120: the differences are 15, 30 and 60. No, here each term is doubled.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A term far away",
+      "text": "20, 50, 80, … What is the 61st term? There are 60 steps of 30 after the first term: 20 + 60 × 30 = 20 + 1,800 = 1,820.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The place of a number",
+      "text": "Which term of 20, 50, 80, … is 920? Subtract the first term: 920 − 20 = 900. Divide by the difference: 900 ÷ 30 = 30 steps. So it is term number 31.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Is the number in the sequence?",
+      "text": "Is 500 a term of 20, 50, 80, …? 500 − 20 = 480, and 480 ÷ 30 = 16. That is a whole number of steps, so yes. For 510 it would be 490 ÷ 30, and that is not a whole number.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: How many terms?",
+      "text": "20, 50, 80, …, 620. How many terms are there? 600 ÷ 30 = 20 steps, so 21 terms. There is always one more term than steps.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A letter in the terms",
+      "text": "x + 10, 3x and 4x + 15 are an arithmetic sequence. The differences must be equal: 3x − (x + 10) = (4x + 15) − 3x. So 2x − 10 = x + 15 and x = 25. The terms are 35, 75 and 115.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Terms between two numbers",
+      "text": "How many terms of 9, 29, 49, … are between 100 and 300?\n1. The difference is 20. The terms are 9 + 20k.\n2. The first one above 100: 9 + 5 × 20 = 109, because 9 + 4 × 20 = 89 is too small.\n3. The last one below 300: 9 + 14 × 20 = 289, because 309 is too large.\n4. From 109 to 289 there are 14 − 5 = 9 steps, so there are 10 terms.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Steps and terms are not the same number. Count the fence posts, not the spaces.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Try your idea with a short sequence that you can count: 9, 29, 49 has 3 terms, but only 2 steps.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Term n = first term + (n − 1) × difference.\n- Number of terms = steps + 1.",
+      "kind": "sum"
     }
   ],
   "sets": [
