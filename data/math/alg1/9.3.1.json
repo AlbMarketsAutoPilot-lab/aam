@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "Pairs come out of the root",
-      "text": "A root takes out everything that comes twice. The root of x² is x, for a positive x, and the root of x⁶ is x³: the exponent is halved. If the exponent is odd, one letter is left over and stays under the root. Do the same with the number: find its greatest square factor, and take its root out. Then multiply with what stands in front of the root. For a fraction, take the root above and below. Terms with the same root are like terms, and you can add them."
+      "text": "For positive letters:\n- √(x²) = x, because x × x = x².\n- An even exponent is halved: √(x¹⁰) = x⁵.\n- An odd exponent leaves one letter under the root: √(x⁵) = x² × √x.\nDo the same with the number: take the greatest square factor out. What is left stays under the root. The letters are positive here, so that the root of x² is x and not −x."
     },
     {
-      "heading": "Example",
-      "text": "√(1,700x²³) = √(100 × 17 × x²² × x), so it is **10x¹¹√(17x)**."
+      "heading": "Example 1: Even exponents",
+      "text": "√(144x¹⁰) = 12x⁵.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: An odd exponent",
+      "text": "√(x¹¹) = √(x¹⁰ × x) = x⁵ × √x.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Number and letter",
+      "text": "√(300x³): 300 = 100 × 3 and x³ = x² × x. So it is 10x√(3x).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Two letters",
+      "text": "√(700a²b³) = 10ab√(7b).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A fraction",
+      "text": "√(300x⁵/(121y²)) = 10x² × √(3x)/(11y). Take the root above and below.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Like roots",
+      "text": "√(300x) + √(1,200x) = 10√(3x) + 20√(3x) = 30√(3x).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Back under the root",
+      "text": "√(kx^(m)) = 11x⁷ × √(13x). What is k + m?\n1. 11 is the root of 121. So k = 121 × 13 = 1,573.\n2. x⁷ is the root of x¹⁴. With the x under the root, that is x¹⁵. So m = 15.\n3. k + m = 1,573 + 15 = 1,588.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Halve the exponent. Do not take the root of it: √(x¹⁶) is x⁸, not x⁴.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Square your result. Do you get what stood under the root?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Pairs come out. What has no partner stays.",
+      "kind": "sum"
     }
   ],
   "sets": [

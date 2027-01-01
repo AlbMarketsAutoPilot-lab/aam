@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "Build a perfect square",
-      "text": "Vertex form is a(x − h)² + k. To get there from x² + bx + c, take half of b for the parentheses. The square then has one number too many, the square of this half, so subtract it at the end. If a number a stands in front of x², take it out of the first two terms first. Then the extra number is multiplied by a, too. With zeros, find the middle between them and the value there. To check, multiply the vertex form out."
+      "text": "You want to write x² + bx + c as (x + h)² + k.\n1. Half of b is h.\n2. (x + h)² gives h² too much. So subtract it: k = c − h².\nThis is called **completing the square**."
     },
     {
-      "heading": "Example",
-      "text": "f(x) = x² − 100x + 7: half of 100 is 50, and 50² is 2,500. So **f(x) = (x − 50)² − 2,493**."
+      "heading": "Example 1: Step by step",
+      "text": "x² + 60x + 1,000. Half of 60 is 30, and 30² = 900. So it is (x + 30)² + 100.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A minus sign",
+      "text": "x² − 60x + 1,000 = (x − 30)² + 100. The square is the same.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A negative k",
+      "text": "x² + 40x + 50 = (x + 20)² − 350, because 50 − 400 = −350.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: An odd number",
+      "text": "x² + 11x. Half of 11 is 11/2, and its square is 121/4. So it is (x + 11/2)² − 121/4.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A number in front",
+      "text": "10x² + 200x + 1,007. Take 10 out of the first two terms: 10(x² + 20x) + 1,007. The square adds 10 × 100 = 1,000. So it is 10(x + 10)² + 7.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A negative number in front",
+      "text": "−10x² + 200x = −10(x² − 20x) = −10(x − 10)² + 1,000.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: The least value is known",
+      "text": "The least value of f(x) = x² + bx + 200 is 31, and b is positive. What is b?\n1. The least value is 200 minus the square of half of b.\n2. 200 − (half of b)² = 31. So the square is 169.\n3. Half of b is 13, because b is positive.\n4. b = 26. Check: (x + 13)² + 31 = x² + 26x + 200.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "With a number a in front, the square adds **a × h²**, not only h².",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Multiply your form out again.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Half of b, square it, subtract it.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -20,128 +66,128 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "What is the vertex form of f(x) = x² + 20x + 87?",
-          "answer": "(x + 10)² − 13",
+          "question": "Write f(x) = x² − 2x − 13 in vertex form. Which rule is it?",
+          "answer": "(x − 1)² − 14",
           "wrong": [
             {
-              "option": "(x + 10)² + 87",
-              "text": "(x + 10)² already adds 100. Subtract it again. 20 ÷ 2 = 10, and its square is 100. 87 − 100 = −13."
+              "option": "(x − 2)² − 14",
+              "text": "Take half of −2 for the parentheses. −2 ÷ 2 = −1, and its square is 1. −13 − 1 = −14."
             },
             {
-              "option": "(x − 10)² − 13",
-              "text": "(x + 10)² gives the term 20x. Take the sign of this term. 20 ÷ 2 = 10, and its square is 100. 87 − 100 = −13."
+              "option": "(x − 1)² − 13",
+              "text": "(x − 1)² already adds 1. Subtract it again. −2 ÷ 2 = −1, and its square is 1. −13 − 1 = −14."
             },
             {
-              "option": "(x + 20)² − 13",
-              "text": "Take half of 20 for the parentheses. 20 ÷ 2 = 10, and its square is 100. 87 − 100 = −13."
+              "option": "(x − 1)² − 12",
+              "text": "Subtract the 1. Do not add it. −2 ÷ 2 = −1, and its square is 1. −13 − 1 = −14."
             }
           ],
-          "right": "(x + 10)² − 13. 20 ÷ 2 = 10, and its square is 100. 87 − 100 = −13."
+          "right": "(x − 1)² − 14. −2 ÷ 2 = −1, and its square is 1. −13 − 1 = −14."
         },
         {
           "level": "easy",
           "points": 1,
-          "question": "x² + 22x + 42 = (x + 11)² + k for every x. What is k?",
-          "answer": "−79",
+          "question": "x² − 28x + 176 = (x − 14)² + k for every x. What is k?",
+          "answer": "−20",
           "wrong": [
             {
-              "option": "79",
-              "text": "Start with 42 and subtract 121, not the other way around. (x + 11)² = x² + 22x + 121. 42 − 121 = −79."
+              "option": "20",
+              "text": "Start with 176 and subtract 196, not the other way around. (x − 14)² = x² − 28x + 196. 176 − 196 = −20."
             },
             {
-              "option": "−80",
-              "text": "That is 1 too little. (x + 11)² = x² + 22x + 121. 42 − 121 = −79."
+              "option": "−21",
+              "text": "That is 1 too little. (x − 14)² = x² − 28x + 196. 176 − 196 = −20."
             },
             {
-              "option": "163",
-              "text": "Subtract 121. Do not add it. (x + 11)² = x² + 22x + 121. 42 − 121 = −79."
+              "option": "162",
+              "text": "Subtract the square of 14. (x − 14)² = x² − 28x + 196. 176 − 196 = −20."
             }
           ],
-          "right": "−79. (x + 11)² = x² + 22x + 121. 42 − 121 = −79."
+          "right": "−20. (x − 14)² = x² − 28x + 196. 176 − 196 = −20."
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "What is the vertex form of f(x) = 2x² − 28x + 99?",
-          "answer": "2(x − 7)² + 1",
+          "question": "Write f(x) = 4x² + 32x + 98 in vertex form. Which rule is it?",
+          "answer": "4(x + 4)² + 34",
           "wrong": [
             {
-              "option": "2(x − 7)² + 99",
-              "text": "The square already adds 98. Subtract it again. 2(x² − 14x) + 99: the square adds 2 × 49 = 98, and 99 − 98 = 1."
+              "option": "(x + 4)² + 34",
+              "text": "The factor 4 in front is missing. 4(x² + 8x) + 98: the square adds 4 × 16 = 64, and 98 − 64 = 34."
             },
             {
-              "option": "2(x − 7)² + 50",
-              "text": "The 49 in the parentheses is multiplied by 2. Subtract 98. 2(x² − 14x) + 99: the square adds 2 × 49 = 98, and 99 − 98 = 1."
+              "option": "4(x + 16)² + 34",
+              "text": "Take out 4 first: then half of 8 stands in the parentheses. 4(x² + 8x) + 98: the square adds 4 × 16 = 64, and 98 − 64 = 34."
             },
             {
-              "option": "(x − 7)² + 1",
-              "text": "The factor 2 in front is missing. 2(x² − 14x) + 99: the square adds 2 × 49 = 98, and 99 − 98 = 1."
+              "option": "4(x − 4)² + 34",
+              "text": "(x + 4)² gives the term 32x. Take the sign of this term. 4(x² + 8x) + 98: the square adds 4 × 16 = 64, and 98 − 64 = 34."
             }
           ],
-          "right": "2(x − 7)² + 1. 2(x² − 14x) + 99: the square adds 2 × 49 = 98, and 99 − 98 = 1."
+          "right": "4(x + 4)² + 34. 4(x² + 8x) + 98: the square adds 4 × 16 = 64, and 98 − 64 = 34."
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "Write f(x) = x² + 5x + 9 in vertex form. Which rule is it?",
-          "answer": "(x + 5/2)² + 11/4",
+          "question": "What is the vertex form of f(x) = x² − 5x − 7?",
+          "answer": "(x − 5/2)² − 53/4",
           "wrong": [
             {
-              "option": "(x + 5)² + 11/4",
-              "text": "Take half of 5 for the parentheses. Half of 5 is 5/2, and its square is 25/4. 9 − 25/4 = 11/4."
+              "option": "(x − 5/2)² − 39/2",
+              "text": "The square of −5/2 is 25/4, not 25/2. Half of −5 is −5/2, and its square is 25/4. −7 − 25/4 = −53/4."
             },
             {
-              "option": "(x + 5/2)² + 9",
-              "text": "The square already adds 25/4. Subtract it again. Half of 5 is 5/2, and its square is 25/4. 9 − 25/4 = 11/4."
+              "option": "(x − 5/2)² − 3/4",
+              "text": "Subtract 25/4. Do not add it. Half of −5 is −5/2, and its square is 25/4. −7 − 25/4 = −53/4."
             },
             {
-              "option": "(x + 5/2)² + 61/4",
-              "text": "Subtract 25/4. Do not add it. Half of 5 is 5/2, and its square is 25/4. 9 − 25/4 = 11/4."
+              "option": "(x − 5/2)² − 7",
+              "text": "The square already adds 25/4. Subtract it again. Half of −5 is −5/2, and its square is 25/4. −7 − 25/4 = −53/4."
             }
           ],
-          "right": "(x + 5/2)² + 11/4. Half of 5 is 5/2, and its square is 25/4. 9 − 25/4 = 11/4."
+          "right": "(x − 5/2)² − 53/4. Half of −5 is −5/2, and its square is 25/4. −7 − 25/4 = −53/4."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "Write f(x) = −x² + 2x + 19 in vertex form. Which rule is it?",
-          "answer": "−(x − 1)² + 20",
+          "question": "Write f(x) = −5x² − 70x − 285 in vertex form. Which rule is it?",
+          "answer": "−5(x + 7)² − 40",
           "wrong": [
             {
-              "option": "−(x − 1)² + 19",
-              "text": "The square takes away 1. Add it again. −(x² − 2x) + 19: the square changes the value by −1, and 19 + 1 = 20."
+              "option": "−5(x − 7)² − 40",
+              "text": "Take out −5: −70 ÷ (−5) = 14. So the sign in the parentheses changes. −5(x² + 14x) − 285: the square changes the value by −245, and −285 + 245 = −40."
             },
             {
-              "option": "−(x + 1)² + 20",
-              "text": "Take out −1: 2 ÷ (−1) = −2. So the sign in the parentheses changes. −(x² − 2x) + 19: the square changes the value by −1, and 19 + 1 = 20."
+              "option": "−5(x + 7)² − 285",
+              "text": "The square takes away 245. Add it again. −5(x² + 14x) − 285: the square changes the value by −245, and −285 + 245 = −40."
             },
             {
-              "option": "−(x − 1)² + 18",
-              "text": "The square takes away 1 because of the factor −1. Add 1 again. −(x² − 2x) + 19: the square changes the value by −1, and 19 + 1 = 20."
+              "option": "−5(x + 7)² − 530",
+              "text": "The square takes away 245 because of the factor −5. Add 245 again. −5(x² + 14x) − 285: the square changes the value by −245, and −285 + 245 = −40."
             }
           ],
-          "right": "−(x − 1)² + 20. −(x² − 2x) + 19: the square changes the value by −1, and 19 + 1 = 20."
+          "right": "−5(x + 7)² − 40. −5(x² + 14x) − 285: the square changes the value by −245, and −285 + 245 = −40."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "x² + bx + 45 = (x + 5)² + k for every x. What are b and k?",
-          "answer": "b = 10, k = 20",
+          "question": "What is the vertex form of f(x) = (x + 5)(x − 7)?",
+          "answer": "(x − 1)² − 36",
           "wrong": [
             {
-              "option": "b = 25, k = 20",
-              "text": "Here b is twice 5, not its square. (x + 5)² = x² + 10x + 25. 45 − 25 = 20."
+              "option": "(x − 2)² − 36",
+              "text": "2 is the sum of the zeros. Take half of it. The zeros are −5 and 7, so the vertex is at x = 1. There the value is 6 × (−6) = −36."
             },
             {
-              "option": "b = 5, k = 20",
-              "text": "The middle term of the square is 10x. (x + 5)² = x² + 10x + 25. 45 − 25 = 20."
+              "option": "(x − 1)² − 6",
+              "text": "The two factors are 6 and −6. Multiply them. The zeros are −5 and 7, so the vertex is at x = 1. There the value is 6 × (−6) = −36."
             },
             {
-              "option": "b = 10, k = 45",
-              "text": "The square alone gives 25 already. (x + 5)² = x² + 10x + 25. 45 − 25 = 20."
+              "option": "(x − 1)² + 36",
+              "text": "At x = 1, the product has the value −36. The zeros are −5 and 7, so the vertex is at x = 1. There the value is 6 × (−6) = −36."
             }
           ],
-          "right": "b = 10, k = 20. (x + 5)² = x² + 10x + 25. 45 − 25 = 20."
+          "right": "(x − 1)² − 36. The zeros are −5 and 7, so the vertex is at x = 1. There the value is 6 × (−6) = −36."
         }
       ]
     }

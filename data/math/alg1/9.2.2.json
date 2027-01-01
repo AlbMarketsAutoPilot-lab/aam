@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "One factor must be 0",
-      "text": "If a product is 0, at least one of its factors is 0. So you can split the equation: set each factor with x equal to 0 and solve it. A number in front, such as 5, is never 0 and gives no solution. A factor that comes twice gives the same solution twice. If the other side is not 0, the rule does not work: multiply out and bring everything to one side first. If both sides have the same factor, do not divide by it. It can be 0."
+      "text": "**Zero product property**: if a product is 0, at least one of its factors is 0.\nSo you can take the equation apart: each factor gives a small equation."
     },
     {
-      "heading": "Example",
-      "text": "7(x − 50)(2x + 90) = 0: x − 50 = 0 or 2x + 90 = 0. The solutions are **−45 and 50**."
+      "heading": "Example 1: Two factors",
+      "text": "(x − 20)(x + 30) = 0. So x − 20 = 0 or x + 30 = 0. The solutions are 20 and −30.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A number in front",
+      "text": "40(x − 20)(x + 30) = 0 has the same solutions. 40 is never 0.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: x as a factor",
+      "text": "40x(x − 20) = 0. Now x itself can be 0. The solutions are 0 and 20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Numbers in front of x",
+      "text": "(10x − 7)(5x + 11) = 0. 10x = 7 gives 7/10, and 5x = −11 gives −11/5.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Count the solutions",
+      "text": "(x − 20)²(x + 30) = 0 has two different solutions, 20 and −30. The square gives no new one.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: The same factor on both sides",
+      "text": "x(x − 20) = 50(x − 20). Bring it to one side: (x − 50)(x − 20) = 0. The solutions are 50 and 20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: A product of solutions",
+      "text": "The two solutions of (7x − 77)(2x + k) = 0 have the product −220. What is k?\n1. The first factor is 0 at x = 11.\n2. The other solution is −220 ÷ 11 = −20.\n3. There the second factor is 0: 2 × (−20) + k = 0.\n4. So k = 40.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "This works only with **0**. (x − 20)(x + 30) = 7 does not mean that a factor is 7.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put in each solution. Is one factor 0?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Product 0: one factor 0.",
+      "kind": "sum"
     }
   ],
   "sets": [

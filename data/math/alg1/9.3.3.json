@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "Take out the square factor",
-      "text": "Look for the greatest square number that divides the number under the root: 4, 9, 16, 25, 36 and so on. Its root comes out, and the other factor stays. To go back, square the number in front and multiply it under the root. For a fraction, take the root above and below. If a root stands below the line, multiply above and below by the same root. Only equal roots can be added, so simplify each root first. To compare roots, compare their squares."
+      "text": "Square numbers are 4, 9, 16, 25, 36, 49, 64, 81, 100 and so on.\nTo simplify a root:\n1. Find the **greatest square number** that divides the number.\n2. Write the number as square × rest.\n3. The root of the square comes out. The rest stays under the root.\nIf you do not see the greatest square at once, take a smaller one, and go on with the rest."
     },
     {
-      "heading": "Example",
-      "text": "√1,900 = √(100 × 19), so it is **10√19**. To test it, square it: 100 × 19 = 1,900."
+      "heading": "Example 1: A simple one",
+      "text": "√700 = √(100 × 7) = 10√7.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Step by step",
+      "text": "√1,800: 1,800 = 900 × 2. So it is 30√2. Or in steps: 10√18 = 10 × 3√2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A number in front",
+      "text": "7√300 = 7 × 10√3 = 70√3.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A fraction",
+      "text": "√(700/81) = 10√7/9.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Back under the root",
+      "text": "20√3 = √(400 × 3) = √1,200.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Compare",
+      "text": "Which is greater, 20√3 or 11√10? Compare the squares: 1,200 and 1,210. So 11√10 is a little greater.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: One root for a sum",
+      "text": "√300 + √1,452 = √n. What is n?\n1. √300 = 10√3.\n2. 1,452 = 484 × 3, so √1,452 = 22√3.\n3. Together: 32√3.\n4. Back under the root: 32² × 3 = 1,024 × 3 = 3,072. So n = 3,072.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Half of 700 is not its root. And √300 + √1,452 is not √1,752.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Is there still a square number that divides the rest?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- √(square × rest) = root × √rest.",
+      "kind": "sum"
     }
   ],
   "sets": [

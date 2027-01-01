@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "Make a square on the left",
-      "text": "Bring the number without x to the right side. If a number stands in front of x², divide by it. Now take half of the number in front of x and square it. Add this square on both sides. The left side is now a perfect square, (x + half)². Take the square root of both sides, with ±, and solve for x. This works for every quadratic equation, also when you cannot factor it. Simplify the root at the end."
+      "text": "You can solve every quadratic equation by completing the square:\n1. Bring the number without x to the right.\n2. Add the square of half of b on **both** sides.\n3. Write the left side as a square.\n4. Take the square root: + and −."
     },
     {
-      "heading": "Example",
-      "text": "x² − 40x = 11: half of 40 is 20, so add 400. (x − 20)² = 411, and the solutions are **20 ± √411**."
+      "heading": "Example 1: Integers",
+      "text": "x² + 40x = 500. Add 400: (x + 20)² = 900. So x + 20 = ±30, and x = 10 or x = −50.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A root",
+      "text": "x² − 40x = 300. Add 400: (x − 20)² = 700. So x = 20 ± 10√7.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Bring it over first",
+      "text": "x² + 60x + 200 = 0. So x² + 60x = −200. Add 900: (x + 30)² = 700. So x = −30 ± 10√7.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Divide first",
+      "text": "10x² + 200x = 700. Divide by 10: x² + 20x = 70. Add 100: (x + 10)² = 170. So x = −10 ± √170.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: An odd number",
+      "text": "x² + 11x = 3. Add 121/4: (x + 11/2)² = 133/4. So x = (−11 ± √133)/2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: No solution",
+      "text": "x² + 40x = −500. Add 400: (x + 20)² = −100. No real number has this square.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: From the solutions back",
+      "text": "The solutions of x² + bx + c = 0 are 20 ± √7. What is b + c?\n1. x − 20 = ±√7. So (x − 20)² = 7.\n2. Multiply out: x² − 40x + 400 = 7.\n3. Bring 7 to the left: x² − 40x + 393 = 0.\n4. b + c = −40 + 393 = 353.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "What you add on the left must be added on the right, too.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "The middle of the two solutions is −b/2.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Half, square, add on both sides, root.",
+      "kind": "sum"
     }
   ],
   "sets": [

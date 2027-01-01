@@ -7,11 +7,79 @@
   "intro": [
     {
       "heading": "Where the sign changes",
-      "text": "Often no x in the table gives exactly 0. If y is negative at one x and positive at the next one, the graph crosses the x-axis between them. There is a solution. A new table with steps of one tenth brings you closer. Then choose the x whose y is closest to 0. For an equation such as x² + 3x = 20, look for the place where the values pass 20. The second solution lies on the other side of the axis of symmetry, equally far away."
+      "text": "Not every solution is an integer. But you can close in on it:\n1. Find two x-values where y has **different signs**. Between them, y is 0.\n2. Go on with tenths between these two.\n3. Take the x whose y is closest to 0."
     },
     {
-      "heading": "Example",
-      "text": "x² = 700: 26.4² = 696.96 and 26.5² = 702.25. So one solution lies between 26.4 and 26.5, and it is closer to **26.5**."
+      "heading": "Example 1: Between two integers",
+      "text": "y = x² − 200. At x = 14, y is −4. At x = 15, y is 25. So a solution lies between 14 and 15.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Tenths",
+      "text": "14.1² = 198.81 and 14.2² = 201.64. So it lies between 14.1 and 14.2.",
+      "kind": "example",
+      "pic": {
+        "kind": "rtab",
+        "heads": [
+          "x",
+          "x²"
+        ],
+        "rows": [
+          [
+            "14",
+            "14.1",
+            "14.2",
+            "14.3"
+          ],
+          [
+            "196",
+            "198.81",
+            "201.64",
+            "204.49"
+          ]
+        ],
+        "xy": true
+      }
+    },
+    {
+      "heading": "Example 3: Which one is closer?",
+      "text": "198.81 is 1.19 from 200, and 201.64 is 1.64 from it. So 14.1 is closer.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Another number than 0",
+      "text": "Solve x² + 10x = 500. At x = 17, the left side is 459. At x = 18, it is 504. So a solution lies between 17 and 18, close to 18.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The other solution",
+      "text": "The axis is x = 20, and one solution is about 33.4. It is 13.4 to the right. So the other one is about 20 − 13.4 = 6.6.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A table",
+      "text": "Make a table with few steps: first whole numbers, then tenths. You need only the two values around the right one.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: From words to tenths",
+      "text": "Two positive numbers have the product 400, and one is 10 greater than the other. What is the greater one, to the nearest tenth?\n1. The smaller number is x. Then x(x + 10) = 400.\n2. x = 15 gives 375, and x = 16 gives 416.\n3. x = 15.6 gives 399.36, and x = 15.7 gives 403.49. So 15.6 is closer.\n4. The greater number is about 25.6.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Equal signs at both ends do not show a solution. Look for a change of the sign.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put the tenth before and the tenth after your answer in, too.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Change of the sign, then tenths, then the closest value.",
+      "kind": "sum"
     }
   ],
   "sets": [

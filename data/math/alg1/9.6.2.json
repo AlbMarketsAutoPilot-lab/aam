@@ -7,11 +7,298 @@
   "intro": [
     {
       "heading": "The number under the root",
-      "text": "In the quadratic formula, b² − 4ac stands under the root. It is called the discriminant. If it is positive, there are two real solutions. If it is also a square number, they are rational, or else irrational. If it is 0, there is exactly one solution, and the parabola touches the x-axis. If it is negative, there is no real solution, and the parabola does not meet the x-axis. If an unknown number k is in the equation, write the discriminant with k first."
+      "text": "In the quadratic formula, b² − 4ac stands under the root. It is the **discriminant**. It tells how many solutions there are:\n- Positive: two real solutions. If it is a square number (and a, b, c are integers), they are rational. If not, they are irrational.\n- 0: exactly one real solution.\n- Negative: no real solution."
     },
     {
-      "heading": "Example",
-      "text": "x² + 60x + k = 0 has exactly one solution if 3,600 − 4k = 0. So k = **900**."
+      "heading": "Example 1: Two rational solutions",
+      "text": "x² − 50x + 600 = 0: 2,500 − 2,400 = 100. That is a square number.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Two irrational solutions",
+      "text": "x² + 11x + 5 = 0: 121 − 20 = 101. That is not a square number.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: One solution",
+      "text": "x² + 40x + 400 = 0: 1,600 − 1,600 = 0. The solution is −20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: No solution",
+      "text": "x² + 10x + 200 = 0: 100 − 800 = −700.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: On the graph",
+      "text": "This parabola touches the x-axis in one point. So its discriminant is 0. A parabola that does not reach the x-axis has a negative one.",
+      "kind": "example",
+      "pic": {
+        "kind": "win",
+        "x": [
+          -3,
+          5
+        ],
+        "y": [
+          -3,
+          7
+        ],
+        "crv": [
+          [
+            [
+              -1.646,
+              7
+            ],
+            [
+              -1.6,
+              6.76
+            ],
+            [
+              -1.5,
+              6.25
+            ],
+            [
+              -1.4,
+              5.76
+            ],
+            [
+              -1.3,
+              5.29
+            ],
+            [
+              -1.2,
+              4.84
+            ],
+            [
+              -1.1,
+              4.41
+            ],
+            [
+              -1,
+              4
+            ],
+            [
+              -0.9,
+              3.61
+            ],
+            [
+              -0.8,
+              3.24
+            ],
+            [
+              -0.7,
+              2.89
+            ],
+            [
+              -0.6,
+              2.56
+            ],
+            [
+              -0.5,
+              2.25
+            ],
+            [
+              -0.4,
+              1.96
+            ],
+            [
+              -0.3,
+              1.69
+            ],
+            [
+              -0.2,
+              1.44
+            ],
+            [
+              -0.1,
+              1.21
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0.1,
+              0.81
+            ],
+            [
+              0.2,
+              0.64
+            ],
+            [
+              0.3,
+              0.49
+            ],
+            [
+              0.4,
+              0.36
+            ],
+            [
+              0.5,
+              0.25
+            ],
+            [
+              0.6,
+              0.16
+            ],
+            [
+              0.7,
+              0.09
+            ],
+            [
+              0.8,
+              0.04
+            ],
+            [
+              0.9,
+              0.01
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1.1,
+              0.01
+            ],
+            [
+              1.2,
+              0.04
+            ],
+            [
+              1.3,
+              0.09
+            ],
+            [
+              1.4,
+              0.16
+            ],
+            [
+              1.5,
+              0.25
+            ],
+            [
+              1.6,
+              0.36
+            ],
+            [
+              1.7,
+              0.49
+            ],
+            [
+              1.8,
+              0.64
+            ],
+            [
+              1.9,
+              0.81
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              2.1,
+              1.21
+            ],
+            [
+              2.2,
+              1.44
+            ],
+            [
+              2.3,
+              1.69
+            ],
+            [
+              2.4,
+              1.96
+            ],
+            [
+              2.5,
+              2.25
+            ],
+            [
+              2.6,
+              2.56
+            ],
+            [
+              2.7,
+              2.89
+            ],
+            [
+              2.8,
+              3.24
+            ],
+            [
+              2.9,
+              3.61
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3.1,
+              4.41
+            ],
+            [
+              3.2,
+              4.84
+            ],
+            [
+              3.3,
+              5.29
+            ],
+            [
+              3.4,
+              5.76
+            ],
+            [
+              3.5,
+              6.25
+            ],
+            [
+              3.6,
+              6.76
+            ],
+            [
+              3.646,
+              7
+            ]
+          ]
+        ],
+        "pts": [
+          [
+            1,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 6: Find the border",
+      "text": "For which k does x² + 40x + k = 0 have no real solution? 1,600 − 4k is negative for k > 400.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: k in two places",
+      "text": "k is positive, and kx² + 60x + (k + 11) = 0 has exactly one real solution. What is k?\n1. The discriminant is 0: 3,600 − 4k(k + 11) = 0.\n2. Divide by 4: k(k + 11) = 900.\n3. k² + 11k − 900 = 0. That is (k − 25)(k + 36) = 0.\n4. k is positive, so k = 25. Check: 25 × 36 = 900.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "If c is negative, −4ac becomes positive (for a positive a).",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Compare with a graph: how often does the parabola meet the x-axis?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Positive: 2. Zero: 1. Negative: 0.",
+      "kind": "sum"
     }
   ],
   "sets": [

@@ -7,11 +7,113 @@
   "intro": [
     {
       "heading": "Look for the right y",
-      "text": "A table shows the value y for each x. To solve an equation such as f(x) = 0, look for 0 in the row of y and read the x above it. A quadratic equation can have two solutions, so look at the whole row. If the right side is another number, look for that number. If the equation looks different from the rule of the table, compare them first: add, subtract or divide on both sides until one side is the rule. A parabola is symmetric, so equal values lie equally far from the axis."
+      "text": "A table of a quadratic function can show the solutions of an equation.\n1. What does y stand for? Compare the equation with the rule of the table.\n2. Which value must y have?\n3. Look for this y. The x-values above it are the solutions."
     },
     {
-      "heading": "Example",
-      "text": "y = x² − 100x is −900 at x = 10 and at x = 90. So x² − 100x = −900 has the solutions **10 and 90**."
+      "heading": "Example 1: y must be 0",
+      "text": "The table is for y = x² − 2x − 8. Solve x² − 2x − 8 = 0. y is 0 at x = −2 and at x = 4.",
+      "kind": "example",
+      "pic": {
+        "kind": "rtab",
+        "heads": [
+          "x",
+          "y"
+        ],
+        "rows": [
+          [
+            "−2",
+            "−1",
+            "0",
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          [
+            "0",
+            "−5",
+            "−8",
+            "−9",
+            "−8",
+            "−5",
+            "0"
+          ]
+        ],
+        "xy": true
+      }
+    },
+    {
+      "heading": "Example 2: y must be another number",
+      "text": "With the same table, solve x² − 2x − 8 = −5. y is −5 at x = −1 and at x = 3.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The equation looks different",
+      "text": "With the same table, solve x² − 2x − 3 = 0. The left side is 5 more than y. So it is 0 where y is −5: x = −1 and x = 3.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Two or one or none",
+      "text": "The vertex in the table is (1, −9). y = −9 stands there only once. And y = −20 never comes.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Multiply or divide first",
+      "text": "With the same table, solve 10x² − 20x − 80 = 0. Divide both sides by 10. Then it is Example 1.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Use the symmetry",
+      "text": "f(20) = f(26), and one solution of f(x) = 0 is 11. The axis is x = 23. 11 is 12 to the left, so the other solution is 35.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: One solution is not in the table",
+      "text": "This table is for y = x² − 20x + 80. What is the other solution of x² − 20x + 75 = 0?\n1. The left side is 5 less than y. So y must be 5.\n2. In the table, y is 5 at x = 5.\n3. 9 and 11 have the same y, −19. So the axis is x = 10.\n4. 5 is 5 to the left of the axis. So the other solution is 10 + 5 = 15.",
+      "kind": "example",
+      "pic": {
+        "kind": "rtab",
+        "heads": [
+          "x",
+          "y"
+        ],
+        "rows": [
+          [
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11"
+          ],
+          [
+            "5",
+            "−4",
+            "−11",
+            "−16",
+            "−19",
+            "−20",
+            "−19"
+          ]
+        ],
+        "xy": true
+      }
+    },
+    {
+      "heading": "Watch out",
+      "text": "The solution is an **x**, not the value of y.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put your solution into the equation.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Find the right y, then read x.",
+      "kind": "sum"
     }
   ],
   "sets": [

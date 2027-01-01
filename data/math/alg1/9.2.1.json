@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "Zero on one side, factors on the other",
-      "text": "Bring all terms to one side, so that the other side is 0. Factor the expression: take out common factors first, then look for two numbers with the right product and sum. A product is 0 only if one of its factors is 0, so set each factor equal to 0. This works only with 0 on the other side. Never divide by x: x = 0 can be a solution, and you would lose it. At the end, put your solutions into the first equation."
+      "text": "To solve a quadratic equation by factoring:\n1. Bring everything to one side, so that the other side is 0.\n2. Factor.\n3. A product is 0 only if one factor is 0. Set each factor equal to 0."
     },
     {
-      "heading": "Example",
-      "text": "x² = 100x: x² − 100x = 0, so x(x − 100) = 0. The solutions are **0 and 100**."
+      "heading": "Example 1: Product and sum",
+      "text": "x² − 50x + 600 = 0. That is (x − 20)(x − 30) = 0. So x = 20 or x = 30.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Bring it to one side",
+      "text": "x² = 10x + 600. So x² − 10x − 600 = 0, and (x − 30)(x + 20) = 0. The solutions are −20 and 30.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: x in both terms",
+      "text": "10x² = 130x. So 10x² − 130x = 0, and 10x(x − 13) = 0. The solutions are 0 and 13. Do not divide by x: you would lose 0.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A number in front of x²",
+      "text": "10x² + 37x + 7 = 0. That is (5x + 1)(2x + 7) = 0. The solutions are −1/5 and −7/2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A product equal to a number",
+      "text": "(x + 1)(x + 11) = 200. Multiply out first: x² + 12x + 11 = 200, so x² + 12x − 189 = 0. That is (x + 21)(x − 9) = 0. The solutions are −21 and 9.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Three solutions",
+      "text": "x³ − 50x² + 600x = 0. Take out x: x(x − 20)(x − 30) = 0. The solutions are 0, 20 and 30.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: A number is missing",
+      "text": "One solution of 2x² + kx − 120 = 0 is x = 12. What is the other one?\n1. Put 12 in: 288 + 12k − 120 = 0. So 12k = −168, and k = −14.\n2. 2x² − 14x − 120 = 2(x² − 7x − 60).\n3. x² − 7x − 60 = (x − 12)(x + 5).\n4. The other solution is −5.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The factor x − 20 gives the solution **+20**.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put each solution into the first equation.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- One side 0, then factor, then each factor 0.",
+      "kind": "sum"
     }
   ],
   "sets": [

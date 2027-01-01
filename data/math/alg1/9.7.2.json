@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "Both are equal to y",
-      "text": "If both equations say what y is, set the two expressions equal. If the line is written in another form, solve it for y first. Bring everything to one side: that is a quadratic equation for x. Solve it by factoring or with the formula. Then put each x into the line to find its y. Each solution is a pair. The discriminant of the quadratic equation tells how many points there are: two, one or none. Check both pairs in both equations."
+      "text": "For y = parabola and y = line, do not draw. Calculate:\n1. Both sides are equal to y. So set them equal.\n2. Bring everything to one side, and solve for x.\n3. Put each x into the **line** to find its y."
     },
     {
-      "heading": "Example",
-      "text": "y = x² and y = 10x + 1,200: x² − 10x − 1,200 = 0, so x is −30 or 40. The points are **(−30, 900) and (40, 1,600)**."
+      "heading": "Example 1: Two solutions",
+      "text": "y = x² and y = 10x + 200. x² − 10x − 200 = 0 is (x − 20)(x + 10) = 0. So x = 20 or x = −10. The line gives the points (20, 400) and (−10, 100).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: The line first",
+      "text": "If the line is 2y − 20x = 60, solve it for y first: y = 10x + 30.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: How many solutions?",
+      "text": "x² + 7x + 30 = 2x + 4 gives x² + 5x + 26 = 0. The discriminant is 25 − 104 = −79. So there is no solution.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: One solution",
+      "text": "x² = 20x − 100 gives (x − 10)² = 0. So the line touches the parabola at (10, 100).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: With a root",
+      "text": "x² = 10 gives x = ±√10. The line y = 10 is horizontal. So both points have the height 10.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: The line touches",
+      "text": "For which k does y = 20x + k touch y = x²? x² − 20x − k = 0 needs the discriminant 0: 400 + 4k = 0. So k = −100.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: One point is known",
+      "text": "The parabola y = x² − 13x + c and the line y = 4x + 7 meet at x = 2. At which other x do they meet?\n1. At x = 2, the line has the height 15.\n2. 4 − 26 + c = 15, so c = 37.\n3. Set both equal: x² − 13x + 37 = 4x + 7, so x² − 17x + 30 = 0.\n4. (x − 2)(x − 15) = 0. The other one is x = 15.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Each x has its own y. Do not switch them.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Test one point in the equation of the parabola.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Set equal, solve for x, put x into the line.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -20,128 +66,128 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "Substitute: y = 2x² − 16x + 40 and y = 4x − 2. Which equation do you get for x?",
-          "answer": "2x² − 20x + 42 = 0",
+          "question": "Substitute: y = 2x² − 18x + 71 and y = 6x + 1. Which equation do you get for x?",
+          "answer": "2x² − 24x + 70 = 0",
           "wrong": [
             {
-              "option": "2x² + 20x − 42 = 0",
-              "text": "Subtract every term on the same side. Both are equal to y, so 2x² − 16x + 40 = 4x − 2. Bring everything to the left."
+              "option": "2x² − 12x + 72 = 0",
+              "text": "Subtract the whole line. Do not add it. Both are equal to y, so 2x² − 18x + 71 = 6x + 1. Bring everything to the left."
             },
             {
-              "option": "2x² − 12x + 38 = 0",
-              "text": "Subtract the whole line. Do not add it. Both are equal to y, so 2x² − 16x + 40 = 4x − 2. Bring everything to the left."
+              "option": "2x² − 24x + 72 = 0",
+              "text": "Subtract 1 on both sides. Both are equal to y, so 2x² − 18x + 71 = 6x + 1. Bring everything to the left."
             },
             {
-              "option": "2x² − 16x + 40 = 0",
-              "text": "That finds the zeros of the parabola, not the points on the line. Both are equal to y, so 2x² − 16x + 40 = 4x − 2. Bring everything to the left."
+              "option": "2x² + 24x − 70 = 0",
+              "text": "Subtract every term on the same side. Both are equal to y, so 2x² − 18x + 71 = 6x + 1. Bring everything to the left."
             }
           ],
-          "right": "2x² − 20x + 42 = 0. Both are equal to y, so 2x² − 16x + 40 = 4x − 2. Bring everything to the left."
+          "right": "2x² − 24x + 70 = 0. Both are equal to y, so 2x² − 18x + 71 = 6x + 1. Bring everything to the left."
         },
         {
           "level": "easy",
           "points": 1,
-          "question": "At which points do y = x² and y = 6x − 8 meet?",
-          "answer": "(2, 4) and (4, 16)",
+          "question": "Which pairs (x, y) solve both y = x² and y = −7x + 18?",
+          "answer": "(−9, 81) and (2, 4)",
           "wrong": [
             {
-              "option": "(−4, −32) and (−2, −20)",
-              "text": "The signs of the x-values are switched. x² = 6x − 8 means x² − 6x + 8 = 0, so (x − 2)(x − 4) = 0. Then y = x²."
+              "option": "(4, 2) and (81, −9)",
+              "text": "Here x and y are switched. x always comes first. x² = −7x + 18 means x² + 7x − 18 = 0, so (x − 2)(x + 9) = 0. Then y = x²."
             },
             {
-              "option": "(2, 16) and (4, 4)",
-              "text": "Each x has its own y. The two values of y are switched. x² = 6x − 8 means x² − 6x + 8 = 0, so (x − 2)(x − 4) = 0. Then y = x²."
+              "option": "(−9, 0) and (2, 0)",
+              "text": "Put each x into the line to find its y. x² = −7x + 18 means x² + 7x − 18 = 0, so (x − 2)(x + 9) = 0. Then y = x²."
             },
             {
-              "option": "(2, 12) and (4, 24)",
-              "text": "Put x into the whole line: 6x − 8. x² = 6x − 8 means x² − 6x + 8 = 0, so (x − 2)(x − 4) = 0. Then y = x²."
+              "option": "(−9, 4) and (2, 81)",
+              "text": "Each x has its own y. The two values of y are switched. x² = −7x + 18 means x² + 7x − 18 = 0, so (x − 2)(x + 9) = 0. Then y = x²."
             }
           ],
-          "right": "(2, 4) and (4, 16). x² = 6x − 8 means x² − 6x + 8 = 0, so (x − 2)(x − 4) = 0. Then y = x²."
+          "right": "(−9, 81) and (2, 4). x² = −7x + 18 means x² + 7x − 18 = 0, so (x − 2)(x + 9) = 0. Then y = x²."
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "Which pairs (x, y) solve both y = −x² + 3x + 21 and y = 6x + 11?",
-          "answer": "(−5, −19) and (2, 23)",
+          "question": "Solve the system y = x² + 11x + 26 and y = −x − 9.",
+          "answer": "(−7, −2) and (−5, −4)",
           "wrong": [
             {
-              "option": "(−5, −30) and (2, 12)",
-              "text": "Put x into the whole line: 6x + 11. −x² + 3x + 21 = 6x + 11 means x² + 3x − 10 = 0. So x is −5 or 2, and the line gives y."
+              "option": "(−4, −5) and (−2, −7)",
+              "text": "Here x and y are switched. x always comes first. x² + 11x + 26 = −x − 9 means x² + 12x + 35 = 0. So x is −7 or −5, and the line gives y."
             },
             {
-              "option": "(−5, 0) and (2, 0)",
-              "text": "Put each x into the line to find its y. −x² + 3x + 21 = 6x + 11 means x² + 3x − 10 = 0. So x is −5 or 2, and the line gives y."
+              "option": "(5, −14) and (7, −16)",
+              "text": "The signs of the x-values are switched. x² + 11x + 26 = −x − 9 means x² + 12x + 35 = 0. So x is −7 or −5, and the line gives y."
             },
             {
-              "option": "(−19, −5) and (23, 2)",
-              "text": "Here x and y are switched. x always comes first. −x² + 3x + 21 = 6x + 11 means x² + 3x − 10 = 0. So x is −5 or 2, and the line gives y."
+              "option": "(−7, 0) and (−5, 0)",
+              "text": "Put each x into the line to find its y. x² + 11x + 26 = −x − 9 means x² + 12x + 35 = 0. So x is −7 or −5, and the line gives y."
             }
           ],
-          "right": "(−5, −19) and (2, 23). −x² + 3x + 21 = 6x + 11 means x² + 3x − 10 = 0. So x is −5 or 2, and the line gives y."
+          "right": "(−7, −2) and (−5, −4). x² + 11x + 26 = −x − 9 means x² + 12x + 35 = 0. So x is −7 or −5, and the line gives y."
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "How many solutions does the system y = x² + 3x + 5 and y = 6x − 4 have?",
-          "answer": "No solution",
+          "question": "How many solutions does the system y = x² + 6x + 3 and y = −2x + 7 have?",
+          "answer": "Two solutions",
           "wrong": [
-            {
-              "option": "Infinitely many solutions",
-              "text": "A line and a parabola meet at most twice. Set both equal: x² − 3x + 9 = 0. The discriminant is 9 − 4 × 1 × 9 = −27."
-            },
-            {
-              "option": "Two solutions",
-              "text": "The discriminant would be positive. Set both equal: x² − 3x + 9 = 0. The discriminant is 9 − 4 × 1 × 9 = −27."
-            },
             {
               "option": "One solution",
-              "text": "The discriminant would be 0. Set both equal: x² − 3x + 9 = 0. The discriminant is 9 − 4 × 1 × 9 = −27."
+              "text": "The discriminant would be 0. Set both equal: x² + 8x − 4 = 0. The discriminant is 64 − 4 × 1 × (−4) = 80."
+            },
+            {
+              "option": "No solution",
+              "text": "The discriminant would be negative. Set both equal: x² + 8x − 4 = 0. The discriminant is 64 − 4 × 1 × (−4) = 80."
+            },
+            {
+              "option": "Infinitely many solutions",
+              "text": "A line and a parabola meet at most twice. Set both equal: x² + 8x − 4 = 0. The discriminant is 64 − 4 × 1 × (−4) = 80."
             }
           ],
-          "right": "No solution. Set both equal: x² − 3x + 9 = 0. The discriminant is 9 − 4 × 1 × 9 = −27."
+          "right": "Two solutions. Set both equal: x² + 8x − 4 = 0. The discriminant is 64 − 4 × 1 × (−4) = 80."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "At which points do y = 2x² − 10x − 16 and 2x + y = −6 meet?",
-          "answer": "(−1, −4) and (5, −16)",
+          "question": "Which pairs (x, y) solve both y = −x² + 3x + 11 and −6x + 3y = −3?",
+          "answer": "(−3, −7) and (4, 7)",
           "wrong": [
             {
-              "option": "(−16, 5) and (−4, −1)",
-              "text": "Here x and y are switched. x always comes first. The second equation is y = −2x − 6. Set both equal: x² − 4x − 5 = 0, so x is −1 or 5."
+              "option": "(−3, −6) and (4, 8)",
+              "text": "Put x into the whole line: 2x − 1. The second equation is y = 2x − 1. Set both equal: x² − x − 12 = 0, so x is −3 or 4."
             },
             {
-              "option": "(−5, 4) and (1, −8)",
-              "text": "The signs of the x-values are switched. The second equation is y = −2x − 6. Set both equal: x² − 4x − 5 = 0, so x is −1 or 5."
+              "option": "(−4, −9) and (3, 5)",
+              "text": "The signs of the x-values are switched. The second equation is y = 2x − 1. Set both equal: x² − x − 12 = 0, so x is −3 or 4."
             },
             {
-              "option": "(−1, 2) and (5, −10)",
-              "text": "Put x into the whole line: −2x − 6. The second equation is y = −2x − 6. Set both equal: x² − 4x − 5 = 0, so x is −1 or 5."
+              "option": "(−7, −3) and (7, 4)",
+              "text": "Here x and y are switched. x always comes first. The second equation is y = 2x − 1. Set both equal: x² − x − 12 = 0, so x is −3 or 4."
             }
           ],
-          "right": "(−1, −4) and (5, −16). The second equation is y = −2x − 6. Set both equal: x² − 4x − 5 = 0, so x is −1 or 5."
+          "right": "(−3, −7) and (4, 7). The second equation is y = 2x − 1. Set both equal: x² − x − 12 = 0, so x is −3 or 4."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "The line y = −6x + k touches y = 2x² + 10x − 4 in exactly one point. What is k?",
-          "answer": "−36",
+          "question": "For x cakes, a bakery takes in 40x − x² dollars. The costs are 6x + 225 dollars. At which x is the profit 0?",
+          "answer": "9 and 25",
           "wrong": [
             {
-              "option": "36",
-              "text": "The number is right, but its sign is wrong. 2x² + 16x − 4 − k = 0 has one solution if the discriminant is 0. Then −4 − k = 32, so k = −36."
+              "option": "9 and 31",
+              "text": "Subtract 6x from 40x. 40x − x² = 6x + 225 means x² − 34x + 225 = 0, so (x − 9)(x − 25) = 0."
             },
             {
-              "option": "−132",
-              "text": "Divide by 4a, too. 2x² + 16x − 4 − k = 0 has one solution if the discriminant is 0. Then −4 − k = 32, so k = −36."
+              "option": "0 and 40",
+              "text": "There it takes in nothing, but the costs are not 0. 40x − x² = 6x + 225 means x² − 34x + 225 = 0, so (x − 9)(x − 25) = 0."
             },
             {
-              "option": "28",
-              "text": "Check the sign: c is −4 − k. 2x² + 16x − 4 − k = 0 has one solution if the discriminant is 0. Then −4 − k = 32, so k = −36."
+              "option": "Only 17",
+              "text": "There the profit is greatest, not 0. 40x − x² = 6x + 225 means x² − 34x + 225 = 0, so (x − 9)(x − 25) = 0."
             }
           ],
-          "right": "−36. 2x² + 16x − 4 − k = 0 has one solution if the discriminant is 0. Then −4 − k = 32, so k = −36."
+          "right": "9 and 25. 40x − x² = 6x + 225 means x² − 34x + 225 = 0, so (x − 9)(x − 25) = 0."
         }
       ]
     }

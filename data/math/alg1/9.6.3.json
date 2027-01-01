@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "Write, solve, and look back",
-      "text": "Choose a letter for what you look for, and write the other numbers with it. Write an equation from the story: an area, a product, a height or an amount of money. Bring it to the form ax² + bx + c = 0, and factor or use the formula. Most of these equations have two solutions. Ask which of them fits the story: a length or a time after the start is not negative. At the end, read the question again and answer exactly what it asks."
+      "text": "1. Choose a letter for what you look for.\n2. Write an equation from the story.\n3. Bring it to the form \"… = 0\", and solve it.\n4. Look back: which solution fits the story? A length or a time is not negative."
     },
     {
-      "heading": "Example",
-      "text": "Two positive numbers have the difference 200 and the product 150,000. x(x + 200) = 150,000 gives x = 300, so the greater number is **500**."
+      "heading": "Example 1: Two numbers",
+      "text": "One number is 10 greater than another one. Their product is 1,200. x(x + 10) = 1,200, so x² + 10x − 1,200 = 0. That is (x − 30)(x + 40) = 0. The positive numbers are 30 and 40.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A room",
+      "text": "A hall is 7 meters longer than wide. Its area is 170 square meters. x(x + 7) = 170 gives x = 10 and x = −17. So it is 10 meters wide.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A ball lands",
+      "text": "The height is −5t² + 20t + 105 meters. Divide by −5: t² − 4t − 21 = 0. The solutions are 7 and −3. It lands after 7 seconds.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A price",
+      "text": "A shop sells 300 caps at $10 each. Each dollar more means 20 fewer caps. When does it take in $3,120? (10 + x)(300 − 20x) = 3,120 gives x² − 5x + 6 = 0. So the price rises by $2 or by $3.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A frame",
+      "text": "A picture of 10 by 20 cm gets a frame of the width x. The whole area is 336 square centimeters. (10 + 2x)(20 + 2x) = 336 gives x = 2 and x = −17. So the frame is 2 cm wide.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A right triangle",
+      "text": "One leg is 10 cm longer than the other, and the hypotenuse is 50 cm. x² + (x + 10)² = 2,500 gives x = 30 and x = −40. The legs are 30 cm and 40 cm.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Perimeter and area",
+      "text": "A fence of 64 meters goes once around a rectangular field. Its area is 231 square meters. How long is the longer side?\n1. One long and one short side are half of the fence: 32 meters.\n2. With one side x, the other one is 32 − x.\n3. x(32 − x) = 231, so x² − 32x + 231 = 0.\n4. (x − 21)(x − 11) = 0. The longer side is 21 meters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Read the question again at the end. Does it ask for x, or for something else?",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Test your answer in the story, not only in the equation.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Letter, equation, solution, look back.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -150,11 +196,57 @@
     "intro": [
       {
         "heading": "Write, solve, and look back",
-        "text": "Choose a letter for what you look for, and write the other numbers with it. Write an equation from the story: an area, a product, a height or an amount of money. Bring it to the form ax² + bx + c = 0, and factor or use the formula. Most of these equations have two solutions. Ask which of them fits the story: a length or a time after the start is not negative. At the end, read the question again and answer exactly what it asks."
+        "text": "1. Choose a letter for what you look for.\n2. Write an equation from the story.\n3. Bring it to the form \"… = 0\", and solve it.\n4. Look back: which solution fits the story? A length or a time is not negative."
       },
       {
-        "heading": "Example",
-        "text": "Two positive numbers have the difference 200 and the product 150,000. x(x + 200) = 150,000 gives x = 300, so the greater number is **500**."
+        "heading": "Example 1: Two numbers",
+        "text": "One number is 10 greater than another one. Their product is 1,200. x(x + 10) = 1,200, so x² + 10x − 1,200 = 0. That is (x − 30)(x + 40) = 0. The positive numbers are 30 and 40.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: A room",
+        "text": "A hall is 20 feet longer than wide. Its area is 4,800 square feet. x(x + 20) = 4,800 gives x = 60 and x = −80. So it is 60 feet wide.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: A ball lands",
+        "text": "The height is −16t² + 64t + 336 feet. Divide by −16: t² − 4t − 21 = 0. The solutions are 7 and −3. It lands after 7 seconds.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: A price",
+        "text": "A shop sells 300 caps at $10 each. Each dollar more means 20 fewer caps. When does it take in $3,120? (10 + x)(300 − 20x) = 3,120 gives x² − 5x + 6 = 0. So the price rises by $2 or by $3.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: A frame",
+        "text": "A picture of 10 by 20 in. gets a frame of the width x. The whole area is 336 square inches. (10 + 2x)(20 + 2x) = 336 gives x = 2 and x = −17. So the frame is 2 in. wide.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 6: A right triangle",
+        "text": "One leg is 10 in. longer than the other, and the hypotenuse is 50 in. x² + (x + 10)² = 2,500 gives x = 30 and x = −40. The legs are 30 in. and 40 in.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 7: Perimeter and area",
+        "text": "A fence of 280 feet goes once around a rectangular field. Its area is 4,500 square feet. How long is the longer side?\n1. One long and one short side are half of the fence: 140 feet.\n2. With one side x, the other one is 140 − x.\n3. x(140 − x) = 4,500, so x² − 140x + 4,500 = 0.\n4. (x − 90)(x − 50) = 0. The longer side is 90 feet.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "Read the question again at the end. Does it ask for x, or for something else?",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Test your answer in the story, not only in the equation.",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Letter, equation, solution, look back.",
+        "kind": "sum"
       }
     ],
     "sets": [

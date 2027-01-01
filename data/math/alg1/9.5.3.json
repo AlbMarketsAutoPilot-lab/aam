@@ -7,11 +7,70 @@
   "intro": [
     {
       "heading": "The missing corner",
-      "text": "Think of tiles: one square x² and some strips x. Lay half of the strips at the right and half of them below. A corner is missing. It is a small square, and its side is half the number of strips. So x² + bx needs the square of half of b. The sign of b does not matter, because a square is positive. With fractions, halve first, then square above and below. If a number stands in front of x², take it out first, and multiply the new number by it."
+      "text": "x² + bx is almost a square. Think of tiles: put half of the x-tiles on each of two sides of the x²-tile. In the corner, small squares are missing. How many? **(b/2)²**."
     },
     {
-      "heading": "Example",
-      "text": "x² + 60x: half of 60 is 30, and its square is **900**. So x² + 60x + 900 = (x + 30)²."
+      "heading": "Example 1: With tiles",
+      "text": "Here are 1 large square and 6 long tiles. Put 3 on each side. The corner needs 3 × 3 = 9 small squares. So x² + 6x + 9 = (x + 3)².",
+      "kind": "example",
+      "pic": {
+        "kind": "atiles",
+        "sets": [
+          [
+            1,
+            0,
+            6,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: Without tiles",
+      "text": "x² + 40x: half of 40 is 20, and 20² = 400. So add 400.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A minus sign",
+      "text": "x² − 40x: also add 400. x² − 40x + 400 = (x − 20)².",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Some are there already",
+      "text": "x² + 40x + 150 needs 400 − 150 = 250 more.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: An odd number",
+      "text": "x² + 11x: half is 11/2, and its square is 121/4.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Which b?",
+      "text": "x² + bx + 625 is a perfect square. Half of b has the square 625, so it is 25 or −25. Then b is 50 or −50.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Two facts",
+      "text": "x² + bx + c is the square of a binomial. b is positive, and c is 360 greater than b. What is b?\n1. Call half of b n. Then b = 2n and c = n².\n2. So n² − 2n = 360, and n² − 2n − 360 = 0.\n3. That is (n − 20)(n + 18) = 0. n is positive, so n = 20.\n4. b = 40. Check: c = 400, and 400 − 40 = 360.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "First **half**, then **square**. 40² ÷ 2 is another number.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Write it as (x + half)², and multiply out.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Add (b/2)².",
+      "kind": "sum"
     }
   ],
   "sets": [

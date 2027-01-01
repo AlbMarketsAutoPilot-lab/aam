@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "Undo everything around the square",
-      "text": "If x stands only in a square, you do not need to factor. Undo the numbers around the square step by step: first what is added, then what is multiplied. Then take the square root of both sides. A positive number has two square roots, so write ±. At the end, undo what is left with x. If a square would have to be negative, there is no real solution, and if it is 0, there is exactly one. Simplify the root if you can."
+      "text": "If x stands only in a square, you do not need to factor:\n1. Get the square alone.\n2. Take the square root on both sides. There are **two** roots, + and −.\n3. Get x alone.\nThis works for 5x² = 80, and also for a square of a whole binomial, such as (x + 30)². It does not work if there is another term with x."
     },
     {
-      "heading": "Example",
-      "text": "3(x − 50)² = 1,200: (x − 50)² = 400, so x − 50 is 20 or −20. The solutions are **30 and 70**."
+      "heading": "Example 1: A square number",
+      "text": "x² = 400. So x = 20 or x = −20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: No square number",
+      "text": "x² = 700. So x = ±10√7.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Get x² alone first",
+      "text": "3x² − 75 = 1,125. So 3x² = 1,200 and x² = 400. The solutions are −20 and 20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A square of a sum",
+      "text": "(x + 30)² = 400. So x + 30 is 20 or −20. The solutions are −10 and −50.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: With a root",
+      "text": "(x − 30)² = 700. So x = 30 ± 10√7.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: No solution",
+      "text": "x² + 50 = 7 gives x² = −43. No real number has a negative square.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: The distance of the solutions",
+      "text": "The two solutions of 7(x − 30)² + k = 0 are 20 apart. What is k?\n1. Both solutions are equally far from 30. So each one is 10 from it: 20 and 40.\n2. So (x − 30)² = 10² = 100.\n3. 7 × 100 + k = 0.\n4. k = −700.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not forget the **negative** root.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put both solutions in.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Square alone, two roots, x alone.",
+      "kind": "sum"
     }
   ],
   "sets": [

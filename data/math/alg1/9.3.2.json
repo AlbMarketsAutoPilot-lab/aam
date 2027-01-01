@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "One root for the product",
-      "text": "Two square roots are multiplied by multiplying the numbers under them: √a × √b = √(ab). The numbers in front are multiplied on their own. Then simplify: take out the greatest square factor. A root times itself is the number under it. In parentheses, multiply every term by every term, as with polynomials, and combine the terms with the same root. In (a + b)(a − b), the middle products cancel, and only a² − b² is left."
+      "text": "√a × √b = √(a × b). So multiply the numbers under the roots, and then simplify.\nNumbers in front are multiplied on their own. At the end, look at the root once more: is there a square number that divides it? Then take it out."
     },
     {
-      "heading": "Example",
-      "text": "20√17 × 3√34 = 60√578. 578 is 289 times 2, and the root of 289 is 17, so it is **1,020√2**."
+      "heading": "Example 1: Two roots",
+      "text": "√20 × √30 = √600 = 10√6.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Numbers in front",
+      "text": "7√20 × 2√30 = 14 × √600 = 14 × 10√6 = 140√6.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: With letters",
+      "text": "√(20x) × √(30x³) = √(600x⁴) = 10x² × √6, for positive x.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A sum",
+      "text": "√10 × (√30 + 7) = √300 + 7√10 = 10√3 + 7√10.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Four products",
+      "text": "(20 + √3)(10 + √3) = 200 + 20√3 + 10√3 + 3 = 203 + 30√3.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Sum times difference",
+      "text": "(20 + √3)(20 − √3) = 400 − 3 = 397. The roots are gone.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: What stands under the root?",
+      "text": "(20 + 7√k)(20 − 7√k) = 253. What is k?\n1. The middle products cancel. The square of 20 is 400.\n2. The square of 7√k is 49k.\n3. So 400 − 49k = 253, and 49k = 147.\n4. k = 3. Check: 400 − 49 × 3 = 253.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "√20 + √30 is **not** √50. Only products go under one root.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "√16 × √25 = 4 × 5 = 20, and √400 = 20.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Multiply under the root, then take the square out.",
+      "kind": "sum"
     }
   ],
   "sets": [
