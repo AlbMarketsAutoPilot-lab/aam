@@ -145,6 +145,9 @@ npx vitest run test/math-ten.test.ts test/math-chapters.test.ts test/math-gramma
   not tested again; `npm test` and `MATH_ALL=1 npm test` (every grade) run only once, when **all** grades are done, never in between.
 - Whole Topics in the browser: `node tools/browser/walk.cjs g7-1` opens every introduction, question and answer (Metric and US) at the 4 sizes and prints what is
   cut off, overlapping, too wide or very small (about 90 seconds per Topic; "small text" of 8 to 9 px at 320 is known and readable).
+- Labels in pictures: `node tools/browser/labels.cjs alg1- 60 all` draws the pictures of 60 random lessons per chapter and prints letters and numbers
+  that touch (30 seconds per grade; `walk.cjs` sees only one lesson per chapter). Once per new grade. **Start the server again after changing a file**,
+  for `walk.cjs` too: a server that saw a change shows one fixed lesson only; "lessons differ" must say `true`.
 - Browser: start `npx vite --port 5199`, then `node tools/browser/check.cjs <folder>` (320 x 568, 360 x 700, 844 x 390, 1280 x 800); it must end with
   `errors []`. Needed when the lesson page changes or a new kind of picture comes. Look at the introduction and extra hard question on 320 and 1280.
 
