@@ -15,7 +15,7 @@ type Parts<K extends string> = { T: Record<K, GkChapter["quiz"]>; intro: Record<
 export const builder = <K extends string>(p: Parts<K>) => {
   const us = <R>(f: (rnd: Rnd) => R) => (rnd: Rnd): R => { p.setUS?.(true); sys.us = true; try { return f(rnd); } finally { p.setUS?.(false); sys.us = false; } };
   const one = (i: IntroPart[], n: number, f: Maker): Maker => ownOne(i, (rnd) => mute(f(() => { for (let k = 1; k < n; k++) rnd(); return rnd(); })));
-  const more = (i: IntroPart[], k: K, j: number) => { const t = p.third?.[k]; return { extra: one(i, 14 + (j % 3), p.extra[k]), ...(t ? { third: Object.fromEntries(Object.entries(t).map(([l, f], n) => [l, one(i, 17 + 3 * n + (j % 3), f)])) as Thirds } : {}) }; };
+  const more = (i: IntroPart[], k: K, j: number) => { const t = p.third?.[k]; return { extra: one(i, 24 + (j % 3), p.extra[k]), ...(t ? { third: Object.fromEntries(Object.entries(t).map(([l, f], n) => [l, one(i, 27 + 3 * n + (j % 3), f)])) as Thirds } : {}) }; };
   const make = (id: string, k: K, j: number): GkChapter => { const i = p.intro[k]; return { ...C(id, i, own(i, by(j, p.T[k]))), ...more(i, k, j) }; };
   const CH = (id: string, k: K): GkChapter => make(id, k, p.stride());
   const CU = (id: string, k: K): GkChapter => {

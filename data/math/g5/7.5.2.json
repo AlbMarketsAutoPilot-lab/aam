@@ -6,12 +6,47 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Add more than two fractions",
-      "text": "Find one denominator that works for all of them. For 1/2, 2/11 and 3/22 it is 22: 11/22, 4/22 and 3/22 make 18/22, and that is 9/11. You can add in any order, so look first for fractions that make a whole: 5/13 and 8/13 are 1. If a sum must be a whole number and one fraction is missing, add the ones you know and take the sum away from the whole number. Count your addends at the end: no fraction may be left out."
+      "heading": "Three or more at once",
+      "text": "With three fractions you could add two first and then the third one. But it is faster to find one denominator for all of them and to add all the numerators in one go."
     },
     {
-      "heading": "Example",
-      "text": "5/13, 2/11 and 8/13 make 1 2/11."
+      "heading": "Example 1: One denominator for all",
+      "text": "What is 1/4 + 3/14 + 2/7?\n1. Count by the greatest denominator: 14, 28. Both 4 and 7 divide 28. The LCD is 28.\n2. 7/28, 6/28 and 8/28.\n3. 7 + 6 + 8 = 21. The sum is 21/28, and that is **3/4**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Look before you add",
+      "text": "In an addition the order does not matter. So look for fractions that fit together."
+    },
+    {
+      "heading": "Example 2: Make a whole",
+      "text": "What is 3/14 + 2/13 + 11/14 + 1/2?\n3/14 and 11/14 make 14/14, and that is 1. So only 2/13 + 1/2 is left: 4/26 + 13/26 = 17/26. The sum is **1 17/26**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The last fraction is missing",
+      "text": "1/4 + 3/14 + ___ = 1\n1. What is there already? 7/28 + 6/28 = 13/28.\n2. What is missing to 28/28? It is **15/28**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Two rows with the same sum",
+      "text": "Row 1 has the numbers 1/4, 3/14 and 2/7. Row 2 has 1/28, 1/2 and ___. Both rows have the same sum. What number is missing?\n1. Work out the row that you know completely: 21/28, as in example 1.\n2. Row 2 has 1/28 + 14/28 = 15/28 so far.\n3. 21/28 − 15/28 = 6/28. The missing number is 3/14.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- All the fractions must be renamed, not only the first two.\n- Do not forget the last one. Cross out every number that you have used.\n- The LCD of three numbers can be greater than the LCD of two of them.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Estimate with 0, 1/2 and 1. Three fractions close to 1/4 make about 3/4. That fits example 1.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- One common denominator for all the fractions.\n- Change the order if two of them make a whole.\n- Sum known, one part missing: subtract the parts you know.",
+      "kind": "sum"
     }
   ],
   "sets": [

@@ -9,7 +9,7 @@ export type Cand = [number, string];
 export type TCand = [string, string];
 
 /** Tries again inside one question until the numbers fit (choose ranges where a solution exists). */
-export const re = <T>(f: () => T | undefined): T => { for (;;) { const x = f(); if (x !== undefined) return x; } };
+export const re = <T>(f: () => T | undefined): T => { for (let k = 0; k < 1e6; k++) { const x = f(); if (x !== undefined) return x; } throw new Error(`no numbers fit: ${f}`); };
 /** Six questions, 2 easy, 2 medium, 2 hard, from six makers in that order. */
 export const Q6 = (...f: Gen[]) => (rnd: Rnd): Question[] => six((i, level) => f[i](rnd, level));
 export const who = (rnd: Rnd) => pick(rnd, NAMES);

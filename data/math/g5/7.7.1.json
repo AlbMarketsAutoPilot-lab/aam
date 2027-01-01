@@ -6,12 +6,61 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Add mixed numbers",
-      "text": "A mixed number is full strips and some parts of one more strip. With like denominators, add the whole numbers and add the parts. 2 5/22 and 1 7/22 are 3 wholes and 12 parts of twenty-seconds: 3 6/11 in simplest form. If the parts make more than one strip, trade them for a whole: 1 15/22 and 1 17/22 are 2 wholes and 32 parts. 22 of the parts make a whole, so it is 3 10/22, or 3 5/11. With three numbers do the same."
+      "heading": "Wholes with wholes, parts with parts",
+      "text": "A mixed number has two pieces: whole strips and some parts. To add two mixed numbers, put the whole strips together and the parts together.\nThe picture shows 1 2/7 in blue and 1 4/7 in orange. There are 2 whole strips and 2 + 4 = 6 parts. The sum is 2 6/7.",
+      "pic": {
+        "kind": "fbar",
+        "bars": [
+          {
+            "n": 7,
+            "k": 7
+          },
+          {
+            "n": 7,
+            "k": 2
+          },
+          {
+            "n": 7,
+            "k": 0,
+            "k2": 7
+          },
+          {
+            "n": 7,
+            "k": 0,
+            "k2": 4
+          }
+        ]
+      }
     },
     {
-      "heading": "Example",
-      "text": "32 parts of twenty-seconds are 1 whole and 10 parts."
+      "heading": "Example 1: Simplest form",
+      "text": "What is 4 5/22 + 3 7/22?\n1. Wholes: 4 + 3 = 7.\n2. Parts: 5/22 + 7/22 = 12/22.\n3. Simplest form: 12/22 = 6/11. The sum is **7 6/11**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: The parts make a new whole",
+      "text": "What is 4 15/22 + 3 9/22?\n1. Wholes: 7.\n2. Parts: 15/22 + 9/22 = 24/22. That is more than one strip!\n3. 22 parts make a whole strip, and 2 parts are left: 1 2/22.\n4. 7 and 1 2/22 are 8 2/22, in simplest form **8 1/11**.\nIt is like money: 130 cents are 1 dollar and 30 cents.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Numbers that grow",
+      "text": "Look at these numbers: 2 3/22, 3 8/22, 4 13/22. They grow by the same amount each time. What comes next?\n1. First find the amount. From 2 3/22 to 3 8/22 it is 1 whole and 5 parts: 1 5/22.\n2. Check it with the next step: 3 8/22 + 1 5/22 = 4 13/22. Yes!\n3. So the next number is 4 13/22 + 1 5/22 = 5 18/22, or **5 9/11**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- The denominator stays. 5/22 + 7/22 is not 12/44.\n- Never leave a fraction greater than 1 in the answer. 7 24/22 is not finished.\n- Do not forget the new whole when you write the answer.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Estimate: 4 15/22 is between 4 and 5, and 3 9/22 is between 3 and 4. So the sum must be between 7 and 9.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Add the wholes, add the parts.\n- If the parts are more than 1, make a new whole.\n- Simplest form at the end.",
+      "kind": "sum"
     }
   ],
   "sets": [

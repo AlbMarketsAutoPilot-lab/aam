@@ -6,12 +6,48 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Take parts away",
-      "text": "To take one fraction from another, cut the strip into parts that fit both. For 6/7 minus 1/2, use fourteenths: 12 parts are shaded, and 7 of them are crossed out. 5 parts are left, 5/14. The shaded part and the crossed-out part are both fractions of the whole strip. If you know the start and what is left, their difference was taken away. If there are not enough parts in the last strip, cross out parts of a full strip too."
+      "heading": "Take away parts of the same size",
+      "text": "Look at the picture. The strip is cut into 10 equal parts, and 8 of them are shaded. That is 8/10, or 4/5. Then 5 parts are crossed out: 5/10, or 1/2. How much is left? 3 parts of 10.\nSo 4/5 − 1/2 = 3/10. You could only see it because all the parts have the same size.",
+      "pic": {
+        "kind": "fbar",
+        "bars": [
+          {
+            "n": 10,
+            "k": 8,
+            "x": 5
+          }
+        ]
+      }
     },
     {
-      "heading": "Example",
-      "text": "12 fourteenths minus 7 fourteenths is 5/14."
+      "heading": "Example 1: How much more?",
+      "text": "One strip shows 7/10, another one 2/5. How much more is shaded on the first strip?\n1. Cut the second strip into tenths, too: 2/5 = 4/10.\n2. Compare the parts: 7 − 4 = 3 parts more.\n3. The difference is **3/10**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: More than one strip",
+      "text": "What is 1 3/10 − 1/2?\nDraw one full strip and 3 parts of the next one. You must take 5 parts away. Cross out the 3 parts on the second strip and then 2 more on the full one. 8 parts are left: 8/10, and that is **4/5**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Make both strips equal",
+      "text": "The first strip has 9 shaded parts of 10 and the second one has 3. How much must go from the first to the second, so that both have the same?\n1. The first has 9 − 3 = 6 parts more.\n2. If all 6 went to the second strip, it would have too many! Only half of the 6 may go: 3 parts.\n3. Now both have 6 parts. 3 parts are **3/10** of a strip.\nTry it with coins on the table. When you give one coin away, the difference gets smaller by two.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- The crossed-out parts belong to the first number. They were there before.\n- Count all the parts of one strip to find the denominator, also when there are two strips.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put the parts that were taken away back. You must get the number from the start: 3/10 + 5/10 = 8/10.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Cut both strips into the same kind of parts.\n- Cross out, then count what is left.\n- Write it in simplest form.",
+      "kind": "sum"
     }
   ],
   "sets": [

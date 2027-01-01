@@ -6,12 +6,64 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Subtract mixed numbers",
-      "text": "With like denominators, subtract the fractions and subtract the wholes. If the first fraction is too small, rename one whole. 3 5/22 minus 1 9/22: 5 parts are fewer than 9. One whole is 22 parts, so 3 5/22 is 2 27/22. Now 27 parts minus 9 parts is 18 parts, and 2 minus 1 is 1: 1 18/22, or 1 9/11. On the strips, cross out the parts of the last strip and then parts of a full strip. From a whole number, rename one whole first."
+      "heading": "Take away wholes and parts",
+      "text": "The picture shows 2 3/7. Then 1 5/7 is taken away. But there are only 3 single parts, and you need 5! So open a full strip. A full strip is 7 parts, and now you have 10 parts. Take away 5 of them, and 5 are left.",
+      "pic": {
+        "kind": "fbar",
+        "bars": [
+          {
+            "n": 7,
+            "k": 7
+          },
+          {
+            "n": 7,
+            "k": 7
+          },
+          {
+            "n": 7,
+            "k": 3
+          }
+        ]
+      }
     },
     {
-      "heading": "Example",
-      "text": "4 minus 5/22 is 3 22/22 minus 5/22: 3 17/22."
+      "heading": "Rename one whole",
+      "text": "On paper you do the same: one whole becomes 7/7.\n2 3/7 is 1 whole and 7/7 and 3/7, so it is 1 10/7. Now subtracting is easy: 1 10/7 − 1 5/7 = 5/7."
+    },
+    {
+      "heading": "Example 1: No renaming",
+      "text": "What is 9 15/22 − 4 9/22?\nParts: 15 − 9 = 6. Wholes: 9 − 4 = 5. The answer is 5 6/22, in simplest form **5 3/11**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: With renaming",
+      "text": "What is 9 5/22 − 4 9/22?\n1. 5 parts are fewer than 9 parts. Open one whole: 9 5/22 = 8 27/22.\n2. Parts: 27 − 9 = 18. Wholes: 8 − 4 = 4.\n3. The answer is 4 18/22, or **4 9/11**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: From a whole number",
+      "text": "What is 6 − 2 9/22? A whole number has no parts at all, so open one whole: 5 22/22 − 2 9/22 = **3 13/22**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Two numbers, one sum",
+      "text": "Two numbers make 9 5/22 together. One of them is 2 9/22. How much greater is the other one?\n1. First find the other number: 9 5/22 − 2 9/22 = 8 27/22 − 2 9/22 = 6 18/22.\n2. Now compare: 6 18/22 − 2 9/22 = 4 9/22.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- Do not turn the fractions around. 5/22 − 9/22 does not work, and 9/22 − 5/22 is another question.\n- When you open a whole, the whole number gets smaller by 1.\n- One whole is 22/22, not 10/22. Only in our number system is a trade always 10.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Add: 4 18/22 + 4 9/22 = 8 27/22, and that is 9 5/22 again.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Enough parts? Subtract parts and wholes.\n- Too few parts? Open one whole first.\n- Simplest form at the end.",
+      "kind": "sum"
     }
   ],
   "sets": [

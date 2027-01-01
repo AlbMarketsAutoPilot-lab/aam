@@ -6,12 +6,47 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Three fractions, two signs",
-      "text": "Rename all three fractions with the same denominator. Then work from left to right: 1/2 plus 5/11 minus 3/22 is 11/22 and 10/22, minus 3/22, and that is 18/22, or 9/11. Parentheses come first: if a sum in parentheses is taken away, both of its numbers are taken away. If the first number is missing, go back from the end and add everything that was taken away. Watch each sign, it belongs to the number after it."
+      "heading": "Plus and minus in one line",
+      "text": "When + and − stand in one line, go from left to right, like reading. Rename all the fractions first. Then it is as easy as with whole numbers."
     },
     {
-      "heading": "Example",
-      "text": "21/22 minus the sum of 1/11 and 5/22 is 14/22, or 7/11."
+      "heading": "Example 1: From left to right",
+      "text": "What is 3/4 − 5/14 + 1/7?\n1. The LCD is 28: 21/28 − 10/28 + 4/28.\n2. 21 − 10 = 11, then 11 + 4 = 15.\n3. The value is **15/28**.\nIf you add 10 and 4 first, you take too much away. The + belongs to the 1/7 only.",
+      "kind": "example"
+    },
+    {
+      "heading": "Parentheses come first",
+      "text": "Parentheses say: do me first! They can change the value."
+    },
+    {
+      "heading": "Example 2: Take away a sum",
+      "text": "What is 27/28 − (1/4 + 1/14)?\n1. In the parentheses: 7/28 + 2/28 = 9/28.\n2. 27/28 − 9/28 = 18/28, and that is **9/14**.\nYou would get the same if you took away 1/4 and then 1/14. Everything in the parentheses is taken away.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Take away a difference",
+      "text": "What is 27/28 − (1/4 − 1/14)?\n1. In the parentheses: 7/28 − 2/28 = 5/28.\n2. 27/28 − 5/28 = 22/28, and that is **11/14**.\nCompare it with example 2. Now less is taken away, so more is left.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: The wrong sign",
+      "text": "Tim should add 1/14 to a number, but he subtracts it by mistake and gets 3/4. What is the right answer?\n1. Undo the mistake: the number is 3/4 + 1/14.\n2. Now do what Tim should do: add 1/14 once more.\n3. So the right answer is 3/4 + 1/14 + 1/14 = 21/28 + 2/28 + 2/28 = **25/28**.\nOne step would only repair the mistake. The second step is the real task.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- Left to right, unless there are parentheses.\n- In ___ − 1/4 − 1/14 = 3/7 both numbers were taken away. To find the start, add both back.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Was more added or more taken away? Then the value must be greater or smaller than the first fraction.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- One common denominator for the whole line.\n- Parentheses first, then from left to right.\n- To undo a step, do the opposite.",
+      "kind": "sum"
     }
   ],
   "sets": [

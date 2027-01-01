@@ -5,130 +5,17 @@
 // find, what went wrong in a child's work, three and four fractions, parentheses, mixed numbers with a whole to rename,
 // estimates with the benchmarks 0, 1/2 and 1 and with whole numbers, and stories with one, two and three steps. Every
 // answer is in simplest form. 7.11.2, 7.12.2 and 7.12.3 have units: Metric (kilometers, meters, kilograms, liters) and US
-// (miles, yards, pounds, gallons, cups), each with its own numbers. Introductions write the operations in words and use
-// elevenths, thirteenths and their multiples, so no answer stands in them. A number is [numerator, denominator].
+// (miles, yards, pounds, gallons, cups), each with its own numbers. A number is [numerator, denominator].
 import { type GkChapter, int, pick, type Rnd, shuffled } from "../gk";
-import type { IntroPart, Level, Question } from "../course";
-import type { CountPic } from "../../render/art-count";
+import type { Level, Question } from "../course";
 import type { FBar } from "../../render/art-frac";
-import { by, C, form, type Gen, I, noBan, nq, Q6, re, type TCand, tq, vq, who } from "./shared";
+import { form, type Gen, nq, Q6, re, type TCand, tq, vq, who } from "./shared";
+import { builder } from "./build";
+import { EXTRA7, THIRD7 } from "./extra07";
+import { gt, pos, neg, fp, gcd, lcm, red, v, fr, mxn, S, U, mk, wp, lcd, sum, P, Mi, ex, eqS, parts, SF, FN, how, calc, ALL, BIG, MID, STR, LIFE, top, two, lt, line, like, red1, pair, bars, am, hr, lcdQ, errQ, type R, type T } from "./frac07";
+import { INTRO7, INTRO7_US } from "./intro07";
 
 let US = false;
-type R = [number, number];
-type T = [R, 1 | -1];
-const gcd = (a: number, b: number): number => (b ? gcd(b, a % b) : a);
-const lcm = (a: number, b: number) => (a / gcd(a, b)) * b;
-const red = ([t, n]: R): R => { const g = gcd(t, n); return [t / g, n / g]; };
-const v = (r: R) => r[0] / r[1];
-const fr = (t: number, n: number) => `${t}/${n}`;
-/** as it is: 19/12 → "1 7/12", 18/24 → "18/24", 24/12 → "2" */
-const mxn = (t: number, n: number) => { const w = Math.floor(t / n), r = t % n; return r ? (w ? `${w} ${r}/${n}` : `${r}/${n}`) : String(w); };
-/** in simplest form */
-const S = (r: R) => { const [t, n] = red(r); return mxn(t, n); };
-/** renamed with the denominator L */
-const U = (r: R, L: number) => mxn((r[0] * L) / r[1], L);
-const mk = (w: number, [t, n]: R): R => [w * n + t, n];
-const wp = (r: R) => Math.floor(r[0] / r[1]), fp = (r: R): R => [r[0] % r[1], r[1]];
-const lcd = (rs: R[]) => rs.reduce((l, r) => lcm(l, r[1]), 1);
-const sum = (ts: T[]): R => { const L = lcd(ts.map((t) => t[0])); return [ts.reduce((s, [r, g]) => s + (g * r[0] * L) / r[1], 0), L]; };
-const P = (...rs: R[]): T[] => rs.map((r): T => [r, 1]);
-const Mi = (a: R, ...rs: R[]): T[] => [[a, 1], ...rs.map((r): T => [r, -1])];
-const ex = (ts: T[], f: (r: R) => string = S) => ts.map(([r, g], i) => (i ? (g > 0 ? " + " : " − ") : "") + f(r)).join("");
-/** 9/12 = 3/4, or only 7/8 */
-const eqS = (t: number, L: number) => (S([t, L]) === fr(t, L) ? fr(t, L) : `${fr(t, L)} = ${S([t, L])}`);
-const parts = (k: number, L: number, what: string) => `${k} of the ${L} parts ${k === 1 ? "is" : "are"} ${what}. `;
-const SF = (rnd: Rnd) => form(rnd, " Write the answer in simplest form.", " Give the answer in simplest form.");
-const FN: Record<number, string> = { 2: "halves", 3: "thirds", 4: "fourths", 5: "fifths", 6: "sixths", 8: "eighths", 9: "ninths", 10: "tenths", 12: "twelfths" };
-
-/** the work: 6 1/4 − 3 5/6 = 6 3/12 − 3 10/12 = 5 15/12 − 3 10/12 = 2 5/12 */
-function how(ts: T[]): string {
-  const L = lcd(ts.map((t) => t[0])), s = sum(ts), st = [ex(ts), ex(ts, (r) => U(r, L))];
-  const W = ts.reduce((x, [r, g]) => x + g * wp(r), 0), F = ts.reduce((x, [r, g]) => x + (g * fp(r)[0] * L) / r[1], 0);
-  if (ts.length === 2 && ts[1][1] < 0 && F < 0) { const a = ts[0][0]; st.push(`${wp(a) > 1 ? `${wp(a) - 1} ` : ""}${fr(L + (fp(a)[0] * L) / a[1], L)} − ${U(ts[1][0], L)}`); }
-  if (ts.every(([, g]) => g > 0) && F > L) st.push(W ? `${W} ${fr(F, L)}` : fr(F, L));
-  if (ts.length === 3 && ts.some(([, g]) => g < 0)) { const p = sum(ts.slice(0, 2)); st.push(`${mxn((p[0] * L) / p[1], L)} ${ts[2][1] > 0 ? "+" : "−"} ${U(ts[2][0], L)}`); }
-  st.push(mxn(s[0], L), S(s));
-  return `${st.filter((x, i) => x !== st[i - 1]).join(" = ")}.`;
-}
-/** the slips of a sum or difference, the usual ones first, then near numbers */
-function slips(rnd: Rnd, ts: T[]): TCand[] {
-  const a = sum(ts), L = a[1], out: TCand[] = [], near: TCand[] = [], add = (l: TCand[], r: R, t: string) => { if (r[0] > 0 && r[1] > 0) l.push([S(r), t]); };
-  const W = ts.reduce((x, [r, g]) => x + g * wp(r), 0), fs = ts.map(([r]) => fp(r)), F = ts.reduce((x, [, g], i) => x + (g * fs[i][0] * L) / fs[i][1], 0);
-  const plus = ts.every(([, g]) => g > 0), two = ts.length === 2, unlike = new Set(fs.map((f) => f[1])).size > 1, tops = ts.reduce((x, [, g], i) => x + g * fs[i][0], 0);
-  if (plus) add(out, mk(W, [fs.reduce((x, f) => x + f[0], 0), fs.reduce((x, f) => x + (f[0] ? f[1] : 0), 0)]), "That adds the numerators and the denominators.");
-  if (two && !plus && fs[0][1] !== fs[1][1] && fs[0][0] !== fs[1][0] && fs[1][0] && fs[0][0]) add(out, mk(W, [Math.abs(fs[0][0] - fs[1][0]), Math.abs(fs[0][1] - fs[1][1])]), "That subtracts the numerators and the denominators.");
-  if (unlike && tops > 0 && fs.every((f) => f[0])) add(out, mk(W, [tops, L]), "That changes the denominators but not the numerators.");
-  if (two && !plus && F < 0) { add(out, mk(W, [-F, L]), "That takes the smaller fraction from the greater one."); add(out, [a[0] + L, L], "One whole was renamed, but it was not taken from the whole numbers."); }
-  if (two && !plus && F > 0 && W > 0) add(out, [a[0] - L, L], "That takes one whole too many.");
-  if (plus && F > L && W > 0) add(out, [a[0] - L, L], "The fractions make more than one whole, and that whole was left out.");
-  if (plus && F < L && W > 0) add(out, [a[0] + L, L], "That is one whole too many.");
-  if (two) add(out, sum([[ts[0][0], 1], [ts[1][0], ts[1][1] < 0 ? 1 : -1]]), plus ? "That subtracts instead of adding." : "That adds instead of subtracting.");
-  if (!two) {
-    ts.forEach(([r], i) => { if (i) add(out, sum(ts.filter((_, j) => j !== i)), `${S(r)} was left out.`); });
-    if (!plus) add(out, sum(ts.map(([r, g], i): T => [r, i === ts.length - 1 ? (g > 0 ? -1 : 1) : g])), `${S(ts[ts.length - 1][0])} was ${ts[ts.length - 1][1] > 0 ? "subtracted, not added" : "added, not subtracted"}.`);
-  }
-  add(near, [a[0] + 1, L], `That is ${fr(1, L)} too much.`); add(near, [a[0] - 1, L], `That is ${fr(1, L)} too little.`);
-  add(near, [a[0] + 2, L], `That is ${S([2, L])} too much.`); add(near, [a[0] + 3, L], `That is ${S([3, L])} too much.`);
-  return [...shuffled(rnd, out), ...near];
-}
-/** a question answered by adding and subtracting; `pre`: words before the work */
-const calc = (rnd: Rnd, level: Level, q: string, ts: T[], pre = "", extra: Partial<Question> = {}, first: TCand[] = []) =>
-  vq(level, q, S(sum(ts)), [...first, ...slips(rnd, ts)], pre + how(ts), extra);
-
-// ---- numbers ----
-type Kind = "mult" | "share" | "cop";
-const ALL = (dens: number[], lo: number, hi: number) => {
-  const o: Record<Kind, [number, number][]> = { mult: [], share: [], cop: [] };
-  for (const m of dens) for (const n of dens) if (m < n && lcm(m, n) >= lo && lcm(m, n) <= hi) o[n % m === 0 ? "mult" : gcd(m, n) === 1 ? "cop" : "share"].push([m, n]);
-  return o;
-};
-const D5 = [2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 14, 15, 16, 18, 20, 21, 24, 25, 30];
-/** calculations: least common denominators 14 to 60 */
-const BIG = ALL(D5, 14, 60);
-/** mixed numbers and several steps: 10 to 40 */
-const MID = ALL([2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 15, 16, 18, 20], 10, 40);
-/** strips: 6 to 12 */
-const STR = ALL([2, 3, 4, 5, 6, 8, 9, 10, 12], 6, 12);
-/** amounts in stories */
-const LIFE = ALL([2, 3, 4, 5, 6, 8, 10, 12], 4, 40);
-const top = (rnd: Rnd, n: number) => re(() => { const t = int(rnd, 1, n - 1); return gcd(t, n) === 1 ? t : undefined; });
-type W2 = [number, number];
-/** two numbers with unlike denominators and what they make, never a whole number; F: the fractions' sum or difference */
-const two = (rnd: Rnd, pool: Record<Kind, [number, number][]>, kinds: Kind[], op: 1 | -1, w1: W2 = [0, 0], w2: W2 = [0, 0], ok: (F: number, L: number) => boolean = () => true): [R, R] => re(() => {
-  const l = pool[pick(rnd, kinds.filter((k) => pool[k].length))], p = pick(rnd, l), [m, n] = rnd() < 0.5 ? p : [p[1], p[0]], L = lcm(m, n), a = top(rnd, m), b = top(rnd, n), F = (a * L) / m + (op * b * L) / n;
-  if (F % L === 0 || !ok(F, L)) return undefined;
-  const x = mk(int(rnd, w1[0], w1[1]), [a, m]), y = mk(int(rnd, w2[0], w2[1]), [b, n]); return op < 0 && v(x) - v(y) < (w1[1] > 1 ? 1 : 1e-9) ? undefined : [x, y];
-});
-const lt = (F: number, L: number) => F > 0 && F < L, gt = (F: number, L: number) => F > L, neg = (F: number) => F < 0, pos = (F: number) => F > 0;
-/** numbers for a line of + and −: distinct denominators, common one at most `hi`, every step and the answer above 0 */
-const line = (rnd: Rnd, sg: (1 | -1)[], hi: number, ws: W2[] = [], ok: (s: R, L: number) => boolean = () => true, dens = [2, 3, 4, 5, 6, 8, 9, 10, 12, 15, 18, 20]): R[] => re(() => {
-  const ds = shuffled(rnd, dens).slice(0, sg.length), L = ds.reduce(lcm, 1); if (L > hi) return undefined;
-  const rs = ds.map((d, i): R => mk(ws[i] ? int(rnd, ws[i][0], ws[i][1]) : 0, [top(rnd, d), d])), ts = rs.map((r, i): T => [r, sg[i]]);
-  for (let i = 1; i <= ts.length; i++) if (sum(ts.slice(0, i))[0] <= 0) return undefined;
-  const s = sum(ts); return s[0] % s[1] === 0 || !ok(s, L) ? undefined : rs;
-});
-const like = (rnd: Rnd, dens: number[], op: 1 | -1, w1: W2, w2: W2, ok: (F: number, n: number) => boolean): [R, R] => re(() => {
-  const n = pick(rnd, dens), a = top(rnd, n), b = top(rnd, n), F = a + op * b; if (F % n === 0 || !ok(F, n)) return undefined;
-  const x = mk(int(rnd, w1[0], w1[1]), [a, n]), y = mk(int(rnd, w2[0], w2[1]), [b, n]); return op < 0 && v(x) - v(y) < 1 / 3 ? undefined : [x, y];
-});
-const red1 = (F: number, n: number) => gcd(Math.abs(F), n) > 1;
-const pair = (rnd: Rnd): [string, string] => { const a = who(rnd); return [a, re(() => { const b = who(rnd); return b === a ? undefined : b; })]; };
-const bars = (...bs: FBar[]): { pic: CountPic } => ({ pic: { kind: "fbar", bars: bs } });
-/** 0.75 hour is "3/4 hour", 1.75 "1 3/4 hours" */
-const am = (r: R, u: string) => `${S(r)} ${u}${v(r) > 1 ? "s" : ""}`;
-const hr = (r: R) => am(r, "hour");
-/** renamed with the least common denominator: which one is it? */
-const lcdQ = (rnd: Rnd, level: Level, ts: T[]): Question => {
-  const L = lcd(ts.map((t) => t[0])), A = ex(ts, (r) => U(r, L)), i = re(() => { const i = int(rnd, 0, ts.length - 1); return ts[i][0][1] < L ? i : undefined; }), G = ts.map(([r, g]): T => [r, g]);
-  const raw = (r: R) => mxn(wp(r) * L + fp(r)[0], L), what = ts.every(([, g]) => g > 0) ? "sum" : "difference";
-  return tq(level, form(rnd, `Which ${what} shows ${ex(ts)} with the least common denominator?`, `Rename the fractions in ${ex(ts)} with their least common denominator. Which ${what} do you get?`), A,
-    [...shuffled(rnd, [[ex(ts, raw), "That changes the denominators but not the numerators."], [ts.map(([r, g], j) => (j ? (g > 0 ? " + " : " − ") : "") + (j === i ? raw(r) : U(r, L))).join(""), `The numerator of ${S(ts[i][0])} was not multiplied.`], [ex(G, (r) => U(r, 2 * L)), `${2 * L} is a common denominator, but not the least one.`]] as TCand[]),
-      [ts.map(([r, g], j) => (j ? (g > 0 ? " + " : " − ") : "") + (j === i ? mxn((r[0] * L) / r[1] + 1, L) : U(r, L))).join(""), `The numerator of ${S(ts[i][0])} is one too great.`]],
-    `The least common denominator is ${L}: ${ts.map(([r]) => `${S(r)} = ${U(r, L)}`).filter((x) => { const [p, q] = x.split(" = "); return p !== q; }).join(", ")}.`);
-};
-/** two children's answers and what is true of them */
-const errQ = (level: Level, q: string, list: [string, string][], right: string, why: string) => tq(level, q, right, list.filter(([o]) => o !== right).map(([o, r]): TCand => [o, `Then the answer would be ${r}.`]), why);
-
 // ======================= 7.1.1 estimate sums and differences with benchmarks =======================
 const BM: R[] = [[0, 1], [1, 2], [1, 1], [3, 2], [2, 1], [5, 2], [3, 1]];
 /** a fraction close to the benchmark h halves (h = 0, 1 or 2) */
@@ -670,34 +557,9 @@ const T7 = {
   y: Q6(yAdd, ySub, yThree, yMore, yPar, ySigns), w: Q6(wTrip, wCut, wHeavy, wStart, wGoal, wJoin), c: Q6(cAdd, cStart, cAdd2, cGone, cBothA, cBothS),
   m: Q6(mStart, mAdd, mMore, mLess, mEq2, mTwo), r: Q6(rAll, rNeed, rThree, rLeft, rBowl, rTwo), s: Q6(sThree, sCuts, sSide, sFlow, sBoth, sBack),
 };
-const IM: Record<keyof typeof T7, IntroPart[]> = {
-  es: I("Benchmarks: 0, one half and 1", "An estimate tells you about how much. Round each fraction to the closest benchmark: 0, one half or 1. If the numerator is very small, the fraction is close to 0: 2/23. If it is about half of the denominator, the fraction is close to one half: 11/23. If it is almost the denominator, the fraction is close to 1: 21/23. Then add or subtract the benchmarks. An estimate also shows mistakes: two fractions that are both more than one half make more than 1, and two that are both less make less than 1.", "21/23 plus 11/23 is about 1 and one half."),
-  eq: I("Equal fractions", "Multiply the numerator and the denominator by the same number, and the fraction stays equal: 3/17 times 2 at the top and the bottom is 6/34. Dividing both by the same number works too. For the simplest form, divide both by their greatest common factor. Adding the same number to both does not work. If you cannot get from one denominator to the other by multiplying, go through the simplest form: 6/34 is 3/17, and 3/17 is 9/51.", "6/34 and 9/51 are both 3/17 in simplest form."),
-  lc: I("The least common denominator", "To add or compare fractions, give them the same denominator. The least common denominator, LCD, is the smallest number that every denominator divides. For 22 and 33, count by 33: 33, 66. 22 divides 66, so the LCD is 66. The product of the denominators always works, but it is often not the least one, and every multiple of the LCD works too. Then rename: multiply each numerator by the same number as its denominator. 5/22 becomes 15/66 and 2/33 becomes 4/66.", "22 times 3 is 66, so 5 times 3 is 15: 15/66."),
-  ma: I("Strips with the same parts", "Two fractions with unlike denominators have parts of different sizes, so you cannot count them together. Cut both strips into the same small parts. For 1/2 and 3/7, use fourteenths: the first is 7 parts and the second is 6 parts, 13 parts together. The strip shows 13/14, and 1 part is white. If you know the whole shaded part and one color, take that color away to find the other. If the parts fill more than one strip, count the full strip as 1.", "7 fourteenths and 6 fourteenths are 13/14."),
-  af: I("Add unlike fractions", "First find the least common denominator. Then rename both fractions with it, multiplying each numerator too. Now add the numerators and keep the denominator. At the end write the sum in simplest form. For 3/11 and 5/22 the LCD is 22: 6/22 and 5/22 make 11 twenty-seconds, and that is one half. Never add the denominators: the size of the parts does not change. If the numerator is greater than the denominator, write a mixed number.", "7/11 and 13/22: 14/22 and 13/22 make 27/22, which is 1 5/22."),
-  sm: I("Take parts away", "To take one fraction from another, cut the strip into parts that fit both. For 6/7 minus 1/2, use fourteenths: 12 parts are shaded, and 7 of them are crossed out. 5 parts are left, 5/14. The shaded part and the crossed-out part are both fractions of the whole strip. If you know the start and what is left, their difference was taken away. If there are not enough parts in the last strip, cross out parts of a full strip too.", "12 fourteenths minus 7 fourteenths is 5/14."),
-  sf: I("Subtract unlike fractions", "Subtracting needs the same denominator too. Find the least common denominator, rename both fractions, subtract the numerators and keep the denominator. For 9/11 minus 5/22: 18/22 minus 5/22 is 13/22. Write the answer in simplest form. How much greater, how much more, how much was used: all of them ask for the difference. To check an answer, add it to the number you took away: you must get the first fraction back.", "13/22 and 5/22 make 18/22, which is 9/11."),
-  as: I("Find the missing fraction", "Adding and subtracting undo each other. A missing addend is the sum minus the other addend. A missing first number in a subtraction is found by adding back. A missing second number is the first number minus what is left. All the parts of one thing make 1. To test signs, look at the result: if it is smaller than the start, something was taken away.", "If n minus 3/11 is 5/22, then n is 6/22 and 5/22 together, one half."),
-  t3: I("Add more than two fractions", "Find one denominator that works for all of them. For 1/2, 2/11 and 3/22 it is 22: 11/22, 4/22 and 3/22 make 18/22, and that is 9/11. You can add in any order, so look first for fractions that make a whole: 5/13 and 8/13 are 1. If a sum must be a whole number and one fraction is missing, add the ones you know and take the sum away from the whole number. Count your addends at the end: no fraction may be left out.", "5/13, 2/11 and 8/13 make 1 2/11."),
-  a3: I("Three fractions, two signs", "Rename all three fractions with the same denominator. Then work from left to right: 1/2 plus 5/11 minus 3/22 is 11/22 and 10/22, minus 3/22, and that is 18/22, or 9/11. Parentheses come first: if a sum in parentheses is taken away, both of its numbers are taken away. If the first number is missing, go back from the end and add everything that was taken away. Watch each sign, it belongs to the number after it.", "21/22 minus the sum of 1/11 and 5/22 is 14/22, or 7/11."),
-  w3: I("Stories with three or four fractions", "Read what each fraction tells you. If the parts are put together, add them all with one common denominator. If the parts belong to one whole and the rest is asked, add them and take the sum away from 1. If there is a goal, take the sum away from the goal. For 3/11, 1/2 and 1/22 of a job: 6/22, 11/22 and 1/22 make 18/22, so 9/11 is done and 2/11 is left. Check that the answer makes sense in the story.", "3/22, 5/22 and 7/22 of an hour make 15/22 of an hour."),
-  em: I("Estimate with mixed numbers", "Look at the fraction. If it is close to 0, keep the whole number. If it is close to 1, go up to the next one: 4 21/23 is about 5. For the nearest half, a fraction close to one half stays one half: 4 11/23 is about 4 and a half. To find the whole numbers a sum is between, add the whole numbers and ask if the fractions together make more than 1. An estimate helps you see which answer can be right before you work it out.", "21 2/23 plus 4 21/23 is about 21 plus 5."),
-  ml: I("Add mixed numbers", "A mixed number is full strips and some parts of one more strip. With like denominators, add the whole numbers and add the parts. 2 5/22 and 1 7/22 are 3 wholes and 12 parts of twenty-seconds: 3 6/11 in simplest form. If the parts make more than one strip, trade them for a whole: 1 15/22 and 1 17/22 are 2 wholes and 32 parts. 22 of the parts make a whole, so it is 3 10/22, or 3 5/11. With three numbers do the same.", "32 parts of twenty-seconds are 1 whole and 10 parts."),
-  xa: I("Unlike mixed numbers: add", "Rename the fractions with their least common denominator first; the whole numbers stay the same. Then add the wholes and add the fractions. 2 8/11 and 3 13/22: the LCD is 22, so 2 16/22 and 3 13/22 are 5 wholes and 29/22. A fraction greater than 1 is not finished: 29/22 is 1 7/22, so the sum is 6 7/22. If something was taken away and you look for the start, add what was taken away to what is left.", "4 1/2 and 1 3/22 are 4 11/22 and 1 3/22: 5 7/11."),
-  ls: I("Subtract mixed numbers", "With like denominators, subtract the fractions and subtract the wholes. If the first fraction is too small, rename one whole. 3 5/22 minus 1 9/22: 5 parts are fewer than 9. One whole is 22 parts, so 3 5/22 is 2 27/22. Now 27 parts minus 9 parts is 18 parts, and 2 minus 1 is 1: 1 18/22, or 1 9/11. On the strips, cross out the parts of the last strip and then parts of a full strip. From a whole number, rename one whole first.", "4 minus 5/22 is 3 22/22 minus 5/22: 3 17/22."),
-  xs: I("Unlike mixed numbers: subtract", "First rename the fractions with their least common denominator. Then look: is the first fraction great enough? 5 3/22 minus 2 7/11: 7/11 is 14/22, and 3/22 is less. Rename one whole as 22/22: 5 3/22 is 4 25/22. Now subtract: 4 25/22 minus 2 14/22 is 2 11/22, 2 and a half. Do not turn the fractions around, and do not forget that one whole was used. Check by adding the answer and the number you took away.", "4 1/11 is 3 12/11, ready for subtracting 5/11."),
-  y: I("Add or subtract mixed numbers", "The first steps are always the same: rename the fractions with the least common denominator. When you add, turn a fraction greater than 1 into a whole. When you subtract, rename a whole if the first fraction is too small. With three numbers, go from left to right, but do parentheses first: 9 1/2 minus the sum of 2 3/11 and 1 5/22 is 9 1/2 minus 3 1/2. To find which signs fit, estimate with whole numbers first.", "2 3/11 is 2 6/22, and with 1 5/22 it is 3 and a half."),
-  w: I("Mixed numbers in stories", "Decide what happens in the story. Put together, or how much at the start: add. Cut off, used, left, heavier, lighter: subtract. Some stories have two steps: to find what is left to do, take each part away from the goal, or add the parts first. Then do the math: least common denominator, rename, add or subtract, simplest form. Estimate with whole numbers to see if your answer can be right: 7 2/11 minus 2 21/22 is about 7 minus 3.", "7 4/22 minus 2 21/22 is 6 26/22 minus 2 21/22: 4 5/22."),
-  c: I("Complete the sentence", "The blank can stand anywhere. If an addend is missing, subtract the addend you know from the sum. If the first number of a subtraction is missing, add. If the number that is taken away is missing, subtract what is left from the first number. If there is an operation on both sides of the equals sign, work out the side you know first; the other side must be equal to it. For a number minus 1 3/11 that is 2 5/22, add: 1 6/22 and 2 5/22 make 3 11/22, 3 and a half.", "Put the number in the blank and check both sides."),
-  m: I("Write an equation", "An equation tells the story with numbers, and n stands for the number you do not know. Put n where the unknown is in the story. Some at the start, then 2 5/22 used and 3/22 left: n minus 2 5/22 equals 3/22. If one has n more than another, the smaller number plus n equals the greater one. If two parts are used, add them in parentheses and take the sum away. Then solve it: here n is 2 5/22 and 3/22 together, 2 4/11.", "Longer means add, shorter or less means subtract."),
-  r: I("Fractions in the kitchen", "Recipes use fractions all the time. For everything together, add with a common denominator. For what is still missing, take what you have away from what you need. For what is left or what still fits, take all the parts away from the whole amount, one after the other. 1 3/11 and 2 5/22 of the same unit are 1 6/22 and 2 5/22, so 3 11/22, 3 and a half. From 5 of them, 1 and a half are left. Keep the unit in mind.", "3 1/22 minus 1/2 is 2 24/22 minus 11/22: 2 13/22."),
-  s: I("More than one step", "Plan first: what do you know, what is asked, which steps lead there? Parts of one amount are taken away one after the other. For the third side of a triangle, take both sides you know away from the perimeter. If one has more than another and both together are asked, first find the greater number, then add both. If the start is asked, go back from the end: add what was taken out and take away what was added. For all steps use one common denominator.", "6 9/22 and 2/11 more is 6 13/22; together they are 13."),
-};
-const usQuiz = (quiz: GkChapter["quiz"]): GkChapter["quiz"] => (rnd) => { US = true; try { return quiz(rnd); } finally { US = false; } };
+// the introductions are in intro07.ts, the extra hard and the levels' own third questions in extra07.ts
 let J = 0; // small strides: many questions here try numbers until they fit
-const CH = (id: string, k: keyof typeof T7): GkChapter => { J++; return C(id, IM[k], noBan(IM[k], by(J, T7[k]))); };
-const CU = (id: string, k: keyof typeof T7): GkChapter => { const c = CH(id, k); return { ...c, us: { intro: c.intro, quiz: C(id, c.intro, usQuiz(noBan(c.intro, by(J + 3, T7[k])))).quiz } }; };
+const { CH, CU } = builder({ T: T7, intro: INTRO7, introUS: INTRO7_US, extra: EXTRA7, third: THIRD7, stride: () => ++J, setUS: (on) => { US = on; } });
 export const CHAPTERS: GkChapter[] = [
   CH("7.1.1", "es"),
   CH("7.2.1", "eq"), CH("7.2.2", "lc"),

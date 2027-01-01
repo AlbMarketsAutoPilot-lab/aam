@@ -6,12 +6,47 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "The least common denominator",
-      "text": "To add or compare fractions, give them the same denominator. The least common denominator, LCD, is the smallest number that every denominator divides. For 22 and 33, count by 33: 33, 66. 22 divides 66, so the LCD is 66. The product of the denominators always works, but it is often not the least one, and every multiple of the LCD works too. Then rename: multiply each numerator by the same number as its denominator. 5/22 becomes 15/66 and 2/33 becomes 4/66."
+      "heading": "Why do we need a common denominator?",
+      "text": "You cannot add 3 apples and 2 cents and say \"5\". You need the same kind of thing. With fractions the denominator names the kind: thirds, fourths, tenths. Before you can add or compare fractions, give them the same denominator."
     },
     {
-      "heading": "Example",
-      "text": "22 times 3 is 66, so 5 times 3 is 15: 15/66."
+      "heading": "Common and least common",
+      "text": "A common denominator of two fractions is a number that both denominators divide. For 1/20 and 1/35 there are many: 140, 280, 420 and so on. The least of them is the **140**. We call it the least common denominator, or LCD. Small numbers are easier to work with."
+    },
+    {
+      "heading": "Example 1: Find the LCD",
+      "text": "What is the LCD of 3/20 and 4/35?\n1. Count by the greater denominator: 35, 70, 105, 140.\n2. Stop at the first number that 20 divides. 35, 70 and 105 do not work, but 140 is 20 × 7.\n3. The LCD is 140.\nMultiplying the two denominators always gives a common denominator, here 700. But often it is not the least one.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Write both fractions with the LCD",
+      "text": "1. 140 is 7 times 20, so multiply 3/20 by 7 at the top and the bottom: 21/140.\n2. 140 is 4 times 35, so multiply 4/35 by 4 at the top and the bottom: 16/140.\nNow both fractions have the same kind of parts. And you see at once that 3/20 is greater than 4/35.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Three fractions",
+      "text": "What is the LCD of 1/14, 1/21 and 1/6? Count by the greatest denominator: 21, 42. 14 divides 42, and so does 6. The LCD is **42**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: How much greater is the new numerator?",
+      "text": "In example 2 the new numerators are 21 and 16. Their difference is 5. You can find it only after you have renamed both fractions. The old numerators 3 and 4 do not help.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "- Change the numerator, too. 3/20 is not 3/140.\n- The greatest common factor is another number. It divides both denominators and is small. The LCD is at least as great as the greatest denominator.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Divide the LCD by each denominator. There must be no remainder.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Count by the greatest denominator until the others divide the number.\n- Multiply top and bottom by the same number.\n- The product of the denominators works, but may not be the least.",
+      "kind": "sum"
     }
   ],
   "sets": [
