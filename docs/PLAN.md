@@ -7,9 +7,8 @@ imported from commit `272ba37`. No sign-in, no server, no ads, no real-money pur
 - **All open:** every grade, Topic and chapter can be taken at any time. Age only suggests a starting grade.
 - **10 questions per chapter, from Grade 5 up** (Grades 5 to 8, Algebra 1, Algebra 2, Geometry): 3 easy (1 point), 3 medium (3), 3 hard (6),
   1 extra hard (10): 40 points.
-- **Kindergarten and Grades 1 to 4 keep just the 6 questions they already have** (owner, 1 Jan 2027): 2 easy, 2 medium, 2 hard. No 4 new questions
-  per chapter, and no rewriting of their texts in step 6. They do get the audit by reading, which fixes what it finds.
-  Not decided yet, ask the owner: whether their introductions are still to be rewritten long.
+- **Kindergarten and Grades 1 to 4 stay at 9 questions** (owner, 1 Jan 2027, replaces "6 questions"): the 6 of the maker and the automatic 3rd one
+  per level. No extra hard question. Their introductions are rewritten and they get the audit: `docs/STEP6.md`, "Kindergarten to Grade 4".
 - **Order of work** (owner, 1 Jan 2027): step 6 for Grade 5, then 6, 7, 8 and Algebra 1; then step 7, Algebra 2 and Geometry, also with 10 questions.
 - **Two more courses:** Algebra 2 and Geometry, from the owner's Topic lists.
 - **Longer texts:** the limit on sentences and letters is lifted (new font). Every existing text is rechecked for clear logic
@@ -69,7 +68,7 @@ A very full profile may need two codes. dgm's first design: `docs/prompts/MathMo
 | 5 | Celebrations and encouragement | done, approved 31 Dec 2026 |
 | 6 | Content, Grades 5 to 8 and Algebra 1, grade by grade: 4 more questions per chapter (a 3rd one per level and the extra hard one), new types where the 3rd question repeats, every text rechecked and every introduction rewritten long, in one pass | in work: Grade 5 Topics 1 to 5 approved (31 Dec 2026), Topics 6 to 17 written, tested and audited, merge when the last full test passes; then Grade 6; `docs/STEP6.md` |
 | 7 | Algebra 2 and Geometry, with 10 questions per chapter, too, and the audit (the owner sends the Topic lists) | |
-| 7b | Kindergarten to Grade 4: the audit by reading, and 6 questions per chapter in the app (today it asks 9 there). When: the owner has not said; proposed after step 7 | |
+| 7b | Kindergarten to Grade 4: new introductions and the audit; 9 questions, no extra hard one. Order: Grade 4, 3, 2, 1, Kindergarten | |
 | 8 | Pet | |
 | 9 | Settings and transfer | |
 | 10 | Android and Windows apps, final Teacher Approved check | |

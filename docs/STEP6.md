@@ -20,9 +20,17 @@ words, questions and introductions are still dgm's, except one sample extra hard
 8. **No limit on length** of introductions, questions and word problems: scrolling is fine. What counts: right for the age and strongly
    based on pedagogy.
 
-9. **Only Grades 5 to 8 and Algebra 1** (1 Jan 2027, replaces the older plan for the lower grades): Kindergarten and Grades 1 to 4 keep just the 6
-   questions they already have. Points 1 to 5 do not apply to them; the audit does ("Audit after each grade"). Order: Grades 5, 6, 7, 8,
-   Algebra 1; then step 7, Algebra 2 and Geometry, also with 10 questions per chapter.
+9. **Only Grades 5 to 8 and Algebra 1** (1 Jan 2027): in this order, then step 7, Algebra 2 and Geometry, also with 10 questions per chapter.
+   Points 1 to 5 do not apply to Kindergarten to Grade 4; they have their own, smaller plan, next section.
+
+## Kindergarten to Grade 4 (owner, 1 Jan 2027; after step 7)
+Order: Grade 4, 3, 2, 1, Kindergarten. No sample Topic first.
+- **9 questions stay as they are.** No extra hard question. Only in the audit, a 3rd question is replaced where the repetition is really dull;
+  only such new question types need a new checker.
+- **Every introduction is rewritten** as a lesson with a clear worked example. Words: Grades 3 and 4 about 250 to 350, Grade 2 about 150 to 250,
+  Grade 1 and Kindergarten about 80 to 150 with more pictures (a parent reads them aloud; introductions have no voice).
+- **US version** of the introduction for the 113 chapters of Grades 2 to 4 that have US questions (these exist already).
+- **After each grade:** the long check, every screen at 4 sizes, and the audit by reading.
 
 ## How much it is
 In step 6 only the rows g5 to alg1 count: 52 Topics, 939 chapters. The other rows are kept for information.
