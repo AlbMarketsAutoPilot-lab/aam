@@ -7,11 +7,70 @@
   "intro": [
     {
       "heading": "Put the number in for x",
-      "text": "An equation says that two sides are equal. The letter x stands for a number. A number beside x is multiplied by it: 40x means 40 times x. To see if a number satisfies the equation, put it in the place of x and work out the left side. Then work out the right side. If both sides are equal, the number is a solution. If they are not, it is no solution. Multiply before you add or subtract. If x is on both sides, put the same number in both places."
+      "text": "An equation says that two sides are equal. The letter x stands for a number. If the number makes both sides equal, we say: it satisfies the equation. Then it is a solution.",
+      "pic": {
+        "kind": "table",
+        "head": [
+          "x",
+          "20",
+          "30",
+          "40"
+        ],
+        "rows": [
+          [
+            "x + 35",
+            "55",
+            "65",
+            "75"
+          ],
+          [
+            "30x",
+            "600",
+            "900",
+            "1,200"
+          ]
+        ]
+      }
     },
     {
-      "heading": "Example",
-      "text": "Does x = 30 satisfy 40x + 500 = 1,700? 40 times 30 is 1,200, and 500 more is 1,700. Both sides are equal, so yes."
+      "heading": "Example 1: Is 40 a solution?",
+      "text": "x + 35 = 75. Put 40 in the place of x: 40 + 35 = 75. Both sides are 75. Yes!",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A number beside x",
+      "text": "30x means 30 × x. With x = 40 it is 30 × 40 = **1,200**. It is not 3,040, and it is not 70.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Two steps",
+      "text": "Does x = 40 satisfy 30x − 100 = 1,000? Multiply first: 1,200. Then subtract: 1,100. The right side is 1,000. So no.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: x on both sides",
+      "text": "Does x = 40 satisfy 30x = 20x + 400? Left: 1,200. Right: 800 + 400 = 1,200. Yes!",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Two equations, one x",
+      "text": "x = 40 satisfies both equations: 20x + 50 = n and 30x − m = n. The letter n is the same number in both. Which number is m?\n1. In the first equation you know everything but n: 20 × 40 + 50 = 850. So n is 850.\n2. Put it into the second one: 30 × 40 is 1,200. So 1,200 − m = 850.\n3. What do you take away? 1,200 − 850 = **350**. So m is 350.\nStart with the equation in which only one letter is missing.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Work out both sides to the end before you compare. Do not stop after the first step.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put all the numbers in: 800 + 50 = 850, and 1,200 − 350 = 850. Both are true.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- A number beside x is multiplied by x.\n- Multiply first, then add or subtract.\n- Both sides equal: it is a solution.",
+      "kind": "sum"
     }
   ],
   "sets": [

@@ -7,11 +7,64 @@
   "intro": [
     {
       "heading": "Farther left means less",
-      "text": "On a number line, a number is less than every number to its right. So every negative integer is less than 0, and less than every positive integer. Be careful with two negative integers: the one farther from 0 is farther left, so it is less. To put integers in order from least to greatest, begin with the negative ones, the farthest from 0 first. Then write 0, and then the positive ones as you know them. A lower temperature, a lower score, or a greater debt is a number farther to the left."
+      "text": "On a number line, every number is less than the numbers to its right.\n- Every negative integer is less than 0.\n- Every negative integer is less than every positive one.\n- Of two negative integers, the one farther from 0 is less.\nIn the picture, A is at −8 and B is at −3. A is farther left. So −8 < −3.",
+      "pic": {
+        "kind": "iline",
+        "lo": -10,
+        "hi": 10,
+        "st": 1,
+        "lab": 2,
+        "pts": [
+          [
+            -8,
+            "A"
+          ],
+          [
+            -3,
+            "B"
+          ]
+        ]
+      }
     },
     {
-      "heading": "Example",
-      "text": "−80 is less than −50, although 80 is greater than 50."
+      "heading": "Example 1: Think of the cold",
+      "text": "−60 degrees is much colder than −50 degrees. So −60 < −50, and you can also write −50 > −60. The open side of the sign looks at the greater number.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Put them in order",
+      "text": "70, −60, 0, −90, 50. From least to greatest:\n1. The negative ones first. The farthest from 0 comes first: −90, −60.\n2. Then 0.\n3. Then the positive ones: 50, 70.\nSo it is −90, −60, 0, 50, 70.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Where does it belong?",
+      "text": "Where does −75 belong in this row? −75 is greater than −90, but less than −60. So it goes between −90 and −60.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Count the integers between two numbers",
+      "text": "How many integers are greater than −51 and less than 61? There are 50 negative ones, 0, and 60 positive ones: 50 + 1 + 60 = **111**. Do not forget 0!",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: First find the numbers",
+      "text": "Town A has −50 degrees. Town B is 30 degrees colder than A. Town C is 70 degrees warmer than B. Which one is the warmest?\n1. Colder means down: B has −80 degrees.\n2. Warmer means up: from −80, go 70 up. C has −10 degrees.\n3. In order: −80, −50, −10. So C is the warmest, and B is the coldest.\nWrite each number down before you go on. C is compared with B, not with A.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "90 is greater than 60, but −90 is less than −60. With a minus sign, the order turns around.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Draw a short number line, and put a dot for each number. Read them from left to right.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Farther left, farther down, colder: less.\n- Negative, then 0, then positive.\n- Find all the numbers first, and then compare.",
+      "kind": "sum"
     }
   ],
   "sets": [

@@ -7,11 +7,54 @@
   "intro": [
     {
       "heading": "The whole is 100%",
-      "text": "Percent means out of 100. The whole picture is always 100%. If it is a big square of 100 small ones, each small square is 1%, and a full column is 10%. If a strip or a group has fewer parts, find out how much one part is: divide 100% by the number of equal parts. Then multiply by the parts you see. The part that is not colored is the rest up to 100%. If there are two whole pictures, there can be more than 100%. A percent does not have to be a whole number."
+      "text": "Percent means \"out of 100\". The whole picture is always 100%.\nIn the picture, the big square has 100 small ones. Each of them is 1%. A full column is 10%. 3 of them are blue, so 3% is blue, and 97% is white.",
+      "pic": {
+        "kind": "dgrid",
+        "n": 100,
+        "ks": [
+          3
+        ]
+      }
     },
     {
-      "heading": "Example",
-      "text": "A strip has 50 equal parts, and 1 part is blue. Each part is 2%, so 2% is blue and 98% is white."
+      "heading": "Example 1: A strip with 20 parts",
+      "text": "100% ÷ 20 = 5% for each part. If 13 parts are blue, it is 13 × 5 = 65, so 65%.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A group of 50",
+      "text": "7 of 50 apples are green. Each apple is 100% ÷ 50 = 2%. So 14% are green.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: More than 100%",
+      "text": "Two big squares can be 200%. If the first one is full, and 3 small squares of the second one are blue, then 103% is blue.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: How many more?",
+      "text": "80 squares should be blue, and 3 are blue now. 80 − 3 = 77 squares must turn blue.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A part of the white squares",
+      "text": "On another grid, 10 of 100 squares are blue. Somebody paints one sixth of the white squares blue. What percent is blue then?\n1. White squares: 100 − 10 = 90.\n2. One sixth of them: 90 ÷ 6 = 15 squares. They turn blue.\n3. Blue now: 10 + 15 = 25 squares. That is 25%.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "\"One sixth of the white squares\" is not one sixth of the grid. Ask each time: a part of what?",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "The blue part and the white part must make 100% together: 25 + 75 = 100.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- The whole is 100%.\n- One part: 100% divided by the number of parts.\n- Always ask: percent of what?",
+      "kind": "sum"
     }
   ],
   "sets": [

@@ -6,12 +6,67 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "First the rate for 1",
-      "text": "In most problems with rates, the unit rate is the key. Find the amount for 1 first. Then multiply it to get the amount for more hours, minutes, or things. If the total is known and the time is asked, divide the total by the unit rate. If a trip has two parts, work out each part with its own speed and its own time, and then add. If water runs in and out, or two people move toward each other, find out what changes in 1 minute or in 1 hour altogether. At the end, ask yourself if the answer makes sense."
+      "heading": "First the amount for 1",
+      "text": "In most stories with rates, one number is the key: the amount for 1 hour, 1 minute, or 1 thing. Find it first.\n- You know the time and want the way: multiply by the unit rate.\n- You know the way and want the time: divide by the unit rate.",
+      "pic": {
+        "kind": "rtab",
+        "heads": [
+          "Hours",
+          "Kilometers"
+        ],
+        "rows": [
+          [
+            1,
+            12,
+            13
+          ],
+          [
+            115,
+            1380,
+            1495
+          ]
+        ]
+      }
     },
     {
-      "heading": "Example",
-      "text": "A plane flies 1,600 kilometers in 2 hours, so 800 kilometers per hour. In 10 hours it flies 8,000 kilometers. A ship pump that moves 200 liters per minute needs 5 minutes for 1,000 liters."
+      "heading": "Example 1: More hours",
+      "text": "A ship goes 1380 kilometers in 12 hours. How far does it go in 13 hours?\n1 hour: 1380 ÷ 12 = 115. 13 hours: 13 × 115 = **1495** kilometers.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A trip with two parts",
+      "text": "Work out each part with its own speed. 11 hours at 120 kilometers per hour are 1320 kilometers. 10 hours at 20 kilometers per hour are 200 kilometers. Together: 1320 + 200 = **1520** kilometers.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: In and out",
+      "text": "Each minute 50 liters run into a tank, and 20 liters run out. So each minute the tank gets 30 liters more. For 600 liters it takes 600 ÷ 30 = **20** minutes.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Toward each other",
+      "text": "Two boats come toward each other at 20 and 30 kilometers per hour. Each hour they come 50 kilometers closer. From 700 kilometers apart, they meet after 14 hours.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Who catches whom?",
+      "text": "A ship leaves at 30 kilometers per hour. Five hours later, a faster ship follows it at 40 kilometers per hour. After how many hours does it catch up?\n1. How far ahead is the first ship? 5 × 30 = 150 kilometers.\n2. Both drive the same way. Each hour the second one comes 40 − 30 = 10 kilometers closer.\n3. 150 ÷ 10 = **15** hours.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The first ship does not stop and wait. So do not divide by 40. Divide by the 10 kilometers that the second one gains each hour.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Work out both ways. The first ship has gone 20 hours, the second one 15 hours. 20 × 30 and 15 × 40 are both 600. They meet!",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- First find the amount for 1.\n- Toward each other: add the speeds.\n- One behind the other: subtract the speeds.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -149,12 +204,67 @@
   "us": {
     "intro": [
       {
-        "heading": "First the rate for 1",
-        "text": "In most problems with rates, the unit rate is the key. Find the amount for 1 first. Then multiply it to get the amount for more hours, minutes, or things. If the total is known and the time is asked, divide the total by the unit rate. If a trip has two parts, work out each part with its own speed and its own time, and then add. If water runs in and out, or two people move toward each other, find out what changes in 1 minute or in 1 hour altogether. At the end, ask yourself if the answer makes sense."
+        "heading": "First the amount for 1",
+        "text": "In most stories with rates, one number is the key: the amount for 1 hour, 1 minute, or 1 thing. Find it first.\n- You know the time and want the way: multiply by the unit rate.\n- You know the way and want the time: divide by the unit rate.",
+        "pic": {
+          "kind": "rtab",
+          "heads": [
+            "Hours",
+            "Miles"
+          ],
+          "rows": [
+            [
+              1,
+              12,
+              13
+            ],
+            [
+              75,
+              900,
+              975
+            ]
+          ]
+        }
       },
       {
-        "heading": "Example",
-        "text": "A plane flies 1,600 miles in 2 hours, so 800 miles per hour. In 10 hours it flies 8,000 miles. A ship pump that moves 200 gallons per minute needs 5 minutes for 1,000 gallons."
+        "heading": "Example 1: More hours",
+        "text": "A ship goes 900 miles in 12 hours. How far does it go in 13 hours?\n1 hour: 900 ÷ 12 = 75. 13 hours: 13 × 75 = **975** miles.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: A trip with two parts",
+        "text": "Work out each part with its own speed. 11 hours at 70 miles per hour are 770 miles. 10 hours at 20 miles per hour are 200 miles. Together: 770 + 200 = **970** miles.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: In and out",
+        "text": "Each minute 50 gallons run into a tank, and 20 gallons run out. So each minute the tank gets 30 gallons more. For 600 gallons it takes 600 ÷ 30 = **20** minutes.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: Toward each other",
+        "text": "Two boats come toward each other at 20 and 30 miles per hour. Each hour they come 50 miles closer. From 700 miles apart, they meet after 14 hours.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: Who catches whom?",
+        "text": "A ship leaves at 20 miles per hour. Five hours later, a faster ship follows it at 30 miles per hour. After how many hours does it catch up?\n1. How far ahead is the first ship? 5 × 20 = 100 miles.\n2. Both drive the same way. Each hour the second one comes 30 − 20 = 10 miles closer.\n3. 100 ÷ 10 = **10** hours.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "The first ship does not stop and wait. So do not divide by 30. Divide by the 10 miles that the second one gains each hour.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Work out both ways. The first ship has gone 15 hours, the second one 10 hours. 15 × 20 and 10 × 30 are both 300. They meet!",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- First find the amount for 1.\n- Toward each other: add the speeds.\n- One behind the other: subtract the speeds.",
+        "kind": "sum"
       }
     ],
     "sets": [

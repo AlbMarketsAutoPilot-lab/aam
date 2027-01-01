@@ -7,11 +7,67 @@
   "intro": [
     {
       "heading": "Work out the power first",
-      "text": "To evaluate a power, multiply the base by itself as many times as the exponent tells. Go step by step, and count the factors. The base can be a fraction: then the numerator and the denominator are both repeated. It can be a decimal: then count the decimal places of all the factors. If there are other operations, work out the power first, then multiply or divide, then add or subtract. The exponent belongs only to the number just before it. Something that doubles again and again grows as a power of 2."
+      "text": "To evaluate a power, multiply step by step, and count the factors.\n15³ = 15 × 15 × 15. First 15 × 15 = 225. Then 225 × 15 = **3,375**."
     },
     {
-      "heading": "Example",
-      "text": "30³: 30 times 30 is 900, and 900 times 30 is 27,000."
+      "heading": "Example 1: Squared and cubed",
+      "text": "30² is \"30 squared\": 30 × 30 = 900. It is the area of a square with sides of 30. 30³ is \"30 cubed\": 30 × 30 × 30 = 27,000. It is the volume of a cube.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A fraction",
+      "text": "(2/15)² = 2/15 × 2/15 = **4/225**. The top and the bottom are both squared.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A decimal",
+      "text": "(0.15)² = 0.15 × 0.15 = **0.0225**. Two places and two places make four places.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Which comes first?",
+      "text": "100 + 2 × 15². First the power: 225. Then multiply: 450. Then add: **550**.\nWith parentheses, the inside comes first: (10 + 20)² = 30² = 900.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Are they equal?",
+      "text": "How much larger is (20 + 30)² than 20² + 30²?\n1. Inside the parentheses first: 20 + 30 = 50. Then 50² = 2,500.\n2. Without parentheses, square each number: 400 + 900 = 1,300.\n3. 2,500 − 1,300 = **1,200**.\nSo they are far from equal! Think of a square with sides of 50. It holds a square of 20 by 20 and a square of 30 by 30. But two rectangles of 20 by 30 are in it, too.",
+      "kind": "example",
+      "pic": {
+        "kind": "table",
+        "head": [
+          "",
+          "20",
+          "30"
+        ],
+        "rows": [
+          [
+            "20",
+            "400",
+            "600"
+          ],
+          [
+            "30",
+            "600",
+            "900"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Watch out",
+      "text": "15² is not 2 × 15. It is 15 × 15.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Is a power of a number larger than 1 larger than the number? It must be. Is a power of 2/15 smaller than 2/15? It must be, too.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Parentheses, then powers, then × and ÷, then + and −.\n- Count the factors while you multiply.\n- The square of a sum is not the sum of the squares.",
+      "kind": "sum"
     }
   ],
   "sets": [

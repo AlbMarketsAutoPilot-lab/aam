@@ -7,11 +7,59 @@
   "intro": [
     {
       "heading": "Numbers on both sides of 0",
-      "text": "Integers are the counting numbers, 0, and the negative numbers. On a number line going across, the positive integers are to the right of 0, and the negative integers are to the left. On a number line going up, positive is above 0 and negative is below. The minus sign tells the side, and the number tells how far from 0. Look at the numbers on the line first, because one mark can stand for more than 1. When you move from one side to the other, go to 0 first and then on. The distance between two points on different sides is the sum of their distances from 0."
+      "text": "Integers are 0, the numbers 1, 2, 3, and so on, and the same numbers with a minus sign.\n- On a line that goes across, the negative integers are to the left of 0.\n- On a line that goes up, they are below 0.\nThe sign tells the side. The number tells how far it is from 0. In the picture, A is at −9, and B is at 9.",
+      "pic": {
+        "kind": "iline",
+        "lo": -10,
+        "hi": 10,
+        "st": 1,
+        "lab": 2,
+        "pts": [
+          [
+            -9,
+            "A"
+          ],
+          [
+            9,
+            "B"
+          ]
+        ]
+      }
     },
     {
-      "heading": "Example",
-      "text": "From −30 go 50 units to the right: 30 of them take you to 0, and 20 more to 20."
+      "heading": "Example 1: Look at the marks first",
+      "text": "A line has the numbers 0, 40, and 80, with one mark between them. Then each mark is 20. Three marks to the left of 0 you are at −60.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Move on the line",
+      "text": "Start at −70, and go 90 to the right. It is 70 units to 0. Then 20 are left. You stop at **20**.\nStart at 30, and go 80 to the left. It is 30 units to 0, and then 50 more: **−50**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: How far apart?",
+      "text": "From −70 to 60: 70 units to 0, and 60 more. Together it is 70 + 60 = **130** units. On different sides of 0, you add. From −70 to −50 it is only 20 units: on the same side, you subtract.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Nearer to one point",
+      "text": "A is at −70, and B is at 50. C is between them, and it is 5 times as far from B as from A. Where is C?\n1. From A to B it is 70 + 50 = 120 units.\n2. C is 1 part from A and 5 parts from B. That makes 6 equal parts: 120 ÷ 6 = 20 units.\n3. Start at A, and go 20 units to the right: **−50**.\nMany people divide by 5. But there are 5 + 1 parts!",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A distance is never negative. But a place can be.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "From −50 to 50 it is 100 units. From −70 to −50 it is 20 units. 100 is 5 times 20. That is right.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Left or below: negative.\n- Go to 0 first, and then on.\n- Different sides of 0: add the distances.",
+      "kind": "sum"
     }
   ],
   "sets": [

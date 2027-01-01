@@ -7,11 +7,59 @@
   "intro": [
     {
       "heading": "Paint the fraction",
-      "text": "A grid of 100 squares shows fractions and percents at the same time. Each square is 1/100, and that is 1%. To show a fraction, cut the grid into as many equal groups as the denominator says, and paint as many of them as the numerator says. Count the painted squares: that is the percent. You can also multiply the numerator and the denominator by the same number until the denominator is 100. If the denominator is 200, divide both by 2. Sometimes the last square is only half painted. Then the percent ends in a half."
+      "text": "A grid of 100 squares shows fractions and percents at the same time. Each square is 1/100, and that is 1%.\nTo show a fraction, share the 100 squares into as many equal groups as the denominator says. Then paint as many groups as the numerator says.",
+      "pic": {
+        "kind": "dgrid",
+        "n": 100,
+        "ks": [
+          50
+        ]
+      }
     },
     {
-      "heading": "Example",
-      "text": "1/100 is 1 square, or 1%, and 99/100 is 99 squares, or 99%."
+      "heading": "Example 1: Half of the grid",
+      "text": "1/2 of 100 squares is 50 squares. So 1/2 = 50%. In the picture, 50 squares are blue.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: With a multiplication",
+      "text": "49/50: multiply both numbers by 2. 49/50 = 98/100. So it is 98%.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: From the grid to the fraction",
+      "text": "98 squares are blue. 98/100: divide both numbers by 2. The fraction is 49/50.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Half a square",
+      "text": "1/16 of 100 squares is 6.25 squares. So 1/16 = 6.25%. A percent can have decimals, too.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Two colors",
+      "text": "1/2 of the grid is blue, and 1/50 is green. Together: 50 + 2 = 52 squares. So 52% is painted, and 48% is not.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A part of the rest",
+      "text": "1/2 of the squares are blue. 7/10 of the other squares are green. The rest are white. What percent is white?\n1. Blue: 50 squares. So 50 other squares are left.\n2. Green: 7/10 of these 50. One tenth is 5 squares, so 7 tenths are 35 squares.\n3. White: 50 − 35 = 15 squares. That is 15%.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "7/10 of the other squares is 35 squares, not 70. Read what the fraction is a part of.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Add all the colors: 50 + 35 + 15 = 100. Nothing is missing, and nothing is there twice.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- 1 square is 1%.\n- Make the denominator 100.\n- A fraction of the rest: find the rest first.",
+      "kind": "sum"
     }
   ],
   "sets": [

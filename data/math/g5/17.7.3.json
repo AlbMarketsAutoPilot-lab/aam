@@ -6,12 +6,67 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Every column has the same ratio",
-      "text": "A ratio table has a row for each amount. All its columns show the same ratio. You get a new column if you multiply or divide both numbers of a column by the same number. You must not add the same number to both. To find a missing number, look at a column that is complete. By which number is the known amount multiplied? Multiply the other one by it too. If it does not work directly, go to the simplest form first and multiply from there. To check a column, see if it can be made from the simplest form."
+      "heading": "Every column, the same ratio",
+      "text": "A ratio table has one row for each thing. All its columns show the same ratio. In the picture, 11 stars go with 20 moons, 22 stars with 40 moons, and so on.\n- Multiply both numbers by the same number: you get a new column.\n- Divide both numbers by the same number: that is a new column, too.",
+      "pic": {
+        "kind": "rtab",
+        "heads": [
+          "Stars",
+          "Moons"
+        ],
+        "rows": [
+          [
+            11,
+            22,
+            33
+          ],
+          [
+            20,
+            40,
+            60
+          ]
+        ]
+      }
     },
     {
-      "heading": "Example",
-      "text": "100 lamps go with 300 candles. For 700 lamps multiply both by 7: that is 2,100 candles."
+      "heading": "Example 1: A missing number",
+      "text": "How many moons go with 110 stars? 110 is 10 times 11. So take 10 times 20, too: **200** moons.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: The simplest form",
+      "text": "A column has 60 and 80. Divide both by 20: the ratio is 3 to 4. Every column of the table gives the same simplest form.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Through the first column",
+      "text": "60 stars go with 80 moons. How many moons go with 300 stars? First go to 3 and 4. Then 300 is 100 times 3. So it is 100 times 4: **400** moons.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Two mixtures",
+      "text": "In a glass, 3 spoons of syrup go with 20 of water. In a cup, 2 go with 10. Which one is sweeter? Take the same water for both: 20. The glass has 3 spoons of syrup for it. The cup has 4. So the cup is sweeter.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Only the difference is known",
+      "text": "The ratio of stars to moons is 11 to 20. In one box there are 180 more moons than stars. How many stars are in this box?\n1. In the first column the difference is 20 − 11 = 9.\n2. All the columns are some times the first one. 180 ÷ 9 = 20, so it is 20 times.\n3. The stars: 20 × 11 = **220**. The moons: 20 × 20 = 400.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not add the same number to both rows. 11 and 20 become 21 and 30, and that is another ratio.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "400 − 220 = 180. That is the difference of the question.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Multiply or divide, never add.\n- All the columns have the same simplest form.\n- The difference grows in the same way: 2 times, 3 times, and so on.",
+      "kind": "sum"
     }
   ],
   "sets": [

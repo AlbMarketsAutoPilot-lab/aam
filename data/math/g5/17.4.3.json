@@ -6,12 +6,71 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Go backward from a power",
-      "text": "Sometimes you know the value of a power, but not its exponent or its base. Here a letter n stands for the missing number. If the exponent is missing, divide by the base again and again until you come to 1, and count the steps. If the base is missing, try numbers: is the value too small or too large? If there is another factor in front, divide by it first. If the two bases are different, write the greater one as a power of the smaller one, and count all the factors."
+      "heading": "Go back from a power",
+      "text": "Sometimes you know the value of a power, but not its exponent, or not its base. The letter n stands for the missing number.",
+      "pic": {
+        "kind": "table",
+        "head": [
+          "Divide by 13",
+          "2,197",
+          "169",
+          "13"
+        ],
+        "rows": [
+          [
+            "Result",
+            "169",
+            "13",
+            "1"
+          ],
+          [
+            "Step",
+            "1",
+            "2",
+            "3"
+          ]
+        ]
+      }
     },
     {
-      "heading": "Example",
-      "text": "n is missing in 20ⁿ = 8,000. Dividing by 20 gives 400, then 20, then 1. That is 3 steps, so n is 3."
+      "heading": "Example 1: The exponent is missing",
+      "text": "13ⁿ = 2,197. Divide by 13 again and again: 2,197 ÷ 13 = 169, 169 ÷ 13 = 13, 13 ÷ 13 = 1. That is 3 times. So n is 3.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: The base is missing",
+      "text": "n² = 2,500. Which number times itself is 2,500? 40 × 40 = 1,600 is too small, and 60 × 60 = 3,600 is too large. 50 × 50 is right. So n is **50**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Two bases, one value",
+      "text": "25ⁿ and 5 as a base: 25 = 5 × 5. So 25³ has 3 times 2 factors of 5. It is 5⁶.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Something stands in front",
+      "text": "13 × 20ⁿ = 5,200. First divide by 13: 400. Then 400 = 20 × 20. So n is 2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Two things to undo",
+      "text": "11 × 20ⁿ + 50 = 88,050. Which number is n?\n1. The last step was adding 50. Undo it first: 88,050 − 50 = 88,000.\n2. Before that, the power was multiplied by 11. Undo it: 88,000 ÷ 11 = 8,000.\n3. Now only the power is left: 20ⁿ = 8,000. And 20 × 20 × 20 = 8,000.\n4. So n is 3.\nIt is like taking off your shoes and your socks. The last thing that you put on comes off first.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "8,000 is the power, not the exponent. And 8,000 ÷ 20 = 400 is not the exponent either. Count how many times 20 is a factor.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put 3 in for n, and work it out again: 11 × 8,000 = 88,000, and 88,000 + 50 = 88,050.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Missing exponent: count the factors.\n- Missing base: try numbers.\n- Undo the last step first.",
+      "kind": "sum"
     }
   ],
   "sets": [

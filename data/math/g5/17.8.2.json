@@ -6,12 +6,56 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Percents you should know",
-      "text": "Some percents are easy, because they cut a strip into a few equal parts. 50% is one half, 25% is one fourth, 20% is one fifth, and 10% is one tenth. One third is a little more than 33%: it is exactly 33 and one third percent. The strip has two rows of numbers: percents above, amounts below. To find a percent of an amount, find one part first and take it as many times as you need. If you know the amount of some parts, divide to find one part, and then find all of them. More than 100% is more than the whole."
+      "heading": "Percents that are easy to see",
+      "text": "Some percents cut a strip into a few equal parts.\n- 50%: 2 parts\n- 33 1/3%: 3 parts\n- 25%: 4 parts\n- 20%: 5 parts\n- 10%: 10 parts\nThe percents stand above the strip, and the amounts stand below. The whole strip is always 100%.",
+      "pic": {
+        "kind": "pstrip",
+        "n": 4,
+        "k": 3,
+        "pct": "75%",
+        "part": 3000,
+        "whole": 4000
+      }
     },
     {
-      "heading": "Example",
-      "text": "One tenth of 5,000 is 500. So 10% of 5,000 is 500."
+      "heading": "Example 1: Find the part",
+      "text": "75% of 4,000. 25% is one of 4 parts: 4,000 ÷ 4 = 1,000. So 75% is 3 parts: **3,000**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Find the whole",
+      "text": "60% of a number is 3,000. That is 3 of 5 parts, so one part is 1,000. The whole is 5 parts: **5,000**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Thirds",
+      "text": "66 2/3% of 6,000 is 2 of 3 parts: 2 × 2,000 = **4,000**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: More than 100%",
+      "text": "120% of 5,000: the whole is 5,000. One more part of 20% is 1,000. Together it is 6,000.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: From one percent to another",
+      "text": "75% of a number is 6,000. How much is 10% of the same number?\n1. 75% is 3 of 4 parts. One part: 6,000 ÷ 3 = 2,000.\n2. The whole number: 4 × 2,000 = **8,000**.\n3. Now a new strip with 10 parts: 8,000 ÷ 10 = **800**.\nThe question does not ask for the whole number. But you need it on your way: first back to 100%, then on to the other percent.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not take 10% of 6,000. That would be 10% of the part, not of the number.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "10% of 8,000 is 800. 75% of 8,000 is 6,000. Both fit the same number.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Percent to parts: how many equal parts, and how many of them?\n- One part first.\n- Go over 100% when you need another percent.",
+      "kind": "sum"
     }
   ],
   "sets": [

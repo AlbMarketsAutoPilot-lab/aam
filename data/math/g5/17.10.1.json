@@ -7,11 +7,54 @@
   "intro": [
     {
       "heading": "From a slanted shape to a rectangle",
-      "text": "A parallelogram has two pairs of parallel sides. Cut off a triangle at one side with a cut straight up, and move it to the other side. You get a rectangle with the same base, the same height, and the same area. So the area of a parallelogram is base times height. The height goes straight up from the base and makes a right angle with it. It is not the slanted side: that one is longer. Two parallelograms with equal bases and equal heights have equal areas, even if one leans more than the other."
+      "text": "Cut off a triangle on one side of a parallelogram, with a cut that goes straight up. Move the triangle to the other side. Now you have a rectangle.\nThe base is the same, the height is the same, and nothing was lost. So the area is the same, too: base times height.",
+      "pic": {
+        "kind": "para",
+        "b": 9,
+        "h": 4,
+        "grid": 2,
+        "cut": true
+      }
     },
     {
-      "heading": "Example",
-      "text": "A parallelogram with base 100 units and height 30 units covers 3,000 square units, just like a rectangle of 100 by 30 units."
+      "heading": "Example 1: In the picture",
+      "text": "The base is 9 units, and the height is 4 units. The area is 9 × 4 = **36** square units.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Which one is the height?",
+      "text": "A parallelogram has a base of 40, slanted sides of 30, and a height of 25. The height goes straight up from the base and makes a right angle with it. The area is 40 × 25 = **1,000**. The 30 is not needed.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Push it over",
+      "text": "Push the top of a rectangle to the side. The sides stay as long as they were, but the shape gets lower. So the area gets smaller.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Half of it",
+      "text": "A line from corner to corner cuts a parallelogram into 2 equal triangles. Each has half of the area. With an area of 1,000, each triangle has 500.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The base is some times the height",
+      "text": "The area of a parallelogram is 2,800 square units. Its base is 7 times as long as its height. How long is the base?\n1. Write the base with the height: base = 7 × height.\n2. So the area is 7 × height × height.\n3. Divide by 7: 2,800 ÷ 7 = 400. So height × height = 400.\n4. Which number times itself is 400? 20 × 20 = 400. The height is 20.\n5. The base: 7 × 20 = **140** units.\nThink of 7 equal squares in a row. Each of them has 400 square units.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not stop at 400. It is the area of one of the squares, not a length.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "140 × 20 = 2,800. That is the area of the question.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Cut, move, and you have a rectangle.\n- Area = base × height.\n- Height and base make a right angle.",
+      "kind": "sum"
     }
   ],
   "sets": [

@@ -6,12 +6,60 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "How many fit, or how much each",
-      "text": "A division can ask how many parts of one size fit into a number. On a number line, start at 0 and make equal hops until you reach the number. Then count the hops, not the small parts. If the last hop does not fit, see which part of a hop is left: compare it with one hop, not with one whole. A division can also share a fraction. If its parts can be shared, share them: their size stays the same. If not, cut the whole into rows as well. Then the parts get smaller, and you count all the small parts of the whole."
+      "heading": "How many fit, or how much each?",
+      "text": "A division with a fraction can ask two things.\n- 5 ÷ 1/2: how many halves fit into 5?\n- 1/2 ÷ 5: how much does each one get when 5 share a half?"
     },
     {
-      "heading": "Example",
-      "text": "How many times does 10/11 fit into 10? The line has 110 parts of 1/11, and each hop takes 10 of them, so 11 hops."
+      "heading": "Example 1: Hops on a number line",
+      "text": "How many hops of 5/6 fit into 5? Start at 0, and hop 5/6 each time. Look at the picture: 6 hops reach 5. So 5 ÷ 5/6 = **6**.\nCount the hops, not the small parts.",
+      "kind": "example",
+      "pic": {
+        "kind": "fline",
+        "n": 6,
+        "to": 5,
+        "hops": 6,
+        "step": 5
+      }
+    },
+    {
+      "heading": "Example 2: Why does it work?",
+      "text": "5 wholes are 30 sixths. One hop takes 5 sixths. 30 ÷ 5 = 6 hops.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Share the parts",
+      "text": "6/7 of a strip is blue. 3 people share it. 6 parts ÷ 3 = 2 parts for each. So 6/7 ÷ 3 = **2/7**. The size of a part does not change.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Cut smaller parts",
+      "text": "1/2 ÷ 5: one part cannot be shared by 5. So cut it into 5 smaller ones. Each of them is 1/10 of the whole.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The last hop does not fit",
+      "text": "How many pieces of 2/3 fit into 3? 3 wholes are 9 thirds. 9 ÷ 2 = 4, and 1 third is left over. It is half of a piece. So it is 4 1/2 pieces.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Two frogs",
+      "text": "A path is 10 units long. One frog hops 5/6 of a unit, the other one 2/6. How many more hops does the second one need?\n1. The path has 60 sixths.\n2. First frog: 60 ÷ 5 = 12 hops.\n3. Second frog: 60 ÷ 2 = 30 hops.\n4. 30 − 12 = **18** hops more.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Short hops need more of them, not fewer. When you divide by a smaller number, the answer is larger.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Multiply the number of hops by the size of one hop. Do you come to the end of the path?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- A whole number ÷ a fraction: how many fit?\n- A fraction ÷ a whole number: how much for each?\n- Write both with the same small parts, and count.",
+      "kind": "sum"
     }
   ],
   "sets": [

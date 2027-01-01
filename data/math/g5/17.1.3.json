@@ -6,12 +6,55 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Two numbers with the product 1",
-      "text": "Two numbers are reciprocals if their product is 1. To find the reciprocal of a fraction, turn it around: the numerator and the denominator change places. A whole number can be written with the denominator 1, so its reciprocal is a unit fraction. Write a mixed number as one fraction first, and a decimal as a fraction with 10 or 100 below. Then turn it around. The reciprocal of a number less than 1 is greater than 1, and the other way around. Do not mix it up with the number that you add to get 1. The number 0 has no reciprocal."
+      "heading": "Two numbers that make 1",
+      "text": "Two numbers are reciprocals when their product is 1. To find the reciprocal of a fraction, turn it around.\n- 3/16 and 16/3: 3/16 × 16/3 = 48/48, and that is 1.",
+      "pic": {
+        "kind": "fline",
+        "n": 3,
+        "to": 2,
+        "hops": 2,
+        "step": 3
+      }
     },
     {
-      "heading": "Example",
-      "text": "The reciprocal of 17/40 is 40/17, and the reciprocal of 95 is 1/95."
+      "heading": "Example 1: A whole number",
+      "text": "70 is 70/1. Turned around: **1/70**. And the reciprocal of 1/70 is 70 again.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A mixed number",
+      "text": "First write 3 1/7 as one fraction: 3 wholes are 21 sevenths, and one more makes 22/7. Turned around: **7/22**. Do not turn only the 1/7 around!",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A decimal",
+      "text": "0.03 is 3/100. Turned around: **100/3**. And 0.5 is 1/2, so its reciprocal is 2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Large and small",
+      "text": "If a number is larger than 1, its reciprocal is less than 1. The other way around it is the same. Only 1 is its own reciprocal. And 0 has none, because 0 times a number is never 1.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The number and its reciprocal",
+      "text": "When you multiply a number by 3/16, you get 1. How much larger is the number than 3/16?\n1. The product is 1. So the number is the reciprocal of 3/16: it is 16/3.\n2. Subtract. Write both with the denominator 48: 16/3 = 256/48, and 3/16 = 9/48.\n3. 256/48 − 9/48 = **247/48**. That is 5 7/48.\nThe first step is hidden in the sentence \"you get 1\".",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A reciprocal is not the number that you add to get 1. For 3/16 that would be 13/16.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Multiply the two numbers. The top and the bottom must be the same, so the product is 1.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Product 1: reciprocals.\n- Write the number as one fraction, and then turn it around.\n- Large numbers have small reciprocals.",
+      "kind": "sum"
     }
   ],
   "sets": [

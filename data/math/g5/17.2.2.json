@@ -7,11 +7,64 @@
   "intro": [
     {
       "heading": "The same distance, the other side",
-      "text": "Two integers are opposites if they are equally far from 0, on different sides. The opposite of a positive number is negative, and the opposite of a negative number is positive. The minus sign can be read as \"the opposite of\". So a minus sign before a negative number brings you back to the positive one. 0 is its own opposite. In real life, opposites are changes that undo each other, such as up and down. The distance from a number to its opposite is two times its distance from 0."
+      "text": "Two integers are opposites when they are equally far from 0, but on different sides. The opposite of 150 is **−150**, and the opposite of −150 is 150. 0 is its own opposite.",
+      "pic": {
+        "kind": "iline",
+        "lo": -10,
+        "hi": 10,
+        "st": 1,
+        "lab": 2,
+        "pts": [
+          [
+            -10,
+            "A"
+          ],
+          [
+            10,
+            "B"
+          ]
+        ]
+      }
     },
     {
-      "heading": "Example",
-      "text": "The opposite of −100 is 100. They are 200 units apart, with 0 in the middle."
+      "heading": "Example 1: A minus sign means \"the opposite of\"",
+      "text": "−(−150) means the opposite of −150. That is 150. With one more minus sign you go over to the other side again.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Opposites in real life",
+      "text": "- 150 dollars earned and 150 dollars spent\n- 70 steps forward and 70 steps back\n- 10 floors up and 10 floors down\nWhen you do both, you are back where you were.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: How far is it?",
+      "text": "How far is −150 from its opposite? 150 units to 0, and 150 more: **300** units. The way is twice as long as the way to 0.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Go from the opposite",
+      "text": "Start at the opposite of 70, and go 100 units to the right. The opposite is −70. 70 units bring you to 0, and 30 are left. You stop at 30.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Only the distance is known",
+      "text": "Two opposite integers are 180 units apart. Start at the negative one, and go 200 units to the right. Where are you?\n1. 0 is exactly in the middle. So each one is 180 ÷ 2 = 90 units from 0.\n2. They are −90 and 90. The negative one is −90.\n3. 200 to the right: 90 units to 0, and then 110 more. You are at **110**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The opposite is not the reciprocal. The opposite of 150 is −150. The reciprocal of 150 is 1/150.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put your finger on 0. Are both numbers equally far away, on different sides?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Opposites: same distance, other side.\n- Two minus signs bring you back.\n- The two are twice as far apart as each one is from 0.",
+      "kind": "sum"
     }
   ],
   "sets": [

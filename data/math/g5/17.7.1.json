@@ -6,12 +6,67 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "How much for 1",
-      "text": "A rate compares two amounts with different units, such as kilometers and hours, or dollars and pens. A unit rate tells the amount for 1: for 1 hour, for 1 pen, for 1 minute. The word per means for each one. To find a unit rate, divide the first amount by the second. Every rate has two unit rates: the kilometers for 1 hour, or the time for 1 kilometer. Read which one is asked. Unit rates help you compare: the lowest price for 1 thing is the best offer, even if another pack costs less in all. An hour has 60 minutes, so see how many times the minutes fit into it."
+      "heading": "How much for 1?",
+      "text": "A rate compares two amounts with different units: kilometers and hours, or dollars and kilograms. A unit rate tells the amount for 1. The word \"per\" means \"for each\".\n- 120 kilometers per hour: 120 kilometers in 1 hour.\n- $4 per kilogram: $4 for 1 kilogram.\nTo find the unit rate, divide by the number that should become 1."
     },
     {
-      "heading": "Example",
-      "text": "A plane flies 1,600 kilometers in 2 hours. Its unit rate is 800 kilometers per hour."
+      "heading": "Example 1: A speed",
+      "text": "A ship goes 1320 kilometers in 11 hours. In 1 hour it goes 1320 ÷ 11 = **120** kilometers.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A price",
+      "text": "11 cards cost $13.20. One card costs 13.20 ÷ 11 = **1.20** dollars.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Two unit rates",
+      "text": "Someone walks 1 kilometer in 12 minutes. That is 12 minutes per kilometer. And in 1 hour? 60 ÷ 12 = 5, so it is 5 kilometers per hour. Read which one is asked!",
+      "kind": "example",
+      "pic": {
+        "kind": "rtab",
+        "heads": [
+          "Hours",
+          "Kilometers"
+        ],
+        "rows": [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            5,
+            10,
+            15
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 4: The best offer",
+      "text": "Shop A sells 20 cards for $22. Shop B sells 30 cards for $36. Which one is cheaper?\nShop A: 22 ÷ 20 = 1.10. Shop B: 36 ÷ 30 = 1.20. One card is cheaper in Shop A.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Hours and minutes",
+      "text": "A boat goes 150 kilometers in 1 hour and 12 minutes. How far does it go in 1 hour?\n1. 1 hour and 12 minutes do not make a whole number of hours. Look for a small piece that fits into both: 12 minutes.\n2. 1 hour is 5 times 12 minutes. So 1 hour and 12 minutes are 6 times 12 minutes.\n3. In 12 minutes: 150 ÷ 6 = 25 kilometers.\n4. In 1 hour: 5 × 25 = **125** kilometers.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "12 minutes are not 0.12 hours. An hour has 60 minutes, not 100.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Go back: multiply your unit rate by the number of hours or things. Do you get the amount from the question?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- \"Per\" means \"for 1\".\n- Divide to find the unit rate.\n- With hours and minutes, find a piece that fits into both.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -149,12 +204,67 @@
   "us": {
     "intro": [
       {
-        "heading": "How much for 1",
-        "text": "A rate compares two amounts with different units, such as miles and hours, or dollars and pens. A unit rate tells the amount for 1: for 1 hour, for 1 pen, for 1 minute. The word per means for each one. To find a unit rate, divide the first amount by the second. Every rate has two unit rates: the miles for 1 hour, or the time for 1 mile. Read which one is asked. Unit rates help you compare: the lowest price for 1 thing is the best offer, even if another pack costs less in all. An hour has 60 minutes, so see how many times the minutes fit into it."
+        "heading": "How much for 1?",
+        "text": "A rate compares two amounts with different units: miles and hours, or dollars and pounds. A unit rate tells the amount for 1. The word \"per\" means \"for each\".\n- 70 miles per hour: 70 miles in 1 hour.\n- $4 per pound: $4 for 1 pound.\nTo find the unit rate, divide by the number that should become 1."
       },
       {
-        "heading": "Example",
-        "text": "A plane flies 1,600 miles in 2 hours. Its unit rate is 800 miles per hour."
+        "heading": "Example 1: A speed",
+        "text": "A ship goes 770 miles in 11 hours. In 1 hour it goes 770 ÷ 11 = **70** miles.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: A price",
+        "text": "11 cards cost $13.20. One card costs 13.20 ÷ 11 = **1.20** dollars.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: Two unit rates",
+        "text": "Someone walks 1 mile in 12 minutes. That is 12 minutes per mile. And in 1 hour? 60 ÷ 12 = 5, so it is 5 miles per hour. Read which one is asked!",
+        "kind": "example",
+        "pic": {
+          "kind": "rtab",
+          "heads": [
+            "Hours",
+            "Miles"
+          ],
+          "rows": [
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              5,
+              10,
+              15
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Example 4: The best offer",
+        "text": "Shop A sells 20 cards for $22. Shop B sells 30 cards for $36. Which one is cheaper?\nShop A: 22 ÷ 20 = 1.10. Shop B: 36 ÷ 30 = 1.20. One card is cheaper in Shop A.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: Hours and minutes",
+        "text": "A boat goes 90 miles in 1 hour and 12 minutes. How far does it go in 1 hour?\n1. 1 hour and 12 minutes do not make a whole number of hours. Look for a small piece that fits into both: 12 minutes.\n2. 1 hour is 5 times 12 minutes. So 1 hour and 12 minutes are 6 times 12 minutes.\n3. In 12 minutes: 90 ÷ 6 = 15 miles.\n4. In 1 hour: 5 × 15 = **75** miles.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "12 minutes are not 0.12 hours. An hour has 60 minutes, not 100.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Go back: multiply your unit rate by the number of hours or things. Do you get the amount from the question?",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- \"Per\" means \"for 1\".\n- Divide to find the unit rate.\n- With hours and minutes, find a piece that fits into both.",
+        "kind": "sum"
       }
     ],
     "sets": [

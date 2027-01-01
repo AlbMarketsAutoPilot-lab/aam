@@ -7,11 +7,64 @@
   "intro": [
     {
       "heading": "Find the solution",
-      "text": "The solution of an equation is the number that makes it true. You can find it in two ways. You can try the numbers: put each one in for x, and see if both sides are equal. Or you can go backward with the opposite operation: subtract what was added, add what was subtracted, divide by a number that multiplies x, and multiply by a number that divides it. If there are two steps, undo the last one first. In the end, always put your number in for x to check it. A solution can also be a fraction or a decimal."
+      "text": "The solution is the number that makes the equation true. There are two ways to find it.\n- Try numbers: put each one in, and see if both sides are equal.\n- Go back: undo what was done to x.\nTo undo + use −. To undo − use +. To undo × use ÷. To undo ÷ use ×.",
+      "pic": {
+        "kind": "table",
+        "head": [
+          "Equation",
+          "Undo it"
+        ],
+        "rows": [
+          [
+            "x + 350 = 900",
+            "− 350"
+          ],
+          [
+            "x ÷ 30 = 20",
+            "× 30"
+          ]
+        ]
+      }
     },
     {
-      "heading": "Example",
-      "text": "In 50x + 700 = 2,700, take away 700 first. Then 50x is 2,000, so x is 40."
+      "heading": "Example 1: One step",
+      "text": "x + 350 = 900. Undo the + 350: 900 − 350 = **550**. So x is 550.\nx ÷ 30 = 20. Undo the ÷ 30: 20 × 30 = **600**. So x is 600.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Decimals",
+      "text": "x + 20.5 = 50.75. Undo it: 50.75 − 20.5 = **30.25**. Write the points one under the other.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Fractions",
+      "text": "x − 2/15 = 11/15. Undo it: 11/15 + 2/15 = **13/15**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Two steps",
+      "text": "20x + 300 = 900. The last step was + 300. Undo it first: 600. Then undo × 20: 600 ÷ 20 = 30. So x is 30.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The same x in two equations",
+      "text": "20x + 100 = 1,100 and 3x + y = 200. The number x is the same in both. Which number is y?\n1. Only the first equation has one letter. Start there: 1,100 − 100 = 1,000, and 1,000 ÷ 20 = 50. So x is 50.\n2. Put 50 into the second one: 3 × 50 = 150. So 150 + y = 200.\n3. y = 200 − 150 = 50. Here y is 50, too. That can happen!",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "y is not x. When you have found x, read the question once more. Is that the number you need?",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put both numbers in: 20 × 50 + 100 = 1,100, and 150 + 50 = 200. Both equations are true.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Undo the steps, the last one first.\n- Use the opposite operation.\n- Put your number in, and see if it is right.",
+      "kind": "sum"
     }
   ],
   "sets": [

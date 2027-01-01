@@ -7,11 +7,64 @@
   "intro": [
     {
       "heading": "Four quadrants",
-      "text": "The two axes go on past 0, so they cut the plane into four quadrants. The first number of an ordered pair tells how far to go right, or left if it is negative. The second tells how far to go up, or down if it is negative. Quadrant I is at the top right. Then count on against the clock: II is at the top left, III at the bottom left, and IV at the bottom right. A point can also lie between the grid lines, at a decimal. If an axis is a mirror, only one number changes its sign. Two points on different sides of an axis: add their distances from it."
+      "text": "The two axes go on past 0. They cut the plane into four quadrants.\n- The first number tells how far to go across: right, or left if it is negative.\n- The second number tells how far to go up, or down if it is negative.\nQuadrant I is at the top right. Count on against the clock: II at the top left, III at the bottom left, IV at the bottom right.",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 3,
+        "pts": [
+          [
+            -4,
+            3,
+            "A"
+          ],
+          [
+            4,
+            -3,
+            "B"
+          ]
+        ]
+      }
     },
     {
-      "heading": "Example",
-      "text": "The point (−50, 45) is 50 left and 45 up, in Quadrant II."
+      "heading": "Example 1: Name a point",
+      "text": "In the picture, A is at (−4, 3). From (0, 0) go 4 left and 3 up. B is at (4, −3): 4 right and 3 down.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: The signs tell the quadrant",
+      "text": "(−50, −60): left and down. That is Quadrant III. You do not need a picture.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Between the lines",
+      "text": "Halfway between −3 and −4 is −3.5. It is farther left than −3.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A mirror",
+      "text": "Reflect (−50, 60) over the x-axis. Left and right stay as they are. Up becomes down: (−50, −60). Over the y-axis it is the other way: the point goes to (50, 60).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A rectangle from two corners",
+      "text": "The sides of a rectangle go across and up. Two opposite corners are (−30, 20) and (50, −40). How long is it all the way around?\n1. Across: from −30 to 0 it is 30, and from 0 to 50 it is 50. Together it is 30 + 50 = 80 units.\n2. Up: from −40 to 0 it is 40, and from 0 to 20 it is 20. Together it is 40 + 20 = 60 units.\n3. All the way around: 80 + 60 + 80 + 60 = **280** units.\nFor the area, multiply: 80 × 60 = **4,800** square units.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "From −30 to 50 it is not 20. You pass 0, so add the two distances.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Draw the axes, and put the two corners in the right quadrants. Does the rectangle go over the axes?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Across first, then up or down.\n- The signs tell the quadrant.\n- On different sides of an axis: add.",
+      "kind": "sum"
     }
   ],
   "sets": [

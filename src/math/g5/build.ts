@@ -39,15 +39,15 @@ export const side = (rnd: Rnd, rl: number, rh: number, lo: number, hi: number): 
 };
 /** Options by their value: the answer is equally often the smallest, second, third or greatest, when there are mistakes enough on
  * both sides; `near(k)` (k = 1, −1, 2, −2 …) gives a plain near miss where a side has too few. */
-export const bq = (rnd: Rnd, level: Level, question: string, ans: number, show: (v: number) => string, cands: [number, string][], why: string, near: (k: number) => [number, string] | undefined, pic?: CountPic): Question => {
+export const bq = (rnd: Rnd, level: Level, question: string, ans: number, show: (v: number) => string, cands: [number, string][], why: string, near: (k: number) => [number, string] | undefined, pic?: CountPic, below = false): Question => {
   const same = (a: number, b: number) => Math.abs(a - b) < 1e-9 * Math.max(1, Math.abs(a)), had: number[] = [ans], words = new Set([show(ans)]);
-  const take = ([v, t]: [number, string]) => { if (!(v > 1e-9) || had.some((x) => same(x, v)) || words.has(show(v))) return false; had.push(v); words.add(show(v)); (v < ans ? lo : hi).push([show(v), t]); return true; };
+  const take = ([v, t]: [number, string]) => { if (!(below || v > 1e-9) || had.some((x) => same(x, v)) || words.has(show(v))) return false; had.push(v); words.add(show(v)); (v < ans ? lo : hi).push([show(v), t]); return true; };
   const lo: TCand[] = [], hi: TCand[] = [];
   for (const c of sh(rnd, cands)) take(c);
   const real = [lo.length, hi.length];
   for (let k = 1; k < 6 && (lo.length < 3 || hi.length < 3); k++) for (const j of [k, -k]) { const c = near(j); if (c && (j > 0 ? hi : lo).length < 3) take(c); }
   const k = side(rnd, real[0], real[1], lo.length, hi.length);
-  return vq(level, question, show(ans), [...lo.slice(0, k), ...hi.slice(0, 3 - k)], why, pic ? { pic } : {});
+  return (below ? tq : vq)(level, question, show(ans), [...lo.slice(0, k), ...hi.slice(0, 3 - k)], why, pic ? { pic } : {});
 };
 /** the same for whole numbers, near misses in steps of `u` */
 export const wn = (rnd: Rnd, level: Level, question: string, ans: number, cands: [number, string][], why: string, o: { f?: (v: number) => string; u?: number; pic?: CountPic } = {}): Question => {

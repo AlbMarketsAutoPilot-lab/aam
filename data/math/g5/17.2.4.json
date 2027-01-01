@@ -7,11 +7,61 @@
   "intro": [
     {
       "heading": "What a minus sign tells",
-      "text": "Integers are 0, the counting numbers, and their opposites. They have no fraction or decimal part. We use them when things go two ways from a starting point: above or below, before or after, win or lose, have or owe. 0 is the starting point. A positive integer is on one side of it, a negative integer on the other. To follow several changes, move up and down one after the other, or put all the ways down together and all the ways up together. The distance from 0 has no sign: it only tells how far."
+      "text": "We use integers when things go two ways from a starting point: above or below, win or lose, have or owe. 0 is the starting point.\n- 90 degrees below zero: −90\n- 90 points won: 90\n- a debt of $90: −90\nAn integer has no fraction or decimal part. So 1/2 and 70.5 are not integers, but 0 and −90 are.",
+      "pic": {
+        "kind": "iline",
+        "lo": -50,
+        "hi": 50,
+        "st": 10,
+        "lab": 2,
+        "up": true,
+        "pts": [
+          [
+            -40,
+            "A"
+          ]
+        ]
+      }
     },
     {
-      "heading": "Example",
-      "text": "A diver 100 steps below the boat is at −100, and a bird 100 steps above it is at 100. Both are equally far from the boat."
+      "heading": "Example 1: What does it tell?",
+      "text": "A diver is at −90 feet. That tells the place: 90 feet below the water line. It does not tell how the diver got there.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A change through 0",
+      "text": "It is 60 degrees, and then it gets 90 degrees colder. 60 of the 90 bring you to 0, and 30 are left. So it is **−30** degrees.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Distance from 0",
+      "text": "Which one is nearer to 0: −60 or 70? −60 is only 60 units away, and 70 is 70 units away. So −60 is nearer. The sign does not matter for the distance.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Two integers at the same distance",
+      "text": "Which integers are 40 units from −60? Go 40 to the left: −100. Go 40 to the right: −20. There are always two of them.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Back to the start",
+      "text": "An elevator goes down 50 floors, and then up 30 floors. Now it is at floor −30. Where did it start?\n1. You know the end, not the start. So go back, and turn each change around.\n2. Begin with the last change. It went up 30, so go down 30: from −30 to −60.\n3. Before that it went down 50, so go up 50: from −60 to **−10**.\nIt started at floor −10.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not do the same changes again. On the way back, up becomes down, and down becomes up.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Start at −10 and do the story: down 50 is −60, and up 30 is −30. That is right.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- 0 is the starting point.\n- The sign tells the side, the number tells how far.\n- Going back, turn every change around.",
+      "kind": "sum"
     }
   ],
   "sets": [

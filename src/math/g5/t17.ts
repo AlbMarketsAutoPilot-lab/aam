@@ -5,31 +5,17 @@
 // four quadrants with halves, powers of any base (written, worked out, a missing base or exponent), equations and the values
 // of x that satisfy them, ratios (tape diagrams, tables), rates and unit rates, percents (strips, grids, beside fractions and
 // decimals), and the area of parallelograms and rhombuses. 17.7.1, 17.7.2 and 17.10.2 have units: Metric and US. Introductions use numbers past the questions' ranges. ====
+import { builder, sys } from "./build";
+import { EXTRA17, THIRD17 } from "./extra17";
+import { INTRO17, INTRO17_US } from "./intro17";
+import { across, bhs, bk, box1, co2, cop, cq, dc, each, eLin, FD, g100, half, type IP, iq, kg, kg1, km, km1, kn, L4, li, lst, negs, nk, nn, o4, oneStep, pair2, pc, pl, pOpts, pq, pq4, pr, type Pt, pw, q4, raw, rep, rq, rs, rTab, sf, sgn, strip, tape, tb, td, un, unit, upr, usd, xy, Z, type ZC, zq } from "./step17";
 import { type GkChapter, int, pick, type Rnd, shuffled } from "../gk";
-import type { IntroPart, Level, Question } from "../course";
-import { by, C, type Cand, cm, D, d3q, D3, form, type Gen, I, nq, Q6, re, sup, type TCand, tq, vq, who, X } from "./shared";
+import type { Level, Question } from "../course";
+import { type Cand, cm, D, d3q, D3, form, type Gen, nq, Q6, re, type TCand, tq, vq, who, X } from "./shared";
 import { ans, F, gcd, grid, line, type R, type RC, S, SF } from "./frac08";
 import { alt, cap, NB } from "./plane14";
 
-let US = false;
-const L4 = ["A", "B", "C", "D"];
-/** an integer, or a decimal, with a true minus sign: -7 → "−7" */
-const Z = (n: number) => (n < 0 ? `−${-n}` : cm(n));
-const un = (n: number) => `${n} ${n === 1 ? "unit" : "units"}`;
-/** a fraction as it stands, not made a mixed number: [8, 3] → "8/3" */
-const raw = ([t, n]: R) => (n === 1 ? `${t}` : `${t}/${n}`);
-type ZC = [number, string];
-/** an integer answer: its own slips, then the integers beside it */
-const zq = (level: Level, q: string, n: number, cands: ZC[], why: string, ex: Partial<Question> = {}) => {
-  const near: ZC[] = [[n + 1, `That is 1 more than ${Z(n)}.`], [n - 1, `That is 1 less than ${Z(n)}.`], [n + 2, `That is 2 more than ${Z(n)}.`]];
-  return tq(level, q, Z(n), [...cands.filter(([x]) => Number.isInteger(x)), ...near].map(([x, t]): TCand => [Z(x), t]), why, ex);
-};
-/** a small whole-number answer (an exponent, a base): slips above 0 only */
-const iq = (level: Level, q: string, n: number, cands: ZC[], why: string) => {
-  const near: ZC[] = [[n + 1, "That is 1 more than the right number."], [n - 1, "That is 1 less than the right number."], [n + 2, "That is 2 more than the right number."], [n + 3, "That is 3 more than the right number."]];
-  return tq(level, q, cm(n), [...cands, ...near].filter(([x]) => Number.isInteger(x) && x > 0).map(([x, t]): TCand => [cm(x), t]), why);
-};
-const sgn = (rnd: Rnd, neg = 0.5) => (rnd() < neg ? -1 : 1);
+
 
 // ======================= 17.1.1: divide with models =======================
 /** w ÷ k/n with a whole quotient; at most 20 parts on the line */
@@ -106,7 +92,6 @@ const fErr: Gen = (rnd, level) => {
 
 // ======================= 17.1.3: reciprocals =======================
 const one1 = (a: string, b: string) => `${a} ${X} ${b} = 1.`;
-const cop = (rnd: Rnd, lo: number, hi: number): R => re(() => { const n = int(rnd, lo, hi), k = int(rnd, 2, n - 1); return gcd(k, n) === 1 && n - k > 1 && 2 * k !== n ? [k, n] as R : undefined; });
 const rFrac: Gen = (rnd, level) => {
   const [k, n] = cop(rnd, 5, 15);
   return vq(level, form(rnd, `What is the reciprocal of ${k}/${n}?`, `Which number is the reciprocal of ${k}/${n}?`), `${n}/${k}`, shuffled(rnd, [[`${n - k}/${n}`, "That is the number to add to get 1."], [`${k}/${n}`, "That is the number itself."], [`1/${k}`, `The numerator must be ${n}.`], [`${n}/1`.replace("/1", ""), `The denominator must be ${k}.`]] as TCand[]), one1(`${k}/${n}`, `${n}/${k}`));
@@ -143,9 +128,6 @@ const rTrue: Gen = (rnd, level) => {
 };
 
 // ======================= 17.2.1: integers on number lines =======================
-type IP = [number, string];
-const across = (pts: IP[]): Partial<Question> => ({ pic: { kind: "iline", lo: -10, hi: 10, st: 1, lab: 2, pts } });
-const upr = (pts: IP[], st = 1): Partial<Question> => ({ pic: { kind: "iline", lo: -5 * st, hi: 5 * st, st, lab: 2, up: true, pts } });
 const gRead: Gen = (rnd, level) => {
   const v = int(rnd, 1, 9) * sgn(rnd, 0.8);
   return zq(level, form(rnd, "Which integer does point A show?", "At which integer is point A?"), v, [[-v, "That is on the other side of 0."], v < 0 ? [v - 1, "Left of 0 the numbers go down as you go left."] : [v + 1, "That is one mark too far right."]], `Point A is ${un(Math.abs(v))} to the ${v < 0 ? "left" : "right"} of 0.`, across([[v, "A"]]));
@@ -211,8 +193,6 @@ const oTrue: Gen = (rnd, level) => {
 };
 
 // ======================= 17.2.3: compare and order integers =======================
-const negs = (rnd: Rnd, k: number, hi: number) => re(() => { const l = Array.from({ length: k }, () => -int(rnd, 1, hi)); return new Set(l).size === k ? l : undefined; });
-const lst = (l: number[]) => l.map(Z).join(", ");
 const kTrue: Gen = (rnd, level) => {
   const [a, b] = negs(rnd, 2, 30).sort((x, y) => x - y), less = rnd() < 0.5, good = less ? `${Z(a)} < ${Z(b)}` : `${Z(b)} > ${Z(a)}`;
   return tq(level, form(rnd, "Which comparison is true?", `Compare ${Z(a)} and ${Z(b)}, and their signs. Which is true?`), good, shuffled(rnd, [[less ? `${Z(a)} > ${Z(b)}` : `${Z(b)} < ${Z(a)}`, `${Z(a)} is farther left on the number line.`], [`${Z(a)} > ${-b}`, "A negative number is always less than a positive one."], [`${-a} < ${Z(b)}`, "A positive number is always greater than a negative one."]] as TCand[]), `On the number line, ${Z(a)} is to the left of ${Z(b)}.`);
@@ -283,12 +263,6 @@ const nBoth: Gen = (rnd, level) => {
 };
 
 // ======================= 17.3.1: points in four quadrants =======================
-type Pt = [number, number];
-const o4 = ([x, y]: Pt) => `(${Z(x)},${NB}${Z(y)})`;
-const q4 = (pts: Pt[]): Partial<Question> => ({ pic: { kind: "quad4", x: 5, y: 3, pts: pts.map(([x, y], i): [number, number, string] => [x, y, L4[i]]) } });
-const eq2 = (a: Pt, b: Pt) => a[0] === b[0] && a[1] === b[1];
-const xy = (rnd: Rnd, neg = true): Pt => re(() => { const p: Pt = [int(rnd, 1, 5) * sgn(rnd, 0.6), int(rnd, 1, 3) * sgn(rnd, 0.6)]; return Math.abs(p[0]) !== Math.abs(p[1]) && (!neg || p[0] < 0 || p[1] < 0) ? p : undefined; });
-const pq4 = (level: Level, q: string, a: Pt, cands: [Pt, string][], why: string, ex: Partial<Question> = {}) => tq(level, q, o4(a), [...cands, [[a[0] + 1, a[1]], "That is one space too far right."] as [Pt, string], [[a[0], a[1] + 1], "That is one space too far up."] as [Pt, string]].filter(([p]) => !eq2(p, a)).map(([p, t]): TCand => [o4(p), t]), why, ex);
 const wayTo = ([x, y]: Pt) => `${cap(un(Math.abs(x)))} ${x < 0 ? "left" : "right"} and ${Math.abs(y)} ${y < 0 ? "down" : "up"} from (0,${NB}0).`;
 const pName: Gen = (rnd, level) => {
   const p = xy(rnd), [x, y] = p;
@@ -323,8 +297,6 @@ const pRect: Gen = (rnd, level) => {
 };
 
 // ======================= 17.4.1: understanding exponents =======================
-const pw = (b: number | string, k: number) => `${b}${sup(k)}`, rep = (b: number | string, k: number) => Array.from({ length: k }, () => b).join(` ${X} `);
-const bk = (rnd: Rnd, bh = 12, kl = 3, kh = 6): [number, number] => re(() => { const b = int(rnd, 2, bh), k = int(rnd, kl, kh); return b !== k && b ** k !== k ** b ? [b, k] : undefined; });
 const eLong: Gen = (rnd, level) => {
   const [b, k] = bk(rnd, 12, 3, 5);
   return tq(level, form(rnd, `Which is the same as ${pw(b, k)}?`, `How do you write ${pw(b, k)} without an exponent?`), rep(b, k), shuffled(rnd, [[`${b} ${X} ${k}`, `The exponent tells how many factors, not a factor.`], [rep(k, Math.min(b, 6)), "The base and the exponent are switched."], [Array(k).fill(b).join(" + "), "A power multiplies, it does not add."], [rep(b, k - 1), "One factor is missing."]] as TCand[]).filter(([o]) => o !== rep(k, Math.min(b, 6)) || k ** Math.min(b, 6) !== b ** k), `${b} is a factor ${k} times.`);
@@ -421,12 +393,6 @@ const xStory: Gen = (rnd, level) => {
 };
 
 // ======================= 17.5.1: does x satisfy an equation? =======================
-type Eq = { t: string; f: (x: number) => number; h: (x: number) => string };
-const eAdd = (a: number): Eq => ({ t: `x + ${a}`, f: (x) => x + a, h: (x) => `${x} + ${a}` });
-const eSub = (a: number): Eq => ({ t: `x − ${a}`, f: (x) => x - a, h: (x) => `${x} − ${a}` });
-const eMul = (a: number): Eq => ({ t: `${a}x`, f: (x) => a * x, h: (x) => `${a} ${X} ${x}` });
-const eLin = (a: number, b: number): Eq => ({ t: `${a}x ${b < 0 ? "−" : "+"} ${Math.abs(b)}`, f: (x) => a * x + b, h: (x) => `${a} ${X} ${x} ${b < 0 ? "−" : "+"} ${Math.abs(b)}` });
-const oneStep = (rnd: Rnd, x: number) => pick(rnd, [() => eAdd(int(rnd, 6, 60)), () => eSub(int(rnd, 1, x - 1)), () => eMul(int(rnd, 3, 12))])();
 const ask5 = (rnd: Rnd, x: string, e: string) => form(rnd, `Does x = ${x} satisfy ${e}?`, `Is x = ${x} a solution of ${e}?`);
 /** yes or no, with the value of the left side: L is its value, r the right side, `bad` wrong values of the left side */
 const yes = (n: string) => `Yes, both sides are ${n}`, no = (n: string) => `No, the left side is ${n}`;
@@ -501,8 +467,6 @@ const wStory: Gen = (rnd, level) => {
 };
 
 // ======================= 17.9.1: percents, fractions, decimals =======================
-const pc = (n: number) => `${n}%`, dc = (p: number) => D3(p * 10), sf = (p: number) => S([p, 100]);
-const FD = [4, 5, 10, 20, 25, 50];
 const cGrid: Gen = (rnd, level) => {
   const p = re(() => { const p = int(rnd, 6, 94); return p !== 50 && p % 10 ? p : undefined; }), ex: Partial<Question> = { pic: { kind: "dgrid", n: 100, ks: [p] } };
   return tq(level, form(rnd, "What percent of the 100 squares are blue?", "There are 100 squares. What percent are blue?"), pc(p), [[pc(100 - p), "That is the white part."], ...shuffled(rnd, [[`0.${String(p).padStart(2, "0")}%`, `0.${String(p).padStart(2, "0")} is the decimal; without the point it is the percent.`], [pc(p + 10), "Count the full columns again: each is 10%."], [pc(p > 16 ? p - 10 : p + 5), "Count the full columns again: each is 10%."]] as TCand[])], `${p} of 100 squares are blue, and percent means out of 100.`, ex);
@@ -538,7 +502,6 @@ const cMost: Gen = (rnd, level) => {
 };
 
 // ======================= 17.9.2: word problems with percents =======================
-const pOpts = (p: number, c: ZC[]): TCand[] => [...c, [p + 10, "That is 10% too much."] as ZC, [p + 5, "That is 5% too much."] as ZC, [Math.max(1, p - 4), "That is a little too small."] as ZC].filter(([v]) => v !== p && v > 0 && v <= 100 && Number.isInteger(v)).map(([v, t]): TCand => [pc(v), t]);
 const hPart: Gen = (rnd, level) => {
   const n = pick(rnd, [20, 25, 50]), k = int(rnd, 2, n - 2), p = (k * 100) / n, a = who(rnd);
   if (2 * k === n) return hPart(rnd, level);
@@ -571,21 +534,6 @@ const hMix: Gen = (rnd, level) => {
 };
 
 // ======================= 17.6.1: write a ratio =======================
-/** a ratio written "3 to 5" or "3:5" */
-const rs = ([a, b]: R, dots: boolean) => (dots ? `${a}:${b}` : `${a} to ${b}`);
-const eqv = (p: R, q: R) => p[0] * q[1] === p[1] * q[0];
-/** a ratio as the answer: no slip has the same value as the answer or as another slip */
-const rq = (level: Level, q: string, r: R, cands: RC[], why: string, dots: boolean, ex: Partial<Question> = {}) => {
-  const out: RC[] = [];
-  for (const c of [...cands, [[r[0] + 1, r[1]], "The first number is 1 too great."], [[r[0], r[1] + 1], "The second number is 1 too great."], [[r[0] + 2, r[1]], "The first number is 2 too great."]] as RC[]) if (c[0][0] > 0 && c[0][1] > 0 && !eqv(c[0], r) && !out.some((o) => eqv(o[0], c[0]))) out.push(c);
-  return tq(level, q, rs(r, dots), out.map(([x, t]): TCand => [rs(x, dots), t]), why, ex);
-};
-/** a whole-number answer: its own slips, then the numbers `u` beside it, all above 0 */
-const nn = (level: Level, q: string, n: number, cands: ZC[], why: string, ex: Partial<Question> = {}, u = 1) =>
-  tq(level, q, cm(n), [...cands, [n + u, `That is ${u} too much.`] as ZC, [n - u, `That is ${u} too little.`] as ZC, [n + 2 * u, `That is ${2 * u} too much.`] as ZC, [n + 3 * u, `That is ${3 * u} too much.`] as ZC].filter(([x]) => Number.isInteger(x) && x > 0).map(([x, t]): TCand => [cm(x), t]), why, ex);
-/** two whole numbers without a common factor, from lo to hi */
-const co2 = (rnd: Rnd, lo: number, hi: number): R => re(() => { const a = int(rnd, lo, hi), b = int(rnd, lo, hi); return a !== b && gcd(a, b) === 1 ? [a, b] : undefined; });
-const half = (rnd: Rnd) => rnd() < 0.5;
 const rPic: Gen = (rnd, level) => {
   const [s, t] = shuffled(rnd, ["star", "heart", "square", "triangle"] as const), [a, b] = re(() => { const [a, b] = co2(rnd, 2, 8); return a + b >= 7 && a + b <= 12 ? [a, b] : undefined; });
   const l = shuffled(rnd, [...Array<typeof s>(a).fill(s), ...Array<typeof s>(b).fill(t)]), w = Math.ceil((a + b) / 2);
@@ -634,10 +582,6 @@ const rThree: Gen = (rnd, level) => {
 
 // ======================= 17.6.2: tape diagrams =======================
 /** the two rows of a diagram and what they count */
-const TAPES: [string, string, string][] = [["red", "blue", "beads"], ["mint", "fruit", "candies"], ["oak", "pine", "trees"], ["long", "short", "pencils"], ["green", "black", "tiles"]];
-const tape = (rnd: Rnd, hi = 7) => { const [a, b] = co2(rnd, 2, hi), [x, y, w] = pick(rnd, TAPES), e = int(rnd, 4, 15); return { a, b, x, y, w, e, both: `${x} and ${y} ${w}` }; };
-const td = (x: string, a: number, y: string, b: number, more: { vals?: (number | "?" | null)[]; all?: number } = {}): Partial<Question> => ({ pic: { kind: "tdia", rows: [[cap(x), a], [cap(y), b]], ...more } });
-const box1 = (v: number, n: number) => `One box is ${v} ${D} ${n} = ${v / n}`;
 const tBox: Gen = (rnd, level) => {
   const { a, b, x, y, w, e } = tape(rnd);
   return nn(level, form(rnd, `Each box stands for ${e} ${w}. How many ${y} ${w} are there?`, `One box is ${e} ${w}. How many ${w} are ${y}?`), b * e, [[a * e, `Those are the ${x} ${w}.`], [(a + b) * e, `Those are all the ${w}.`], [b + e, `Multiply ${b} boxes by ${e}; do not add.`]], `The ${y} row has ${b} boxes: ${b} ${X} ${e} = ${b * e}.`, td(x, a, y, b));
@@ -670,12 +614,7 @@ const tAll: Gen = (rnd, level) => {
   return nn(level, q, (a + b) * e, [[a * e, `Those are only the ${p}.`], [x + a, `${a} is a number of boxes, not of ${p}.`], [x * (a + b), `${x} is ${b} boxes, not one.`]], `${box1(x, b)} ${r}. All ${a + b} boxes are ${a + b} ${X} ${e} = ${(a + b) * e}.`);
 };
 
-// ======================= 17.7.1: unit rates, with units =======================
-const km = () => (US ? "miles" : "kilometers"), km1 = () => (US ? "mile" : "kilometer"), li = () => (US ? "gallons" : "liters"), kg = () => (US ? "pounds" : "kilograms"), kg1 = () => (US ? "pound" : "kilogram");
-const usd = (c: number) => `$${c % 100 ? `${cm(Math.floor(c / 100))}.${String(c % 100).padStart(2, "0")}` : cm(c / 100)}`;
-/** a money answer from cents: slips above 0 */
-const cq = (level: Level, q: string, c: number, cands: ZC[], why: string) => tq(level, q, usd(c), [...cands, [c + 10, "That is 10 cents too much."] as ZC, [c - 10, "That is 10 cents too little."] as ZC, [c + 100, "That is 1 dollar too much."] as ZC, [c + 20, "That is 20 cents too much."] as ZC].filter(([x]) => Number.isInteger(x) && x > 0).map(([x, t]): TCand => [usd(x), t]), why);
-const vCar = (rnd: Rnd) => (US ? int(rnd, 32, 68) : int(rnd, 52, 108));
+const vCar = (rnd: Rnd) => (sys.us ? int(rnd, 32, 68) : int(rnd, 52, 108));
 const uSpeed: Gen = (rnd, level) => {
   const h = int(rnd, 3, 8);
   if (rnd() < 0.6) { const r = vCar(rnd), d = r * h; return nn(level, form(rnd, `A train goes ${cm(d)} ${km()} in ${h} hours at a steady speed. How many ${km()} does it go in 1 hour?`, `A car drives ${cm(d)} ${km()} in ${h} hours at a steady speed. How many ${km()} per hour is that?`), r, [[r + 10, "That is 10 too much."], [d - h, `That subtracts the ${h} hours. Divide by them.`], [d, `That is the way in ${h} hours, not in 1 hour.`]], `Divide by the hours: ${cm(d)} ${D} ${h} = ${r}.`); }
@@ -702,15 +641,15 @@ const uBest: Gen = (rnd, level) => {
   return tq(level, form(rnd, `Four shops sell the same ${w}. Where is the price of 1 ${one} the lowest?`, `Which is the best offer: the lowest price for 1 ${one}?`), o(m), shuffled(rnd, l.filter((x) => x !== m)).map((x): TCand => [o(x), `Here 1 ${one} costs ${usd(x.c)}.`]), `At ${o(m)}, 1 ${one} costs only ${usd(m.c)}.`);
 };
 const uMin: Gen = (rnd, level) => {
-  const [m, d] = re(() => { const m = pick(rnd, [10, 12, 15, 20, 30]), d = int(rnd, 2, 40), r = (d * 60) / m; return r >= 24 && r <= (US ? 65 : 100) ? [m, d] : undefined; }), k = 60 / m, r = d * k, v = pick(rnd, ["bus", "train", "car"]);
+  const [m, d] = re(() => { const m = pick(rnd, [10, 12, 15, 20, 30]), d = int(rnd, 2, 40), r = (d * 60) / m; return r >= 24 && r <= (sys.us ? 65 : 100) ? [m, d] : undefined; }), k = 60 / m, r = d * k, v = pick(rnd, ["bus", "train", "car"]);
   return nn(level, form(rnd, `A ${v} goes ${d} ${km()} in ${m} minutes. At this speed, how many ${km()} per hour is that?`, `In ${m} minutes a ${v} goes ${d} ${km()}. How many ${km()} does it go in 1 hour at this speed?`), r, [[d, `That is the way in ${m} minutes, not in 1 hour.`], [d * 10, "That multiplies by 10."], [r + d, `That is the way in 1 hour and ${m} minutes.`], [r - d, `That is the way in ${60 - m} minutes.`]], `1 hour is ${k} times ${m} minutes: ${d} ${X} ${k} = ${r}.`);
 };
 const uFlip: Gen = (rnd, level) => {
-  const d = pick(rnd, [4, 6, 8, 10, 12]), q = (US ? int(rnd, 14, 23) : int(rnd, 8, 15)) / 2, t = q * d, a = who(rnd), o = (v: number) => D3(v * 1000);
+  const d = pick(rnd, [4, 6, 8, 10, 12]), q = (sys.us ? int(rnd, 14, 23) : int(rnd, 8, 15)) / 2, t = q * d, a = who(rnd), o = (v: number) => D3(v * 1000);
   return vq(level, form(rnd, `${a} runs ${d} ${km()} in ${t} minutes. How many minutes is that per ${km1()}?`, `${a} needs ${t} minutes to run ${d} ${km()}. How many minutes does 1 ${km1()} take at that speed?`), o(q), [...shuffled(rnd, [[o(q + 1), "That is 1 minute too much."], [o(q + 0.5), "That is half a minute too much."], [o(q - 1), "That is 1 minute too little."]] as TCand[]).slice(0, 2), [o(t - d), `That subtracts the ${d} ${km()}. Divide by them.`], [o(q + 2), "That is 2 minutes too much."]], `Divide the minutes by the ${km()}: ${t} ${D} ${d} = ${o(q)}.`);
 };
 const uFast: Gen = (rnd, level) => {
-  const nm = shuffled(rnd, ["Mei", "Tao", "Ana", "Sam", "Lea", "Kai"]).slice(0, 4), l = re(() => { const hs = shuffled(rnd, [2, 3, 4, 5, 6]).slice(0, 4), b = US ? int(rnd, 8, 12) : int(rnd, 12, 18), rs = shuffled(rnd, [0, 1, 2, 3]).map((x) => b + x), l = hs.map((h, i) => ({ h, r: rs[i], d: h * rs[i], n: nm[i] })), m = l.reduce((x, y) => (x.r > y.r ? x : y)); return l.some((o) => o.d > m.d) ? l : undefined; }), m = l.reduce((x, y) => (x.r > y.r ? x : y));
+  const nm = shuffled(rnd, ["Mei", "Tao", "Ana", "Sam", "Lea", "Kai"]).slice(0, 4), l = re(() => { const hs = shuffled(rnd, [2, 3, 4, 5, 6]).slice(0, 4), b = sys.us ? int(rnd, 8, 12) : int(rnd, 12, 18), rs = shuffled(rnd, [0, 1, 2, 3]).map((x) => b + x), l = hs.map((h, i) => ({ h, r: rs[i], d: h * rs[i], n: nm[i] })), m = l.reduce((x, y) => (x.r > y.r ? x : y)); return l.some((o) => o.d > m.d) ? l : undefined; }), m = l.reduce((x, y) => (x.r > y.r ? x : y));
   return tq(level, `Four friends ride bikes, in ${km()}. ${l.map((x) => `${x.n}: ${x.d} in ${x.h} hours`).join(". ")}. ${form(rnd, "Who is the fastest?", "Whose speed is the greatest?")}`, m.n, l.filter((x) => x !== m).map((x): TCand => [x.n, `${x.n} rides ${x.r} ${km()} per hour.`]), `${m.n} rides ${m.r} ${km()} per hour: ${m.d} ${D} ${m.h} = ${m.r}.`);
 };
 
@@ -722,7 +661,7 @@ const wOn: Gen = (rnd, level) => {
 };
 const wTime: Gen = (rnd, level) => {
   const [h, g] = re(() => { const h = int(rnd, 2, 6), g = int(rnd, 4, 14); return g > h + 1 ? [h, g] : undefined; }), car = half(rnd), r = car ? vCar(rnd) : int(rnd, 12, 48), d = r * h, e = r * g;
-  return nn(level, car ? form(rnd, `A truck drives ${d} ${km()} in ${h} hours. How many hours does it need for ${cm(e)} ${km()} at the same speed?`, `A train needs ${h} hours for ${d} ${km()}. At the same speed, how many hours does it need for ${cm(e)} ${km()}?`) : form(rnd, `A machine fills ${d} ${li()} of juice into bottles in ${h} minutes. How many minutes does it need for ${cm(e)} ${li()}?`, `A tap fills a ${d}-${US ? "gallon" : "liter"} tank in ${h} minutes. How many minutes does it need to fill a ${cm(e)}-${US ? "gallon" : "liter"} tank?`), g, [[g - h, `That is the time after the first ${h}.`], [g + h, `The first ${h} are counted twice.`], [r, "That is the rate for 1, not the time."]], `The unit rate is ${d} ${D} ${h} = ${r}, and ${cm(e)} ${D} ${r} = ${g}.`);
+  return nn(level, car ? form(rnd, `A truck drives ${d} ${km()} in ${h} hours. How many hours does it need for ${cm(e)} ${km()} at the same speed?`, `A train needs ${h} hours for ${d} ${km()}. At the same speed, how many hours does it need for ${cm(e)} ${km()}?`) : form(rnd, `A machine fills ${d} ${li()} of juice into bottles in ${h} minutes. How many minutes does it need for ${cm(e)} ${li()}?`, `A tap fills a ${d}-${sys.us ? "gallon" : "liter"} tank in ${h} minutes. How many minutes does it need to fill a ${cm(e)}-${sys.us ? "gallon" : "liter"} tank?`), g, [[g - h, `That is the time after the first ${h}.`], [g + h, `The first ${h} are counted twice.`], [r, "That is the rate for 1, not the time."]], `The unit rate is ${d} ${D} ${h} = ${r}, and ${cm(e)} ${D} ${r} = ${g}.`);
 };
 const wCost: Gen = (rnd, level) => {
   const [n, m] = co2(rnd, 2, 9), c = re(() => { const c = int(rnd, 5, 26) * 25; return c % 100 ? c : undefined; }), w = pick(rnd, ["rice", "cheese", "nuts", "grapes"]);
@@ -747,10 +686,6 @@ const wMeet: Gen = (rnd, level) => {
 };
 
 // ======================= 17.7.3: ratio tables =======================
-const HEADS: [string, string][] = [["Red", "Blue"], ["Eggs", "Cakes"], ["Cats", "Dogs"], ["Cars", "Vans"], ["Milk", "Juice"], ["Girls", "Boys"]];
-/** base ratio, headings and the columns' multipliers, in order */
-const rTab = (rnd: Rnd, n: number, lo = 2, hi = 9, from = 1) => { const [a, b] = co2(rnd, lo, hi), m = shuffled(rnd, [2, 3, 4, 5, 6, 7, 8, 9]).slice(0, from === 1 ? n - 1 : n).sort((x, y) => x - y); return { a, b, hd: pick(rnd, HEADS), ms: from === 1 ? [1, ...m] : m }; };
-const tb = (hd: string[], ...rows: (number | "?")[][]): Partial<Question> => ({ pic: { kind: "rtab", heads: hd, rows } });
 const ASK = ["Which number is missing in the ratio table?", "Find the missing number in the ratio table."];
 const kFill: Gen = (rnd, level) => {
   const { a, b, hd, ms } = rTab(rnd, 4), i = int(rnd, 2, 3), m = ms[i];
@@ -764,7 +699,6 @@ const kJump: Gen = (rnd, level) => {
   const { a, b, hd, ms } = re(() => { const t = rTab(rnd, 3, 2, 9, 2); return gcd(gcd(t.ms[0], t.ms[1]), t.ms[2]) === 1 && t.ms[2] % t.ms[0] && t.ms[2] % t.ms[1] ? t : undefined; }), m = ms[2], [p] = ms;
   return nn(level, form(rnd, ...ASK), b * m, [[b * p + (a * m - a * p), "That adds the same number to both rows. A ratio multiplies."], [b * (m - 1), "That is one time too few."], [b * (m + 1), "That is one time too many."]], `In simplest form the ratio is ${a}:${b}. ${a} ${X} ${m} = ${a * m}, so also ${b} ${X} ${m} = ${b * m}.`, tb(hd, ms.map((x) => a * x), [b * ms[0], b * ms[1], "?"]));
 };
-const pair2 = (x: number, y: number) => `${x} and ${y}`;
 const kWrong: Gen = (rnd, level) => {
   const { a, b, hd, ms } = rTab(rnd, 4), i = int(rnd, 1, 3), y = b * ms[i] + pick(rnd, [-1, 1]) * int(rnd, 1, b - 1);
   return tq(level, form(rnd, "One column does not fit the ratio. Which one?", "There is a mistake in one column. In which one?"), pair2(a * ms[i], y), shuffled(rnd, ms.map((m, j) => [m, j]).filter(([, j]) => j !== i).map(([m]): TCand => [pair2(a * m, b * m), `This column fits the ratio ${a}:${b}.`])), `${a * ms[i]} must go with ${b * ms[i]}: both are ${ms[i]} times the first column.`, tb(hd, ms.map((x) => a * x), ms.map((x, j) => (j === i ? y : b * x))));
@@ -783,9 +717,6 @@ const kMix: Gen = (rnd, level) => {
 };
 
 // ======================= 17.8.1: what percent is shown =======================
-const g100 = (...ks: number[]): Partial<Question> => ({ pic: { kind: "dgrid", n: 100, ks } });
-/** slips of a percent up to 100 */
-const pq = (level: Level, q: string, p: number, cands: ZC[], why: string, ex: Partial<Question> = {}) => tq(level, q, pc(p), pOpts(p, cands), why, ex);
 const iStrip: Gen = (rnd, level) => {
   const n = pick(rnd, [4, 5, 10]), k = re(() => { const k = int(rnd, 1, n - 1); return 2 * k === n ? undefined : k; }), p = (100 / n) * k;
   return pq(level, form(rnd, "What percent of the strip is blue?", "The whole strip is 100%. What percent of it is blue?"), p, [[k, `${k} is the number of blue parts.`], [100 - p, "That is the white part."], [k * 10, `Each part is ${100 / n}%, not 10%.`]], `Each of the ${n} parts is ${100 / n}%, so ${k} of them are ${p}%.`, { pic: { kind: "fbar", bars: [{ n, k }] } });
@@ -816,11 +747,6 @@ const iGoal: Gen = (rnd, level) => {
 };
 
 // ======================= 17.8.2: benchmark percents with strips =======================
-/** k of n equal parts as a percent; thirds as mixed numbers */
-const pl = (k: number, n: number) => (n === 3 ? (k === 3 ? "100%" : `${k * 33} ${k}/3%`) : `${(100 * k) / n}%`);
-const strip = (n: number, k: number, more: { part?: number | "?"; whole?: number | "?" } = {}, pct?: "?"): Partial<Question> => ({ pic: { kind: "pstrip", n, k, pct: pct ?? pl(k, n), ...more } });
-/** parts of the strip: k not at the end of a strip of 10, or the labels touch */
-const nk = (rnd: Rnd, ns: number[], lo = 1): [number, number] => re(() => { const n = pick(rnd, ns), k = int(rnd, lo, n - 1); return n === 10 && (k === 1 || k === 9 || k % 2 === 0) || (n > 2 && 2 * k === n) ? undefined : [n, k]; });
 const sRead: Gen = (rnd, level) => {
   const [n, k] = nk(rnd, [2, 3, 3, 4, 5, 10]);
   return tq(level, form(rnd, "Which percent is missing on the strip?", "The strip is 100%. Which percent belongs in the red box?"), pl(k, n), shuffled(rnd, [[`${k * 10}%`, `The strip has ${n} parts, so a part is ${pl(1, n)}.`], [pl(n - k, n), "That is the white part."], [`${k * 20}%`, `The strip has ${n} parts, so a part is ${pl(1, n)}.`], [`${k * 25}%`, `The strip has ${n} parts, so a part is ${pl(1, n)}.`], [`${k}%`, "That is the number of blue parts."], [pl(k + 1, n), "That is one part too many."], ...(k > 1 ? [[pl(k - 1, n), "That is one part too few."]] : [])] as TCand[]).filter(([o]) => o !== pl(k, n) && parseInt(o) <= 100), `100% is cut into ${n} equal parts, and ${k} of them ${k === 1 ? "is" : "are"} blue.`, strip(n, k, {}, "?"));
@@ -853,8 +779,6 @@ const sCmp: Gen = (rnd, level) => {
 };
 
 // ======================= 17.8.3: fractions to percents on a grid =======================
-const kn = (rnd: Rnd, ns = FD): [number, number, number] => re(() => { const [k, n] = F(rnd, ns, 1), p = (100 * k) / n; return p >= 5 && p <= 95 && p !== 50 ? [k, n, p] : undefined; });
-const each = (n: number) => `100 ${D} ${n} = ${100 / n}`;
 const gPct: Gen = (rnd, level) => {
   const [k, n, p] = kn(rnd);
   return pq(level, form(rnd, `${k}/${n} of the grid is blue. What percent is that?`, `The grid shows ${k}/${n}. Which percent does it show?`), p, [[k, `${k} is the numerator, not the percent.`], [100 - p, "That is the white part."], [100 / n, `That is only 1/${n}.`]], `${p} of the 100 squares are blue, so ${k}/${n} = ${p}%.`, g100(p));
@@ -885,9 +809,6 @@ const gMore: Gen = (rnd, level) => {
 };
 
 // ======================= 17.10.1: understanding the area of a parallelogram =======================
-/** base, height and slanted side, the side a little longer than the height */
-const bhs = (rnd: Rnd, lo = 6, hi = 20): [number, number, number] => re(() => { const h = int(rnd, 4, hi - 4), s = h + int(rnd, 1, 3), b = int(rnd, lo, hi); return b !== h && b !== s && Math.abs(b - s) < 14 ? [b, h, s] : undefined; });
-const pr = (b: number, h: number, sd?: number, u = "", more: { ask?: "b" | "h" } = {}): Partial<Question> => ({ pic: { kind: "para", b, h, ...(sd ? { sd } : {}), ...(u ? { u } : {}), ...more } });
 const leanP = (rnd: Rnd): [number, number, number] => re(() => { const b = int(rnd, 4, 8), h = int(rnd, 2, 5), k = int(rnd, 1, 3); return b !== h && b + k <= 10 && b > k ? [b, h, k] : undefined; });
 const aGrid: Gen = (rnd, level) => {
   const [b, h, k] = leanP(rnd);
@@ -923,7 +844,6 @@ const aHalf: Gen = (rnd, level) => {
 };
 
 // ======================= 17.10.2: area of parallelograms and rhombuses, with units =======================
-const unit = (rnd: Rnd): [string, string] => pick(rnd, US ? [["in.", "inches"], ["ft", "feet"]] : [["cm", "centimeters"], ["m", "meters"]]);
 const bPic: Gen = (rnd, level) => {
   const [b, h, s] = bhs(rnd, 8, 25), [u, w] = unit(rnd);
   return nq(level, form(rnd, `What is the area of the parallelogram, in square ${w}?`, `How many square ${w} is the area of this parallelogram?`), b * h, [[b * s, "The slanted side is not the height."], [2 * (b + s), "That is the perimeter."], [h * s, "Multiply the base and the height."], [b + h, "Multiply, do not add."], [b * h + b, "The height is one too great."], [b * h - b, "The height is one too small."]], `${b} ${X} ${h} = ${b * h}.`, b, pr(b, h, s, u));
@@ -941,7 +861,7 @@ const bDec: Gen = (rnd, level) => {
   return d3q(level, form(rnd, `A parallelogram has a base of ${T(b)} ${w} and a height of ${h} ${w}. What is its area, in square ${w}?`, `The base of a parallelogram is ${T(b)} ${w}, and its height is ${h} ${w}. How many square ${w} does it cover?`), b * h * 100, [[Math.floor(b / 10) * h * 1000, "The decimal part of the base counts too."], [b * h * 10, "The decimal point is one place too far left."], [b * 100 + h * 1000, "Multiply, do not add."], [b * h * 1000, "The decimal point is missing."]], `${T(b)} ${X} ${h} = ${T(b * h)}.`);
 };
 const bCost: Gen = (rnd, level) => {
-  const [b, h, s] = bhs(rnd, 8, 20), w = US ? "feet" : "meters", u1 = US ? "foot" : "meter", c = int(rnd, 3, 9), a = who(rnd), v = b * h * c;
+  const [b, h, s] = bhs(rnd, 8, 20), w = sys.us ? "feet" : "meters", u1 = sys.us ? "foot" : "meter", c = int(rnd, 3, 9), a = who(rnd), v = b * h * c;
   return nq(level, form(rnd, `A garden is a parallelogram: base ${b} ${w}, height ${h} ${w}, slanted side ${s} ${w}. Grass costs $${c} for each square ${u1}. How many dollars does the grass cost?`, `${a} paints a wall in the shape of a parallelogram: base ${b} ${w}, height ${h} ${w}, slanted side ${s} ${w}. The paint costs $${c} for each square ${u1}. How many dollars is that?`), v, [[b * s * c, "The slanted side is not the height."], [b * h, `That is the area; each square ${u1} costs $${c}.`], [2 * (b + s) * c, "That is the cost of a fence around it."], [v + c, `That is one square ${u1} too many.`], [v - c, `That is one square ${u1} too few.`]], `${b} ${X} ${h} = ${b * h}, and ${b * h} ${X} ${c} = ${cm(v)}.`, c);
 };
 const bTwoH: Gen = (rnd, level) => {
@@ -981,38 +901,8 @@ const T17 = {
   ua: Q6(aGrid, aCut, aHeight, aExpr, alt(aSame, aTimes), alt(aPush, aHalf)),
   ap: Q6(bPic, bRh, bMiss, bDec, bCost, alt(bTwoH, bPer)),
 };
-const intros = (): Record<keyof typeof T17, IntroPart[]> => ({
-  dm: I("How many fit, or how much each", "A division can ask how many parts of one size fit into a number. On a number line, start at 0 and make equal hops until you reach the number. Then count the hops, not the small parts. If the last hop does not fit, see which part of a hop is left: compare it with one hop, not with one whole. A division can also share a fraction. If its parts can be shared, share them: their size stays the same. If not, cut the whole into rows as well. Then the parts get smaller, and you count all the small parts of the whole.", "How many times does 10/11 fit into 10? The line has 110 parts of 1/11, and each hop takes 10 of them, so 11 hops."),
-  fw: I("Turn the divisor around", "To divide by a number, you can multiply by its reciprocal. The reciprocal of a fraction is the fraction turned around: the numerator and the denominator change places. The first number stays as it is. Only the second number, the divisor, is turned around. A whole number has the denominator 1, so turned around it is a unit fraction. Think about the size of the answer too. If you divide by a fraction less than 1, the quotient is greater than the first number. If you divide a fraction by a whole number, the quotient is smaller than the fraction.", "To divide 90 by 10/11, multiply 90 by 11/10: the quotient is 99. It is greater than 90."),
-  rc: I("Two numbers with the product 1", "Two numbers are reciprocals if their product is 1. To find the reciprocal of a fraction, turn it around: the numerator and the denominator change places. A whole number can be written with the denominator 1, so its reciprocal is a unit fraction. Write a mixed number as one fraction first, and a decimal as a fraction with 10 or 100 below. Then turn it around. The reciprocal of a number less than 1 is greater than 1, and the other way around. Do not mix it up with the number that you add to get 1. The number 0 has no reciprocal.", "The reciprocal of 17/40 is 40/17, and the reciprocal of 95 is 1/95."),
-  gi: I("Numbers on both sides of 0", "Integers are the counting numbers, 0, and the negative numbers. On a number line going across, the positive integers are to the right of 0, and the negative integers are to the left. On a number line going up, positive is above 0 and negative is below. The minus sign tells the side, and the number tells how far from 0. Look at the numbers on the line first, because one mark can stand for more than 1. When you move from one side to the other, go to 0 first and then on. The distance between two points on different sides is the sum of their distances from 0.", "From −30 go 50 units to the right: 30 of them take you to 0, and 20 more to 20."),
-  oi: I("The same distance, the other side", "Two integers are opposites if they are equally far from 0, on different sides. The opposite of a positive number is negative, and the opposite of a negative number is positive. The minus sign can be read as \"the opposite of\". So a minus sign before a negative number brings you back to the positive one. 0 is its own opposite. In real life, opposites are changes that undo each other, such as up and down. The distance from a number to its opposite is two times its distance from 0.", "The opposite of −100 is 100. They are 200 units apart, with 0 in the middle."),
-  co: I("Farther left means less", "On a number line, a number is less than every number to its right. So every negative integer is less than 0, and less than every positive integer. Be careful with two negative integers: the one farther from 0 is farther left, so it is less. To put integers in order from least to greatest, begin with the negative ones, the farthest from 0 first. Then write 0, and then the positive ones as you know them. A lower temperature, a lower score, or a greater debt is a number farther to the left.", "−80 is less than −50, although 80 is greater than 50."),
-  ui: I("What a minus sign tells", "Integers are 0, the counting numbers, and their opposites. They have no fraction or decimal part. We use them when things go two ways from a starting point: above or below, before or after, win or lose, have or owe. 0 is the starting point. A positive integer is on one side of it, a negative integer on the other. To follow several changes, move up and down one after the other, or put all the ways down together and all the ways up together. The distance from 0 has no sign: it only tells how far.", "A diver 100 steps below the boat is at −100, and a bird 100 steps above it is at 100. Both are equally far from the boat."),
-  cp: I("Four quadrants", "The two axes go on past 0, so they cut the plane into four quadrants. The first number of an ordered pair tells how far to go right, or left if it is negative. The second tells how far to go up, or down if it is negative. Quadrant I is at the top right. Then count on against the clock: II is at the top left, III at the bottom left, and IV at the bottom right. A point can also lie between the grid lines, at a decimal. If an axis is a mirror, only one number changes its sign. Two points on different sides of an axis: add their distances from it.", "The point (−50, 45) is 50 left and 45 up, in Quadrant II."),
-  ue: I("A short way to multiply", `When the same factor is repeated, you can write it as a power. The factor is the big number, called the base. The small raised number is the exponent. It counts how many times the base is a factor. It is not a factor itself. So do not multiply the base by the exponent. If a product has two different factors that are repeated, write one power for each of them. One more factor makes the exponent 1 greater, and dividing by the base makes it 1 less. The same number can have several names with exponents.`, `${pw(20, 3)} means ${rep(20, 3)}. The base is 20 and the exponent is 3.`),
-  ep: I("Work out the power first", "To evaluate a power, multiply the base by itself as many times as the exponent tells. Go step by step, and count the factors. The base can be a fraction: then the numerator and the denominator are both repeated. It can be a decimal: then count the decimal places of all the factors. If there are other operations, work out the power first, then multiply or divide, then add or subtract. The exponent belongs only to the number just before it. Something that doubles again and again grows as a power of 2.", `${pw(30, 3)}: 30 times 30 is 900, and 900 times 30 is 27,000.`),
-  mp: I("Go backward from a power", "Sometimes you know the value of a power, but not its exponent or its base. Here a letter n stands for the missing number. If the exponent is missing, divide by the base again and again until you come to 1, and count the steps. If the base is missing, try numbers: is the value too small or too large? If there is another factor in front, divide by it first. If the two bases are different, write the greater one as a power of the smaller one, and count all the factors.", `n is missing in 20ⁿ = 8,000. Dividing by 20 gives 400, then 20, then 1. That is 3 steps, so n is 3.`),
-  dx: I("Put the number in for x", "An equation says that two sides are equal. The letter x stands for a number. A number beside x is multiplied by it: 40x means 40 times x. To see if a number satisfies the equation, put it in the place of x and work out the left side. Then work out the right side. If both sides are equal, the number is a solution. If they are not, it is no solution. Multiply before you add or subtract. If x is on both sides, put the same number in both places.", "Does x = 30 satisfy 40x + 500 = 1,700? 40 times 30 is 1,200, and 500 more is 1,700. Both sides are equal, so yes."),
-  wx: I("Find the solution", "The solution of an equation is the number that makes it true. You can find it in two ways. You can try the numbers: put each one in for x, and see if both sides are equal. Or you can go backward with the opposite operation: subtract what was added, add what was subtracted, divide by a number that multiplies x, and multiply by a number that divides it. If there are two steps, undo the last one first. In the end, always put your number in for x to check it. A solution can also be a fraction or a decimal.", "In 50x + 700 = 2,700, take away 700 first. Then 50x is 2,000, so x is 40."),
-  wr: I("Comparing two amounts", "A ratio compares two amounts. It tells how many of one thing there are for a number of another thing. You can write it with the word to or with a colon, 5:7. The order matters: the thing that is named first gives the first number. A ratio can compare one part with another part, or one part with everything. For everything, add all the parts first. If you multiply or divide both numbers by the same number, the ratio stays equal. If you add the same number to both, it does not. For the simplest form, divide both numbers by their greatest common factor.", "With 100 lamps and 300 candles, the ratio of lamps to candles is 100:300, in simplest form 1:3."),
-  td: I("Equal boxes", "A tape diagram shows a ratio with equal boxes. Each row stands for one thing, and every box in the diagram stands for the same amount. So first find out how much one box is. If you know the amount of a row, divide it by the boxes of that row. If you know the total, divide it by all the boxes together. If you know how much more one row has, divide by the extra boxes only. Then multiply by the boxes of the row you need. If a problem has no picture, draw the boxes yourself from the ratio.", "Lamps and candles are in the ratio 1:3, and there are 400 in all. That is 4 boxes, so one box is 100, and there are 300 candles."),
-  ur: (([l, o]) => I("How much for 1", `A rate compares two amounts with different units, such as ${l} and hours, or dollars and pens. A unit rate tells the amount for 1: for 1 hour, for 1 pen, for 1 minute. The word per means for each one. To find a unit rate, divide the first amount by the second. Every rate has two unit rates: the ${l} for 1 hour, or the time for 1 ${o}. Read which one is asked. Unit rates help you compare: the lowest price for 1 thing is the best offer, even if another pack costs less in all. An hour has 60 minutes, so see how many times the minutes fit into it.`, `A plane flies 1,600 ${l} in 2 hours. Its unit rate is 800 ${l} per hour.`))(US ? ["miles", "mile"] : ["kilometers", "kilometer"]),
-  rw: (([l, w]) => I("First the rate for 1", `In most problems with rates, the unit rate is the key. Find the amount for 1 first. Then multiply it to get the amount for more hours, minutes, or things. If the total is known and the time is asked, divide the total by the unit rate. If a trip has two parts, work out each part with its own speed and its own time, and then add. If water runs in and out, or two people move toward each other, find out what changes in 1 minute or in 1 hour altogether. At the end, ask yourself if the answer makes sense.`, `A plane flies 1,600 ${l} in 2 hours, so 800 ${l} per hour. In 10 hours it flies 8,000 ${l}. A ship pump that moves 200 ${w} per minute needs 5 minutes for 1,000 ${w}.`))(US ? ["miles", "gallons"] : ["kilometers", "liters"]),
-  rt: I("Every column has the same ratio", "A ratio table has a row for each amount. All its columns show the same ratio. You get a new column if you multiply or divide both numbers of a column by the same number. You must not add the same number to both. To find a missing number, look at a column that is complete. By which number is the known amount multiplied? Multiply the other one by it too. If it does not work directly, go to the simplest form first and multiply from there. To check a column, see if it can be made from the simplest form.", "100 lamps go with 300 candles. For 700 lamps multiply both by 7: that is 2,100 candles."),
-  pi: I("The whole is 100%", "Percent means out of 100. The whole picture is always 100%. If it is a big square of 100 small ones, each small square is 1%, and a full column is 10%. If a strip or a group has fewer parts, find out how much one part is: divide 100% by the number of equal parts. Then multiply by the parts you see. The part that is not colored is the rest up to 100%. If there are two whole pictures, there can be more than 100%. A percent does not have to be a whole number.", "A strip has 50 equal parts, and 1 part is blue. Each part is 2%, so 2% is blue and 98% is white."),
-  bs: I("Percents you should know", "Some percents are easy, because they cut a strip into a few equal parts. 50% is one half, 25% is one fourth, 20% is one fifth, and 10% is one tenth. One third is a little more than 33%: it is exactly 33 and one third percent. The strip has two rows of numbers: percents above, amounts below. To find a percent of an amount, find one part first and take it as many times as you need. If you know the amount of some parts, divide to find one part, and then find all of them. More than 100% is more than the whole.", "One tenth of 5,000 is 500. So 10% of 5,000 is 500."),
-  fg: I("Paint the fraction", "A grid of 100 squares shows fractions and percents at the same time. Each square is 1/100, and that is 1%. To show a fraction, cut the grid into as many equal groups as the denominator says, and paint as many of them as the numerator says. Count the painted squares: that is the percent. You can also multiply the numerator and the denominator by the same number until the denominator is 100. If the denominator is 200, divide both by 2. Sometimes the last square is only half painted. Then the percent ends in a half.", "1/100 is 1 square, or 1%, and 99/100 is 99 squares, or 99%."),
-  cv: I("Percent means out of 100", "Fractions, decimals, and percents are three ways to write the same number. Percent means out of 100. To change a percent into a decimal, divide by 100: the point moves two places to the left. To change a decimal into a percent, multiply by 100. To change a fraction into a percent, make the denominator 100, or divide the numerator by the denominator first. To change a percent into a fraction, write it over 100 and simplify. 1 whole is 100%, so a number greater than 1 is more than 100%.", "1% = 1/100 = 0.01, and 500% is 5 wholes."),
-  cw: I("Choose one way to write them", "In a story, a part of something can be a fraction, a decimal, or a percent. To compare or add such parts, write them all in the same way, for example as percents. A part of a group is a fraction: the part is above, and the whole group is below. Make the denominator 100 to get the percent. All the parts together are 100%, so you find the rest by subtracting from 100%. To find a percent of a number, write the percent as a simple fraction, and take that fraction of the number. Read again at the end: is it the part, or the rest?", "1 of 100 lamps is broken. That is 1%, so 99% of them work."),
-  ua: I("From a slanted shape to a rectangle", "A parallelogram has two pairs of parallel sides. Cut off a triangle at one side with a cut straight up, and move it to the other side. You get a rectangle with the same base, the same height, and the same area. So the area of a parallelogram is base times height. The height goes straight up from the base and makes a right angle with it. It is not the slanted side: that one is longer. Two parallelograms with equal bases and equal heights have equal areas, even if one leans more than the other.", "A parallelogram with base 100 units and height 30 units covers 3,000 square units, just like a rectangle of 100 by 30 units."),
-  ap: (([s, l]) => I("Base times height", "The area of a parallelogram is its base times its height. Any side can be the base. The height is the straight distance from the base to the side across from it, at a right angle. The length of the slanted side is not needed. A rhombus is a parallelogram with 4 equal sides, so its area is side times height. If you know the area and one of the two lengths, divide to find the other. A parallelogram has two different heights, one for each pair of sides, but only one area. Areas are measured in square units.", `Base 200 ${l}, height 40 ${l}: the area is 8,000 square ${s}.`))(US ? ["feet", "feet"] : ["meters", "meters"]),
-});
-const IM = intros(); US = true; const IU = intros(); US = false;
-const usQuiz = (quiz: GkChapter["quiz"]): GkChapter["quiz"] => (rnd) => { US = true; try { return quiz(rnd); } finally { US = false; } };
 let J = 0; // small strides through the seed, as in Topic 8
-const CH = (id: string, k: keyof typeof T17): GkChapter => { J = (J % 10) + 1; return C(id, IM[k], by(J, T17[k])); };
-const CU = (id: string, k: keyof typeof T17): GkChapter => { const c = CH(id, k); return { ...c, us: { intro: IU[k], quiz: C(id, IU[k], usQuiz(by(J + 3, T17[k]))).quiz } }; };
+const { CH, CU } = builder({ T: T17, intro: INTRO17, introUS: INTRO17_US, extra: EXTRA17, third: THIRD17, stride: () => (J = (J % 10) + 1) });
 export const CHAPTERS: GkChapter[] = [
   CH("17.1.1", "dm"), CH("17.1.2", "fw"), CH("17.1.3", "rc"),
   CH("17.2.1", "gi"), CH("17.2.2", "oi"), CH("17.2.3", "co"), CH("17.2.4", "ui"),
