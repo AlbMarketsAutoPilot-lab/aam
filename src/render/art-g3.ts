@@ -84,7 +84,7 @@ export function strip(k: number, size: number | "?", total: number | "?"): strin
   const L = Math.max(300, Math.min(440, 44 * k)), x0 = 18, W = L + 36, by = 62, h = 50, H = by + h + 16, w = L / k;
   let s = card(W, H);
   s += `<path d="M${x0} 52V42H${x0 + L}V52M${x0 + L / 2} 42V38" fill="none" stroke="${INK}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>`;
-  s += total === "?" ? ask(x0 + L / 2, 22, 15) : `<rect x="${x0 + L / 2 - 30}" y="8" width="60" height="30" rx="6" fill="#fffaf0"/>` + num(x0 + L / 2, 32, total, 26);
+  s += total === "?" ? ask(x0 + L / 2, 22, 15) : `<rect x="${x0 + L / 2 - 30}" y="8" width="60" height="30" rx="6" fill="#fffaf0"/>` + num(x0 + L / 2, 32, total.toLocaleString("en-US"), 26);
   for (let i = 0; i < k; i++) {
     const x = x0 + i * w;
     s += `<rect x="${x}" y="${by}" width="${w}" height="${h}" fill="${FILL[i % 2]}" ${S2}/>`;

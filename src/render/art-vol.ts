@@ -121,7 +121,7 @@ export function plane(p: Plane): string {
 // upper one first, joined by a line.
 export type Tree = { kind: "tree"; nodes: [string, number, number][]; links: XY[] };
 export function tree(p: Tree): string {
-  const FS = 23, rh = 48, bh = 34, num = p.nodes.some(([t]) => /\d/.test(t)), wide = (t: string) => (t === "?" ? (num ? 40 : 116) : t.length * FS * 0.46 + 16), Y = (r: number) => 12 + r * rh;
+  const FS = 23, rh = 48, bh = 34, num = p.nodes.some(([t]) => /\d/.test(t)), wide = (t: string) => (t === "?" ? (num ? 40 : 116) : t.length * FS * 0.5 + 18), Y = (r: number) => 12 + r * rh;
   const W = Math.max(...p.nodes.map(([t, x]) => x + wide(t) / 2)) + 10, H = Y(Math.max(...p.nodes.map((n) => n[2]))) + bh + 12;
   let s = `<rect class="bgc" x="2" y="5" width="${f1(W)}" height="${f1(H)}" rx="10" fill="#2b124826"/><rect class="bgc" x="0" y="0" width="${f1(W)}" height="${f1(H)}" rx="10" fill="#fffaf0" ${S}/>`;
   for (const [a, b] of p.links) s += `<path d="M${p.nodes[a][1]} ${Y(p.nodes[a][2]) + bh}L${p.nodes[b][1]} ${Y(p.nodes[b][2])}" stroke="${INK}" stroke-width="2.4" stroke-linecap="round"/>`;
@@ -306,7 +306,7 @@ export function pstrip(p: PStrip): string {
   const L = 345, x0 = 32, y = 40, bh = 42, u = L / p.n, W = L + 74, low = p.whole !== undefined, H = y + bh + (low ? 40 : 14), X = x0 + p.k * u;
   let s = "";
   for (let i = 0; i < p.n; i++) s += `<rect x="${f1(x0 + i * u)}" y="${y}" width="${f1(u)}" height="${bh}" fill="${i < p.k ? "#7fb2e0" : "#ffffff"}" ${S2}/>`;
-  const put = (x: number, yy: number, t: string | number) => (t === "?" ? q17(x, yy) : t17(x, yy, String(t), "middle", 22));
+  const put = (x: number, yy: number, t: string | number) => (t === "?" ? q17(x, yy) : t17(x, yy, typeof t === "number" ? t.toLocaleString("en-US") : t, "middle", 22));
   s += `<path d="M${f1(X)} ${y - 6}V${y + bh + (low ? 6 : 0)}" stroke="${INK}" stroke-width="3.4"/>` + put(x0, y - 12, "0%") + put(x0 + L, y - 12, "100%") + put(X, y - 12, p.pct);
   if (low) s += put(x0, y + bh + 28, "0") + put(x0 + L, y + bh + 28, p.whole!) + (p.part === undefined ? "" : put(X, y + bh + 28, p.part));
   return card17(W, H, `A strip of ${p.n} equal parts, ${p.k} of them blue, from 0% to 100%, ${p.pct} at the end of the blue part${low ? `; the whole strip is ${p.whole}${p.part === undefined ? "" : `, the blue part ${p.part}`}` : ""}.`, s);

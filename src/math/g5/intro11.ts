@@ -78,7 +78,7 @@ const fill = (u: U, [l, w, h]: number[], [f, H]: number[], [V, a, b]: number[], 
 The space in a room, a tank or a box is its volume. Use the lengths on the inside.
 A chest is ${l} ${u.s} long, ${w} ${u.s} wide and ${h} ${u.s} tall on the inside. Its space is ${B(l, w, h)} ${u.c}.
 #example Example 1: The floor is known
-A hall has a floor of ${f} square ${u.W === "foot" ? "feet" : "meters"} and is ${H} ${u.S} tall. The area of the floor is already length × width. So multiply once more: ${B(f, H)} ${u.C} of air.
+A hall has a floor of ${f.toLocaleString("en-US")} square ${u.W === "foot" ? "feet" : "meters"} and is ${H} ${u.S} tall. The area of the floor is already length × width. So multiply once more: ${B(f, H)} ${u.C} of air.
 #example Example 2: A missing length
 A cellar has ${cm(V)} ${u.C} of space. It is ${a} ${u.S} long and ${b} ${u.S} wide. ${P(a, b)} and ${cm(V)} ÷ ${a * b} = **${V / (a * b)}**. It is ${V / (a * b)} ${u.S} tall.
 #example Example 3: Water in a tank

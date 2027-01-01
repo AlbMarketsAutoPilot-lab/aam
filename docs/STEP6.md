@@ -66,6 +66,11 @@ So Kindergarten to Grade 4 need many new types; from Grade 5 on the work is the 
   `thing` and `goods` choose what is sold by its price. Topic 6 uses `dec04.ts`, too (through `t04.ts`): a change there changes its questions.
 - **Whole-number division, Topic 5:** the helpers (`mk`, `how`, `es`, `am`) are in `div05.ts`; `wq` and `tx` come from `extra03.ts`. Its checker's `far` keeps the
   other options of an estimate far from the exact value, too.
+- **From Topic 6 on, the shared parts of a grade** (Topics 6 to 17 of Grade 5 are built this way; copy `extra16.ts`, `intro16.ts`, the end of `t16.ts`):
+  `build.ts`: `builder({ T, intro, introUS, extra, third, stride, after })` makes the chapters (`CH`) and those with units (`CU`); `sys.us` tells the
+  unit system; `wn` (whole numbers), `bq` (any number shown by a function, also below 0), `tt` (texts) put the right answer equally often in each rank.
+  `test/g5/kit.ts`: what all checkers share. Helpers per Topic: `frac07`, `frac08`, `data10`, `vol11`, `unit12`, `expr13`, `plane14`, `line15`, `geo16`, `step17`.
+  A chapter without a US version has no measurement unit anywhere, also not in its introduction.
 - **Options of equal value are never shown** (`distinct` in `src/math/safe.ts`): "which one is NOT equal" needs whole equations as options.
 - **Reading a lesson of each chapter with own eyes is worth it:** in Topic 1 it found old mistakes that no test saw (a bookmark dearer than its
   book, "1 ten thousands", "the whole numbers place", a correction that was not true).

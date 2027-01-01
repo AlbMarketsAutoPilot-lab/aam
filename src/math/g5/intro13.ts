@@ -113,7 +113,7 @@ For + and × the order does not matter. For − and ÷ it does!
 "1/3 of 66" means 1/3 × 66. It is the same as 66 ÷ 3 = **22**.
 "One tenth of 14" is 14 ÷ 10 = **1.4**.
 #example Example 3: A story
-A rope of 91 feet is cut into 7 equal pieces. How long is one piece? Equal parts: 91 ÷ 7.
+91 cards lie in 7 equal piles. How many cards are in one pile? Equal parts: 91 ÷ 7.
 Ben has 91 stamps, 7 more than Eva. How many does Eva have? The word "more" is there, but Eva has fewer: 91 − 7.
 #example Example 4: One number leads to the next one
 Number A is one tenth of 64. Number B is 2.7 more than number A. What is number B?

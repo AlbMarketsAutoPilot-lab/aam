@@ -127,7 +127,7 @@ const nice: R[] = N.flatMap((n) => Array.from({ length: n - 1 }, (_, i): R => [i
 /** 8.5.3: a secret fraction, then another product. */
 const b1: Maker = (rnd) => {
   const { f, y, g, A } = re(() => { const [f, y, g] = [pick(rnd, nice), pick(rnd, nice), pick(rnd, nice)], A = mul(y, g); return S(f) !== S(g) && f[1] * y[1] <= 72 && fine(A, 72) && gcd(f[0] * y[0], f[1] * y[1]) === 1 ? { f, y, g, A } : undefined; }), p = mul(f, y);
-  return f2(rnd, L, form(rnd, `${S(f)} times a secret fraction is ${S(p)}. What is ${S(g)} times the same secret fraction?`, `${S(f)} ${X} ___ = ${S(p)}. What is the product when the missing fraction is multiplied by ${S(g)}?`), A, [
+  return f2(rnd, L, form(rnd, `${S(f)} times a secret fraction is ${S(p)}. What is ${S(g)} times the same secret fraction?`, `You multiply ${S(f)} by a secret fraction and get ${S(p)}. What do you get when you multiply ${S(g)} by the same secret fraction?`), A, [
     [y, `That is the secret fraction. Now multiply it by ${S(g)}.`], [mul(p, g), `${S(p)} still has ${S(f)} in it. Find the secret fraction first.`], [add(y, g), "That adds instead of multiplying."], [mul(p, f), `Do not multiply by ${S(f)} again.`], [p, "That is the product you know already."],
   ], `${S(f)} ${X} ${S(y)} = ${S(p)}, so the secret fraction is ${S(y)}. ${how([g, y])}`);
 };

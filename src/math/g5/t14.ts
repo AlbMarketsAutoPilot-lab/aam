@@ -168,8 +168,8 @@ const tPair: Gen = (rnd, level) => {
 };
 const tPoint: Gen = (rnd, level) => {
   const [d, i, l] = re(() => {
-    const d = data(rnd), i = int(rnd, 0, 4), [x, y] = d.r[i], a = other(rnd, d, i), b = other(rnd, d, i), l: Pt[] = [[x, y], [x, a[1]], [b[0], y], a];
-    return l.every((p, k) => l.slice(k + 1).every((q) => !same(p, q))) ? [d, i, l] as const : undefined;
+    const d = data(rnd), i = int(rnd, 0, 4), [x, y] = d.r[i], a = other(rnd, d, i), b = other(rnd, d, i), l: Pt[] = [[x, y], [x, a[1]], [b[0], y], a], sy = (d.ax as { sy?: number }).sy ?? 1;
+    return l.every((p, k) => l.slice(k + 1).every((q) => !same(p, q) && apart([p[0], p[1] / sy], [q[0], q[1] / sy]))) ? [d, i, l] as const : undefined; // two letters need room
   }), s = shuffled(rnd, [...l]), k = s.indexOf(l[0]), [x, y] = d.r[i];
   return tq(level, `${d.head} ${form(rnd, `Which point of the graph is right for ${d.w} ${x}?`, `Which point shows ${d.w} ${x} on the graph?`)}`, `Point ${AB[k]}`, s.map(([a, b], j): TCand => [`Point ${AB[j]}`, a === x ? `Point ${AB[j]} is above ${x}, but it shows ${b}, not ${y}.` : `Point ${AB[j]} is above ${a}: that is ${d.w} ${a}.`]), `Go right to ${x}, then up to ${y}.`, grid(d, s.map(([a, b], j): [number, number, string] => [a, b, AB[j]])));
 };

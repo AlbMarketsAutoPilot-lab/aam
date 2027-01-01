@@ -91,7 +91,7 @@ You know that 24 ÷ 2 = 12. With this one fact you can also find 2.4 ÷ 2 or 0.2
 - 24 ÷ 2 = 12
 - 2.4 ÷ 2 = 1.2
 - 0.24 ÷ 2 = 0.12
-Think of 24 liters of juice for 2 tables, then of 2.4 liters for 2 tables. There is 10 times less juice, so each table gets 10 times less. The quotient does the same as the dividend.
+Think of 24 dollars for 2 people, then of 2.4 dollars for 2 people. There is 10 times less money, so each one gets 10 times less. The quotient does the same as the dividend.
 # When the divisor gets greater
 - 24 ÷ 2 = 12
 - 24 ÷ 20 = 1.2

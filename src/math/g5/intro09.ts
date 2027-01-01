@@ -194,7 +194,7 @@ Divide the number of hops by the hops in 1 whole. You must get the number where 
 #sum Remember
 - Whole number ÷ unit fraction: how many parts fit?
 - Hops in 1 whole × wholes = all the hops.
-- The smaller the hop, the more hops you need.`, { "How many parts fit?": hops(11, 3, 11), "Example 2: Strips": bars({ n: 13, k: 13 }, { n: 13, k: 13 }) }),
+- The smaller the hop, the more hops you need.`, { "How many parts fit?": hops(11, 1, 11), "Example 2: Strips": bars({ n: 13, k: 13 }, { n: 13, k: 13 }) }),
   wa: lesson(`
 # Count the small parts
 Each big square is 1 whole. It has 7 columns and 3 rows, so it has 7 × 3 = 21 small parts. One small part is 1/21 of a square.
@@ -330,7 +330,7 @@ Check an area with a multiplication: 22 × 1/11 = 2.
   nb: lesson(`
 # Number of hops or length of a hop
 A number line shows both kinds of division.
-- You know how long one hop is, and you look for the **number** of hops. How many hops of 1/11 lead to 4? 4 ÷ 1/11 = 44 hops.
+- You know how long one hop is, and you look for the **number** of hops. How many hops of 1/11 lead to 4? On the line there are 11 hops up to 1. So up to 4 there are 4 times as many: 4 ÷ 1/11 = 44 hops.
 - You know the number of hops, and you look for the **length** of a hop. 4 equal hops lead to 1/11. How long is each one? 1/11 ÷ 4 = 1/44.
 #example Example 1: From one point to another
 How many hops of 1/13 lead from 2 to 7?
@@ -355,7 +355,7 @@ Number of hops × length of one hop = the whole way. 44 × 1/11 = 4, and 4 × 1/
 #sum Remember
 - First find how long the way is: end − start.
 - Way ÷ length of a hop = number of hops.
-- Way ÷ number of hops = length of a hop.`, { "Number of hops or length of a hop": hops(11, 4, 11), "Example 2: Go on with the same hops": hops(22, 1, 2, 1, { pts: [[2, "A"]] }) }),
+- Way ÷ number of hops = length of a hop.`, { "Number of hops or length of a hop": hops(11, 1, 11), "Example 2: Go on with the same hops": hops(22, 1, 2, 1, { pts: [[2, "A"]] }) }),
   bo: lesson(`
 # Which number is divided?
 12 ÷ 1/11 and 1/11 ÷ 12 look almost the same. But they ask different things.

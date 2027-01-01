@@ -268,7 +268,7 @@ Draw two rings that overlap. Write the squares in the middle, and add all the pa
 #sum Remember
 - Every shape is a kind of the shapes above it.
 - One shape that does not fit proves that "every" is wrong.
-- Squares belong to both groups: do not count them twice.`, { "A tree of shapes": { kind: "tree", nodes: [["Quadrilateral", 165, 0], ["Trapezoid", 72, 1], ["Parallelogram", 250, 1], ["Rectangle", 180, 2], ["Rhombus", 320, 2], ["Square", 250, 3]], links: [[0, 1], [0, 2], [2, 3], [2, 4], [3, 5], [4, 5]] } as unknown as CountPic }),
+- Squares belong to both groups: do not count them twice.`, { "A tree of shapes": { kind: "tree", nodes: [["Quadrilateral", 150, 0], ["Trapezoid", 64, 1], ["Parallelogram", 236, 1], ["Rectangle", 176, 2], ["Rhombus", 300, 2], ["Square", 236, 3]], links: [[0, 1], [0, 2], [2, 3], [2, 4], [3, 5], [4, 5]] } as unknown as CountPic }),
   ra: lesson(`
 # Say it and prove it
 "I think so" is not a proof. An argument needs a reason that is always enough. To prove a name, show what the name needs:

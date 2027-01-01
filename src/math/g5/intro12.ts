@@ -346,7 +346,7 @@ ${t("Shop A: 500 grams for $4. Shop B: 2 kilograms for $15. Compare the same amo
 #example Example 4: A machine
 ${t("A machine fills a cup with 300 grams of yogurt every 4 seconds. How many kilograms is that in 1 hour?\n1. 1 hour is 60 × 60 = 3,600 seconds.\n2. Cups in 1 hour: 3,600 ÷ 4 = 900.\n3. Grams: 900 × 300 = 270,000.\n4. Kilograms: 270,000 ÷ 1,000 = **270**.", "A machine fills a cup with 5 ounces of yogurt every 4 seconds. How many pounds is that in 2 hours?\n1. 2 hours are 2 × 3,600 = 7,200 seconds.\n2. Cups: 7,200 ÷ 4 = 1,800.\n3. Ounces: 1,800 × 5 = 9,000.\n4. Pounds: 9,000 ÷ 16 = **562 1/2**.")}
 #watch Watch out
-"Every 4 seconds" means: divide the seconds by 4. It does not mean 4 cups in a second.
+"Every 4 seconds" means: divide the seconds by 4. It does not mean four in one second.
 #check Check yourself
 Write a short word next to each number: days, bags, ${t("grams", "ounces")}. Can you say what each step found?
 #sum Remember

@@ -167,7 +167,7 @@ Is (40, 90) on the line of y = x + 50? Put in x: 40 + 50 = **90**. Yes. Is (90, 
 #example Example 3: Where does it start?
 On the y-axis, x is 0. So y = 7 × x + 50 starts at (0, 50).
 #example Example 4: A story
-A taxi costs $6, plus $3 for each mile. x is the miles, and y is the dollars: y = 6 + 3 × x. For 20 miles, it is 6 + 60 = **66** dollars.
+A boat costs $6, plus $3 for each hour. x is the hours, and y is the dollars: y = 6 + 3 × x. For 20 hours, it is 6 + 60 = **66** dollars.
 #example Example 5: Two lines
 Ben has $50 and saves $5 each week. Eva has $0 and saves $15 each week. Each week Eva gets $10 closer. So after 50 ÷ 10 = 5 weeks their lines meet: both have $75.
 #example Example 6: One is finished

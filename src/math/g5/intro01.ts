@@ -820,7 +820,7 @@ Count full columns by tens, then the single squares. Count once more from the ot
   // ---- 1.6.1 ----
   rd: lesson(`
 # What rounding is for
-A scale shows 70.351 pounds. Usually nobody needs it so exactly: "about 70.4" is easier to say and to remember. Rounding gives you a simple number close to the exact one.
+A clock shows 70.351 seconds after a race. Usually nobody needs it so exactly: "about 70.4" is easier to say and to remember. Rounding gives you a simple number close to the exact one.
 The question is always: which one is nearest?
 #example Example 1: Think of the number line
 Round 70.351 to the nearest tenth.

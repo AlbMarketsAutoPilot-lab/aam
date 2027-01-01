@@ -10,17 +10,26 @@
       "text": "The solution is the number that makes the equation true. There are two ways to find it.\n- Try numbers: put each one in, and see if both sides are equal.\n- Go back: undo what was done to x.\nTo undo + use −. To undo − use +. To undo × use ÷. To undo ÷ use ×.",
       "pic": {
         "kind": "table",
+        "comma": true,
         "head": [
-          "Equation",
+          "Done to x",
           "Undo it"
         ],
         "rows": [
           [
-            "x + 350 = 900",
+            "+ 350",
             "− 350"
           ],
           [
-            "x ÷ 30 = 20",
+            "− 350",
+            "+ 350"
+          ],
+          [
+            "× 30",
+            "÷ 30"
+          ],
+          [
+            "÷ 30",
             "× 30"
           ]
         ]

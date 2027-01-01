@@ -3,6 +3,7 @@
 import type { CountPic } from "../../render/art-count";
 import { lesson } from "../intro";
 
+const c = (v: number) => v.toLocaleString("en-US");
 const P = (x: unknown) => x as CountPic;
 
 /** 17.7.1: speeds and prices, w = the long way, w1 = one of them, kg = the weight */
@@ -14,7 +15,7 @@ A rate compares two amounts with different units: ${u.w} and hours, or dollars a
 - $4 per ${u.kg1}: $4 for 1 ${u.kg1}.
 To find the unit rate, divide by the number that should become 1.
 #example Example 1: A speed
-A ship goes ${u.d} ${u.w} in 11 hours. In 1 hour it goes ${u.d} ÷ 11 = **${u.v}** ${u.w}.
+A ship goes ${c(u.d)} ${u.w} in 11 hours. In 1 hour it goes ${c(u.d)} ÷ 11 = **${u.v}** ${u.w}.
 #example Example 2: A price
 11 cards cost $13.20. One card costs 13.20 ÷ 11 = **1.20** dollars.
 #example Example 3: Two unit rates
@@ -44,27 +45,27 @@ In most stories with rates, one number is the key: the amount for 1 hour, 1 minu
 - You know the time and want the way: multiply by the unit rate.
 - You know the way and want the time: divide by the unit rate.
 #example Example 1: More hours
-A ship goes ${u.d1} ${u.w} in 12 hours. How far does it go in 13 hours?
-1 hour: ${u.d1} ÷ 12 = ${u.v}. 13 hours: 13 × ${u.v} = **${u.d13}** ${u.w}.
+A ship goes ${c(u.d1)} ${u.w} in 12 hours. How far does it go in 13 hours?
+1 hour: ${c(u.d1)} ÷ 12 = ${u.v}. 13 hours: 13 × ${u.v} = **${c(u.d13)}** ${u.w}.
 #example Example 2: A trip with two parts
-Work out each part with its own speed. 11 hours at ${u.a} ${u.w} per hour are ${u.aT} ${u.w}. 10 hours at ${u.b} ${u.w} per hour are ${u.bT} ${u.w}. Together: ${u.aT} + ${u.bT} = **${u.sum}** ${u.w}.
+Work out each part with its own speed. 11 hours at ${u.a} ${u.w} per hour are ${c(u.aT)} ${u.w}. 10 hours at ${u.b} ${u.w} per hour are ${c(u.bT)} ${u.w}. Together: ${c(u.aT)} + ${c(u.bT)} = **${c(u.sum)}** ${u.w}.
 #example Example 3: In and out
 Each minute 50 ${u.l} run into a tank, and 20 ${u.l} run out. So each minute the tank gets 30 ${u.l} more. For 600 ${u.l} it takes 600 ÷ 30 = **20** minutes.
 #example Example 4: Toward each other
 Two boats come toward each other at 20 and 30 ${u.w} per hour. Each hour they come 50 ${u.w} closer. From 700 ${u.w} apart, they meet after 14 hours.
 #example Example 5: Who catches whom?
 A ship leaves at ${u.s} ${u.w} per hour. Five hours later, a faster ship follows it at ${u.f} ${u.w} per hour. After how many hours does it catch up?
-1. How far ahead is the first ship? 5 × ${u.s} = ${u.s2} ${u.w}.
+1. How far ahead is the first ship? 5 × ${u.s} = ${c(u.s2)} ${u.w}.
 2. Both drive the same way. Each hour the second one comes ${u.f} − ${u.s} = ${u.gap} ${u.w} closer.
-3. ${u.s2} ÷ ${u.gap} = **${u.s2 / u.gap}** hours.
+3. ${c(u.s2)} ÷ ${u.gap} = **${u.s2 / u.gap}** hours.
 #watch Watch out
 The first ship does not stop and wait. So do not divide by ${u.f}. Divide by the ${u.gap} ${u.w} that the second one gains each hour.
 #check Check yourself
-Work out both ways. The first ship has gone ${u.s2 / u.gap + 5} hours, the second one ${u.s2 / u.gap} hours. ${u.s2 / u.gap + 5} × ${u.s} and ${u.s2 / u.gap} × ${u.f} are both ${(u.s2 / u.gap) * u.f}. They meet!
+Work out both ways. The first ship has gone ${u.s2 / u.gap + 5} hours, the second one ${u.s2 / u.gap} hours. ${u.s2 / u.gap + 5} × ${u.s} and ${u.s2 / u.gap} × ${u.f} are both ${c((u.s2 / u.gap) * u.f)}. They meet!
 #sum Remember
 - First find the amount for 1.
 - Toward each other: add the speeds.
-- One behind the other: subtract the speeds.`, { "First the amount for 1": P({ kind: "rtab", heads: ["Hours", u.w[0].toUpperCase() + u.w.slice(1)], rows: [[1, 12, 13], [u.v, u.d1, u.d13]] }) });
+- One behind the other: subtract the speeds.`, { "First the amount for 1": P({ kind: "rtab", heads: ["Hours", u.w[0].toUpperCase() + u.w.slice(1)], rows: [[1, 12, 13], [u.v, u.d1, u.d13].map((v) => v.toLocaleString("en-US"))] }) });
 
 type A = { u: string; sq: string; b: number; h: number; sl: number; ar: number; pb: string; ph: number; par: string; c: number; W: number; H: number; wh: string; dw: number; dh: number; d: number; left: string; can: number; n: number };
 const area = (a: A) => lesson(`
@@ -72,13 +73,13 @@ const area = (a: A) => lesson(`
 The area of a parallelogram is its base times its height. Any side can be the base. The height goes straight across, at a right angle to the base. The length of the slanted side is not needed for the area.
 The unit of an area is a square unit, such as square ${a.sq}.
 #example Example 1: Three numbers, two of them count
-A parallelogram has a base of ${a.b} ${a.u}, a height of ${a.h} ${a.u}, and slanted sides of ${a.sl} ${a.u}. Its area: ${a.b} × ${a.h} = **${a.ar}** square ${a.u}. The ${a.sl} is only for the way around it.
+A parallelogram has a base of ${a.b} ${a.u}, a height of ${a.h} ${a.u}, and slanted sides of ${a.sl} ${a.u}. Its area: ${a.b} × ${a.h} = **${c(a.ar)}** square ${a.u}. The ${a.sl} is only for the way around it.
 #example Example 2: A decimal
 Base ${a.pb} ${a.u}, height ${a.ph} ${a.u}: ${a.pb} × ${a.ph} = **${a.par}** square ${a.u}.
 #example Example 3: A rhombus
 A rhombus is a parallelogram with 4 equal sides. So its area is side times height, too. It is not side times side! If its perimeter is 200 ${a.u}, one side is 200 ÷ 4 = 50 ${a.u}.
 #example Example 4: Go back
-The area is ${a.ar} square ${a.u}, and the base is ${a.b} ${a.u}. Then the height is ${a.ar} ÷ ${a.b} = ${a.h} ${a.u}. This works for both pairs of sides: each side has its own height, but the area is the same.
+The area is ${c(a.ar)} square ${a.u}, and the base is ${a.b} ${a.u}. Then the height is ${c(a.ar)} ÷ ${a.b} = ${a.h} ${a.u}. This works for both pairs of sides: each side has its own height, but the area is the same.
 #example Example 5: A wall with a window
 A wall is a parallelogram: base ${a.W} ${a.u}, height ${a.H} ${a.u}. It has a window of ${a.dw} ${a.u} by ${a.dh} ${a.u}. One can of paint is enough for ${a.can} square ${a.u}. How many cans do you need?
 1. The whole shape: ${a.W} × ${a.H} = ${a.wh} square ${a.u}.
@@ -101,10 +102,10 @@ A division with a fraction can ask two things.
 - 5 ÷ 1/2: how many halves fit into 5?
 - 1/2 ÷ 5: how much does each one get when 5 share a half?
 #example Example 1: Hops on a number line
-How many hops of 5/6 fit into 5? Start at 0, and hop 5/6 each time. Look at the picture: 6 hops reach 5. So 5 ÷ 5/6 = **6**.
+How many hops of 3/8 fit into 3? Start at 0, and hop 3/8 each time. Look at the picture: 8 hops reach 3. So 3 ÷ 3/8 = **8**.
 Count the hops, not the small parts.
 #example Example 2: Why does it work?
-5 wholes are 30 sixths. One hop takes 5 sixths. 30 ÷ 5 = 6 hops.
+3 wholes are 24 eighths. One hop takes 3 eighths. 24 ÷ 3 = 8 hops.
 #example Example 3: Share the parts
 6/7 of a strip is blue. 3 people share it. 6 parts ÷ 3 = 2 parts for each. So 6/7 ÷ 3 = **2/7**. The size of a part does not change.
 #example Example 4: Cut smaller parts
@@ -124,7 +125,7 @@ Multiply the number of hops by the size of one hop. Do you come to the end of th
 #sum Remember
 - A whole number ÷ a fraction: how many fit?
 - A fraction ÷ a whole number: how much for each?
-- Write both with the same small parts, and count.`, { "Example 1: Hops on a number line": P({ kind: "fline", n: 6, to: 5, hops: 6, step: 5 }) }),
+- Write both with the same small parts, and count.`, { "How many fit, or how much each?": P({ kind: "fline", n: 8, to: 3, hops: 8, step: 3 }) }),
   fw: lesson(`
 # Turn the divisor around
 You do not need a picture each time. To divide by a number, multiply by its reciprocal: the number turned around. Only the second number, the divisor, turns around.
@@ -272,7 +273,7 @@ We use integers when things go two ways from a starting point: above or below, w
 - a debt of $90: −90
 An integer has no fraction or decimal part. So 1/2 and 70.5 are not integers, but 0 and −90 are.
 #example Example 1: What does it tell?
-A diver is at −90 feet. That tells the place: 90 feet below the water line. It does not tell how the diver got there.
+A game shows −90 points. That tells where you are now: 90 points below 0. It does not tell how you got there.
 #example Example 2: A change through 0
 It is 60 degrees, and then it gets 90 degrees colder. 60 of the 90 bring you to 0, and 30 are left. So it is **−30** degrees.
 #example Example 3: Distance from 0
@@ -349,7 +350,7 @@ Write the power out with all its factors. Count them one by one.
 #sum Remember
 - The base is the factor.
 - The exponent counts the factors.
-- The same base again: add up the factors.`, { "A short way to multiply": P({ kind: "table", head: ["Power", "Factors", "Value"], rows: [["15¹", "15", "15"], ["15²", "15 × 15", "225"], ["15³", "15 × 15 × 15", "3,375"]] }) }),
+- The same base again: add up the factors.`, { "A short way to multiply": P({ kind: "table", comma: true, head: ["Power", "Value"], rows: [["15¹", 15], ["15²", 225], ["15³", 3375]] }) }),
   ep: lesson(`
 # Work out the power first
 To evaluate a power, multiply step by step, and count the factors.
@@ -376,7 +377,7 @@ Is a power of a number larger than 1 larger than the number? It must be. Is a po
 #sum Remember
 - Parentheses, then powers, then × and ÷, then + and −.
 - Count the factors while you multiply.
-- The square of a sum is not the sum of the squares.`, { "Example 5: Are they equal?": P({ kind: "table", head: ["", "20", "30"], rows: [["20", "400", "600"], ["30", "600", "900"]] }) }),
+- The square of a sum is not the sum of the squares.`, { "Example 5: Are they equal?": P({ kind: "table", comma: true, head: ["Number", "Its square"], rows: [["20", 400], ["30", 900], ["50", 2500]] }) }),
   mp: lesson(`
 # Go back from a power
 Sometimes you know the value of a power, but not its exponent, or not its base. The letter n stands for the missing number.
@@ -402,7 +403,7 @@ Put 3 in for n, and work it out again: 11 × 8,000 = 88,000, and 88,000 + 50 = 8
 #sum Remember
 - Missing exponent: count the factors.
 - Missing base: try numbers.
-- Undo the last step first.`, { "Go back from a power": P({ kind: "table", head: ["Divide by 13", "2,197", "169", "13"], rows: [["Result", "169", "13", "1"], ["Step", "1", "2", "3"]] }) }),
+- Undo the last step first.`, { "Go back from a power": P({ kind: "table", comma: true, head: ["Power", "Value"], rows: [["13³", 2197], ["13²", 169], ["13¹", 13]] }) }),
   dx: lesson(`
 # Put the number in for x
 An equation says that two sides are equal. The letter x stands for a number. If the number makes both sides equal, we say: it satisfies the equation. Then it is a solution.
@@ -427,7 +428,7 @@ Put all the numbers in: 800 + 50 = 850, and 1,200 − 350 = 850. Both are true.
 #sum Remember
 - A number beside x is multiplied by x.
 - Multiply first, then add or subtract.
-- Both sides equal: it is a solution.`, { "Put the number in for x": P({ kind: "table", head: ["x", "20", "30", "40"], rows: [["x + 35", "55", "65", "75"], ["30x", "600", "900", "1,200"]] }) }),
+- Both sides equal: it is a solution.`, { "Put the number in for x": P({ kind: "table", comma: true, head: ["x", "30x"], rows: [["20", 600], ["30", 900], ["40", 1200]] }) }),
   wx: lesson(`
 # Find the solution
 The solution is the number that makes the equation true. There are two ways to find it.
@@ -455,7 +456,7 @@ Put both numbers in: 20 × 50 + 100 = 1,100, and 150 + 50 = 200. Both equations 
 #sum Remember
 - Undo the steps, the last one first.
 - Use the opposite operation.
-- Put your number in, and see if it is right.`, { "Find the solution": P({ kind: "table", head: ["Equation", "Undo it"], rows: [["x + 350 = 900", "− 350"], ["x ÷ 30 = 20", "× 30"]] }) }),
+- Put your number in, and see if it is right.`, { "Find the solution": P({ kind: "table", comma: true, head: ["Done to x", "Undo it"], rows: [["+ 350", "− 350"], ["− 350", "+ 350"], ["× 30", "÷ 30"], ["÷ 30", "× 30"]] }) }),
   wr: lesson(`
 # Compare two amounts
 A ratio tells how many of one thing there are for a number of another thing. You can write it in two ways: 20 to 30, or 20:30.
@@ -644,7 +645,7 @@ From 2% to 50% it is 48. From 50% to 98% it is 48, too. So 50% is in the middle.
 #sum Remember
 - Percent: hundredths.
 - Times 100 to get the percent, divide by 100 to go back.
-- Two different ways of writing: make them the same first.`, { "Three ways to write one number": P({ kind: "table", head: ["Fraction", "Decimal", "Percent"], rows: [["1/2", "0.5", "50%"], ["49/50", "0.98", "98%"], ["1/50", "0.02", "2%"]] }) }),
+- Two different ways of writing: make them the same first.`, { "Three ways to write one number": P({ kind: "table", comma: true, head: ["Decimal", "Percent"], rows: [["0.02", "2%"], ["0.5", "50%"], ["0.98", "98%"]] }) }),
   cw: lesson(`
 # Choose one way to write them
 In a story, the parts can be fractions, decimals, or percents. To compare them or to add them, write them all in the same way. Percents are often the easiest.

@@ -477,7 +477,7 @@ Put all the parts and your answer together. Do they make the whole or the goal?
   // ---- 7.6.1 ----
   em: lesson(`
 # About how much?
-You have 9 11/13 meters of ribbon and use 3 1/12 meters. Is there enough for another 6 meters? For such a question you do not need an exact answer. Round the numbers and think: about 10 minus about 3 is about 7. Yes, it is enough.
+You have 9 11/13 rolls of ribbon and use 3 1/12 rolls. Is there enough for another 6 rolls? For such a question you do not need an exact answer. Round the numbers and think: about 10 minus about 3 is about 7. Yes, it is enough.
 # Round a mixed number
 Look at the fraction only.
 - Less than 1/2: the whole number stays. 3 1/12 is close to 3.
@@ -493,10 +493,10 @@ Between which two whole numbers is 5 11/13 + 2 8/9?
 #example Example 3: More or less than the estimate?
 In example 2 you could round to 6 + 3 = 9. Both numbers were rounded up. So the estimate is too great, and the exact sum is less than 9. If both numbers are rounded down, the exact sum is more than the estimate.
 #example Example 4: Several numbers
-Mia has 15 1/14 meters of ribbon. She uses 2 12/13, 4 1/15 and 1 17/18 meters. About how much is left?
+Mia has 15 1/14 rolls of ribbon. She uses 2 12/13, 4 1/15 and 1 17/18 rolls. About how much is left?
 1. Round: 15, 3, 4 and 2.
-2. She uses about 3 + 4 + 2 = 9 meters.
-3. 15 − 9 = 6. About 6 meters are left.
+2. She uses about 3 + 4 + 2 = 9 rolls.
+3. 15 − 9 = 6. About 6 rolls are left.
 #watch Watch out
 - Do not just cut off the fraction. 9 11/13 is almost 10, not 9.
 - Round each number before you calculate, not the answer at the end.
