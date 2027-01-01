@@ -397,7 +397,7 @@ Hops of 2/11 start at 0 and go toward 3. After 13 hops, how far is it still?
 1. 13 hops of 2/11 are 26/11, or 2 4/11.
 2. 3 − 2 4/11 = **7/11**.
 #watch Watch out
-"How many hops?" and "how far?" are two questions. Say whether you count hops or measure a length. For full shares, the rest is a part of a loaf, not a part of a share.
+"How many hops?" and "how far?" are two questions. Say whether you count hops or measure a length. If you count full shares of bread, the rest can be told in two ways: as a part of a loaf, or as a part of a share.
 #check Check yourself
 Small hops, many of them: if the hop is shorter than 1, the number of hops is greater than the length of the way.
 #sum Remember
@@ -541,13 +541,13 @@ A box has 10/11 {kilogram|pound} of pepper. Small bags hold 2/33 {kilogram|pound
 #example Example 3: First find the rest
 1/5 of the pepper is used in the kitchen. Then 4/5 of it is left: 10/11 × 4/5 = 8/11 {kilogram|pound}. Only this rest is filled into bags: 8/11 ÷ 2/33 = **12** bags.
 #example Example 4: Toward each other
-Two toy trains start at the two ends of a track of {7|9} {kilometers|miles} and go toward each other. One goes 1/2 {kilometer|mile} in 1/4 hour. The other one goes 1/2 {kilometer|mile} in {1/3|1/5} hour. After how many hours do they meet?
+Two groups of hikers start at the two ends of a trail of {7|9} {kilometers|miles} and go toward each other. One goes 1/2 {kilometer|mile} in 1/4 hour. The other one goes 1/2 {kilometer|mile} in {1/3|1/5} hour. After how many hours do they meet?
 1. The first one in one hour: 1/2 ÷ 1/4 = 2 {kilometers|miles}.
 2. The second one in one hour: {1/2 ÷ 1/3 = 1 1/2|1/2 ÷ 1/5 = 2 1/2} {kilometers|miles}.
 3. Together they close {3 1/2|4 1/2} {kilometers|miles} in one hour.
 4. {7 ÷ 3 1/2|9 ÷ 4 1/2} = **2** hours.
 #watch Watch out
-"1/4 of it is sold" means 1/4 of the honey, not 1/4 {liter|gallon}. Find the rest by multiplying.
+If a story says that 1/4 of the honey is sold, it means 1/4 of all the honey, not 1/4 {liter|gallon}. Find the rest by multiplying.
 #check Check yourself
 A small time means a great amount in one hour. If something takes less than one hour, the answer for one hour is greater than the amount you started with.
 #sum Remember
@@ -677,7 +677,7 @@ A shop buys 24 lamps for $10 each. 4 of them break. The shop wants a profit of $
 #watch Watch out
 Costs count for everything that was bought, also for what breaks or is given away. And something that is paid every day counts once for each day.
 #check Check yourself
-Round to whole dollars and go through the steps again. Money has two places after the point: write $2.50, not $2.5.
+Round to whole dollars and go through the steps again. Money always has two places after the point, as in $2.50.
 #sum Remember
 - One line for every step.
 - Profit: money in − costs.

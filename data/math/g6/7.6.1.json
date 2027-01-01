@@ -316,77 +316,77 @@
         {
           "level": "medium",
           "points": 3,
-          "question": "A sandbox has no top. It is 6.5 meters long, 3 meters wide, and 4.5 meters high. How many square meters of wood are in it?",
-          "answer": "105",
+          "question": "A pool has no top. It is 2.5 meters long, 2 meters wide, and 1 meter high. How many square meters of tile are in it?",
+          "answer": "14",
           "wrong": [
             {
-              "option": "62.25",
-              "text": "The sides come in pairs. Bottom: 6.5 × 3 = 19.5. Sides: 2 × 6.5 × 4.5 = 58.5 and 2 × 3 × 4.5 = 27. 19.5 + 58.5 + 27 = 105."
+              "option": "12",
+              "text": "The left and the right side are both needed. Bottom: 2.5 × 2 = 5. Sides: 2 × 2.5 × 1 = 5 and 2 × 2 × 1 = 4. 5 + 5 + 4 = 14."
             },
             {
-              "option": "56",
-              "text": "That adds all the edges. Bottom: 6.5 × 3 = 19.5. Sides: 2 × 6.5 × 4.5 = 58.5 and 2 × 3 × 4.5 = 27. 19.5 + 58.5 + 27 = 105."
+              "option": "9.5",
+              "text": "The sides come in pairs. Bottom: 2.5 × 2 = 5. Sides: 2 × 2.5 × 1 = 5 and 2 × 2 × 1 = 4. 5 + 5 + 4 = 14."
             },
             {
-              "option": "124.5",
-              "text": "It has no top. Bottom: 6.5 × 3 = 19.5. Sides: 2 × 6.5 × 4.5 = 58.5 and 2 × 3 × 4.5 = 27. 19.5 + 58.5 + 27 = 105."
+              "option": "16",
+              "text": "That is one side too many. Bottom: 2.5 × 2 = 5. Sides: 2 × 2.5 × 1 = 5 and 2 × 2 × 1 = 4. 5 + 5 + 4 = 14."
             }
           ],
-          "right": "105. Bottom: 6.5 × 3 = 19.5. Sides: 2 × 6.5 × 4.5 = 58.5 and 2 × 3 × 4.5 = 27. 19.5 + 58.5 + 27 = 105."
+          "right": "14. Bottom: 2.5 × 2 = 5. Sides: 2 × 2.5 × 1 = 5 and 2 × 2 × 1 = 4. 5 + 5 + 4 = 14."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "Surface: 538 square centimeters. Which edge is missing?",
+          "question": "Surface area: 838 square meters. How high is it?",
           "answer": "16",
           "wrong": [
             {
+              "option": "14",
+              "text": "Check it with the surface area again. Top and bottom: 2 × 11 × 9 = 198. The four sides: 838 − 198 = 640. The perimeter of the base is 40, and 640 ÷ 40 = 16."
+            },
+            {
               "option": "15",
-              "text": "Check it with the surface area again. Top and bottom: 2 × 9 × 5 = 90. The four sides: 538 − 90 = 448. The perimeter of the base is 28, and 448 ÷ 28 = 16."
+              "text": "Check it with the surface area again. Top and bottom: 2 × 11 × 9 = 198. The four sides: 838 − 198 = 640. The perimeter of the base is 40, and 640 ÷ 40 = 16."
             },
             {
               "option": "32",
-              "text": "Divide by both pairs of sides. Top and bottom: 2 × 9 × 5 = 90. The four sides: 538 − 90 = 448. The perimeter of the base is 28, and 448 ÷ 28 = 16."
-            },
-            {
-              "option": "18",
-              "text": "Check it with the surface area again. Top and bottom: 2 × 9 × 5 = 90. The four sides: 538 − 90 = 448. The perimeter of the base is 28, and 448 ÷ 28 = 16."
+              "text": "Divide by both pairs of sides. Top and bottom: 2 × 11 × 9 = 198. The four sides: 838 − 198 = 640. The perimeter of the base is 40, and 640 ÷ 40 = 16."
             }
           ],
-          "right": "16. Top and bottom: 2 × 9 × 5 = 90. The four sides: 538 − 90 = 448. The perimeter of the base is 28, and 448 ÷ 28 = 16.",
+          "right": "16. Top and bottom: 2 × 11 × 9 = 198. The four sides: 838 − 198 = 640. The perimeter of the base is 40, and 640 ÷ 40 = 16.",
           "pic": {
             "kind": "prism",
             "cols": [
               [
-                9,
+                11,
                 16
               ]
             ],
-            "w": 5,
-            "u": "cm",
+            "w": 9,
+            "u": "m",
             "ask": "h"
           }
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "The surface area of a box is 188 square centimeters. All its edges are made 4 times as long. What is the new surface area, in square centimeters?",
-          "answer": "3,008",
+          "question": "7 equal cubes with edges of 12 centimeters are glued together in one row. What is the surface area of the new solid, in square centimeters?",
+          "answer": "4,320",
           "wrong": [
             {
-              "option": "188",
-              "text": "Longer edges make larger faces. Each face gets 4 times as long and 4 times as wide, so it is 4 × 4 = 16 times as large. 16 × 188 = 3,008."
+              "option": "4,032",
+              "text": "Count the faces outside again. Outside there are 4 × 7 + 2 = 30 squares. Each has 12 × 12 = 144. 30 × 144 = 4,320."
             },
             {
-              "option": "1,504",
-              "text": "Each face is 4 × 4 times as large. Each face gets 4 times as long and 4 times as wide, so it is 4 × 4 = 16 times as large. 16 × 188 = 3,008."
+              "option": "864",
+              "text": "That is only one cube. Outside there are 4 × 7 + 2 = 30 squares. Each has 12 × 12 = 144. 30 × 144 = 4,320."
             },
             {
-              "option": "4,512",
-              "text": "The 6 faces are in the surface area already. Each face gets 4 times as long and 4 times as wide, so it is 4 × 4 = 16 times as large. 16 × 188 = 3,008."
+              "option": "4,608",
+              "text": "Count the faces outside again. Outside there are 4 × 7 + 2 = 30 squares. Each has 12 × 12 = 144. 30 × 144 = 4,320."
             }
           ],
-          "right": "3,008. Each face gets 4 times as long and 4 times as wide, so it is 4 × 4 = 16 times as large. 16 × 188 = 3,008."
+          "right": "4,320. Outside there are 4 × 7 + 2 = 30 squares. Each has 12 × 12 = 144. 30 × 144 = 4,320."
         }
       ]
     }
@@ -704,53 +704,53 @@
           {
             "level": "medium",
             "points": 3,
-            "question": "A drawer has no top. It is 31 inches long, 30 inches wide, and 22 inches high. How many square inches of wood are in it?",
-            "answer": "3,614",
+            "question": "A drawer has no top. It is 49 inches long, 32 inches wide, and 13 inches high. How many square inches of wood are in it?",
+            "answer": "3,674",
             "wrong": [
               {
-                "option": "2,684",
-                "text": "The bottom is missing. Bottom: 31 × 30 = 930. Sides: 2 × 31 × 22 = 1,364 and 2 × 30 × 22 = 1,320. 930 + 1,364 + 1,320 = 3,614."
+                "option": "376",
+                "text": "That adds all the edges. Bottom: 49 × 32 = 1,568. Sides: 2 × 49 × 13 = 1,274 and 2 × 32 × 13 = 832. 1,568 + 1,274 + 832 = 3,674."
               },
               {
-                "option": "2,954",
-                "text": "The left and the right side are both needed. Bottom: 31 × 30 = 930. Sides: 2 × 31 × 22 = 1,364 and 2 × 30 × 22 = 1,320. 930 + 1,364 + 1,320 = 3,614."
+                "option": "5,242",
+                "text": "It has no top. Bottom: 49 × 32 = 1,568. Sides: 2 × 49 × 13 = 1,274 and 2 × 32 × 13 = 832. 1,568 + 1,274 + 832 = 3,674."
               },
               {
-                "option": "2,932",
-                "text": "The front and the back are both needed. Bottom: 31 × 30 = 930. Sides: 2 × 31 × 22 = 1,364 and 2 × 30 × 22 = 1,320. 930 + 1,364 + 1,320 = 3,614."
+                "option": "20,384",
+                "text": "That is the volume. Bottom: 49 × 32 = 1,568. Sides: 2 × 49 × 13 = 1,274 and 2 × 32 × 13 = 832. 1,568 + 1,274 + 832 = 3,674."
               }
             ],
-            "right": "3,614. Bottom: 31 × 30 = 930. Sides: 2 × 31 × 22 = 1,364 and 2 × 30 × 22 = 1,320. 930 + 1,364 + 1,320 = 3,614."
+            "right": "3,674. Bottom: 49 × 32 = 1,568. Sides: 2 × 49 × 13 = 1,274 and 2 × 32 × 13 = 832. 1,568 + 1,274 + 832 = 3,674."
           },
           {
             "level": "hard",
             "points": 6,
-            "question": "Surface area: 648 square inches. How high is it?",
-            "answer": "14",
+            "question": "Surface: 416 square inches. Which edge is missing?",
+            "answer": "12",
             "wrong": [
               {
-                "option": "13",
-                "text": "Check it with the surface area again. Top and bottom: 2 × 12 × 6 = 144. The four sides: 648 − 144 = 504. The perimeter of the base is 36, and 504 ÷ 36 = 14."
+                "option": "10",
+                "text": "Check it with the surface area again. Top and bottom: 2 × 10 × 4 = 80. The four sides: 416 − 80 = 336. The perimeter of the base is 28, and 336 ÷ 28 = 12."
               },
               {
-                "option": "9",
-                "text": "That works for a volume, not for a surface area. Top and bottom: 2 × 12 × 6 = 144. The four sides: 648 − 144 = 504. The perimeter of the base is 36, and 504 ÷ 36 = 14."
+                "option": "11",
+                "text": "Check it with the surface area again. Top and bottom: 2 × 10 × 4 = 80. The four sides: 416 − 80 = 336. The perimeter of the base is 28, and 336 ÷ 28 = 12."
               },
               {
-                "option": "12",
-                "text": "Check it with the surface area again. Top and bottom: 2 × 12 × 6 = 144. The four sides: 648 − 144 = 504. The perimeter of the base is 36, and 504 ÷ 36 = 14."
+                "option": "24",
+                "text": "Divide by both pairs of sides. Top and bottom: 2 × 10 × 4 = 80. The four sides: 416 − 80 = 336. The perimeter of the base is 28, and 336 ÷ 28 = 12."
               }
             ],
-            "right": "14. Top and bottom: 2 × 12 × 6 = 144. The four sides: 648 − 144 = 504. The perimeter of the base is 36, and 504 ÷ 36 = 14.",
+            "right": "12. Top and bottom: 2 × 10 × 4 = 80. The four sides: 416 − 80 = 336. The perimeter of the base is 28, and 336 ÷ 28 = 12.",
             "pic": {
               "kind": "prism",
               "cols": [
                 [
-                  12,
-                  14
+                  10,
+                  12
                 ]
               ],
-              "w": 6,
+              "w": 4,
               "u": "in.",
               "ask": "h"
             }
@@ -758,23 +758,23 @@
           {
             "level": "hard",
             "points": 6,
-            "question": "8 equal cubes with edges of 9 feet are glued together in one row. What is the surface area of the new solid, in square feet?",
-            "answer": "2,754",
+            "question": "Kai glues 3 cubes in a row. Each cube has edges of 6 feet. How many square feet is the surface of the whole row?",
+            "answer": "504",
             "wrong": [
               {
-                "option": "2,592",
-                "text": "The two faces at the ends are missing. Outside there are 4 × 8 + 2 = 34 squares. Each has 9 × 9 = 81. 34 × 81 = 2,754."
+                "option": "432",
+                "text": "Count the faces outside again. Outside there are 4 × 3 + 2 = 14 squares. Each has 6 × 6 = 36. 14 × 36 = 504."
               },
               {
-                "option": "486",
-                "text": "That is only one cube. Outside there are 4 × 8 + 2 = 34 squares. Each has 9 × 9 = 81. 34 × 81 = 2,754."
+                "option": "216",
+                "text": "That is only one cube. Outside there are 4 × 3 + 2 = 14 squares. Each has 6 × 6 = 36. 14 × 36 = 504."
               },
               {
-                "option": "2,744",
-                "text": "That is 10 too little. Outside there are 4 × 8 + 2 = 34 squares. Each has 9 × 9 = 81. 34 × 81 = 2,754."
+                "option": "648",
+                "text": "That is the volume. Outside there are 4 × 3 + 2 = 14 squares. Each has 6 × 6 = 36. 14 × 36 = 504."
               }
             ],
-            "right": "2,754. Outside there are 4 × 8 + 2 = 34 squares. Each has 9 × 9 = 81. 34 × 81 = 2,754."
+            "right": "504. Outside there are 4 × 3 + 2 = 14 squares. Each has 6 × 6 = 36. 14 × 36 = 504."
           }
         ]
       }

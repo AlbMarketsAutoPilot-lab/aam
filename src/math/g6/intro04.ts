@@ -230,7 +230,7 @@ Beads are shared equally among 25 bracelets. Each one gets 40. How many beads b 
 #example Example 4: Groups of groups
 Pens are in boxes of 20, and 10 boxes are in a crate. 7 crates are full. One crate holds 20 × 10 = 200 pens, so there are 7 × 200 = **1,400**.
 #example Example 5: Some groups leave
-20 equal tables seat 800 guests. 6 tables go home. How many guests stay?
+20 equal tables seat 800 guests. 6 tables with all their guests leave. How many guests stay?
 1. One table: 20t = 800, so t = 40.
 2. 20 − 6 = 14 tables stay.
 3. 14 × 40 = **560** guests.

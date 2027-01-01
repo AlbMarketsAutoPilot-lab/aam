@@ -487,7 +487,7 @@ const PRS: Pr[] = [
   { s: (_, k) => `A printer prints ${k} pages every minute.`, i: "the number of minutes", d: "the number of printed pages", c: "the pages printed in one minute", il: "m", dl: "p", ih: "Minutes", dh: "Pages", lo: 12, hi: 35 },
   { s: (_, k) => `A hall is filled row by row, with ${k} chairs in every row.`, i: "the number of rows", d: "the number of all chairs", c: "the number of chairs in one row", il: "r", dl: "c", ih: "Rows", dh: "Chairs", lo: 9, hi: 28 },
   { s: (_, k) => `A class washes cars and gets $${k} for every car.`, i: "the number of cars", d: "the money raised", c: "the price for one car", il: "n", dl: "m", ih: "Cars", dh: "Money ($)", lo: 5, hi: 14 },
-  { s: (_, k) => `A soccer club gets ${k} points for every win.`, i: "the number of wins", d: "the number of points", c: "the points for one win", il: "w", dl: "p", ih: "Wins", dh: "Points", lo: 2, hi: 5 },
+  { s: (_, k) => `A team in a math contest gets ${k} points for every right answer.`, i: "the number of right answers", d: "the number of points", c: "the points for one right answer", il: "a", dl: "p", ih: "Answers", dh: "Points", lo: 2, hi: 5 },
 ];
 const prE = (r: Rnd): [Pr, number, string] => { const p = pick(r, PRS), k = int(r, p.lo, p.hi); return [p, k, p.s(who(r), k)]; };
 const DEP = (p: Pr) => `${cap1(p.d)} depends on ${p.i}.`;
@@ -615,7 +615,7 @@ const FMS: ((r: Rnd) => Fm)[] = [
   (r) => ({ f: { k: pick(r, [[7, 2], [9, 2], [11, 2], [13, 2], [5, 2]] as R[]), b: 0 }, x: "h", y: "d", t: `# gives the distance d in ${many("km")} that a hiker walks in h hours.`, fw: (x) => `How many ${many("km")} does the hiker walk in ${x} hours?`, bk: (y) => `How many hours does the hiker need for ${am(y, "km")}?`, more: (d) => `How many ${many("km")} more does the hiker walk in ${d} extra hours?`, xs: [2, 8] }),
 ];
 const FM2: ((r: Rnd) => Fm)[] = [
-  (r) => ({ f: { k: W(int(r, 2, 6)), b: int(r, 12, 45) }, x: "d", y: "c", t: `# gives the cost c in dollars for a van that is rented for a trip of d ${many("km")}.`, fw: (x) => `How many dollars does a trip of ${am(x, "km")} cost?`, bk: (y) => `How many ${many("km")} long is a trip that costs $${y}?`, more: (d) => `How many dollars more does a trip cost that is ${am(String(d), "km")} longer?`, xs: [8, 40] }),
+  (r) => ({ f: { k: W(int(r, 2, 6)), b: int(r, 12, 45) }, x: "d", y: "c", t: `# gives the cost c in dollars for a bus that is rented with its driver for a trip of d ${many("km")}.`, fw: (x) => `How many dollars does a trip of ${am(x, "km")} cost?`, bk: (y) => `How many ${many("km")} long is a trip that costs $${y}?`, more: (d) => `How many dollars more does a trip cost that is ${am(String(d), "km")} longer?`, xs: [8, 40] }),
   (r) => ({ f: { k: W(int(r, u(4, 2), u(9, 4))), b: int(r, u(12, 4), u(30, 11)) }, x: "w", y: "h", t: `# gives the height h of a plant in ${many("cm")} after w weeks.`, fw: (x) => `How many ${many("cm")} tall is the plant after ${x} weeks?`, bk: (y) => `After how many weeks is the plant ${am(y, "cm")} tall?`, more: (d) => `How many ${many("cm")} does the plant grow in ${d} weeks?`, xs: [3, 12] }),
   (r) => ({ f: { k: W(int(r, 3, 9)), b: int(r, 15, 60) }, x: "m", y: "w", t: `# gives the water w in ${many("L")} in a tank after m minutes.`, fw: (x) => `How many ${many("L")} are in the tank after ${x} minutes?`, bk: (y) => `After how many minutes are there ${am(y, "L")} in the tank?`, more: (d) => `How many ${many("L")} flow into the tank in ${d} minutes?`, xs: [5, 25] }),
 ];
@@ -636,7 +636,7 @@ const m9: Gen = (r, l) => {
 /** two vans for the same trip */
 const o9: Gen = (r, l) => {
   const [k1, b1, k2, b2, x] = re(() => { const [k1, k2, b1, b2, x] = [int(r, 2, 5), int(r, 3, 8), int(r, 20, 60), int(r, 5, 40), int(r, 8, 30)]; return k2 > k1 && b1 > b2 + 5 && Math.abs(k1 * x + b1 - k2 * x - b2) > 4 ? [k1, b1, k2, b2, x] : undefined; }), [p, q] = [k1 * x + b1, k2 * x + b2], d = Math.abs(p - q);
-  return nq(l, `For a trip of d ${many("km")}, van A costs ${k1}d + ${b1} dollars and van B costs ${k2}d + ${b2} dollars. ${form(r, `How many dollars do you save with the cheaper van on a trip of ${am(String(x), "km")}?`, `What is the difference between the two costs, in dollars, for ${am(String(x), "km")}?`)}`, d, shuffled(r, [[(k2 - k1) * x, "That compares only the cost of the distance."], [b1 - b2, "That compares only the fixed costs."], [k2 - k1, `That is the difference for 1 ${many("km") === "miles" ? "mile" : "kilometer"} only.`], [Math.min(p, q), "That is the cost of the cheaper van."], [Math.max(p, q), "That is the cost of the other van."]]), `Van A: ${k1} ${X} ${x} + ${b1} = ${p}. Van B: ${k2} ${X} ${x} + ${b2} = ${q}. The difference is ${Math.max(p, q)} ${M} ${Math.min(p, q)} = ${d}.`);
+  return nq(l, `For a trip of d ${many("km")}, bus A costs ${k1}d + ${b1} dollars and bus B costs ${k2}d + ${b2} dollars. ${form(r, `How many dollars do you save with the cheaper bus on a trip of ${am(String(x), "km")}?`, `What is the difference between the two costs, in dollars, for ${am(String(x), "km")}?`)}`, d, shuffled(r, [[(k2 - k1) * x, "That compares only the cost of the distance."], [b1 - b2, "That compares only the fixed costs."], [k2 - k1, `That is the difference for 1 ${many("km") === "miles" ? "mile" : "kilometer"} only.`], [Math.min(p, q), "That is the cost of the cheaper van."], [Math.max(p, q), "That is the cost of the other van."]]), `Van A: ${k1} ${X} ${x} + ${b1} = ${p}. Van B: ${k2} ${X} ${x} + ${b2} = ${q}. The difference is ${Math.max(p, q)} ${M} ${Math.min(p, q)} = ${d}.`);
 };
 
 // ======================= 4.9.4 write a two-variable equation =======================
@@ -763,7 +763,7 @@ const x2F: Gen = (r, l) => {
 };
 // 4.10.3: from a story to a graph
 const GS: { s: (n: string, k: number, b: number) => string; x: string; y: string; xl: string; yl: string; b: boolean }[] = [
-  { s: (_, k) => `Every bus ticket costs $${k}.`, x: "the number of tickets", y: "the total cost", xl: "t", yl: "c", b: false }, { s: (n, k) => `${n} reads ${k} pages every minute.`, x: "the minutes", y: "the pages", xl: "m", yl: "p", b: false },
+  { s: (_, k) => `Every bus ticket costs $${k}.`, x: "the number of tickets", y: "the total cost", xl: "t", yl: "c", b: false }, { s: (_, k) => `A printer prints ${k} pages every minute.`, x: "the minutes", y: "the pages", xl: "m", yl: "p", b: false },
   { s: (_, k) => `A machine makes ${k} toys every hour.`, x: "the hours", y: "the toys", xl: "h", yl: "t", b: false }, { s: (_, k, b) => `A game costs $${b} to join and $${k} for every round.`, x: "the rounds", y: "the total cost", xl: "r", yl: "c", b: true },
   { s: (n, k, b) => `${n} has ${b} shells and finds ${k} more every day.`, x: "the days", y: "the shells", xl: "d", yl: "s", b: true }, { s: (_, k, b) => `There are ${b} cans in a store room, and ${k} more come every hour.`, x: "the hours", y: "the cans", xl: "h", yl: "c", b: true },
 ];

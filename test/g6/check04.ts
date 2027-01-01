@@ -54,7 +54,7 @@ const plane = (p: CountPic | undefined) => { if (p?.kind !== "plane") throw new 
 const line = (p: XY[]) => { const [a, b] = p, k = (b[1] - a[1]) / (b[0] - a[0]); for (const [x, y] of p) expect(near(y, a[1] + k * (x - a[0])), "points in one line").toBe(true); return { k, b: a[1] - k * a[0], y: (x: number) => a[1] + k * (x - a[0]) }; };
 const PRS: [RegExp, string, string, string][] = [
   [/Every ticket costs \$(\d+)/, "the number of tickets", "the total cost", "the price of one ticket"], [/earns \$(\d+) for every hour/, "the number of hours", "the money earned", "the pay for one hour"], [/There are (\d+) pencils in every box/, "the number of boxes", "the number of all pencils", "the number of pencils in one box"],
-  [/prints (\d+) pages every minute/, "the number of minutes", "the number of printed pages", "the pages printed in one minute"], [/with (\d+) chairs in every row/, "the number of rows", "the number of all chairs", "the number of chairs in one row"], [/gets \$(\d+) for every car/, "the number of cars", "the money raised", "the price for one car"], [/gets (\d+) points for every win/, "the number of wins", "the number of points", "the points for one win"],
+  [/prints (\d+) pages every minute/, "the number of minutes", "the number of printed pages", "the pages printed in one minute"], [/with (\d+) chairs in every row/, "the number of rows", "the number of all chairs", "the number of chairs in one row"], [/gets \$(\d+) for every car/, "the number of cars", "the money raised", "the price for one car"], [/gets (\d+) points for every right answer/, "the number of right answers", "the number of points", "the points for one right answer"],
 ];
 const cap = (s: string) => s[0].toUpperCase() + s.slice(1);
 const prOf = (s: string) => PRS.find(([r, i, d]) => r.test(s) || (s.includes(i) && s.includes(d)))!;
@@ -68,7 +68,7 @@ const TWO: [RegExp, (n: number[], x: number) => number][] = [
 ];
 const XYL: [RegExp, string, string][] = [[/order of p dollars. Let c/, "p", "c"], [/Let n be \w+'s age and s/, "n", "s"], [/Let p be the old price and n/, "p", "n"], [/Let c be the computer's points and s/, "c", "s"], [/Let b be the bill and p/, "b", "p"], [/Let n be the number of balls and b/, "n", "b"], [/Let c be the number of children and a/, "c", "a"], [/Let ([a-z]) be the number of [\w ]+ and ([a-z]) the /, "", ""]];
 const two = (s: string) => { const t = TWO.find(([r]) => r.test(s))!, l = XYL.find(([r]) => r.test(s))!; expect(t && l, s).toBeTruthy(); const n = t[0].exec(s)!.slice(1).map(Number), m = l[0].exec(s)!; return { x: l[1] || m[1], y: l[2] || m[2], f: (x: number) => t[1](n, x) }; };
-const GSS: [RegExp, (n: number[]) => [number, number]][] = [[/bus ticket costs \$(\d+)/, (n) => [n[0], 0]], [/reads (\d+) pages every minute/, (n) => [n[0], 0]], [/makes (\d+) toys every hour/, (n) => [n[0], 0]], [/costs \$(\d+) to join and \$(\d+) for every round/, (n) => [n[1], n[0]]], [/has (\d+) shells? and finds (\d+) more/, (n) => [n[1], n[0]]], [/are (\d+) cans in a store room, and (\d+) more/, (n) => [n[1], n[0]]]];
+const GSS: [RegExp, (n: number[]) => [number, number]][] = [[/bus ticket costs \$(\d+)/, (n) => [n[0], 0]], [/prints (\d+) pages every minute/, (n) => [n[0], 0]], [/makes (\d+) toys every hour/, (n) => [n[0], 0]], [/costs \$(\d+) to join and \$(\d+) for every round/, (n) => [n[1], n[0]]], [/has (\d+) shells? and finds (\d+) more/, (n) => [n[1], n[0]]], [/are (\d+) cans in a store room, and (\d+) more/, (n) => [n[1], n[0]]]];
 const gss = (s: string): [number, number] => { const g = GSS.find(([r]) => r.test(s))!; expect(g, s).toBeTruthy(); return g[1](g[0].exec(s)!.slice(1).map(Number)); };
 
 export function checkT4(q0: Question, id: string): boolean | null {
@@ -238,7 +238,7 @@ export function checkT4(q0: Question, id: string): boolean | null {
     return val(line(p).y(all(s).pop()!));
   }
   if (ch === "4.9.3") {
-    if (G(/van A costs (\S+ \+ \d+) dollars and van B costs (\S+ \+ \d+) dollars\. .* (\d+) (?:kilometers|miles)\?$/)) { const d = Number(g[2]); return val(Math.abs(ev(g[0], { d }) - ev(g[1], { d }))); }
+    if (G(/bus A costs (\S+ \+ \d+) dollars and bus B costs (\S+ \+ \d+) dollars\. .* (\d+) (?:kilometers|miles)\?$/)) { const d = Number(g[2]); return val(Math.abs(ev(g[0], { d }) - ev(g[1], { d }))); }
     const e = eqs.find((x) => letters(x).length === 2)!, [y, r] = e.split(" = "), x = letters(r)[0], f = (v: number) => ev(r, { [x]: v }), n = all(s.replace(e, "")).pop()!; expect(y.length).toBe(1);
     if (/ more | grow |flow into/.test(s) ) return val(f(n) - f(0));
     if (/hours does (?:it|the hiker) need|minutes does it need|that costs|After how many/.test(s)) return pred((o) => near(f(num(o)), n));

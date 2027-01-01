@@ -482,10 +482,10 @@ In a symmetric distribution, mean and median are equal. A long tail on the right
 #example Example 4: Describe it
 Name the center, the spread and the shape: "The median is 60, the range is 15, and the distribution is symmetric."
 #example Example 5: Half of it is enough
-A dot plot is symmetric, and the middle is at 90. There are 10 dots above 90, 6 above 89, 3 above 88, and 1 above 87. What percent of the dots stand above 92 or 93?
-1. The right side looks like the left side: 6 above 91, 3 above 92, 1 above 93.
-2. All dots: 10 + 2 × 6 + 2 × 3 + 2 × 1 = 30.
-3. 3 + 1 = 4 dots stand above 92 or 93. 4 ÷ 30 is about 0.13, and that is about **13%**.
+A dot plot is symmetric, and the middle is at 90. There are 12 dots above 90, 8 above 89, 4 above 88, and 2 above 87. What percent of the dots stand above 92 or 93?
+1. The right side looks like the left side: 8 above 91, 4 above 92, 2 above 93.
+2. All dots: 12 + 2 × 8 + 2 × 4 + 2 × 2 = 40.
+3. 4 + 2 = 6 dots stand above 92 or 93. 6 ÷ 40 = 0.15, and that is **15%**.
 #watch Watch out
 "Skewed right" does not mean that most dots stand on the right. It means that the long tail goes there.
 #check Check yourself

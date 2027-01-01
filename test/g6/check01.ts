@@ -152,7 +152,7 @@ const STORY: [RegExp, (...n: Q[]) => Q][] = [
   [/ minutes\. How many minutes do/, (d, t, e) => mul(div(t, d), e)],
   // 1.7.1
   [/A tank holds .* for the garden|The walls take/, (d, f, e) => sub(mul(d, sub(I(1), f)), e)],
-  [/^Apples cost|One \S+ of rye flour/, (p, r, x, y) => add(mul(p, x), mul(r, y))],
+  [/^Apples cost|One \S+ of cheese is/, (p, r, x, y) => add(mul(p, x), mul(r, y))],
   [/On the first three days|The first three weeks/, (g, n, a, b, c) => div(sub(g, add(add(a, b), c)), sub(n, I(3)))],
   [/A school fair/, (t, f, n) => div(mul(t, sub(I(1), f)), n)], [/with a car wash/, (n, t, f) => div(mul(t, sub(I(1), f)), n)],
   [/How much were the savings|money in a jar/, (f, e, z) => div(add(z, e), sub(I(1), f))],

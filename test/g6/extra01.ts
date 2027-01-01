@@ -4,7 +4,7 @@ import { type Checks, ev, exprs, only } from "../g5/kit";
 export const X: Checks = {
   "1.1.1": (q, t, [x, got]) => only(q, /must add/.test(t) ? got + x + x : got - x - x),
   "1.1.2": (q, _, [a, b, , c]) => only(q, Math.abs(c * b - a * b)),
-  "1.1.3": (q, _, [l, w, g, p, G]) => only(q, (l + w + l + w - g) * p + G),
+  "1.1.3": (q, t, [l, w, g, p, G]) => /long jump/.test(t) ? only(q, l + (l - w)) : only(q, (l + w + l + w - g) * p + G),
   "1.1.4": (q, _, [, w, n, k]) => only(q, 100 * w * (n / 100 / w + k)),
   "1.1.5": (q, t) => only(q, ev(exprs(t)[1])),
   "1.1.6": (q, t, [a, b]) => { const r = (v: number, hi: boolean) => { let x = v * 100; while (Math.floor((x + (hi ? 1 : -1)) / 100 + 0.5) === v) x += hi ? 1 : -1; return x / 100; }, g = /greatest/.test(t); return only(q, /sum/.test(t) ? r(a, g) + r(b, g) : r(a, g) - r(b, !g)); },

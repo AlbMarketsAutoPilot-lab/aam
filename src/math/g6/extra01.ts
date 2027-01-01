@@ -1,7 +1,7 @@
 // Grade 6 Topic 1: the extra hard question (10 points) of every chapter: at least one step it does not name, only with what the
 // chapters up to it have taught. test/g6/extra01.ts works every answer out again.
-import { int, pick } from "../gk";
-import { both, clean, dec, fra, imp, type Maker, ratio, rd, rf, rm, usd, xn } from "./build";
+import { type GkChapter, int, pick } from "../gk";
+import { both, clean, dec, fra, imp, type Maker, qn, ratio, rd, rf, rm, usd, xn } from "./build";
 import { D, many, NB, one, re, u, who, X } from "./shared";
 
 const M = "−", F = fra, N = dec, $ = usd;
@@ -30,6 +30,13 @@ const aw: Maker = (rnd) => {
   return xn(rnd, `A garden is ${N(l)} ${many("m")} long and ${N(w)} ${many("m")} wide. A fence goes all the way around it, except for a gate of ${N(g)} ${g === 1 ? one("m") : many("m")}. The fence costs $${p} a ${one("m")}, and the gate costs $${G}. What do fence and gate cost together?`, r, [
     [cost, "That is the fence only. Add the gate."], [clean(way * p + G), "No fence is needed where the gate is."], [clean((l + w - g) * p + G), "The garden has two long and two short sides."], [clean(l * w * p + G), "That uses the area. A fence goes around the garden."], [clean((way + g) * p + G), "Take the gate away from the way around, do not add it."],
   ], `All the way around: 2 ${X} (${N(l)} + ${N(w)}) = ${N(way)} ${many("m")}. Without the gate: ${N(clean(way - g))} ${many("m")}. ${N(clean(way - g))} ${X} $${p} = ${$(cost)}, and ${$(cost)} + $${G} = ${$(r)}.`, { f: $ });
+};
+/** 1.1.3, easy: the second one jumps less far; both together. */
+const awE: Maker = (rnd) => {
+  const [a, b] = re(() => { const a = who(rnd), b = who(rnd); return a !== b ? [a, b] : undefined; }), x = rd(rnd, u(2.3, 7.2), u(3.6, 11.5), 1), y = rd(rnd, u(0.12, 0.35), u(0.68, 1.95), 2), z = clean(x - y), r = clean(x + z);
+  return qn(rnd, "easy", `In the long jump, ${a} jumps ${N(x)} ${many("m")}. ${b} jumps ${N(y)} ${many("m")} less. How many ${many("m")} are both jumps together?`, r, [
+    [z, `That is the jump of ${b} only.`], [clean(x + x + y), `${b} jumps less far, so subtract ${N(y)}.`], [clean(x + y), `${N(y)} is only the difference, not the second jump.`], [clean(x + x), "The two jumps are not equally long."], [x, `That is the jump of ${a} only.`],
+  ], `The second jump is ${N(x)} ${M} ${N(y)} = ${N(z)}. Together: ${N(x)} + ${N(z)} = ${N(r)}.`);
 };
 /** 1.1.4: the height comes from the squares, then the rectangle grows. */
 const gr: Maker = (rnd) => {
@@ -208,4 +215,5 @@ const mn: Maker = (rnd) => {
   ], `The shop pays ${n} ${X} ${$(c)} = ${$(cost)}. With the profit, ${$(cost)} + $${N(g)} = ${$(cost + g)} must come in. ${$(cost + g)} ${D} ${n - k} = ${$(p)}.`, { f: $ });
 };
 
+export const THIRD1: Record<string, NonNullable<GkChapter["third"]>> = { aw: { easy: awE } };
 export const EXTRA1 = { as, md, aw, gr, pt, es, dq, dd, dw, fm, mm, fw, mo, ep, am, wm, wf, rc, fo, mw, df, ds, dm, dx, eq, rn, mn };

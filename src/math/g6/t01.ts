@@ -10,7 +10,7 @@
 // kilometers, kilograms, liters) and US (inches, yards, miles, pounds, gallons), each with its own numbers. Introductions
 // write the operations in words, with numbers past the questions' ranges. ====
 import { builder } from "./build";
-import { EXTRA1 } from "./extra01";
+import { EXTRA1, THIRD1 } from "./extra01";
 import { INTRO1 } from "./intro01";
 import { type GkChapter, int, pick, type Rnd, shuffled } from "../gk";
 import type { Level, Question } from "../course";
@@ -776,11 +776,11 @@ const uA: Gen = (r, l) => {
 };
 const uB: Gen = (r, l) => {
   const n4 = (x: R) => (4 / x[1]) * x[0], [p, q, x, y] = re(() => { const p: Dn = [int(r, u(6, 5), u(24, 18)) * 40 + 20, 2], q: Dn = [int(r, u(8, 6), u(30, 22)) * 20, 2], x = mixed(r, 1, 3, [2, 4]), y = frac(r, [2, 4]); return (p[0] * n4(x)) % 4 === 0 && (q[0] * n4(y)) % 4 === 0 && p[0] !== q[0] && q[0] % 100 ? [p, q, x, y] : undefined; }), P: Dn = nm([(p[0] * n4(x)) / 4, 2]), Q: Dn = nm([(q[0] * n4(y)) / 4, 2]), t = dAdd(P, Q), a = who(r);
-  return mq(l, form(r, `Apples cost ${usd(p)} a ${one("kg")} and grapes ${usd(q)}. What do ${am(S(x), "kg")} of apples and ${am(S(y), "kg")} of grapes cost together?`, `One ${one("kg")} of rye flour is ${usd(p)}, and one ${one("kg")} of nuts is ${usd(q)}. ${a} buys ${am(S(x), "kg")} of flour and ${am(S(y), "kg")} of nuts. How much is that?`), t, [[P, "That is only the first part."], [dAdd(P, q), `Only ${S(y)} ${one("kg")} of the second kind is bought.`], [dAdd(p, q), "That is one of each."], [dAdd(dMul(p, W(lo(x))), Q), `The fraction of ${S(x)} was left out.`]], `${usd(P)} + ${usd(Q)} = ${usd(t)}.`);
+  return mq(l, form(r, `Apples cost ${usd(p)} a ${one("kg")} and grapes ${usd(q)}. What do ${am(S(x), "kg")} of apples and ${am(S(y), "kg")} of grapes cost together?`, `One ${one("kg")} of cheese is ${usd(p)}, and one ${one("kg")} of potatoes is ${usd(q)}. ${a} buys ${am(S(x), "kg")} of cheese and ${am(S(y), "kg")} of potatoes. How much is that?`), t, [[P, "That is only the first part."], [dAdd(P, q), `Only ${S(y)} ${one("kg")} of the second kind is bought.`], [dAdd(p, q), "That is one of each."], [dAdd(dMul(p, W(lo(x))), Q), `The fraction of ${S(x)} was left out.`]], `${usd(P)} + ${usd(Q)} = ${usd(t)}.`);
 };
 const uC: Gen = (r, l) => {
   const n = int(r, 5, 7), [g, a, b, c, s] = re(() => { const a = dd(r, u(5, 3), u(12, 8), 2), b: R = mk(int(r, u(6, 4), u(12, 9)), pick(r, [[1, 2], [1, 4], [3, 4]] as R[])), c = dd(r, u(5, 3), u(12, 8), 1), B: Dn = nm([(b[0] * 100) / b[1], 2]), sum = dAdd(dAdd(a, B), c), s = dd(r, u(5, 3), u(12, 9), 2), g = dAdd(sum, dMul(s, W(n - 3))); return g[1] === 0 || g[1] === 1 ? [g, a, b, c, s] as const : undefined; }), x = who(r), B: Dn = nm([(b[0] * 100) / b[1], 2]), sum = dAdd(dAdd(a, B), c), left = dSub(g, sum);
-  return dq(l, form(r, `${x} wants to run ${am(dF(g), "km")} in ${n} days. On the first three days ${x} runs ${dF(a)}, ${S(b)} and ${am(dF(c), "km")}. How many ${many("km")} must ${x} run on each of the other days?`, `A crew paves ${am(dF(g), "km")} of road in ${n} weeks. The first three weeks bring ${dF(a)}, ${S(b)} and ${am(dF(c), "km")}. How many ${many("km")} must it pave in each of the other weeks?`), s, [[left, "That is for all the other days or weeks together."], [nm([Math.round((num(left) / n) * 100), 2]), `Three of the ${n} are over; divide by ${n - 3}.`], [nm([Math.round((num(g) / n) * 100), 2]), "The first three amounts must be taken away first."]], `${dF(sum)} are done and ${dF(left)} are left: ${dF(left)} ${D} ${n - 3} = ${dF(s)}.`);
+  return dq(l, form(r, `${x} wants to run ${am(dF(g), "km")} in ${n} days. On the first three days ${x} runs ${dF(a)}, ${S(b)} and ${am(dF(c), "km")}. How many ${many("km")} must ${x} run on each of the other days?`, `A crew paves ${am(dF(g), "km")} of road in ${n} weeks. The first three weeks bring ${dF(a)}, ${S(b)} and ${am(dF(c), "km")}. How many ${many("km")} must it pave in each of the other weeks?`), s, [[left, `That is for all ${n - 3} together. Divide it.`], [nm([Math.round((num(left) / n) * 100), 2]), `Three of the ${n} are over; divide by ${n - 3}.`], [nm([Math.round((num(g) / n) * 100), 2]), "The first three amounts must be taken away first."]], `${dF(sum)} are done and ${dF(left)} are left: ${dF(left)} ${D} ${n - 3} = ${dF(s)}.`);
 };
 const uD: Gen = (r, l) => {
   const [t, f, n, s] = re(() => { const f = frac(r, [3, 4, 5, 8, 10]), n = int(r, 3, 8), s: Dn = [int(r, 125, 960) * 5, 2], k = (s[0] * n) / (f[1] - f[0]); return Number.isInteger(k) && f[0] * 2 !== f[1] && (k * f[1]) % 10 === 0 && s[0] % 100 ? [nm([k * f[1], 2]), f, n, s] as const : undefined; }), g: Dn = nm([(t[0] * 10 ** (2 - t[1]) * f[0]) / f[1], 2]), z = dSub(t, g);
@@ -835,7 +835,7 @@ const QZ = {
   rn: Q6(uA, uB, uC, uD, uE, uF), mn: Q6(bA, bB, bC, bD, bE, bF),
 };
 let J = 0; // every chapter reads the seed with its own small stride
-const { CH, CU } = builder({ T: QZ, ...INTRO1, extra: EXTRA1, stride: () => (J = (J % 10) + 1) });
+const { CH, CU } = builder({ T: QZ, ...INTRO1, extra: EXTRA1, third: THIRD1, stride: () => (J = (J % 10) + 1) });
 export const CHAPTERS: GkChapter[] = [
   CH("1.1.1", "as"), CH("1.1.2", "md"), CU("1.1.3", "aw"), CH("1.1.4", "gr"), CH("1.1.5", "pt"), CH("1.1.6", "es"),
   CH("1.2.1", "dq"), CH("1.2.2", "dd"), CU("1.2.3", "dw"),

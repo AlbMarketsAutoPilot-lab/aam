@@ -588,7 +588,7 @@ A rectangle is a {meters|feet} long and b {meters|feet} wide. It is 2(a + b) {me
 #example Example 3: A cube
 The six faces of a cube with the edge s have the area 6s² together. For s = {20 centimeters|30 inches}: {6 × 20² = 6 × 400 = **2,400** square centimeters|6 × 30² = 6 × 900 = **5,400** square inches}. Square first, then multiply.
 #example Example 4: Two prices
-Gym A costs 60 + 20n dollars for n months, and gym B costs 30n dollars. For 10 months A costs 60 + 20 × 10 = 260, and B costs 30 × 10 = 300. A is {cheaper|cheaper} by **40** dollars.
+Gym A costs 60 + 20n dollars for n months, and gym B costs 30n dollars. For 10 months A costs 60 + 20 × 10 = 260, and B costs 30 × 10 = 300. A is cheaper by **40** dollars.
 #example Example 5: A ball in the air
 A ball is {1 + 30t − 5t² meters|3 + 96t − 16t² feet} high after t seconds. How much higher is it after 3 seconds than after 1 second?
 1. After 3 seconds: {1 + 90 − 45 = 46|3 + 288 − 144 = 147} {meters|feet}.

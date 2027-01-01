@@ -16,7 +16,7 @@ Area of a parallelogram = base × height
 #example Example 1: Base and height
 In the picture, the base is 10 and the height is 6. The area is 10 × 6 = **60** square units. The height is the dashed line. It makes a right angle with the base.
 #example Example 2: The slanted side is not the height
-The slanted side of this parallelogram is a little longer than 6. You do not need it. Who multiplies the base and the slanted side gets too much.
+The slanted side of this parallelogram is a little longer than 6. You do not need it. If you multiply the base and the slanted side, you get too much.
 #example Example 3: Push it to the side
 Four sticks make a rectangle, 10 by 8. Push the top stick to the side. The sticks keep their lengths, so the perimeter stays the same. But the frame gets lower, so the area gets smaller.
 #example Example 4: Slide the top side
@@ -262,7 +262,7 @@ The corners are (−20, 0), (10, 0), (15, 10) and (−15, 10). The base is 20 + 
 #example Example 3: A kite
 The diagonals of a kite are 20 and 15 units long and make a right angle. The kite is half of the rectangle around it: 20 × 15 ÷ 2 = **150**.
 #example Example 4: No side on a grid line
-Draw a rectangle around the triangle, and subtract the corners that are empty. If the rectangle is 10 × 10 = 100 and the three corners are 20, 25 and 15 together, that is 100 − 60 = **40**.
+Draw a rectangle around the triangle, and subtract the corners that are empty. If the rectangle is 10 × 10 = 100 and the three corners have the areas 20, 25 and 15, they are 60 together. So the triangle is 100 − 60 = **40**.
 #example Example 5: A missing coordinate
 Two corners are (0, 1) and (10, 1). The third one is higher, and the area is 100. The height is 2 × 100 ÷ 10 = 20. So its y-coordinate is 1 + 20 = **21**.
 #example Example 6: A trapezoid
@@ -323,7 +323,7 @@ A net has two rectangles of 10 by 4, and the box is 5 high. The volume is 10 × 
 #example Example 6: All edges of a box
 A net has 2 rectangles of 20 by 10, 2 rectangles of 20 by 15 and 2 rectangles of 10 by 15. How long are all edges of the box together?
 1. The box is 20 long, 10 wide and 15 high.
-2. Each of these lengths comes 4 times at a box.
+2. A box has 4 edges of each of these lengths.
 3. 20 + 10 + 15 = 45, and 4 × 45 = **180** units.
 #watch Watch out
 Two squares of a net can land on the same place. Then another side of the cube stays open, and it is not a net.

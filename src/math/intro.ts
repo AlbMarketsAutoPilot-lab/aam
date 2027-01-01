@@ -17,7 +17,8 @@ export function lesson(text: string, pics: Record<string, CountPic> = {}): Intro
   return parts;
 }
 
-const bare = (t: string) => t.replace(/(\d),(?=\d{3})/g, "$1");
+/** without commas in numbers and without no-break spaces, so that an answer is found in the text */
+const bare = (t: string) => t.replace(/\u00a0/g, " ").replace(/(\d),(?=\d{3})/g, "$1");
 const NUM = String.raw`[\d⁰¹²³⁴⁵⁶⁷⁸⁹]+(?:\.\d+)?(?:\/\d+)?`;
 /** The calculations written in a text, each one whole: "600 + 8 + 0.05". */
 export const sumsOf = (text: string): string[] => [...bare(text).matchAll(new RegExp(String.raw`(?<![\d.\/])${NUM}(?: [+−×÷] ${NUM})+`, "g"))].map((m) => m[0]);

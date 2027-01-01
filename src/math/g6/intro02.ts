@@ -414,7 +414,7 @@ Imagine that you fold the paper along the mirror. The point and its image must m
 - To undo a reflection, do it again.`,
   qu: `
 # Four parts of the plane
-The two axes cut the plane into four quadrants. They are counted with Roman numerals, from the upper right part, and then against the clock:
+The two axes cut the plane into four quadrants. They are counted with Roman numerals, from the upper right part, and then counterclockwise:
 - Quadrant I: x positive, y positive.
 - Quadrant II: x negative, y positive.
 - Quadrant III: both negative.
@@ -559,7 +559,7 @@ Graph the corners in the given order, connect them, and join the last one with t
 #example Example 1: Parallel sides
 Go from one corner to the next and write down the way. "5 right, 2 up" and "5 left, 2 down" are parallel and equally long. So these two sides belong to a parallelogram.
 #example Example 2: Another corner of a rectangle
-Two opposite corners are (−30, 15) and (25, −20), and the sides go along grid lines. Mix the coordinates: the other corners are **(−30, −20)** and **(25, 15)**.
+Two opposite corners are (−70, 45) and (65, −80), and the sides go along grid lines. Mix the coordinates: the other corners are **(−70, −80)** and **(65, 45)**.
 #example Example 3: A square
 A side goes from (−30, 20) to (−10, 20). It is 20 units long. The square lies below it, so go 20 down: (−30, 0) and (−10, 0).
 #example Example 4: The fourth corner

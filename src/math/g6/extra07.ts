@@ -103,8 +103,8 @@ const wc: Maker = (rnd) => {
 const ne: Maker = (rnd) => {
   const { a, b, c } = re(() => { const a = int(rnd, 4, 20), b = int(rnd, 2, 15), c = int(rnd, 2, 18); return new Set([a, b, c]).size === 3 && a > b ? { a, b, c } : undefined; }), s = a + b + c, r = 4 * s;
   return xn(rnd, `A net has 2 rectangles of ${a} by ${b} units, 2 rectangles of ${a} by ${c}, and 2 rectangles of ${b} by ${c}. It is folded into a box. How long are all edges of the box together, in units?`, r, [
-    [s, "Each length comes 4 times at a box."], [2 * s, "Each length comes 4 times at a box, not 2 times."], [8 * s, "Every edge belongs to two rectangles, so count it only once."], [a * b * c, "That is the volume of the box."], [2 * (a * b + a * c + b * c), "That is the area of the net."], [3 * s, "Each length comes 4 times at a box, not 3 times."], [12 * a, "The 12 edges do not all have the same length."], [6 * s, "A box has 12 edges: 4 of each length."], [r + 4, AGAIN], [r - 4, AGAIN],
-  ], `The box is ${a} long, ${b} wide, and ${c} high. ${a} + ${b} + ${c} = ${s}. Each of these lengths comes 4 times: 4 ${X} ${s} = ${r}.`, { int: true, u: 4 });
+    [s, "A box has 4 edges of each length."], [2 * s, "A box has 4 edges of each length, not 2."], [8 * s, "Every edge belongs to two rectangles, so count it only once."], [a * b * c, "That is the volume of the box."], [2 * (a * b + a * c + b * c), "That is the area of the net."], [3 * s, "A box has 4 edges of each length, not 3."], [12 * a, "The 12 edges do not all have the same length."], [6 * s, "A box has 12 edges: 4 of each length."], [r + 4, AGAIN], [r - 4, AGAIN],
+  ], `The box is ${a} long, ${b} wide, and ${c} high. ${a} + ${b} + ${c} = ${s}. There are 4 edges of each length: 4 ${X} ${s} = ${r}.`, { int: true, u: 4 });
 };
 /** 7.5.2: a prism and a pyramid with equal bases. */
 const vf: Maker = (rnd) => {

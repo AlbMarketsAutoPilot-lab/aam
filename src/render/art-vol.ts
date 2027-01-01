@@ -358,9 +358,9 @@ export function xbar(p: XBar): string {
 // only the point `at`; `or`, a second arrow or point on the same line.
 export type Ray = { kind: "ray"; lo: number; hi: number; lab?: number; den?: number; at: number; open: boolean; dir: 1 | -1 | 0; to?: [number, boolean]; or?: { at: number; open: boolean; dir: 1 | -1 | 0 } };
 export function ray(p: Ray): string {
-  const n = p.hi - p.lo, e = p.den ?? 1, lab = p.den ?? p.lab ?? 1, u = 34, W = n * u + 64, H = 80, y = 34, X = (v: number) => 32 + (v - p.lo) * u;
+  const n = p.hi - p.lo, e = p.den ?? 1, lab = p.den ?? p.lab ?? 1, u = 34, W = n * u + 64, H = 80, y = 34, X = (v: number) => 32 + (v - p.lo) * u, fs = lab === 1 && p.lo <= -10 ? 18 : 23;
   let s = `<path d="M7 ${y}H${W - 7}M14 ${y - 5}l-7 5l7 5M${W - 14} ${y - 5}l7 5l-7 5" fill="none" ${S2}/>`;
-  for (let v = p.lo; v <= p.hi; v++) { const big = v % lab === 0; s += `<path d="M${X(v)} ${y - (big ? 9 : 6)}V${y + (big ? 9 : 6)}" stroke="${INK}" stroke-width="${big ? 2.2 : 1.5}"/>`; if (big) s += t17(X(v) - (v < 0 ? 4 : 0), y + 33, z17(v / e), "middle", 23); }
+  for (let v = p.lo; v <= p.hi; v++) { const big = v % lab === 0; s += `<path d="M${X(v)} ${y - (big ? 9 : 6)}V${y + (big ? 9 : 6)}" stroke="${INK}" stroke-width="${big ? 2.2 : 1.5}"/>`; if (big) s += t17(X(v) - (v < 0 ? 4 : 0), y + 33, z17(v / e), "middle", fs); }
   const o = (v: number, open: boolean) => `<circle cx="${X(v)}" cy="${y}" r="8.5" fill="${open ? "#ffffff" : C.deep}" stroke="${C.deep}" stroke-width="3.6"/>`, c = (v: number, open: boolean) => `${open ? "an open" : "a closed"} circle at ${z17(v / e)}`, at = `A number line from ${z17(p.lo / e)} to ${z17(p.hi / e)}: `;
   if (p.to) return card17(W, H, `${at}${c(p.at, p.open)}, ${c(p.to[0], p.to[1])} and a thick line between them.`, `${s}<path d="M${X(p.at)} ${y}H${X(p.to[0])}" fill="none" stroke="${C.deep}" stroke-width="6"/>${o(p.at, p.open)}${o(...p.to)}`);
   const all = [p, ...(p.or ? [p.or] : [])];

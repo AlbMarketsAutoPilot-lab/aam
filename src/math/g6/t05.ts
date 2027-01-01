@@ -392,7 +392,7 @@ const urD: Gen = (r, l) => {
   return nu(r, l, `${s} ${n} ${w} in ${m} minutes. ${form(r, `How many seconds does it need for 1 ${one(w).replace("boxe", "box")}?`, `How many seconds is that per ${one(w).replace("boxe", "box")}?`)}`, t, [[n / m, `That is how many ${w} it does in 1 minute.`], [(m * 100) / n, "A minute has 60 seconds, not 100."], [m * 60 - n, "Divide the seconds, do not subtract."], [60 / m, "Use all the minutes and all the things."], [t * 2, "That is twice as long."], [t / 2, "That is half as long."]], `${m} ${X} 60 = ${m * 60} seconds, and ${m * 60} ${D} ${n} = ${t}.`);
 };
 const urE: Gen = (r, l) => {
-  const { v, t, d } = re(() => { const t = pick(r, [12, 15, 20, 24, 30, 36, 40, 45, 48]), v = int(r, u(32, 20), u(260, 160)) / 10, d = (v * t) / 60; return isInt(d * 10) && !isInt(v) ? { v, t, d } : undefined; }), [s] = pick(r, [["A cyclist rides"], ["A runner covers"], ["A canoe goes"]]);
+  const { v, t, d } = re(() => { const t = pick(r, [12, 15, 20, 24, 30, 36, 40, 45, 48]), v = int(r, u(32, 20), u(260, 160)) / 10, d = (v * t) / 60; return isInt(d * 10) && !isInt(v) ? { v, t, d } : undefined; }), [s] = pick(r, [["A cyclist rides"], ["A skater goes"], ["A small boat goes"]]);
   return nu(r, l, `${s} ${F(d)} ${km()} in ${t} minutes. ${form(r, `What is the unit rate in ${km()} per hour?`, `At this rate, how many ${km()} is that per hour?`)}`, v, [[(d / t) * 100, "An hour has 60 minutes, not 100."], [(d * t) / 60, "Find the part for 1 minute first, then for 60 minutes."], [d * 60, "That treats the time as 1 minute."], [d, `That is only the way in ${t} minutes.`], [v * 10, "The decimal point is in the wrong place."], [d + 60 - t, "The rate multiplies, it does not add."], [2 * d, `Twice ${t} minutes is ${2 * t} minutes, not an hour.`]].filter(([x]) => Math.abs((x as number) - v) > 1e-6) as NC[], `Divide by ${t} for 1 minute, and multiply by 60 for an hour: ${F(d)} ${X} 60 = ${F(d * 60)}, and ${F(d * 60)} ${D} ${t} = ${F(v)}.`);
 };
 const urF: Gen = (r, l) => {
@@ -431,7 +431,7 @@ const rwF: Gen = (r, l) => {
 
 // ======================= 5.6.1: compare rates, word problems =======================
 const cpA: Gen = (r, l) => {
-  const N = three(r), N4 = [...N, re(() => { const x = who(r); return N.includes(x) ? undefined : x; })], [q, w, t, lo, hi] = pick(r, [["reads", "pages", "hours", 18, 46], ["runs", km(), "hours", u(8, 5), u(17, 11)], ["types", "words", "minutes", 32, 78]] as const), fast = half(r);
+  const N = three(r), N4 = [...N, re(() => { const x = who(r); return N.includes(x) ? undefined : x; })], [q, w, t, lo, hi] = pick(r, [["reads", "pages", "hours", 18, 46], ["rides", km(), "hours", u(14, 9), u(26, 17)], ["types", "words", "minutes", 32, 78]] as const), fast = half(r);
   const g = re(() => { const h = some(r, [2, 3, 4, 5, 6], 4), v = h.map(() => int(r, lo, hi)); if (new Set(v).size < 4) return undefined; const o = [0, 1, 2, 3].sort((i, j) => (fast ? v[j] - v[i] : v[i] - v[j])), n = v.map((x, i) => x * h[i]); return new Set(n).size === 4 && n.some((x) => (fast ? x > n[o[0]] : x < n[o[0]])) ? { h, v, o, n } : undefined; }), o = (i: number) => `${N4[i]}: ${g.n[i]} ${w} in ${g.h[i]} ${t}`, c = (i: number) => `${N4[i]}: ${g.n[i]} ${D} ${g.h[i]} = ${g.v[i]} ${w} per ${one(t)}.`;
   return tq(l, form(r, `Who ${q} ${fast ? "fastest" : "slowest"}?`, `Compare the unit rates. Who ${q} at the ${fast ? "highest" : "lowest"} rate?`), o(g.o[0]), g.o.slice(1).map((i): TCand => [o(i), c(i)]), c(g.o[0]));
 };
@@ -440,7 +440,7 @@ const cpB: Gen = (r, l) => {
   return nu(r, l, `${s} A ${vb} ${v * a} ${x} in ${a} ${t}s, and ${low(s)} B ${vb} ${w * b} ${x} in ${b} ${t}s. ${form(r, `How many ${x} per ${t} more does ${f} do?`, `By how many ${x} per ${t} is ${f} ahead of ${g}?`)}`, d, [[Math.abs(v * a - w * b), "The times are not the same. Find both unit rates first."], [Math.max(v, w), `That is the unit rate of ${f}.`], [Math.min(v, w), `That is the unit rate of ${g}.`], [v + w, "That is the rate of both together."], [d + 2, "Divide again to check both unit rates."], [Math.abs(a - b), "That compares only the times."]], `A: ${v * a} ${D} ${a} = ${v}. B: ${w * b} ${D} ${b} = ${w}. ${Math.max(v, w)} ${M} ${Math.min(v, w)} = ${d}.`);
 };
 const cpC: Gen = (r, l) => {
-  const N = three(r), [w, q] = pick(r, [["laps", "swims"], ["pages", "reads"], [km(), "cycles"]]), g = re(() => { const t = some(r, [2, 3, 4, 5, 6, 8], 3), v = t.map(() => int(r, 9, 44) / 2), n = v.map((x, i) => x * t[i]); return new Set(v).size === 3 && new Set(n).size === 3 && n.every(isInt) && Math.max(...v) - Math.min(...v) < 8 ? { t, v, n } : undefined; });
+  const N = three(r), [w, q] = pick(r, [["cards", "writes"], ["pages", "reads"], [km(), "cycles"]]), g = re(() => { const t = some(r, [2, 3, 4, 5, 6, 8], 3), v = t.map(() => int(r, 9, 44) / 2), n = v.map((x, i) => x * t[i]); return new Set(v).size === 3 && new Set(n).size === 3 && n.every(isInt) && Math.max(...v) - Math.min(...v) < 8 ? { t, v, n } : undefined; });
   return order(r, l, `${N.map((x, i) => `${x} ${q} ${g.n[i]} ${w} in ${g.t[i]} hours.`).join(" ")} ${form(r, "Order them from the slowest to the fastest.", "Who is slowest, who is next, and who is fastest?")}`, [...N], g.v, g.n, `the ${w}, not at the time`, `Per hour that is ${N.map((x, i) => `${F(g.v[i])} for ${x}`).join(", ")}.`);
 };
 const cpD: Gen = (r, l) => {
@@ -460,7 +460,7 @@ const cpF: Gen = (r, l) => {
 
 // ======================= 5.6.2: unit prices =======================
 const GOODS = ["yogurts", "notebooks", "batteries", "soap bars", "light bulbs", "granola bars"], g1 = (s: string) => ({ batteries: "battery" } as Record<string, string>)[s] ?? s.replace(/s$/, "");
-const FOOD = ["rice", "cherries", "cheese", "nuts", "grapes"];
+const FOOD = ["berries", "cherries", "cheese", "nuts", "grapes"];
 const upA: Gen = (r, l) => {
   const { n, p } = re(() => { const n = int(r, 4, 16), p = (int(r, 9, 58) * 5) / 100; return isInt(p) || n === 10 ? undefined : { n, p }; }), w = pick(r, GOODS), T = p * n;
   return nu(r, l, form(r, `${n} ${w} cost ${$(T)}. What is the unit price?`, `A pack of ${n} ${w} costs ${$(T)}. What is the price of 1 ${g1(w)} in it?`), p, [[p * 10, "The decimal point is in the wrong place."], [p / 10, "The decimal point is in the wrong place."], [p + 0.2, "Check the division again."], [p - 0.2, "Check the division again."], [n / T, `Divide the price by the ${n} things, not the other way around.`], [T / (n - 1), `Divide by ${n}, not by ${n - 1}.`]], `${$(T)} ${D} ${n} = ${$(p)}.`, { m: true });

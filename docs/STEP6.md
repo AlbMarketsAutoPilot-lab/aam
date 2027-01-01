@@ -142,6 +142,8 @@ npx vitest run test/math-ten.test.ts test/math-chapters.test.ts test/math-gramma
 ```
 - Read one whole lesson of every chapter with your own eyes, its introduction and extra hard question too: no test judges the sense of a text.
 - `npm test` (about 13 to 18 minutes) and `MATH_ALL=1 npm test` (about 100 minutes), in the background: only after a full grade.
+- Whole Topics in the browser: `node tools/browser/walk.cjs g7-1` opens every introduction, question and answer (Metric and US) at the 4 sizes and prints what is
+  cut off, overlapping, too wide or very small (about 90 seconds per Topic; "small text" of 8 to 9 px at 320 is known and readable).
 - Browser: start `npx vite --port 5199`, then `node tools/browser/check.cjs <folder>` (320 x 568, 360 x 700, 844 x 390, 1280 x 800); it must end with
   `errors []`. Needed when the lesson page changes or a new kind of picture comes. Look at the introduction and extra hard question on 320 and 1280.
 
