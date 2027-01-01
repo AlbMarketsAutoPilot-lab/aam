@@ -27,7 +27,7 @@ const seqn: Maker = mk((r) => {
   const c = pick(r, [2, 3, 5]), T = c === 2 ? 5 : c === 3 ? 4 : 3, i = int(r, 1, T), k = int(r, 1, T), j = int(r, 1, T + 1), a = z(r, 1, 7), x = (j - i * a) / (i - k); if (i === k || !whole(x) || !x || abs(x) > 20 || i === 1 && k === 1) return undefined; const B = (n: number) => sZ(c ** n);
   return xn(r, `Solve ${B(i)}^(${lin(1, a)}) = ${B(j)} ${X} ${B(k)}^(x). What is x?`, x, [
     [(j - a) / (i - k), `Multiply the whole exponent, also the ${abs(a)}, by ${i}.`], [-x, WR], [(j + i * a) / (i - k), `Watch the sign when ${sZ(i * a)} goes to the other side.`], [-i * a / (i - k), `${B(j)} is a power of ${c}, too. Its exponent ${j} is missing.`], [(j * 1 - i * a) / (i + k), `Bring the x to one side: ${sZ(i)}x ${M} ${sZ(k)}x.`], [j - a, "The bases are different, so first write all of them with the same base."], [x + 1, "Put it into the equation: the two sides are not equal."], [x - 1, "Put it into the equation: the two sides are not equal."],
-  ], `Everything is a power of ${c}: ${nb2(`${lin(i, i * a)} = ${j} + ${k === 1 ? "" : k}x`)}. On the right, the exponents are added. So ${nb2(`${lin(i - k, 0)} = ${sZ(j - i * a)}`)}, and x = ${sZ(x)}.`, SI);
+  ], `Everything is a power of ${c}: ${nb2(`${lin(i, i * a)} = ${j} + ${k === 1 ? "" : k}x`)}. On the right, the exponents are added. So ${i - k === 1 ? "" : `${nb2(`${lin(i - k, 0)} = ${sZ(j - i * a)}`)}, and `}x = ${sZ(x)}.`, SI);
 });
 /** 6.1.3: the same factor twice, beside a root */
 const mrx: Maker = mk((r) => {
@@ -42,7 +42,7 @@ const drx: Maker = mk((r) => {
   const c = pick(r, [2, 3, 5, 10]), n = int(r, 2, c === 2 ? 6 : c === 10 ? 3 : 4), m = int(r, 1, c === 2 ? 7 : 4), e = fr(r, [2, 3, 4, 5], 1), N = c ** n, V = c ** m; if (m === n) return undefined; const a = pl([m, n], e);
   return xr(r, `${sZ(N)}^(k) ${D} ${sZ(N)}^(${F(e)}) = ${sZ(V)}. What is k?`, a, [
     [pl([m, 1], e), `${sZ(N)} is ${c}${ex(n)}, not ${c}. So the exponent for ${sZ(V)} is ${F([m, n])}.`], [[m, n], `That is the difference of the two exponents. Add ${F(e)}.`], [mi([m, n], e), `k ${M} ${F(e)} is known. So add ${F(e)}, do not subtract it.`], [pl([n, m], e), `${F([n, m])} is turned upside down: ${sZ(N)}^(${F([m, n])}) = ${sZ(V)}.`], [ti([m, n], e), "For a division, the exponents are subtracted, not divided."], [m > n ? pl([m - n, 1], e) : pl([n - m, 1], e), `${sZ(V)} is a power of ${sZ(N)} with the exponent ${F([m, n])}.`],
-  ], `The exponents are subtracted: ${nb2(`${sZ(N)}^(k ${M} ${F(e)}) = ${sZ(V)}`)}. With the base ${c}: ${sZ(N)} = ${c}${ex(n)} and ${sZ(V)} = ${m === 1 ? c : `${c}${ex(m)}`}, so ${nb2(`k ${M} ${F(e)} = ${F([m, n])}`)}. And ${nb2(`k = ${F([m, n])} + ${F(e)} = ${F(a)}`)}.`);
+  ], `The exponents are subtracted: ${nb2(`${sZ(N)}^(k ${M} ${F(e)}) = ${sZ(V)}`)}. With the base ${c}: ${sZ(N)} = ${c}${ex(n)}${m === 1 ? "" : ` and ${sZ(V)} = ${c}${ex(m)}`}, so ${nb2(`k ${M} ${F(e)} = ${F([m, n])}`)}. And ${nb2(`k = ${F([m, n])} + ${F(e)} = ${F(a)}`)}.`);
 });
 /** 6.1.5: a number and an exponent are missing inside */
 const prx: Maker = mk((r) => {
@@ -98,7 +98,7 @@ const wew: Maker = mk((r) => {
   const c = pick(r, [["bacteria", "hours", 2, 9], ["rabbits", "months", 3, 12], ["followers", "days", 3, 14], ["ants", "weeks", 2, 10]] as [string, string, number, number][]), p = int(r, c[2], c[3]), q = int(r, p + 1, c[3] * 2), k = int(r, 1, 3), t = (k * p * q) / (q - p), s = 5 * int(r, 4, 40), b = s * 2 ** k; if (!whole(t) || t > 70 || t < 2) return undefined;
   return xn(r, `Group A starts with ${s} ${c[0]} and doubles every ${p} ${c[1]}. Group B starts with ${sZ(b)} and doubles every ${q} ${c[1]}. After how many ${c[1]} do both groups have the same number?`, t, [
     [k * p, `Then A has ${sZ(b)}. But B has grown, too.`], [(k * p * q) / (q + p), `Subtract the two fractions: t/${p} ${M} t/${q}.`], [p * q, `Test it: A has doubled ${q} times and B ${p} times.`], [2 ** k * p, `B is ${2 ** k} times as large at the start. That is ${k === 1 ? "one doubling" : `${k} doublings`}, not ${2 ** k}.`], [k * q, `Then B has doubled ${k === 1 ? "one time" : `${k} times`}, and A is not as large yet.`], [t + p, "That is one doubling of A too many."], [t / 2, "That is half of the time. Test it in both rules."],
-  ].filter(([v]) => v !== t) as [number, string][], `After t ${c[1]}, A has ${nb2(`${s} ${X} 2^(t/${p})`)} and B has ${nb2(`${sZ(b)} ${X} 2^(t/${q})`)}. ${sZ(b)} is ${s} ${X} ${k === 1 ? 2 : `2${ex(k)}`}. So the exponents must fit: ${nb2(`t/${p} = ${k} + t/${q}`)}. Multiply by ${p * q}: ${nb2(`${q}t = ${sZ(k * p * q)} + ${p}t`)}, so t = ${t}.`, IN);
+  ].filter(([v]) => v !== t) as [number, string][], `After t ${c[1]}, A has ${nb2(`${s} ${X} 2^(t/${p})`)} and B has ${nb2(`${sZ(b)} ${X} 2^(t/${q})`)}. ${sZ(b)} is ${s} ${X} ${k === 1 ? 2 : `2${ex(k)}`}. So the exponents must fit: ${nb2(`t/${p} = ${k} + t/${q}`)}. Multiply by ${(p * q) / gcd(p, q)}: ${nb2(`${q / gcd(p, q) === 1 ? "" : q / gcd(p, q)}t = ${sZ((k * p * q) / gcd(p, q))} + ${p / gcd(p, q) === 1 ? "" : p / gcd(p, q)}t`)}, so t = ${t}.`, IN);
 });
 /** 6.3.1: back to the start, then the part that is gone */
 const gdw: Maker = mk((r) => {

@@ -293,7 +293,7 @@ A museum sells 410 tickets at $23 each. For each $1 less, it sells 30 more. Afte
 #example Example 6: A profit
 P(x) = −(x − 45)² + 2,300. At the price of $45, the profit is the greatest: $2,300.
 #example Example 7: Two steps more
-A ball is thrown up from a tower: h(t) = {−5(t − 11)(t + 1) meters|−16(t − 11)(t + 1) feet}. How much higher than the start is its highest point?
+A model rocket starts from a tower: h(t) = {−5(t − 11)(t + 1) meters|−16(t − 11)(t + 1) feet}. How much higher than the start is its highest point?
 1. The height is 0 at t = 11 and t = −1. The highest point is in the middle: t = 5.
 2. h(5) = {−5 × (−6) × 6 = 180 meters|−16 × (−6) × 6 = 576 feet}.
 3. At the start, t = 0: {−5 × (−11) × 1 = 55 meters|−16 × (−11) × 1 = 176 feet}.

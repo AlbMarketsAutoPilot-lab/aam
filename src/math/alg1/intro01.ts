@@ -669,7 +669,7 @@ Test your number and its neighbor in the story. 19 lamps cost $44 + $323 = $367.
   sts: `
 # Two steps, and watch the sign
 Undo what was done to x, the last step first. If you multiply or divide by a **negative** number, turn the sign around.
-#example Example 1: Minus and divide
+#example Example 1: Subtract, then divide
 12x + 5 < 53. Subtract 5: 12x < 48. Divide by 12: x < 4.
 #example Example 2: The sign turns
 −12x + 5 < 53. Subtract 5: −12x < 48. Divide by −12, and turn the sign: x > −4.

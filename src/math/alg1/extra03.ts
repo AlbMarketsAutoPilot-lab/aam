@@ -25,7 +25,7 @@ const dwp: Maker = mk((r) => {
   const c = pick(r, [
     { t: (b: number, m: number) => `h(t) = ${sZ(b)} ${M} ${m}t is the height of a balloon in ${u("meters", "feet")} after t seconds.`, v: "t", f: "h(t)", s: -1, b: u([300, 900], [900, 2400]), m: u([2, 5], [6, 15]), x: [10, 90], w: "seconds" },
     { t: (b: number, m: number) => `V(t) = ${sZ(b)} ${M} ${m}t is the water in a tank in ${u("liters", "gallons")} after t minutes.`, v: "t", f: "V(t)", s: -1, b: u([400, 990], [120, 600]), m: u([6, 12], [2, 5]), x: [5, 50], w: "minutes" },
-    { t: (b: number, m: number) => `T(d) = ${m}d + ${b} is the temperature in a deep mine in degrees, d ${u("kilometers", "miles")} below the ground.`, v: "d", f: "T(d)", s: 1, b: u([5, 15], [45, 60]), m: u([22, 30], [60, 80]), x: [1, 4], w: u("kilometers", "miles") },
+    { t: (b: number, m: number) => `T(d) = ${m}d + ${b} is the temperature of the rock under a town in degrees, d ${u("kilometers", "miles")} below the ground.`, v: "d", f: "T(d)", s: 1, b: u([5, 15], [45, 60]), m: u([22, 30], [60, 80]), x: [1, 4], w: u("kilometers", "miles") },
   ]);
   const b = int(r, c.b[0], c.b[1]), m = int(r, c.m[0], c.m[1]), [p, q] = pairs(r, 2, c.x[0], c.x[1]).sort((x, y) => x - y), F = (x: number) => b + c.s * m * x; if (F(q) <= 0 || F(p) <= 0 || q - p < 1) return undefined;
   const [lo, hi] = [F(p), F(q)].sort((x, y) => x - y), I = (x: number, y: number) => nb2(`${sZ(Math.min(x, y))} ≤ ${c.v} ≤ ${sZ(Math.max(x, y))}`), k = (q - p) * m;
@@ -127,7 +127,7 @@ const cer: Maker = mk((r) => {
   const d = int(r, 2, 9), c = z(r, 1, 15), e = half(r) ? int(r, 2, 9) : -int(r, 2, 9), n = int(r, 4, 20), v = d * n + c, b1 = v - e * (n - 1); if (d === e || abs(b1) > 300 || !b1) return undefined;
   return xn(r, `One sequence has the formula ${An(d, c)}. Another one has the formula ${nb2(`b₁ = ${sZ(b1)}`)}, ${nb2(`bₙ = bₙ₋₁ ${pm(e)}`)}. For which n do both sequences have the same term?`, n, [
     [(b1 - c) / (d - e), `b₁ is the term for n = 1. The number without n is ${sZ(b1)} ${M} ${pZ(e)}.`], [n - 1, `That is the number of steps after the first term. The place is 1 more.`], [v, "That is the term that both have, not its place."], [(b1 - d - c) / (d - e), `That is how many steps it is after the first term. The place is 1 more.`], [(b1 - e - c) / (d + e), "Look at the sign when you bring n to one side."], [n + 1, `Put in n = ${n + 1}: the two terms are different.`],
-  ], `As an explicit formula, the second sequence is ${An(e, b1 - e, "b")}. Set them equal: ${nb2(`${lin(d, c, "n")} = ${lin(e, b1 - e, "n")}`)}. So ${nb2(`${pol([d - e, "n"])} = ${sZ(b1 - e - c)}`)} and n = ${n}. Both terms are ${sZ(v)}.`, IN);
+  ], `As an explicit formula, the second sequence is ${An(e, b1 - e, "b")}. Set them equal: ${nb2(`${lin(d, c, "n")} = ${lin(e, b1 - e, "n")}`)}. So ${d - e === 1 ? "" : `${nb2(`${pol([d - e, "n"])} = ${sZ(b1 - e - c)}`)} and `}n = ${n}. Both terms are ${sZ(v)}.`, IN);
 });
 /** 3.4.4: the terms between two numbers */
 const ars: Maker = mk((r) => {
@@ -176,7 +176,7 @@ const cac: Maker = mk((r) => {
   ]), eqv = half(r), [p, q] = c.v.map(([lo, hi]) => int(r, lo, hi)), d = Math.max(2, Math.round(p / int(r, 4, 7))), e = Math.max(3, Math.round(q / int(r, 4, 8))), [s, t] = eqv ? [p, q] : [p + d, q + e], Cc = (x: string) => x[0].toUpperCase() + x.slice(1);
   const A = `Only ${c.zz} is behind the correlation`, B = `${Cc(c.zz)} alone does not explain it`;
   return xq(r, `${c.a} are compared with ${c.b}. This is the mean number of ${c.y}, in the same order. ${c.g[0]}: ${s} and ${p}. ${c.g[1]}: ${t} and ${q}. All of them together show a correlation. What do the numbers say about it?`, eqv ? A : B, [
-    [eqv ? B : A, eqv ? `In each group, the two means are equal. So ${c.zz} is enough to explain it.` : `Also in the same group, the two means are different. So something else counts, too.`], [`They prove that ${c.X} changes ${c.Y}`, eqv ? "In the same group, the two means are equal. So nothing changes." : "Only a test in which chance makes the groups can prove a cause."], ["There can be no correlation at all", `The two groups have very different means, so the numbers together can show a correlation.`], [`They prove that ${c.Y} brings ${c.X}`, "A comparison of groups does not show what causes what."],
+    [eqv ? B : A, eqv ? `In each group, the two means are equal. So ${c.zz} is enough to explain it.` : `Also in the same group, the two means are different. So something else counts, too.`], [`They prove that ${c.X} ${/shoes$/.test(c.X) ? "change" : "changes"} ${c.Y}`, eqv ? "In the same group, the two means are equal. So nothing changes." : "Only a test in which chance makes the groups can prove a cause."], ["There can be no correlation at all", `The two groups have very different means, so the numbers together can show a correlation.`], [`They prove that ${c.Y} ${/^the number/.test(c.Y) ? "leads to" : "brings"} ${c.X}`, "A comparison of groups does not show what causes what."],
   ], eqv ? `In the same group, both means are equal: ${s} and ${p}, and ${t} and ${q}. The difference appears only when the two groups are mixed.` : `In the same group, the means are still different: ${s} and ${p}, and ${t} and ${q}. So there must be more behind it than ${c.zz}.`);
 });
 /** 3.6.3: the whole calculation of r */

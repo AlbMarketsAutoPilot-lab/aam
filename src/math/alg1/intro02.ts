@@ -232,7 +232,7 @@ The slope is −11, and the point is (−40, −25). Then y − (−25) = −11(
 #example Example 3: Two points
 A line goes through (30, 20) and (34, 72). The slope is 52/4 = 13. Now take either point: y − 20 = 13(x − 30) or y − 72 = 13(x − 34). Both equations are right. They show the same line.
 #example Example 4: A story
-A tree is 260 cm tall in the year 11 of a list, and it grows 24 cm every year. The point is (11, 260) and the slope is 24. So h − 260 = 24(t − 11). You do not need the height in the year 0.
+A club has 260 members in the year 11 of a list, and it gets 24 more every year. The point is (11, 260) and the slope is 24. So m − 260 = 24(t − 11). You do not need the number in the year 0.
 #example Example 5: Go on to y = mx + b
 y − 50 = 30(x − 20). Multiply out: y − 50 = 30x − 600. Add 50 on both sides: y = 30x − 550.
 #example Example 6: From a graph
@@ -380,12 +380,12 @@ Put a point of the line into the standard form. Both sides must be equal.
 # What stays the same?
 To find the equation of a horizontal or a vertical line, look at its points and ask: which coordinate is always the same?
 - All y-coordinates are the same: the line is **horizontal**. Its equation is y = a number, and its slope is **0**.
-- All x-coordinates are the same: the line is **vertical**. Its equation is x = a number, and its slope is **undefined**.
+- All x-coordinates are the same: the line is **vertical**. Its equation is x = a number, and its slope is undefined.
 #example Example 1: Two points
 A line goes through (70, 15) and (70, 95). The x-coordinate does not change. So the line is vertical, and its equation is x = 70.
 #example Example 2: Two other points
 A line goes through (−30, 45) and (60, 45). Now the y-coordinate does not change. So y = 45, and the line is horizontal.
-#example Example 3: Why 0 and why undefined?
+#example Example 3: A slope of 0, and a slope that is undefined
 For (−30, 45) and (60, 45), the slope is 0/90 = 0. For (70, 15) and (70, 95), it would be 80/0. You cannot divide by 0, so the slope is undefined.
 #example Example 4: Parallel and perpendicular
 What is the equation of the line through (20, 35) that is perpendicular to y = −60? The line y = −60 is horizontal, so the other one is vertical. Its points have the x-coordinate 20. So it is x = 20.
@@ -404,8 +404,8 @@ The equation of a vertical line starts with x, not with y. Look at the coordinat
 #check Check yourself
 Put both points into your equation. They must both fit.
 #sum Remember
-- Same y: y = a number, slope 0.
-- Same x: x = a number, slope undefined.`,
+- Same y: y = a number. The slope is 0, and the line is horizontal.
+- Same x: x = a number. The slope is undefined, and the line is vertical.`,
   spp: `
 # Parallel and perpendicular
 Look at the slopes to see how two lines lie to each other:

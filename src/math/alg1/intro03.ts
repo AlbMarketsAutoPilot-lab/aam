@@ -48,14 +48,14 @@ A hiker starts at {410 m|1,350 ft} and climbs {9 m|25 ft} a minute for 20 minute
 #example Example 4: Only a part of the time
 C(h) = 21h + 6 is the cost of a bike for h hours. You can rent it for 2 to 5 hours. The costs at the ends are 42 + 6 = 48 and 105 + 6 = 111 dollars. So 48 ≤ C(h) ≤ 111.
 #example Example 5: The values get less
-{h(t) = 640 − 8t|h(t) = 1,900 − 20t} is the height of a kite in {meters|feet}, for 10 ≤ t ≤ 30. For t = 10 it is {560|1,700}, and for t = 30 it is {400|1,300}. The range is {400 ≤ h(t) ≤ 560|1,300 ≤ h(t) ≤ 1,700}.
+{h(t) = 640 − 8t|h(t) = 1,900 − 20t} is the height of a hot-air balloon in {meters|feet} after t seconds, for 10 ≤ t ≤ 30. For t = 10 it is {560|1,700}, and for t = 30 it is {400|1,300}. The range is {400 ≤ h(t) ≤ 560|1,300 ≤ h(t) ≤ 1,700}.
 #example Example 6: Read the domain from a graph
 A graph shows the amount of fuel in a car. It starts at (0, {48|13}) and ends at (6, 0). The story goes from 0 to 6 hours, so the domain is 0 ≤ t ≤ 6. The range goes from 0 to {48 liters|13 gallons}.
 #example Example 7: Back from the range to the domain
-{h(t) = 640 − 8t|h(t) = 1,900 − 20t} is the height of the kite. In one part of the story, the range is {320 ≤ h(t) ≤ 480|900 ≤ h(t) ≤ 1,500}. Which domain belongs to it?
+{h(t) = 640 − 8t|h(t) = 1,900 − 20t} is the height of the balloon. In one part of the story, the range is {320 ≤ h(t) ≤ 480|900 ≤ h(t) ≤ 1,500}. Which domain belongs to it?
 1. Put in the greatest height: {480 = 640 − 8t, so 8t = 160|1,500 = 1,900 − 20t, so 20t = 400} and t = 20.
 2. Put in the least height: {320 = 640 − 8t, so 8t = 320 and t = 40|900 = 1,900 − 20t, so 20t = 1,000 and t = 50}.
-3. The kite sinks, so the greatest height comes first. The domain is {20 ≤ t ≤ 40|20 ≤ t ≤ 50}.
+3. The balloon sinks, so the greatest height comes first. The domain is {20 ≤ t ≤ 40|20 ≤ t ≤ 50}.
 #watch Watch out
 If the values get less, the first input gives the **greatest** output.
 #check Check yourself
@@ -193,7 +193,7 @@ The line of f goes through (4, 2). So f(4) = 2. And it crosses the y-axis at −
 #example Example 2: Solve f(x) = −1
 Use the same graph. Start at −1 on the y-axis and go across to the line. It is there at x = 1. So the solution is x = 1.
 #example Example 3: Add two values
-In this graph, f(−2) = −3 and f(4) = 2 − 0 = 2. So f(−2) + f(4) = −3 + 2 = −1. Read both heights first, and then calculate.
+Use the same graph. f(−2) = −4 and f(4) = 2. So f(−2) + f(4) = −4 + 2 = −2. Read both heights first, and then calculate.
 #example Example 4: Two graphs
 In the second picture, f(3) = 3 and g(3) = −2. The letter tells you which graph to use. So f(3) − g(3) = 3 − (−2) = 5.
 #example Example 5: A value of a value

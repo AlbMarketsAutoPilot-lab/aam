@@ -54,7 +54,7 @@ const gpw: Maker = mk((r) => {
   const p = int(r, -6, 4), q = p + int(r, 2, 7), m = z(r, 2, 6), n = z(r, 1, 5), c = z(r, 1, 12), b = z(r, 2, 6), a = n * p + c - m * p, d = n * q + c - b * q, w = a + b; if (!p || !q || m === n || b === n || !a || !d || abs(d) > 60 || !w) return undefined;
   return xn(r, `The graph of f has no jump. What is a + b?\n${nb2(`f(x) = ${lin(m, 0)} + a for x < ${sZ(p)}`)}\n${nb2(`f(x) = ${lin(n, c)} for ${sZ(p)} ≤ x ≤ ${sZ(q)}`)}\n${nb2(`f(x) = bx ${pm(d)} for x > ${sZ(q)}`)}`, w, [
     [a, "That is only a."], [b, "That is only b."], [a - b, "That is a minus b."], [c + b, `The pieces must meet at x = ${sZ(p)}, not at x = 0.`], [n * p + c + m * p + b, `Look at the sign of ${sZ(m)} ${X} ${pZ(p)} = ${sZ(m * p)}.`], [a + (n * q + c + d) / q, `Look at the sign of ${sZ(d)} when you solve for b.`], [-w, WR],
-  ], `At x = ${sZ(p)}, the middle rule gives ${sZ(n * p + c)}. So ${nb2(`${sZ(m * p)} + a = ${sZ(n * p + c)}`)} and a = ${sZ(a)}. At x = ${sZ(q)}, it gives ${sZ(n * q + c)}. So ${nb2(`${sZ(q)}b ${pm(d)} = ${sZ(n * q + c)}`)} and b = ${sZ(b)}. And ${sZ(a)} + ${pZ(b)} = ${sZ(w)}.`, SI);
+  ], `At x = ${sZ(p)}, the middle rule gives ${sZ(n * p + c)}. So ${nb2(`${sZ(m * p)} + a = ${sZ(n * p + c)}`)} and a = ${sZ(a)}. At x = ${sZ(q)}, it gives ${sZ(n * q + c)}. So ${nb2(`${q === 1 ? "" : q === -1 ? M : sZ(q)}b ${pm(d)} = ${sZ(n * q + c)}`)} and b = ${sZ(b)}. And ${sZ(a)} + ${pZ(b)} = ${sZ(w)}.`, SI);
 });
 /** 5.2.2: a price in two parts against a fixed price */
 const epw: Maker = mk((r) => {
