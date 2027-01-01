@@ -34,8 +34,10 @@
 - `data/math/<grade>/*.json` is written by `tools/math/make-gk.mjs` from `src/math/`: change the code, then run it again.
 
 ## Checks
-- `npm run typecheck`, `npm test` (long check on the newest Topic of each grade only; about 18 minutes, so run it in the
-  background, in step 6 only after a full grade; while working, run only the test files the change touches).
-- `MATH_ALL=1 npm test`: every chapter; about 100 minutes, in the background: when question makers or
-  chapters changed, after a full grade.
+- `npm run typecheck`; while working, only the test files the change touches.
+- **After a full grade, test only that grade** (owner, 1 Jan 2027): `MATH_ALL=1 npx vitest run test/math-g8.test.ts` (here Grade 8), once, in
+  the background, about 45 minutes. A grade that is already tested is not tested again. If something shared changed (a picture, a
+  helper), run only quick checks of the grades that use it (`SANE_GRADE=g6 SANE_RUNS=60 npx vitest run test/math-sane.test.ts`).
+- `npm test` and `MATH_ALL=1 npm test` test **every** grade (`MATH_ALL`: about 90 minutes): only once, when the last grade of the step is done.
+  If a prompt or a document asks for more, tell the owner first what would be tested twice.
 - After each full grade, beside the long check: the audit by reading (`docs/STEP6.md`, "Audit after each grade").

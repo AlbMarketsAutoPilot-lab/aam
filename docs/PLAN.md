@@ -66,7 +66,7 @@ A very full profile may need two codes. dgm's first design: `docs/prompts/MathMo
 | 3 | Header, three tabs, profiles, everything open, latest lesson | done, approved by the owner (31 Dec 2026) |
 | 4 | The 10-question system (9 now, the extra hard one per grade in step 6); unfinished quizzes are saved | done, approved 31 Dec 2026: `docs/STEP4.md` |
 | 5 | Celebrations and encouragement | done, approved 31 Dec 2026 |
-| 6 | Content, Grades 5 to 8 and Algebra 1, grade by grade: 4 more questions per chapter (a 3rd one per level and the extra hard one), new types where the 3rd question repeats, every text rechecked and every introduction rewritten long, in one pass | in work: Grades 5 and 6 done, audited and merged (1 Jan 2027); next Grade 7, Topic 1; `docs/STEP6.md` |
+| 6 | Content, Grades 5 to 8 and Algebra 1, grade by grade: 4 more questions per chapter (a 3rd one per level and the extra hard one), new types where the 3rd question repeats, every text rechecked and every introduction rewritten long, in one pass | in work: Grades 5 to 7 done, audited and merged (1 Jan 2027); next Grade 8, Topic 1; `docs/STEP6.md` |
 | 7 | Algebra 2 and Geometry, with 10 questions per chapter, too, and the audit (the owner sends the Topic lists) | |
 | 7b | Kindergarten to Grade 4: new introductions and the audit; 9 questions, no extra hard one. Order: Grade 4, 3, 2, 1, Kindergarten | |
 | 8 | Pet | |
@@ -85,8 +85,9 @@ A very full profile may need two codes. dgm's first design: `docs/prompts/MathMo
   `(x + 1)/2`; words and units with a slash (km/h, input/output) stay on the line. An exponent's fraction stays on one line.
 - `src/ui/quiz.ts`: pages scroll, so a text can be as long as it needs; "Read introduction" is on the board, on every question
   and on every correction. The number of questions comes from the chapter (step 4 adds the extra hard level).
-- Full check (`MATH_ALL=1`): about 100 minutes on 4 cores, run in the background. Last run 31 Dec 2026, before the pictures' colors changed:
-  no wrong question; 8 grades ran past the old 20-minute limit (now 2 hours). Not run again since.
+- Full check of every grade (`MATH_ALL=1 npm test`): about 90 minutes. Last run 1 Jan 2027, after Grade 7. Next only after Algebra 1; until then each
+  new grade is tested alone (`CLAUDE.md`, "Checks"). The run of 31 Dec 2026:
+  no wrong question; 8 grades ran past the old 20-minute limit (now 2 hours).
 - Layout check of step 2: every question of every chapter opened at 4 screen sizes with Playwright on the dev server (`import()` of
   `/src/ui/quiz.ts` in the page, about 2 minutes per size). Nothing cut; about 3% of the questions scroll at 360 x 700.
 

@@ -16,7 +16,7 @@ words, questions and introductions are still dgm's, except one sample extra hard
 5. All of this **in one pass per chapter**, so that no chapter is opened twice.
 6. Algebra 2 and Geometry are step 7, not here.
 7. **How to work (31 Dec 2026):** as in dgm: a whole Topic alone, then a short report. No introductions or questions shown in the chat.
-   Merge only whole Topics and only on the owner's word. The long tests (`npm test`, `MATH_ALL=1`) only after a full grade.
+   Merge only whole Topics and only on the owner's word. The long check only after a full grade, and only for that grade (`CLAUDE.md`, "Checks").
 8. **No limit on length** of introductions, questions and word problems: scrolling is fine. What counts: right for the age and strongly
    based on pedagogy.
 
@@ -141,7 +141,8 @@ SANE_GRADE=g5 SANE_RUNS=60 npx vitest run test/math-sane.test.ts
 npx vitest run test/math-ten.test.ts test/math-chapters.test.ts test/math-grammar.test.ts test/math-place.test.ts test/math-distinct.test.ts
 ```
 - Read one whole lesson of every chapter with your own eyes, its introduction and extra hard question too: no test judges the sense of a text.
-- `npm test` (about 13 to 18 minutes) and `MATH_ALL=1 npm test` (about 100 minutes), in the background: only after a full grade.
+- After a full grade: `MATH_ALL=1 npx vitest run test/math-g8.test.ts` (that grade only, about 45 minutes, in the background). Grades already tested are
+  not tested again; `npm test` and `MATH_ALL=1 npm test` (every grade) run only once, after Algebra 1.
 - Whole Topics in the browser: `node tools/browser/walk.cjs g7-1` opens every introduction, question and answer (Metric and US) at the 4 sizes and prints what is
   cut off, overlapping, too wide or very small (about 90 seconds per Topic; "small text" of 8 to 9 px at 320 is known and readable).
 - Browser: start `npx vite --port 5199`, then `node tools/browser/check.cjs <folder>` (320 x 568, 360 x 700, 844 x 390, 1280 x 800); it must end with
@@ -193,12 +194,13 @@ only what the fixes touch, then report briefly: what was read, what was found, w
 | Grade 6, Topic 7 | done, tested and merged 1 Jan 2027 |
 | Grade 6, Topic 8 | done, tested and merged 1 Jan 2027 |
 | Grade 6, tests, screens and audit | done 1 Jan 2027, merged to `main` on the owner's word; 144 of 145 long tests passed, the last one (a number without its comma in 7.6.1) corrected and run again |
-| Grade 7, Topic 1 | done 1 Jan 2027, on the branch |
-| Grade 7, Topic 2 | done 1 Jan 2027, on the branch |
-| Grade 7, Topic 3 | done 1 Jan 2027, on the branch |
-| Grade 7, Topic 4 | done 1 Jan 2027, on the branch |
-| Grade 7, Topic 5 | done 1 Jan 2027, on the branch |
-| Grade 7, Topic 6 | done 1 Jan 2027, on the branch |
-| Grade 7, Topic 7 | done 1 Jan 2027, on the branch |
-| Grade 7, Topic 8 | done 1 Jan 2027, on the branch |
-| Grade 7 | all Topics written; next: tests and audit |
+| Grade 7, Topic 1 | done, tested and merged 1 Jan 2027 |
+| Grade 7, Topic 2 | done, tested and merged 1 Jan 2027 |
+| Grade 7, Topic 3 | done, tested and merged 1 Jan 2027 |
+| Grade 7, Topic 4 | done, tested and merged 1 Jan 2027 |
+| Grade 7, Topic 5 | done, tested and merged 1 Jan 2027 |
+| Grade 7, Topic 6 | done, tested and merged 1 Jan 2027 |
+| Grade 7, Topic 7 | done, tested and merged 1 Jan 2027 |
+| Grade 7, Topic 8 | done, tested and merged 1 Jan 2027 |
+| Grade 7, tests, screens and audit | done 1 Jan 2027, merged to `main` on the owner's word; 145 of 146 long tests passed, the last one (an estimate too far off in 3.2.3) corrected and run again |
+| Grade 8 | next: Topic 1 |
