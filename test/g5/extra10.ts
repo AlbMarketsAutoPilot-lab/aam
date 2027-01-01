@@ -27,7 +27,7 @@ const X: Checks = {
     if (/takes all the/.test(t)) return only(q, count(l, n[0]) * n[0] - n[1]);
     return only(q, sum(l.map((x) => Math.max(...l) - x)));
   },
-  "10.3.2": (q, t, n) => { const r = rows(q), x = n[n.length - 1]; if (/new frequency/.test(t)) { const m = Number(/(?:in|From|from) (\d+) of the/.exec(t)![1]), from = Number(/with (\d+) /.exec(t)![1]); expect(x).toBe(from - 1); return only(q, r.find(([a]) => a === x)![1] + m); } expect(r.find(([, , a]) => a)![0]).toBe(x); return only(q, (n[0] - sum(r.filter(([, , a]) => !a).map(([, k]) => k))) * x); },
+  "10.3.2": (q, t, n) => { const r = rows(q), x = n[n.length - 1]; if (/new frequency/.test(t)) { const m = Number(/(?:[Ii]n|[Ff]rom) (\d+) of the/.exec(t)![1]), from = Number(/with (\d+) /.exec(t)![1]); expect(x).toBe(from - 1); return only(q, r.find(([a]) => a === x)![1] + m); } expect(r.find(([, , a]) => a)![0]).toBe(x); return only(q, (n[0] - sum(r.filter(([, , a]) => !a).map(([, k]) => k))) * x); },
   "10.3.3": (q, _t, n) => only(q, sum(rows(q).map(([a, k]) => k * Math.max(0, n[0] - a)))),
   "10.3.4": (q, t) => { const l = list(t), d = [...new Set(l)], m = Math.max(...d.map((x) => count(l, x))); if (/different numbers does|different numbers are/.test(t)) return only(q, d.length); if (/greatest frequency/.test(t)) return pred(q, (o) => count(l, V(o)) === m); return only(q, sum(d.map((x) => m - count(l, x)))); },
   "10.4.1": (q, t) => {

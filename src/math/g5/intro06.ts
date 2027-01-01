@@ -96,7 +96,7 @@ Think of 24 dollars for 2 people, then of 2.4 dollars for 2 people. There is 10 
 - 24 ÷ 2 = 12
 - 24 ÷ 20 = 1.2
 - 24 ÷ 200 = 0.12
-Now the juice stays the same, but 10 times as many tables want some. Each table gets 10 times less. The quotient does the opposite of the divisor: a greater divisor makes a smaller quotient.
+Think of a big jug of juice that some tables share. The juice stays the same, but now 10 times as many tables want some. Each table gets 10 times less. The quotient does the opposite of the divisor: a greater divisor makes a smaller quotient.
 # When both change
 If both numbers become 10 times as great, nothing happens to the quotient. If the dividend is divided by 10 and the divisor is multiplied by 10, the quotient gets smaller twice. Follow the two changes one after the other.
 #example Example 1: Go on with the pattern

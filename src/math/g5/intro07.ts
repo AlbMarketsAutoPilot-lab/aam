@@ -52,11 +52,11 @@ Cooks use fractions every day: half a packet, a quarter of a spoon, one and a ha
 - How much is left? Take what you use away from what you had.
 - How much more fits in? Take what is in the pot away from what it holds.
 #example Example 1: All together
-A dough has ${x.a} ${x.d} of flour and ${x.b} ${x.d} of sugar. How much is that?
+A granola has ${x.a} ${x.d} of oats and ${x.b} ${x.d} of fruit. How much is that?
 ${x.ab}, so the two make **${x.sum}** ${x.d}.
 #example Example 2: Still missing
-A soup needs ${x.n} ${x.w} of water. There is only ${x.h} ${x.w} in the pot. How much is missing?
-${x.nh}, so **${x.miss}** ${x.w} is missing.
+A soup needs ${x.n} ${x.w} of water. There are only ${x.h} ${x.w} in the pot. How much is missing?
+${x.nh}, so **${x.miss}** ${x.w === "liters" ? "of a liter is" : `${x.w} are`} missing.
 #example Example 3: What is left
 A cook has ${x.G} ${x.d} of rice and uses ${x.p} ${x.d} and ${x.q} ${x.d}. How much is left?
 You can take the two parts away one after the other, or add them first. Here adding is easy: ${x.p} + ${x.q} = ${x.pq}. Then ${x.G} − ${x.pq} = **${x.left}** ${x.d}.
@@ -64,7 +64,7 @@ You can take the two parts away one after the other, or add them first. Here add
 For many guests a cook makes a drink two times. Each time it is ${x.L} ${x.w} of juice and ${x.one} ${x.w} of water. The big jug holds ${x.cap} ${x.w}. How much more fits into the jug after that?
 1. One time: ${x.L} + ${x.one} = ${x.two}.
 2. Two times: add this number to itself.
-3. Take it away from ${x.cap}: **${x.fit}** ${x.w} fits.
+3. Take it away from ${x.cap}: **${x.fit}** ${x.w} more fit.
 #watch Watch out
 - "Two times" means everything two times, not only the first thing.
 - Flour and water are different things, but the same unit can be added.
@@ -253,7 +253,7 @@ What is 3/4 + 5/14?
 2. 3/4 = 21/28 and 5/14 = 10/28.
 3. 21/28 + 10/28 = 31/28.
 4. 28/28 is one whole, and 3/28 is left: **1 3/28**.
-#example Example 3: Sums of more than one fraction story
+#example Example 3: A sum in a story
 A ride takes 3/4 of an hour and a walk takes 1/14 of an hour. Together: 21/28 + 2/28 = 23/28 of an hour. That is less than one hour, and it makes sense.
 #example Example 4: Compare first
 Add the greatest and the least of these three fractions: 3/4, 5/14 and 9/28.

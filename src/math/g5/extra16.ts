@@ -14,7 +14,7 @@ const L = "extra" as const, E1 = "easy" as const, M1 = "medium" as const, H1 = "
 const gap: Maker = (rnd) => {
   const { a, d, s, b } = re(() => { const a = int(rnd, 24, 118), d = 2 * int(rnd, 3, 24) + (a % 2), s = 180 - a, b = (s - d) / 2; return b >= 15 && b !== a && b + d !== a ? { a, d, s, b } : undefined; }), big = rnd() < 0.5, r = big ? b + d : b;
   return wn(rnd, L, `One angle of a triangle is ${a}°. The other two are not equal: one of them is ${d}° larger than the other one. How many degrees is the ${big ? "larger" : "smaller"} one of these two?`, r, [
-    [big ? b : b + d, `That is the ${big ? "smaller" : "larger"} one of the two.`], [s, "That is both of them together."], [s / 2, `That would be right if the two were equal.`], [s - d, `Take away ${d}, and then share what is left between two angles.`], [big ? s / 2 + d : Math.abs(s / 2 - d), `From half of ${s} it is only half of ${d} to each angle.`], [Math.abs(a - d), `The ${d}° do not tell about the angle of ${a}°.`],
+    [big ? b : b + d, `That is the ${big ? "smaller" : "larger"} one of the two.`], [s, "That is both of them together."], [s / 2, `That would be right if the two were equal.`], [s - d, `Take away ${d}, and then share what is left between two angles.`], [big ? s / 2 + d : Math.abs(s / 2 - d), `Start at half of ${s}. From there it is only half of ${d} to each of the two angles.`], [Math.abs(a - d), `The ${d}° do not tell about the angle of ${a}°.`],
   ], `180 ${M} ${a} = ${s} degrees are left for two angles. ${s} ${M} ${d} = ${s - d}, and ${s - d} ${D} 2 = ${b}. The larger one is ${b} + ${d} = ${b + d}.`, { u: 1 });
 };
 /** 16.1.2: the equal sides are longer than the third one. */

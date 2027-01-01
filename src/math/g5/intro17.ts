@@ -15,7 +15,7 @@ A rate compares two amounts with different units: ${u.w} and hours, or dollars a
 - $4 per ${u.kg1}: $4 for 1 ${u.kg1}.
 To find the unit rate, divide by the number that should become 1.
 #example Example 1: A speed
-A ship goes ${c(u.d)} ${u.w} in 11 hours. In 1 hour it goes ${c(u.d)} ÷ 11 = **${u.v}** ${u.w}.
+A train goes ${c(u.d)} ${u.w} in 11 hours. In 1 hour it goes ${c(u.d)} ÷ 11 = **${u.v}** ${u.w}.
 #example Example 2: A price
 11 cards cost $13.20. One card costs 13.20 ÷ 11 = **1.20** dollars.
 #example Example 3: Two unit rates
@@ -24,7 +24,7 @@ Someone walks 1 ${u.w1} in 12 minutes. That is 12 minutes per ${u.w1}. And in 1 
 Shop A sells 20 cards for $22. Shop B sells 30 cards for $36. Which one is cheaper?
 Shop A: 22 ÷ 20 = 1.10. Shop B: 36 ÷ 30 = 1.20. One card is cheaper in Shop A.
 #example Example 5: Hours and minutes
-A boat goes ${u.d4} ${u.w} in 1 hour and 12 minutes. How far does it go in 1 hour?
+A train goes ${u.d4} ${u.w} in 1 hour and 12 minutes. How far does it go in 1 hour?
 1. 1 hour and 12 minutes do not make a whole number of hours. Look for a small piece that fits into both: 12 minutes.
 2. 1 hour is 5 times 12 minutes. So 1 hour and 12 minutes are 6 times 12 minutes.
 3. In 12 minutes: ${u.d4} ÷ 6 = ${u.q} ${u.w}.
@@ -45,7 +45,7 @@ In most stories with rates, one number is the key: the amount for 1 hour, 1 minu
 - You know the time and want the way: multiply by the unit rate.
 - You know the way and want the time: divide by the unit rate.
 #example Example 1: More hours
-A ship goes ${c(u.d1)} ${u.w} in 12 hours. How far does it go in 13 hours?
+A train goes ${c(u.d1)} ${u.w} in 12 hours. How far does it go in 13 hours?
 1 hour: ${c(u.d1)} ÷ 12 = ${u.v}. 13 hours: 13 × ${u.v} = **${c(u.d13)}** ${u.w}.
 #example Example 2: A trip with two parts
 Work out each part with its own speed. 11 hours at ${u.a} ${u.w} per hour are ${c(u.aT)} ${u.w}. 10 hours at ${u.b} ${u.w} per hour are ${c(u.bT)} ${u.w}. Together: ${c(u.aT)} + ${c(u.bT)} = **${c(u.sum)}** ${u.w}.
@@ -56,7 +56,7 @@ Two boats come toward each other at 20 and 30 ${u.w} per hour. Each hour they co
 #example Example 5: Who catches whom?
 A ship leaves at ${u.s} ${u.w} per hour. Five hours later, a faster ship follows it at ${u.f} ${u.w} per hour. After how many hours does it catch up?
 1. How far ahead is the first ship? 5 × ${u.s} = ${c(u.s2)} ${u.w}.
-2. Both drive the same way. Each hour the second one comes ${u.f} − ${u.s} = ${u.gap} ${u.w} closer.
+2. Both go the same way. Each hour the second one comes ${u.f} − ${u.s} = ${u.gap} ${u.w} closer.
 3. ${c(u.s2)} ÷ ${u.gap} = **${u.s2 / u.gap}** hours.
 #watch Watch out
 The first ship does not stop and wait. So do not divide by ${u.f}. Divide by the ${u.gap} ${u.w} that the second one gains each hour.
@@ -70,7 +70,7 @@ Work out both ways. The first ship has gone ${u.s2 / u.gap + 5} hours, the secon
 type A = { u: string; sq: string; b: number; h: number; sl: number; ar: number; pb: string; ph: number; par: string; c: number; W: number; H: number; wh: string; dw: number; dh: number; d: number; left: string; can: number; n: number };
 const area = (a: A) => lesson(`
 # Base times height
-The area of a parallelogram is its base times its height. Any side can be the base. The height goes straight across, at a right angle to the base. The length of the slanted side is not needed for the area.
+The area of a parallelogram is its base times its height. Any side can be the base. The height goes from the base straight to the opposite side, and it makes a right angle with the base. The length of the slanted side is not needed for the area.
 The unit of an area is a square unit, such as square ${a.sq}.
 #example Example 1: Three numbers, two of them count
 A parallelogram has a base of ${a.b} ${a.u}, a height of ${a.h} ${a.u}, and slanted sides of ${a.sl} ${a.u}. Its area: ${a.b} × ${a.h} = **${c(a.ar)}** square ${a.u}. The ${a.sl} is only for the way around it.
@@ -151,7 +151,7 @@ Multiply the answer by the divisor: 22 × 4/11 = 8. You are back at the start.
 #sum Remember
 - Keep the first number.
 - Turn the divisor around, and multiply.
-- Less than 1 below: the answer gets larger.`, { "Turn the divisor around": P({ kind: "fline", n: 7, to: 3, hops: 7, step: 3 }) }),
+- Divide by a fraction less than 1: the answer is larger than the first number.`, { "Turn the divisor around": P({ kind: "fline", n: 7, to: 3, hops: 7, step: 3 }) }),
   rc: lesson(`
 # Two numbers that make 1
 Two numbers are reciprocals when their product is 1. To find the reciprocal of a fraction, turn it around.
@@ -299,7 +299,7 @@ Start at −10 and do the story: down 50 is −60, and up 30 is −30. That is r
 The two axes go on past 0. They cut the plane into four quadrants.
 - The first number tells how far to go across: right, or left if it is negative.
 - The second number tells how far to go up, or down if it is negative.
-Quadrant I is at the top right. Count on against the clock: II at the top left, III at the bottom left, IV at the bottom right.
+Quadrant I is at the top right. Go on counterclockwise, the opposite way of the hands of a clock: II at the top left, III at the bottom left, IV at the bottom right.
 #example Example 1: Name a point
 In the picture, A is at (−4, 3). From (0, 0) go 4 left and 3 up. B is at (4, −3): 4 right and 3 down.
 #example Example 2: The signs tell the quadrant
@@ -386,7 +386,7 @@ Sometimes you know the value of a power, but not its exponent, or not its base. 
 #example Example 2: The base is missing
 n² = 2,500. Which number times itself is 2,500? 40 × 40 = 1,600 is too small, and 60 × 60 = 3,600 is too large. 50 × 50 is right. So n is **50**.
 #example Example 3: Two bases, one value
-25ⁿ and 5 as a base: 25 = 5 × 5. So 25³ has 3 times 2 factors of 5. It is 5⁶.
+Can you write 25³ with the base 5? Yes: 25 = 5 × 5. So 25³ has 3 times 2 factors of 5. It is 5⁶.
 #example Example 4: Something stands in front
 13 × 20ⁿ = 5,200. First divide by 13: 400. Then 400 = 20 × 20. So n is 2.
 #example Example 5: Two things to undo
@@ -602,7 +602,7 @@ To show a fraction, share the 100 squares into as many equal groups as the denom
 49/50: multiply both numbers by 2. 49/50 = 98/100. So it is 98%.
 #example Example 3: From the grid to the fraction
 98 squares are blue. 98/100: divide both numbers by 2. The fraction is 49/50.
-#example Example 4: Half a square
+#example Example 4: A part of a square
 1/16 of 100 squares is 6.25 squares. So 1/16 = 6.25%. A percent can have decimals, too.
 #example Example 5: Two colors
 1/2 of the grid is blue, and 1/50 is green. Together: 50 + 2 = 52 squares. So 52% is painted, and 48% is not.

@@ -200,7 +200,7 @@ export function checkT13(q0: Question): boolean | null {
     const A = a.replace("(", "(?:").replace("(?:?:", "(?:");
     if (has(`Which expression (?:gives|can you use to find) ${A}\\?`)) return isE(v);
     if (has(`To find ${A}, ${W} writes ${E}\\. What should ${WHO} change\\?`)) return change(g(2), v);
-    if (has(`Write one expression for the story\\. What is ${A}\\?`) || has(`Use one expression to find ${A}\\. What is it\\?`)) return one(v);
+    if (has(`Write one expression to find ${A}\\. What is its value\\?`) || has(`Use one expression to find ${A}\\. What do you get\\?`)) return one(v);
     if (has(`${E} gives ${A}\\. (?:What is its value\\?|Work it out\\. What do you get\\?)`)) { expect(near(ev(g(1)), v), s).toBe(true); return one(v); }
     if (has(`${E} gives ${A}\\. (?:What does ${E} stand for|What does the part ${E} tell you)\\?`)) { const p = g(2) ?? g(3), [x, w] = part!(...ns); expect(near(ev(g(1)), v), s).toBe(true); expect(p, s).toBe(x); return pred((o) => o === w); }
     if (has(`To find ${A}, ${W} writes ${E} and ${W} writes ${E}\\. Whose expression is right\\?`)) { const [x, y] = [near(ev(g(2)), v), near(ev(g(4)), v)]; expect(g(1)).not.toBe(g(3)); return pred((o) => o === (x && y ? "Both of them" : x ? `Only ${g(1)}'s` : y ? `Only ${g(3)}'s` : "Neither of them")); }

@@ -488,8 +488,8 @@ const msTop: Gen = (rnd, level) => {
 const msCarry: Gen = (rnd, level) => {
   const [a, m] = re(() => { const x = full(rnd, 4), k = int(rnd, 3, 9); return O(x) * k > 9 ? [x, k] : undefined; }), c = Math.floor((O(a) * m) / 10);
   return nq(level, form(rnd, `${mx(a, m)} is worked the standard way. ${O(a)} ${X} ${m} = ${O(a) * m}: what digit is regrouped to the tens?`, `In ${mx(a, m)}, the ones give ${O(a)} ${X} ${m} = ${O(a) * m}. What digit is regrouped to the tens?`), c,
-    [[(O(a) * m) % 10, `${(O(a) * m) % 10} is written in the ones; the tens digit is regrouped.`], [c + 1, `${O(a) * m} has ${c} tens, not ${c + 1}.`], [m, `${m} is the factor, not the regrouped digit.`]],
-    `${O(a) * m} = ${c} tens and ${(O(a) * m) % 10} ones: write ${(O(a) * m) % 10}, regroup ${c}.`);
+    [[(O(a) * m) % 10, `${(O(a) * m) % 10} is written in the ones; the tens digit is regrouped.`], [c + 1, `${O(a) * m} has ${c} ten${c === 1 ? "" : "s"}, not ${c + 1}.`], [m, `${m} is the factor, not the regrouped digit.`]],
+    `${O(a) * m} = ${c} ten${c === 1 ? "" : "s"} and ${(O(a) * m) % 10} one${(O(a) * m) % 10 === 1 ? "" : "s"}: write ${(O(a) * m) % 10}, regroup ${c}.`);
 };
 const msTen4: Gen = (rnd, level) => {
   const a = full(rnd, 4), b = full(rnd, 2), [r1, r2] = rows(a, b);

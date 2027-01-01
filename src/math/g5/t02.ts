@@ -295,7 +295,7 @@ const erStory: Gen = (rnd, level) => re(() => {
   }
   const T = pick(rnd, [50, 60, 80, 100]) * 1000, e = T - r(a) - r(b), ex = T - a - b;
   if (ex <= 0 || ex % 1000 === 0) return undefined;
-  return vq(level, `${N} has ${w(T)} and buys a jacket for ${$(a)} and shoes for ${$(b)}. Round each price to the nearest dollar. About how much money is left?`, w(e), [
+  return vq(level, `${N} has ${w(T)} and buys a T-shirt for ${$(a)} and a ball for ${$(b)}. Round each price to the nearest dollar. About how much money is left?`, w(e), [
     [$(ex), "That is the exact amount, not an estimate: round each price first."], [w(r(a) + r(b)), "That is about how much is spent, not how much is left."], [w(e + 1000), price([T, a, b], [-1, -1], 1)], [w(e - 1000), price([T, a, b], [-1, -1], -1)]],
   `${w(T)} − ${w(r(a))} − ${w(r(b))} = ${w(e)}.`);
 });

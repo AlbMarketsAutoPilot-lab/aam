@@ -18,7 +18,7 @@ A word problem is a small story with a question at the end. The calculation is o
 - Parts are put together: add. How much is it in all?
 - A part is taken away: subtract. How much is left, or how far is it still?
 - Two amounts are compared: subtract. How much heavier, how much farther?
-Do not trust one single word. "More" can mean add or subtract. "She has 2 more than I" tells about her, so you add to find hers. "How many more does she have?" asks for the difference, so you subtract.
+Do not trust one single word. "More" can mean add or subtract. "She has 2 more than I do" tells about her, so you add to find hers. "How many more does she have?" asks for the difference, so you subtract.
 #example Example 1: What is left?
 A tank had ${a}.5 ${u.l} of water. A farmer used 7.625 ${u.l}. How many ${u.l} are left?
 1. A part is taken away, so subtract.

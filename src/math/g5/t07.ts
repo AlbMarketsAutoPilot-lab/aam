@@ -465,7 +465,7 @@ const EQF = (what: string) => ` Which equation can you use to find ${what}, n?`;
 const eqOpts = (rnd: Rnd, level: Level, q: string, right: string, others: [string, string][], why: string) => tq(level, q, right, shuffled(rnd, others), why);
 const mStart: Gen = (rnd, level) => {
   const [a, b] = two(rnd, LIFE, ["cop", "share"], 1, [1, 4], [0, 2]), N = who(rnd), x = S(a), y = S(b), k = int(rnd, 0, 1), q = k ? `${N} has some packs of clay. ${N} uses ${x} packs and has ${am(b, "pack")} left.${EQF("how many packs there were")}` : `A baker sells ${x} trays of cookies. Then ${am(b, "tray")} of cookies ${v(b) > 1 ? "are" : "is"} left.${EQF("how many trays there were")}`;
-  return eqOpts(rnd, level, q, `n − ${x} = ${y}`, [[`n + ${x} = ${y}`, "The packs or trays are taken away, not added."], [`${x} − n = ${y}`, "The number at the start is n, so n stands first."], [`n − ${y} = ${sum(P(a, b)) && S(sum(P(a, b)))}`, "That mixes up the start and what is left."]], `At the start there are n. Take away ${x}, and ${y} is left.`);
+  return eqOpts(rnd, level, q, `n − ${x} = ${y}`, [[`n + ${x} = ${y}`, "What is sold or used is taken away, not added."], [`${x} − n = ${y}`, "The number at the start is n, so n stands first."], [`n − ${y} = ${sum(P(a, b)) && S(sum(P(a, b)))}`, "That mixes up the start and what is left."]], `At the start there are n. Take away ${x}, and ${y} is left.`);
 };
 const mAdd: Gen = (rnd, level) => {
   const [a, b] = two(rnd, LIFE, ["cop", "share"], 1, [1, 4], [0, 0], gt), N = who(rnd);
@@ -491,30 +491,32 @@ const mTwo: Gen = (rnd, level) => {
 // ======================= 7.12.2 recipes (Metric and US) =======================
 const RCP = ALL([2, 3, 4, 8], 4, 24), RCM = ALL([2, 4, 5, 8, 10], 4, 40), rc = () => (US ? RCP : RCM), RD = () => (US ? [2, 3, 4, 6, 8] : [2, 4, 5, 8, 10]);
 const DRY = ["flour", "sugar", "oats", "rice"], WET = ["milk", "juice", "water", "broth"], dry = () => (US ? "cup" : "kilogram"), wet = () => (US ? "cup" : "liter");
-const DISH = ["pancakes", "bread", "muffins", "noodles"];
+/** dishes and the two dry things that go into them, the larger amount first */
+const DISH: [string, string, string][] = [["pancakes", "flour", "oats"], ["bread", "flour", "seeds"], ["muffins", "flour", "nuts"], ["granola", "oats", "nuts"]];
+const SOUP = ["milk", "water", "broth"], PUNCH = ["orange juice", "apple juice", "water", "tea"];
 const rAll: Gen = (rnd, level) => {
-  const [a, b] = two(rnd, rc(), ["cop", "share", "mult"], 1, [1, 4], [0, 2]), [x, y] = shuffled(rnd, DRY), N = who(rnd), u = dry();
-  return calc(rnd, level, form(rnd, `${N} mixes ${am(a, u)} of ${x} and ${am(b, u)} of ${y}. How many ${u}s is the mix?`, `A recipe for ${pick(rnd, DISH)} needs ${am(a, u)} of ${x} and ${am(b, u)} of ${y}. How many ${u}s is that together?`) + SF(rnd), P(a, b));
+  const [a, b] = two(rnd, rc(), ["cop", "share", "mult"], 1, [1, 4], [0, 2]), [dish, x, y] = pick(rnd, DISH), N = who(rnd), u = dry();
+  return calc(rnd, level, form(rnd, `${N} mixes ${am(a, u)} of ${x} and ${am(b, u)} of ${y}. How many ${u}s is the mix?`, `A recipe for ${dish} needs ${am(a, u)} of ${x} and ${am(b, u)} of ${y}. How many ${u}s is that together?`) + SF(rnd), P(a, b));
 };
 const rNeed: Gen = (rnd, level) => {
-  const [a, b] = two(rnd, rc(), ["cop", "share", "mult"], -1, [3, 6], [1, 2]), x = pick(rnd, WET), N = who(rnd), u = wet();
-  return calc(rnd, level, form(rnd, `A soup needs ${am(a, u)} of ${x}. ${N} has poured in ${am(b, u)}. How many more ${u}s must ${N} pour in?`, `${N} needs ${am(a, u)} of ${x} for a drink and finds only ${am(b, u)}. How many ${u}s are missing?`) + SF(rnd), Mi(a, b));
+  const [a, b] = two(rnd, rc(), ["cop", "share", "mult"], -1, [3, 6], [1, 2]), x = pick(rnd, WET), s = pick(rnd, SOUP), N = who(rnd), u = wet();
+  return calc(rnd, level, form(rnd, `A soup needs ${am(a, u)} of ${s}. ${N} has poured in ${am(b, u)}. How many more ${u}s must ${N} pour in?`, `${N} needs ${am(a, u)} of ${x} for a drink and finds only ${am(b, u)}. How many ${u}s are missing?`) + SF(rnd), Mi(a, b));
 };
 const rThree: Gen = (rnd, level) => {
-  const t = line(rnd, [1, 1, 1], US ? 24 : 40, [[1, 3], [0, 2], [0, 1]], undefined, RD()), [x, y, z] = shuffled(rnd, WET), N = who(rnd), u = wet(), [a, b, c] = t.map((r) => am(r, u));
-  return calc(rnd, level, form(rnd, `A fruit punch has ${a} of ${x === "broth" ? "tea" : x}, ${b} of ${y === "broth" ? "tea" : y} and ${c} of ${z === "broth" ? "tea" : z}. How many ${u}s of punch is that?`, `${N} pours ${a} of ${x}, ${b} of ${y} and ${c} of ${z} into three jugs. How many ${u}s is that in all?`) + SF(rnd), P(...t));
+  const t = line(rnd, [1, 1, 1], US ? 24 : 40, [[1, 3], [0, 2], [0, 1]], undefined, RD()), [x, y, z] = shuffled(rnd, WET), [f, g, h] = shuffled(rnd, PUNCH), N = who(rnd), u = wet(), [a, b, c] = t.map((r) => am(r, u));
+  return calc(rnd, level, form(rnd, `A fruit punch has ${a} of ${f}, ${b} of ${g} and ${c} of ${h}. How many ${u}s of punch is that?`, `${N} pours ${a} of ${x}, ${b} of ${y} and ${c} of ${z} into three jugs. How many ${u}s is that in all?`) + SF(rnd), P(...t));
 };
 const rLeft: Gen = (rnd, level) => {
   const [a, b] = two(rnd, rc(), ["cop", "share"], 1, [1, 3], [1, 2]), G = Math.ceil(v(sum(P(a, b)))) + int(rnd, 1, 4), x = pick(rnd, DRY), N = who(rnd), u = dry(), t = Mi([G, 1], a, b);
-  return calc(rnd, level, form(rnd, `${N} has ${G} ${u}s of ${x}. The bread needs ${am(a, u)} and the muffins need ${am(b, u)}. How many ${u}s of ${x} are left?`, `A bag holds ${G} ${u}s of ${x}. ${N} takes ${am(a, u)} for one recipe and ${am(b, u)} for another. How many ${u}s stay in the bag?`) + SF(rnd), t);
+  return calc(rnd, level, form(rnd, `${N} has ${G} ${u}s of flour. The bread needs ${am(a, u)} and the muffins need ${am(b, u)}. How many ${u}s of flour are left?`, `A bag holds ${G} ${u}s of ${x}. ${N} takes ${am(a, u)} for one recipe and ${am(b, u)} for another. How many ${u}s stay in the bag?`) + SF(rnd), t);
 };
 const rBowl: Gen = (rnd, level) => {
-  const rs = line(rnd, [1, -1, -1], US ? 24 : 40, [[5, 9], [1, 3], [0, 2]], undefined, RD()), [g, a, b] = rs, [x, y] = shuffled(rnd, WET), N = who(rnd), u = wet();
+  const rs = line(rnd, [1, -1, -1], US ? 24 : 40, [[5, 9], [1, 3], [0, 2]], undefined, RD()), [g, a, b] = rs, [x, y] = shuffled(rnd, SOUP), N = who(rnd), u = wet();
   return calc(rnd, level, form(rnd, `A pot holds ${am(g, u)}. ${N} pours in ${am(a, u)} of ${x} and ${am(b, u)} of ${y}. How many more ${u}s fit in the pot?`, `${N} wants to make ${am(g, u)} of soup. ${am(a, u)} of ${x} and ${am(b, u)} of ${y} are in the pot. How many ${u}s are still missing?`) + SF(rnd), Mi(g, a, b));
 };
 const rTwo: Gen = (rnd, level) => {
-  const rs = line(rnd, [1, 1, -1], US ? 24 : 40, [[2, 4], [1, 3], [1, 2]], undefined, RD()), [a, b, c] = rs, [x, y] = shuffled(rnd, DRY), u = dry(), ds = shuffled(rnd, DISH);
-  return calc(rnd, level, form(rnd, `A recipe for ${ds[0]} uses ${am(a, u)} of ${x} and ${am(b, u)} of ${y}. A recipe for ${ds[1]} uses only ${am(c, u)} of ${x}. How many more ${u}s does the first recipe use in all?`, `For ${ds[0]} you mix ${am(a, u)} of ${x} and ${am(b, u)} of ${y}. Then ${am(c, u)} of the mix goes into a jar. How many ${u}s of the mix are left?`) + SF(rnd), [[a, 1], [b, 1], [c, -1]]);
+  const rs = line(rnd, [1, 1, -1], US ? 24 : 40, [[2, 4], [1, 3], [1, 2]], undefined, RD()), [a, b, c] = rs, [d1, d2] = shuffled(rnd, DISH.slice(0, 3)), [, x, y] = d1, u = dry();
+  return calc(rnd, level, form(rnd, `A recipe for ${d1[0]} uses ${am(a, u)} of ${x} and ${am(b, u)} of ${y}. A recipe for ${d2[0]} uses only ${am(c, u)} of ${x}. How many more ${u}s does the first recipe use in all?`, `For ${d1[0]} you mix ${am(a, u)} of ${x} and ${am(b, u)} of ${y}. Then ${am(c, u)} of the mix goes into a jar. How many ${u}s of the mix are left?`) + SF(rnd), [[a, 1], [b, 1], [c, -1]]);
 };
 
 // ======================= 7.12.3 multi-step word problems (Metric and US) =======================

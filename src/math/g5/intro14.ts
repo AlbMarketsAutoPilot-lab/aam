@@ -51,7 +51,7 @@ How much after 30 minutes? The picture ends before. But it goes on in the same w
 #example Example 4: A start that is not 0
 Ben has $17 at the start and saves $6 each week. After 20 weeks he has 17 + 20 × 6 = **137** dollars. The 17 counts only once.
 #example Example 5: Two amounts
-Into a second basin flow 7 ${l} more each minute. How much is in it after 20 minutes?
+Each minute, 7 ${l} more flow into a second basin than into the first one. How much is in it after 20 minutes?
 1. Read the first basin from the graph: ${r} ${l} each minute.
 2. The second basin: ${r} + 7 = ${r + 7} ${l} each minute.
 3. 20 minutes: 20 × ${r + 7} = **${20 * (r + 7)}** ${l}.
@@ -78,7 +78,7 @@ Every point has a name made of two numbers, an ordered pair. Point A is at (7, 4
 #example Example 1: Which number is which?
 In (13, 11), the first number, 13, is the x-coordinate. It tells how far right. The second number, 11, is the y-coordinate. It tells how far up.
 #example Example 2: The order matters
-Point A is at (7, 4), and point B is at (4, 7)? No! Look at B in the picture: it is at (4, 2). Two numbers in another order are another point. That is why it is called an ordered pair.
+Point A is at (7, 4). Is it at (4, 7), too? No! For (4, 7) you go only 4 right, and then 7 up. That is another point. The order of the two numbers matters. That is why it is called an ordered pair.
 #example Example 3: Points on the axes
 (13, 0): go 13 right and do not go up. The point is on the x-axis.
 (0, 13): do not go right, only up. The point is on the y-axis.

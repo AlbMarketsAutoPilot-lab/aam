@@ -326,7 +326,7 @@ const RTT: P[] = (PG15 as Record<Cat, P[]>).trapezoid.filter((p) => nRt(p as P) 
 const DR: [string, Cat, Cat[], (p: P) => boolean][] = [
   ["exactly 1 pair of parallel sides and 2 right angles", "trapezoid", ["rectangle", "parallelogram", "square"], (p) => nPar(p) === 1 && nRt(p) === 2],
   ["4 equal sides, but no right angles", "rhombus", ["square", "parallelogram", "rectangle", "quadrilateral"], (p) => allEq(p) && nRt(p) === 0],
-  ["2 pairs of parallel sides, no right angles, and no 4 equal sides", "parallelogram", ["rhombus", "rectangle", "trapezoid", "square"], (p) => nPar(p) === 2 && nRt(p) === 0 && !allEq(p)],
+  ["2 pairs of parallel sides, no right angles, and sides that are not all equal", "parallelogram", ["rhombus", "rectangle", "trapezoid", "square"], (p) => nPar(p) === 2 && nRt(p) === 0 && !allEq(p)],
   ["4 right angles, but not 4 equal sides", "rectangle", ["square", "rhombus", "parallelogram", "trapezoid"], (p) => nRt(p) === 4 && !allEq(p)],
   ["2 pairs of equal sides, but no parallel sides", "quadrilateral", ["parallelogram", "rectangle", "trapezoid", "rhombus"], (p) => nPar(p) === 0],
 ];

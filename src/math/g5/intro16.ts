@@ -282,7 +282,7 @@ Draw two rings that overlap. Write the squares in the middle, and add all the pa
 When is a rhombus a rectangle? Only with 4 right angles. Then it is a square.
 #example Example 3: One right angle does it
 A parallelogram has one right angle. The one next to it is 180 − 90 = 90 degrees. So all of them are right, and it is a rectangle.
-#example Example 4: Neither, nor
+#example Example 4: Not one and not the other
 There are 90 parallelograms. 50 are rectangles, 30 are rhombuses, and 20 are both. Rectangles or rhombuses: 50 + 30 − 20 = 60. So 90 − 60 = **30** are neither.
 #example Example 5: Prove it first, then work it out
 A rhombus has one right angle and a perimeter of 80 units. What is its area?

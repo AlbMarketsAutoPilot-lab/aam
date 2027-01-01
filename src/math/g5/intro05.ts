@@ -308,7 +308,7 @@ Partial quotients let you take any steps you like. The standard way always takes
 #example Example 1: Trade the tens that are left
 What is 779 ÷ 41?
 1. 779 has 77 tens. Share them among 41 groups: 1 ten for each group. That uses 41 tens, and 77 − 41 = 36 tens are left.
-2. 36 tens cannot be shared as tens any more. Trade them for ones: 360 ones, and the 9 ones make 369.
+2. 36 tens cannot be shared as tens anymore. Trade them for ones: 360 ones, and the 9 ones make 369.
 3. 369 ones among 41 groups: 9 ones for each, because 41 × 9 = 369. Nothing is left.
 4. Each group gets 1 ten and 9 ones: 779 ÷ 41 = **19**.
 # How do you find each digit?

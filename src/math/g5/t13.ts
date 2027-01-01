@@ -410,7 +410,7 @@ const HU: Sm[] = [
 const ust = (rnd: Rnd, ks: string[]) => { const u = U[pick(rnd, ks)]; return { ...st(rnd, [u.m]), u }; };
 const xVal: Gen = (rnd, level) => { const x = ust(rnd, ["pens", "team", "show", "work"]); return nq(level, `${x.s} ${x.e} gives ${x.t}. ${form(rnd, "What is its value?", "Work it out. What do you get?")}`, val(x.e), [...slips(x.e), ...early(rnd, x.e), ...late(x.e)], how(x.e)); };
 const xMean: Gen = (rnd, level) => { const x = ust(rnd, Object.keys(U)), [p, a, c] = x.u.p(x.n); return tq(level, `${x.s} ${x.e} gives ${x.t}. ${form(rnd, `What does ${p} stand for?`, `What does the part ${p} tell you?`)}`, a, shuffled(rnd, c), x.w); };
-const xSolve = (tab: () => Sm[]): Gen => (rnd, level) => { const x = st(rnd, tab()); return nq(level, `${x.s} ${form(rnd, `Write one expression for the story. What is ${x.t}?`, `Use one expression to find ${x.t}. What is it?`)}`, val(x.e), [...early(rnd, x.e), ...late(x.e)], `The expression is ${x.e}. ${how(x.e)}`); };
+const xSolve = (tab: () => Sm[]): Gen => (rnd, level) => { const x = st(rnd, tab()); return nq(level, `${x.s} ${form(rnd, `Write one expression to find ${x.t}. What is its value?`, `Use one expression to find ${x.t}. What do you get?`)}`, val(x.e), [...early(rnd, x.e), ...late(x.e)], `The expression is ${x.e}. ${how(x.e)}`); };
 /** right and wrong expressions for a story, for two children */
 const xWho: Gen = (rnd, level) => re(() => {
   const x = ust(rnd, ["pens", "work", "shelf"]), [a, b, c, d] = x.n, [P, Q] = two(rnd).filter((w) => w !== x.W);
@@ -418,7 +418,7 @@ const xWho: Gen = (rnd, level) => re(() => {
   if (bad.some((o) => rv(o) === val(x.e) || rv(o) <= 0)) return undefined;
   const [g, h] = [shuffled(rnd, ok), shuffled(rnd, bad)], k = int(rnd, 0, 3), [p, q] = k === 0 ? [g[0], h[0]] : k === 1 ? [h[0], g[0]] : k === 2 ? g : h, o = [`Only ${P}'s`, `Only ${Q}'s`, "Both of them", "Neither of them"];
   const t = (N: string, y: string) => `${N}'s expression ${rv(y) === val(x.e) ? "fits" : "does not fit"} the story.`, w = `${t(P, p)} ${t(Q, q)}`;
-  return tq(level, `${x.s} To find ${x.t}, ${P} writes ${p} and ${Q} writes ${q}. Whose expression is right?`, o[k], shuffled(rnd, o.filter((_, i) => i !== k)).map((y): TCand => [y, w]), `${x.w} A right expression has the value ${cm(val(x.e))}.`);
+  return tq(level, `${x.s} To find ${x.t}, ${P} writes ${p} and ${Q} writes ${q}. Whose expression is right?`, o[k], shuffled(rnd, o.filter((_, i) => i !== k)).map((y): TCand => [y, w]), `${x.e} fits: ${x.w} Every right expression has the value ${cm(val(x.e))}.`);
 });
 const xNew: Gen = (rnd, level) => re(() => {
   const x = ust(rnd, ["pens", "work", "shelf"]), [a, b, c, d] = x.n, k = int(rnd, 2, 5), g = x.e.startsWith("(");

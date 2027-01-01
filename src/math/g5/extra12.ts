@@ -70,7 +70,7 @@ const l1: Maker = (rnd) => {
 const l2: Maker = (rnd) => {
   const p = t(P(KM, ME), P(MI, YD)), { a, y } = re(() => { const a = t(0.05, 0.25) * int(rnd, t(8, 2), t(46, 9)), y = t(100, 440) * int(rnd, t(20, 6), t(200, 70)); return Math.abs(a - Math.round(a)) > 0.01 && 10 * a * p.f - y >= t(300, 440) && 10 * a * p.f - y < 0.8 * y ? { a, y } : undefined; }), r = 10 * a - y / p.f, [n, m] = two(rnd), nn = (k: number) => a * k - y / p.f;
   return bq(rnd, L, `${n} walks ${dd(a)} ${p.b.p} to school and the same way back, on 5 days a week. ${m} walks ${A(y, p.s)} in a week. How many more ${p.b.p} does ${n} walk?`, r, dd, [
-    [nn(5), "That counts the way to school only. The way back is missing."], [nn(2), "That is for 1 day only. There are 5 days."], [10 * a, `That is ${n}'s whole way.`], [y / p.f, `That is ${m}'s way.`], [10 * a + y / p.f, "That adds the two ways. Find the difference."], [Math.abs(nn(7)), "There are 5 school days, not 7."],
+    [nn(5), "That counts the way to school only. The way back is missing."], [nn(2), "That is for 1 day only. There are 5 days."], [10 * a, `That is ${n}'s whole way.`], [y / p.f, `That is ${m}'s way.`], [10 * a + y / p.f, "That adds the two ways. Find the difference."], [Math.abs(nn(7)), "There and back on 5 days are 10 ways, not 7."],
   ], `${n}: 2 ${X} 5 = 10 times ${dd(a)} is ${dd(10 * a)} ${p.b.p}. ${m}: ${cm(y)} ${D} ${cm(p.f)} = ${dd(y / p.f)}. ${dd(10 * a)} − ${dd(y / p.f)} = ${dd(r)}.`, (k) => [r + k * t(0.1, 0.25), `That is ${dd(Math.abs(k) * t(0.1, 0.25))} too ${k > 0 ? "much" : "little"}: check your work.`]);
 };
 /** 12.5.1: two faucets together. Metric and US. */

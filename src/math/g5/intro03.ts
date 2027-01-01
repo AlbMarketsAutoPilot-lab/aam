@@ -536,7 +536,7 @@ Someone works out 4,123 × 32. Ones row: 8,246. Tens row: 12,369. Product: 20,61
 1. Ones row: 4,123 × 2 = 8,246. Right.
 2. Tens row: 4,123 × 30 = 123,690. Here is the mistake: the zero is missing.
 3. The adding was right, but with a wrong row the product is wrong, too. The right product is 131,936.
-Always look for the first mistake. What comes after it cannot be right any more.
+Always look for the first mistake. What comes after it cannot be right anymore.
 #watch Watch out
 - A tens row that does not end in 0 is wrong, always.
 - When you add the rows, regroup there, too. A lost thousand is a common mistake.

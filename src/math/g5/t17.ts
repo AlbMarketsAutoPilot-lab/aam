@@ -55,7 +55,7 @@ const mErr: Gen = (rnd, level) => {
 /** w ÷ k/n = q, all whole: w = k × j, q = n × j */
 const wf = (rnd: Rnd, lo: number, hi: number) => re(() => { const n = int(rnd, 3, 9), k = int(rnd, 2, n - 1), j = int(rnd, lo, hi); return gcd(k, n) === 1 ? { w: k * j, k, n, j, q: n * j } : undefined; });
 const wWhy = (w: number, k: number, n: number) => `Multiply by the reciprocal: ${w} ${X} ${n}/${k} = ${(w * n) / k}.`;
-const wBad = (w: number, k: number, n: number, q: number): Cand[] => [[w * n, `That multiplies by ${n}, but does not divide by ${k}.`], [(w * k) / n, `That multiplies by ${k}/${n}.`], [w * k, `That multiplies by ${k}.`], [q + w, "That adds the first number once more."], [q - n, "That is one group of fractions too few."]];
+const wBad = (w: number, k: number, n: number, q: number): Cand[] => [[w * n, `That multiplies by ${n}, but does not divide by ${k}.`], [(w * k) / n, `That multiplies by ${k}/${n}.`], [w * k, `That multiplies by ${k}.`], [q + w, "That adds the first number once more."], [q - n, `That is ${n} too few: check your work.`]];
 /** k/n ÷ m, already in simplest form */
 const fw = (rnd: Rnd, hi: number) => re(() => { const n = int(rnd, 3, 10), k = int(rnd, 2, n - 1), m = int(rnd, 2, hi); return gcd(k, n) === 1 && gcd(k, m) === 1 ? { n, k, m } : undefined; });
 const fBad = (n: number, k: number, m: number): RC[] => [[[k * m, n], `That multiplies by ${m}.`], [[k, n + m], "That adds the denominator and the whole number."], [[n * m, k], "The fraction is turned around."], [[1, n * m], `The numerator ${k} is lost.`]];
@@ -633,7 +633,7 @@ const uWhich: Gen = (rnd, level) => {
       [`${p} pages per day`, [no(`${d} ${km()} in ${h} hours`, `${h} hours`), no(`$${z * h} for ${h} tickets`, `${h} tickets`), no(`${p * z} words in ${z} minutes`, `${z} minutes`)]]]);
     return tq(level, form(rnd, "Which of these is a unit rate?", "Three of these are rates for more than 1. Which one is a unit rate?"), yes, shuffled(rnd, l), "A unit rate tells the amount for 1.");
   }
-  return tq(level, form(rnd, `Which unit rate is equal to ${d} ${km()} in ${h} hours?`, `A bus drives ${d} ${km()} in ${h} hours. What is its unit rate?`), `${r} ${km()} per hour`, [[`${r} hours per ${km1()}`, `The bus does not need ${r} hours for 1 ${km1()}.`], [`${d - h} ${km()} per hour`, "Divide by the hours; do not subtract them."], [`${r + 10} ${km()} per hour`, "That is 10 too much."]], `${d} ${D} ${h} = ${r}.`);
+  return tq(level, form(rnd, `Which unit rate is equal to ${d} ${km()} in ${h} hours?`, `A bus drives ${d} ${km()} in ${h} hours. What is its unit rate?`), `${r} ${km()} per hour`, [[`${r} hours per ${km1()}`, `It does not take ${r} hours to go 1 ${km1()}.`], [`${d - h} ${km()} per hour`, "Divide by the hours; do not subtract them."], [`${r + 10} ${km()} per hour`, "That is 10 too much."]], `${d} ${D} ${h} = ${r}.`);
 };
 const uBest: Gen = (rnd, level) => {
   const w = pick(rnd, ["pens", "eggs", "stamps", "cookies"]), one = w.slice(0, -1), l = re(() => { const ns = shuffled(rnd, [2, 3, 4, 5, 6, 8, 10]).slice(0, 4), b = int(rnd, 6, 30), cs = shuffled(rnd, [0, int(rnd, 1, 2), int(rnd, 3, 4), int(rnd, 5, 7)]).map((x) => (b + x) * 5), l = ns.map((n, i) => ({ n, c: cs[i], t: n * cs[i] })), m = l.reduce((x, y) => (x.c < y.c ? x : y)); return l.some((o) => o.t < m.t) && l.some((o) => o.n > m.n) ? l : undefined; });

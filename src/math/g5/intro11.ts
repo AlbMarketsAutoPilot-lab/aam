@@ -154,7 +154,7 @@ You can check it with both full volumes.
 #example Example 5: Two conditions
 A box must hold enough, and it must fit on the shelf. Test the height first: that is quick. Then work out the volume only for the boxes that fit.
 #watch Watch out
-Do not compare the sums of the edges. 1 × 1 × 10 and 4 × 4 × 4 have almost the same sum, 12. But one volume is 10, and the other one is 64.
+Do not compare the sums of the edges. 1 × 1 × 10 and 4 × 4 × 4 have the same sum, 12. But one volume is 10, and the other one is 64.
 #check Check yourself
 Write down both volumes before you answer.
 #sum Remember
@@ -213,7 +213,7 @@ Put 1 more cube on top of every column of the stairs. What is the new volume?
 2. Each column gets 1 cube: 14 + 8 = **22** cubic units.
 The stairs keep their form. They are only 1 cube taller everywhere.
 #watch Watch out
-Do not count only the cubes you can see. A tall column in the back hides nothing, but it stands on cubes that you must count.
+Do not count only the cubes you can see. Every cube stands on other cubes, down to the ground. Count the hidden ones, too.
 #check Check yourself
 The volume must be less than the full prism around the figure.
 #sum Remember

@@ -29,7 +29,7 @@ One group has ${x.A} ${x.u}s of juice for ${x.N} children, another one has ${x.B
 1. All the juice: ${x.A} + ${x.B} = ${x.AB} ${x.u}s.
 2. All the children: ${x.N} + ${x.M} = ${x.NM}.
 3. One share: ${x.AB} ÷ ${x.NM} = **${x.r}** ${x.u}.
-Do not add the shares of the two groups. A share never grows because more children come with their own juice: it is between the two old shares.
+Do not add the shares of the two groups. The new share is between the two old shares: one group gets a little more than before, and the other one a little less.
 #watch Watch out
 What is shared comes first. 3 ÷ 14 is a small part of one pie, but 14 ÷ 3 is more than 4 pies.
 #check Check yourself
@@ -85,7 +85,7 @@ Every ${x.u} gives ${x.n} pieces: ${x.L} × ${x.n} = **${x.c}** pieces.
 #example Example 3: Some of the parts
 One person takes ${x.j} of these parts of 1/${x.q} ${x.v}. That is ${x.j} × 1/${x.q} = **${x.jq}** ${x.v}.
 #example Example 4: Buying and selling
-A maker buys ${x.W} ${x.u}s of ribbon for $${x.cost}. She cuts it into pieces of 1/${x.f} ${x.u} and sells every piece for $${x.each}. How much does she earn more than she paid?
+A maker buys ${x.W} ${x.u}s of ribbon for $${x.cost}. She cuts it into pieces of 1/${x.f} ${x.u} and sells every piece for $${x.each}. How much more money does she get than she paid?
 1. Pieces: ${x.W} ÷ 1/${x.f} = ${x.N}.
 2. Money for all the pieces: ${x.N} × $${x.each} = $${x.all}.
 3. Take away what she paid: $${x.all} − $${x.cost} = **$${x.gain}**.

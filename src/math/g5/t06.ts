@@ -219,7 +219,7 @@ const nz = (rnd: Rnd, q: () => Dn, d0 = 12, d1 = 49) => re(() => { const d = int
 const esPoint: Gen = (rnd, level) => {
   const { d, q, N } = nz(rnd, () => dd(rnd, 2.1, 9.8, 1), 18, 89), e = Math.round(vv(q)), n = nm(q)[0];
   return dq(level, form(rnd, `Use an estimate to place the decimal point: what is ${dx(N, W(d))}?`, `The quotient ${dx(N, W(d))} has the digits ${Math.floor(n / 10)} and ${n % 10}. Estimate first: what is it?`), q,
-    [[sh(q, 1), "Too much: the estimate shows it."], [sh(q, -1), "Too little: the estimate shows it."], [sh(q, 2), "Much too much: the estimate shows it."], [sh(q, -2), "Much too little: the estimate shows it."]].map(([o, t]): DC => [o as Dn, t as string]),
+    [[sh(q, 1), "Too much: the estimate shows it."], [sh(q, -1), "Too little: the estimate shows it."], [sh(q, 2), "Far too much: the estimate shows it."], [sh(q, -2), "Far too little: the estimate shows it."]].map(([o, t]): DC => [o as Dn, t as string]),
     `${d} ${X} ${e} = ${cm(d * e)}, which is close to ${F(N)}, so the quotient is about ${e}: ${F(q)}.`, {}, false);
 };
 const esLess: Gen = (rnd, level) => {

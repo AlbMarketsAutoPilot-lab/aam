@@ -253,7 +253,7 @@ Before the trades there were 3 × 13 = 39 blocks. They show the same number. The
 - Do not forget the pieces that you traded. 40 small cubes become 4 rods, and these 4 rods are added to the others.
 - Every square is one whole. A square with 38 small parts shaded is 0.38, not 38.
 #check Check yourself
-Use a whole number near by. 0.38 is less than one half, so 5 groups are less than 5 halves, which is 2 and a half. 1.9 fits.
+Use an easy number nearby. 0.38 is less than one half, so 5 groups are less than 5 halves, which is 2 and a half. 1.9 fits.
 #sum Remember
 - Multiply the rods and the small cubes, then trade.
 - 10 small cubes make 1 rod, and 10 rods make 1 flat.
@@ -605,7 +605,7 @@ There is a second way. 0.7 is 0.3 less than 1, so the answer is 0.3 × 5.41 = 1.
 #watch Watch out
 - Count the places of both factors, not only of the longer one.
 - Do not mix adding and multiplying. (0.5 + 3) × 2 is 7, but 0.5 + 3 × 2 is 6.5. Group in a new way only when all the signs are ×.
-- Two friends make 1 by multiplying, not by adding: 0.4 and 0.6 are no friends here, but 0.4 and 2.5 are.
+- Two friends make 1 by multiplying, not by adding: 0.4 and 0.6 are not friends here, but 0.4 and 2.5 are.
 #check Check yourself
 Compare with a factor. Times a number less than 1 gives less, and times a number greater than 1 gives more.
 #sum Remember

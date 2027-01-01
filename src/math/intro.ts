@@ -7,7 +7,7 @@ import type { IntroPart, Question } from "./course";
 /** The parts of an introduction; `pics`: a picture by the part's heading. */
 export function lesson(text: string, pics: Record<string, CountPic> = {}): IntroPart[] {
   const parts: IntroPart[] = [];
-  for (const line of text.trim().split("\n").map((l) => l.trim())) {
+  for (const line of text.trim().split("\n").map((l) => l.trim().replace(/\bin\.(\*\*)?\.(?!\.)/g, "in.$1"))) {
     const h = /^#(example|watch|check|sum)? (.+)$/.exec(line);
     if (h) parts.push({ heading: h[2], text: "", ...(h[1] ? { kind: h[1] as IntroPart["kind"] } : {}), ...(pics[h[2]] ? { pic: pics[h[2]] } : {}) });
     else if (line) { const p = parts[parts.length - 1]; p.text += (p.text ? "\n" : "") + line; }

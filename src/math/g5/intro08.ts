@@ -45,7 +45,7 @@ Less than 1 times a number must be less than the number. If one glass holds less
 /** 8.5.2, each version with its own numbers */
 const partOf = (x: { vol: string; cap: string; full: string; cf: string; drink: string; rest: string; left: string; w: string; m: string; u: string; mu: string }) => lesson(`
 # A part of a part
-Half of the children in a class play soccer. One third of these children are goalkeepers. What part of the class is that? It is 1/3 of 1/2. The second fraction does not count the whole class, but only the soccer group.
+Half of the children in a class play soccer. One third of these children wear red shirts. What part of the class is that? It is 1/3 of 1/2. The second fraction does not count the whole class, but only the soccer group.
 In such stories the word "of" tells you to multiply.
 #example Example 1: Find the whole of each fraction
 10/11 of the plants in a garden are flowers. 3/10 of the flowers are red. What part of all the plants are red flowers?
@@ -320,7 +320,7 @@ What is the least multiple of 4/11 that is greater than 2?
 The 3rd multiple of a fraction is 1 4/11. What is the 8th multiple? 1 4/11 = 15/11, so one step is 5/11. Then 8 × 5/11 = 40/11 = **3 7/11**.
 #watch Watch out
 - The numerator grows by the step, and the denominator stays.
-- From the 3rd to the 8th multiple it is 5 steps, not 5.
+- From the 3rd to the 8th multiple it is 5 steps, not 8.
 #check Check yourself
 Change the number into parts. The number of parts must be a multiple of the numerator: 48 is a multiple of 4.
 #sum Remember

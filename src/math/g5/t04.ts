@@ -562,7 +562,7 @@ const npPlaces: Gen = (rnd, level) => {
 const npRight: Gen = (rnd, level) => {
   const [x, y] = two2(rnd), A: Dn = [x, 1], B: Dn = [y, 1], P = mul(A, B), e = (a: Dn, b: Dn, c: Dn) => `${mx(a, b)} = ${F(c)}`;
   return tq(level, form(rnd, "Which equation is right?", "Which equation is true?"), e(A, B, P),
-    shuffled(rnd, [[e(A, B, sh(P, 1)), `${mx(A, B)} = ${F(P)}.`], [e(sh(A, -1), B, P), `${mx(sh(A, -1), B)} = ${F(mul(sh(A, -1), B))}.`], [e(A, sh(B, 1), P), `${mx(A, sh(B, 1))} = ${F(mul(A, sh(B, 1)))}.`]] as TCand[]),
+    shuffled(rnd, [[e(A, B, sh(P, 1)), "The decimal point is one place too far to the right."], [e(sh(A, -1), B, P), `${mx(sh(A, -1), B)} = ${F(mul(sh(A, -1), B))}.`], [e(A, sh(B, 1), P), `${mx(A, sh(B, 1))} = ${F(mul(A, sh(B, 1)))}.`]] as TCand[]),
     `${mx(A, B)} is about ${R1(A) * R1(B)}: ${F(P)}.`);
 };
 const npWhich: Gen = (rnd, level) => {

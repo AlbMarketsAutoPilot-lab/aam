@@ -635,9 +635,9 @@ const xdToStd: Gen = (rnd, level) => {
 const xdFrac: Gen = (rnd, level) => {
   const v = mkD(rnd, 0), ts = termsOf(v), dec3 = ts.map((t, m) => [t, m] as const).filter(([t]) => t[1] < 0), [a, b] = sh(rnd, dec3.map(([, m]) => m));
   return tq(level, form(rnd, `Which shows ${D3(v)} using fractions?`, `Which is ${D3(v)} written with fractions?`), expF(v), [
-    [offD(v, a, ts[a][1] > -3 ? -1 : 1, xT)[0], `That gives the ${ts[a][0]} the wrong fraction; it is in the ${PLACES[ts[a][1] + 3 + 1]} place.`],
-    [offD(v, b ?? a, ts[b ?? a][1] < -1 ? 1 : -1, xT)[0], `That gives the ${ts[b ?? a][0]} the wrong fraction; it is in the ${PLACES[ts[b ?? a][1] + 4]} place.`],
-    [offD(v, 0, 1, xT)[0], `That gives the ${ts[0][0]} the value of a ten; it is in the ones place.`],
+    [offD(v, a, ts[a][1] > -3 ? -1 : 1, xT)[0], `That gives the ${ts[a][0]} the wrong fraction; it is in the ${PLACES[1 - ts[a][1]]} place.`],
+    [offD(v, b ?? a, ts[b ?? a][1] < -1 ? 1 : -1, xT)[0], `That gives the ${ts[b ?? a][0]} the wrong fraction; it is in the ${PLACES[1 - ts[b ?? a][1]]} place.`],
+    [offD(v, 0, 1, xT)[0], `That makes the ${ts[0][0]} worth 10 times as much; it is in the ${PLACES[1 - ts[0][1]]} place.`],
   ], `Tenths are 1/10, hundredths 1/100 and thousandths 1/1,000: ${expF(v)}.`);
 };
 const xdFromFrac: Gen = (rnd, level) => {
@@ -672,6 +672,7 @@ const eqBlank: Gen = (rnd, level) => {
   const u = one && rnd() < 0.5 ? 10 : 1, name = u === 10 ? "hundredths" : "thousandths", n = v / u, ds = String(n);
   return nq(level, form(rnd, `${D3(v)} = ___ ${name}. What number goes in the blank?`, `How many ${name} make ${D3(v)}?`), n, [
     [n / 10, `That counts ${u === 10 ? "tenths" : "hundredths"}.`], [n * 10, "That is ten times too many."], [Number(`${w}0${ds.slice(String(w).length).replace(/0+$/, "")}`), "That puts a 0 inside the number."], [n / 100, "That is a hundred times too few."],
+    [((w + 1) * 1000) / u, `That makes ${w + 1}, not ${D3(v)}.`], [(v + 1000) / u, `That makes ${D3(v + 1000)}, not ${D3(v)}.`],
   ], `1 = ${u === 10 ? "100 hundredths" : "1,000 thousandths"}, so ${D3(v)} = ${cm(n)} ${name}.`, n / 10);
 };
 const eqNot: Gen = (rnd, level) => {

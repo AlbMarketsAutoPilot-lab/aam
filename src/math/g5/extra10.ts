@@ -87,7 +87,7 @@ const mkH: Maker = (rnd) => {
 };
 const ciE: Maker = (rnd) => {
   const c = fc(rnd), F = fplot(rnd, 7, 11, (F) => cols(F).length >= 4 && cols(F).some((t) => cols(F).filter((x) => kAt(F, x) === kAt(F, t)).length === 1)), t = pick(rnd, cols(F).filter((t) => cols(F).filter((x) => kAt(F, x) === kAt(F, t)).length === 1)), k = kAt(F, t);
-  return tt(rnd, E1, `${FH(c)} ${form(rnd, `Which amount do exactly ${k === 1 ? `1 ${c.e}` : `${k} ${c.es}`} have? Give it in ${c.us}.`, `How many ${c.us} are in each ${c.e}, if exactly ${k} ${k === 1 ? c.e : c.es} ${k === 1 ? "has" : "have"} this amount?`)}`, V(F, t), sh(rnd, cols(F).filter((x) => x !== t)).slice(0, 3).map((x): TCand => [V(F, x), `Over this mark ${kAt(F, x) === 1 ? "is 1 X" : `are ${kAt(F, x)} X's`}, not ${k}.`]), `Only over this mark ${k === 1 ? "is exactly 1 X" : `are exactly ${k} X's`}.`, fpic(c, F));
+  return tt(rnd, E1, `${FH(c)} ${form(rnd, `Which amount ${k === 1 ? "does" : "do"} exactly ${k === 1 ? `1 ${c.e}` : `${k} ${c.es}`} have? Give it in ${c.us}.`, `How many ${c.us} are in each ${c.e}, if exactly ${k} ${k === 1 ? c.e : c.es} ${k === 1 ? "has" : "have"} this amount?`)}`, V(F, t), sh(rnd, cols(F).filter((x) => x !== t)).slice(0, 3).map((x): TCand => [V(F, x), `Over this mark ${kAt(F, x) === 1 ? "is 1 X" : `are ${kAt(F, x)} X's`}, not ${k}.`]), `Only over this mark ${k === 1 ? "is exactly 1 X" : `are exactly ${k} X's`}.`, fpic(c, F));
 };
 const ciM: Maker = (rnd) => {
   const ok = (F: Fp) => cols(F).filter((t) => kAt(F, t) >= 2 && (t * kAt(F, t)) / F.q > 1.5), c = fc(rnd), F = fplot(rnd, 5, 10, (F) => ok(F).length > 0), t = pick(rnd, ok(F)), k = kAt(F, t), p: R = [t * k, F.q], g = re((): R | undefined => { const d = pick(rnd, [2, 3, 4, 5]), r: R = [int(rnd, 1, 3) * d + int(rnd, 1, d - 1), d]; return v(r) < v(p) - 0.2 && den(sub(p, r)) <= 40 ? r : undefined; }), A = sub(p, g);
@@ -99,7 +99,7 @@ const ciH: Maker = (rnd) => {
 };
 const f1H: Maker = (rnd) => {
   const { g, P, head, ex } = FT(rnd, undefined, (P) => P.xs.slice(1).some((k) => k >= 5)), i = pick(rnd, P.xs.map((_, i) => i).filter((i) => i > 0 && P.xs[i] >= 5)), x = P.from + i, m = int(rnd, 2, P.xs[i] - 2), a = P.xs[i - 1], r = a + m;
-  const s = g.e === "game" ? `One goal in ${m} of the games with ${x} goals does not count after all.` : g.e === "nest" ? `From ${m} of the nests with ${x} eggs, 1 chick hatches, so each of them has 1 egg fewer.` : `Somebody takes 1 ${g.o} from ${m} of the ${g.es} with ${x} ${g.os}.`;
+  const s = g.e === "game" ? `One goal in ${m} of the games with ${x} goals does not count after all.` : g.e === "nest" ? `In ${m} of the nests with ${x} eggs, 1 chick hatches, so each of them has 1 egg fewer.` : `Somebody takes 1 ${g.o} from ${m} of the ${g.es} with ${x} ${g.os}.`;
   return wn(rnd, H1, `${head} ${s} What is the new frequency of ${x - 1}?`, r, [[a, `Now the ${m} ${g.es} have ${x - 1} ${g.os}, too.`], [P.xs[i] - m, `That is the new frequency of ${x}.`], [P.xs[i], `That is the old frequency of ${x}.`], [a + 1, `There are ${m} such ${g.es}, not one.`], [a - m > 0 ? a - m : a + P.xs[i], `These ${g.es} come to ${x - 1}. They do not go away from it.`], [a + P.xs[i], `Not all the ${g.es} with ${x} ${g.os} change.`]], `The ${m} ${g.es} now have ${x - 1} ${g.os}: ${a} + ${m} = ${r}.`, { u: 1, pic: ex.pic as never });
 };
 const fcE: Maker = (rnd) => {

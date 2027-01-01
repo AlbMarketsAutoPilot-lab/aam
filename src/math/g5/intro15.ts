@@ -69,7 +69,7 @@ Start at the first number once more and go through the whole pattern. Do you com
 - A rule must fit every step.`),
   ct: lesson(`
 # Put x into the rule
-A rule can bind two numbers together: x and y. Look at y = 20 × (x + 50). Put the x of the row into the rule:
+A rule can connect two numbers: x and y. Look at y = 20 × (x + 50). Put the x of the row into the rule:
 - x = 30: y = 20 × 80 = 1,600
 - x = 100: y = 20 × 150 = 3,000
 Work out the parentheses first. Then write y beside its x.
