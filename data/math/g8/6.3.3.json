@@ -6,12 +6,109 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Slide, flip or turn?",
-      "text": "In a translation, every corner moves the same distance in the same direction. In a reflection, the image is a mirror image: if the letters A, B, C run clockwise, A′, B′, C′ run counterclockwise. In a rotation, the figure turns about a point, and the letters keep their direction. All three keep the size. A dilation changes the size, but not the shape. In a rule, + and − alone mean a slide. One changed sign means a flip across an axis, and switched numbers with one changed sign mean a quarter turn."
+      "heading": "Which move is it?",
+      "text": "There are four kinds of moves. Look at what stays and what changes."
     },
     {
-      "heading": "Example",
-      "text": "K(20, 30) and L(50, 30) go to K′(−20, 30) and L′(−50, 30). Only x changes its sign: a flip across the y-axis, a **reflection**."
+      "heading": "Example 1: Translation",
+      "text": "The figure slides. It does not turn, and all corners go the same way. An elevator does this.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Reflection",
+      "text": "The image is a mirror image. The letters A, B, C run around the other way. In the picture, you see one: the mirror line stands in the middle.",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 4,
+        "pts": [],
+        "figs": [
+          {
+            "p": [
+              [
+                -4,
+                0
+              ],
+              [
+                -1,
+                1
+              ],
+              [
+                -2,
+                3
+              ]
+            ],
+            "n": [
+              "A",
+              "B",
+              "C"
+            ]
+          },
+          {
+            "p": [
+              [
+                4,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                3
+              ]
+            ],
+            "n": [
+              "A′",
+              "B′",
+              "C′"
+            ],
+            "c": 1
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Example 3: Rotation",
+      "text": "The figure turns about a point. The letters run around in the same direction as before. A door does this, or the hand of a clock.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Dilation",
+      "text": "The size changes, but the shape stays. All sides get 2 times, 3 times or 1/2 times as long. Zooming in on a screen does this.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Use coordinates",
+      "text": "(13, 20), (15, 20), (13, 27) go to (20, −13), (20, −15), (27, −13). x and y have changed places, and one sign is new: that is a rotation.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Use the rule",
+      "text": "- x + 14, y − 15: numbers are added, a translation.\n- −x, y: one sign changes, a reflection.\n- 5x, 5y: both are multiplied, a dilation.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Find the mirror line, too",
+      "text": "A(11, 2), B(16, 2), C(11, 9) go to A′(25, 2), B′(20, 2), C′(25, 9). What happened?\n1. y stays for all corners. x changes, but not by the same number: 14 for A, and only 4 for B. So it is no translation.\n2. A was to the left of B, but A′ is to the right of B′: a mirror image.\n3. The mirror line is in the middle between 11 and 25. That is 18. Between 16 and 20, it is 18, too.\nIt is a **reflection across the line x = 18**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A figure can look turned, and still be a mirror image. Follow the letters with your finger.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Ask: Same size? Same direction of the letters? Did it only slide?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Slide: translation. Flip: reflection. Turn: rotation.\n- These three keep the size.\n- Only a dilation changes the size.",
+      "kind": "sum"
     }
   ],
   "sets": [

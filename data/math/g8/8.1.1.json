@@ -7,11 +7,67 @@
   "intro": [
     {
       "heading": "Two circles and a rectangle",
-      "text": "Unroll a cylinder: its net has two equal circles, the bases, and one rectangle, the curved side. The rectangle is as long as the circumference of the base, 2 × π × r, and as high as the cylinder. So the surface area is 2 × π × r² + 2 × π × r × h. If a base is open or covered, leave it out. If the diameter is given, take half of it first. \"In terms of π\" means: keep the sign π in your answer. Otherwise use 3.14. If the height is missing, subtract the bases first, and then divide."
+      "text": "Unroll a cylinder, and you get its net: two equal circles, the **bases**, and one rectangle, the **curved side**. The rectangle is as long as the circumference of the base, and as wide as the cylinder is high.\n- Both bases: 2 × π × r².\n- Curved side: 2 × π × r × h."
     },
     {
-      "heading": "Example",
-      "text": "The radius is 50 and the height is 77. The bases are 2 × π × 50² = 5,000π, and the side is 2 × π × 50 × 77 = 7,700π. The surface area is **12,700π**."
+      "heading": "Example 1: The rectangle in the net",
+      "text": "The radius is 1, and the height is 2, as in the picture. One side of the rectangle is 2, and the other one is the circumference: 2 × π × 1 = 2π.",
+      "kind": "example",
+      "pic": {
+        "kind": "rsol",
+        "s": "net",
+        "r": 1,
+        "h": 2,
+        "t": {
+          "r": "1",
+          "h": "2"
+        }
+      }
+    },
+    {
+      "heading": "Example 2: The whole surface",
+      "text": "A cylinder has a radius of 25 cm and a height of 30 cm.\n1. Both bases: 2 × π × 25² = 1,250π.\n2. Curved side: 2 × π × 25 × 30 = 1,500π.\n3. Together: 2,750π cm². That is the exact answer.\n4. With 3.14 for π: 2,750 × 3.14 = 8,635 cm².",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Only the curved side",
+      "text": "A label goes once around a can, but not over the top or the bottom. With r = 25 cm and h = 30 cm, it is 1,500π cm².",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: No lid",
+      "text": "An open tank has only one base. With r = 25 cm and h = 30 cm: 625π + 1,500π = 2,125π cm².",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The diameter is given",
+      "text": "Divide it by 2 first. A diameter of 50 cm means a radius of 25 cm.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Find the height",
+      "text": "The surface is 2,750π cm², and the radius is 25 cm. Take the two bases away: 2,750π − 1,250π = 1,500π. Divide by 2 × 25 = 50: the height is 30 cm.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: From the curved side to the whole surface",
+      "text": "The curved side of a cylinder has an area of 1,100π cm². The cylinder is 22 cm high. How large is its whole surface?\n1. 2 × π × r × 22 = 1,100π, so 44 × r = 1,100 and r = 25.\n2. Both bases: 2 × π × 25² = 1,250π.\n3. Together: 1,100π + 1,250π = 2,350π.\nThe whole surface is **2,350π cm²**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Square the radius only for the bases. The curved side is a rectangle.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "How many circles can you touch: two, one, or none?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Surface area of a cylinder: 2 × π × r² + 2 × π × r × h.\n- Areas have square units.\n- Diameter given? Halve it first.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -182,11 +238,67 @@
     "intro": [
       {
         "heading": "Two circles and a rectangle",
-        "text": "Unroll a cylinder: its net has two equal circles, the bases, and one rectangle, the curved side. The rectangle is as long as the circumference of the base, 2 × π × r, and as high as the cylinder. So the surface area is 2 × π × r² + 2 × π × r × h. If a base is open or covered, leave it out. If the diameter is given, take half of it first. \"In terms of π\" means: keep the sign π in your answer. Otherwise use 3.14. If the height is missing, subtract the bases first, and then divide."
+        "text": "Unroll a cylinder, and you get its net: two equal circles, the **bases**, and one rectangle, the **curved side**. The rectangle is as long as the circumference of the base, and as wide as the cylinder is high.\n- Both bases: 2 × π × r².\n- Curved side: 2 × π × r × h."
       },
       {
-        "heading": "Example",
-        "text": "The radius is 50 and the height is 77. The bases are 2 × π × 50² = 5,000π, and the side is 2 × π × 50 × 77 = 7,700π. The surface area is **12,700π**."
+        "heading": "Example 1: The rectangle in the net",
+        "text": "The radius is 1, and the height is 2, as in the picture. One side of the rectangle is 2, and the other one is the circumference: 2 × π × 1 = 2π.",
+        "kind": "example",
+        "pic": {
+          "kind": "rsol",
+          "s": "net",
+          "r": 1,
+          "h": 2,
+          "t": {
+            "r": "1",
+            "h": "2"
+          }
+        }
+      },
+      {
+        "heading": "Example 2: The whole surface",
+        "text": "A cylinder has a radius of 30 in. and a height of 20 in.\n1. Both bases: 2 × π × 30² = 1,800π.\n2. Curved side: 2 × π × 30 × 20 = 1,200π.\n3. Together: 3,000π in.². That is the exact answer.\n4. With 3.14 for π: 3,000 × 3.14 = 9,420 in.².",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: Only the curved side",
+        "text": "A label goes once around a can, but not over the top or the bottom. With r = 30 in. and h = 20 in., it is 1,200π in.².",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: No lid",
+        "text": "An open tank has only one base. With r = 30 in. and h = 20 in.: 900π + 1,200π = 2,100π in.².",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: The diameter is given",
+        "text": "Divide it by 2 first. A diameter of 60 in. means a radius of 30 in.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 6: Find the height",
+        "text": "The surface is 3,000π in.², and the radius is 30 in. Take the two bases away: 3,000π − 1,800π = 1,200π. Divide by 2 × 30 = 60: the height is 20 in.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 7: From the curved side to the whole surface",
+        "text": "The curved side of a cylinder has an area of 1,320π in.². The cylinder is 22 in. high. How large is its whole surface?\n1. 2 × π × r × 22 = 1,320π, so 44 × r = 1,320 and r = 30.\n2. Both bases: 2 × π × 30² = 1,800π.\n3. Together: 1,320π + 1,800π = 3,120π.\nThe whole surface is **3,120π in.²**.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "Square the radius only for the bases. The curved side is a rectangle.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "How many circles can you touch: two, one, or none?",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Surface area of a cylinder: 2 × π × r² + 2 × π × r × h.\n- Areas have square units.\n- Diameter given? Halve it first.",
+        "kind": "sum"
       }
     ],
     "sets": [

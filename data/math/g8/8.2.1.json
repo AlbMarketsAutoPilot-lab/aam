@@ -7,11 +7,67 @@
   "intro": [
     {
       "heading": "Base times height",
-      "text": "The volume of a cylinder is found like the volume of a prism: area of the base times height. The base is a circle, so V = π × r² × h. Square the radius first, and then multiply by the height. If the diameter is given, halve it. If the height is missing, divide the volume by the base. If the radius is missing, divide by π and by the height, and take the square root. Water that is poured into another glass keeps its volume. The radius counts twice, the height only once."
+      "text": "The volume of a cylinder is found like the volume of a prism: area of the base times height. The base is a circle, so V = π × r² × h."
     },
     {
-      "heading": "Example",
-      "text": "The radius is 40 and the height is 90. 40² = 1,600, and 1,600 × 90 = 144,000, so the volume is **144,000π**."
+      "heading": "Example 1: In terms of π",
+      "text": "In the picture, the radius is 25 cm, and the height is 40 cm. 25² = 625, and 625 × 40 = 25,000. The volume is 25,000π cm³.",
+      "kind": "example",
+      "pic": {
+        "kind": "rsol",
+        "s": "cyl",
+        "r": 25,
+        "h": 40,
+        "t": {
+          "r": "25",
+          "h": "40"
+        }
+      }
+    },
+    {
+      "heading": "Example 2: With 3.14",
+      "text": "25,000 × 3.14 = 78,500 cm³. Multiply by 3.14 at the very end, so there is less to calculate.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Find the height",
+      "text": "The volume is 18,000π cm³, and the radius is 30 cm. The base is 900π. 18,000 ÷ 900 = 20, so the height is 20 cm.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A pipe",
+      "text": "The outer radius is 25 cm, the radius of the hole is 20 cm, and the pipe is 30 cm long. Whole cylinder: 18,750π. Hole: 12,000π. The material is 18,750π − 12,000π = 6,750π cm³.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Pour it into another glass",
+      "text": "The volume stays the same. Divide it by the new base to find the new height. A wider glass makes the water lower.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Longer sides",
+      "text": "A radius 6 times as long makes the volume 6 × 6 = 36 times as large. A height 6 times as long makes it only 6 times as large.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Stones in a tank",
+      "text": "A tank is a cylinder with a radius of 30 cm. The water stands 40 cm high. Four equal stones are put in, and then it stands 42 cm high. What is the volume of one stone?\n1. The water rises by 42 − 40 = 2 cm.\n2. The stones push up a cylinder of water: π × 30² × 2 = 1,800π.\n3. That is for four stones: 1,800π ÷ 4 = 450π.\nOne stone has a volume of **450π cm³**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Square the radius before you multiply by the height. And do not use the diameter.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "A volume has cubic units, an area has square units.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Volume of a cylinder: π × r² × h.\n- Height = volume ÷ base.\n- The radius counts twice, the height once.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -183,11 +239,67 @@
     "intro": [
       {
         "heading": "Base times height",
-        "text": "The volume of a cylinder is found like the volume of a prism: area of the base times height. The base is a circle, so V = π × r² × h. Square the radius first, and then multiply by the height. If the diameter is given, halve it. If the height is missing, divide the volume by the base. If the radius is missing, divide by π and by the height, and take the square root. Water that is poured into another glass keeps its volume. The radius counts twice, the height only once."
+        "text": "The volume of a cylinder is found like the volume of a prism: area of the base times height. The base is a circle, so V = π × r² × h."
       },
       {
-        "heading": "Example",
-        "text": "The radius is 40 and the height is 90. 40² = 1,600, and 1,600 × 90 = 144,000, so the volume is **144,000π**."
+        "heading": "Example 1: In terms of π",
+        "text": "In the picture, the radius is 25 in., and the height is 40 in. 25² = 625, and 625 × 40 = 25,000. The volume is 25,000π in.³.",
+        "kind": "example",
+        "pic": {
+          "kind": "rsol",
+          "s": "cyl",
+          "r": 25,
+          "h": 40,
+          "t": {
+            "r": "25",
+            "h": "40"
+          }
+        }
+      },
+      {
+        "heading": "Example 2: With 3.14",
+        "text": "25,000 × 3.14 = 78,500 in.³. Multiply by 3.14 at the very end, so there is less to calculate.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: Find the height",
+        "text": "The volume is 12,500π in.³, and the radius is 25 in. The base is 625π. 12,500 ÷ 625 = 20, so the height is 20 in.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: A pipe",
+        "text": "The outer radius is 30 in., the radius of the hole is 20 in., and the pipe is 10 in. long. Whole cylinder: 9,000π. Hole: 4,000π. The material is 9,000π − 4,000π = 5,000π in.³.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: Pour it into another glass",
+        "text": "The volume stays the same. Divide it by the new base to find the new height. A wider glass makes the water lower.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 6: Longer sides",
+        "text": "A radius 6 times as long makes the volume 6 × 6 = 36 times as large. A height 6 times as long makes it only 6 times as large.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 7: Stones in a tank",
+        "text": "A tank is a cylinder with a radius of 20 in. The water stands 15 in. high. Five equal stones are put in, and then it stands 18 in. high. What is the volume of one stone?\n1. The water rises by 18 − 15 = 3 in.\n2. The stones push up a cylinder of water: π × 20² × 3 = 1,200π.\n3. That is for five stones: 1,200π ÷ 5 = 240π.\nOne stone has a volume of **240π in.³**.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "Square the radius before you multiply by the height. And do not use the diameter.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "A volume has cubic units, an area has square units.",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Volume of a cylinder: π × r² × h.\n- Height = volume ÷ base.\n- The radius counts twice, the height once.",
+        "kind": "sum"
       }
     ],
     "sets": [

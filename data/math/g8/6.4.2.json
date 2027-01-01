@@ -6,12 +6,109 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Test one corner",
-      "text": "Often a figure needs two moves, such as a flip and then a slide. Look first: is the image a mirror image, or is it turned? That tells you the first move. Then see how far the figure still has to slide. Test a choice with one corner: do the first step, write down the new point, and do the second step with this new point. The order matters. To bring a figure back, undo the last step first."
+      "heading": "Two moves, one after the other",
+      "text": "Often one move is not enough to take a figure to its image. Then you need a chain of two moves. The order is important!"
     },
     {
-      "heading": "Example",
-      "text": "K(20, 30): reflect across the x-axis, then move 40 up. The first step gives (20, −30), and the second one **(20, 10)**. In the other order, K ends at (20, −70)."
+      "heading": "Example 1: Follow one corner",
+      "text": "Reflect (13, 20) across the y-axis, then move it 15 up. First: (−13, 20). Then: (−13, 35).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Find the second move",
+      "text": "In the picture, ABC is first reflected across the x-axis. A(−4, 1) goes to (−4, −1). The end is A′(0, −2). From (−4, −1) to (0, −2), it is 4 right and 1 down. That is the second move.",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 4,
+        "pts": [],
+        "figs": [
+          {
+            "p": [
+              [
+                -4,
+                1
+              ],
+              [
+                -1,
+                1
+              ],
+              [
+                -2,
+                3
+              ]
+            ],
+            "n": [
+              "A",
+              "B",
+              "C"
+            ]
+          },
+          {
+            "p": [
+              [
+                0,
+                -2
+              ],
+              [
+                3,
+                -2
+              ],
+              [
+                2,
+                -4
+              ]
+            ],
+            "n": [
+              "A′",
+              "B′",
+              "C′"
+            ],
+            "c": 1
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Example 3: The order matters",
+      "text": "Take (13, 20). \"Move 15 right, then reflect across the y-axis\" gives (28, 20), and then (−28, 20). \"Reflect across the y-axis, then move 15 right\" gives (−13, 20), and then (2, 20). These are different points!",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Undo two moves",
+      "text": "You put on your socks and then your shoes. To undo this, take off the shoes first. So: undo the last move first. \"Reflect, then move 15 up\" is undone by \"move 15 down, then reflect\".",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The other order, with the same result",
+      "text": "\"Reflect across the y-axis, then move 15 right\" does the same as \"move 15 left, then reflect across the y-axis\". The reflection turns left into right.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Test two answers",
+      "text": "Not sure which two moves fit? Take one corner, and go through both moves. If it does not end at its image, the answer is wrong.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Find a move, then use it",
+      "text": "A figure is reflected across the x-axis and then translated. A(13, 20) ends at (30, 5). Where does B(−11, 40) end?\n1. A goes across the x-axis to (13, −20).\n2. From there to (30, 5), it is 17 right and 25 up. That is the translation.\n3. B goes to (−11, −40), and then to (6, −15). So B ends at **(6, −15)**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "For the second move, start at the first image, and not at the figure.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Test your two moves with a second corner.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Do the moves in the given order.\n- To undo, start with the last move.\n- Follow one corner through both moves.",
+      "kind": "sum"
     }
   ],
   "sets": [

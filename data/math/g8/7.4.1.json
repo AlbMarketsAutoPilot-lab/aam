@@ -7,11 +7,82 @@
   "intro": [
     {
       "heading": "A triangle on the grid",
-      "text": "Two points on the coordinate plane are the ends of a hypotenuse. The legs run along the grid lines. One leg is the difference of the x-coordinates, the other one is the difference of the y-coordinates. Be careful with negative numbers: subtract them, and take the positive result. Then square both legs, add, and take the square root. On a map or a graph, check how much one space stands for. If a coordinate is missing, find the leg first."
+      "text": "Two points on the coordinate plane are the ends of a hypotenuse. The legs run along the grid lines. One leg is the difference of the x-coordinates, and the other one is the difference of the y-coordinates."
     },
     {
-      "heading": "Example",
-      "text": "From (−70, 40) to (49, −80), x changes by 119 and y by 120. The squares are 14,161 and 14,400, together 28,561. The distance is √28,561 = **169**."
+      "heading": "Example 1: Find the legs",
+      "text": "From (−20, 15) to (20, 24): across, it is 20 − (−20) = 40. Up, it is 24 − 15 = 9.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Find the distance",
+      "text": "40² + 9² = 1,600 + 81 = 1,681. √1,681 = 41. So the points are 41 units apart.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: One space is more than 1",
+      "text": "In the picture, one space is 10 units. Count the spaces, and use the numbers on the axes: A is at (10, 10), and B is at (30, 30). Both legs are 20 units.",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 4,
+        "pts": [],
+        "figs": [
+          {
+            "p": [
+              [
+                1,
+                1
+              ],
+              [
+                3,
+                3
+              ]
+            ],
+            "n": [
+              "A",
+              "B"
+            ]
+          }
+        ],
+        "sc": 10
+      }
+    },
+    {
+      "heading": "Example 4: Exact, or to the nearest tenth",
+      "text": "Those legs give 400 + 400 = 800. The exact distance is √800. That is about 28.3.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A map",
+      "text": "One unit on a map is 7 kilometers. Two towns are 41 units apart. That is 41 × 7 = 287 kilometers.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A missing coordinate",
+      "text": "(5, 2) and (x, 62) are 61 units apart. One leg is 60. 61² − 60² = 3,721 − 3,600 = 121, so the other leg is 11. x is 5 + 11 = 16 or 5 − 11 = −6.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: A way with a turn",
+      "text": "On a map grid, one unit is 3 kilometers. A ship sails straight from A(−20, 15) to B(20, 24), and then straight to C(31, 84). How far does it sail?\n1. From A to B: the legs are 40 and 9. 1,600 + 81 = 1,681, so it is 41 units.\n2. From B to C: the legs are 11 and 60. 121 + 3,600 = 3,721, so it is 61 units.\n3. Together, it is 41 + 61 = 102 units.\n4. 102 × 3 = 306.\nIt sails **306 kilometers**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Compare x with x, and y with y. From −20 to 20, it is 40 units, not 0.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "The distance is longer than each leg, and shorter than both legs together.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Subtract the coordinates to find the legs.\n- Square, add, take the square root.\n- Look at the scale of the axes, or of the map.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -200,11 +271,82 @@
     "intro": [
       {
         "heading": "A triangle on the grid",
-        "text": "Two points on the coordinate plane are the ends of a hypotenuse. The legs run along the grid lines. One leg is the difference of the x-coordinates, the other one is the difference of the y-coordinates. Be careful with negative numbers: subtract them, and take the positive result. Then square both legs, add, and take the square root. On a map or a graph, check how much one space stands for. If a coordinate is missing, find the leg first."
+        "text": "Two points on the coordinate plane are the ends of a hypotenuse. The legs run along the grid lines. One leg is the difference of the x-coordinates, and the other one is the difference of the y-coordinates."
       },
       {
-        "heading": "Example",
-        "text": "From (−70, 40) to (49, −80), x changes by 119 and y by 120. The squares are 14,161 and 14,400, together 28,561. The distance is √28,561 = **169**."
+        "heading": "Example 1: Find the legs",
+        "text": "From (−20, 15) to (20, 24): across, it is 20 − (−20) = 40. Up, it is 24 − 15 = 9.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: Find the distance",
+        "text": "40² + 9² = 1,600 + 81 = 1,681. √1,681 = 41. So the points are 41 units apart.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: One space is more than 1",
+        "text": "In the picture, one space is 10 units. Count the spaces, and use the numbers on the axes: A is at (10, 10), and B is at (30, 30). Both legs are 20 units.",
+        "kind": "example",
+        "pic": {
+          "kind": "quad4",
+          "x": 5,
+          "y": 4,
+          "pts": [],
+          "figs": [
+            {
+              "p": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  3,
+                  3
+                ]
+              ],
+              "n": [
+                "A",
+                "B"
+              ]
+            }
+          ],
+          "sc": 10
+        }
+      },
+      {
+        "heading": "Example 4: Exact, or to the nearest tenth",
+        "text": "Those legs give 400 + 400 = 800. The exact distance is √800. That is about 28.3.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: A map",
+        "text": "One unit on a map is 7 miles. Two towns are 41 units apart. That is 41 × 7 = 287 miles.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 6: A missing coordinate",
+        "text": "(5, 2) and (x, 62) are 61 units apart. One leg is 60. 61² − 60² = 3,721 − 3,600 = 121, so the other leg is 11. x is 5 + 11 = 16 or 5 − 11 = −6.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 7: A way with a turn",
+        "text": "On a map grid, one unit is 2 miles. A ship sails straight from A(−20, 15) to B(20, 24), and then straight to C(31, 84). How far does it sail?\n1. From A to B: the legs are 40 and 9. 1,600 + 81 = 1,681, so it is 41 units.\n2. From B to C: the legs are 11 and 60. 121 + 3,600 = 3,721, so it is 61 units.\n3. Together, it is 41 + 61 = 102 units.\n4. 102 × 2 = 204.\nIt sails **204 miles**.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "Compare x with x, and y with y. From −20 to 20, it is 40 units, not 0.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "The distance is longer than each leg, and shorter than both legs together.",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Subtract the coordinates to find the legs.\n- Square, add, take the square root.\n- Look at the scale of the axes, or of the map.",
+        "kind": "sum"
       }
     ],
     "sets": [

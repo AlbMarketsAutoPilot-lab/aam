@@ -6,12 +6,58 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Switch and change a sign",
-      "text": "About the origin, three rules are enough. 90° counterclockwise: (x, y) goes to (−y, x). 90° clockwise: (x, y) goes to (y, −x). 180°: (x, y) goes to (−x, −y). A quarter turn switches the two numbers and changes one sign; a half turn changes both signs and switches nothing. Check with a small sketch in which part of the plane the image lies. Four quarter turns bring a point back."
+      "heading": "Turn with coordinates",
+      "text": "For rotations about the origin, there are three rules:\n- 90° counterclockwise: (x, y) → (−y, x).\n- 90° clockwise: (x, y) → (y, −x).\n- 180°: (x, y) → (−x, −y)."
     },
     {
-      "heading": "Example",
-      "text": "Point K(−35, 60) is rotated 90° clockwise about the origin. (x, y) goes to (y, −x), so the image is **K′(60, 35)**."
+      "heading": "Example 1: 90° counterclockwise",
+      "text": "(20, 13) goes to (−13, 20). The y comes first, with the opposite sign.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: 90° clockwise",
+      "text": "(20, 13) goes to (13, −20). The y comes first, and then the opposite of x.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: With negative numbers",
+      "text": "(−16, 21) clockwise: y = 21 comes first. The opposite of −16 is 16. So the image is (21, 16).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: 180°",
+      "text": "(−16, 21) goes to (16, −21). Both signs change, but the places stay.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Many turns",
+      "text": "Seven quarter turns are 630°. A full turn is 360°, and 630 − 360 = 270. So it is the same as three quarter turns, or one quarter turn in the other direction.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Which turn was it?",
+      "text": "(20, 13) goes to (13, −20). The numbers have changed places, so it is a quarter turn. The point went from the upper right to the lower right. That is clockwise.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: The image lies on a line",
+      "text": "P(k, 15) is rotated 90° clockwise about the origin. Its image lies on the line y = 2x + 13. What is k?\n1. (k, 15) goes to (15, −k).\n2. This point is on the line: −k = 2 × 15 + 13 = 43.\n3. So **k = −43**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "−x does not always mean a negative number. For x = −16, −x is 16.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Make a small sketch. In which corner of the plane is the point before, and in which one after the turn?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- 90°: change places, and change one sign.\n- 180°: change both signs.\n- Four quarter turns bring every point back.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -112,12 +158,12 @@
               "text": "That is the same move once more. Go back instead. Go back: rotate 90° clockwise about (0, 0). Turned 90° clockwise, (x, y) goes to (y, −x), so (−5, 2) goes to (2, 5)."
             },
             {
-              "option": "(5, −2)",
-              "text": "That is a half turn, 180°. Go back: rotate 90° clockwise about (0, 0). Turned 90° clockwise, (x, y) goes to (y, −x), so (−5, 2) goes to (2, 5)."
-            },
-            {
               "option": "(2, −5)",
               "text": "The coordinates are only switched. That is a reflection. Go back: rotate 90° clockwise about (0, 0). Turned 90° clockwise, (x, y) goes to (y, −x), so (−5, 2) goes to (2, 5)."
+            },
+            {
+              "option": "(−5, −2)",
+              "text": "Only one sign changed: that is the reflection across the x-axis. Go back: rotate 90° clockwise about (0, 0). Turned 90° clockwise, (x, y) goes to (y, −x), so (−5, 2) goes to (2, 5)."
             }
           ],
           "right": "(2, 5). Go back: rotate 90° clockwise about (0, 0). Turned 90° clockwise, (x, y) goes to (y, −x), so (−5, 2) goes to (2, 5)."
@@ -125,23 +171,23 @@
         {
           "level": "hard",
           "points": 6,
-          "question": "A dot at (4, −1) makes 3 turns in a row, each 90° clockwise about the origin. Where is it at the end?",
-          "answer": "(1, 4)",
+          "question": "Point B(−5, 11) is rotated 90° counterclockwise about the origin, 5 times in a row. Where does it end?",
+          "answer": "(−11, −5)",
           "wrong": [
             {
-              "option": "(−4, −1)",
-              "text": "Only one sign changed: that is the reflection across the y-axis. 3 turns of 90° make 270°. A turn of 270° clockwise ends like 90° counterclockwise. Turned 270° clockwise, (x, y) goes to (−y, x), so (4, −1) goes to (1, 4)."
+              "option": "(11, 5)",
+              "text": "That is the turn in the other direction. 5 turns of 90° make 450°, the same as 90°. Turned 90° counterclockwise, (x, y) goes to (−y, x), so (−5, 11) goes to (−11, −5)."
             },
             {
-              "option": "(−4, 1)",
-              "text": "That is a half turn, 180°. 3 turns of 90° make 270°. A turn of 270° clockwise ends like 90° counterclockwise. Turned 270° clockwise, (x, y) goes to (−y, x), so (4, −1) goes to (1, 4)."
+              "option": "(5, −11)",
+              "text": "That is a half turn, 180°. 5 turns of 90° make 450°, the same as 90°. Turned 90° counterclockwise, (x, y) goes to (−y, x), so (−5, 11) goes to (−11, −5)."
             },
             {
-              "option": "(−1, 4)",
-              "text": "The coordinates are only switched. That is a reflection. 3 turns of 90° make 270°. A turn of 270° clockwise ends like 90° counterclockwise. Turned 270° clockwise, (x, y) goes to (−y, x), so (4, −1) goes to (1, 4)."
+              "option": "(5, 11)",
+              "text": "Only one sign changed: that is the reflection across the y-axis. 5 turns of 90° make 450°, the same as 90°. Turned 90° counterclockwise, (x, y) goes to (−y, x), so (−5, 11) goes to (−11, −5)."
             }
           ],
-          "right": "(1, 4). 3 turns of 90° make 270°. A turn of 270° clockwise ends like 90° counterclockwise. Turned 270° clockwise, (x, y) goes to (−y, x), so (4, −1) goes to (1, 4)."
+          "right": "(−11, −5). 5 turns of 90° make 450°, the same as 90°. Turned 90° counterclockwise, (x, y) goes to (−y, x), so (−5, 11) goes to (−11, −5)."
         }
       ]
     }

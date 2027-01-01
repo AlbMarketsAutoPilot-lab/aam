@@ -8,12 +8,15 @@
 // Every size is a number times π (a "coefficient"): `pa` writes it exactly ("96π cm²") or with 3.14 ("301.44 cm²"), and every
 // mistake is a coefficient, too. Pictures: `rsol` (new, src/render/art-solid.ts), drawn to scale. ====
 import { type GkChapter, int, pick, type Rnd, shuffled } from "../gk";
-import type { IntroPart, Level } from "../course";
+import type { Level } from "../course";
 import type { CountPic } from "../../render/art-count";
 import type { RSol } from "../../render/art-solid";
-import { D, F, form, half, I, isInt, M, makers, NB, type NC, Q6, retry, type TCand, tq, u, X } from "./shared";
+import { D, F, form, half, isInt, M, NB, type NC, Q6, retry, type TCand, tq, u, X } from "./shared";
 import { lg, sm, type U2, un, z } from "../g6/t07";
 import type { Ex } from "../g7/t02";
+import { builder } from "./build";
+import { EXTRA8 } from "./extra08";
+import { INTRO8 } from "./intro08";
 
 const abs = Math.abs, P3 = "Use 3.14 for π.";
 type T3 = [number, number, number];
@@ -274,15 +277,10 @@ const svG = retry((r, l) => {
 });
 
 const QZ = { cy: Q6(cyA, cyB, cyC, cyD, cyE, cyG), co: Q6(coA, coB, coC, coD, coE, coG), sp: Q6(spA, spB, spC, spD, spE, spG), cv: Q6(cvA, cvB, cvC, cvD, cvE, cvG), kv: Q6(kvA, kvB, kvC, kvD, kvE, kvG), sv: Q6(svA, svB, svC, svD, svE, svG) };
-const IM: Record<keyof typeof QZ, IntroPart[]> = {
-  cy: I("Two circles and a rectangle", "Unroll a cylinder: its net has two equal circles, the bases, and one rectangle, the curved side. The rectangle is as long as the circumference of the base, 2 × π × r, and as high as the cylinder. So the surface area is 2 × π × r² + 2 × π × r × h. If a base is open or covered, leave it out. If the diameter is given, take half of it first. “In terms of π” means: keep the sign π in your answer. Otherwise use 3.14. If the height is missing, subtract the bases first, and then divide.", "The radius is 50 and the height is 77. The bases are 2 × π × 50² = 5,000π, and the side is 2 × π × 50 × 77 = 7,700π. The surface area is **12,700π**."),
-  co: I("A circle and a curved side", "A cone has one base, a circle, and one curved side. The slanted side l runs from the edge of the base to the tip. The curved side has the area π × r × l, so the surface area is π × r² + π × r × l. The height goes straight up from the center, and it is shorter than the slanted side. Radius, height and slanted side make a right triangle: r² + h² = l². Hats and paper cups have no base. If two solids are put together, count only what you can see and touch from outside.", "The radius is 60 and the height is 80. 3,600 + 6,400 = 10,000, so the slanted side is 100. The base is 3,600π, and the curved side is 6,000π. Together they are **9,600π**."),
-  sp: I("Four circles", "All points on a sphere have the same distance from its center, the radius r. Its surface is exactly as large as four circles with the same radius: 4 × π × r². Halve the diameter first if it is given. Half a sphere has a curved side of two circles, and its flat side is one more circle. To find the radius from the surface area, divide by π and by 4, and then take the square root. If the radius is twice as long, the surface is four times as large, as the radius is squared.", "The radius is 70. 70² = 4,900, and 4 × 4,900 = 19,600, so the surface area is **19,600π**. The curved side of half this sphere is 9,800π."),
-  cv: I("Base times height", "The volume of a cylinder is found like the volume of a prism: area of the base times height. The base is a circle, so V = π × r² × h. Square the radius first, and then multiply by the height. If the diameter is given, halve it. If the height is missing, divide the volume by the base. If the radius is missing, divide by π and by the height, and take the square root. Water that is poured into another glass keeps its volume. The radius counts twice, the height only once.", "The radius is 40 and the height is 90. 40² = 1,600, and 1,600 × 90 = 144,000, so the volume is **144,000π**."),
-  kv: I("One third of the cylinder", "Put a cone into a cylinder with the same base and the same height. The cone fills exactly one third of it. So the volume of a cone is 1/3 × π × r² × h. Always use the height, not the slanted side. If only the slanted side l is given, find the height first: h² = l² − r². To find a height or a radius from the volume, multiply by 3 first. Then work as with a cylinder. For two solids together, add their volumes; for what is left over, subtract.", "The radius is 30 and the height is 70. 30² = 900, and 900 × 70 = 63,000. That is the cylinder, 63,000π. The cone is one third of it: **21,000π**."),
-  sv: I("Four thirds of r cubed", "The volume of a sphere is 4/3 × π × r³. Multiply the radius by itself three times first, then multiply by 4, and divide by 3. Halve the diameter if it is given. Half a sphere has the factor 2/3. To find the radius from the volume, divide by π, multiply by 3, divide by 4, and take the cube root. If the radius is twice as long, the volume is 2 × 2 × 2 times as large. Solids with two parts: find each volume, and then add or subtract.", "The radius is 30. 30³ = 27,000, and 27,000 × 4 = 108,000. 108,000 ÷ 3 = 36,000, so the volume is **36,000π**."),
-};
+let J = 0;
 /** "in." at the end of a sentence keeps one period, and π never stands alone on a line */
 const one = (t: string) => t.replace(/in\.\.(?=\s|$)/g, "in."), QZ1 = Object.fromEntries(Object.entries(QZ).map(([k, f]) => [k, (r: Rnd) => f(r).map((q) => ({ ...q, question: one(q.question).replace(/ π(?=[.?])/g, `${NB}π`), right: one(q.right), wrong: q.wrong.map((w) => ({ ...w, text: one(w.text) })) }))])) as typeof QZ;
-const { CU } = makers(QZ1, IM);
+const { CU } = builder({ T: QZ1, ...INTRO8, extra: EXTRA8, stride: () => (J = (J % 10) + 1) });
 export const CHAPTERS: GkChapter[] = [CU("8.1.1", "cy"), CU("8.1.2", "co"), CU("8.1.3", "sp"), CU("8.2.1", "cv"), CU("8.3.1", "kv"), CU("8.4.1", "sv")];
+// for the extra hard questions
+export { TRI };

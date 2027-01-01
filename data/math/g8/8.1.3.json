@@ -7,11 +7,65 @@
   "intro": [
     {
       "heading": "Four circles",
-      "text": "All points on a sphere have the same distance from its center, the radius r. Its surface is exactly as large as four circles with the same radius: 4 × π × r². Halve the diameter first if it is given. Half a sphere has a curved side of two circles, and its flat side is one more circle. To find the radius from the surface area, divide by π and by 4, and then take the square root. If the radius is twice as long, the surface is four times as large, as the radius is squared."
+      "text": "All points on a **sphere** have the same distance from its center: the radius r. Its surface is exactly as large as four circles with the same radius: 4 × π × r²."
     },
     {
-      "heading": "Example",
-      "text": "The radius is 70. 70² = 4,900, and 4 × 4,900 = 19,600, so the surface area is **19,600π**. The curved side of half this sphere is 9,800π."
+      "heading": "Example 1: From the radius",
+      "text": "A sphere has a radius of 25 cm. 4 × π × 25² = 2,500π cm². With 3.14: 2,500 × 3.14 = 7,850 cm².",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: From the diameter",
+      "text": "The diameter is 50 cm. Halve it first: the radius is 25 cm.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: From the largest circle",
+      "text": "Once around the sphere, it is 50π cm. 2 × π × r = 50π, so r is 25 cm.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Half a sphere",
+      "text": "In the picture, you see half a sphere. Its curved side is two circles: 2 × π × 25² = 1,250π. With the flat side, it is three circles: 1,875π cm².",
+      "kind": "example",
+      "pic": {
+        "kind": "rsol",
+        "s": "hemi",
+        "r": 1,
+        "t": {
+          "r": "r"
+        }
+      }
+    },
+    {
+      "heading": "Example 5: Back to the radius",
+      "text": "The surface is 6,400π cm². Divide by 4: r² = 1,600. So r = 40 cm.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A longer radius",
+      "text": "If the radius gets 6 times as long, the surface gets 6² = 36 times as large, because the radius is squared.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: A sphere and a cylinder",
+      "text": "A cylinder has a radius of 50 cm and a height of 14 cm. A sphere has the same surface area. How long is the radius of the sphere?\n1. Bases of the cylinder: 2 × π × 50² = 5,000π. Curved side: 2 × π × 50 × 14 = 1,400π.\n2. Together: 6,400π.\n3. The sphere has 4 × π × r² = 6,400π, so r² = 1,600.\n4. r = **40 cm**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "r² is r × r, not 2 × r. Square first, then multiply by 4.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Think of an orange. Its peel covers about four circles that are as large as its cut.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Surface area of a sphere: 4 × π × r².\n- Half a sphere: two circles, and one more with its flat side.\n- To find r: divide by 4, then take the square root.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -166,11 +220,65 @@
     "intro": [
       {
         "heading": "Four circles",
-        "text": "All points on a sphere have the same distance from its center, the radius r. Its surface is exactly as large as four circles with the same radius: 4 × π × r². Halve the diameter first if it is given. Half a sphere has a curved side of two circles, and its flat side is one more circle. To find the radius from the surface area, divide by π and by 4, and then take the square root. If the radius is twice as long, the surface is four times as large, as the radius is squared."
+        "text": "All points on a **sphere** have the same distance from its center: the radius r. Its surface is exactly as large as four circles with the same radius: 4 × π × r²."
       },
       {
-        "heading": "Example",
-        "text": "The radius is 70. 70² = 4,900, and 4 × 4,900 = 19,600, so the surface area is **19,600π**. The curved side of half this sphere is 9,800π."
+        "heading": "Example 1: From the radius",
+        "text": "A sphere has a radius of 30 in. 4 × π × 30² = 3,600π in.². With 3.14: 3,600 × 3.14 = 11,304 in.².",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: From the diameter",
+        "text": "The diameter is 60 in. Halve it first: the radius is 30 in.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: From the largest circle",
+        "text": "Once around the sphere, it is 60π in. 2 × π × r = 60π, so r is 30 in.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: Half a sphere",
+        "text": "In the picture, you see half a sphere. Its curved side is two circles: 2 × π × 30² = 1,800π. With the flat side, it is three circles: 2,700π in.².",
+        "kind": "example",
+        "pic": {
+          "kind": "rsol",
+          "s": "hemi",
+          "r": 1,
+          "t": {
+            "r": "r"
+          }
+        }
+      },
+      {
+        "heading": "Example 5: Back to the radius",
+        "text": "The surface is 8,100π in.². Divide by 4: r² = 2,025. So r = 45 in.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 6: A longer radius",
+        "text": "If the radius gets 6 times as long, the surface gets 6² = 36 times as large, because the radius is squared.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 7: A sphere and a cylinder",
+        "text": "A cylinder has a radius of 25 in. and a height of 73 in. A sphere has the same surface area. How long is the radius of the sphere?\n1. Bases of the cylinder: 2 × π × 25² = 1,250π. Curved side: 2 × π × 25 × 73 = 3,650π.\n2. Together: 4,900π.\n3. The sphere has 4 × π × r² = 4,900π, so r² = 1,225.\n4. r = **35 in.**",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "r² is r × r, not 2 × r. Square first, then multiply by 4.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Think of an orange. Its peel covers about four circles that are as large as its cut.",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Surface area of a sphere: 4 × π × r².\n- Half a sphere: two circles, and one more with its flat side.\n- To find r: divide by 4, then take the square root.",
+        "kind": "sum"
       }
     ],
     "sets": [

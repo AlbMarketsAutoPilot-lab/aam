@@ -6,12 +6,127 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Equal, or 180?",
-      "text": "Expressions with x can stand for the angles at parallel lines. First name the pair. Corresponding, alternate interior and alternate exterior angles are equal: write one expression = the other one. Same-side interior angles make 180°: add both expressions. Solve for x. Then read the question again: does it ask for x, or for the angle? For the angle, put x into the expression. The same equation tells you when two lines are parallel."
+      "heading": "Angles with x",
+      "text": "Sometimes the angles at parallel lines are written with x. First decide: are the two angles equal, or do they make 180° together?"
     },
     {
-      "heading": "Example",
-      "text": "Two corresponding angles are 9x − 200 and 4x. They are equal, so 9x − 200 = 4x, 5x = 200 and **x = 40**. The angle is 160°."
+      "heading": "Example 1: Equal",
+      "text": "In the picture, two corresponding angles are 7x + 2 and 8x − 5 degrees. They are equal: 7x + 2 = 8x − 5. So x = 7. Each angle is 7 × 7 + 2 = 51 degrees.",
+      "kind": "example",
+      "pic": {
+        "kind": "angs",
+        "p": [
+          [
+            0,
+            2
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            3.75,
+            2
+          ],
+          [
+            2.25,
+            0
+          ],
+          [
+            4.5,
+            3
+          ],
+          [
+            1.5,
+            -1
+          ]
+        ],
+        "seg": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            7,
+            6
+          ]
+        ],
+        "labs": [
+          [
+            4,
+            1,
+            6,
+            "7x + 2"
+          ],
+          [
+            5,
+            3,
+            4,
+            "8x − 5"
+          ]
+        ],
+        "par": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: Together 180°",
+      "text": "Two same-side interior angles are 7x + 13 and 9x + 7 degrees. 7x + 13 + 9x + 7 = 180. So 16x + 20 = 180, 16x = 160 and x = 10.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The equation only",
+      "text": "Alternate interior angles of 7x + 1 and 8x − 9 degrees: the equation is 7x + 1 = 8x − 9.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: What is asked?",
+      "text": "If the question is \"How large is the angle?\", x is not the answer. Put x into the expression.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Parallel or not?",
+      "text": "For which x are the lines parallel? The corresponding angles must be equal. So write the same equation, and solve it.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Minus signs",
+      "text": "7x + 30 + 8x − 15 = 180. Add the x-terms: 15x. Add the numbers: 30 − 15 = 15. So 15x + 15 = 180 and x = 11.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Two letters",
+      "text": "Alternate interior angles are (7x − 9)° and (5x + 7)°. The adjacent angle of the first one is (3y + 10)°. What is y?\n1. Alternate interior angles are equal: 7x − 9 = 5x + 7. So 2x = 16 and x = 8.\n2. The first angle is 7 × 8 − 9 = 47 degrees.\n3. The adjacent angle is 180 − 47 = 133 degrees.\n4. 3y + 10 = 133, so 3y = 123 and **y = 41**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not set two angles equal only because both have an x. Look at their places first.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put x into both expressions. Are they equal, or do they make 180°?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Equal pairs: one expression = the other one.\n- Same-side interior or adjacent: the sum is 180.\n- Answer the question: x, or the angle?",
+      "kind": "sum"
     }
   ],
   "sets": [

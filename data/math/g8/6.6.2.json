@@ -6,12 +6,58 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Multiply both numbers",
-      "text": "For a dilation with its center at the origin, multiply x and y by the scale factor. A fraction such as 3/4 means: divide by 4, then multiply by 3. Signs stay as they are. If you know the image and look for the point, divide by the scale factor, or multiply by its reciprocal. One point and its image tell you the scale factor: image divided by point. It is the same for all other points."
+      "heading": "Dilate with coordinates",
+      "text": "With the center at the origin, a dilation multiplies both coordinates by the scale factor k: (x, y) → (kx, ky)."
     },
     {
-      "heading": "Example",
-      "text": "K(−80, 60) is dilated by 7/20. x is −80 ÷ 20 × 7 = −28, and y is 60 ÷ 20 × 7 = 21. The image is **K′(−28, 21)**."
+      "heading": "Example 1: A whole number",
+      "text": "(15, −20) with the scale factor 6: 6 × 15 = 90 and 6 × (−20) = −120. The image is (90, −120).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A fraction",
+      "text": "(15, −20) with the scale factor 2/5: 15 ÷ 5 × 2 = 6 and −20 ÷ 5 × 2 = −8. The image is (6, −8).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Go back",
+      "text": "(90, −120) is the image with the factor 6. Divide by 6: (15, −20).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Go back with a fraction",
+      "text": "(6, −8) is the image with the factor 2/5. Divide by 2/5, or multiply by 5/2: (15, −20).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Find the factor",
+      "text": "(14, 21) goes to (98, 147). 98 ÷ 14 = 7 and 147 ÷ 21 = 7. So the scale factor is 7. Then (−20, 15) goes to (−140, 105).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Missing numbers",
+      "text": "(a, 30) goes to (40, b) with the factor 1/10. For a, go back: 40 × 10 = 400. For b, go forward: 30 ÷ 10 = 3.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: The image lies on a line",
+      "text": "P(3, 20) is dilated from the origin by the scale factor k. Its image lies on the line y = 5x + 80. What is k?\n1. The image is (3k, 20k).\n2. It is on the line: 20k = 5 × 3k + 80, so 20k = 15k + 80.\n3. 5k = 80, so **k = 16**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Multiply both numbers. If you multiply only x, the figure is stretched and gets another shape.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Divide the image by the point, for x and for y. You must get the same factor twice.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- (x, y) goes to (kx, ky).\n- Going back means dividing by k.\n- Factor = image divided by point.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -133,8 +179,8 @@
               "text": "Here a and b are switched. The rule is (x, y) → (1/3 x, 1/3 y). So (6, 12) goes to (2, 4)."
             },
             {
-              "option": "a = 0.667, b = 36",
-              "text": "The directions are switched: a belongs to the point, b to the image. The rule is (x, y) → (1/3 x, 1/3 y). So (6, 12) goes to (2, 4)."
+              "option": "a = −6, b = 4",
+              "text": "The sign of a is wrong. The rule is (x, y) → (1/3 x, 1/3 y). So (6, 12) goes to (2, 4)."
             },
             {
               "option": "a = 6, b = −4",

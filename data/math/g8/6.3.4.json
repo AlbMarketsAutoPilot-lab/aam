@@ -6,12 +6,109 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Read the signs",
-      "text": "Take a corner whose two numbers are different and compare it with its image. The same order, one sign changed: a reflection across an axis. (x, −y) belongs to the x-axis, and (−x, y) to the y-axis. The same order, both signs changed: a rotation of 180°. The numbers are switched: with no new sign, it is a reflection across the line y = x; (−y, x) is a turn of 90° counterclockwise, and (y, −x) one of 90° clockwise. All turns here are about the origin."
+      "heading": "Rules for flips and turns",
+      "text": "Every flip or turn has a short rule. You only need to know where the signs go."
     },
     {
-      "heading": "Example",
-      "text": "P(30, 20) goes to P′(20, −30). The numbers are switched, and the old x has a new sign. The rule is **(x, y) → (y, −x)**, a turn of 90° clockwise."
+      "heading": "Example 1: Reflections",
+      "text": "- Across the x-axis: (x, −y).\n- Across the y-axis: (−x, y).\n- Across the line y = x: (y, x). Here x and y change places, and no sign changes.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Rotations about the origin",
+      "text": "- 90° counterclockwise: (−y, x).\n- 90° clockwise: (y, −x).\n- 180°: (−x, −y).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Find the rule from one point",
+      "text": "(20, 13) goes to (−13, 20). The places have changed, and the 13 has a new sign. So the rule is (−y, x). Test one more point to be sure.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: From a graph",
+      "text": "In the picture, A(4, 1) goes to A′(1, 4), and B(4, 3) goes to (3, 4). The numbers only change places: the rule is (y, x).",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 4,
+        "pts": [],
+        "figs": [
+          {
+            "p": [
+              [
+                4,
+                1
+              ],
+              [
+                4,
+                3
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            "n": [
+              "A",
+              "B",
+              "C"
+            ]
+          },
+          {
+            "p": [
+              [
+                1,
+                4
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "n": [
+              "A′",
+              "B′",
+              "C′"
+            ],
+            "c": 1
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Example 5: Undo a rule",
+      "text": "(−y, x) is a quarter turn counterclockwise. The way back is clockwise: (y, −x). A reflection is undone by the same rule.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A good test point",
+      "text": "Take a point with two different numbers, such as (20, 13). With (20, 20), you cannot see if the places have changed.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Use a rule many times",
+      "text": "The rule (x, y) → (−y, x) is used 13 times in a row on (20, −31). Where does it end?\n1. It is a quarter turn. After 4 times, the point is back.\n2. 13 = 3 × 4 + 1. So 12 times change nothing, and only one time is left.\n3. (20, −31) goes to **(31, 20)**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "(−y, x) and (y, −x) look alike, but they turn in opposite directions.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put in a point, and make a small sketch. Is it a flip or a turn?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- One sign changes, same places: reflection across an axis.\n- Places and one sign change: quarter turn.\n- Only the places change: reflection across y = x.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -163,12 +260,12 @@
               "text": "The coordinates are only switched. That is a reflection. The first move is the rotation of 90° clockwise about the origin, so the way back is the rotation of 90° counterclockwise about the origin."
             },
             {
-              "option": "(x, −y)",
-              "text": "Only one sign changed: that is the reflection across the x-axis. The first move is the rotation of 90° clockwise about the origin, so the way back is the rotation of 90° counterclockwise about the origin."
+              "option": "(−x, y)",
+              "text": "Only one sign changed: that is the reflection across the y-axis. The first move is the rotation of 90° clockwise about the origin, so the way back is the rotation of 90° counterclockwise about the origin."
             },
             {
-              "option": "(y, −x)",
-              "text": "That moves it once more. You need the opposite. The first move is the rotation of 90° clockwise about the origin, so the way back is the rotation of 90° counterclockwise about the origin."
+              "option": "(x, −y)",
+              "text": "Only one sign changed: that is the reflection across the x-axis. The first move is the rotation of 90° clockwise about the origin, so the way back is the rotation of 90° counterclockwise about the origin."
             }
           ],
           "right": "(−y, x). The first move is the rotation of 90° clockwise about the origin, so the way back is the rotation of 90° counterclockwise about the origin."
@@ -176,23 +273,23 @@
         {
           "level": "hard",
           "points": 6,
-          "question": "Which pair belongs to the rule (x, y) → (−y, x)?",
-          "answer": "(−5, −3) → (3, −5)",
+          "question": "Which pair belongs to the rule (x, y) → (y, x)?",
+          "answer": "(8, 12) → (12, 8)",
           "wrong": [
             {
-              "option": "(11, −8) → (−8, −11)",
-              "text": "That is the turn in the other direction. (11, −8) goes to (8, 11). Turned 90° counterclockwise, (x, y) goes to (−y, x), so (−5, −3) goes to (3, −5)."
+              "option": "(11, 3) → (11, −3)",
+              "text": "That is the reflection across the x-axis. (11, 3) goes to (3, 11). Across the line y = x, (x, y) goes to (y, x), so (8, 12) goes to (12, 8)."
             },
             {
-              "option": "(9, −10) → (9, 10)",
-              "text": "Only one sign changed: that is the reflection across the x-axis. (9, −10) goes to (10, 9). Turned 90° counterclockwise, (x, y) goes to (−y, x), so (−5, −3) goes to (3, −5)."
+              "option": "(3, 11) → (−3, 11)",
+              "text": "That is the reflection across the y-axis. (3, 11) goes to (11, 3). Across the line y = x, (x, y) goes to (y, x), so (8, 12) goes to (12, 8)."
             },
             {
-              "option": "(−5, −1) → (−1, −5)",
-              "text": "The coordinates are only switched. That is a reflection. (−5, −1) goes to (1, −5). Turned 90° counterclockwise, (x, y) goes to (−y, x), so (−5, −3) goes to (3, −5)."
+              "option": "(−8, −1) → (−1, 8)",
+              "text": "That is a turn: here no sign changes. (−8, −1) goes to (−1, −8). Across the line y = x, (x, y) goes to (y, x), so (8, 12) goes to (12, 8)."
             }
           ],
-          "right": "(−5, −3) → (3, −5). Turned 90° counterclockwise, (x, y) goes to (−y, x), so (−5, −3) goes to (3, −5)."
+          "right": "(8, 12) → (12, 8). Across the line y = x, (x, y) goes to (y, x), so (8, 12) goes to (12, 8)."
         }
       ]
     }

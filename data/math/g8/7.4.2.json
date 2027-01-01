@@ -7,11 +7,107 @@
   "intro": [
     {
       "heading": "All sides, then add",
-      "text": "The perimeter is the sum of all sides, so you must know every side. If a side is slanted, look for a right triangle that has it as its hypotenuse. If a leg is missing, subtract the squares. In a rectangle, the diagonal and two sides make a right triangle. In a rhombus, use half of each diagonal. On the coordinate plane, count horizontal and vertical sides, and use the theorem for slanted ones. A height or a diagonal is not part of the perimeter."
+      "text": "The **perimeter** is the sum of all sides. So you must know every side. If one is missing, look for a right triangle that has it."
     },
     {
-      "heading": "Example",
-      "text": "A right triangle has legs of 160 and 231. 25,600 and 53,361 make 78,961, so the hypotenuse is 281. The perimeter is **672**."
+      "heading": "Example 1: A right triangle",
+      "text": "The legs are 9 and 40. The hypotenuse is 41. The perimeter is 9 + 40 + 41 = 90.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A leg is missing",
+      "text": "The hypotenuse is 61, and one leg is 11. The other leg is 60. The perimeter is 11 + 60 + 61 = 132.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Two equal sides",
+      "text": "In the picture, the base is 22, and the height is 60. Half of the base is 11. So each slanted side is 61. The perimeter is 22 + 61 + 61 = 144. The height is not a side.",
+      "kind": "example",
+      "pic": {
+        "kind": "angs",
+        "p": [
+          [
+            0,
+            60
+          ],
+          [
+            -11,
+            0
+          ],
+          [
+            11,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "seg": [
+          [
+            0,
+            1,
+            "?"
+          ],
+          [
+            0,
+            2,
+            "?"
+          ],
+          [
+            1,
+            2,
+            "22"
+          ],
+          [
+            0,
+            3,
+            "60"
+          ]
+        ],
+        "rt": [
+          [
+            3,
+            0,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 4: A rectangle with its diagonal",
+      "text": "A rectangle is 60 meters long, and its diagonal is 61 meters. The width is 11 meters. The perimeter is 2 × (60 + 11) = 142 meters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Corners with coordinates",
+      "text": "A(−30, 0), B(10, 0), C(21, 60), D(−19, 60): AB and DC are 40 units. The slanted sides have the legs 11 and 60, so they are 61 units. 2 × (40 + 61) = 202 units.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A price for each part",
+      "text": "A fence around a right triangle with the legs 9 and 40 meters is 90 meters long. At $7 for each meter, it costs 90 × 7 = 630 dollars.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: A rhombus, backward",
+      "text": "A rhombus has a perimeter of 244 centimeters. One diagonal is 22 centimeters long. How long is the other one?\n1. All four sides are equal: 244 ÷ 4 = 61.\n2. The diagonals cut each other in half at right angles. Half of 22 is 11.\n3. 61² − 11² = 3,721 − 121 = 3,600, and √3,600 = 60. That is half of the other diagonal.\n4. 2 × 60 = 120.\nIt is **120 centimeters** long.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Heights and diagonals inside the figure do not count. Walk around the edge with your finger.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Count the sides of the figure. Did you add just as many numbers?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Find all sides first, then add.\n- Slanted side: look for its right triangle.\n- Perimeter is a length, not an area.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -221,11 +317,107 @@
     "intro": [
       {
         "heading": "All sides, then add",
-        "text": "The perimeter is the sum of all sides, so you must know every side. If a side is slanted, look for a right triangle that has it as its hypotenuse. If a leg is missing, subtract the squares. In a rectangle, the diagonal and two sides make a right triangle. In a rhombus, use half of each diagonal. On the coordinate plane, count horizontal and vertical sides, and use the theorem for slanted ones. A height or a diagonal is not part of the perimeter."
+        "text": "The **perimeter** is the sum of all sides. So you must know every side. If one is missing, look for a right triangle that has it."
       },
       {
-        "heading": "Example",
-        "text": "A right triangle has legs of 160 and 231. 25,600 and 53,361 make 78,961, so the hypotenuse is 281. The perimeter is **672**."
+        "heading": "Example 1: A right triangle",
+        "text": "The legs are 9 and 40. The hypotenuse is 41. The perimeter is 9 + 40 + 41 = 90.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: A leg is missing",
+        "text": "The hypotenuse is 61, and one leg is 11. The other leg is 60. The perimeter is 11 + 60 + 61 = 132.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: Two equal sides",
+        "text": "In the picture, the base is 22, and the height is 60. Half of the base is 11. So each slanted side is 61. The perimeter is 22 + 61 + 61 = 144. The height is not a side.",
+        "kind": "example",
+        "pic": {
+          "kind": "angs",
+          "p": [
+            [
+              0,
+              60
+            ],
+            [
+              -11,
+              0
+            ],
+            [
+              11,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "seg": [
+            [
+              0,
+              1,
+              "?"
+            ],
+            [
+              0,
+              2,
+              "?"
+            ],
+            [
+              1,
+              2,
+              "22"
+            ],
+            [
+              0,
+              3,
+              "60"
+            ]
+          ],
+          "rt": [
+            [
+              3,
+              0,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Example 4: A rectangle with its diagonal",
+        "text": "A rectangle is 40 yards long, and its diagonal is 41 yards. The width is 9 yards. The perimeter is 2 × (40 + 9) = 98 yards.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: Corners with coordinates",
+        "text": "A(−30, 0), B(10, 0), C(21, 60), D(−19, 60): AB and DC are 40 units. The slanted sides have the legs 11 and 60, so they are 61 units. 2 × (40 + 61) = 202 units.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 6: A price for each part",
+        "text": "A fence around a right triangle with the legs 9 and 40 feet is 90 feet long. At $7 for each foot, it costs 90 × 7 = 630 dollars.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 7: A rhombus, backward",
+        "text": "A rhombus has a perimeter of 260 inches. One diagonal is 32 inches long. How long is the other one?\n1. All four sides are equal: 260 ÷ 4 = 65.\n2. The diagonals cut each other in half at right angles. Half of 32 is 16.\n3. 65² − 16² = 4,225 − 256 = 3,969, and √3,969 = 63. That is half of the other diagonal.\n4. 2 × 63 = 126.\nIt is **126 inches** long.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "Heights and diagonals inside the figure do not count. Walk around the edge with your finger.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Count the sides of the figure. Did you add just as many numbers?",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Find all sides first, then add.\n- Slanted side: look for its right triangle.\n- Perimeter is a length, not an area.",
+        "kind": "sum"
       }
     ],
     "sets": [

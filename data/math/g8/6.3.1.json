@@ -6,12 +6,109 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Turn about the origin",
-      "text": "A rotation turns a figure about a point, here the origin (0, 0). Clockwise is the way of a clock's hands, counterclockwise is the other way. Each corner keeps its distance from the origin. For a quarter turn, 90°, think of the way from the origin to a corner: so many units across, so many up. After the turn, across becomes up or down, and up becomes across. A half turn, 180°, brings a corner to the opposite side. A turn of 270° ends like 90° in the other direction."
+      "heading": "Turn a figure",
+      "text": "A **rotation** turns a figure about a point, the center. Here, the center is mostly the origin (0, 0). You must know how far it turns, and in which direction.\n- **Clockwise**: like the hands of a clock.\n- **Counterclockwise**: the other way."
     },
     {
-      "heading": "Example",
-      "text": "Corner A(20, 50) lies 20 right and 50 up. A turn of 90° clockwise makes it 50 right and 20 down: **A′(50, −20)**."
+      "heading": "Example 1: A quarter turn",
+      "text": "In the picture, ABC makes a turn of 90° counterclockwise. A(4, 1) goes to A′(−1, 4). The distance from the center stays the same.",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 4,
+        "pts": [],
+        "figs": [
+          {
+            "p": [
+              [
+                4,
+                1
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                4,
+                3
+              ]
+            ],
+            "n": [
+              "A",
+              "B",
+              "C"
+            ]
+          },
+          {
+            "p": [
+              [
+                -1,
+                4
+              ],
+              [
+                -1,
+                2
+              ],
+              [
+                -3,
+                4
+              ]
+            ],
+            "n": [
+              "A′",
+              "B′",
+              "C′"
+            ],
+            "c": 1
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: What happens to the numbers?",
+      "text": "For a quarter turn, x and y change places, and one sign changes. Counterclockwise, (4, 1) goes to (−1, 4). Clockwise, it goes to (1, −4).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A half turn",
+      "text": "For 180°, both signs change: (4, 1) goes to (−4, −1). The direction does not matter.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: 270°",
+      "text": "Three quarter turns counterclockwise end like one quarter turn clockwise. Together, they are a full turn of 360°.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Turn the paper",
+      "text": "Not sure? Mark the point, and turn the sheet by 90°. Read where the point is now.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Go back",
+      "text": "To undo 90° clockwise, turn 90° counterclockwise.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Another center",
+      "text": "Turn the triangle A(1, 1), B(6, 3), C(2, 5) by 90° counterclockwise about its corner A. Where does B go?\n1. A is the center, so it stays.\n2. From A to B it is 5 right and 2 up.\n3. Turn this way: 5 right becomes 5 up, and 2 up becomes 2 left.\n4. From A, go 2 left and 5 up: (1 − 2, 1 + 5) = **(−1, 6)**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Changing places without a new sign is no rotation. (4, 1) to (1, 4) is a reflection.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Is the image as far from the center as the point was? Did it turn in the right direction?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Quarter turn: x and y change places, and one sign changes.\n- Half turn: both signs change.\n- The center stays in its place.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -567,16 +664,16 @@
           "answer": "(−3, −2)",
           "wrong": [
             {
-              "option": "(−3, 2)",
-              "text": "The coordinates are only switched. That is a reflection. Go back: rotate 270° counterclockwise about (0, 0). A turn of 270° counterclockwise ends like 90° clockwise. Turned 270° counterclockwise, (x, y) goes to (y, −x), so (2, −3) goes to (−3, −2)."
+              "option": "(−2, −3)",
+              "text": "Only one sign changed: that is the reflection across the y-axis. Go back: rotate 270° counterclockwise about (0, 0). A turn of 270° counterclockwise ends like 90° clockwise. Turned 270° counterclockwise, (x, y) goes to (y, −x), so (2, −3) goes to (−3, −2)."
             },
             {
               "option": "(3, 2)",
               "text": "That is the same move once more. Go back instead. Go back: rotate 270° counterclockwise about (0, 0). A turn of 270° counterclockwise ends like 90° clockwise. Turned 270° counterclockwise, (x, y) goes to (y, −x), so (2, −3) goes to (−3, −2)."
             },
             {
-              "option": "(−2, −3)",
-              "text": "Only one sign changed: that is the reflection across the y-axis. Go back: rotate 270° counterclockwise about (0, 0). A turn of 270° counterclockwise ends like 90° clockwise. Turned 270° counterclockwise, (x, y) goes to (y, −x), so (2, −3) goes to (−3, −2)."
+              "option": "(−2, 3)",
+              "text": "That is a half turn, 180°. Go back: rotate 270° counterclockwise about (0, 0). A turn of 270° counterclockwise ends like 90° clockwise. Turned 270° counterclockwise, (x, y) goes to (y, −x), so (2, −3) goes to (−3, −2)."
             }
           ],
           "right": "(−3, −2). Go back: rotate 270° counterclockwise about (0, 0). A turn of 270° counterclockwise ends like 90° clockwise. Turned 270° counterclockwise, (x, y) goes to (y, −x), so (2, −3) goes to (−3, −2).",
@@ -614,23 +711,23 @@
         {
           "level": "hard",
           "points": 6,
-          "question": "Rotate KLMN 90° counterclockwise about (0, 0). Which corner is drawn wrong?",
-          "answer": "L′",
+          "question": "Rotate EFGH 90° clockwise about (0, 0). Which corner is drawn wrong?",
+          "answer": "G′",
           "wrong": [
             {
-              "option": "M′",
-              "text": "M′ is right: (−2, 3) goes to (−3, −2). L(−2, 1) goes to (−1, −2), but L′ is drawn at (−1, −3)."
+              "option": "E′",
+              "text": "E′ is right: (3, −2) goes to (−2, −3). G(1, −3) goes to (−3, −1), but G′ is drawn at (−3, −2)."
             },
             {
-              "option": "K′",
-              "text": "K′ is right: (0, 1) goes to (−1, 0). L(−2, 1) goes to (−1, −2), but L′ is drawn at (−1, −3)."
+              "option": "F′",
+              "text": "F′ is right: (0, −2) goes to (−2, 0). G(1, −3) goes to (−3, −1), but G′ is drawn at (−3, −2)."
             },
             {
-              "option": "N′",
-              "text": "N′ is right: (−1, 3) goes to (−3, −1). L(−2, 1) goes to (−1, −2), but L′ is drawn at (−1, −3)."
+              "option": "H′",
+              "text": "H′ is right: (3, −3) goes to (−3, −3). G(1, −3) goes to (−3, −1), but G′ is drawn at (−3, −2)."
             }
           ],
-          "right": "L′. L(−2, 1) goes to (−1, −2), but L′ is drawn at (−1, −3).",
+          "right": "G′. G(1, −3) goes to (−3, −1), but G′ is drawn at (−3, −2).",
           "pic": {
             "kind": "quad4",
             "x": 5,
@@ -640,38 +737,38 @@
               {
                 "p": [
                   [
+                    3,
+                    -2
+                  ],
+                  [
                     0,
-                    1
+                    -2
                   ],
                   [
-                    -2,
-                    1
+                    1,
+                    -3
                   ],
                   [
-                    -2,
-                    3
-                  ],
-                  [
-                    -1,
-                    3
+                    3,
+                    -3
                   ]
                 ],
                 "n": [
-                  "K",
-                  "L",
-                  "M",
-                  "N"
+                  "E",
+                  "F",
+                  "G",
+                  "H"
                 ]
               },
               {
                 "p": [
                   [
-                    -1,
-                    0
+                    -2,
+                    -3
                   ],
                   [
-                    -1,
-                    -3
+                    -2,
+                    0
                   ],
                   [
                     -3,
@@ -679,14 +776,14 @@
                   ],
                   [
                     -3,
-                    -1
+                    -3
                   ]
                 ],
                 "n": [
-                  "K′",
-                  "L′",
-                  "M′",
-                  "N′"
+                  "E′",
+                  "F′",
+                  "G′",
+                  "H′"
                 ],
                 "c": 1
               }

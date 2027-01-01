@@ -7,11 +7,98 @@
   "intro": [
     {
       "heading": "The theorem backward",
-      "text": "Every right triangle has a² + b² = c². It also works the other way, and this is called the converse: if the squares of the two shorter sides add up to the square of the longest side, the triangle has a right angle, opposite the longest side. If the sums are not equal, there is no right angle. If the longest side is too long, the angle opposite it is greater than 90°. If it is too short, the angle is less than 90°. Always compare squares, not sides."
+      "text": "Every right triangle has a² + b² = c². It also works the other way, and this is called the **converse**: if a² + b² = c², the triangle has a right angle. It lies opposite the longest side."
     },
     {
-      "heading": "Example",
-      "text": "The sides are 44, 117 and 125. 44² = 1,936 and 117² = 13,689. Together they are 15,625, and 125² is **15,625**, too. It is a right triangle."
+      "heading": "Example 1: Yes",
+      "text": "The sides are 9, 40 and 41. The longest one is 41. 9² + 40² = 81 + 1,600 = 1,681, and 41² = 1,681. It is a right triangle.",
+      "kind": "example",
+      "pic": {
+        "kind": "angs",
+        "p": [
+          [
+            0,
+            0
+          ],
+          [
+            40,
+            0
+          ],
+          [
+            0,
+            9
+          ]
+        ],
+        "seg": [
+          [
+            0,
+            1,
+            "40"
+          ],
+          [
+            0,
+            2,
+            "9"
+          ],
+          [
+            1,
+            2,
+            "41"
+          ]
+        ],
+        "rt": [
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: No",
+      "text": "The sides are 10, 40 and 41. 100 + 1,600 = 1,700, but 41² = 1,681. It has no right angle.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Where is the right angle?",
+      "text": "In triangle ABC, AB = 41, BC = 9 and AC = 40. The longest side is AB. Opposite it is C. So the right angle is at C.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Sides with roots",
+      "text": "The sides are √20, √30 and √50. Their squares are 20, 30 and 50. 20 + 30 = 50, so it is a right triangle.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Is the corner square?",
+      "text": "You build a shelf. From one corner, the sides are 90 and 400 centimeters long. For a right angle, the diagonal must be 410 centimeters. If it is shorter, the angle is less than 90°. If it is longer, the angle is greater than 90°.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Two triangles",
+      "text": "First find the side that both triangles share. Then test the second triangle with the squares of its three sides.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Find the area from three sides",
+      "text": "The sides of a triangle are 11, 60 and 61 centimeters. How large is its area?\n1. Is there a right angle? 11² + 60² = 121 + 3,600 = 3,721, and 61² = 3,721. Yes!\n2. So 11 and 60 are the legs. One is the base, and the other one is the height.\n3. 11 × 60 ÷ 2 = 330.\nThe area is **330** square centimeters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not compare the sides themselves. 9 + 40 is greater than 41 in every case. Compare the squares.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Did you take the longest side alone? Its square must be equal to the sum of the other two.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- a² + b² = c²: right triangle.\n- The right angle is opposite the longest side.\n- No equality: no right angle.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -210,11 +297,98 @@
     "intro": [
       {
         "heading": "The theorem backward",
-        "text": "Every right triangle has a² + b² = c². It also works the other way, and this is called the converse: if the squares of the two shorter sides add up to the square of the longest side, the triangle has a right angle, opposite the longest side. If the sums are not equal, there is no right angle. If the longest side is too long, the angle opposite it is greater than 90°. If it is too short, the angle is less than 90°. Always compare squares, not sides."
+        "text": "Every right triangle has a² + b² = c². It also works the other way, and this is called the **converse**: if a² + b² = c², the triangle has a right angle. It lies opposite the longest side."
       },
       {
-        "heading": "Example",
-        "text": "The sides are 44, 117 and 125. 44² = 1,936 and 117² = 13,689. Together they are 15,625, and 125² is **15,625**, too. It is a right triangle."
+        "heading": "Example 1: Yes",
+        "text": "The sides are 9, 40 and 41. The longest one is 41. 9² + 40² = 81 + 1,600 = 1,681, and 41² = 1,681. It is a right triangle.",
+        "kind": "example",
+        "pic": {
+          "kind": "angs",
+          "p": [
+            [
+              0,
+              0
+            ],
+            [
+              40,
+              0
+            ],
+            [
+              0,
+              9
+            ]
+          ],
+          "seg": [
+            [
+              0,
+              1,
+              "40"
+            ],
+            [
+              0,
+              2,
+              "9"
+            ],
+            [
+              1,
+              2,
+              "41"
+            ]
+          ],
+          "rt": [
+            [
+              0,
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Example 2: No",
+        "text": "The sides are 10, 40 and 41. 100 + 1,600 = 1,700, but 41² = 1,681. It has no right angle.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: Where is the right angle?",
+        "text": "In triangle ABC, AB = 41, BC = 9 and AC = 40. The longest side is AB. Opposite it is C. So the right angle is at C.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: Sides with roots",
+        "text": "The sides are √20, √30 and √50. Their squares are 20, 30 and 50. 20 + 30 = 50, so it is a right triangle.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: Is the corner square?",
+        "text": "You build a shelf. From one corner, the sides are 18 and 80 inches long. For a right angle, the diagonal must be 82 inches. If it is shorter, the angle is less than 90°. If it is longer, the angle is greater than 90°.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 6: Two triangles",
+        "text": "First find the side that both triangles share. Then test the second triangle with the squares of its three sides.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 7: Find the area from three sides",
+        "text": "The sides of a triangle are 16, 63 and 65 inches. How large is its area?\n1. Is there a right angle? 16² + 63² = 256 + 3,969 = 4,225, and 65² = 4,225. Yes!\n2. So 16 and 63 are the legs. One is the base, and the other one is the height.\n3. 16 × 63 ÷ 2 = 504.\nThe area is **504** square inches.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "Do not compare the sides themselves. 9 + 40 is greater than 41 in every case. Compare the squares.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Did you take the longest side alone? Its square must be equal to the sum of the other two.",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- a² + b² = c²: right triangle.\n- The right angle is opposite the longest side.\n- No equality: no right angle.",
+        "kind": "sum"
       }
     ],
     "sets": [

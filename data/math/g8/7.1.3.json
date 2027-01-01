@@ -7,11 +7,112 @@
   "intro": [
     {
       "heading": "Which side is missing?",
-      "text": "Look for the right angle first. The side opposite it is the hypotenuse, and its square stands alone: a² + b² = c². In triangle KLM with the right angle at L, the hypotenuse is KM, the side without L. If the hypotenuse is missing, add the squares of the legs. If a leg is missing, subtract its partner's square from the square of the hypotenuse. Some figures have two right triangles with one side in common. Find that side first, then use it again."
+      "text": "Before you calculate, ask: is the missing side a leg or the hypotenuse? Look for the right angle. The side opposite it is the hypotenuse."
     },
     {
-      "heading": "Example",
-      "text": "The right angle is at L, LM = 207 and KM = 305. KM is the hypotenuse, so KL² = 93,025 − 42,849 = 50,176, and KL is **224**."
+      "heading": "Example 1: A triangle with letters",
+      "text": "In triangle ABC, the angle at B is 90°. AB = 9 and BC = 40. AC does not touch B, so it is the hypotenuse. 81 + 1,600 = 1,681, so AC = 41.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: The same triangle, another question",
+      "text": "AC = 41 and AB = 9 are known. BC touches the right angle, so it is a leg. 1,681 − 81 = 1,600, so BC = 40.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Two possible lengths",
+      "text": "A right triangle has sides of 20 and 30. The third side can be the hypotenuse: √1,300. But 30 can also be the hypotenuse. Then the third side is √500.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A height in a triangle",
+      "text": "In the picture, AD is a height. It makes two right triangles. AB = 61 and AD = 60, so BD = 11. AC = 109 and AD = 60, so DC = 91. BC is 11 + 91 = 102.",
+      "kind": "example",
+      "pic": {
+        "kind": "angs",
+        "p": [
+          [
+            0,
+            60
+          ],
+          [
+            -11,
+            0
+          ],
+          [
+            91,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "seg": [
+          [
+            0,
+            1,
+            "61"
+          ],
+          [
+            0,
+            2,
+            "109"
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            3,
+            "60"
+          ]
+        ],
+        "rt": [
+          [
+            3,
+            0,
+            2
+          ]
+        ],
+        "n": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
+      }
+    },
+    {
+      "heading": "Example 5: From one side to the other",
+      "text": "AB and BD are known, and you look for AC. First find AD in the left triangle. Then use AD and DC in the right one.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A ratio",
+      "text": "The legs are 9x and 40x. 81x² + 1,600x² = 1,681x². So the hypotenuse is 41x. If it is 164, x is 4, and the legs are 36 and 160.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Start with the area",
+      "text": "AD is a height of triangle ABC, and D lies on BC. AD = 60, AB = 61, and the area is 3,060. How long is AC?\n1. The area is BC × AD ÷ 2. So BC = 2 × 3,060 ÷ 60 = 102.\n2. In the left triangle: 61² − 60² = 3,721 − 3,600 = 121, so BD = 11.\n3. DC = 102 − 11 = 91.\n4. In the right triangle: 60² + 91² = 3,600 + 8,281 = 11,881, and √11,881 = 109.\nAC is **109**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The hypotenuse is not always drawn as the slanted side, or as the lowest one. Only the right angle tells you.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "The hypotenuse must be the longest of the three sides.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Opposite the right angle: hypotenuse, add the squares.\n- At the right angle: leg, subtract the squares.\n- Two triangles: first find the side they share.",
+      "kind": "sum"
     }
   ],
   "sets": [

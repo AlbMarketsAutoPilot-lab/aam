@@ -6,7 +6,7 @@ import { clean, type Cn, type Maker, su, xn, xt } from "./build";
 import { cm, D, half, M, nb, NB, type R, re, u, X } from "./shared";
 import { ln, rf, z } from "./t02";
 import { pt, Z, Zp } from "./t05";
-import { all8, alp, angs, corn, di, f2, goes, L3, long, mi, ms, type Mv, nums, plane, pQ, rel, RL, ro, shape, TO, tr, TRI, trv, twoE } from "./t06";
+import { all8, alp, angs, corn, f2, goes, L3, long, mi, ms, type Mv, nums, plane, pQ, rel, RL, ro, shape, TO, TRI, trv, twoE } from "./t06";
 
 type XY = [number, number];
 const INT = { int: true } as const, SI = { int: true, below: true } as const, DEG = { int: true, f: (v: number) => `${v}°`, ok: (v: number) => v > 0 && v < 180 } as const, PC = { int: true, f: (v: number) => `${v}%` } as const;
@@ -89,7 +89,7 @@ const de: Maker = (r) => {
   const { a, b } = re(() => { const a = z(r, 1, 9), b = z(r, 1, 9); return abs(a - b) > 1 && a + b ? { a, b } : undefined; }), h = half(r), v = 2 * (b - a), T0 = (n: number) => `Translation ${h ? long(n, 0) : long(0, n)}`, l = h ? "x" : "y", s = a < b ? a - 1 : a + 1, s1 = 2 * a - s, s2 = 2 * b - s1, q = (n: number) => pt(h ? [n, 0] : [0, n]);
   return xt(r, `A figure is reflected across the line ${l} = ${Z(a)}, and then its image is reflected across the line ${l} = ${Z(b)}. Which one move does the same?`, T0(v), ([
     [T0(-v), `The direction is wrong: it goes from the first line to the second one.`], [T0(b - a), "That is the distance of the two lines. The figure moves two times as far."], [T0(a + b), `The distance of the lines is the difference of ${Z(a)} and ${Z(b)}, not their sum.`], [`Reflection across the line ${l} = ${Z((a + b) / 2)}`, "Two flips turn the letters back to the first direction. So it is no reflection."], ["Rotation of 180° about the origin", "Both lines run in the same direction, so nothing turns."], [T0(2 * b), `The first line is not ${l} = 0. Use the distance of the two lines.`],
-  ] as [string, string][]).filter(([t]) => t !== T0(v)), `Test a point: ${q(s)} goes to ${q(s1)}, and then to ${q(s2)}. The figure moves two times the distance of the lines, and that is ${un(abs(v))}.`);
+  ] as [string, string][]).filter(([t]) => t !== T0(v) && !/\.5$/.test(t)), `Test a point: ${q(s)} goes to ${q(s1)}, and then to ${q(s2)}. The figure moves two times the distance of the lines, and that is ${un(abs(v))}.`);
 };
 /** 6.4.2: find the second move, then use both. */
 const ch: Maker = (r) => re(() => {
@@ -110,7 +110,7 @@ const NM: [string, string][] = [["ABC", "DEF"], ["ABC", "KLM"], ["KLM", "PQR"], 
 const co: Maker = (r) => {
   const [n, k] = pick(r, NM), { a, x, p, q, t, b, c } = re(() => { const a = int(r, 8, 40), x = int(r, 4, 15), p = int(r, 2, 4), q = z(r, 1, 9), t = z(r, 1, 12), b = p * x + q, c = x + t; return b > 4 && c > 4 && b + c > a + 1 && a + b > c + 1 && a + c > b + 1 && new Set([a, b, c, x]).size === 4 ? { a, x, p, q, t, b, c } : undefined; }), P = a + b + c, f = half(r), v = f ? b : c, E = [pmx(`${p}x`, q), pmx("x", t)], S = q + t;
   return xn(r, `Triangles ${n} and ${k} are congruent, in this order. ${n.slice(0, 2)} = ${a}, ${k.slice(1)} = ${E[0]} and ${k[0]}${k[2]} = ${E[1]}. The perimeter of ${n} is ${P}. How long is ${f ? n.slice(1) : n[0] + n[2]}?`, v, [
-    [x, `That is x. Put it into ${E[f ? 0 : 1]}.`], [f ? c : b, `That is ${f ? n[0] + n[2] : n.slice(1)}. Look at the order of the letters.`], [(P - a) / 2, "The two other sides are not equal."], [P - a, "That is the sum of two sides."], [f ? b - 2 * q : c - 2 * t, `${E[f ? 0 : 1]}: watch the sign.`], [f ? p * x : x, `The ${abs(f ? q : t)} is missing.`],
+    [x, `That is x. Put it into ${E[f ? 0 : 1]}.`], [f ? c : b, `That is ${f ? n[0] + n[2] : n.slice(1)}. Look at the order of the letters.`], [(P - a) / 2, "The two other sides are not equal."], [P - a, "That is the sum of two sides."], [f ? b - 2 * q : c - 2 * t, `Watch the sign in ${E[f ? 0 : 1]}.`], [f ? p * x : x, `The ${abs(f ? q : t)} is missing.`],
   ], `${k.slice(0, 2)} is ${a}, too. So ${a} + ${E[0]} + ${E[1]} = ${P}, which means ${nb(`${p + 1}x${a + S ? ` ${sgn(a + S)}` : ""}`)} = ${P} and x = ${x}. ${f ? n.slice(1) : n[0] + n[2]} is ${f ? `${p} ${X} ${x} ${sgn(q)}` : `${x} ${sgn(t)}`} = ${v}.`, INT);
 };
 /** 6.6.1: a dilation from a corner of the figure. */
@@ -131,8 +131,8 @@ const dc: Maker = (r) => {
 const df: Maker = (r) => {
   const U = pick(r, [su("{centimeters|inches}"), su("{meters|feet}")]), { a, b, n, d } = re(() => { const [n, d] = pick(r, [[2, 1], [3, 1], [4, 1], [5, 1], [3, 2], [5, 2], [7, 2], [4, 3], [5, 3], [1, 2], [1, 3], [2, 3], [3, 4], [2, 5], [3, 5]] as XY[]), a = d * int(r, 2, u(12, 9)), b = d * int(r, 2, u(15, 11)); return a < b && a >= u(4, 3) && b <= u(60, 40) && a * b * n * n <= 9999 * d * d && (a * n) / d >= 2 ? { a, b, n, d } : undefined; }), A = a * b, B = (A * n * n) / (d * d), f: R = [n, d];
   return xt(r, `A rectangle is ${b} ${U} long and ${a} ${U} wide. It is dilated, and the image has an area of ${cm(B)} square ${U}. What is the scale factor?`, rf(f), ([
-    [[n * n, d * d], "That is the quotient of the areas. Length and width both grow with the factor."], [[d, n], "That is the way back. Divide the image by the figure."], [[n * n, 2 * d * d], "Do not take half of the quotient. Which number times itself gives it?"], [[B, 2 * (a + b)], "Divide the area by the area, not by the perimeter."], [[d * d, n * n], "Divide the image by the figure. Then find the number that gives it, times itself."], [[n + d, d], `Test it: then the area is not ${cm(B)}.`], [[2 * n, d], `Test it: then the area is not ${cm(B)}.`],
-  ] as [XY, string][]).filter(([[p, q]]) => p * d !== n * q && p / q < 100 && (p % q === 0 || q < 100)).map(([q, t]): [string, string] => [rf(red(q)), t]), `The first area is ${b} ${X} ${a} = ${cm(A)}. ${cm(B)} ${D} ${cm(A)} = ${rf(red([n * n, d * d]))}. Length and width both grow with the factor, and ${d === 1 ? `${n} ${X} ${n} = ${n * n}` : `${rf(f)} ${X} ${rf(f)} = ${rf([n * n, d * d])}`}.`);
+    [[n * n, d * d], "That is the quotient of the areas. Length and width are both multiplied by the factor."], [[d, n], "That is the way back. Divide the image by the figure."], [[n * n, 2 * d * d], "Do not take half of the quotient. Which number times itself gives it?"], [[B, 2 * (a + b)], "Divide the area by the area, not by the perimeter."], [[d * d, n * n], "Divide the image by the figure. Then find the number that gives it, times itself."], [[n + d, d], `Test it: then the area is not ${cm(B)}.`], [[2 * n, d], `Test it: then the area is not ${cm(B)}.`],
+  ] as [XY, string][]).filter(([[p, q]]) => p * d !== n * q && p / q < 100 && (p % q === 0 || (q < 100 && p < 200))).map(([q, t]): [string, string] => [rf(red(q)), t]), `The first area is ${b} ${X} ${a} = ${cm(A)}. ${cm(B)} ${D} ${cm(A)} = ${rf(red([n * n, d * d]))}. Length and width are both multiplied by the factor, and ${d === 1 ? `${n} ${X} ${n} = ${n * n}` : `${rf(f)} ${X} ${rf(f)} = ${rf([n * n, d * d])}`}.`);
 };
 const red = ([a, b]: XY): R => { const g = (x: number, y: number): number => (y ? g(y, x % y) : x), k = g(a, b); return [a / k, b / k]; };
 /** 6.6.4: the point that stays. */
@@ -144,14 +144,14 @@ const dw: Maker = (r) => re(() => {
 });
 /** 6.6.5: the third setting of a copier. */
 const dk: Maker = (r) => {
-  const U = su("{centimeters|inches}"), { l, a, b, c, v } = re(() => { const l = int(r, u(4, 4), u(25, 15)) * u(4, 2), p = pick(r, [50, 60, 70, 75, 80, 90, 110, 120, 125, 140, 150]), q = pick(r, [50, 60, 70, 75, 80, 90, 110, 120, 125, 140, 150]), b = (l * p) / 100, c = (b * q) / 100, v = pick(r, [40, 50, 60, 70, 75, 80, 90, 110, 120, 125, 130, 140, 150, 160, 175, 200]), e = (c * v) / 100; return p !== q && [b, c, e].every(W) && e !== l && e !== c && e !== b && e >= 3 && e <= u(160, 60) && v !== (100 * e) / l ? { l, a: [p, q], b, c, v } : undefined; }), e = clean((c * v) / 100);
+  const U = su("{centimeters|inches}"), { l, a, b, c, v } = re(() => { const l = int(r, 4, 15) * u(4, 2), p = pick(r, [50, 60, 70, 75, 80, 90, 110, 120, 125, 140, 150]), q = pick(r, [50, 60, 70, 75, 80, 90, 110, 120, 125, 140, 150]), b = (l * p) / 100, c = (b * q) / 100, v = pick(r, [40, 50, 60, 70, 75, 80, 90, 110, 120, 125, 130, 140, 150, 160, 175, 200]), e = (c * v) / 100; return p !== q && [b, c, e].every(W) && e !== l && e !== c && e !== b && e >= 3 && e <= u(100, 40) && v !== (100 * e) / l ? { l, a: [p, q], b, c, v } : undefined; }), e = clean((c * v) / 100);
   return xn(r, `A line of ${l} ${U} is copied at ${a[0]}%. This copy is copied at ${a[1]}%. A third copy should show the line ${e} ${U} long. To what percent must you set the copier for it?`, v, [
     [(100 * e) / l, `That compares with the first drawing, not with the second copy of ${c} ${U}.`], [(100 * e) / b, `That compares with the first copy, not with the second one of ${c} ${U}.`], [(100 * c) / e, "That is the way back: divide the image by the figure."], [100 + e - c, `The ${abs(e - c)} ${U} are a difference, not percents.`], [300 - a[0] - a[1], "Percents of different lengths cannot be added."], [v + 10, `${c} ${U} at ${v + 10}% are not ${e} ${U}.`], [v - 10, `${c} ${U} at ${v - 10}% are not ${e} ${U}.`],
   ], `The first copy shows ${clean(b)} ${U}, and the second one ${clean(c)} ${U}. ${e} ${D} ${clean(c)} = ${v / 100}, and that is ${v}%.`, { ...PC, ok: (w) => w > 0 && w < 500 });
 };
 /** 6.7.1: a similar rectangle from its perimeter. */
 const sj: Maker = (r) => {
-  const { a, b, n, d } = re(() => { const [n, d] = pick(r, [[2, 1], [3, 1], [4, 1], [3, 2], [5, 2], [4, 3], [5, 3], [1, 2], [2, 3], [3, 4]] as XY[]), a = d * int(r, 2, 9), b = d * int(r, 2, 12); return a < b && a > 3 && (b * n) / d <= 60 && (a * n) / d > 2 ? { a, b, n, d } : undefined; }), k = n / d, A = clean(a * k), B = clean(b * k), P = 2 * (A + B), p = 2 * (a + b), S = (x: number, y: number) => `${x} by ${y}`, e = (P - p) / 4;
+  const { a, b, n, d } = re(() => { const [n, d] = pick(r, [[2, 1], [3, 1], [4, 1], [3, 2], [5, 2], [4, 3], [5, 3], [1, 2], [2, 3], [3, 4]] as XY[]), a = d * int(r, 2, 9), b = d * int(r, 2, 12); return a < b && a > 3 && (b * n) / d <= 60 && (a * n) / d > 3 && a > 3 ? { a, b, n, d } : undefined; }), k = n / d, A = clean(a * k), B = clean(b * k), P = 2 * (A + B), p = 2 * (a + b), S = (x: number, y: number) => `${x} by ${y}`, e = (P - p) / 4;
   return xt(r, `A rectangle is ${a} by ${b}. A similar rectangle has a perimeter of ${P}. What are its sides?`, S(A, B), ([
     [a + e, b + e, `The perimeter fits, but both sides only got ${abs(e)} ${e > 0 ? "longer" : "shorter"}. Multiply by one factor.`], [2 * A, 2 * B, `Its perimeter is ${2 * P}. A perimeter has two lengths and two widths.`], [a, P / 2 - a, "The perimeter fits, but only one side has changed."], [P / 2 - b, b, "The perimeter fits, but only one side has changed."], [A + 1, B - 1, `The perimeter fits, but the two factors are different.`], [A - 1, B + 1, `The perimeter fits, but the two factors are different.`],
   ] as [number, number, string][]).filter(([x, y]) => W(x) && W(y) && x > 0 && y > 0 && x !== y && !(x === A && y === B)).map(([x, y, t]): [string, string] => [S(Math.min(x, y), Math.max(x, y)), t]).filter(([t]) => t !== S(A, B)), `The first perimeter is 2 ${X} (${a} + ${b}) = ${p}. The scale factor is ${P} ${D} ${p} = ${rf([n, d])}. ${rf([n, d])} ${X} ${a} = ${A} and ${rf([n, d])} ${X} ${b} = ${B}.`);
@@ -161,7 +161,7 @@ const sf: Maker = (r) => {
   const U = pick(r, [su("{centimeters|inches}"), su("{meters|feet}")]), { m, n, s, t } = re(() => { const [m, n] = pick(r, [[1, 2], [1, 3], [2, 3], [2, 5], [3, 4], [3, 5], [3, 7], [4, 5], [4, 7], [5, 6], [5, 8]] as XY[]), t = int(r, 2, u(12, 9)), s = int(r, 2 * t + 1, 3 * t - 1); return m * t > 3 && n * s < u(260, 190) ? { m, n, s, t } : undefined; }), big = half(r), v = (big ? n : m) * t, df = (n - m) * t;
   return xn(r, `Two similar triangles have perimeters of ${m * s} and ${n * s} ${U}. The longest side of the larger triangle is ${df} ${U} longer than the longest side of the smaller one. How many ${U} long is the longest side of the ${big ? "larger" : "smaller"} triangle?`, v, [
     [(big ? m : n) * t, `That is the longest side of the ${big ? "smaller" : "larger"} triangle.`], [df, "That is only the difference of the two sides."], [t, `That is one part. The side has ${big ? n : m} parts.`], [(n - m) * s, "That is the difference of the perimeters."], [(big ? n : m) * s / 3, "The three sides of a triangle need not be equal."], [v + t, `That is one part too many: the side has ${big ? n : m} parts.`], [v - t, `That is one part too few: the side has ${big ? n : m} parts.`],
-  ], `${n * s} ${D} ${m * s} = ${rf([n, m])}, so the sides are like ${m} ${m === 1 ? "part" : "parts"} and ${n} parts. The difference is ${n - m === 1 ? "1 part" : `${n - m} parts`}, so one part is ${df} ${D} ${n - m} = ${t}. ${big ? n : m} ${X} ${t} = ${v}.`, INT);
+  ], `${n * s} ${D} ${m * s} = ${rf([n, m])}, so the sides are like ${m} ${m === 1 ? "part" : "parts"} and ${n} parts. The difference is ${n - m === 1 ? "1 part" : `${n - m} parts`}, so one part is ${n - m === 1 ? t : `${df} ${D} ${n - m} = ${t}`}. ${big ? n : m} ${X} ${t} = ${v}.`, INT);
 };
 /** 6.8.1: from angle to angle by their names. */
 const ap: Maker = (r) => {
@@ -220,4 +220,3 @@ const sl: Maker = (r) => {
 };
 
 export const EXTRA6 = { tg, tc, tw, mg, mc, rg, rc, id, rw, de, ch, sg, co, dg, dc, df, dw, dk, sj, sf, ap, am, ax, tm, ts, te, aa, sl };
-void [di, tr];

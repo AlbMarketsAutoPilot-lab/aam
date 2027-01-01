@@ -6,12 +6,109 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Same size, same shape",
-      "text": "Two figures are congruent if slides, flips and turns take one exactly onto the other. Their sides and angles are then equal. It does not matter if a figure is turned or flipped. If one side is longer, or if a rule multiplies the coordinates, the figures are not congruent. The order of the letters tells you what matches: if triangle ABC is congruent to triangle PQR, then A matches P, and side AB matches side PQ. On a grid, count the units of each side."
+      "heading": "Exactly the same size and shape",
+      "text": "Two figures are **congruent** if one fits exactly on the other one. You may slide, flip or turn it. These three moves never change a length or an angle."
     },
     {
-      "heading": "Example",
-      "text": "Triangle XYZ is congruent to triangle KLM. XY = 90 and KL = 2x + 40 match, so 2x + 40 = 90, and **x = 25**."
+      "heading": "Example 1: Turned, but congruent",
+      "text": "In the picture, the second triangle is turned. But its sides have the same lengths. So both triangles are congruent.",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 4,
+        "pts": [],
+        "figs": [
+          {
+            "p": [
+              [
+                -4,
+                0
+              ],
+              [
+                -1,
+                0
+              ],
+              [
+                -4,
+                2
+              ]
+            ],
+            "n": [
+              "A",
+              "B",
+              "C"
+            ]
+          },
+          {
+            "p": [
+              [
+                3,
+                -3
+              ],
+              [
+                3,
+                0
+              ],
+              [
+                1,
+                -3
+              ]
+            ],
+            "n": [
+              "A′",
+              "B′",
+              "C′"
+            ],
+            "c": 1
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: Same shape, other size",
+      "text": "A photo and a smaller copy of it have the same shape, but they are not congruent.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The order of the letters",
+      "text": "\"ABC is congruent to RST\" tells what matches: A and R, B and S, C and T. So AC is as long as RT, and angle B is as large as angle S.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Which rule keeps the size?",
+      "text": "(x + 15, y), (−x, y) and (y, −x) keep every length. (15x, y) does not: it stretches the figure.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Right triangles in the plane",
+      "text": "A(20, 10), B(35, 10), C(35, 50): the legs are 15 and 40 units long. Another right triangle with legs of 40 and 15 units is congruent to it.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: With x",
+      "text": "ABC is congruent to RST. AB = 4x + 7 and RS = 51. They match, so 4x + 7 = 51. Then 4x = 44 and x = 11.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Use the perimeter",
+      "text": "ABC is congruent to RST. AB = 31, ST = 2x + 5, RT = x + 12, and the perimeter of ABC is 102. How long is BC?\n1. RS is as long as AB: 31.\n2. So RST has the sides 31, 2x + 5 and x + 12. Their sum is 3x + 48.\n3. 3x + 48 = 102, so 3x = 54 and x = 18.\n4. BC is as long as ST: 2 × 18 + 5 = **41**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "It does not matter how a figure lies. Only its size and its shape count.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Write both names under each other: ABC and RST. Letters under each other match.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Congruent: same size and same shape.\n- Slides, flips and turns keep figures congruent.\n- The order of the letters shows what matches.",
+      "kind": "sum"
     }
   ],
   "sets": [

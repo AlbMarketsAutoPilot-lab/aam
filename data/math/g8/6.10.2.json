@@ -6,12 +6,113 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Match, divide, multiply",
-      "text": "In similar triangles, matching angles are equal, and matching sides have one scale factor. The letters show what matches. A line parallel to one side cuts off a smaller, similar triangle. Use whole sides: AB is AD + DB. Two lines that cross between parallel lines make similar triangles, too. Shadows work the same way, because the sun shines at one angle for all things. Find the factor with two matching sides, then multiply."
+      "heading": "Lengths in similar triangles",
+      "text": "In similar triangles, matching sides have the same scale factor. Find it with two matching sides that you know. Then multiply."
     },
     {
-      "heading": "Example",
-      "text": "DE is parallel to BC, AD = 50, DB = 100 and DE = 70. AB is 150, 3 times AD, so BC is 3 times DE: **210**."
+      "heading": "Example 1: A line parallel to one side",
+      "text": "In the picture, AD is 14 and DB is 21 centimeters long. So AB is 14 + 21 = 35 centimeters. The factor from ADE to ABC is 35 ÷ 14 = 2.5. If DE is 16 centimeters long, BC is 2.5 × 16 = 40 centimeters.",
+      "kind": "example",
+      "pic": {
+        "kind": "angs",
+        "p": [
+          [
+            2,
+            4
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            1.2,
+            2.4
+          ],
+          [
+            3.6,
+            2.4
+          ]
+        ],
+        "seg": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "labs": [],
+        "n": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E"
+        ],
+        "par": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: Use the whole side",
+      "text": "AD and DB are only parts. The sides of the large triangle are AB and AC.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Shadows",
+      "text": "At the same time of day, the sun makes similar triangles. A pole of 1.5 meters has a shadow of 2 meters. A tower has a shadow of 46 meters. 46 ÷ 2 = 23, so it is 23 × 1.5 = 34.5 meters high.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Two lines that cross",
+      "text": "Between two parallel lines AB and CD, the lines AC and BD cross at O. OA matches OC, and OB matches OD. AB matches CD.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Angles",
+      "text": "KLM is similar to RST. K = 51° and S = 70°. Then L = 70° and M = 180° − 51° − 70° = 59°.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Find a part",
+      "text": "DE is 13, BC is 39, and AD is 11 centimeters long. The factor is 3, so AB is 33 centimeters. DB is 33 − 11 = 22 centimeters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: A lamp and a shadow",
+      "text": "Lena is 1.6 meters tall. She stands 7 meters from a street lamp, and the lamp gives her a shadow of 2 meters. How high is the lamp?\n1. Small triangle: Lena and her shadow. Large triangle: the lamp and the whole way to the end of the shadow.\n2. The whole way is 7 + 2 = 9 meters.\n3. The factor is 9 ÷ 2 = 4.5.\n4. The lamp is 4.5 × 1.6 = **7.2 meters** high.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not divide AD by DB. DB is no side of a triangle that is similar.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Is the side of the larger triangle really longer?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Match the sides, divide, multiply.\n- Use whole sides, not parts.\n- Sun and lamps make similar triangles.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -216,12 +317,113 @@
   "us": {
     "intro": [
       {
-        "heading": "Match, divide, multiply",
-        "text": "In similar triangles, matching angles are equal, and matching sides have one scale factor. The letters show what matches. A line parallel to one side cuts off a smaller, similar triangle. Use whole sides: AB is AD + DB. Two lines that cross between parallel lines make similar triangles, too. Shadows work the same way, because the sun shines at one angle for all things. Find the factor with two matching sides, then multiply."
+        "heading": "Lengths in similar triangles",
+        "text": "In similar triangles, matching sides have the same scale factor. Find it with two matching sides that you know. Then multiply."
       },
       {
-        "heading": "Example",
-        "text": "DE is parallel to BC, AD = 50, DB = 100 and DE = 70. AB is 150, 3 times AD, so BC is 3 times DE: **210**."
+        "heading": "Example 1: A line parallel to one side",
+        "text": "In the picture, AD is 12 and DB is 30 inches long. So AB is 12 + 30 = 42 inches. The factor from ADE to ABC is 42 ÷ 12 = 3.5. If DE is 14 inches long, BC is 3.5 × 14 = 49 inches.",
+        "kind": "example",
+        "pic": {
+          "kind": "angs",
+          "p": [
+            [
+              2,
+              4
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              1.2,
+              2.4
+            ],
+            [
+              3.6,
+              2.4
+            ]
+          ],
+          "seg": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          "labs": [],
+          "n": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "par": [
+            2,
+            3
+          ]
+        }
+      },
+      {
+        "heading": "Example 2: Use the whole side",
+        "text": "AD and DB are only parts. The sides of the large triangle are AB and AC.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: Shadows",
+        "text": "At the same time of day, the sun makes similar triangles. A pole of 5 feet has a shadow of 7 feet. A tower has a shadow of 119 feet. 119 ÷ 7 = 17, so it is 17 × 5 = 85 feet high.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: Two lines that cross",
+        "text": "Between two parallel lines AB and CD, the lines AC and BD cross at O. OA matches OC, and OB matches OD. AB matches CD.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: Angles",
+        "text": "KLM is similar to RST. K = 51° and S = 70°. Then L = 70° and M = 180° − 51° − 70° = 59°.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 6: Find a part",
+        "text": "DE is 13, BC is 52, and AD is 11 inches long. The factor is 4, so AB is 44 inches. DB is 44 − 11 = 33 inches.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 7: A lamp and a shadow",
+        "text": "Lena is 5.2 feet tall. She stands 14 feet from a street lamp, and the lamp gives her a shadow of 5 feet. How high is the lamp?\n1. Small triangle: Lena and her shadow. Large triangle: the lamp and the whole way to the end of the shadow.\n2. The whole way is 14 + 5 = 19 feet.\n3. The factor is 19 ÷ 5 = 3.8.\n4. The lamp is 3.8 × 5.2 = **19.76 feet** high.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "Do not divide AD by DB. DB is no side of a triangle that is similar.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Is the side of the larger triangle really longer?",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Match the sides, divide, multiply.\n- Use whole sides, not parts.\n- Sun and lamps make similar triangles.",
+        "kind": "sum"
       }
     ],
     "sets": [
@@ -360,7 +562,7 @@
           {
             "level": "medium",
             "points": 3,
-            "question": "At noon, a statue of 4 feet casts a shadow of 11 feet, and a building casts one of 77 feet. How high is the building, in feet?",
+            "question": "In the evening, a statue of 4 feet casts a shadow of 11 feet, and a building casts one of 77 feet. How high is the building, in feet?",
             "answer": "28",
             "wrong": [
               {

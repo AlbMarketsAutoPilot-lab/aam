@@ -521,4 +521,4 @@ export const CHAPTERS: GkChapter[] = [
   CH("6.10.1", "aa"), CU("6.10.2", "sl"),
 ];
 // for the extra hard questions
-export { all8, alp, angs, corn, di, f2, goes, L3, long, mi, ms, type Mv, nums, plane, pQ, rel, RL, ro, shape, TO, tr, TRI, trv, twoE };
+export { all8, alp, angs, corn, f2, goes, L3, long, mi, ms, type Mv, nums, plane, pQ, rel, RL, ro, shape, TO, TRI, trv, twoE };

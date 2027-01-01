@@ -7,11 +7,108 @@
   "intro": [
     {
       "heading": "Three angles, 180°",
-      "text": "The three angles of every triangle make 180° together. If you know two, subtract both from 180. A right triangle has one angle of 90°, so its two other angles make 90°. In a triangle with two equal sides, the two angles at the third side are equal. In a picture with several triangles, go from one to the next: angles on a straight line make 180°, and vertical angles are equal."
+      "text": "The three angles of every triangle make **180°** together. So if you know two of them, you can find the third one."
     },
     {
-      "heading": "Example",
-      "text": "A triangle has two angles of 5° and 11°. 180 − 5 − 11 = 164, so the third angle is **164°**."
+      "heading": "Example 1: Two angles are known",
+      "text": "In the picture, the angles are 58° and 39°. 58 + 39 = 97, and 180 − 97 = 83. The third angle is 83°.",
+      "kind": "example",
+      "pic": {
+        "kind": "angs",
+        "p": [
+          [
+            0,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            2,
+            3.2
+          ]
+        ],
+        "seg": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "labs": [
+          [
+            0,
+            1,
+            2,
+            "58°"
+          ],
+          [
+            1,
+            2,
+            0,
+            "39°"
+          ],
+          [
+            2,
+            0,
+            1,
+            "?"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: A right triangle",
+      "text": "One angle is 90°. The other two make 90° together. If one is 28.5°, the other one is 90 − 28.5 = 61.5 degrees.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Two equal sides",
+      "text": "If two sides are equal, the two angles at the third side are equal. The top angle is 100°. So 180 − 100 = 80 is left for two equal angles: 40° each.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: The other way around",
+      "text": "One of the two equal angles is 27°. Then the top angle is 180 − 27 − 27 = 126 degrees.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Two triangles side by side",
+      "text": "A line cuts a triangle into two. At the point where it meets the side, the two angles make 180°. Each of the two smaller triangles also has 180° of its own.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Two triangles at a crossing",
+      "text": "Where two lines cross, the vertical angles are equal. Find this angle in the first triangle, and use it in the second one.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Half of an angle",
+      "text": "In triangle ABC, the sides AB and AC are equal, and angle A is 52°. A line from B cuts angle B into two halves and meets AC at D. How large is angle BDC?\n1. Angles B and C are equal: (180 − 52) ÷ 2 = 64 degrees each.\n2. Half of angle B is 32°.\n3. In triangle BDC, the angles are 32° at B and 64° at C. 180 − 32 − 64 = 84.\nSo angle BDC is **84°**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The equal angles lie opposite the equal sides. They are not at the corner where the equal sides meet.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Add all three angles. Is the sum 180?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- All three angles: 180°.\n- Equal sides: equal angles at the third side.\n- In larger pictures, go from one triangle to the next.",
+      "kind": "sum"
     }
   ],
   "sets": [

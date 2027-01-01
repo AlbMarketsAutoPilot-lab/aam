@@ -7,11 +7,65 @@
   "intro": [
     {
       "heading": "Four thirds of r cubed",
-      "text": "The volume of a sphere is 4/3 × π × r³. Multiply the radius by itself three times first, then multiply by 4, and divide by 3. Halve the diameter if it is given. Half a sphere has the factor 2/3. To find the radius from the volume, divide by π, multiply by 3, divide by 4, and take the cube root. If the radius is twice as long, the volume is 2 × 2 × 2 times as large. Solids with two parts: find each volume, and then add or subtract."
+      "text": "The volume of a **sphere** is 4/3 × π × r³. Multiply the radius by itself three times first: r³ = r × r × r. Then multiply by 4, and divide by 3."
     },
     {
-      "heading": "Example",
-      "text": "The radius is 30. 30³ = 27,000, and 27,000 × 4 = 108,000. 108,000 ÷ 3 = 36,000, so the volume is **36,000π**."
+      "heading": "Example 1: In terms of π",
+      "text": "In the picture, the radius is 30 cm. 30³ = 27,000. 27,000 × 4 = 108,000, and 108,000 ÷ 3 = 36,000. So the volume is 36,000π cm³.",
+      "kind": "example",
+      "pic": {
+        "kind": "rsol",
+        "s": "ball",
+        "r": 30,
+        "t": {
+          "r": "30"
+        }
+      }
+    },
+    {
+      "heading": "Example 2: With 3.14",
+      "text": "36,000 × 3.14 = 113,040 cm³.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: To the nearest tenth",
+      "text": "The radius is 20 cm. 4 × 3.14 × 8,000 = 100,480. 100,480 ÷ 3 is about 33,493.3 cm³.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Half a sphere",
+      "text": "Take half of it, or use the factor 2/3. With a radius of 30 cm, it is 18,000π cm³.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Back to the radius",
+      "text": "The volume is 36,000π cm³. Divide by 4, and multiply by 3: 36,000 ÷ 4 × 3 = 27,000. The number that gives 27,000 as a cube is 30. So r = 30 cm.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Melt a large ball",
+      "text": "A radius 10 times as long makes the volume 10 × 10 × 10 = 1,000 times as large. So one large ball makes 1,000 small ones.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: A hollow ball",
+      "text": "A hollow ball has an outer diameter of 50 cm. Its wall is 15 cm thick. How much material is it?\n1. The outer radius is 50 ÷ 2 = 25 cm. The inner radius is 25 − 15 = 10 cm.\n2. 25³ − 10³ = 15,625 − 1,000 = 14,625.\n3. 14,625 × 4 = 58,500, and 58,500 ÷ 3 = 19,500.\nIt is **19,500π cm³**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "r³ is not 3 × r. And do not mix up the formulas: 4 × π × r² is the surface, 4/3 × π × r³ is the volume.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "The sphere must be smaller than the cube around it, and larger than half of this cube.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Volume of a sphere: 4/3 × π × r³.\n- Half a sphere: 2/3 × π × r³.\n- The radius counts three times.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -166,11 +220,65 @@
     "intro": [
       {
         "heading": "Four thirds of r cubed",
-        "text": "The volume of a sphere is 4/3 × π × r³. Multiply the radius by itself three times first, then multiply by 4, and divide by 3. Halve the diameter if it is given. Half a sphere has the factor 2/3. To find the radius from the volume, divide by π, multiply by 3, divide by 4, and take the cube root. If the radius is twice as long, the volume is 2 × 2 × 2 times as large. Solids with two parts: find each volume, and then add or subtract."
+        "text": "The volume of a **sphere** is 4/3 × π × r³. Multiply the radius by itself three times first: r³ = r × r × r. Then multiply by 4, and divide by 3."
       },
       {
-        "heading": "Example",
-        "text": "The radius is 30. 30³ = 27,000, and 27,000 × 4 = 108,000. 108,000 ÷ 3 = 36,000, so the volume is **36,000π**."
+        "heading": "Example 1: In terms of π",
+        "text": "In the picture, the radius is 30 in. 30³ = 27,000. 27,000 × 4 = 108,000, and 108,000 ÷ 3 = 36,000. So the volume is 36,000π in.³.",
+        "kind": "example",
+        "pic": {
+          "kind": "rsol",
+          "s": "ball",
+          "r": 30,
+          "t": {
+            "r": "30"
+          }
+        }
+      },
+      {
+        "heading": "Example 2: With 3.14",
+        "text": "36,000 × 3.14 = 113,040 in.³.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: To the nearest tenth",
+        "text": "The radius is 20 in. 4 × 3.14 × 8,000 = 100,480. 100,480 ÷ 3 is about 33,493.3 in.³.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: Half a sphere",
+        "text": "Take half of it, or use the factor 2/3. With a radius of 30 in., it is 18,000π in.³.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: Back to the radius",
+        "text": "The volume is 18,432π in.³. Divide by 4, and multiply by 3: 18,432 ÷ 4 × 3 = 13,824. The number that gives 13,824 as a cube is 24. So r = 24 in.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 6: Melt a large ball",
+        "text": "A radius 10 times as long makes the volume 10 × 10 × 10 = 1,000 times as large. So one large ball makes 1,000 small ones.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 7: A hollow ball",
+        "text": "A hollow ball has an outer diameter of 44 in. Its wall is 12 in. thick. How much material is it?\n1. The outer radius is 44 ÷ 2 = 22 in. The inner radius is 22 − 12 = 10 in.\n2. 22³ − 10³ = 10,648 − 1,000 = 9,648.\n3. 9,648 × 4 = 38,592, and 38,592 ÷ 3 = 12,864.\nIt is **12,864π in.³**.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "r³ is not 3 × r. And do not mix up the formulas: 4 × π × r² is the surface, 4/3 × π × r³ is the volume.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "The sphere must be smaller than the cube around it, and larger than half of this cube.",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Volume of a sphere: 4/3 × π × r³.\n- Half a sphere: 2/3 × π × r³.\n- The radius counts three times.",
+        "kind": "sum"
       }
     ],
     "sets": [

@@ -83,7 +83,7 @@ export function checkT7(q0: Question, id: string): boolean | null {
     if (/^A roof|front of a tent/.test(s)) return len(hypot(b, a / 2));
     if (/^A ladder|^A kite|^A tight kite|^A screen has a diagonal|^The diagonal of a screen|zip line/.test(s)) return len(leg(max(a, b), Math.min(a, b)));
     if (/^The lower end of a ladder/.test(s)) return len(leg(b, a));
-    if (/sails|From a harbor|^A wire runs|^A mast|^A drone|^A poster|^A tablecloth|^A screen is|^Find the diagonal of a screen/.test(s)) return len(hypot(a, b));
+    if (/sails|From a harbor|^A wire runs|^A mast|^A drone|^A poster|^A (?:tablecloth|napkin)|^A screen is|^Find the diagonal of a screen/.test(s)) return len(hypot(a, b));
   }
   if (L === "7.4.1") {
     if (Q) { const f = Q.figs!; expect([f.length, f[0].p.length, f[0].n]).toEqual([1, 2, ["A", "B"]]); const [a, b] = f[0].p, k = Q.note ? Number(/^1 space = (\d+) /.exec(Q.note.replace(/ /g, " "))![1]) : (Q.sc ?? 1), d = gap(a, b) * k; return len(/shorter/.test(s) ? (abs(a[0] - b[0]) + abs(a[1] - b[1])) * k - d : d); }

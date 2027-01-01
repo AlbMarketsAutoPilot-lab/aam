@@ -6,12 +6,109 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "From points to a rule",
-      "text": "A rule says what happens to every point (x, y). For a translation, it has the form (x + a, y + b). To find a and b, take one corner and its image: a is the new x minus the old x, and b is the new y minus the old y. A plus sign with x means right, a minus sign means left. A plus sign with y means up, a minus sign means down. The rule of the way back has the opposite signs."
+      "heading": "Write the move as a rule",
+      "text": "A rule tells what happens to every point (x, y). For a translation, the rule adds one number to x and another one to y."
     },
     {
-      "heading": "Example",
-      "text": "P(40, 25) goes to P′(15, 60). x changes by −25, and y changes by 35. The rule is **(x, y) → (x − 25, y + 35)**, 25 units left and 35 units up."
+      "heading": "Example 1: From words to a rule",
+      "text": "14 units right and 15 units down: (x, y) → (x + 14, y − 15).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: From a rule to words",
+      "text": "(x, y) → (x − 16, y + 13): x gets smaller, so it goes 16 units left. y gets greater, so it goes 13 units up.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: From a point and its image",
+      "text": "(20, 30) goes to (5, 45). x: 5 − 20 = −15. y: 45 − 30 = 15. The rule is (x, y) → (x − 15, y + 15). Always take \"image minus point\".",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: From a graph",
+      "text": "In the picture, A(−4, 2) goes to A′(1, −1): 5 right and 3 down. The rule is (x, y) → (x + 5, y − 3). Check it with a second corner.",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 4,
+        "pts": [],
+        "figs": [
+          {
+            "p": [
+              [
+                -4,
+                2
+              ],
+              [
+                -2,
+                1
+              ],
+              [
+                -2,
+                4
+              ]
+            ],
+            "n": [
+              "A",
+              "B",
+              "C"
+            ]
+          },
+          {
+            "p": [
+              [
+                1,
+                -1
+              ],
+              [
+                3,
+                -2
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            "n": [
+              "A′",
+              "B′",
+              "C′"
+            ],
+            "c": 1
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Example 5: Only one direction",
+      "text": "17 units up: (x, y) → (x, y + 17). x stays as it is.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Undo a rule",
+      "text": "(x, y) → (x + 14, y − 15) is undone by (x, y) → (x − 14, y + 15). Change both signs.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: A number is missing",
+      "text": "The rule (x, y) → (x + a, y − 20) takes P(5, 70) to a point of the line y = 2x + 4. What is a?\n1. The y of the image is 70 − 20 = 50.\n2. The image is on the line: 50 = 2x + 4. So 2x = 46 and x = 23.\n3. The x of the image is 5 + a. So 5 + a = 23 and **a = 18**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "x − 16 does not go to the right only because the number 16 is positive. The sign in the rule tells the direction.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put the first point into your rule. Do you get the image?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- x + … is right, x − … is left.\n- y + … is up, y − … is down.\n- To undo a rule, change both signs.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -159,16 +256,16 @@
           "answer": "(x + 12, y + 8)",
           "wrong": [
             {
+              "option": "(x + 12, y − 8)",
+              "text": "That goes down. Up makes y greater. The first move is the translation 12 units left and 8 units down, so the way back is the translation 12 units right and 8 units up."
+            },
+            {
               "option": "(x + 8, y + 12)",
               "text": "The two numbers are switched: left and right belong to x, up and down to y. The first move is the translation 12 units left and 8 units down, so the way back is the translation 12 units right and 8 units up."
             },
             {
-              "option": "(x − 12, y − 8)",
-              "text": "That is the way back. The direction is wrong. The first move is the translation 12 units left and 8 units down, so the way back is the translation 12 units right and 8 units up."
-            },
-            {
-              "option": "(x + 13, y + 8)",
-              "text": "That is one unit too far to the side. The first move is the translation 12 units left and 8 units down, so the way back is the translation 12 units right and 8 units up."
+              "option": "(x − 12, y + 8)",
+              "text": "That goes left. Right makes x greater. The first move is the translation 12 units left and 8 units down, so the way back is the translation 12 units right and 8 units up."
             }
           ],
           "right": "(x + 12, y + 8). The first move is the translation 12 units left and 8 units down, so the way back is the translation 12 units right and 8 units up."
@@ -176,23 +273,23 @@
         {
           "level": "hard",
           "points": 6,
-          "question": "Which pair belongs to the rule (x, y) → (x − 11, y − 5)?",
-          "answer": "(−7, −1) → (−18, −6)",
+          "question": "Which pair belongs to the rule (x, y) → (x − 9, y − 10)?",
+          "answer": "(9, −11) → (0, −21)",
           "wrong": [
             {
-              "option": "(2, −5) → (−9, 0)",
-              "text": "That goes up. Down makes y smaller. (2, −5) goes to (−9, −10). Left changes x: −7 − 11 = −18. Down changes y: −1 − 5 = −6."
+              "option": "(11, 8) → (20, −2)",
+              "text": "That goes right. Left makes x smaller. (11, 8) goes to (2, −2). Left changes x: 9 − 9 = 0. Down changes y: −11 − 10 = −21."
             },
             {
-              "option": "(10, −1) → (21, −6)",
-              "text": "That goes right. Left makes x smaller. (10, −1) goes to (−1, −6). Left changes x: −7 − 11 = −18. Down changes y: −1 − 5 = −6."
+              "option": "(4, 8) → (−5, 18)",
+              "text": "That goes up. Down makes y smaller. (4, 8) goes to (−5, −2). Left changes x: 9 − 9 = 0. Down changes y: −11 − 10 = −21."
             },
             {
-              "option": "(12, −2) → (23, 3)",
-              "text": "That is the way back. The direction is wrong. (12, −2) goes to (1, −7). Left changes x: −7 − 11 = −18. Down changes y: −1 − 5 = −6."
+              "option": "(−6, −8) → (−16, −18)",
+              "text": "That is one unit too far to the side. (−6, −8) goes to (−15, −18). Left changes x: 9 − 9 = 0. Down changes y: −11 − 10 = −21."
             }
           ],
-          "right": "(−7, −1) → (−18, −6). Left changes x: −7 − 11 = −18. Down changes y: −1 − 5 = −6."
+          "right": "(9, −11) → (0, −21). Left changes x: 9 − 9 = 0. Down changes y: −11 − 10 = −21."
         }
       ]
     }

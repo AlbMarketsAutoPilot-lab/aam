@@ -6,12 +6,109 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "One number for both",
-      "text": "A dilation from the origin multiplies both coordinates by the same number k. Its rule is (x, y) → (kx, ky). To find k, divide a coordinate of the image by the same coordinate of the point, and check it with the other one. If only one coordinate is multiplied, or if a number is added, it is no dilation. Two dilations in a row make one dilation: multiply the two scale factors."
+      "heading": "Rules for dilations",
+      "text": "A dilation from the origin has the rule (x, y) → (kx, ky). The same number k stands before x and before y."
     },
     {
-      "heading": "Example",
-      "text": "P(−60, 90) goes to P′(−70, 105). −70 ÷ −60 is 7/6, and 105 ÷ 90 is 7/6, too. The scale factor is **7/6**."
+      "heading": "Example 1: From the factor to the rule",
+      "text": "The scale factor 7 gives (x, y) → (7x, 7y). The scale factor 2/7 gives (x, y) → (2/7 x, 2/7 y).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: From a point to the rule",
+      "text": "(14, −21) goes to (2, −3). 2 ÷ 14 = 1/7 and −3 ÷ (−21) = 1/7. So the rule is (1/7 x, 1/7 y).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: From a graph",
+      "text": "In the picture, A(2, 1) goes to A′(4, 2), and B(0, 2) goes to (0, 4). Both numbers are doubled. So k = 2.",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 4,
+        "pts": [],
+        "figs": [
+          {
+            "p": [
+              [
+                2,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                -1,
+                -1
+              ]
+            ],
+            "n": [
+              "A",
+              "B",
+              "C"
+            ]
+          },
+          {
+            "p": [
+              [
+                4,
+                2
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                -2,
+                -2
+              ]
+            ],
+            "n": [
+              "A′",
+              "B′",
+              "C′"
+            ],
+            "c": 1
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Example 4: These are no dilations",
+      "text": "- (7x, y): only one direction is stretched.\n- (x + 7, y + 7): that is a translation.\n- (7x, 6y): two different factors change the shape.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Two dilations in a row",
+      "text": "First (7x, 7y), then (2/7 x, 2/7 y). Multiply the factors: 7 × 2/7 = 2. One rule does the same: (2x, 2y).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Undo it",
+      "text": "(7x, 7y) is undone by (1/7 x, 1/7 y), because 7 × 1/7 = 1.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: The point that stays",
+      "text": "The rule (x, y) → (7x − 30, 7y + 42) dilates and then slides. Which point stays exactly in its place?\n1. Its x must not change: x = 7x − 30. So 6x = 30 and x = 5.\n2. Its y must not change: y = 7y + 42. So −6y = 42 and y = −7.\n3. Test it: 7 × 5 − 30 = 5 and 7 × (−7) + 42 = −7.\nThe point **(5, −7)** stays. It is the center of this dilation.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Write the factor before both letters, also if it is a fraction.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put a point into the rule. Is the image k times as far from the origin?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- (kx, ky): the same k for both.\n- k greater than 1: larger. k less than 1: smaller.\n- Two in a row: multiply the factors.",
+      "kind": "sum"
     }
   ],
   "sets": [

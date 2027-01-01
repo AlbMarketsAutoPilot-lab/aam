@@ -7,11 +7,176 @@
   "intro": [
     {
       "heading": "Squares on the sides",
-      "text": "In a right triangle, the two sides at the right angle are the legs. The side opposite the right angle is the hypotenuse, the longest side. Draw a square on each side: the two squares on the legs together have the same area as the square on the hypotenuse. So a² + b² = c². To find c, square both legs, add, and take the square root. If the sum is not a square number, leave the root, or round it. Adding only the legs is always wrong."
+      "text": "In a right triangle, the two sides at the right angle are the **legs**. The side opposite the right angle is the **hypotenuse**. It is always the longest side.\nDraw a square on each side. The two smaller squares together are exactly as large as the largest one. That is the **Pythagorean theorem**: a² + b² = c²."
     },
     {
-      "heading": "Example",
-      "text": "The legs are 136 and 273. 136² = 18,496 and 273² = 74,529. Together they are 93,025, and √93,025 is **305**."
+      "heading": "Example 1: Areas of the squares",
+      "text": "In the picture, the two smaller squares have the areas 110 and 150. The square on the hypotenuse has 110 + 150 = 260.",
+      "kind": "example",
+      "pic": {
+        "kind": "afig",
+        "tall": true,
+        "polys": [
+          [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                10.488088481701515,
+                0
+              ],
+              [
+                0,
+                12.24744871391589
+              ]
+            ],
+            2
+          ],
+          [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                10.488088481701515,
+                0
+              ],
+              [
+                10.488088481701515,
+                -10.488088481701515
+              ],
+              [
+                0,
+                -10.488088481701515
+              ]
+            ],
+            0
+          ],
+          [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                12.24744871391589
+              ],
+              [
+                -12.24744871391589,
+                12.24744871391589
+              ],
+              [
+                -12.24744871391589,
+                0
+              ]
+            ],
+            0
+          ],
+          [
+            [
+              [
+                10.488088481701515,
+                0
+              ],
+              [
+                22.735537195617404,
+                10.488088481701515
+              ],
+              [
+                12.24744871391589,
+                22.735537195617404
+              ],
+              [
+                0,
+                12.24744871391589
+              ]
+            ],
+            1
+          ]
+        ],
+        "rt": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              10.488088481701515,
+              0
+            ],
+            [
+              0,
+              12.24744871391589
+            ]
+          ]
+        ],
+        "txt": [
+          [
+            5.244044240850758,
+            -5.244044240850758,
+            "110"
+          ],
+          [
+            -6.123724356957945,
+            6.123724356957945,
+            "150"
+          ],
+          [
+            11.367768597808702,
+            11.367768597808702,
+            "260"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: Find the hypotenuse",
+      "text": "The legs are 9 and 40.\n1. Square both: 9² = 81 and 40² = 1,600.\n2. Add: 81 + 1,600 = 1,681.\n3. Take the square root: √1,681 = 41.\nThe hypotenuse is 41.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Why is it true?",
+      "text": "Put four equal right triangles with the legs a and b into the corners of a large square with the side a + b. A tilted square is left in the middle, and its side is c. Now push the four triangles together in another way: two smaller squares are left, a² and b². The four triangles did not change, so c² = a² + b².",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: The exact length",
+      "text": "The legs are 20 and 30. 400 + 900 = 1,300. This is not a square number. So the exact length is √1,300. To the nearest tenth, it is 36.1.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Two triangles in a row",
+      "text": "The hypotenuse of the first triangle can be a leg of the second one. Legs 9 and 40 give 41. Then 41 and 840 are the legs of the next triangle: 1,681 + 705,600 = 707,281, and the root of this is 841.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Find the mistake",
+      "text": "\"9 + 40 = 49, so c² = 49².\" This adds first, and then squares. But the theorem says: square each leg first, then add.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Use the area",
+      "text": "A right triangle has an area of 2,730 square units. One leg is 60. How long is the hypotenuse?\n1. The area is leg × leg ÷ 2. So both legs multiplied make 2 × 2,730 = 5,460.\n2. The other leg is 5,460 ÷ 60 = 91.\n3. 60² + 91² = 3,600 + 8,281 = 11,881.\n4. √11,881 = 109.\nThe hypotenuse is **109**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not add the legs. The straight way is always shorter than the way around the corner.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "The hypotenuse must be longer than each leg, and shorter than both legs together.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- a² + b² = c², and c is the hypotenuse.\n- Square, add, take the square root.\n- No square number? Then the root is the exact length.",
+      "kind": "sum"
     }
   ],
   "sets": [

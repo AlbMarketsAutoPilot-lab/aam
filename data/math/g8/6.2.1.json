@@ -6,12 +6,109 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Count to the mirror line",
-      "text": "A reflection flips a figure across a line, like a mirror. Every corner and its image are equally far from the line, on its two sides. To draw the image, count the units from a corner straight to the line, and go on by the same number. Across the x-axis, a figure goes up or down, so only y changes its sign. Across the y-axis, it goes left or right, so only x changes its sign. The letters then run around in the other direction."
+      "heading": "A mirror image",
+      "text": "A **reflection** flips a figure over a line, the mirror line. Every corner and its image have the same distance from this line, on its two sides."
     },
     {
-      "heading": "Example",
-      "text": "Corner A(20, 35) is 35 units above the x-axis. Its image lies 35 units below it: **A′(20, −35)**."
+      "heading": "Example 1: Across the y-axis",
+      "text": "In the picture, A(−4, 1) is 4 units to the left of the y-axis. Its image is 4 units to the right: A′(4, 1). Left and right change, so x changes its sign.",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 4,
+        "pts": [],
+        "figs": [
+          {
+            "p": [
+              [
+                -4,
+                1
+              ],
+              [
+                -1,
+                1
+              ],
+              [
+                -2,
+                3
+              ]
+            ],
+            "n": [
+              "A",
+              "B",
+              "C"
+            ]
+          },
+          {
+            "p": [
+              [
+                4,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                3
+              ]
+            ],
+            "n": [
+              "A′",
+              "B′",
+              "C′"
+            ],
+            "c": 1
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: Across the x-axis",
+      "text": "(−4, 1) is 1 unit above the x-axis. Its image is 1 unit below: (−4, −1). Up and down change, so y changes its sign.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A corner on the mirror line",
+      "text": "(0, 3) lies on the y-axis. When you reflect it across the y-axis, it stays where it is.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: The letters run around the other way",
+      "text": "ABC runs around in one direction. In the mirror image, A′B′C′ runs around in the other direction. That is how you know a reflection.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Which axis was it?",
+      "text": "A(−4, 1) goes to (−4, −1). Only y has changed its sign. So it was the x-axis. Then every other corner changes the sign of its y, too.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Fold the paper",
+      "text": "Fold along the mirror line. The figure and its image must lie exactly on top of each other.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: A triangle from two reflections",
+      "text": "P(−6, 7) is reflected across the x-axis to P′ and across the y-axis to P″. What is the area of the triangle P P′ P″?\n1. P′ is (−6, −7), and P″ is (6, 7).\n2. From P to P′ it is 14 units down. From P to P″ it is 12 units to the right.\n3. These two sides make a right angle.\n4. The area is 14 × 12 ÷ 2 = **84 square units**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "\"Across the x-axis\" changes y, not x. Think of the picture: the x-axis is like the surface of a lake.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Is the image on the other side of the mirror line, and just as far away?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Across the x-axis: y changes its sign.\n- Across the y-axis: x changes its sign.\n- The size and the shape stay the same.",
+      "kind": "sum"
     }
   ],
   "sets": [

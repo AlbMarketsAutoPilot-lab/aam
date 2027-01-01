@@ -6,12 +6,125 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Why always 180°?",
-      "text": "Draw a line through the top corner, parallel to the bottom side. At the top there are now three angles in a row. They make a straight line: 180°. The outer two are equal to the two angles at the bottom, as they are alternate interior angles. So the three angles of the triangle make 180°, too. With x, add all three expressions and set the sum equal to 180. With a ratio, add the parts and divide 180 by their number."
+      "heading": "Why is it always 180°?",
+      "text": "Draw a triangle. Then draw a line through its top corner, parallel to the bottom side. Now you can see why the three angles make 180°."
     },
     {
-      "heading": "Example",
-      "text": "The angles are x, 2x and 87x. Together that is 90x = 180, so x = 2. The greatest angle is 87 × 2, that is **174°**."
+      "heading": "Example 1: The proof",
+      "text": "At the top, there are three angles in a row: 1, 2 and 3. They make a straight line, 180°. Angle 1 equals the angle at the bottom left, as they are alternate interior angles. Angle 3 equals the one at the bottom right. So the three angles of the triangle make 180°, too.",
+      "kind": "example",
+      "pic": {
+        "kind": "angs",
+        "p": [
+          [
+            0,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            -1,
+            3
+          ],
+          [
+            6.5,
+            3
+          ]
+        ],
+        "seg": [
+          [
+            3,
+            4
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "labs": [
+          [
+            2,
+            3,
+            0,
+            "1"
+          ],
+          [
+            2,
+            0,
+            1,
+            "2"
+          ],
+          [
+            2,
+            1,
+            4,
+            "3"
+          ]
+        ],
+        "par": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: Can it be a triangle?",
+      "text": "51°, 61° and 68°: 51 + 61 + 68 = 180. Yes. 51°, 61° and 78° make 190°. No.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Angles with x",
+      "text": "The angles are 2x, 3x + 10 and 5x − 30 degrees. Together: 10x − 20 = 180. So 10x = 200 and x = 20. The angles are 40°, 70° and 70°.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A ratio",
+      "text": "The angles have the ratio 1:3:6. That makes 10 parts. 180 ÷ 10 = 18. So the angles are 18°, 54° and 108°.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: From words",
+      "text": "Angle B is twice angle A, and angle C is 20° greater than angle A. x + 2x + x + 20 = 180. So 4x = 160 and x = 40. The angles are 40°, 80° and 60°.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Which angle is asked?",
+      "text": "\"The greatest angle\" is not always the one with the most x. Calculate all three, and then compare.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Two sums",
+      "text": "In triangle ABC, angles A and B make 131° together, and angles B and C make 97°. How large is angle B?\n1. All three make 180°. So angle C is 180 − 131 = 49 degrees.\n2. Angle B is 97 − 49 = 48 degrees.\n3. Another way: 131 + 97 = 228 counts B twice. 228 − 180 = 48.\nAngle B is **48°**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A large triangle does not have a larger sum than a small one. It is 180° for all of them.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Find all three angles, and add them.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- The sum is 180° for every triangle.\n- With x: add all three expressions.\n- With a ratio: add the parts, then divide 180.",
+      "kind": "sum"
     }
   ],
   "sets": [

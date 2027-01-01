@@ -6,12 +6,109 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Slide every corner",
-      "text": "A translation slides a figure. It does not turn, and its size stays the same. Move every corner the same number of units: first left or right, then up or down. Then connect the new corners. The image of A is called A′ (say: A prime). In the pictures, the figure is blue, and its image is orange. In a rule, look at the signs: x + a goes right, x − a goes left, y + b goes up, and y − b goes down. To find the first figure again, slide back the other way."
+      "heading": "Slide a figure",
+      "text": "A **translation** slides a figure. It does not turn, flip or change its size. Every corner goes the same way: so many units left or right, and so many up or down."
     },
     {
-      "heading": "Example",
-      "text": "The rule (x, y) → (x − 20, y + 30) slides every corner 20 units left and 30 units up. Corner A(50, 10) goes to **A′(30, 40)**."
+      "heading": "Example 1: Move every corner",
+      "text": "In the picture, ABC goes 4 units right and 2 units up. A(−4, −1) goes to A′(0, 1). B and C go exactly the same way. The image is written A′B′C′: you say \"A prime\".",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 4,
+        "pts": [],
+        "figs": [
+          {
+            "p": [
+              [
+                -4,
+                -1
+              ],
+              [
+                -2,
+                -1
+              ],
+              [
+                -3,
+                1
+              ]
+            ],
+            "n": [
+              "A",
+              "B",
+              "C"
+            ]
+          },
+          {
+            "p": [
+              [
+                0,
+                1
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            "n": [
+              "A′",
+              "B′",
+              "C′"
+            ],
+            "c": 1
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: x and y",
+      "text": "- Right: x gets greater. Left: x gets smaller.\n- Up: y gets greater. Down: y gets smaller.\nFrom (−4, −1), 4 right and 2 up means: −4 + 4 = 0 and −1 + 2 = 1.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Count from the corner",
+      "text": "Count the spaces between the points, not the lines that you touch. Put your finger on the corner. The first step ends on the next line of the grid.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Go back",
+      "text": "An image was made by 4 right and 2 up. Where was the corner before? Go 4 left and 2 down. The way back uses the opposite directions.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Find a wrong corner",
+      "text": "Check the move of each corner. If three corners went 4 right and 2 up, but one went 4 right and 1 up, this one is drawn wrong.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: The shape stays",
+      "text": "Lay the image on the figure: they fit exactly. All sides and all angles stay as they are.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: One corner lands on another one",
+      "text": "Slide the blue triangle so that A lands exactly where C was. A is (−4, −1), and C is (−3, 1). Where does B land?\n1. From A to C it is 1 right and 2 up.\n2. Every corner goes this way.\n3. B(−2, −1) goes to (−2 + 1, −1 + 2), and that is **(−1, 1)**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not mix up the numbers: \"4 right, 2 up\" is not \"2 right, 4 up\".",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Look at two corners. Did both go the same way?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Every corner moves in the same way.\n- Left and right change x, up and down change y.\n- The way back has the opposite directions.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -567,16 +664,16 @@
           "answer": "(5, 2)",
           "wrong": [
             {
-              "option": "(3, 4)",
-              "text": "The two numbers are switched: left and right belong to x, up and down to y. Go back: move 4 right and 2 up. Right changes x: 1 + 4 = 5. Up changes y: 0 + 2 = 2."
-            },
-            {
               "option": "(5, −2)",
               "text": "That goes down. Up makes y greater. Go back: move 4 right and 2 up. Right changes x: 1 + 4 = 5. Up changes y: 0 + 2 = 2."
             },
             {
               "option": "(−3, −2)",
               "text": "That is the same move once more. Go back instead. Go back: move 4 right and 2 up. Right changes x: 1 + 4 = 5. Up changes y: 0 + 2 = 2."
+            },
+            {
+              "option": "(6, 2)",
+              "text": "That is one unit too far to the side. Go back: move 4 right and 2 up. Right changes x: 1 + 4 = 5. Up changes y: 0 + 2 = 2."
             }
           ],
           "right": "(5, 2). Go back: move 4 right and 2 up. Right changes x: 1 + 4 = 5. Up changes y: 0 + 2 = 2.",
@@ -614,23 +711,23 @@
         {
           "level": "hard",
           "points": 6,
-          "question": "Move EFGH 2 left and 2 up. Which corner is drawn wrong?",
-          "answer": "G′",
+          "question": "Move ABCD 2 left and 2 up. Which corner is drawn wrong?",
+          "answer": "D′",
           "wrong": [
             {
-              "option": "E′",
-              "text": "E′ is right: (3, 1) goes to (1, 3). G(1, 0) goes to (−1, 2), but G′ is drawn at (0, 2)."
+              "option": "A′",
+              "text": "A′ is right: (5, −3) goes to (3, −1). D(5, −1) goes to (3, 1), but D′ is drawn at (3, 2)."
             },
             {
-              "option": "F′",
-              "text": "F′ is right: (1, 1) goes to (−1, 3). G(1, 0) goes to (−1, 2), but G′ is drawn at (0, 2)."
+              "option": "B′",
+              "text": "B′ is right: (4, −2) goes to (2, 0). D(5, −1) goes to (3, 1), but D′ is drawn at (3, 2)."
             },
             {
-              "option": "H′",
-              "text": "H′ is right: (4, 0) goes to (2, 2). G(1, 0) goes to (−1, 2), but G′ is drawn at (0, 2)."
+              "option": "C′",
+              "text": "C′ is right: (4, −1) goes to (2, 1). D(5, −1) goes to (3, 1), but D′ is drawn at (3, 2)."
             }
           ],
-          "right": "G′. G(1, 0) goes to (−1, 2), but G′ is drawn at (0, 2).",
+          "right": "D′. D(5, −1) goes to (3, 1), but D′ is drawn at (3, 2).",
           "pic": {
             "kind": "quad4",
             "x": 5,
@@ -640,53 +737,53 @@
               {
                 "p": [
                   [
-                    3,
-                    1
-                  ],
-                  [
-                    1,
-                    1
-                  ],
-                  [
-                    1,
-                    0
+                    5,
+                    -3
                   ],
                   [
                     4,
-                    0
+                    -2
+                  ],
+                  [
+                    4,
+                    -1
+                  ],
+                  [
+                    5,
+                    -1
                   ]
                 ],
                 "n": [
-                  "E",
-                  "F",
-                  "G",
-                  "H"
+                  "A",
+                  "B",
+                  "C",
+                  "D"
                 ]
               },
               {
                 "p": [
                   [
-                    1,
-                    3
-                  ],
-                  [
-                    -1,
-                    3
-                  ],
-                  [
-                    0,
-                    2
+                    3,
+                    -1
                   ],
                   [
                     2,
+                    0
+                  ],
+                  [
+                    2,
+                    1
+                  ],
+                  [
+                    3,
                     2
                   ]
                 ],
                 "n": [
-                  "E′",
-                  "F′",
-                  "G′",
-                  "H′"
+                  "A′",
+                  "B′",
+                  "C′",
+                  "D′"
                 ],
                 "c": 1
               }

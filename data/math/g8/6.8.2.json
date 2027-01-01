@@ -6,12 +6,127 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Two sizes only",
-      "text": "When a line crosses two parallel lines, there are only two sizes of angles: all acute angles are equal, and all obtuse angles are equal. An acute and an obtuse angle make 180° together. So decide first: are the two angles equal, or do they make 180°? Corresponding, alternate interior and alternate exterior angles are equal. Same-side interior angles make 180°. It also works backward: if such angles are equal, the lines are parallel."
+      "heading": "Only two sizes",
+      "text": "A line across two parallel lines makes eight angles, but they have only two sizes. Four of them have one size, and four have the other one. One of each size makes 180°."
     },
     {
-      "heading": "Example",
-      "text": "One angle measures 17°. Every other acute angle is 17°, too, and every obtuse one is 180 − 17 = 163, so **163°**."
+      "heading": "Example 1: Equal or not?",
+      "text": "In the picture, one angle is 41°. The corresponding angle, the vertical angle and the alternate angle are 41°, too.",
+      "kind": "example",
+      "pic": {
+        "kind": "angs",
+        "p": [
+          [
+            0,
+            2
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            3.75,
+            2
+          ],
+          [
+            2.25,
+            0
+          ],
+          [
+            4.5,
+            3
+          ],
+          [
+            1.5,
+            -1
+          ]
+        ],
+        "seg": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            7,
+            6
+          ]
+        ],
+        "labs": [
+          [
+            4,
+            1,
+            6,
+            "41°"
+          ],
+          [
+            5,
+            3,
+            4,
+            "41°"
+          ]
+        ],
+        "par": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: The other size",
+      "text": "The angle next to 41° is 180° − 41° = 139°. All the larger angles are 139°.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Same-side interior angles",
+      "text": "One of them is 41°. The other one is 139°, because together they make 180°.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A triangle between the lines",
+      "text": "The top corner of a triangle lies on one line, and the other side on the parallel line. Two angles at the top are 41° and 99°. The third one is 180 − 41 − 99 = 40 degrees. The alternate interior angle below is 40°, too.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Are the lines parallel?",
+      "text": "It also works backward. If two corresponding angles are both 41°, the lines are parallel. If one is 41° and the other one 42°, they are not.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: An obtuse or an acute angle?",
+      "text": "Look at the picture. If the angle you look for is acute, and the given one is obtuse, they cannot be equal. Subtract from 180°.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: The sum of three angles",
+      "text": "Three of the eight angles make 221° together. Two of them are equal, and the third one has the other size. How large is each of the two equal angles?\n1. One angle of each size makes 180°.\n2. So take 180° away: 221 − 180 = 41.\n3. What is left is the other one of the two equal angles: **41°**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "90° has nothing to do with it, if no right angle is there. Subtract from 180°, not from 90°.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Does the size of your angle fit the picture?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Acute angles: all equal. Obtuse angles: all equal.\n- One acute and one obtuse angle: 180°.\n- Equal corresponding angles: the lines are parallel.",
+      "kind": "sum"
     }
   ],
   "sets": [

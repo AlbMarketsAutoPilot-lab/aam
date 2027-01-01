@@ -7,11 +7,108 @@
   "intro": [
     {
       "heading": "Say exactly what happened",
-      "text": "A good description lets another person draw the image. For a translation, say how far and in which directions. For a reflection, name the line: it lies in the middle between every corner and its image. For a rotation, give the angle, the direction and the center. Two moves in a row can often be replaced by one. Two translations make one translation. Two reflections across the two axes make a turn of 180°. Test your answer with one more corner."
+      "text": "\"It is a reflection\" is not enough. Say across which line. For a translation, say how far and in which direction. For a rotation, say how far, in which direction and about which point."
     },
     {
-      "heading": "Example",
-      "text": "A corner at x = 20 has its image at x = 50, and y is the same. The middle of 20 and 50 is 35, so the mirror line is **x = 35**."
+      "heading": "Example 1: A translation",
+      "text": "A(−13, 20) goes to (4, 5). 4 − (−13) = 17 and 5 − 20 = −15. So it is 17 units right and 15 units down.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Across an axis",
+      "text": "(−13, 20) goes to (13, 20), and (15, 2) goes to (−15, 2). Only x changes its sign: reflection across the y-axis.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Another mirror line",
+      "text": "In the picture, A has x = −4 and A′ has x = 2. The middle is (−4 + 2) ÷ 2 = −1. So the mirror line is x = −1.",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 4,
+        "pts": [],
+        "figs": [
+          {
+            "p": [
+              [
+                -4,
+                1
+              ],
+              [
+                -2,
+                0
+              ],
+              [
+                -3,
+                3
+              ]
+            ],
+            "n": [
+              "A",
+              "B",
+              "C"
+            ]
+          },
+          {
+            "p": [
+              [
+                2,
+                1
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            "n": [
+              "A′",
+              "B′",
+              "C′"
+            ],
+            "c": 1
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Example 4: A rotation",
+      "text": "(−13, 20) goes to (−20, −13). The places change, and one sign is new: rotation of 90° counterclockwise about the origin.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Two translations",
+      "text": "First 14 right and 20 up, then 30 left and 5 up. Together: 14 − 30 = −16 and 20 + 5 = 25. One translation does the same: 16 left and 25 up.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Two flips make a turn",
+      "text": "Reflect (13, 20) across the x-axis: (13, −20). Then across the y-axis: (−13, −20). Both signs are new. So both flips together are a rotation of 180°.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Two parallel mirrors",
+      "text": "A figure is reflected across the line x = 13, and its image across the line x = 30. Which one move does the same?\n1. Test it with a point, such as (10, 0). It is 3 to the left of 13. So its image is 3 to the right: (16, 0).\n2. 16 is 14 to the left of 30. So the next image is 14 to the right: (44, 0).\n3. From 10 to 44, it is 34 to the right: two times the distance of the lines, 2 × 17.\nIt is a translation of **34 units right**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Test your answer with two points. With only one point, many moves can fit.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Could a friend draw the image only from your words?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Translation: how far, which way.\n- Reflection: which line.\n- Rotation: degrees, direction, center.",
+      "kind": "sum"
     }
   ],
   "sets": [

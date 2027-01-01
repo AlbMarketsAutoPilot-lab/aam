@@ -6,12 +6,109 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Same shape, any size",
-      "text": "Two figures are similar if a dilation, together with slides, flips and turns, takes one exactly onto the other. Then all angles are equal, and all sides change by the same scale factor. So divide matching sides and compare the quotients. Differences do not help: adding the same number to all sides changes the shape. Congruent figures are similar, too, with the scale factor 1. To find the moves, get the size right first, then look at the place."
+      "heading": "The same shape",
+      "text": "Two figures are **similar** if they have the same shape. The size may be different. You get a similar figure with a dilation, and you may also slide, flip or turn it."
     },
     {
-      "heading": "Example",
-      "text": "Rectangles of 20 by 70 and 30 by 105: 30 ÷ 20 and 105 ÷ 70 are both 3/2. They are **similar**."
+      "heading": "Example 1: Two rectangles",
+      "text": "Is a rectangle of 13 by 20 similar to one of 39 by 60? 39 ÷ 13 = 3 and 60 ÷ 20 = 3. Both sides have the same factor: yes.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Adding is not enough",
+      "text": "13 by 20 and 23 by 30: both sides are 10 longer. But 23 ÷ 13 is not 30 ÷ 20. So they are not similar.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Triangles",
+      "text": "In the picture, every side of the second triangle is 2 times as long, and the angles are equal. So the triangles are similar.",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 4,
+        "pts": [],
+        "figs": [
+          {
+            "p": [
+              [
+                -4,
+                1
+              ],
+              [
+                -2,
+                1
+              ],
+              [
+                -4,
+                2
+              ]
+            ],
+            "n": [
+              "A",
+              "B",
+              "C"
+            ]
+          },
+          {
+            "p": [
+              [
+                0,
+                0
+              ],
+              [
+                4,
+                0
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "n": [
+              "A′",
+              "B′",
+              "C′"
+            ],
+            "c": 1
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Example 4: Which moves?",
+      "text": "\"Dilate by 2, then move 5 right\" gives a similar figure of another size. \"Turn, then move\" gives a congruent figure. Congruent figures are similar, too, with the factor 1.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Not all rectangles are similar",
+      "text": "All of them have four right angles. But a long, thin one has another shape than a square. All squares are similar to each other.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Look at the angles",
+      "text": "Similar figures have equal angles. If one triangle has an angle of 100° and the other one has none, they are not similar.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Find the sides from the perimeter",
+      "text": "A rectangle is 13 by 20. A similar one has a perimeter of 462. What are its sides?\n1. The perimeter of the first one is 2 × (13 + 20) = 66.\n2. Perimeters grow with the same factor: 462 ÷ 66 = 7.\n3. 7 × 13 = 91 and 7 × 20 = 140.\nIt is **91 by 140**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A different size does not mean \"not similar\". Only the shape counts.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Divide the matching sides. Is the quotient the same every time?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Similar: same shape, equal angles.\n- All sides have the same scale factor.\n- Compare quotients, not differences.",
+      "kind": "sum"
     }
   ],
   "sets": [

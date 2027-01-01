@@ -7,11 +7,98 @@
   "intro": [
     {
       "heading": "Subtract to find a leg",
-      "text": "In a right triangle, a² + b² = c², and c is the hypotenuse, the side opposite the right angle. If a leg is missing, turn the equation around: b² = c² − a². Square both lengths, subtract the smaller square from the larger one, and take the square root. A leg is always shorter than the hypotenuse. In a triangle with two equal sides, the height cuts the base in half and makes two right triangles."
+      "text": "The theorem a² + b² = c² also finds a missing leg. Turn it around: b² = c² − a². Take the square of the leg you know away from the square of the hypotenuse."
     },
     {
-      "heading": "Example",
-      "text": "The hypotenuse is 149, and one leg is 51. 149² = 22,201 and 51² = 2,601. The difference is 19,600, and √19,600 is **140**."
+      "heading": "Example 1: Find the leg",
+      "text": "In the picture, the hypotenuse is 61, and one leg is 11.\n1. 61² = 3,721 and 11² = 121.\n2. Subtract: 3,721 − 121 = 3,600.\n3. √3,600 = 60.\nThe missing leg is 60.",
+      "kind": "example",
+      "pic": {
+        "kind": "angs",
+        "p": [
+          [
+            0,
+            0
+          ],
+          [
+            60,
+            0
+          ],
+          [
+            0,
+            11
+          ]
+        ],
+        "seg": [
+          [
+            0,
+            1,
+            "?"
+          ],
+          [
+            0,
+            2,
+            "11"
+          ],
+          [
+            1,
+            2,
+            "61"
+          ]
+        ],
+        "rt": [
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: With areas",
+      "text": "The square on the hypotenuse has an area of 260, and one smaller square has 110. The other one has 260 − 110 = 150.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The exact length",
+      "text": "The hypotenuse is 30, and one leg is 20. 900 − 400 = 500. So the other leg is exactly √500. To the nearest tenth, it is 22.4.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: The right equation",
+      "text": "The hypotenuse is 85, and the legs are 13 and x. Then x² + 13² = 85², or x² = 85² − 13². The longest side always stands alone.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The height of a triangle with two equal sides",
+      "text": "The equal sides are 61, and the base is 22. The height cuts the base in half: 11. Now you have a right triangle with the hypotenuse 61 and the leg 11. So the height is 60.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A hypotenuse with a root",
+      "text": "The hypotenuse is √1,300, and one leg is 20. The square of √1,300 is 1,300. 1,300 − 400 = 900, and √900 = 30.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: The area of a triangle with two equal sides",
+      "text": "The equal sides are 109, and the base is 120. What is the area?\n1. The height cuts the base into two parts of 60.\n2. 109² − 60² = 11,881 − 3,600 = 8,281, and √8,281 = 91. That is the height.\n3. The area is base × height ÷ 2: 120 × 91 ÷ 2 = 5,460.\nThe area is **5,460** square units.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Add for the hypotenuse, subtract for a leg. If your leg is longer than the hypotenuse, you have added.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put your leg into a² + b² = c². Does it fit?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Leg² = hypotenuse² − other leg².\n- Two equal sides: the height halves the base.\n- The square of √n is n.",
+      "kind": "sum"
     }
   ],
   "sets": [

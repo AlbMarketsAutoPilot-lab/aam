@@ -7,11 +7,112 @@
   "intro": [
     {
       "heading": "Two angles are enough",
-      "text": "Two triangles are similar if two angles of one are equal to two angles of the other. The third angles are then equal, too, as all three make 180°. You do not need the sides. If only one angle is the same, it is not enough. Often you must find the third angle first. In pictures, look for a shared angle, vertical angles, or equal angles at parallel lines. Write the letters in matching order."
+      "text": "Two triangles are similar if two angles of one are equal to two angles of the other one. You do not need the sides."
     },
     {
-      "heading": "Example",
-      "text": "One triangle has 8° and 15°, another one 15° and 157°. 180 − 8 − 15 = 157, so all angles are equal: they are **similar**."
+      "heading": "Example 1: Why two are enough",
+      "text": "One triangle has angles of 37° and 64°. The other one has 37° and 64°, too. Both third angles are 180 − 37 − 64 = 79 degrees. So all three angles are equal.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Find the third angle first",
+      "text": "Triangle 1 has 37° and 64°. Triangle 2 has 64° and 79°. The third angle of triangle 1 is 79°. So they are similar, also if it does not look so at first.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: One is not enough",
+      "text": "Both triangles have an angle of 37°. That says nothing about the other angles.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A line parallel to one side",
+      "text": "In the picture, DE is parallel to BC. Angle A belongs to both triangles. The angles at D and B are corresponding angles, so they are equal. ADE is similar to ABC.",
+      "kind": "example",
+      "pic": {
+        "kind": "angs",
+        "p": [
+          [
+            2,
+            4
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "seg": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "labs": [],
+        "n": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E"
+        ],
+        "par": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "heading": "Example 5: Two lines that cross",
+      "text": "Between parallel lines, two lines cross at O. The angles at O are vertical angles. The others are alternate interior angles. So the two triangles are similar.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: The right order",
+      "text": "Write the letters so that equal angles stand at the same place. If A = R, B = T and C = S, then ABC is similar to RTS.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: With x",
+      "text": "ABC is similar to RST, in this order. Angle A is (4x + 3)°, angle R is (6x − 15)°, and angle B is 76°. How large is angle T?\n1. A and R match: 4x + 3 = 6x − 15. So 2x = 18 and x = 9.\n2. Angle A is 4 × 9 + 3 = 39 degrees.\n3. Angle C is 180 − 39 − 76 = 65 degrees.\n4. T matches C: **65°**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "\"Similar\" does not mean \"congruent\". The sides can have very different lengths.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Write all three angles of each triangle in order. Are they the same?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Two equal pairs of angles: similar.\n- Look for shared, vertical, corresponding and alternate angles.\n- The order of the letters shows what matches.",
+      "kind": "sum"
     }
   ],
   "sets": [

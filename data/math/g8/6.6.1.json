@@ -6,12 +6,109 @@
   "kind": "number",
   "intro": [
     {
-      "heading": "Stretch from the origin",
-      "text": "A dilation changes the size of a figure, but not its shape. Every corner moves on a line through the center, here the origin. Multiply both coordinates of each corner by the scale factor. With a scale factor greater than 1, the image is larger and farther from the origin. With one less than 1, it is smaller and closer. Never add: a figure whose corners all move by the same amount only slides."
+      "heading": "Make a figure larger or smaller",
+      "text": "A **dilation** changes the size of a figure, but not its shape. It has a center and a **scale factor**. Here the center is mostly the origin."
     },
     {
-      "heading": "Example",
-      "text": "Corner A(20, −30) is dilated by the scale factor 5/2. The image is **A′(50, −75)**."
+      "heading": "Example 1: Two times as large",
+      "text": "In the picture, the scale factor is 2. A(1, 1) goes to A′(2, 2). Each corner is now 2 times as far from the origin.",
+      "kind": "example",
+      "pic": {
+        "kind": "quad4",
+        "x": 5,
+        "y": 4,
+        "pts": [],
+        "figs": [
+          {
+            "p": [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            "n": [
+              "A",
+              "B",
+              "C"
+            ]
+          },
+          {
+            "p": [
+              [
+                2,
+                2
+              ],
+              [
+                4,
+                0
+              ],
+              [
+                2,
+                4
+              ]
+            ],
+            "n": [
+              "A′",
+              "B′",
+              "C′"
+            ],
+            "c": 1
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: Multiply both numbers",
+      "text": "With the scale factor 2, B(2, 0) goes to (4, 0), and C(1, 2) goes to (2, 4). Multiply x, and multiply y.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A factor less than 1",
+      "text": "With 1/2, (4, −6) goes to (2, −3). The figure gets smaller and comes closer to the origin.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A factor such as 3/2",
+      "text": "(4, −6): 3/2 × 4 = 6 and 3/2 × (−6) = −9. So the image is (6, −9).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Find the factor first",
+      "text": "A(3, −1) goes to (9, −3). 9 ÷ 3 = 3, so the scale factor is 3. Use the same factor for all the other corners.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: What stays?",
+      "text": "All angles stay. Every side gets longer by the same factor. Lines through the origin stay in their place.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Another center",
+      "text": "Dilate the triangle A(1, 2), B(4, 3), C(2, 6) by the scale factor 5 from its corner A. Where does B go?\n1. A is the center, so it stays.\n2. From A to B it is 3 right and 1 up.\n3. Five times as far: 15 right and 5 up.\n4. From A, that is (1 + 15, 2 + 5) = **(16, 7)**.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A dilation multiplies. If you add 2 to all numbers, the figure only slides.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Draw a line from the center through a corner. Its image must lie on this line.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Multiply both coordinates by the scale factor.\n- Greater than 1: larger. Less than 1: smaller.\n- The center stays in its place.",
+      "kind": "sum"
     }
   ],
   "sets": [
