@@ -7,6 +7,11 @@
 .qz-where { flex: 1; min-width: 0; font-size: 1.02rem; line-height: 1.2; font-weight: 600; overflow-wrap: anywhere; }
 .qz-where small { display: block; font-size: .82rem; font-weight: 400; color: #dcebf9; }
 .qz-points { flex: none; font-weight: 600; white-space: nowrap; }
+/* Upright and narrow: the grade, the title and the points each have their own row, the points in the middle. */
+@media (orientation: portrait) and (max-width: 699px) {
+  .qz-row { flex-wrap: wrap; row-gap: .4rem; }
+  .qz-points { flex: 1 0 100%; text-align: center; line-height: 1.2; padding-top: .35rem; border-top: 1px solid #ffffff33; }
+}
 .qz-steps { display: flex; gap: 3px; height: 5px; background: #ffffff26; }
 .qz-steps > i { flex: 1; } .qz-steps > .on { background: #9fd0fb; }
 
