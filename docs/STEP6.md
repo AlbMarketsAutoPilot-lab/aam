@@ -9,7 +9,7 @@ words, questions and introductions are still dgm's, except one sample extra hard
 
 ## What the owner decided
 1. **Extra hard question** (10 points) for every chapter, written grade by grade. The owner saw the sample with step 4 and approved it.
-2. **New question types** where the 3rd question of a level only repeats the wording of another (mostly Kindergarten to Grade 4).
+2. **New question types** where the 3rd question of a level only repeats the wording of another.
 3. **Every text rechecked** for clear logic and meaning. No limit on length.
 4. **Every introduction rewritten long:** a full explanation on a scrolling page, with examples and pedagogical methods. Test players'
    main complaint about dgm was short, basic introductions. "Read introduction" stays on every question and correction.
@@ -20,7 +20,13 @@ words, questions and introductions are still dgm's, except one sample extra hard
 8. **No limit on length** of introductions, questions and word problems: scrolling is fine. What counts: right for the age and strongly
    based on pedagogy.
 
+9. **Only Grades 5 to 8 and Algebra 1** (1 Jan 2027, replaces the older plan for the lower grades): Kindergarten and Grades 1 to 4 keep just the 6
+   questions they already have. Points 1 to 5 do not apply to them; the audit does ("Audit after each grade"). Order: Grades 5, 6, 7, 8,
+   Algebra 1; then step 7, Algebra 2 and Geometry, also with 10 questions per chapter.
+
 ## How much it is
+In step 6 only the rows g5 to alg1 count: 52 Topics, 939 chapters. The other rows are kept for information.
+
 2,322 chapters in 133 Topics; 284 chapters also have a US version (introduction and questions). "Repeats": levels (3 per chapter) whose
 3rd question had the wording of the 1st or 2nd in at least 4 of 6 lessons tried (numbers and names aside).
 
@@ -37,13 +43,12 @@ words, questions and introductions are still dgm's, except one sample extra hard
 | g8 | 8 | 143 | 30 | 91, 111, 144 | 4 of 429 | 1 |
 | alg1 | 11 | 196 | 17 | 91, 115, 143 | 0 of 588 | none |
 
-So Kindergarten to Grade 4 need many new types; from Grade 5 on the work is the extra hard question, the introduction and the recheck.
+From Grade 5 on, few new types are needed: the work is the extra hard question, the introduction and the recheck.
 
 ## Plan (approved)
 - **Part A, once: the base and one sample Topic.** The technical points below, then **Grade 5, Topic 1** complete (22 chapters: it has the
   approved extra hard sample). The owner judges the look and the depth of the introductions before anything else is written.
-- **Part B, one Topic per session:** 133 Topics, so many sessions. Order proposed: Grade 5 first, then 6, 7, 8, Algebra 1 (few new types),
-  then 4, 3, 2, 1, Kindergarten. Commit and push per Topic, a short report, the owner's OK. Merge only when the owner says so.
+- **Part B:** Grade 5, then 6, 7, 8 and Algebra 1. Commit and push per Topic, a short report, the owner's OK. Merge only when the owner says so.
 - **An introduction, proposed shape:** what it is and why it is useful; the idea in small steps, one per paragraph; 2 or 3 worked examples from
   simple to hard, each step explained; a common mistake and how to notice it; how to check an answer; a short summary. About 250 to 500 words
   from Grade 3 on, fewer for the youngest (a parent reads Kindergarten's aloud). Length follows the idea, never padding.
@@ -168,4 +173,5 @@ only what the fixes touch, then report briefly: what was read, what was found, w
 | Grade 5, Topic 15 | written 1 Jan 2027; the whole grade is tested and approved together |
 | Grade 5, Topic 16 | written 1 Jan 2027; the whole grade is tested and approved together |
 | Grade 5, Topic 17 | written 1 Jan 2027; the whole grade is tested and approved together |
-| Grade 5, the long tests and screens of Topics 6 to 17 | next |
+| Grade 5, tests, screens and audit | long check, screens and audit done 1 Jan 2027; the last `MATH_ALL=1 npm test` is running; the owner's word: merge to `main` when it passes |
+| Grade 6, Topic 1 | next, in a new session, after Grade 5 is merged |

@@ -5,7 +5,12 @@ imported from commit `272ba37`. No sign-in, no server, no ads, no real-money pur
 
 ## What replaces dgm's rules
 - **All open:** every grade, Topic and chapter can be taken at any time. Age only suggests a starting grade.
-- **10 questions per chapter:** 3 easy (1 point), 3 medium (3), 3 hard (6), 1 extra hard (10): 40 points.
+- **10 questions per chapter, from Grade 5 up** (Grades 5 to 8, Algebra 1, Algebra 2, Geometry): 3 easy (1 point), 3 medium (3), 3 hard (6),
+  1 extra hard (10): 40 points.
+- **Kindergarten and Grades 1 to 4 keep just the 6 questions they already have** (owner, 1 Jan 2027): 2 easy, 2 medium, 2 hard. No 4 new questions
+  per chapter, and no rewriting of their texts in step 6. They do get the audit by reading, which fixes what it finds.
+  Not decided yet, ask the owner: whether their introductions are still to be rewritten long.
+- **Order of work** (owner, 1 Jan 2027): step 6 for Grade 5, then 6, 7, 8 and Algebra 1; then step 7, Algebra 2 and Geometry, also with 10 questions.
 - **Two more courses:** Algebra 2 and Geometry, from the owner's Topic lists.
 - **Longer texts:** the limit on sentences and letters is lifted (new font). Every existing text is rechecked for clear logic
   and meaning.
@@ -15,7 +20,7 @@ imported from commit `272ba37`. No sign-in, no server, no ads, no real-money pur
   introductions, questions and word problems either; they must fit the age and be strongly based on pedagogy.
 - **Way of working in step 6** (owner, 31 Dec 2026): a whole Topic alone, then a short report, no texts shown in the chat; merge only
   whole Topics on the owner's word; the long tests only after a full grade.
-- **Audit after each grade** (owner, 1 Jan 2027): beside the long check, the whole grade is read once more for what no test covers: grammar,
+- **Audit after each grade** (owner, 1 Jan 2027), for every grade and course, also Kindergarten to Grade 4 and the new ones: beside the long check, the whole grade is read once more for what no test covers: grammar,
   language that fits the grade, a clear worked example in every introduction, logic, stories, pedagogy. The list: `docs/STEP6.md`, "Audit after each grade".
 - **No Mr. Lin** or other instructor, no board game, robots, Bonus cards or areas.
 - **Pet instead of Gifts.**
@@ -62,8 +67,9 @@ A very full profile may need two codes. dgm's first design: `docs/prompts/MathMo
 | 3 | Header, three tabs, profiles, everything open, latest lesson | done, approved by the owner (31 Dec 2026) |
 | 4 | The 10-question system (9 now, the extra hard one per grade in step 6); unfinished quizzes are saved | done, approved 31 Dec 2026: `docs/STEP4.md` |
 | 5 | Celebrations and encouragement | done, approved 31 Dec 2026 |
-| 6 | Content, grade by grade: the extra hard question of each chapter, new types where the 3rd question repeats (mostly Kindergarten to Grade 4), every text rechecked and every introduction rewritten long, in one pass | in work: Grade 5 Topics 1 to 5 approved (31 Dec 2026), Topics 6 to 17 written, the tests of the whole grade next; `docs/STEP6.md` |
-| 7 | Algebra 2 and Geometry (the owner sends the Topic lists) | |
+| 6 | Content, Grades 5 to 8 and Algebra 1, grade by grade: 4 more questions per chapter (a 3rd one per level and the extra hard one), new types where the 3rd question repeats, every text rechecked and every introduction rewritten long, in one pass | in work: Grade 5 Topics 1 to 5 approved (31 Dec 2026), Topics 6 to 17 written, tested and audited, merge when the last full test passes; then Grade 6; `docs/STEP6.md` |
+| 7 | Algebra 2 and Geometry, with 10 questions per chapter, too, and the audit (the owner sends the Topic lists) | |
+| 7b | Kindergarten to Grade 4: the audit by reading, and 6 questions per chapter in the app (today it asks 9 there). When: the owner has not said; proposed after step 7 | |
 | 8 | Pet | |
 | 9 | Settings and transfer | |
 | 10 | Android and Windows apps, final Teacher Approved check | |
