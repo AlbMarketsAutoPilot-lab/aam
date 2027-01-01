@@ -1,0 +1,241 @@
+{
+  "id": "alg2-7.4.8",
+  "number": "7.4.8",
+  "name": "Symmetry and periodicity of trigonometric functions",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Use symmetry, save work",
+      "text": "If you know one value of a function, symmetry and the period give you many more.\n**Even functions** look the same on both sides of the y-axis: f(−x) = f(x). The cosine is even.\n**Odd functions** change their sign: f(−x) = −f(x). Turn the graph by half a turn around (0, 0), and it looks the same. The sine and the tangent are odd.\n**Period:** sine and cosine repeat after every 2π, and the tangent repeats after every π. So whole periods change nothing."
+    },
+    {
+      "heading": "Example 1: See it",
+      "text": "The two marked points on the cosine graph are equally far from the y-axis. They have the same height: cos(−π/3) = cos(π/3).",
+      "kind": "example",
+      "pic": {
+        "kind": "wave",
+        "fs": [
+          {
+            "f": "cos",
+            "a": 2,
+            "b": 1,
+            "h": 0,
+            "k": 0
+          }
+        ],
+        "n": [
+          -6,
+          6
+        ],
+        "st": 1.0471975511965976,
+        "xl": [
+          "−2π",
+          "−5π/3",
+          "−4π/3",
+          "−π",
+          "−2π/3",
+          "−π/3",
+          "0",
+          "π/3",
+          "2π/3",
+          "π",
+          "4π/3",
+          "5π/3",
+          "2π"
+        ],
+        "y": [
+          -3,
+          3
+        ],
+        "pts": [
+          [
+            -1.0471975511965976,
+            1
+          ],
+          [
+            1.0471975511965976,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: Even or odd",
+      "text": "sin x = 0.05. So sin(−x) = −0.05. If cos x = 0.05, then cos(−x) = 0.05.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Whole periods",
+      "text": "sin x = 0.05. So sin(x + 20π) = 0.05, because 20π is 10 periods. And tan(x + 9π) = tan x, because the period of the tangent is π.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Any function with a period",
+      "text": "f has the period 20, and f(3) = 50. Then f(103) = 50, too, because 100 is 5 periods.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Half a turn on the unit circle",
+      "text": "x + π ends on the opposite side of the circle. Both coordinates change their signs. So sin(x + π) = −sin x, and cos(x + π) = −cos x.\nThe angle π − x is the mirror image of x on the other side of the y-axis. The height is the same, but the first coordinate changes its sign. So sin(π − x) = sin x, and cos(π − x) = −cos x.\nThe angle 2π − x ends where −x ends.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Which function is even?",
+      "text": "y = 20 cos(7x) + 3 is even, because neither the factor nor the added number changes the symmetry. y = 20 sin(7x) is odd. But y = sin x + 3 is neither even nor odd: at −x, the 3 does not change its sign.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Three angles in one sum",
+      "text": "sin x = 0.05. What is 20 sin(−x) + 30 sin(x + 2π) + 40 sin(π − x)?\n1. sin(−x) = −sin x. So the first part is −20 sin x.\n2. 2π is a whole period. So the second part is 30 sin x.\n3. sin(π − x) = sin x. So the third part is 40 sin x.\n4. Together, that is 50 sin x, or 2.5.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A half turn is not a period of sine and cosine. After π, they have the other sign.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Draw a small unit circle with both angles. Compare the heights for the sine, and the first coordinates for the cosine.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- cos(−x) = cos x, sin(−x) = −sin x, tan(−x) = −tan x.\n- Period 2π: sine and cosine. Period π: tangent.\n- Simplify every angle first, and work out the numbers last.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "cos x = 0.36. Find cos(−x).",
+          "answer": "0.36",
+          "wrong": [
+            {
+              "option": "0.64",
+              "text": "That is a difference from 1. Think of the graph on both sides of the y-axis. The cosine is even: cos(−x) = cos x."
+            },
+            {
+              "option": "−0.36",
+              "text": "The cosine is even: its graph is the same on both sides of the y-axis. The cosine is even: cos(−x) = cos x."
+            },
+            {
+              "option": "−0.64",
+              "text": "That is a difference from 1. Think of the graph on both sides of the y-axis. The cosine is even: cos(−x) = cos x."
+            }
+          ],
+          "right": "0.36. The cosine is even: cos(−x) = cos x."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "cos x = −0.37. What is cos(x − 8π)?",
+          "answer": "−0.37",
+          "wrong": [
+            {
+              "option": "0.37",
+              "text": "The function repeats after every 2π, with the same sign. The cosine has the period 2π. 8π is 4 periods, so the value is the same."
+            },
+            {
+              "option": "0.63",
+              "text": "The values repeat. Nothing is added or subtracted. The cosine has the period 2π. 8π is 4 periods, so the value is the same."
+            },
+            {
+              "option": "−8.37",
+              "text": "The number is added to x, not to the value. The cosine has the period 2π. 8π is 4 periods, so the value is the same."
+            }
+          ],
+          "right": "−0.37. The cosine has the period 2π. 8π is 4 periods, so the value is the same."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "A function f has the period 6, and f(8) = 30. What is f(26)?",
+          "answer": "30",
+          "wrong": [
+            {
+              "option": "90",
+              "text": "The values repeat. They do not grow. From 8 to 26, it is 3 periods: 3 × 6 = 18. So the value is the same."
+            },
+            {
+              "option": "36",
+              "text": "The period is a step in x, not in the value. From 8 to 26, it is 3 periods: 3 × 6 = 18. So the value is the same."
+            },
+            {
+              "option": "48",
+              "text": "The step is in x. The value stays the same. From 8 to 26, it is 3 periods: 3 × 6 = 18. So the value is the same."
+            }
+          ],
+          "right": "30. From 8 to 26, it is 3 periods: 3 × 6 = 18. So the value is the same."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Which function is even?",
+          "answer": "y = −2 cos(5x)",
+          "wrong": [
+            {
+              "option": "y = −2 sin(5x) + 6",
+              "text": "For this function, f(−x) is not f(x). The sine changes its sign. Even means f(−x) = f(x). The cosine is even, and a factor or an added number does not change that."
+            },
+            {
+              "option": "y = −2 tan x",
+              "text": "The tangent is odd: tan(−x) = −tan x. Even means f(−x) = f(x). The cosine is even, and a factor or an added number does not change that."
+            },
+            {
+              "option": "y = −2 sin(5x)",
+              "text": "That one is odd: f(−x) has the other sign. Even means f(−x) = f(x). The cosine is even, and a factor or an added number does not change that."
+            }
+          ],
+          "right": "y = −2 cos(5x). Even means f(−x) = f(x). The cosine is even, and a factor or an added number does not change that."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "cos x = 0.45. Find cos(π − x).",
+          "answer": "−0.45",
+          "wrong": [
+            {
+              "option": "−0.55",
+              "text": "That is a difference from 1. Draw both angles on the unit circle. The angles x and π − x lie on opposite sides of the y-axis. So the cosine has the other sign."
+            },
+            {
+              "option": "0.45",
+              "text": "Draw both angles on the unit circle. The angles x and π − x lie on opposite sides of the y-axis. So the cosine has the other sign."
+            },
+            {
+              "option": "0.55",
+              "text": "That is a difference from 1. Draw both angles on the unit circle. The angles x and π − x lie on opposite sides of the y-axis. So the cosine has the other sign."
+            }
+          ],
+          "right": "−0.45. The angles x and π − x lie on opposite sides of the y-axis. So the cosine has the other sign."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Find the exact value of cos(−9π/4).",
+          "answer": "√2/2",
+          "wrong": [
+            {
+              "option": "−√2/2",
+              "text": "The cosine is even: cos(−x) = cos x. The sine and the tangent are odd: sin(−x) = −sin x and tan(−x) = −tan x. Whole periods change nothing: cos(−9π/4) = cos(−π/4). The cosine is even, so that is cos(π/4): √2/2."
+            },
+            {
+              "option": "−√3/2",
+              "text": "Check the angle and the sign. Whole periods change nothing: cos(−9π/4) = cos(−π/4). The cosine is even, so that is cos(π/4): √2/2."
+            },
+            {
+              "option": "√3/2",
+              "text": "Take away whole periods: cos(−π/4) is left. Whole periods change nothing: cos(−9π/4) = cos(−π/4). The cosine is even, so that is cos(π/4): √2/2."
+            }
+          ],
+          "right": "√2/2. Whole periods change nothing: cos(−9π/4) = cos(−π/4). The cosine is even, so that is cos(π/4): √2/2."
+        }
+      ]
+    }
+  ]
+}

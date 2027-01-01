@@ -1,0 +1,206 @@
+{
+  "id": "alg2-7.3.3",
+  "number": "7.3.3",
+  "name": "Evaluate trigonometric ratios using reference angles: sec, csc, cot",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Turn the values over",
+      "text": "csc θ, sec θ and cot θ are the reciprocals of sine, cosine and tangent. So for any angle, you can go the same way as before:\n1. Find the quadrant and the reference angle.\n2. Find the sine, the cosine or the tangent with its sign.\n3. Turn it over. If a root stands below the line, multiply above and below by it.\nA reciprocal has the same sign. So the cosecant has the sign of the sine, the secant that of the cosine, and the cotangent that of the tangent."
+    },
+    {
+      "heading": "Example 1: See it",
+      "text": "This angle has 240°. It ends in Quadrant III, and its reference angle is 60°. Its cosine is −1/2. So its secant is −2.",
+      "kind": "example",
+      "pic": {
+        "kind": "ucirc",
+        "d": 240,
+        "lab": "240°",
+        "pt": "(−1/2, −√3/2)"
+      }
+    },
+    {
+      "heading": "Example 2: A root below the line",
+      "text": "The sine of 60° is √3/2. Turned over, that is 2/√3. Multiply above and below the line by √3: csc 60° = 2√3/3.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The special values",
+      "text": "- 30°: csc 2, sec 2√3/3, cot √3\n- 45°: csc √2, sec √2, cot 1\n- 60°: csc 2√3/3, sec 2, cot √3/3",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: No value",
+      "text": "You cannot divide by 0. The cosine of 90° is 0, so sec 90° has no value. The sine of 180° is 0, so csc 180° and cot 180° have no value.\nAnd cot 90°? There, x is 0 and y is 1. The cotangent is x/y, so it is 0.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A negative angle",
+      "text": "−30° ends in Quadrant IV. The sine is −1/2, so the cosecant is −2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A product",
+      "text": "csc(π/6) × sec(π/3): both values are 2. So the product is 4.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: From one ratio and a sign",
+      "text": "sec θ = −41/9, and sin θ is positive. What is cot θ?\n1. The secant is negative, so x is negative. The sine is positive, so y is positive. That is Quadrant II.\n2. The hypotenuse is 41, and the adjacent leg is 9. The other leg is 40. So x is −9, and y is 40.\n3. The cotangent is x/y: −9/40.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "1 divided by −1/2 is −2, not −1/2. Only 1 and −1 stay the same when you turn them over.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Secant and cosecant are never between −1 and 1, because sine and cosine are never greater than 1.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- First sine, cosine or tangent, then turn it over.\n- The sign stays the same.\n- If the sine, the cosine or the tangent is 0, its reciprocal has no value.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "What is the exact value of cot 210°?",
+          "answer": "√3",
+          "wrong": [
+            {
+              "option": "−√3/3",
+              "text": "Check both the sign and the reference angle. The angle ends in Quadrant III, and its reference angle is 30°. cot 30° = √3, and the cotangent is positive there."
+            },
+            {
+              "option": "−2",
+              "text": "That is the cosecant. The angle ends in Quadrant III, and its reference angle is 30°. cot 30° = √3, and the cotangent is positive there."
+            },
+            {
+              "option": "√3/3",
+              "text": "The reference angle is 30°, or π/6. The angle ends in Quadrant III, and its reference angle is 30°. cot 30° = √3, and the cotangent is positive there."
+            }
+          ],
+          "right": "√3. The angle ends in Quadrant III, and its reference angle is 30°. cot 30° = √3, and the cotangent is positive there.",
+          "pic": {
+            "kind": "ucirc",
+            "d": 210,
+            "lab": "210°"
+          }
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Csc θ has no value for one of these angles. Which one?",
+          "answer": "360°",
+          "wrong": [
+            {
+              "option": "150°",
+              "text": "There, sin θ is 1/2, and that is not 0. csc θ = 1/sin θ. For 360°, sin θ is 0. You cannot divide by 0."
+            },
+            {
+              "option": "240°",
+              "text": "There, sin θ is −√3/2, and that is not 0. csc θ = 1/sin θ. For 360°, sin θ is 0. You cannot divide by 0."
+            },
+            {
+              "option": "90°",
+              "text": "There, sin θ is 1, and that is not 0. csc θ = 1/sin θ. For 360°, sin θ is 0. You cannot divide by 0."
+            }
+          ],
+          "right": "360°. csc θ = 1/sin θ. For 360°, sin θ is 0. You cannot divide by 0."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "What is the exact value of csc(3π/4)?",
+          "answer": "√2",
+          "wrong": [
+            {
+              "option": "−1",
+              "text": "That is the cotangent. The angle ends in Quadrant II, and its reference angle is π/4. csc(π/4) = √2, and the cosecant is positive there."
+            },
+            {
+              "option": "−2√3/3",
+              "text": "Check both the sign and the reference angle. The angle ends in Quadrant II, and its reference angle is π/4. csc(π/4) = √2, and the cosecant is positive there."
+            },
+            {
+              "option": "−√2",
+              "text": "That is the secant. The angle ends in Quadrant II, and its reference angle is π/4. csc(π/4) = √2, and the cosecant is positive there."
+            }
+          ],
+          "right": "√2. The angle ends in Quadrant II, and its reference angle is π/4. csc(π/4) = √2, and the cosecant is positive there."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Find the exact value of sec(−45°).",
+          "answer": "√2",
+          "wrong": [
+            {
+              "option": "−2",
+              "text": "Check both the sign and the reference angle. The angle ends in Quadrant IV, and its reference angle is 45°. sec 45° = √2, and the secant is positive there. −45° is coterminal with 315°."
+            },
+            {
+              "option": "−√2",
+              "text": "Check the sign in Quadrant IV. The angle ends in Quadrant IV, and its reference angle is 45°. sec 45° = √2, and the secant is positive there. −45° is coterminal with 315°."
+            },
+            {
+              "option": "−1",
+              "text": "That is the cotangent. The angle ends in Quadrant IV, and its reference angle is 45°. sec 45° = √2, and the secant is positive there. −45° is coterminal with 315°."
+            }
+          ],
+          "right": "√2. The angle ends in Quadrant IV, and its reference angle is 45°. sec 45° = √2, and the secant is positive there. −45° is coterminal with 315°."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Find the exact value of cot(17π/3).",
+          "answer": "−√3/3",
+          "wrong": [
+            {
+              "option": "√3",
+              "text": "Check both the sign and the reference angle. The angle ends in Quadrant IV, and its reference angle is π/3. cot(π/3) = √3/3, and the cotangent is negative there. 17π/3 is coterminal with 5π/3."
+            },
+            {
+              "option": "√3/3",
+              "text": "Check the sign in Quadrant IV. The angle ends in Quadrant IV, and its reference angle is π/3. cot(π/3) = √3/3, and the cotangent is negative there. 17π/3 is coterminal with 5π/3."
+            },
+            {
+              "option": "−√3",
+              "text": "The reference angle is 60°, or π/3. The angle ends in Quadrant IV, and its reference angle is π/3. cot(π/3) = √3/3, and the cotangent is negative there. 17π/3 is coterminal with 5π/3."
+            }
+          ],
+          "right": "−√3/3. The angle ends in Quadrant IV, and its reference angle is π/3. cot(π/3) = √3/3, and the cotangent is negative there. 17π/3 is coterminal with 5π/3."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Find the exact value of csc(7π/6) × cot(11π/6).",
+          "answer": "2√3",
+          "wrong": [
+            {
+              "option": "4√3",
+              "text": "Multiply the two values once more. csc(7π/6) = −2, and cot(11π/6) = −√3. −2 × (−√3) = 2√3."
+            },
+            {
+              "option": "√3/2",
+              "text": "The first value is that of the sine. Turn it over. csc(7π/6) = −2, and cot(11π/6) = −√3. −2 × (−√3) = 2√3."
+            },
+            {
+              "option": "2√3/3",
+              "text": "Check the reference angle of the second angle. csc(7π/6) = −2, and cot(11π/6) = −√3. −2 × (−√3) = 2√3."
+            }
+          ],
+          "right": "2√3. csc(7π/6) = −2, and cot(11π/6) = −√3. −2 × (−√3) = 2√3."
+        }
+      ]
+    }
+  ]
+}

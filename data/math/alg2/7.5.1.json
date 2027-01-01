@@ -1,0 +1,467 @@
+{
+  "id": "alg2-7.5.1",
+  "number": "7.5.1",
+  "name": "Graph tangent functions",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "A graph with many pieces",
+      "text": "The tangent is sine divided by cosine. Where the cosine is 0, the tangent has no value. There, the graph has a vertical **asymptote**: it comes closer and closer to this line, and goes up or down without an end.\nThe graph of y = tan x\n- goes through (0, 0), and through (π/4, 1),\n- has asymptotes at x = π/2 and x = −π/2,\n- rises between two asymptotes, and repeats after every π.\nSo the period of the tangent is π, and not 2π. And there is no amplitude, because there is no highest point.\nFor y = a tan(bx), the period is π divided by b. The first asymptote lies half a period away from 0. Halfway to it, the value is a."
+    },
+    {
+      "heading": "Example 1: See it",
+      "text": "This is y = 2 tan x. The dashed lines are the asymptotes. Halfway from 0 to the first one, at x = π/4, the value is 2.",
+      "kind": "example",
+      "pic": {
+        "kind": "wave",
+        "fs": [
+          {
+            "f": "tan",
+            "a": 2,
+            "b": 1,
+            "h": 0,
+            "k": 0
+          }
+        ],
+        "n": [
+          -3,
+          3
+        ],
+        "st": 1.5707963267948966,
+        "xl": [
+          "−3π/2",
+          "−π",
+          "−π/2",
+          "0",
+          "π/2",
+          "π",
+          "3π/2"
+        ],
+        "y": [
+          -5,
+          5
+        ],
+        "asy": [
+          -4.71238898038469,
+          -1.5707963267948966,
+          1.5707963267948966,
+          4.71238898038469
+        ],
+        "pts": [
+          [
+            0.7853981633974483,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: The period",
+      "text": "y = 20 tan(7x) has the period π/7.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The asymptotes",
+      "text": "For y = 20 tan(7x), half a period is π/14. So the first asymptote on the right is x = π/14. The next one comes one period later: x = 3π/14.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: The sign of a",
+      "text": "If a is negative, the graph is turned over. Then it falls between two asymptotes.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: From the graph to the rule",
+      "text": "From one asymptote to the next one, it is π/9. So b is 9. Halfway from 0 to the first asymptote, the value is −20. So the rule is y = −20 tan(9x).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A value far away",
+      "text": "f(x) = 20 tan(7x). What is f(2π/7 + π/28)? Inside, it is 2π + π/4. Take away whole periods of π: π/4 is left, and its tangent is 1. So the value is 20.\nJust as well, you can count: from 0 to π, tan(7x) has 7 periods, each with one asymptote. It has 8 zeros, because both ends count.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: From two asymptotes and a point",
+      "text": "f(x) = a tan(bx) has the neighboring asymptotes x = −π/10 and x = π/10. It goes through (π/20, 7). What is f(π/15)?\n1. The asymptotes are π/5 apart. That is the period, so b is 5.\n2. π/20 is halfway to the asymptote. There, the tangent is 1. So a is 7.\n3. f(x) = 7 tan(5x). For x = π/15, the angle is π/3, and its tangent is √3. So the value is 7√3.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "For sine and cosine, divide 2π. For the tangent, divide only π.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put the x-value of an asymptote into bx. You must get π/2, 3π/2 or another odd number of halves of π.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Period: π divided by b.\n- Zeros at 0 and after every period. Asymptotes in the middle between two zeros.\n- Halfway from a zero to the next asymptote, the value is a.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "What is the period of y = −7 tan(8x)?",
+          "answer": "π/8",
+          "wrong": [
+            {
+              "option": "π/16",
+              "text": "That is the distance from a zero to the next asymptote. The period of a tangent is π divided by the number in front of x. π ÷ 8 = π/8."
+            },
+            {
+              "option": "8π",
+              "text": "Divide π by 8. Do not multiply. The period of a tangent is π divided by the number in front of x. π ÷ 8 = π/8."
+            },
+            {
+              "option": "π/4",
+              "text": "That is right for sine and cosine. A tangent repeats after π. The period of a tangent is π divided by the number in front of x. π ÷ 8 = π/8."
+            }
+          ],
+          "right": "π/8. The period of a tangent is π divided by the number in front of x. π ÷ 8 = π/8."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "y = −8 tan((1/3)x). Going right from the y-axis, where is the first vertical asymptote?",
+          "answer": "x = 3π/2",
+          "wrong": [
+            {
+              "option": "x = 3π/4",
+              "text": "There, the graph has a value. It is halfway to the asymptote. The period is 3π. The graph crosses the x-axis at 0, and the asymptotes lie half a period away from a zero. So the first one is x = 3π/2."
+            },
+            {
+              "option": "x = π/2",
+              "text": "That is right for y = tan x. Divide by 1/3. The period is 3π. The graph crosses the x-axis at 0, and the asymptotes lie half a period away from a zero. So the first one is x = 3π/2."
+            },
+            {
+              "option": "x = 3π",
+              "text": "There, the graph crosses the x-axis. The period is 3π. The graph crosses the x-axis at 0, and the asymptotes lie half a period away from a zero. So the first one is x = 3π/2."
+            }
+          ],
+          "right": "x = 3π/2. The period is 3π. The graph crosses the x-axis at 0, and the asymptotes lie half a period away from a zero. So the first one is x = 3π/2."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Which graph belongs to y = −3 tan x?",
+          "answer": "Asymptote x = π/2, through (π/4, −3)",
+          "wrong": [
+            {
+              "option": "Asymptote x = π/2, through (π/4, 3)",
+              "text": "Look at the sign in front: between two asymptotes, this graph goes the other way. The period is π, so the first asymptote is x = π/2. Halfway to it, the value is −3. The graph falls between two asymptotes."
+            },
+            {
+              "option": "Asymptote x = π/2, through (π/4, −5)",
+              "text": "Halfway from 0 to the first asymptote, the value must be −3. The period is π, so the first asymptote is x = π/2. Halfway to it, the value is −3. The graph falls between two asymptotes."
+            },
+            {
+              "option": "Asymptote x = π/4, through (π/8, −3)",
+              "text": "That graph has the period π/2. Here it is π. The period is π, so the first asymptote is x = π/2. Halfway to it, the value is −3. The graph falls between two asymptotes."
+            }
+          ],
+          "right": "Asymptote x = π/2, through (π/4, −3). The period is π, so the first asymptote is x = π/2. Halfway to it, the value is −3. The graph falls between two asymptotes.",
+          "optionPics": {
+            "Asymptote x = π/2, through (π/4, −3)": {
+              "kind": "wave",
+              "fs": [
+                {
+                  "f": "tan",
+                  "a": -3,
+                  "b": 1,
+                  "h": 0,
+                  "k": 0
+                }
+              ],
+              "n": [
+                -4,
+                4
+              ],
+              "st": 1.5707963267948966,
+              "xl": [
+                "−2π",
+                "−3π/2",
+                "−π",
+                "−π/2",
+                "0",
+                "π/2",
+                "π",
+                "3π/2",
+                "2π"
+              ],
+              "y": [
+                -5,
+                5
+              ],
+              "asy": [
+                -4.71238898038469,
+                -1.5707963267948966,
+                1.5707963267948966,
+                4.71238898038469
+              ],
+              "sm": true,
+              "pts": [
+                [
+                  0.7853981633974483,
+                  -3
+                ]
+              ]
+            },
+            "Asymptote x = π/2, through (π/4, 3)": {
+              "kind": "wave",
+              "fs": [
+                {
+                  "f": "tan",
+                  "a": 3,
+                  "b": 1,
+                  "h": 0,
+                  "k": 0
+                }
+              ],
+              "n": [
+                -4,
+                4
+              ],
+              "st": 1.5707963267948966,
+              "xl": [
+                "−2π",
+                "−3π/2",
+                "−π",
+                "−π/2",
+                "0",
+                "π/2",
+                "π",
+                "3π/2",
+                "2π"
+              ],
+              "y": [
+                -5,
+                5
+              ],
+              "asy": [
+                -4.71238898038469,
+                -1.5707963267948966,
+                1.5707963267948966,
+                4.71238898038469
+              ],
+              "sm": true,
+              "pts": [
+                [
+                  0.7853981633974483,
+                  3
+                ]
+              ]
+            },
+            "Asymptote x = π/2, through (π/4, −5)": {
+              "kind": "wave",
+              "fs": [
+                {
+                  "f": "tan",
+                  "a": -5,
+                  "b": 1,
+                  "h": 0,
+                  "k": 0
+                }
+              ],
+              "n": [
+                -4,
+                4
+              ],
+              "st": 1.5707963267948966,
+              "xl": [
+                "−2π",
+                "−3π/2",
+                "−π",
+                "−π/2",
+                "0",
+                "π/2",
+                "π",
+                "3π/2",
+                "2π"
+              ],
+              "y": [
+                -5,
+                5
+              ],
+              "asy": [
+                -4.71238898038469,
+                -1.5707963267948966,
+                1.5707963267948966,
+                4.71238898038469
+              ],
+              "sm": true,
+              "pts": [
+                [
+                  0.7853981633974483,
+                  -5
+                ]
+              ]
+            },
+            "Asymptote x = π/4, through (π/8, −3)": {
+              "kind": "wave",
+              "fs": [
+                {
+                  "f": "tan",
+                  "a": -3,
+                  "b": 2,
+                  "h": 0,
+                  "k": 0
+                }
+              ],
+              "n": [
+                -4,
+                4
+              ],
+              "st": 1.5707963267948966,
+              "xl": [
+                "−2π",
+                "−3π/2",
+                "−π",
+                "−π/2",
+                "0",
+                "π/2",
+                "π",
+                "3π/2",
+                "2π"
+              ],
+              "y": [
+                -5,
+                5
+              ],
+              "asy": [
+                -5.497787143782138,
+                -3.9269908169872414,
+                -2.356194490192345,
+                -0.7853981633974483,
+                0.7853981633974483,
+                2.356194490192345,
+                3.9269908169872414,
+                5.497787143782138
+              ],
+              "sm": true,
+              "pts": [
+                [
+                  0.39269908169872414,
+                  -3
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Which function has this graph?",
+          "answer": "f(x) = −2 tan(2x)",
+          "wrong": [
+            {
+              "option": "f(x) = −2 tan x",
+              "text": "The period here is π/2. The period of a tangent is π divided by the number in front of x. From one asymptote to the next, it is π/2. So π ÷ (π/2) = 2 stands in front of x. Halfway from 0 to the asymptote, the value is −2."
+            },
+            {
+              "option": "f(x) = −tan(2x)",
+              "text": "The marked point shows it: halfway to the asymptote, the value is −2. From one asymptote to the next, it is π/2. So π ÷ (π/2) = 2 stands in front of x. Halfway from 0 to the asymptote, the value is −2."
+            },
+            {
+              "option": "f(x) = 2 tan(2x)",
+              "text": "Between two asymptotes, that graph rises. From one asymptote to the next, it is π/2. So π ÷ (π/2) = 2 stands in front of x. Halfway from 0 to the asymptote, the value is −2."
+            }
+          ],
+          "right": "f(x) = −2 tan(2x). From one asymptote to the next, it is π/2. So π ÷ (π/2) = 2 stands in front of x. Halfway from 0 to the asymptote, the value is −2.",
+          "pic": {
+            "kind": "wave",
+            "fs": [
+              {
+                "f": "tan",
+                "a": -2,
+                "b": 2,
+                "h": 0,
+                "k": 0
+              }
+            ],
+            "n": [
+              -4,
+              4
+            ],
+            "st": 0.7853981633974483,
+            "xl": [
+              "−π",
+              "−3π/4",
+              "−π/2",
+              "−π/4",
+              "0",
+              "π/4",
+              "π/2",
+              "3π/4",
+              "π"
+            ],
+            "y": [
+              -5,
+              5
+            ],
+            "asy": [
+              -2.356194490192345,
+              -0.7853981633974483,
+              0.7853981633974483,
+              2.356194490192345
+            ],
+            "pts": [
+              [
+                0.39269908169872414,
+                -2
+              ]
+            ]
+          }
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "y = tan(2x). How many vertical asymptotes are there between x = 0 and x = π?",
+          "answer": "2",
+          "wrong": [
+            {
+              "option": "3",
+              "text": "Those are the zeros, with both ends. The period is π/2, and it fits 2 times into π. There is one asymptote in the middle of each period."
+            },
+            {
+              "option": "4",
+              "text": "The period is π/2. In each period, there is one of them. The period is π/2, and it fits 2 times into π. There is one asymptote in the middle of each period."
+            },
+            {
+              "option": "5",
+              "text": "That is 3 too much: check your work. The period is π/2, and it fits 2 times into π. There is one asymptote in the middle of each period."
+            }
+          ],
+          "right": "2. The period is π/2, and it fits 2 times into π. There is one asymptote in the middle of each period."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "f(x) = −7 tan(2x). What is f(9π/8)?",
+          "answer": "−7",
+          "wrong": [
+            {
+              "option": "7",
+              "text": "Check the sign: where does the angle end? Inside, it is 9π/4. Take away whole periods of π: π/4 is left, and its tangent is 1. Multiply by −7."
+            },
+            {
+              "option": "1",
+              "text": "Multiply by −7, too. Inside, it is 9π/4. Take away whole periods of π: π/4 is left, and its tangent is 1. Multiply by −7."
+            },
+            {
+              "option": "−7√3/2",
+              "text": "That is the value of a sine or cosine. Inside, it is 9π/4. Take away whole periods of π: π/4 is left, and its tangent is 1. Multiply by −7."
+            }
+          ],
+          "right": "−7. Inside, it is 9π/4. Take away whole periods of π: π/4 is left, and its tangent is 1. Multiply by −7."
+        }
+      ]
+    }
+  ]
+}

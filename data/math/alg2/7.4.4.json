@@ -1,0 +1,515 @@
+{
+  "id": "alg2-7.4.4",
+  "number": "7.4.4",
+  "name": "Graph sine functions",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Five key points for a sine graph",
+      "text": "To draw one wave of y = a sin(bx), you need only five points. Cut the period into four equal parts:\n- start: 0\n- after one quarter: a\n- after two quarters: 0\n- after three quarters: −a\n- after the whole period: 0\nThen join the points with a smooth curve, and repeat it."
+    },
+    {
+      "heading": "Example 1: See it",
+      "text": "This is y = 6 sin(2x). The period is π, so a quarter is π/4. The key points are (0, 0), (π/4, 6), (π/2, 0), (3π/4, −6) and (π, 0).",
+      "kind": "example",
+      "pic": {
+        "kind": "wave",
+        "fs": [
+          {
+            "f": "sin",
+            "a": 6,
+            "b": 2,
+            "h": 0,
+            "k": 0
+          }
+        ],
+        "n": [
+          0,
+          6
+        ],
+        "st": 0.7853981633974483,
+        "xl": [
+          "0",
+          "π/4",
+          "π/2",
+          "3π/4",
+          "π",
+          "5π/4",
+          "3π/2"
+        ],
+        "y": [
+          -7,
+          7
+        ],
+        "pts": [
+          [
+            0,
+            0
+          ],
+          [
+            0.7853981633974483,
+            6
+          ],
+          [
+            1.5707963267948966,
+            0
+          ],
+          [
+            2.356194490192345,
+            -6
+          ],
+          [
+            3.141592653589793,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: Another wave",
+      "text": "y = 20 sin(7x). The period is 2π/7. A quarter of it is π/14. So the first highest point is (π/14, 20), and the first lowest point is (3π/14, −20).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Turned over",
+      "text": "y = −20 sin(7x) goes down first. Its first lowest point is (π/14, −20).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Where does it cross the x-axis?",
+      "text": "A sine crosses the x-axis after every half period. For sin(7x), half a period is π/7. So it crosses at π/7, 2π/7, 3π/7 and so on.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Rising and falling",
+      "text": "y = 20 sin(7x) rises until π/14. Then it falls until 3π/14, for half a period. Then it rises again until 5π/14.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Count the waves",
+      "text": "From 0 to 2π, sin(bx) has b waves. So sin(20x) has 20 waves there, and from 0 to π it has only 10. Each wave has one highest and one lowest point.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: How many solutions?",
+      "text": "How many solutions does 20 sin(9x) = 11 have between 0 and 2π?\n1. Look at the graph of 20 sin(9x), and think of a horizontal line at the height 11.\n2. Each wave goes up to 20. So it meets this line two times: on its way up and on its way down.\n3. There are 9 waves. So there are 18 solutions.\nWith the height 20, each wave meets the line only once, at its top. And with the height 21, there is no solution at all.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A greater number in front of x makes the waves shorter, not longer.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put your x-value into the rule. At the first highest point of a positive sine, the parentheses must give π/2.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Period: 2π divided by b.\n- A quarter of the period takes you to the next key point.\n- Heights of the key points: 0, a, 0, −a, 0.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Which graph belongs to y = 4 sin(3x)?",
+          "answer": "First highest point (π/6, 4), first lowest point (π/2, −4)",
+          "wrong": [
+            {
+              "option": "First highest point (π/2, 4), first lowest point (π/6, −4)",
+              "text": "That graph goes down first. Look at the sign in front. The amplitude is 4, and the period is 2π ÷ 3 = 2π/3. The graph starts at (0, 0) and goes up first."
+            },
+            {
+              "option": "First highest point (π/3, 4), first lowest point (π, −4)",
+              "text": "That wave has the period 4π/3. Here it is 2π/3. The amplitude is 4, and the period is 2π ÷ 3 = 2π/3. The graph starts at (0, 0) and goes up first."
+            },
+            {
+              "option": "First highest point (π/12, 4), first lowest point (π/4, −4)",
+              "text": "That wave has the period π/3. Here it is 2π/3. The amplitude is 4, and the period is 2π ÷ 3 = 2π/3. The graph starts at (0, 0) and goes up first."
+            }
+          ],
+          "right": "First highest point (π/6, 4), first lowest point (π/2, −4). The amplitude is 4, and the period is 2π ÷ 3 = 2π/3. The graph starts at (0, 0) and goes up first.",
+          "optionPics": {
+            "First highest point (π/6, 4), first lowest point (π/2, −4)": {
+              "kind": "wave",
+              "fs": [
+                {
+                  "f": "sin",
+                  "a": 4,
+                  "b": 3,
+                  "h": 0,
+                  "k": 0
+                }
+              ],
+              "n": [
+                0,
+                8
+              ],
+              "st": 0.5235987755982988,
+              "xl": [
+                "0",
+                "π/6",
+                "π/3",
+                "π/2",
+                "2π/3",
+                "5π/6",
+                "π",
+                "7π/6",
+                "4π/3"
+              ],
+              "y": [
+                -5,
+                5
+              ],
+              "sm": true
+            },
+            "First highest point (π/2, 4), first lowest point (π/6, −4)": {
+              "kind": "wave",
+              "fs": [
+                {
+                  "f": "sin",
+                  "a": -4,
+                  "b": 3,
+                  "h": 0,
+                  "k": 0
+                }
+              ],
+              "n": [
+                0,
+                8
+              ],
+              "st": 0.5235987755982988,
+              "xl": [
+                "0",
+                "π/6",
+                "π/3",
+                "π/2",
+                "2π/3",
+                "5π/6",
+                "π",
+                "7π/6",
+                "4π/3"
+              ],
+              "y": [
+                -5,
+                5
+              ],
+              "sm": true
+            },
+            "First highest point (π/3, 4), first lowest point (π, −4)": {
+              "kind": "wave",
+              "fs": [
+                {
+                  "f": "sin",
+                  "a": 4,
+                  "b": 1.5,
+                  "h": 0,
+                  "k": 0
+                }
+              ],
+              "n": [
+                0,
+                8
+              ],
+              "st": 0.5235987755982988,
+              "xl": [
+                "0",
+                "π/6",
+                "π/3",
+                "π/2",
+                "2π/3",
+                "5π/6",
+                "π",
+                "7π/6",
+                "4π/3"
+              ],
+              "y": [
+                -5,
+                5
+              ],
+              "sm": true
+            },
+            "First highest point (π/12, 4), first lowest point (π/4, −4)": {
+              "kind": "wave",
+              "fs": [
+                {
+                  "f": "sin",
+                  "a": 4,
+                  "b": 6,
+                  "h": 0,
+                  "k": 0
+                }
+              ],
+              "n": [
+                0,
+                8
+              ],
+              "st": 0.5235987755982988,
+              "xl": [
+                "0",
+                "π/6",
+                "π/3",
+                "π/2",
+                "2π/3",
+                "5π/6",
+                "π",
+                "7π/6",
+                "4π/3"
+              ],
+              "y": [
+                -5,
+                5
+              ],
+              "sm": true
+            }
+          }
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "y = −4 sin(6x). Where is the first lowest point to the right of the y-axis?",
+          "answer": "(π/12, −4)",
+          "wrong": [
+            {
+              "option": "(π/4, −4)",
+              "text": "There, the graph has its highest point. The period is π/3, and a quarter of it is π/12. This wave starts at (0, 0) and goes down. So it comes to the lowest point after one quarter."
+            },
+            {
+              "option": "(π/2, −4)",
+              "text": "That is right for y = −4 sin x. Divide by 6, too. The period is π/3, and a quarter of it is π/12. This wave starts at (0, 0) and goes down. So it comes to the lowest point after one quarter."
+            },
+            {
+              "option": "(π/6, −4)",
+              "text": "Cut one period into four equal parts once more. The period is π/3, and a quarter of it is π/12. This wave starts at (0, 0) and goes down. So it comes to the lowest point after one quarter."
+            }
+          ],
+          "right": "(π/12, −4). The period is π/3, and a quarter of it is π/12. This wave starts at (0, 0) and goes down. So it comes to the lowest point after one quarter."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "y = −4 sin(2x). Which graph is right?",
+          "answer": "First highest point (3π/4, 4), first lowest point (π/4, −4)",
+          "wrong": [
+            {
+              "option": "First highest point (3π/2, 4), first lowest point (π/2, −4)",
+              "text": "That wave has the period 2π. Here it is π. The amplitude is 4, and the period is 2π ÷ 2 = π. The graph starts at (0, 0) and goes down first."
+            },
+            {
+              "option": "First highest point (3π/8, 4), first lowest point (π/8, −4)",
+              "text": "That wave has the period π/2. Here it is π. The amplitude is 4, and the period is 2π ÷ 2 = π. The graph starts at (0, 0) and goes down first."
+            },
+            {
+              "option": "First highest point (π/4, 4), first lowest point (3π/4, −4)",
+              "text": "That graph goes up first. Look at the sign in front. The amplitude is 4, and the period is 2π ÷ 2 = π. The graph starts at (0, 0) and goes down first."
+            }
+          ],
+          "right": "First highest point (3π/4, 4), first lowest point (π/4, −4). The amplitude is 4, and the period is 2π ÷ 2 = π. The graph starts at (0, 0) and goes down first.",
+          "optionPics": {
+            "First highest point (3π/4, 4), first lowest point (π/4, −4)": {
+              "kind": "wave",
+              "fs": [
+                {
+                  "f": "sin",
+                  "a": -4,
+                  "b": 2,
+                  "h": 0,
+                  "k": 0
+                }
+              ],
+              "n": [
+                0,
+                8
+              ],
+              "st": 0.7853981633974483,
+              "xl": [
+                "0",
+                "π/4",
+                "π/2",
+                "3π/4",
+                "π",
+                "5π/4",
+                "3π/2",
+                "7π/4",
+                "2π"
+              ],
+              "y": [
+                -5,
+                5
+              ],
+              "sm": true
+            },
+            "First highest point (3π/2, 4), first lowest point (π/2, −4)": {
+              "kind": "wave",
+              "fs": [
+                {
+                  "f": "sin",
+                  "a": -4,
+                  "b": 1,
+                  "h": 0,
+                  "k": 0
+                }
+              ],
+              "n": [
+                0,
+                8
+              ],
+              "st": 0.7853981633974483,
+              "xl": [
+                "0",
+                "π/4",
+                "π/2",
+                "3π/4",
+                "π",
+                "5π/4",
+                "3π/2",
+                "7π/4",
+                "2π"
+              ],
+              "y": [
+                -5,
+                5
+              ],
+              "sm": true
+            },
+            "First highest point (3π/8, 4), first lowest point (π/8, −4)": {
+              "kind": "wave",
+              "fs": [
+                {
+                  "f": "sin",
+                  "a": -4,
+                  "b": 4,
+                  "h": 0,
+                  "k": 0
+                }
+              ],
+              "n": [
+                0,
+                8
+              ],
+              "st": 0.7853981633974483,
+              "xl": [
+                "0",
+                "π/4",
+                "π/2",
+                "3π/4",
+                "π",
+                "5π/4",
+                "3π/2",
+                "7π/4",
+                "2π"
+              ],
+              "y": [
+                -5,
+                5
+              ],
+              "sm": true
+            },
+            "First highest point (π/4, 4), first lowest point (3π/4, −4)": {
+              "kind": "wave",
+              "fs": [
+                {
+                  "f": "sin",
+                  "a": 4,
+                  "b": 2,
+                  "h": 0,
+                  "k": 0
+                }
+              ],
+              "n": [
+                0,
+                8
+              ],
+              "st": 0.7853981633974483,
+              "xl": [
+                "0",
+                "π/4",
+                "π/2",
+                "3π/4",
+                "π",
+                "5π/4",
+                "3π/2",
+                "7π/4",
+                "2π"
+              ],
+              "y": [
+                -5,
+                5
+              ],
+              "sm": true
+            }
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "The graph of y = 8 sin(5x) starts at (0, 0). Where does it cross the x-axis for the third time after that?",
+          "answer": "x = 3π/5",
+          "wrong": [
+            {
+              "option": "x = π/2",
+              "text": "There, the graph has a highest or a lowest point. The period is 2π/5. The graph crosses the x-axis after every half period, and that is π/5. So it is x = 3π/5."
+            },
+            {
+              "option": "x = 4π/5",
+              "text": "Count the crossings once more. The start does not count. The period is 2π/5. The graph crosses the x-axis after every half period, and that is π/5. So it is x = 3π/5."
+            },
+            {
+              "option": "x = 6π/5",
+              "text": "In one period, the graph crosses the x-axis two times after its start. The period is 2π/5. The graph crosses the x-axis after every half period, and that is π/5. So it is x = 3π/5."
+            }
+          ],
+          "right": "x = 3π/5. The period is 2π/5. The graph crosses the x-axis after every half period, and that is π/5. So it is x = 3π/5."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "y = −8 sin x. Where does the graph rise all the time?",
+          "answer": "π/2 < x < 3π/2",
+          "wrong": [
+            {
+              "option": "0 < x < π",
+              "text": "There, the graph is on one side of the x-axis. But it both rises and falls. A quarter of the period is π/2. The graph falls to its lowest point at x = π/2, then it rises until x = 3π/2, and then it falls again."
+            },
+            {
+              "option": "π < x < 2π",
+              "text": "There, the graph is on one side of the x-axis. But it both rises and falls. A quarter of the period is π/2. The graph falls to its lowest point at x = π/2, then it rises until x = 3π/2, and then it falls again."
+            },
+            {
+              "option": "3π/2 < x < 5π/2",
+              "text": "There, the graph falls. A quarter of the period is π/2. The graph falls to its lowest point at x = π/2, then it rises until x = 3π/2, and then it falls again."
+            }
+          ],
+          "right": "π/2 < x < 3π/2. A quarter of the period is π/2. The graph falls to its lowest point at x = π/2, then it rises until x = 3π/2, and then it falls again."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "y = −9 sin(7x). How many lowest points does the graph have between x = 0 and x = 2π?",
+          "answer": "7",
+          "wrong": [
+            {
+              "option": "6",
+              "text": "Each whole wave has exactly one of them. From 0 to 2π, there are 7 waves. Each wave has one lowest point."
+            },
+            {
+              "option": "5",
+              "text": "That is 2 too little: check your work. From 0 to 2π, there are 7 waves. Each wave has one lowest point."
+            },
+            {
+              "option": "14",
+              "text": "Highest and lowest points together are twice as many. From 0 to 2π, there are 7 waves. Each wave has one lowest point."
+            }
+          ],
+          "right": "7. From 0 to 2π, there are 7 waves. Each wave has one lowest point."
+        }
+      ]
+    }
+  ]
+}

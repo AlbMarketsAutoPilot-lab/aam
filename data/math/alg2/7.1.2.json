@@ -1,0 +1,465 @@
+{
+  "id": "alg2-7.1.2",
+  "number": "7.1.2",
+  "name": "Trigonometric ratios: find a side length",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Find a side with an angle and one side",
+      "text": "In a right triangle, one side and one acute angle are enough to find the other sides. A calculator knows the sine, the cosine and the tangent of every angle. In this lesson, the values are given, rounded to two decimal places.\n1. Mark the angle. Which side do you know, and which one do you look for?\n2. Choose the ratio with exactly these two sides.\n3. Write the equation, and solve it for x.\nThe ratios again: the sine is opposite over hypotenuse, the cosine is adjacent over hypotenuse, and the tangent is opposite over adjacent."
+    },
+    {
+      "heading": "Example 1: See it",
+      "text": "The hypotenuse is 50 long, and x is opposite the angle of 30°. These two sides belong to the sine: sin 30° = x/50. The sine of 30° is 0.5, so x is 25.",
+      "kind": "example",
+      "pic": {
+        "kind": "rtri",
+        "w": 1.7320508075688772,
+        "h": 1,
+        "v": "x",
+        "s": "50",
+        "A": "30°"
+      }
+    },
+    {
+      "heading": "Example 2: The side beside the angle",
+      "text": "The hypotenuse is 200 m, and the angle is 10°. cos 10° ≈ 0.98. The side beside the angle is 200 times 0.98, or 196 m.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Without the hypotenuse",
+      "text": "The leg beside an angle of 10° is 300 m long. tan 10° ≈ 0.18. So the opposite leg is 300 times 0.18, or 54 m.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: x is the hypotenuse",
+      "text": "The leg opposite an angle of 10° is 34 m long. sin 10° ≈ 0.17.\n1. Write the equation: sin 10° = 34/x.\n2. Now x stands below the line. So divide: 34 by 0.17 is 200. x is 200 m long.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A story",
+      "text": "A ramp goes up at 10°. It is 150 m long. Its length is the hypotenuse, and its height is opposite the angle. So the height is 150 times 0.17, or 25.5 m.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Looking down",
+      "text": "From the top of a cliff, you see a ship 10° below the horizontal line. From the ship, the angle up to you is 10°, too. The height of the cliff is opposite this angle, and the distance of the ship is beside it. That is the tangent.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Two triangles",
+      "text": "A cross stands on top of a hill. From a point on flat ground, 1,000 m from the middle of the hill, the angle up to the top of the hill is 10°, and the angle up to the top of the cross is 11°. tan 10° ≈ 0.18 and tan 11° ≈ 0.19. How tall is the cross?\n1. Height of the hill: 180 m.\n2. Height of the top of the cross: 190 m.\n3. The difference is the cross alone: 10 m.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "If the unknown side stands below the line, you must divide by the ratio. The hypotenuse must always be the longest side.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Is your answer possible? A leg is shorter than the hypotenuse.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Choose the ratio by the two sides in the question.\n- x above the line: multiply. x below the line: divide.\n- Heights in two triangles: find both, then subtract.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "sin 20° ≈ 0.34, cos 20° ≈ 0.94, tan 20° ≈ 0.36. What is the length of x, about?",
+          "answer": "10.2 m",
+          "wrong": [
+            {
+              "option": "88.2 m",
+              "text": "Here you must multiply, not divide. x is opposite the angle, and 30 meters is the hypotenuse. So x = 30 × sin 20° ≈ 10.2."
+            },
+            {
+              "option": "28.2 m",
+              "text": "The cosine uses the leg beside the angle and the hypotenuse. x is opposite the angle, and 30 meters is the hypotenuse. So x = 30 × sin 20° ≈ 10.2."
+            },
+            {
+              "option": "10.8 m",
+              "text": "The tangent uses the two legs. x is opposite the angle, and 30 meters is the hypotenuse. So x = 30 × sin 20° ≈ 10.2."
+            }
+          ],
+          "right": "10.2 m. x is opposite the angle, and 30 meters is the hypotenuse. So x = 30 × sin 20° ≈ 10.2.",
+          "pic": {
+            "kind": "rtri",
+            "w": 1,
+            "h": 0.36397023426620234,
+            "v": "x",
+            "s": "30 m",
+            "A": "20°"
+          }
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Which equation is right for x?",
+          "answer": "cos 25° = x/32",
+          "wrong": [
+            {
+              "option": "sin 25° = x/32",
+              "text": "The sine uses the opposite leg and the hypotenuse. The cosine uses the leg beside the angle and the hypotenuse. So cos 25° = x/32."
+            },
+            {
+              "option": "cos 25° = 32/x",
+              "text": "The fraction is upside down. The cosine uses the leg beside the angle and the hypotenuse. So cos 25° = x/32."
+            },
+            {
+              "option": "tan 25° = x/32",
+              "text": "The tangent uses the two legs. The cosine uses the leg beside the angle and the hypotenuse. So cos 25° = x/32."
+            }
+          ],
+          "right": "cos 25° = x/32. The cosine uses the leg beside the angle and the hypotenuse. So cos 25° = x/32.",
+          "pic": {
+            "kind": "rtri",
+            "w": 1,
+            "h": 0.4663076581549986,
+            "b": "x",
+            "s": "32 m",
+            "A": "25°"
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "sin 48° ≈ 0.74, cos 48° ≈ 0.67, tan 48° ≈ 1.11. What is the length of x, about?",
+          "answer": "7.77 m",
+          "wrong": [
+            {
+              "option": "4.69 m",
+              "text": "The cosine uses the leg beside the angle and the hypotenuse. x is opposite the angle, and 7 meters is the leg beside it. So x = 7 × tan 48° ≈ 7.77."
+            },
+            {
+              "option": "6.3 m",
+              "text": "Here you must multiply, not divide. x is opposite the angle, and 7 meters is the leg beside it. So x = 7 × tan 48° ≈ 7.77."
+            },
+            {
+              "option": "5.18 m",
+              "text": "The sine uses the opposite leg and the hypotenuse. x is opposite the angle, and 7 meters is the leg beside it. So x = 7 × tan 48° ≈ 7.77."
+            }
+          ],
+          "right": "7.77 m. x is opposite the angle, and 7 meters is the leg beside it. So x = 7 × tan 48° ≈ 7.77.",
+          "pic": {
+            "kind": "rtri",
+            "w": 1.110612514829193,
+            "h": 1,
+            "b": "x",
+            "v": "7 m",
+            "T": "48°"
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "A ladder is 8 meters long and leans against a wall. It makes an angle of 62° with the ground. How high does the ladder reach, about? sin 62° ≈ 0.88, cos 62° ≈ 0.47, tan 62° ≈ 1.88.",
+          "answer": "7.04 m",
+          "wrong": [
+            {
+              "option": "15.04 m",
+              "text": "The tangent uses the two legs. The height is opposite the angle, and the given length is the hypotenuse. So use the sine: 8 × 0.88 = 7.04."
+            },
+            {
+              "option": "9.1 m",
+              "text": "Here you must multiply, not divide. The height is opposite the angle, and the given length is the hypotenuse. So use the sine: 8 × 0.88 = 7.04."
+            },
+            {
+              "option": "8.04 m",
+              "text": "That is 1 m too much: check your work. The height is opposite the angle, and the given length is the hypotenuse. So use the sine: 8 × 0.88 = 7.04."
+            }
+          ],
+          "right": "7.04 m. The height is opposite the angle, and the given length is the hypotenuse. So use the sine: 8 × 0.88 = 7.04."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "sin 35° ≈ 0.57, cos 35° ≈ 0.82, tan 35° ≈ 0.7. What is the length of x, about?",
+          "answer": "55 m",
+          "wrong": [
+            {
+              "option": "31.6 m",
+              "text": "The tangent uses the two legs. x is the hypotenuse: cos 35° = 45.1/x. So x = 45.1 ÷ 0.82 = 55."
+            },
+            {
+              "option": "79.1 m",
+              "text": "The sine uses the opposite leg and the hypotenuse. x is the hypotenuse: cos 35° = 45.1/x. So x = 45.1 ÷ 0.82 = 55."
+            },
+            {
+              "option": "64.4 m",
+              "text": "The tangent uses the two legs. x is the hypotenuse: cos 35° = 45.1/x. So x = 45.1 ÷ 0.82 = 55."
+            }
+          ],
+          "right": "55 m. x is the hypotenuse: cos 35° = 45.1/x. So x = 45.1 ÷ 0.82 = 55.",
+          "pic": {
+            "kind": "rtri",
+            "w": 1,
+            "h": 0.7002075382097097,
+            "b": "45.1 m",
+            "s": "x",
+            "A": "35°"
+          }
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "From the top of a lighthouse, a boat is seen at an angle of 20° below the horizontal line. The top is 93.6 meters above the sea. About how far is the boat from the foot of the lighthouse? sin 20° ≈ 0.34, cos 20° ≈ 0.94, tan 20° ≈ 0.36.",
+          "answer": "260 m",
+          "wrong": [
+            {
+              "option": "99.6 m",
+              "text": "The cosine uses the leg beside the angle and the hypotenuse. The boat sees the top at the same angle, 20°. The height is opposite it, and the distance is beside it: tan 20° = 93.6/x. So x = 93.6 ÷ 0.36 = 260."
+            },
+            {
+              "option": "275.3 m",
+              "text": "The sine uses the opposite leg and the hypotenuse. The boat sees the top at the same angle, 20°. The height is opposite it, and the distance is beside it: tan 20° = 93.6/x. So x = 93.6 ÷ 0.36 = 260."
+            },
+            {
+              "option": "261 m",
+              "text": "That is 1 m too much: check your work. The boat sees the top at the same angle, 20°. The height is opposite it, and the distance is beside it: tan 20° = 93.6/x. So x = 93.6 ÷ 0.36 = 260."
+            }
+          ],
+          "right": "260 m. The boat sees the top at the same angle, 20°. The height is opposite it, and the distance is beside it: tan 20° = 93.6/x. So x = 93.6 ÷ 0.36 = 260."
+        }
+      ]
+    }
+  ],
+  "us": {
+    "intro": [
+      {
+        "heading": "Find a side with an angle and one side",
+        "text": "In a right triangle, one side and one acute angle are enough to find the other sides. A calculator knows the sine, the cosine and the tangent of every angle. In this lesson, the values are given, rounded to two decimal places.\n1. Mark the angle. Which side do you know, and which one do you look for?\n2. Choose the ratio with exactly these two sides.\n3. Write the equation, and solve it for x.\nThe ratios again: the sine is opposite over hypotenuse, the cosine is adjacent over hypotenuse, and the tangent is opposite over adjacent."
+      },
+      {
+        "heading": "Example 1: See it",
+        "text": "The hypotenuse is 50 long, and x is opposite the angle of 30°. These two sides belong to the sine: sin 30° = x/50. The sine of 30° is 0.5, so x is 25.",
+        "kind": "example",
+        "pic": {
+          "kind": "rtri",
+          "w": 1.7320508075688772,
+          "h": 1,
+          "v": "x",
+          "s": "50",
+          "A": "30°"
+        }
+      },
+      {
+        "heading": "Example 2: The side beside the angle",
+        "text": "The hypotenuse is 300 ft, and the angle is 10°. cos 10° ≈ 0.98. The side beside the angle is 300 times 0.98, or 294 ft.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: Without the hypotenuse",
+        "text": "The leg beside an angle of 10° is 200 ft long. tan 10° ≈ 0.18. So the opposite leg is 200 times 0.18, or 36 ft.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: x is the hypotenuse",
+        "text": "The leg opposite an angle of 10° is 51 ft long. sin 10° ≈ 0.17.\n1. Write the equation: sin 10° = 51/x.\n2. Now x stands below the line. So divide: 51 by 0.17 is 300. x is 300 ft long.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: A story",
+        "text": "A ramp goes up at 10°. It is 250 ft long. Its length is the hypotenuse, and its height is opposite the angle. So the height is 250 times 0.17, or 42.5 ft.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 6: Looking down",
+        "text": "From the top of a cliff, you see a ship 10° below the horizontal line. From the ship, the angle up to you is 10°, too. The height of the cliff is opposite this angle, and the distance of the ship is beside it. That is the tangent.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 7: Two triangles",
+        "text": "A cross stands on top of a hill. From a point on flat ground, 3,000 ft from the middle of the hill, the angle up to the top of the hill is 10°, and the angle up to the top of the cross is 11°. tan 10° ≈ 0.18 and tan 11° ≈ 0.19. How tall is the cross?\n1. Height of the hill: 540 ft.\n2. Height of the top of the cross: 570 ft.\n3. The difference is the cross alone: 30 ft.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "If the unknown side stands below the line, you must divide by the ratio. The hypotenuse must always be the longest side.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Is your answer possible? A leg is shorter than the hypotenuse.",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Choose the ratio by the two sides in the question.\n- x above the line: multiply. x below the line: divide.\n- Heights in two triangles: find both, then subtract.",
+        "kind": "sum"
+      }
+    ],
+    "sets": [
+      {
+        "questions": [
+          {
+            "level": "easy",
+            "points": 1,
+            "question": "sin 70° ≈ 0.94, cos 70° ≈ 0.34, tan 70° ≈ 2.75. What is the length of x, about?",
+            "answer": "56.4 ft",
+            "wrong": [
+              {
+                "option": "20.4 ft",
+                "text": "The cosine uses the leg beside the angle and the hypotenuse. x is opposite the angle, and 60 feet is the hypotenuse. So x = 60 × sin 70° ≈ 56.4."
+              },
+              {
+                "option": "165 ft",
+                "text": "The tangent uses the two legs. x is opposite the angle, and 60 feet is the hypotenuse. So x = 60 × sin 70° ≈ 56.4."
+              },
+              {
+                "option": "63.8 ft",
+                "text": "Here you must multiply, not divide. x is opposite the angle, and 60 feet is the hypotenuse. So x = 60 × sin 70° ≈ 56.4."
+              }
+            ],
+            "right": "56.4 ft. x is opposite the angle, and 60 feet is the hypotenuse. So x = 60 × sin 70° ≈ 56.4.",
+            "pic": {
+              "kind": "rtri",
+              "w": 1,
+              "h": 2.7474774194546216,
+              "v": "x",
+              "s": "60 ft",
+              "A": "70°"
+            }
+          },
+          {
+            "level": "easy",
+            "points": 1,
+            "question": "With which equation can you find x?",
+            "answer": "cos 50° = x/35",
+            "wrong": [
+              {
+                "option": "cos 50° = 35/x",
+                "text": "The fraction is upside down. The cosine uses the leg beside the angle and the hypotenuse. So cos 50° = x/35."
+              },
+              {
+                "option": "sin 50° = x/35",
+                "text": "The sine uses the opposite leg and the hypotenuse. The cosine uses the leg beside the angle and the hypotenuse. So cos 50° = x/35."
+              },
+              {
+                "option": "tan 50° = x/35",
+                "text": "The tangent uses the two legs. The cosine uses the leg beside the angle and the hypotenuse. So cos 50° = x/35."
+              }
+            ],
+            "right": "cos 50° = x/35. The cosine uses the leg beside the angle and the hypotenuse. So cos 50° = x/35.",
+            "pic": {
+              "kind": "rtri",
+              "w": 1,
+              "h": 1.19175359259421,
+              "b": "x",
+              "s": "35 ft",
+              "A": "50°"
+            }
+          },
+          {
+            "level": "medium",
+            "points": 3,
+            "question": "sin 70° ≈ 0.94, cos 70° ≈ 0.34, tan 70° ≈ 2.75. What is the length of x, about?",
+            "answer": "60.5 ft",
+            "wrong": [
+              {
+                "option": "20.68 ft",
+                "text": "The sine uses the opposite leg and the hypotenuse. x is opposite the angle, and 22 feet is the leg beside it. So x = 22 × tan 70° ≈ 60.5."
+              },
+              {
+                "option": "8 ft",
+                "text": "Here you must multiply, not divide. x is opposite the angle, and 22 feet is the leg beside it. So x = 22 × tan 70° ≈ 60.5."
+              },
+              {
+                "option": "7.48 ft",
+                "text": "The cosine uses the leg beside the angle and the hypotenuse. x is opposite the angle, and 22 feet is the leg beside it. So x = 22 × tan 70° ≈ 60.5."
+              }
+            ],
+            "right": "60.5 ft. x is opposite the angle, and 22 feet is the leg beside it. So x = 22 × tan 70° ≈ 60.5.",
+            "pic": {
+              "kind": "rtri",
+              "w": 1,
+              "h": 2.7474774194546216,
+              "b": "22 ft",
+              "v": "x",
+              "A": "70°"
+            }
+          },
+          {
+            "level": "medium",
+            "points": 3,
+            "question": "A ladder is 10 feet long and leans against a wall. It makes an angle of 70° with the ground. About how high up the wall does it reach? sin 70° ≈ 0.94, cos 70° ≈ 0.34, tan 70° ≈ 2.75.",
+            "answer": "9.4 ft",
+            "wrong": [
+              {
+                "option": "0.6 ft",
+                "text": "That subtracts the two lengths. The height is opposite the angle, and the given length is the hypotenuse. So use the sine: 10 × 0.94 = 9.4."
+              },
+              {
+                "option": "3.4 ft",
+                "text": "The cosine uses the leg beside the angle and the hypotenuse. The height is opposite the angle, and the given length is the hypotenuse. So use the sine: 10 × 0.94 = 9.4."
+              },
+              {
+                "option": "27.5 ft",
+                "text": "The tangent uses the two legs. The height is opposite the angle, and the given length is the hypotenuse. So use the sine: 10 × 0.94 = 9.4."
+              }
+            ],
+            "right": "9.4 ft. The height is opposite the angle, and the given length is the hypotenuse. So use the sine: 10 × 0.94 = 9.4."
+          },
+          {
+            "level": "hard",
+            "points": 6,
+            "question": "sin 20° ≈ 0.34, cos 20° ≈ 0.94, tan 20° ≈ 0.36. What is the length of x, about?",
+            "answer": "80 ft",
+            "wrong": [
+              {
+                "option": "208.9 ft",
+                "text": "The tangent uses the two legs. x is the hypotenuse: cos 20° = 75.2/x. So x = 75.2 ÷ 0.94 = 80."
+              },
+              {
+                "option": "221.2 ft",
+                "text": "The sine uses the opposite leg and the hypotenuse. x is the hypotenuse: cos 20° = 75.2/x. So x = 75.2 ÷ 0.94 = 80."
+              },
+              {
+                "option": "81 ft",
+                "text": "That is 1 ft too much: check your work. x is the hypotenuse: cos 20° = 75.2/x. So x = 75.2 ÷ 0.94 = 80."
+              }
+            ],
+            "right": "80 ft. x is the hypotenuse: cos 20° = 75.2/x. So x = 75.2 ÷ 0.94 = 80.",
+            "pic": {
+              "kind": "rtri",
+              "w": 1,
+              "h": 0.36397023426620234,
+              "b": "75.2 ft",
+              "s": "x",
+              "A": "20°"
+            }
+          },
+          {
+            "level": "hard",
+            "points": 6,
+            "question": "From the top of a lighthouse, a boat is seen at an angle of 35° below the horizontal line. The top is 350 feet above the sea. About how far is the boat from the foot of the lighthouse? sin 35° ≈ 0.57, cos 35° ≈ 0.82, tan 35° ≈ 0.7.",
+            "answer": "500 ft",
+            "wrong": [
+              {
+                "option": "199.5 ft",
+                "text": "Look which side is unknown: it stands below the line. The boat sees the top at the same angle, 35°. The height is opposite it, and the distance is beside it: tan 35° = 350/x. So x = 350 ÷ 0.7 = 500."
+              },
+              {
+                "option": "245 ft",
+                "text": "The unknown side stands below the line of the ratio, so divide. The boat sees the top at the same angle, 35°. The height is opposite it, and the distance is beside it: tan 35° = 350/x. So x = 350 ÷ 0.7 = 500."
+              },
+              {
+                "option": "426.8 ft",
+                "text": "The cosine uses the leg beside the angle and the hypotenuse. The boat sees the top at the same angle, 35°. The height is opposite it, and the distance is beside it: tan 35° = 350/x. So x = 350 ÷ 0.7 = 500."
+              }
+            ],
+            "right": "500 ft. The boat sees the top at the same angle, 35°. The height is opposite it, and the distance is beside it: tan 35° = 350/x. So x = 350 ÷ 0.7 = 500."
+          }
+        ]
+      }
+    ]
+  }
+}

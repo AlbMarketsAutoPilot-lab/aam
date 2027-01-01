@@ -1,0 +1,229 @@
+{
+  "id": "alg2-7.1.4",
+  "number": "7.1.4",
+  "name": "Trigonometric ratios: csc, sec, and cot",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Three more ratios",
+      "text": "A right triangle has three sides, so there are six ways to divide one side by another one. You know three of them. The other three are their reciprocals. They are turned over:\n- cosecant: csc θ = hypotenuse / opposite leg, and that is 1/sin θ\n- secant: sec θ = hypotenuse / adjacent leg, and that is 1/cos θ\n- cotangent: cot θ = adjacent leg / opposite leg, and that is 1/tan θ"
+    },
+    {
+      "heading": "Example 1: See it",
+      "text": "The leg opposite θ is 9, the leg beside θ is 40, and the hypotenuse is 41. So csc θ = 41/9, sec θ = 41/40, and cot θ = 40/9.",
+      "kind": "example",
+      "pic": {
+        "kind": "rtri",
+        "w": 40,
+        "h": 18,
+        "b": "40",
+        "v": "9",
+        "s": "41",
+        "A": "θ"
+      }
+    },
+    {
+      "heading": "Example 2: Turn it over",
+      "text": "cos θ = 11/61. So sec θ = 61/11.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A side is missing",
+      "text": "The hypotenuse is 61, and the leg opposite θ is 60. What is cot θ?\n1. The other leg is the square root of 3,721 − 3,600, and that is 11.\n2. cot θ is adjacent over opposite: 11/60.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Exact values",
+      "text": "cos 30° = √3/2. Turn it over: 2/√3. Multiply above and below the line by √3, and you get sec 30° = 2√3/3.\nIn the same way, csc 45° = √2, sec 60° = 2, and cot 30° = √3.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: From one ratio to another one",
+      "text": "csc θ = 61/60. The hypotenuse is 61, and the opposite leg is 60. The adjacent leg is 11. So sec θ = 61/11.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Which one is greater than 1?",
+      "text": "The hypotenuse is the longest side. So the secant and the cosecant of an acute angle are always greater than 1.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: A sum of two ratios",
+      "text": "sec θ = 41/9, and θ is an acute angle. What is csc θ + cot θ?\n1. The hypotenuse is 41, and the adjacent leg is 9. So the opposite leg is 40.\n2. csc θ = 41/40, and cot θ = 9/40.\n3. Together that is 50/40, or 5/4.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The names do not go together as you may think. The **co**secant belongs to the sine, and the secant belongs to the **co**sine. In each pair, exactly one name begins with \"co\".",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Multiply a ratio by its reciprocal. The product must be 1.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- csc θ = 1/sin θ\n- sec θ = 1/cos θ\n- cot θ = 1/tan θ",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "The triangle shows an angle θ. What is sec θ?",
+          "answer": "29/20",
+          "wrong": [
+            {
+              "option": "20/21",
+              "text": "That is adjacent leg / opposite leg, so it is the cotangent. The secant is hypotenuse / adjacent leg: 29/20."
+            },
+            {
+              "option": "29/21",
+              "text": "That is hypotenuse / opposite leg, so it is the cosecant. The secant is hypotenuse / adjacent leg: 29/20."
+            },
+            {
+              "option": "20/29",
+              "text": "That is cos θ. Turn it over. The secant is hypotenuse / adjacent leg: 29/20."
+            }
+          ],
+          "right": "29/20. The secant is hypotenuse / adjacent leg: 29/20.",
+          "pic": {
+            "kind": "rtri",
+            "w": 20,
+            "h": 21,
+            "b": "20",
+            "v": "21",
+            "s": "29",
+            "A": "θ"
+          }
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "θ is an acute angle, and sin θ = 12/13. Find csc θ.",
+          "answer": "13/12",
+          "wrong": [
+            {
+              "option": "12/5",
+              "text": "That is opposite leg / adjacent leg, so it is the tangent. The cosecant is the reciprocal of the sine: csc θ = 1/sin θ. Turn 12/13 over."
+            },
+            {
+              "option": "5/12",
+              "text": "That is adjacent leg / opposite leg, so it is the cotangent. The cosecant is the reciprocal of the sine: csc θ = 1/sin θ. Turn 12/13 over."
+            },
+            {
+              "option": "5/13",
+              "text": "That is adjacent leg / hypotenuse, so it is the cosine. The cosecant is the reciprocal of the sine: csc θ = 1/sin θ. Turn 12/13 over."
+            }
+          ],
+          "right": "13/12. The cosecant is the reciprocal of the sine: csc θ = 1/sin θ. Turn 12/13 over."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "First find the missing side. Find csc θ.",
+          "answer": "13/5",
+          "wrong": [
+            {
+              "option": "12/5",
+              "text": "That is adjacent leg / opposite leg, so it is the cotangent. 13² − 12² = 5², so the missing side is 5. The cosecant is hypotenuse / opposite leg: 13/5."
+            },
+            {
+              "option": "5/13",
+              "text": "That is sin θ. Turn it over. 13² − 12² = 5², so the missing side is 5. The cosecant is hypotenuse / opposite leg: 13/5."
+            },
+            {
+              "option": "13/12",
+              "text": "That is hypotenuse / adjacent leg, so it is the secant. 13² − 12² = 5², so the missing side is 5. The cosecant is hypotenuse / opposite leg: 13/5."
+            }
+          ],
+          "right": "13/5. 13² − 12² = 5², so the missing side is 5. The cosecant is hypotenuse / opposite leg: 13/5.",
+          "pic": {
+            "kind": "rtri",
+            "w": 12,
+            "h": 5,
+            "b": "12",
+            "v": "",
+            "s": "13",
+            "A": "θ"
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "The triangle has a right angle at C. The leg opposite angle B is 12 long, the leg opposite angle A is 5 long, and the hypotenuse is 13 long. Which ratio is 13/5?",
+          "answer": "sec B",
+          "wrong": [
+            {
+              "option": "cos B",
+              "text": "13/5 is greater than 1. cos B is its reciprocal. For angle B, the secant is hypotenuse / adjacent leg, and that is 13/5."
+            },
+            {
+              "option": "sec A",
+              "text": "From angle A, the two legs change places. For angle B, the secant is hypotenuse / adjacent leg, and that is 13/5."
+            },
+            {
+              "option": "cot B",
+              "text": "The cotangent does not use the hypotenuse. For angle B, the secant is hypotenuse / adjacent leg, and that is 13/5."
+            }
+          ],
+          "right": "sec B. For angle B, the secant is hypotenuse / adjacent leg, and that is 13/5.",
+          "pic": {
+            "kind": "rtri",
+            "w": 12,
+            "h": 5,
+            "A": "A",
+            "T": "B"
+          }
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Find the exact value of 6 × sec 60°.",
+          "answer": "12",
+          "wrong": [
+            {
+              "option": "4√3",
+              "text": "That is 6 times csc 60°. cos 60° = 1/2. Its reciprocal is 2, and 6 times as much is 12."
+            },
+            {
+              "option": "2√3",
+              "text": "That is 6 times cot 60°. cos 60° = 1/2. Its reciprocal is 2, and 6 times as much is 12."
+            },
+            {
+              "option": "3",
+              "text": "That is 6 times cos 60°. cos 60° = 1/2. Its reciprocal is 2, and 6 times as much is 12."
+            }
+          ],
+          "right": "12. cos 60° = 1/2. Its reciprocal is 2, and 6 times as much is 12."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "θ is an acute angle, and cot θ = 12/5. What is csc θ?",
+          "answer": "13/5",
+          "wrong": [
+            {
+              "option": "12/13",
+              "text": "That is adjacent leg / hypotenuse, so it is the cosine. Draw a triangle with these two sides. The third side is 13, because 5² + 12² = 13². The cosecant is hypotenuse / opposite leg: 13/5."
+            },
+            {
+              "option": "5/13",
+              "text": "That is opposite leg / hypotenuse, so it is the sine. Draw a triangle with these two sides. The third side is 13, because 5² + 12² = 13². The cosecant is hypotenuse / opposite leg: 13/5."
+            },
+            {
+              "option": "13/12",
+              "text": "That is hypotenuse / adjacent leg, so it is the secant. Draw a triangle with these two sides. The third side is 13, because 5² + 12² = 13². The cosecant is hypotenuse / opposite leg: 13/5."
+            }
+          ],
+          "right": "13/5. Draw a triangle with these two sides. The third side is 13, because 5² + 12² = 13². The cosecant is hypotenuse / opposite leg: 13/5."
+        }
+      ]
+    }
+  ]
+}

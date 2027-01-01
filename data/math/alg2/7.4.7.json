@@ -1,0 +1,226 @@
+{
+  "id": "alg2-7.4.7",
+  "number": "7.4.7",
+  "name": "Write equations of sine and cosine functions using properties",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "From properties to a rule",
+      "text": "Sometimes there is no graph, only a description. Four numbers are enough for the rule y = a cos(bx) + k or y = a sin(bx) + k:\n- The **midline** k is the mean of the highest and the lowest value.\n- The **amplitude** is half the distance between these two values.\n- b is 2π divided by the period.\n- The start tells you sine or cosine, and the sign of a. At the top: cosine. At the bottom: cosine with a minus sign. On the midline: sine."
+    },
+    {
+      "heading": "Example 1: See it",
+      "text": "This wave goes between −1 and 5. The midline is y = 2, and the amplitude is 3. It starts at the top, so it is a cosine. Its period is 2π, so b is 1. The rule is y = 3 cos x + 2.",
+      "kind": "example",
+      "pic": {
+        "kind": "wave",
+        "fs": [
+          {
+            "f": "cos",
+            "a": 3,
+            "b": 1,
+            "h": 0,
+            "k": 2
+          }
+        ],
+        "n": [
+          0,
+          6
+        ],
+        "st": 1.5707963267948966,
+        "xl": [
+          "0",
+          "π/2",
+          "π",
+          "3π/2",
+          "2π",
+          "5π/2",
+          "3π"
+        ],
+        "y": [
+          -2,
+          6
+        ],
+        "mid": 2
+      }
+    },
+    {
+      "heading": "Example 2: Highest and lowest value",
+      "text": "A wave goes between −30 and 70. The sum of both is 40, so the midline is y = 20. The distance is 100, so the amplitude is 50.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The period has π",
+      "text": "The period is 2π/9. So b is 9. With the amplitude 20, a sine has the rule y = 20 sin(9x).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: The period is a whole number",
+      "text": "The period is 14. Then b is 2π/14, or π/7. A cosine with the amplitude 20 has the rule y = 20 cos((π/7)x).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: From two points",
+      "text": "A highest point is (11, 70), and the next lowest point is (31, −30). From 11 to 31, it is 20, and that is half a period. So the period is 40, and b is π/20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A wave in time",
+      "text": "A light changes between 42 and 58 percent. One wave takes 14 seconds, and it starts at the lowest value. The midline is 50, and the amplitude is 8. So f(t) = −8 cos((π/7)t) + 50.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Find a value",
+      "text": "The loudness of a horn changes like a wave. It starts at its highest value, 96 decibels. After 15 seconds, it comes to its lowest value, 36 decibels, for the first time. What is the value after 5 seconds?\n1. The midline is 66, and the amplitude is 30.\n2. Half a period is 15 seconds, so the period is 30 seconds, and b is π/15.\n3. So f(t) = 30 cos((π/15)t) + 66.\n4. For t = 5, the angle is π/3, and its cosine is 1/2. So the value is 15 more than 66, and that is 81.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The time from the highest to the lowest value is only half a period.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Midline plus amplitude must give the highest value, and midline minus amplitude the lowest one.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Midline: mean of the highest and the lowest value.\n- Amplitude: half their distance.\n- b: 2π divided by the period.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Which sine function has the amplitude 7 and the period 2π/3?",
+          "answer": "y = 7 sin(3x)",
+          "wrong": [
+            {
+              "option": "y = 7 sin((1/3)x)",
+              "text": "The period is 2π divided by the number in front of x. Here that is 2π ÷ 3 = 2π/3. The amplitude stands in front. For the period, 2π ÷ 3 = 2π/3. So it is y = 7 sin(3x)."
+            },
+            {
+              "option": "y = 7 sin((3/2)x)",
+              "text": "That wave has the period 4π/3. Here it is 2π/3. The amplitude stands in front. For the period, 2π ÷ 3 = 2π/3. So it is y = 7 sin(3x)."
+            },
+            {
+              "option": "y = 14 sin(3x)",
+              "text": "The number in front is the amplitude, 7. Do not double it. The amplitude stands in front. For the period, 2π ÷ 3 = 2π/3. So it is y = 7 sin(3x)."
+            }
+          ],
+          "right": "y = 7 sin(3x). The amplitude stands in front. For the period, 2π ÷ 3 = 2π/3. So it is y = 7 sin(3x)."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "A wave goes up and down between its lowest value −9 and its highest value −5. Its midline is y = k. What is k?",
+          "answer": "−7",
+          "wrong": [
+            {
+              "option": "−9",
+              "text": "That is the lowest value. The mean of both values: (−5 + (−9))/2 = −7."
+            },
+            {
+              "option": "−14",
+              "text": "Divide by 2, too. The mean of both values: (−5 + (−9))/2 = −7."
+            },
+            {
+              "option": "−8",
+              "text": "That is 1 too little: check your work. The mean of both values: (−5 + (−9))/2 = −7."
+            }
+          ],
+          "right": "−7. The mean of both values: (−5 + (−9))/2 = −7."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "A wave starts at its highest point, (0, −1). Its lowest value is −11, and its period is 2π/5. Which rule fits?",
+          "answer": "y = 5 cos(5x) − 6",
+          "wrong": [
+            {
+              "option": "y = 5 cos(10x) − 6",
+              "text": "That wave has the period π/5. Here it is 2π/5. The midline is y = −6, and the amplitude is 5. The wave starts at its highest point, so it is a cosine. And 2π ÷ 5 = 2π/5."
+            },
+            {
+              "option": "y = 10 cos(5x) − 6",
+              "text": "10 is the distance from the lowest to the highest value. The amplitude is half of it. The midline is y = −6, and the amplitude is 5. The wave starts at its highest point, so it is a cosine. And 2π ÷ 5 = 2π/5."
+            },
+            {
+              "option": "y = 5 cos(5x) − 1",
+              "text": "The midline is the mean of −11 and −1. The midline is y = −6, and the amplitude is 5. The wave starts at its highest point, so it is a cosine. And 2π ÷ 5 = 2π/5."
+            }
+          ],
+          "right": "y = 5 cos(5x) − 6. The midline is y = −6, and the amplitude is 5. The wave starts at its highest point, so it is a cosine. And 2π ÷ 5 = 2π/5."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Which function has the amplitude 7 and the period 3?",
+          "answer": "y = 7 sin((2π/3)x)",
+          "wrong": [
+            {
+              "option": "y = 7 sin(3x)",
+              "text": "That is the period itself. Divide 2π by it. The number in front of x is 2π ÷ 3 = 2π/3, and the amplitude 7 stands in front."
+            },
+            {
+              "option": "y = 7 sin((4π/3)x)",
+              "text": "That wave is only 3/2 long. The number in front of x is 2π ÷ 3 = 2π/3, and the amplitude 7 stands in front."
+            },
+            {
+              "option": "y = 7 sin((π/3)x)",
+              "text": "That wave is 6 long. Use 2π, not π. The number in front of x is 2π ÷ 3 = 2π/3, and the amplitude 7 stands in front."
+            }
+          ],
+          "right": "y = 7 sin((2π/3)x). The number in front of x is 2π ÷ 3 = 2π/3, and the amplitude 7 stands in front."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "A wave has a highest point at (1, 7). The next lowest point is (2, 1). Its rule is y = a cos(b(x − h)) + k, and a and b are positive. What is b?",
+          "answer": "π",
+          "wrong": [
+            {
+              "option": "2",
+              "text": "That is the period. Divide 2π by it. From the highest to the next lowest point, it is half a period: 1. So the period is 2, and 2π ÷ 2 = π."
+            },
+            {
+              "option": "1",
+              "text": "π is missing. From the highest to the next lowest point, it is half a period: 1. So the period is 2, and 2π ÷ 2 = π."
+            },
+            {
+              "option": "π/2",
+              "text": "The period is twice the distance of the two points, not four times. From the highest to the next lowest point, it is half a period: 1. So the period is 2, and 2π ÷ 2 = π."
+            }
+          ],
+          "right": "π. From the highest to the next lowest point, it is half a period: 1. So the period is 2, and 2π ÷ 2 = π."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "The power of a wind turbine changes like a wave, between 10 and 60 percent. One whole wave takes 2 seconds, and it starts at the lowest value. Which function gives the value after t seconds?",
+          "answer": "f(t) = −25 cos(πt) + 35",
+          "wrong": [
+            {
+              "option": "f(t) = −25 cos(πt) + 10",
+              "text": "The midline is the mean of both values, not the lowest one. The midline is 35, and the amplitude is 25. The wave starts at its lowest value, so it is a cosine with a minus sign. And 2π ÷ 2 = π."
+            },
+            {
+              "option": "f(t) = −25 cos(2t) + 35",
+              "text": "That is the period itself. Divide 2π by it. The midline is 35, and the amplitude is 25. The wave starts at its lowest value, so it is a cosine with a minus sign. And 2π ÷ 2 = π."
+            },
+            {
+              "option": "f(t) = −50 cos(πt) + 10",
+              "text": "The amplitude is half the distance between both values, and the midline is their mean. The midline is 35, and the amplitude is 25. The wave starts at its lowest value, so it is a cosine with a minus sign. And 2π ÷ 2 = π."
+            }
+          ],
+          "right": "f(t) = −25 cos(πt) + 35. The midline is 35, and the amplitude is 25. The wave starts at its lowest value, so it is a cosine with a minus sign. And 2π ÷ 2 = π."
+        }
+      ]
+    }
+  ]
+}

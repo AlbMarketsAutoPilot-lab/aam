@@ -1,0 +1,213 @@
+{
+  "id": "alg2-7.3.1",
+  "number": "7.3.1",
+  "name": "Find trigonometric ratios using the unit circle",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Sine and cosine for every angle",
+      "text": "In a right triangle, an angle must be less than 90°. But the unit circle gives every angle a sine and a cosine. The **unit circle** has its center at (0, 0) and the radius 1.\nLet an angle θ end on this circle, at the point (x, y). In Quadrant I, you can draw a right triangle there. Its hypotenuse is 1, its adjacent leg is x, and its opposite leg is y. So:\n- cos θ = x\n- sin θ = y\n- tan θ = y/x\nWe use the same rule for all other angles. So sine and cosine can also be negative or 0. In Quadrant II, x is negative. In Quadrant III, x and y are negative. In Quadrant IV, y is negative."
+    },
+    {
+      "heading": "Example 1: See it",
+      "text": "θ ends at the point (−9/41, 40/41). So cos θ = −9/41, sin θ = 40/41, and tan θ = −40/9.",
+      "kind": "example",
+      "pic": {
+        "kind": "ucirc",
+        "d": 102.68,
+        "lab": "θ",
+        "pt": "(−9/41, 40/41)"
+      }
+    },
+    {
+      "heading": "Example 2: The axes",
+      "text": "90° ends at (0, 1). So sin 90° = 1, and cos 90° = 0. And tan 90°? You cannot divide by 0. So it has no value.\nThe other ends on the axes are (1, 0) for 0, (−1, 0) for π, and (0, −1) for 3π/2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The special angles",
+      "text": "For 60°, the triangle with the sides 1/2, √3/2 and 1 gives the point (1/2, √3/2). For 45°, it is (√2/2, √2/2), and for 30° it is (√3/2, 1/2).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: In another quadrant",
+      "text": "120° ends in Quadrant II. Its point is the mirror image of the one for 60°: (−1/2, √3/2).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Signs",
+      "text": "sin θ is negative and tan θ is positive. So y is negative, and x must be negative, too. θ ends in Quadrant III.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: One coordinate is missing",
+      "text": "Every point of the unit circle fits x² + y² = 1, because the radius is 1. Let x = 11/61 in Quadrant IV. Then y² = 1 − 121/3721, and that is 3600/3721. So y is 60/61 or −60/61. In Quadrant IV, it is −60/61.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Half a turn more",
+      "text": "θ ends in Quadrant I, and sin θ = 9/41. What is cos(θ + π)?\n1. The other coordinate is 40/41. So θ ends at (40/41, 9/41).\n2. π is half a turn. The point goes to the opposite side: (−40/41, −9/41).\n3. The cosine is the first coordinate: −40/41.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The cosine comes first in the point, and the sine comes second. Many people switch them.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Sine and cosine always lie between −1 and 1. Do the signs fit the quadrant?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- On the unit circle, a point is (cos θ, sin θ).\n- The tangent is y divided by x.\n- x² + y² = 1 gives the missing coordinate, and the quadrant gives its sign.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "On the unit circle, the angle θ ends at the point (8/17, −15/17). What is cos θ?",
+          "answer": "8/17",
+          "wrong": [
+            {
+              "option": "−15/8",
+              "text": "That is y divided by x, the tangent. The cosine is x. So cos θ = 8/17."
+            },
+            {
+              "option": "15/17",
+              "text": "Look at the signs of x and y. The cosine is x. So cos θ = 8/17."
+            },
+            {
+              "option": "−8/17",
+              "text": "Look at the signs of x and y. The cosine is x. So cos θ = 8/17."
+            }
+          ],
+          "right": "8/17. The cosine is x. So cos θ = 8/17.",
+          "pic": {
+            "kind": "ucirc",
+            "d": 298.07248693585296,
+            "lab": "θ",
+            "pt": "(8/17, −15/17)"
+          }
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Where on the unit circle does the angle 270° end?",
+          "answer": "(0, −1)",
+          "wrong": [
+            {
+              "option": "(1, 0)",
+              "text": "Draw the angle: it ends somewhere else. On the unit circle, x is the cosine and y is the sine. For 270°, the cosine is 0 and the sine is −1."
+            },
+            {
+              "option": "(0, 1)",
+              "text": "Check if the angle ends above or below the x-axis. On the unit circle, x is the cosine and y is the sine. For 270°, the cosine is 0 and the sine is −1."
+            },
+            {
+              "option": "(−1, 0)",
+              "text": "Here x and y are switched. On the unit circle, x is the cosine and y is the sine. For 270°, the cosine is 0 and the sine is −1."
+            }
+          ],
+          "right": "(0, −1). On the unit circle, x is the cosine and y is the sine. For 270°, the cosine is 0 and the sine is −1."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "The point for the angle π/3 is (1/2, √3/2). Find cos(π/3).",
+          "answer": "1/2",
+          "wrong": [
+            {
+              "option": "−1/2",
+              "text": "Look at the signs of x and y. On the unit circle, x is the cosine and y is the sine. So cos(π/3) = 1/2."
+            },
+            {
+              "option": "√3",
+              "text": "That is y divided by x, the tangent. On the unit circle, x is the cosine and y is the sine. So cos(π/3) = 1/2."
+            },
+            {
+              "option": "−√3",
+              "text": "That is no sine or cosine: it is not x and not y. On the unit circle, x is the cosine and y is the sine. So cos(π/3) = 1/2."
+            }
+          ],
+          "right": "1/2. On the unit circle, x is the cosine and y is the sine. So cos(π/3) = 1/2.",
+          "pic": {
+            "kind": "ucirc",
+            "d": 60,
+            "lab": "π/3",
+            "pt": "(1/2, √3/2)"
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Cos θ is positive, and sin θ is negative. In which quadrant does θ end?",
+          "answer": "Quadrant IV",
+          "wrong": [
+            {
+              "option": "Quadrant I",
+              "text": "There, sin θ is positive. The cosine is x, the sine is y, and the tangent is y divided by x. In Quadrant IV, x is positive and y is negative."
+            },
+            {
+              "option": "Quadrant III",
+              "text": "There, cos θ is negative. The cosine is x, the sine is y, and the tangent is y divided by x. In Quadrant IV, x is positive and y is negative."
+            },
+            {
+              "option": "Quadrant II",
+              "text": "There, cos θ is negative. The cosine is x, the sine is y, and the tangent is y divided by x. In Quadrant IV, x is positive and y is negative."
+            }
+          ],
+          "right": "Quadrant IV. The cosine is x, the sine is y, and the tangent is y divided by x. In Quadrant IV, x is positive and y is negative."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "A point on the unit circle has the x-coordinate −4/5 and lies in Quadrant II. Its angle is θ. Find sin θ.",
+          "answer": "3/5",
+          "wrong": [
+            {
+              "option": "−3/4",
+              "text": "That is the tangent. x² + y² = 1, so the other coordinate is 3/5 or −3/5. In Quadrant II, it is 3/5."
+            },
+            {
+              "option": "−4/5",
+              "text": "That is the cosine. x² + y² = 1, so the other coordinate is 3/5 or −3/5. In Quadrant II, it is 3/5."
+            },
+            {
+              "option": "1/5",
+              "text": "Use x² + y² = 1, not a difference. x² + y² = 1, so the other coordinate is 3/5 or −3/5. In Quadrant II, it is 3/5."
+            }
+          ],
+          "right": "3/5. x² + y² = 1, so the other coordinate is 3/5 or −3/5. In Quadrant II, it is 3/5."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Use the unit circle. What is 3 × cos(3π/2) + 8 × cos(3π)?",
+          "answer": "−8",
+          "wrong": [
+            {
+              "option": "−9",
+              "text": "That is 1 too little: check your work. cos(3π/2) = 0, and cos(3π) = −1. So the result is −8."
+            },
+            {
+              "option": "11",
+              "text": "Not all of these values are 1. cos(3π/2) = 0, and cos(3π) = −1. So the result is −8."
+            },
+            {
+              "option": "0",
+              "text": "Look at the second angle once more. cos(3π/2) = 0, and cos(3π) = −1. So the result is −8."
+            }
+          ],
+          "right": "−8. cos(3π/2) = 0, and cos(3π) = −1. So the result is −8."
+        }
+      ]
+    }
+  ]
+}

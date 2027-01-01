@@ -1,0 +1,206 @@
+{
+  "id": "alg2-7.3.2",
+  "number": "7.3.2",
+  "name": "Evaluate trigonometric ratios using reference angles: sin, cos, tan",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Exact values in three steps",
+      "text": "You know the exact values for 30°, 45° and 60°. The unit circle is symmetric. So you can use them for many other angles, too:\n1. Find the quadrant in which the angle ends.\n2. Find the reference angle, and take the value for it.\n3. Choose the sign for this quadrant.\nWhich signs? Think of the point (x, y): the cosine is x, the sine is y, and the tangent is y/x.\n- Quadrant I: all are positive.\n- Quadrant II: only the sine is positive.\n- Quadrant III: only the tangent is positive.\n- Quadrant IV: only the cosine is positive."
+    },
+    {
+      "heading": "Example 1: See it",
+      "text": "This angle has 150°. It ends in Quadrant II, and its reference angle is 30°. There, x is negative. So its cosine is that of 30° with a minus sign: −√3/2.",
+      "kind": "example",
+      "pic": {
+        "kind": "ucirc",
+        "d": 150,
+        "lab": "150°",
+        "pt": "(−√3/2, 1/2)"
+      }
+    },
+    {
+      "heading": "Example 2: The values to know",
+      "text": "- 30° or π/6: sine 1/2, cosine √3/2, tangent √3/3\n- 45° or π/4: sine √2/2, cosine √2/2, tangent 1\n- 60° or π/3: sine √3/2, cosine 1/2, tangent √3",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Any reference angle",
+      "text": "This works for all angles, not only the special ones. 187° has the reference angle 7° and ends in Quadrant III. So sin 187° = −sin 7°.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: With radians",
+      "text": "4π/3 is a little more than π. It ends in Quadrant III, and its reference angle is π/3. The tangent is positive there, so it is √3.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Large and negative angles",
+      "text": "Take away or add full turns first. −45° ends in Quadrant IV. So its sine is −√2/2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A calculation",
+      "text": "In a longer expression, first find each exact value with its sign. Then multiply, and add last: 20 sin(7π/6) is 20 times −1/2, or −10.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Find all angles",
+      "text": "2 cos θ − √3 = 0, and θ is between 0 and 2π. What are the solutions?\n1. Solve for the cosine: it is √3/2.\n2. The reference angle is π/6.\n3. The cosine is positive in the Quadrants I and IV. So θ is π/6 or 11π/6.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not stop after one solution. In one full turn, there are usually two angles with the same sine, cosine or tangent.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Make a small drawing of the angle. Is the end above or below the x-axis? Is it to the left or to the right of the y-axis?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- The reference angle gives the number.\n- The quadrant gives the sign.\n- Coterminal angles have the same values.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Find the exact value of tan 330°.",
+          "answer": "−√3/3",
+          "wrong": [
+            {
+              "option": "√3",
+              "text": "Check both the sign and the reference angle. The angle ends in Quadrant IV, and its reference angle is 30°. tan 30° = √3/3, and the tangent is negative there."
+            },
+            {
+              "option": "√3/2",
+              "text": "That is the cosine. The angle ends in Quadrant IV, and its reference angle is 30°. tan 30° = √3/3, and the tangent is negative there."
+            },
+            {
+              "option": "√3/3",
+              "text": "Check the sign in Quadrant IV. The angle ends in Quadrant IV, and its reference angle is 30°. tan 30° = √3/3, and the tangent is negative there."
+            }
+          ],
+          "right": "−√3/3. The angle ends in Quadrant IV, and its reference angle is 30°. tan 30° = √3/3, and the tangent is negative there.",
+          "pic": {
+            "kind": "ucirc",
+            "d": 330,
+            "lab": "330°"
+          }
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "What is equal to sin 325°?",
+          "answer": "−sin 35°",
+          "wrong": [
+            {
+              "option": "sin 35°",
+              "text": "Check the sign of the sine in Quadrant IV. 325° ends in Quadrant IV, and its reference angle is 35°. There, the sine is negative."
+            },
+            {
+              "option": "−sin 55°",
+              "text": "The reference angle is 35°. Measure to the x-axis. 325° ends in Quadrant IV, and its reference angle is 35°. There, the sine is negative."
+            },
+            {
+              "option": "sin 55°",
+              "text": "The reference angle is 35°, and the sign is wrong, too. 325° ends in Quadrant IV, and its reference angle is 35°. There, the sine is negative."
+            }
+          ],
+          "right": "−sin 35°. 325° ends in Quadrant IV, and its reference angle is 35°. There, the sine is negative."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "What is the exact value of tan(2π/3)?",
+          "answer": "−√3",
+          "wrong": [
+            {
+              "option": "√3/2",
+              "text": "That is the sine. The angle ends in Quadrant II, and its reference angle is π/3. tan(π/3) = √3, and the tangent is negative there."
+            },
+            {
+              "option": "−1/2",
+              "text": "That is the cosine. The angle ends in Quadrant II, and its reference angle is π/3. tan(π/3) = √3, and the tangent is negative there."
+            },
+            {
+              "option": "−√3/3",
+              "text": "The reference angle is 60°, or π/3. The angle ends in Quadrant II, and its reference angle is π/3. tan(π/3) = √3, and the tangent is negative there."
+            }
+          ],
+          "right": "−√3. The angle ends in Quadrant II, and its reference angle is π/3. tan(π/3) = √3, and the tangent is negative there."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "What is the exact value of sin(−210°)?",
+          "answer": "1/2",
+          "wrong": [
+            {
+              "option": "−√3/2",
+              "text": "That is the cosine. The angle ends in Quadrant II, and its reference angle is 30°. sin 30° = 1/2, and the sine is positive there. −210° is coterminal with 150°."
+            },
+            {
+              "option": "−√3/3",
+              "text": "That is the tangent. The angle ends in Quadrant II, and its reference angle is 30°. sin 30° = 1/2, and the sine is positive there. −210° is coterminal with 150°."
+            },
+            {
+              "option": "−1/2",
+              "text": "Check the sign in Quadrant II. The angle ends in Quadrant II, and its reference angle is 30°. sin 30° = 1/2, and the sine is positive there. −210° is coterminal with 150°."
+            }
+          ],
+          "right": "1/2. The angle ends in Quadrant II, and its reference angle is 30°. sin 30° = 1/2, and the sine is positive there. −210° is coterminal with 150°."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "What is the exact value of sin(−7π/3)?",
+          "answer": "−√3/2",
+          "wrong": [
+            {
+              "option": "−√3",
+              "text": "That is the tangent. The angle ends in Quadrant IV, and its reference angle is π/3. sin(π/3) = √3/2, and the sine is negative there. −7π/3 is coterminal with 5π/3."
+            },
+            {
+              "option": "1/2",
+              "text": "That is the cosine. The angle ends in Quadrant IV, and its reference angle is π/3. sin(π/3) = √3/2, and the sine is negative there. −7π/3 is coterminal with 5π/3."
+            },
+            {
+              "option": "√3/2",
+              "text": "Check the sign in Quadrant IV. The angle ends in Quadrant IV, and its reference angle is π/3. sin(π/3) = √3/2, and the sine is negative there. −7π/3 is coterminal with 5π/3."
+            }
+          ],
+          "right": "−√3/2. The angle ends in Quadrant IV, and its reference angle is π/3. sin(π/3) = √3/2, and the sine is negative there. −7π/3 is coterminal with 5π/3."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Work out 6 sin(5π/6) − 6 sin(11π/6).",
+          "answer": "6",
+          "wrong": [
+            {
+              "option": "0",
+              "text": "Here sin(11π/6) is −1/2. Check its sign. sin(5π/6) = 1/2, and sin(11π/6) = −1/2. So it is 3 − (−3) = 6."
+            },
+            {
+              "option": "3",
+              "text": "The second part is missing. sin(5π/6) = 1/2, and sin(11π/6) = −1/2. So it is 3 − (−3) = 6."
+            },
+            {
+              "option": "−6",
+              "text": "Check the signs of both values. sin(5π/6) = 1/2, and sin(11π/6) = −1/2. So it is 3 − (−3) = 6."
+            }
+          ],
+          "right": "6. sin(5π/6) = 1/2, and sin(11π/6) = −1/2. So it is 3 − (−3) = 6."
+        }
+      ]
+    }
+  ]
+}

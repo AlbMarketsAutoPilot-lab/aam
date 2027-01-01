@@ -1,0 +1,210 @@
+{
+  "id": "alg2-7.2.4",
+  "number": "7.2.4",
+  "name": "Reference angles",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "The nearest way to the x-axis",
+      "text": "The x-axis and the y-axis cut the plane into four quadrants. Going counterclockwise, an angle ends in\n- Quadrant I, between 0° and 90°,\n- Quadrant II, between 90° and 180°,\n- Quadrant III, between 180° and 270°,\n- Quadrant IV, between 270° and 360°.\nThe **reference angle** is the acute angle between the end of an angle and the x-axis. It is never negative, and never greater than 90°. In the next chapters, it helps you to find exact values for large angles.\nFor an angle between 0° and 360°:\n- In Quadrant I, it is the angle itself.\n- In Quadrant II, subtract the angle from 180°.\n- In Quadrant III, subtract 180° from the angle.\n- In Quadrant IV, subtract the angle from 360°."
+    },
+    {
+      "heading": "Example 1: See it",
+      "text": "168° ends in Quadrant II. From there to the x-axis, 12° are missing. So the reference angle is 12°.",
+      "kind": "example",
+      "pic": {
+        "kind": "ucirc",
+        "d": 168,
+        "lab": "168°"
+      }
+    },
+    {
+      "heading": "Example 2: Quadrant III",
+      "text": "187° goes 7° past the x-axis. The reference angle is 7°.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Quadrant IV",
+      "text": "353°: 7° are missing to a full turn. The reference angle is 7° again.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: With radians",
+      "text": "13π/7 ends in Quadrant IV, because a full turn is 14π/7. The reference angle is π/7.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Large and negative angles",
+      "text": "First find the coterminal angle between 0° and 360°. 893° minus two full turns is 173°. Its reference angle is 7°.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Go back to the angle",
+      "text": "An angle in Quadrant III has the reference angle π/7. So it is π and π/7 more: 8π/7.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: A riddle",
+      "text": "An angle between 0° and 360° ends in Quadrant II. It is 44 times as large as its reference angle. What is the angle?\n1. Call the reference angle a. In Quadrant II, the angle is 180° − a.\n2. So 180° − a = 44a, and 180° = 45a.\n3. a is 4°, and the angle is 176°.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Always measure to the x-axis, never to the y-axis. So 100° has the reference angle 80°, and not 10°.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Is your reference angle acute? If not, you measured to the wrong side.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- First make the angle lie between 0° and 360°.\n- Find the quadrant.\n- Then measure the shortest way to the x-axis.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "What is the reference angle of 285°?",
+          "answer": "75°",
+          "wrong": [
+            {
+              "option": "105°",
+              "text": "A reference angle is always acute. 285° ends in Quadrant IV. To the x-axis, it is 360° − 285° = 75°."
+            },
+            {
+              "option": "285°",
+              "text": "A reference angle is always acute. 285° ends in Quadrant IV. To the x-axis, it is 360° − 285° = 75°."
+            },
+            {
+              "option": "85°",
+              "text": "That is 10° too much: check your work. 285° ends in Quadrant IV. To the x-axis, it is 360° − 285° = 75°."
+            }
+          ],
+          "right": "75°. 285° ends in Quadrant IV. To the x-axis, it is 360° − 285° = 75°.",
+          "pic": {
+            "kind": "ucirc",
+            "d": 285,
+            "lab": "285°"
+          }
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "In which quadrant does the angle 245° end?",
+          "answer": "Quadrant III",
+          "wrong": [
+            {
+              "option": "Quadrant IV",
+              "text": "Angles there are between 270° and 360°, or full turns away from that. 245° lies between 180° and 270°. That is Quadrant III."
+            },
+            {
+              "option": "Quadrant II",
+              "text": "Angles there are between 90° and 180°, or full turns away from that. 245° lies between 180° and 270°. That is Quadrant III."
+            },
+            {
+              "option": "Quadrant I",
+              "text": "Angles there are between 0° and 90°, or full turns away from that. 245° lies between 180° and 270°. That is Quadrant III."
+            }
+          ],
+          "right": "Quadrant III. 245° lies between 180° and 270°. That is Quadrant III."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "What is the reference angle of 5π/3?",
+          "answer": "π/3",
+          "wrong": [
+            {
+              "option": "2π/3",
+              "text": "A reference angle is always acute. 5π/3 ends in Quadrant IV. To the x-axis, it is 2π − 5π/3 = π/3."
+            },
+            {
+              "option": "π/6",
+              "text": "Measure from the end of the angle to the x-axis once more. 5π/3 ends in Quadrant IV. To the x-axis, it is 2π − 5π/3 = π/3."
+            },
+            {
+              "option": "5π/3",
+              "text": "A reference angle is always acute. 5π/3 ends in Quadrant IV. To the x-axis, it is 2π − 5π/3 = π/3."
+            }
+          ],
+          "right": "π/3. 5π/3 ends in Quadrant IV. To the x-axis, it is 2π − 5π/3 = π/3.",
+          "pic": {
+            "kind": "ucirc",
+            "d": 300,
+            "lab": "5π/3"
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "What is the reference angle of 565°?",
+          "answer": "25°",
+          "wrong": [
+            {
+              "option": "15°",
+              "text": "That is 10° too little: check your work. 565° is coterminal with 205°, and that ends in Quadrant III. To the x-axis, it is 205° − 180° = 25°."
+            },
+            {
+              "option": "5°",
+              "text": "That is 20° too little: check your work. 565° is coterminal with 205°, and that ends in Quadrant III. To the x-axis, it is 205° − 180° = 25°."
+            },
+            {
+              "option": "155°",
+              "text": "That goes back to the start. Use the nearest part of the x-axis. 565° is coterminal with 205°, and that ends in Quadrant III. To the x-axis, it is 205° − 180° = 25°."
+            }
+          ],
+          "right": "25°. 565° is coterminal with 205°, and that ends in Quadrant III. To the x-axis, it is 205° − 180° = 25°."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "An angle between 0 and 2π ends in Quadrant IV. Its reference angle is 5π/18. Which angle is it?",
+          "answer": "31π/18",
+          "wrong": [
+            {
+              "option": "23π/18",
+              "text": "That angle ends in Quadrant III. In Quadrant IV, subtract the reference angle from 2π: 31π/18."
+            },
+            {
+              "option": "5π/18",
+              "text": "That angle ends in Quadrant I. In Quadrant IV, subtract the reference angle from 2π: 31π/18."
+            },
+            {
+              "option": "13π/18",
+              "text": "That angle ends in Quadrant II. In Quadrant IV, subtract the reference angle from 2π: 31π/18."
+            }
+          ],
+          "right": "31π/18. In Quadrant IV, subtract the reference angle from 2π: 31π/18."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "What is the reference angle of −π/3?",
+          "answer": "π/3",
+          "wrong": [
+            {
+              "option": "π/6",
+              "text": "That is the angle to the y-axis. Use the x-axis. −π/3 is coterminal with 5π/3, and that ends in Quadrant IV. To the x-axis, it is 2π − 5π/3 = π/3."
+            },
+            {
+              "option": "5π/3",
+              "text": "A reference angle is always acute. −π/3 is coterminal with 5π/3, and that ends in Quadrant IV. To the x-axis, it is 2π − 5π/3 = π/3."
+            },
+            {
+              "option": "2π/3",
+              "text": "A reference angle is always acute. −π/3 is coterminal with 5π/3, and that ends in Quadrant IV. To the x-axis, it is 2π − 5π/3 = π/3."
+            }
+          ],
+          "right": "π/3. −π/3 is coterminal with 5π/3, and that ends in Quadrant IV. To the x-axis, it is 2π − 5π/3 = π/3."
+        }
+      ]
+    }
+  ]
+}

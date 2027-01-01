@@ -1,0 +1,437 @@
+{
+  "id": "alg2-7.4.3",
+  "number": "7.4.3",
+  "name": "Graph translations of cosine functions",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Move a wave",
+      "text": "You have moved many graphs. Waves move in the same way:\n- cos x + k moves the graph up by k. A negative k moves it down.\n- cos(x − h) moves the graph to the right by h. cos(x + h) moves it to the left.\nA move does not change the amplitude or the period. But a move up or down changes the **midline**. It is now y = k."
+    },
+    {
+      "heading": "Example 1: See it",
+      "text": "This is the graph of y = 2 cos x + 5. The dashed midline is y = 5. The wave goes 2 up from there, to 7, and 2 down, to 3.",
+      "kind": "example",
+      "pic": {
+        "kind": "wave",
+        "fs": [
+          {
+            "f": "cos",
+            "a": 2,
+            "b": 1,
+            "h": 0,
+            "k": 5
+          }
+        ],
+        "n": [
+          0,
+          6
+        ],
+        "st": 1.5707963267948966,
+        "xl": [
+          "0",
+          "π/2",
+          "π",
+          "3π/2",
+          "2π",
+          "5π/2",
+          "3π"
+        ],
+        "y": [
+          -1,
+          8
+        ],
+        "mid": 5
+      }
+    },
+    {
+      "heading": "Example 2: To the side",
+      "text": "y = cos(x − π/7). The cosine has its highest point where the parentheses are 0. That is at x = π/7. So the graph is moved π/7 to the right.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Inside or outside?",
+      "text": "In cos x − 20, the number stands outside. It changes y, so the graph moves 20 down. In cos(x − π/20), the number stands inside, with x. So the graph moves to the side.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: From the graph to the rule",
+      "text": "A cosine graph with the amplitude 20 has a highest point at x = 3π/7. Write x − 3π/7 in the place of x: f(x) = 20 cos(x − 3π/7).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: With a number in front of x",
+      "text": "Move 20 cos(7x) to the left by π/9. Write x + π/9 in the place of x: 20 cos(7(x + π/9)). The 7 multiplies the whole group.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: The range",
+      "text": "y = −20 cos(7x) + 30. The cosine goes from −1 to 1, so −20 cos(7x) goes from −20 to 20. Add 30: the range is [10, 50]. Both ends belong to it.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: The smallest move",
+      "text": "How far must you move y = cos(20x) to the right, so that it becomes y = −cos(20x)?\n1. The minus sign turns the wave over. So the highest points must come to the places of the lowest ones.\n2. That is half a wave.\n3. The period is 2π divided by 20, or π/10. Half of it is π/20.\nAfter a whole wave, the graph lies on its old place again.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The sign inside the parentheses looks wrong to many people: x − h moves the graph to the right.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Where is the highest point now? Put its x-value into the rule. The parentheses must give 0.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Number outside: up or down, and the midline moves.\n- Number inside, with x: to the side.\n- Highest value: midline plus amplitude. Lowest value: midline minus amplitude.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Which function has this graph?",
+          "answer": "f(x) = 3 cos x − 2",
+          "wrong": [
+            {
+              "option": "f(x) = −3 cos x − 2",
+              "text": "That graph starts at its lowest point. The dashed midline is y = −2, so the graph is moved 2 down. From there, it goes 3 up and 3 down."
+            },
+            {
+              "option": "f(x) = 3 cos x − 5",
+              "text": "That is the lowest value. The number at the end is the midline. The dashed midline is y = −2, so the graph is moved 2 down. From there, it goes 3 up and 3 down."
+            },
+            {
+              "option": "f(x) = 3 cos x + 2",
+              "text": "That midline is y = 2. The dashed midline is y = −2, so the graph is moved 2 down. From there, it goes 3 up and 3 down."
+            }
+          ],
+          "right": "f(x) = 3 cos x − 2. The dashed midline is y = −2, so the graph is moved 2 down. From there, it goes 3 up and 3 down.",
+          "pic": {
+            "kind": "wave",
+            "fs": [
+              {
+                "f": "cos",
+                "a": 3,
+                "b": 1,
+                "h": 0,
+                "k": -2
+              }
+            ],
+            "n": [
+              0,
+              6
+            ],
+            "st": 1.5707963267948966,
+            "xl": [
+              "0",
+              "π/2",
+              "π",
+              "3π/2",
+              "2π",
+              "5π/2",
+              "3π"
+            ],
+            "y": [
+              -6,
+              2
+            ],
+            "mid": -2
+          }
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "The graph of y = 3 cos x is moved. Now it belongs to y = 3 cos x + 9. How was it moved?",
+          "answer": "9 up",
+          "wrong": [
+            {
+              "option": "9 to the left",
+              "text": "The number stands outside. It changes y, not x. 9 is added to every y-value. So the whole graph moves up."
+            },
+            {
+              "option": "9 to the right",
+              "text": "The number stands outside. It changes y, not x. 9 is added to every y-value. So the whole graph moves up."
+            },
+            {
+              "option": "9 down",
+              "text": "A plus sign moves the graph up, and a minus sign moves it down. 9 is added to every y-value. So the whole graph moves up."
+            }
+          ],
+          "right": "9 up. 9 is added to every y-value. So the whole graph moves up."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Which graph belongs to y = 3 cos(x − π/4)?",
+          "answer": "First highest point (π/4, 3), first lowest point (5π/4, −3)",
+          "wrong": [
+            {
+              "option": "First highest point (0, 3), first lowest point (π, −3)",
+              "text": "That graph is not moved at all. The highest point of y = 3 cos x is (0, 3). It moves π/4 to the right."
+            },
+            {
+              "option": "First highest point (π, 3), first lowest point (0, −3)",
+              "text": "Put in x = π/4: that gives the highest value, 3. The highest point of y = 3 cos x is (0, 3). It moves π/4 to the right."
+            },
+            {
+              "option": "First highest point (3π/2, 3), first lowest point (π/2, −3)",
+              "text": "Look for the highest point: there, the number in the parentheses is 0. The highest point of y = 3 cos x is (0, 3). It moves π/4 to the right."
+            }
+          ],
+          "right": "First highest point (π/4, 3), first lowest point (5π/4, −3). The highest point of y = 3 cos x is (0, 3). It moves π/4 to the right.",
+          "optionPics": {
+            "First highest point (π/4, 3), first lowest point (5π/4, −3)": {
+              "kind": "wave",
+              "fs": [
+                {
+                  "f": "cos",
+                  "a": 3,
+                  "b": 1,
+                  "h": 0.7853981633974483,
+                  "k": 0
+                }
+              ],
+              "n": [
+                0,
+                9
+              ],
+              "st": 0.7853981633974483,
+              "xl": [
+                "0",
+                "π/4",
+                "π/2",
+                "3π/4",
+                "π",
+                "5π/4",
+                "3π/2",
+                "7π/4",
+                "2π",
+                "9π/4"
+              ],
+              "y": [
+                -4,
+                4
+              ],
+              "sm": true
+            },
+            "First highest point (0, 3), first lowest point (π, −3)": {
+              "kind": "wave",
+              "fs": [
+                {
+                  "f": "cos",
+                  "a": 3,
+                  "b": 1,
+                  "h": 0,
+                  "k": 0
+                }
+              ],
+              "n": [
+                0,
+                9
+              ],
+              "st": 0.7853981633974483,
+              "xl": [
+                "0",
+                "π/4",
+                "π/2",
+                "3π/4",
+                "π",
+                "5π/4",
+                "3π/2",
+                "7π/4",
+                "2π",
+                "9π/4"
+              ],
+              "y": [
+                -4,
+                4
+              ],
+              "sm": true
+            },
+            "First highest point (π, 3), first lowest point (0, −3)": {
+              "kind": "wave",
+              "fs": [
+                {
+                  "f": "cos",
+                  "a": -3,
+                  "b": 1,
+                  "h": 0,
+                  "k": 0
+                }
+              ],
+              "n": [
+                0,
+                9
+              ],
+              "st": 0.7853981633974483,
+              "xl": [
+                "0",
+                "π/4",
+                "π/2",
+                "3π/4",
+                "π",
+                "5π/4",
+                "3π/2",
+                "7π/4",
+                "2π",
+                "9π/4"
+              ],
+              "y": [
+                -4,
+                4
+              ],
+              "sm": true
+            },
+            "First highest point (3π/2, 3), first lowest point (π/2, −3)": {
+              "kind": "wave",
+              "fs": [
+                {
+                  "f": "sin",
+                  "a": -3,
+                  "b": 1,
+                  "h": 0,
+                  "k": 0
+                }
+              ],
+              "n": [
+                0,
+                9
+              ],
+              "st": 0.7853981633974483,
+              "xl": [
+                "0",
+                "π/4",
+                "π/2",
+                "3π/4",
+                "π",
+                "5π/4",
+                "3π/2",
+                "7π/4",
+                "2π",
+                "9π/4"
+              ],
+              "y": [
+                -4,
+                4
+              ],
+              "sm": true
+            }
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Find the rule that belongs to this graph.",
+          "answer": "f(x) = cos(x − 2π/3)",
+          "wrong": [
+            {
+              "option": "f(x) = cos(x − 4π/3)",
+              "text": "The highest point is at x = 2π/3. A cosine has its highest point at x = 0. Here it is at x = 2π/3, so the graph is moved 2π/3 to the right."
+            },
+            {
+              "option": "f(x) = cos(x − 7π/6)",
+              "text": "That is where the graph crosses the midline. Use the highest point. A cosine has its highest point at x = 0. Here it is at x = 2π/3, so the graph is moved 2π/3 to the right."
+            },
+            {
+              "option": "f(x) = cos(x − π/3)",
+              "text": "That is how far it is from the highest point to π. A cosine has its highest point at x = 0. Here it is at x = 2π/3, so the graph is moved 2π/3 to the right."
+            }
+          ],
+          "right": "f(x) = cos(x − 2π/3). A cosine has its highest point at x = 0. Here it is at x = 2π/3, so the graph is moved 2π/3 to the right.",
+          "pic": {
+            "kind": "wave",
+            "fs": [
+              {
+                "f": "cos",
+                "a": 1,
+                "b": 1,
+                "h": 2.0943951023931953,
+                "k": 0
+              }
+            ],
+            "n": [
+              0,
+              12
+            ],
+            "st": 0.5235987755982988,
+            "xl": [
+              "0",
+              "π/6",
+              "π/3",
+              "π/2",
+              "2π/3",
+              "5π/6",
+              "π",
+              "7π/6",
+              "4π/3",
+              "3π/2",
+              "5π/3",
+              "11π/6",
+              "2π"
+            ],
+            "y": [
+              -2,
+              2
+            ],
+            "pts": [
+              [
+                2.0943951023931953,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "The graph of f(x) = −5 cos((1/2)x) is moved π/6 to the right. Which function g has the new graph?",
+          "answer": "g(x) = −5 cos((1/2)(x − π/6))",
+          "wrong": [
+            {
+              "option": "g(x) = −5 cos((1/2)(x + π/6))",
+              "text": "Here x − h moves a graph to the right, and x + h moves it to the left. Write x − π/6 in the place of x: g(x) = −5 cos((1/2)(x − π/6))."
+            },
+            {
+              "option": "g(x) = −5 cos(x − π/6)",
+              "text": "The period must stay the same. Write x − π/6 in the place of x: g(x) = −5 cos((1/2)(x − π/6))."
+            },
+            {
+              "option": "g(x) = −5 cos((1/2)x + π/6)",
+              "text": "Write the move with x in parentheses, and check its sign. Write x − π/6 in the place of x: g(x) = −5 cos((1/2)(x − π/6))."
+            }
+          ],
+          "right": "g(x) = −5 cos((1/2)(x − π/6)). Write x − π/6 in the place of x: g(x) = −5 cos((1/2)(x − π/6))."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "f(x) = −7 cos x − 1. What is the range of f?",
+          "answer": "[−8, 6]",
+          "wrong": [
+            {
+              "option": "(−∞, ∞)",
+              "text": "That is the domain. The cosine stays between −1 and 1. The cosine goes from −1 to 1, so −7 cos x goes from −7 to 7. Subtract 1: from −8 to 6."
+            },
+            {
+              "option": "[−6, 8]",
+              "text": "The graph moves down, not up. The cosine goes from −1 to 1, so −7 cos x goes from −7 to 7. Subtract 1: from −8 to 6."
+            },
+            {
+              "option": "[−7, 6]",
+              "text": "Both ends move, not only one. The cosine goes from −1 to 1, so −7 cos x goes from −7 to 7. Subtract 1: from −8 to 6."
+            }
+          ],
+          "right": "[−8, 6]. The cosine goes from −1 to 1, so −7 cos x goes from −7 to 7. Subtract 1: from −8 to 6."
+        }
+      ]
+    }
+  ]
+}

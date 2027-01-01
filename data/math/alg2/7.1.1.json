@@ -1,0 +1,239 @@
+{
+  "id": "alg2-7.1.1",
+  "number": "7.1.1",
+  "name": "Trigonometric ratios: sin, cos, and tan",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Three ratios in a right triangle",
+      "text": "Take a right triangle and one of its two acute angles. Call this angle θ. That is a Greek letter, and you say \"theta\". Seen from θ, every side has a name:\n- The **hypotenuse** is the longest side. It is opposite the right angle.\n- The **opposite leg** does not touch θ.\n- The **adjacent leg** is the leg beside θ. Adjacent means next to something.\nAll right triangles with the same angle θ have the same shape. They are similar. So the quotient of two sides depends only on θ, and not on the size of the triangle. These quotients have names:\n- sine: sin θ = opposite leg / hypotenuse\n- cosine: cos θ = adjacent leg / hypotenuse\n- tangent: tan θ = opposite leg / adjacent leg"
+    },
+    {
+      "heading": "Example 1: See it",
+      "text": "In this triangle, the leg opposite θ is 9, the leg beside θ is 40, and the hypotenuse is 41. So sin θ = 9/41, cos θ = 40/41, and tan θ = 9/40.",
+      "kind": "example",
+      "pic": {
+        "kind": "rtri",
+        "w": 40,
+        "h": 18,
+        "b": "40",
+        "v": "9",
+        "s": "41",
+        "A": "θ"
+      }
+    },
+    {
+      "heading": "Example 2: The other acute angle",
+      "text": "Now start from the angle at the top. The legs change places: 40 is opposite, and 9 is adjacent. So its sine is 40/41, and its tangent is 40/9.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A side is missing",
+      "text": "The legs are 11 and 60. What is the sine of the angle opposite 11?\n1. Use the Pythagorean Theorem: 11² + 60² = 3,721, and its square root is 61.\n2. The sine is 11/61.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A larger triangle",
+      "text": "The sides are 90, 400 and 410. All are 10 times as long as in Example 1. So the sine is 90/410, and in simplest form that is 9/41 again.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: From one ratio to another one",
+      "text": "cos θ = 11/61. Draw a triangle with the adjacent leg 11 and the hypotenuse 61. The opposite leg is 60. So tan θ = 60/11.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Find a side",
+      "text": "tan θ = 9/40, and the hypotenuse is 820. In the small triangle, the hypotenuse is 41. Here it is 20 times as long. So the opposite leg is 180.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: The other angle, with a root",
+      "text": "A and B are the two acute angles, and sin A = 8/9. What is tan B?\n1. The leg opposite A is 8, and the hypotenuse is 9.\n2. The other leg is √(81 − 64), and that is √17. This leg is opposite B.\n3. So tan B = √17/8.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "\"Opposite\" and \"adjacent\" depend on the angle. Put your finger on θ first. The leg that you do not touch is the opposite one.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Sine and cosine of an acute angle are always less than 1, because the hypotenuse is the longest side. The tangent can be any positive number.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Sine: opposite over hypotenuse.\n- Cosine: adjacent over hypotenuse.\n- Tangent: opposite over adjacent.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Look at the angle θ. Find cos θ.",
+          "answer": "24/25",
+          "wrong": [
+            {
+              "option": "7/24",
+              "text": "That is opposite leg / adjacent leg, so it is the tangent. The cosine is adjacent leg / hypotenuse: 24/25."
+            },
+            {
+              "option": "25/7",
+              "text": "For cos θ, use adjacent leg / hypotenuse. The cosine is adjacent leg / hypotenuse: 24/25."
+            },
+            {
+              "option": "7/25",
+              "text": "That is opposite leg / hypotenuse, so it is the sine. The cosine is adjacent leg / hypotenuse: 24/25."
+            }
+          ],
+          "right": "24/25. The cosine is adjacent leg / hypotenuse: 24/25.",
+          "pic": {
+            "kind": "rtri",
+            "w": 24,
+            "h": 7,
+            "b": "24",
+            "v": "7",
+            "s": "25",
+            "A": "θ"
+          }
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "The triangle has a right angle at C. The leg opposite angle A is 15 long, the leg opposite angle B is 8 long, and the hypotenuse is 17 long. Which ratio is 8/17?",
+          "answer": "cos A",
+          "wrong": [
+            {
+              "option": "tan B",
+              "text": "The tangent does not use the hypotenuse. For angle A, the cosine is adjacent leg / hypotenuse, and that is 8/17."
+            },
+            {
+              "option": "sin A",
+              "text": "That uses the leg opposite angle A. For angle A, the cosine is adjacent leg / hypotenuse, and that is 8/17."
+            },
+            {
+              "option": "tan A",
+              "text": "The tangent does not use the hypotenuse. For angle A, the cosine is adjacent leg / hypotenuse, and that is 8/17."
+            }
+          ],
+          "right": "cos A. For angle A, the cosine is adjacent leg / hypotenuse, and that is 8/17.",
+          "pic": {
+            "kind": "rtri",
+            "w": 8,
+            "h": 15,
+            "A": "A",
+            "T": "B"
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "First find the missing side. What is cos θ?",
+          "answer": "15/17",
+          "wrong": [
+            {
+              "option": "15/23",
+              "text": "The hypotenuse is not the sum of the legs. Use the Pythagorean Theorem. 8² + 15² = 17², so the missing side is 17. The cosine is adjacent leg / hypotenuse: 15/17."
+            },
+            {
+              "option": "8/17",
+              "text": "That is opposite leg / hypotenuse, so it is the sine. 8² + 15² = 17², so the missing side is 17. The cosine is adjacent leg / hypotenuse: 15/17."
+            },
+            {
+              "option": "8/15",
+              "text": "That is opposite leg / adjacent leg, so it is the tangent. 8² + 15² = 17², so the missing side is 17. The cosine is adjacent leg / hypotenuse: 15/17."
+            }
+          ],
+          "right": "15/17. 8² + 15² = 17², so the missing side is 17. The cosine is adjacent leg / hypotenuse: 15/17.",
+          "pic": {
+            "kind": "rtri",
+            "w": 15,
+            "h": 8,
+            "b": "15",
+            "v": "8",
+            "s": "",
+            "A": "θ",
+            "fl": true
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "The angle θ is at the top. What is tan θ in simplest form?",
+          "answer": "24/7",
+          "wrong": [
+            {
+              "option": "7/25",
+              "text": "That is adjacent leg / hypotenuse, so it is the cosine. The tangent is opposite leg / adjacent leg: 48/14, and that is 24/7."
+            },
+            {
+              "option": "7/24",
+              "text": "That belongs to the other acute angle. Start from θ: the opposite leg does not touch it. The tangent is opposite leg / adjacent leg: 48/14, and that is 24/7."
+            },
+            {
+              "option": "24/25",
+              "text": "That is opposite leg / hypotenuse, so it is the sine. The tangent is opposite leg / adjacent leg: 48/14, and that is 24/7."
+            }
+          ],
+          "right": "24/7. The tangent is opposite leg / adjacent leg: 48/14, and that is 24/7.",
+          "pic": {
+            "kind": "rtri",
+            "w": 48,
+            "h": 14,
+            "b": "48",
+            "v": "14",
+            "s": "50",
+            "T": "θ"
+          }
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "θ is an acute angle, and sin θ = 7/25. What is cos θ?",
+          "answer": "24/25",
+          "wrong": [
+            {
+              "option": "25/7",
+              "text": "That only turns 7/25 over. Draw a triangle with these two sides. The third side is 24, because 7² + 24² = 25². The cosine is adjacent leg / hypotenuse: 24/25."
+            },
+            {
+              "option": "25/24",
+              "text": "The ratio is upside down. Draw a triangle with these two sides. The third side is 24, because 7² + 24² = 25². The cosine is adjacent leg / hypotenuse: 24/25."
+            },
+            {
+              "option": "7/24",
+              "text": "That is opposite leg / adjacent leg, so it is the tangent. Draw a triangle with these two sides. The third side is 24, because 7² + 24² = 25². The cosine is adjacent leg / hypotenuse: 24/25."
+            }
+          ],
+          "right": "24/25. Draw a triangle with these two sides. The third side is 24, because 7² + 24² = 25². The cosine is adjacent leg / hypotenuse: 24/25."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "In a right triangle, cos θ = 4/5, and the leg beside θ is 8 long. Find the length of the leg opposite θ.",
+          "answer": "6",
+          "wrong": [
+            {
+              "option": "3",
+              "text": "That is the side of the small triangle. All sides are 2 times as long here. The sides 3, 4 and 5 have this ratio. Here 8 ÷ 4 = 2, so every side is 2 times as long: 3 × 2 = 6."
+            },
+            {
+              "option": "7",
+              "text": "All sides grow by the same factor, not by the same amount. The sides 3, 4 and 5 have this ratio. Here 8 ÷ 4 = 2, so every side is 2 times as long: 3 × 2 = 6."
+            },
+            {
+              "option": "9",
+              "text": "Divide 8 by 4 to get the factor. The sides 3, 4 and 5 have this ratio. Here 8 ÷ 4 = 2, so every side is 2 times as long: 3 × 2 = 6."
+            }
+          ],
+          "right": "6. The sides 3, 4 and 5 have this ratio. Here 8 ÷ 4 = 2, so every side is 2 times as long: 3 × 2 = 6."
+        }
+      ]
+    }
+  ]
+}

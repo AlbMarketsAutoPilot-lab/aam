@@ -1,0 +1,409 @@
+{
+  "id": "alg2-7.6.1",
+  "number": "7.6.1",
+  "name": "Graph translations of sine functions",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "All four numbers of a sine",
+      "text": "y = a sin(b(x − h)) + k has four numbers, and each one has its own job:\n- a gives the amplitude. A negative a turns the wave over.\n- b gives the period: 2π divided by b.\n- h moves the wave to the right. With x + h, it moves to the left.\n- k moves it up, and y = k is the midline.\nTo draw it, first go to the new start: the point (h, k). There, a sine crosses its midline. Then go on in quarters of the period."
+    },
+    {
+      "heading": "Example 1: See it",
+      "text": "This is y = 2 sin(x − π/2) + 3. The dashed midline is y = 3. The marked point (π/2, 3) is the new start. From there, the wave goes up.",
+      "kind": "example",
+      "pic": {
+        "kind": "wave",
+        "fs": [
+          {
+            "f": "sin",
+            "a": 2,
+            "b": 1,
+            "h": 1.5707963267948966,
+            "k": 3
+          }
+        ],
+        "n": [
+          0,
+          6
+        ],
+        "st": 1.5707963267948966,
+        "xl": [
+          "0",
+          "π/2",
+          "π",
+          "3π/2",
+          "2π",
+          "5π/2",
+          "3π"
+        ],
+        "y": [
+          -1,
+          6
+        ],
+        "mid": 3,
+        "pts": [
+          [
+            1.5707963267948966,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: Two moves",
+      "text": "y = 20 sin(x + π/7) − 30: the graph of 20 sin x is moved π/7 to the left and 30 down.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Greatest and smallest value",
+      "text": "In Example 2, the midline is −30, and the amplitude is 20. So the greatest value is −10, and the smallest is −50.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Find a highest point",
+      "text": "y = 20 sin(5(x − π/7)) + 30. The period is 2π/5, and a quarter of it is π/10. The wave starts at x = π/7 and goes up. So a highest point comes after a quarter: at π/7 and π/10 together, and that is 17π/70. Its height is 50.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: From the graph to the rule",
+      "text": "1. Draw the midline in the middle between the highest and the lowest points. It gives k.\n2. The distance from there to the top is the amplitude.\n3. Find a point where the graph crosses the midline and goes up. Its x-value is h.\n4. Measure a whole wave, and work out b.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Take b out first",
+      "text": "y = sin(7x − π/2). Here you cannot read the move yet. Take 7 out of the parentheses: sin(7(x − π/14)). So the graph is moved π/14 to the right, and not π/2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: The first lowest point",
+      "text": "y = −20 sin(5x − π/2) + 30. Where is the first lowest point to the right of the y-axis?\n1. Take out 5: −20 sin(5(x − π/10)) + 30.\n2. The period is 2π/5, and a quarter of it is π/10.\n3. The wave starts at x = π/10, on its midline. a is negative, so it goes down first.\n4. After a quarter, at x = π/5, it is at the bottom. One period before that, x is negative. So the point is (π/5, 10).",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "In sin(7x − π/2), the move is not π/2. Divide by the number in front of x.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put h into the parentheses. They must give 0.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Start at (h, k), then count quarters of the period.\n- Take out b before you read the move.\n- There may be a point of the same kind nearer to the y-axis: go one period back and look.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "How is the graph of y = 5 sin x moved to get y = 5 sin(x − 3π/4) − 9?",
+          "answer": "3π/4 to the right and 9 down",
+          "wrong": [
+            {
+              "option": "3π/4 to the left and 9 down",
+              "text": "Here x − h moves a graph to the right, and x + h moves it to the left. x − h moves a graph to the right, and x + h moves it to the left. The number at the end moves it down."
+            },
+            {
+              "option": "3π/4 to the left and 9 up",
+              "text": "Both directions are wrong. Look at the two signs. x − h moves a graph to the right, and x + h moves it to the left. The number at the end moves it down."
+            },
+            {
+              "option": "3π/4 to the right and 9 up",
+              "text": "A plus sign at the end moves the graph up, and a minus sign moves it down. x − h moves a graph to the right, and x + h moves it to the left. The number at the end moves it down."
+            }
+          ],
+          "right": "3π/4 to the right and 9 down. x − h moves a graph to the right, and x + h moves it to the left. The number at the end moves it down."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "y = 9 sin(x − π/2) + 5. What is the greatest value of y?",
+          "answer": "14",
+          "wrong": [
+            {
+              "option": "4",
+              "text": "Check the sign of the last number. The sine goes from −1 to 1. The midline is y = 5, and the amplitude is 9. So the greatest value is 5 + 9 = 14."
+            },
+            {
+              "option": "5",
+              "text": "That is the midline. The wave goes above and below it. The sine goes from −1 to 1. The midline is y = 5, and the amplitude is 9. So the greatest value is 5 + 9 = 14."
+            },
+            {
+              "option": "15",
+              "text": "That is 1 too much: check your work. The sine goes from −1 to 1. The midline is y = 5, and the amplitude is 9. So the greatest value is 5 + 9 = 14."
+            }
+          ],
+          "right": "14. The sine goes from −1 to 1. The midline is y = 5, and the amplitude is 9. So the greatest value is 5 + 9 = 14."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Which graph belongs to y = 2 sin(x − π/2) − 1?",
+          "answer": "First highest point (π, 1), first lowest point (0, −3)",
+          "wrong": [
+            {
+              "option": "First highest point (0, 1), first lowest point (π, −3)",
+              "text": "Here x − h moves a graph to the right, and x + h moves it to the left. The midline is y = −1, and the amplitude is 2. The start of the wave moves π/2 to the right."
+            },
+            {
+              "option": "First highest point (0, 3), first lowest point (π, −1)",
+              "text": "Both moves go the wrong way. The midline is y = −1, and the amplitude is 2. The start of the wave moves π/2 to the right."
+            },
+            {
+              "option": "First highest point (π, 3), first lowest point (0, −1)",
+              "text": "The midline must be y = −1. The midline is y = −1, and the amplitude is 2. The start of the wave moves π/2 to the right."
+            }
+          ],
+          "right": "First highest point (π, 1), first lowest point (0, −3). The midline is y = −1, and the amplitude is 2. The start of the wave moves π/2 to the right.",
+          "optionPics": {
+            "First highest point (π, 1), first lowest point (0, −3)": {
+              "kind": "wave",
+              "fs": [
+                {
+                  "f": "sin",
+                  "a": 2,
+                  "b": 1,
+                  "h": 1.5707963267948966,
+                  "k": -1
+                }
+              ],
+              "n": [
+                0,
+                8
+              ],
+              "st": 1.5707963267948966,
+              "xl": [
+                "0",
+                "π/2",
+                "π",
+                "3π/2",
+                "2π",
+                "5π/2",
+                "3π",
+                "7π/2",
+                "4π"
+              ],
+              "y": [
+                -4,
+                4
+              ],
+              "sm": true
+            },
+            "First highest point (0, 1), first lowest point (π, −3)": {
+              "kind": "wave",
+              "fs": [
+                {
+                  "f": "sin",
+                  "a": 2,
+                  "b": 1,
+                  "h": -1.5707963267948966,
+                  "k": -1
+                }
+              ],
+              "n": [
+                0,
+                8
+              ],
+              "st": 1.5707963267948966,
+              "xl": [
+                "0",
+                "π/2",
+                "π",
+                "3π/2",
+                "2π",
+                "5π/2",
+                "3π",
+                "7π/2",
+                "4π"
+              ],
+              "y": [
+                -4,
+                4
+              ],
+              "sm": true
+            },
+            "First highest point (0, 3), first lowest point (π, −1)": {
+              "kind": "wave",
+              "fs": [
+                {
+                  "f": "sin",
+                  "a": 2,
+                  "b": 1,
+                  "h": -1.5707963267948966,
+                  "k": 1
+                }
+              ],
+              "n": [
+                0,
+                8
+              ],
+              "st": 1.5707963267948966,
+              "xl": [
+                "0",
+                "π/2",
+                "π",
+                "3π/2",
+                "2π",
+                "5π/2",
+                "3π",
+                "7π/2",
+                "4π"
+              ],
+              "y": [
+                -4,
+                4
+              ],
+              "sm": true
+            },
+            "First highest point (π, 3), first lowest point (0, −1)": {
+              "kind": "wave",
+              "fs": [
+                {
+                  "f": "sin",
+                  "a": 2,
+                  "b": 1,
+                  "h": 1.5707963267948966,
+                  "k": 1
+                }
+              ],
+              "n": [
+                0,
+                8
+              ],
+              "st": 1.5707963267948966,
+              "xl": [
+                "0",
+                "π/2",
+                "π",
+                "3π/2",
+                "2π",
+                "5π/2",
+                "3π",
+                "7π/2",
+                "4π"
+              ],
+              "y": [
+                -4,
+                4
+              ],
+              "sm": true
+            }
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Which function has this graph?",
+          "answer": "f(x) = 2 sin(x − 3π/4) − 3",
+          "wrong": [
+            {
+              "option": "f(x) = 2 sin(2(x − 3π/4)) − 3",
+              "text": "That wave has the period π. Here it is 2π. The midline is y = −3, the amplitude is 2, and the period is 2π. At x = 3π/4, the graph crosses the midline and goes up. So it is moved 3π/4 to the right and 3 down."
+            },
+            {
+              "option": "f(x) = 2 sin(x − 3π/4) − 1",
+              "text": "The number at the end is the midline, not the highest or lowest value. The midline is y = −3, the amplitude is 2, and the period is 2π. At x = 3π/4, the graph crosses the midline and goes up. So it is moved 3π/4 to the right and 3 down."
+            },
+            {
+              "option": "f(x) = 2 sin(x − 3π/4) + 3",
+              "text": "The dashed midline is y = −3. The midline is y = −3, the amplitude is 2, and the period is 2π. At x = 3π/4, the graph crosses the midline and goes up. So it is moved 3π/4 to the right and 3 down."
+            }
+          ],
+          "right": "f(x) = 2 sin(x − 3π/4) − 3. The midline is y = −3, the amplitude is 2, and the period is 2π. At x = 3π/4, the graph crosses the midline and goes up. So it is moved 3π/4 to the right and 3 down.",
+          "pic": {
+            "kind": "wave",
+            "fs": [
+              {
+                "f": "sin",
+                "a": 2,
+                "b": 1,
+                "h": 2.356194490192345,
+                "k": -3
+              }
+            ],
+            "n": [
+              0,
+              12
+            ],
+            "st": 0.7853981633974483,
+            "xl": [
+              "0",
+              "π/4",
+              "π/2",
+              "3π/4",
+              "π",
+              "5π/4",
+              "3π/2",
+              "7π/4",
+              "2π",
+              "9π/4",
+              "5π/2",
+              "11π/4",
+              "3π"
+            ],
+            "y": [
+              -6,
+              1
+            ],
+            "mid": -3,
+            "pts": [
+              [
+                2.356194490192345,
+                -3
+              ]
+            ]
+          }
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "How is the graph of y = 2 sin(5x) moved to get y = 2 sin(5x − 2π/3)?",
+          "answer": "2π/15 to the right",
+          "wrong": [
+            {
+              "option": "2π/15 to the left",
+              "text": "Here x − h moves a graph to the right, and x + h moves it to the left. Take out 5: 5x − 2π/3 is 5(x − 2π/15). So the graph moves 2π/15 to the right."
+            },
+            {
+              "option": "2π/3 to the right",
+              "text": "First take out 5: 5x − 2π/3 is 5(x − 2π/15). Take out 5: 5x − 2π/3 is 5(x − 2π/15). So the graph moves 2π/15 to the right."
+            },
+            {
+              "option": "10π/3 to the right",
+              "text": "Divide by 5. Do not multiply. Take out 5: 5x − 2π/3 is 5(x − 2π/15). So the graph moves 2π/15 to the right."
+            }
+          ],
+          "right": "2π/15 to the right. Take out 5: 5x − 2π/3 is 5(x − 2π/15). So the graph moves 2π/15 to the right."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "y = −2 sin(4(x + π/24)) − 3. Go to the right from the y-axis. Which is the first lowest point?",
+          "answer": "(π/12, −5)",
+          "wrong": [
+            {
+              "option": "(π/3, −5)",
+              "text": "There, the graph has its highest point. The period is π/2, and a quarter of it is π/8. The wave starts on its midline at x = −π/24 and goes down. Count quarters from there. The lowest value is −5."
+            },
+            {
+              "option": "(π/6, −5)",
+              "text": "Here x − h moves a graph to the right, and x + h moves it to the left. The period is π/2, and a quarter of it is π/8. The wave starts on its midline at x = −π/24 and goes down. Count quarters from there. The lowest value is −5."
+            },
+            {
+              "option": "(π/12, −2)",
+              "text": "The midline is y = −3. The period is π/2, and a quarter of it is π/8. The wave starts on its midline at x = −π/24 and goes down. Count quarters from there. The lowest value is −5."
+            }
+          ],
+          "right": "(π/12, −5). The period is π/2, and a quarter of it is π/8. The wave starts on its midline at x = −π/24 and goes down. Count quarters from there. The lowest value is −5."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,445 @@
+{
+  "id": "alg2-7.4.1",
+  "number": "7.4.1",
+  "name": "Write equations of sine functions from graphs",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "The graph of the sine is a wave",
+      "text": "Let a point go around the unit circle, and draw its height for every angle x. The height is sin x. It starts at 0, goes up to 1, back to 0, down to −1, and back to 0. After a full turn, everything repeats. So the graph is a wave.\n- The line in the middle of the wave is the **midline**. Here, it is the x-axis.\n- The distance from the midline to the highest point is the **amplitude**.\n- The length of one whole wave is the **period**. For sin x, it is 2π.\nf(x) = a sin(bx) is a wave, too. Its amplitude is a without its sign, and its period is 2π divided by b. If a is negative, the wave is turned over: it goes down first."
+    },
+    {
+      "heading": "Example 1: See it",
+      "text": "This is the graph of f(x) = 6 sin(2x). It starts at (0, 0) and goes up to 6. The amplitude is 6. One wave is π long, and 2π divided by 2 is π.",
+      "kind": "example",
+      "pic": {
+        "kind": "wave",
+        "fs": [
+          {
+            "f": "sin",
+            "a": 6,
+            "b": 2,
+            "h": 0,
+            "k": 0
+          }
+        ],
+        "n": [
+          0,
+          6
+        ],
+        "st": 0.7853981633974483,
+        "xl": [
+          "0",
+          "π/4",
+          "π/2",
+          "3π/4",
+          "π",
+          "5π/4",
+          "3π/2"
+        ],
+        "y": [
+          -7,
+          7
+        ],
+        "pts": [
+          [
+            0.7853981633974483,
+            6
+          ],
+          [
+            1.5707963267948966,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: Read the amplitude",
+      "text": "A wave goes from −20 to 20. Its midline is the x-axis. So the amplitude is 20, and not 40.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Read the period",
+      "text": "Start at (0, 0). Go up and down and back to the midline. Only then is one wave complete. If that takes π/5, the period is π/5.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: From the period to b",
+      "text": "b is 2π divided by the period. For the period π/5, that is 2π × 5/π, or 10. So b is 10.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A long wave",
+      "text": "The period is 8π. Then b is 2π divided by 8π, or 1/4. A small b makes a long wave.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Numbers without π",
+      "text": "On some graphs, the x-axis has whole numbers. The period is 20. Then b is 2π/20, or π/10. The rule is a sin((π/10)x).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: From one point",
+      "text": "f(x) = a sin(bx), and a and b are positive. The first highest point on the right is (π/10, 20). What is f(7π/30)?\n1. The highest point comes after a quarter of a wave. So the period is four times π/10, or 2π/5.\n2. b is 2π divided by 2π/5, and that is 5. The amplitude is 20. So f(x) = 20 sin(5x).\n3. Put in 7π/30: inside, it is 7π/6. Its sine is −1/2. So the value is −10.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "From a highest to the next lowest point, it is only half a wave. Use the whole wave for the period.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put the x-value of the first highest point into your rule. Inside the parentheses, you must get π/2.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Amplitude: from the midline to the top.\n- b = 2π divided by the period.\n- The graph goes down first: a is negative.\n- After one period, all values repeat.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Find the amplitude of this graph.",
+          "answer": "6",
+          "wrong": [
+            {
+              "option": "3",
+              "text": "Count from the midline up to the highest point. The midline is the x-axis. From there, the graph goes 6 up and 6 down."
+            },
+            {
+              "option": "12",
+              "text": "That is the distance from the lowest to the highest point. The amplitude is half of it. The midline is the x-axis. From there, the graph goes 6 up and 6 down."
+            },
+            {
+              "option": "7",
+              "text": "Read the height of the highest point once more. The midline is the x-axis. From there, the graph goes 6 up and 6 down."
+            }
+          ],
+          "right": "6. The midline is the x-axis. From there, the graph goes 6 up and 6 down.",
+          "pic": {
+            "kind": "wave",
+            "fs": [
+              {
+                "f": "sin",
+                "a": 6,
+                "b": 2,
+                "h": 0,
+                "k": 0
+              }
+            ],
+            "n": [
+              0,
+              6
+            ],
+            "st": 0.7853981633974483,
+            "xl": [
+              "0",
+              "π/4",
+              "π/2",
+              "3π/4",
+              "π",
+              "5π/4",
+              "3π/2"
+            ],
+            "y": [
+              -7,
+              7
+            ]
+          }
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "What is the period of this wave?",
+          "answer": "12",
+          "wrong": [
+            {
+              "option": "18",
+              "text": "The picture shows more than one wave. One whole wave goes up and down and comes back to the start. That takes 12 on the x-axis."
+            },
+            {
+              "option": "6",
+              "text": "That is only half a wave: up or down. A whole wave has both. One whole wave goes up and down and comes back to the start. That takes 12 on the x-axis."
+            },
+            {
+              "option": "3",
+              "text": "That is a quarter of a wave, up to the first highest or lowest point. One whole wave goes up and down and comes back to the start. That takes 12 on the x-axis."
+            }
+          ],
+          "right": "12. One whole wave goes up and down and comes back to the start. That takes 12 on the x-axis.",
+          "pic": {
+            "kind": "wave",
+            "fs": [
+              {
+                "f": "sin",
+                "a": 1,
+                "b": 0.5235987755982988,
+                "h": 0,
+                "k": 0
+              }
+            ],
+            "n": [
+              0,
+              6
+            ],
+            "st": 3,
+            "xl": [
+              "0",
+              "3",
+              "6",
+              "9",
+              "12",
+              "15",
+              "18"
+            ],
+            "y": [
+              -2,
+              2
+            ]
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Which function has this graph?",
+          "answer": "f(x) = 5 sin(4x)",
+          "wrong": [
+            {
+              "option": "f(x) = 5 sin((1/4)x)",
+              "text": "The period is 2π divided by the number in front of x. Here that is 2π ÷ 4 = π/2. The graph goes 5 up and 5 down, so the amplitude is 5. It goes up first. One wave is π/2 long, and 2π ÷ 4 = π/2. So the rule is f(x) = 5 sin(4x)."
+            },
+            {
+              "option": "f(x) = 10 sin(4x)",
+              "text": "The amplitude is the distance from the midline to the highest point: 5. The graph goes 5 up and 5 down, so the amplitude is 5. It goes up first. One wave is π/2 long, and 2π ÷ 4 = π/2. So the rule is f(x) = 5 sin(4x)."
+            },
+            {
+              "option": "f(x) = −5 sin(4x)",
+              "text": "That graph goes down first. The graph goes 5 up and 5 down, so the amplitude is 5. It goes up first. One wave is π/2 long, and 2π ÷ 4 = π/2. So the rule is f(x) = 5 sin(4x)."
+            }
+          ],
+          "right": "f(x) = 5 sin(4x). The graph goes 5 up and 5 down, so the amplitude is 5. It goes up first. One wave is π/2 long, and 2π ÷ 4 = π/2. So the rule is f(x) = 5 sin(4x).",
+          "pic": {
+            "kind": "wave",
+            "fs": [
+              {
+                "f": "sin",
+                "a": 5,
+                "b": 4,
+                "h": 0,
+                "k": 0
+              }
+            ],
+            "n": [
+              0,
+              6
+            ],
+            "st": 0.39269908169872414,
+            "xl": [
+              "0",
+              "π/8",
+              "π/4",
+              "3π/8",
+              "π/2",
+              "5π/8",
+              "3π/4"
+            ],
+            "y": [
+              -6,
+              6
+            ],
+            "pts": [
+              [
+                0.39269908169872414,
+                5
+              ],
+              [
+                0.7853981633974483,
+                0
+              ]
+            ]
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Find the rule that belongs to this graph.",
+          "answer": "f(x) = 4 sin((4/3)x)",
+          "wrong": [
+            {
+              "option": "f(x) = 4 sin((2/3)x)",
+              "text": "That wave has the period 3π. Here it is 3π/2. The graph goes 4 up and 4 down, so the amplitude is 4. It goes up first. One wave is 3π/2 long, and 2π ÷ (4/3) = 3π/2. So the rule is f(x) = 4 sin((4/3)x)."
+            },
+            {
+              "option": "f(x) = 4 sin((8/3)x)",
+              "text": "That wave has the period 3π/4. Here it is 3π/2. The graph goes 4 up and 4 down, so the amplitude is 4. It goes up first. One wave is 3π/2 long, and 2π ÷ (4/3) = 3π/2. So the rule is f(x) = 4 sin((4/3)x)."
+            },
+            {
+              "option": "f(x) = 8 sin((4/3)x)",
+              "text": "The amplitude is the distance from the midline to the highest point: 4. The graph goes 4 up and 4 down, so the amplitude is 4. It goes up first. One wave is 3π/2 long, and 2π ÷ (4/3) = 3π/2. So the rule is f(x) = 4 sin((4/3)x)."
+            }
+          ],
+          "right": "f(x) = 4 sin((4/3)x). The graph goes 4 up and 4 down, so the amplitude is 4. It goes up first. One wave is 3π/2 long, and 2π ÷ (4/3) = 3π/2. So the rule is f(x) = 4 sin((4/3)x).",
+          "pic": {
+            "kind": "wave",
+            "fs": [
+              {
+                "f": "sin",
+                "a": 4,
+                "b": 1.3333333333333333,
+                "h": 0,
+                "k": 0
+              }
+            ],
+            "n": [
+              0,
+              6
+            ],
+            "st": 1.1780972450961724,
+            "xl": [
+              "0",
+              "3π/8",
+              "3π/4",
+              "9π/8",
+              "3π/2",
+              "15π/8",
+              "9π/4"
+            ],
+            "y": [
+              -5,
+              5
+            ],
+            "pts": [
+              [
+                1.1780972450961724,
+                4
+              ],
+              [
+                2.356194490192345,
+                0
+              ]
+            ]
+          }
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Which function has this graph?",
+          "answer": "f(x) = sin((π/2)x)",
+          "wrong": [
+            {
+              "option": "f(x) = 2 sin((π/2)x)",
+              "text": "The amplitude is the distance from the midline to the highest point: 1. The graph goes 1 up and 1 down, so the amplitude is 1. It goes up first. One wave is 4 long, and 2π ÷ (π/2) = 4. So the rule is f(x) = sin((π/2)x)."
+            },
+            {
+              "option": "f(x) = sin(πx)",
+              "text": "That wave has the period 2. Here it is 4. The graph goes 1 up and 1 down, so the amplitude is 1. It goes up first. One wave is 4 long, and 2π ÷ (π/2) = 4. So the rule is f(x) = sin((π/2)x)."
+            },
+            {
+              "option": "f(x) = sin(2πx)",
+              "text": "The period is 2π divided by the number in front of x. Here that is 2π ÷ (π/2) = 4. The graph goes 1 up and 1 down, so the amplitude is 1. It goes up first. One wave is 4 long, and 2π ÷ (π/2) = 4. So the rule is f(x) = sin((π/2)x)."
+            }
+          ],
+          "right": "f(x) = sin((π/2)x). The graph goes 1 up and 1 down, so the amplitude is 1. It goes up first. One wave is 4 long, and 2π ÷ (π/2) = 4. So the rule is f(x) = sin((π/2)x).",
+          "pic": {
+            "kind": "wave",
+            "fs": [
+              {
+                "f": "sin",
+                "a": 1,
+                "b": 1.5707963267948966,
+                "h": 0,
+                "k": 0
+              }
+            ],
+            "n": [
+              0,
+              6
+            ],
+            "st": 1,
+            "xl": [
+              "0",
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6"
+            ],
+            "y": [
+              -2,
+              2
+            ],
+            "pts": [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                0
+              ]
+            ]
+          }
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "The graph shows a function f. It goes on in the same way. What is f(19π/2)?",
+          "answer": "2",
+          "wrong": [
+            {
+              "option": "−2",
+              "text": "Take away whole periods, and read the graph there. The period is 2π. Take away 4 periods: f(19π/2) = f(3π/2) = 2."
+            },
+            {
+              "option": "0",
+              "text": "Count the quarters of a wave once more. The period is 2π. Take away 4 periods: f(19π/2) = f(3π/2) = 2."
+            },
+            {
+              "option": "1",
+              "text": "That is 1 too little: check your work. The period is 2π. Take away 4 periods: f(19π/2) = f(3π/2) = 2."
+            }
+          ],
+          "right": "2. The period is 2π. Take away 4 periods: f(19π/2) = f(3π/2) = 2.",
+          "pic": {
+            "kind": "wave",
+            "fs": [
+              {
+                "f": "sin",
+                "a": -2,
+                "b": 1,
+                "h": 0,
+                "k": 0
+              }
+            ],
+            "n": [
+              0,
+              6
+            ],
+            "st": 1.5707963267948966,
+            "xl": [
+              "0",
+              "π/2",
+              "π",
+              "3π/2",
+              "2π",
+              "5π/2",
+              "3π"
+            ],
+            "y": [
+              -3,
+              3
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

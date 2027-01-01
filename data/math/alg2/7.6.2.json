@@ -1,0 +1,409 @@
+{
+  "id": "alg2-7.6.2",
+  "number": "7.6.2",
+  "name": "Graph translations of cosine functions",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "All four numbers of a cosine",
+      "text": "Before, you moved a cosine graph only once: up, down or to the side. Now everything comes together, as in the last chapter: y = a cos(b(x − h)) + k.\nThe only difference from the sine is the start. At x = h, the parentheses give 0, and the cosine of 0 is 1. So there, the graph has a highest point: (h, k + a). If a is negative, this is a lowest point."
+    },
+    {
+      "heading": "Example 1: See it",
+      "text": "This is y = 2 cos(2(x − π/4)) + 1. The dashed midline is y = 1. The marked point (π/4, 3) is a highest point. One wave is π long.",
+      "kind": "example",
+      "pic": {
+        "kind": "wave",
+        "fs": [
+          {
+            "f": "cos",
+            "a": 2,
+            "b": 2,
+            "h": 0.7853981633974483,
+            "k": 1
+          }
+        ],
+        "n": [
+          0,
+          6
+        ],
+        "st": 0.7853981633974483,
+        "xl": [
+          "0",
+          "π/4",
+          "π/2",
+          "3π/4",
+          "π",
+          "5π/4",
+          "3π/2"
+        ],
+        "y": [
+          -2,
+          4
+        ],
+        "mid": 1,
+        "pts": [
+          [
+            0.7853981633974483,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: Read a point",
+      "text": "y = −20 cos(7(x − π/9)) + 30 has a lowest point at (π/9, 10).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Write the rule",
+      "text": "A cosine graph with the amplitude 20 and the period 2π/7 starts at its highest point. It is moved π/9 to the left and 30 down. b is 7. So the rule is 20 cos(7(x + π/9)) − 30.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Take out b",
+      "text": "20 cos(7x + π/2): divide π/2 by 7. So it is equal to 20 cos(7(x + π/14)). The graph is moved π/14 to the left.\nWith a fraction, it is the same: cos((1/3)x − π/2) is cos((1/3)(x − 3π/2)), because π/2 divided by 1/3 is 3π/2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: From the graph to the rule",
+      "text": "Find a highest point. Its x-value is h. Find the midline, the amplitude and the period as before. Every highest point of the wave gives a right rule. The nearest one gives the simplest rule.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A value, without π in x",
+      "text": "f(x) = 20 cos((π/10)(x − 7)) + 30. The period is 2π divided by π/10, and that is 20. What is f(57)? From 7 to 57, it is 50. That is two and a half periods. After a half period, the cosine is −1. So the value is 10.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: From two points to the rule",
+      "text": "A highest point is (π/9, 50). The next lowest point to the right is (4π/9, 10).\n1. The midline is the mean of 50 and 10: y = 30. The amplitude is 20.\n2. From π/9 to 4π/9, it is π/3. That is half a period. So the period is 2π/3, and b is 3.\n3. The highest point gives h = π/9. The rule is y = 20 cos(3(x − π/9)) + 30.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "k is the height of the midline, not of the highest point.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put the x-values of both points into your rule. You must get their heights.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Highest point of a positive cosine: (h, k + a).\n- Half a period from a highest to the next lowest point.\n- Write b in front of the parentheses, not with x alone.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "y = 7 cos(2(x − 2π/3)) − 5. Which point is a highest point of the graph?",
+          "answer": "(2π/3, 2)",
+          "wrong": [
+            {
+              "option": "(2π/3, −5)",
+              "text": "That is on the midline. A cosine starts at its highest or lowest point. For x = 2π/3, the parentheses give 0, and the cosine of 0 is 1. So y = 7 − 5 = 2."
+            },
+            {
+              "option": "(−2π/3, 2)",
+              "text": "Here x − h moves a graph to the right, and x + h moves it to the left. For x = 2π/3, the parentheses give 0, and the cosine of 0 is 1. So y = 7 − 5 = 2."
+            },
+            {
+              "option": "(2π/3, 7)",
+              "text": "The graph is also moved 5 down. For x = 2π/3, the parentheses give 0, and the cosine of 0 is 1. So y = 7 − 5 = 2."
+            }
+          ],
+          "right": "(2π/3, 2). For x = 2π/3, the parentheses give 0, and the cosine of 0 is 1. So y = 7 − 5 = 2."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "A cosine graph has the amplitude 2 and the period 2π/3, and starts at its highest point. It is moved π/5 to the right and 2 down. What is the new rule g(x)?",
+          "answer": "g(x) = 2 cos(3(x − π/5)) − 2",
+          "wrong": [
+            {
+              "option": "g(x) = 2 cos(3x − π/5) − 2",
+              "text": "3 must multiply the whole group with x and the move. Before the move, the rule is 2 cos(3x), because 2π ÷ 3 = 2π/3. Write x − π/5 in the place of x, and subtract 2."
+            },
+            {
+              "option": "g(x) = 2 cos(3(x + π/5)) − 2",
+              "text": "Here x − h moves a graph to the right, and x + h moves it to the left. Before the move, the rule is 2 cos(3x), because 2π ÷ 3 = 2π/3. Write x − π/5 in the place of x, and subtract 2."
+            },
+            {
+              "option": "g(x) = 2 cos(3(x − π/5)) + 2",
+              "text": "The graph moves down, so subtract 2. Before the move, the rule is 2 cos(3x), because 2π ÷ 3 = 2π/3. Write x − π/5 in the place of x, and subtract 2."
+            }
+          ],
+          "right": "g(x) = 2 cos(3(x − π/5)) − 2. Before the move, the rule is 2 cos(3x), because 2π ÷ 3 = 2π/3. Write x − π/5 in the place of x, and subtract 2."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Find the rule that belongs to this graph.",
+          "answer": "f(x) = 3 cos(2(x − π/8)) − 2",
+          "wrong": [
+            {
+              "option": "f(x) = 3 cos(4(x − π/8)) − 2",
+              "text": "That wave has the period π/2. Here it is π. The midline is y = −2, the amplitude is 3, and the period is π. At x = π/8, the graph has a highest point. So it is moved π/8 to the right and 2 down."
+            },
+            {
+              "option": "f(x) = 3 cos(2(x + π/8)) − 2",
+              "text": "Here x − h moves a graph to the right, and x + h moves it to the left. The midline is y = −2, the amplitude is 3, and the period is π. At x = π/8, the graph has a highest point. So it is moved π/8 to the right and 2 down."
+            },
+            {
+              "option": "f(x) = 3 cos(2(x − π/8)) + 2",
+              "text": "The dashed midline is y = −2. The midline is y = −2, the amplitude is 3, and the period is π. At x = π/8, the graph has a highest point. So it is moved π/8 to the right and 2 down."
+            }
+          ],
+          "right": "f(x) = 3 cos(2(x − π/8)) − 2. The midline is y = −2, the amplitude is 3, and the period is π. At x = π/8, the graph has a highest point. So it is moved π/8 to the right and 2 down.",
+          "pic": {
+            "kind": "wave",
+            "fs": [
+              {
+                "f": "cos",
+                "a": 3,
+                "b": 2,
+                "h": 0.39269908169872414,
+                "k": -2
+              }
+            ],
+            "n": [
+              0,
+              12
+            ],
+            "st": 0.39269908169872414,
+            "xl": [
+              "0",
+              "π/8",
+              "π/4",
+              "3π/8",
+              "π/2",
+              "5π/8",
+              "3π/4",
+              "7π/8",
+              "π",
+              "9π/8",
+              "5π/4",
+              "11π/8",
+              "3π/2"
+            ],
+            "y": [
+              -6,
+              2
+            ],
+            "mid": -2,
+            "pts": [
+              [
+                0.39269908169872414,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "y = −cos((1/2)(x + π/2)) + 1. Which graph is right?",
+          "answer": "First highest point (3π/2, 2), first lowest point (7π/2, 0)",
+          "wrong": [
+            {
+              "option": "First highest point (3π/2, 0), first lowest point (7π/2, −2)",
+              "text": "The midline must be y = 1. The midline is y = 1, and the amplitude is 1. The start of the wave moves π/2 to the left."
+            },
+            {
+              "option": "First highest point (5π/2, 0), first lowest point (π/2, −2)",
+              "text": "Both moves go the wrong way. The midline is y = 1, and the amplitude is 1. The start of the wave moves π/2 to the left."
+            },
+            {
+              "option": "First highest point (7π/2, 2), first lowest point (3π/2, 0)",
+              "text": "Look at the sign in front: this graph is turned over. The midline is y = 1, and the amplitude is 1. The start of the wave moves π/2 to the left."
+            }
+          ],
+          "right": "First highest point (3π/2, 2), first lowest point (7π/2, 0). The midline is y = 1, and the amplitude is 1. The start of the wave moves π/2 to the left.",
+          "optionPics": {
+            "First highest point (3π/2, 2), first lowest point (7π/2, 0)": {
+              "kind": "wave",
+              "fs": [
+                {
+                  "f": "cos",
+                  "a": -1,
+                  "b": 0.5,
+                  "h": -1.5707963267948966,
+                  "k": 1
+                }
+              ],
+              "n": [
+                0,
+                8
+              ],
+              "st": 3.141592653589793,
+              "xl": [
+                "0",
+                "π",
+                "2π",
+                "3π",
+                "4π",
+                "5π",
+                "6π",
+                "7π",
+                "8π"
+              ],
+              "y": [
+                -3,
+                3
+              ],
+              "sm": true
+            },
+            "First highest point (3π/2, 0), first lowest point (7π/2, −2)": {
+              "kind": "wave",
+              "fs": [
+                {
+                  "f": "cos",
+                  "a": -1,
+                  "b": 0.5,
+                  "h": -1.5707963267948966,
+                  "k": -1
+                }
+              ],
+              "n": [
+                0,
+                8
+              ],
+              "st": 3.141592653589793,
+              "xl": [
+                "0",
+                "π",
+                "2π",
+                "3π",
+                "4π",
+                "5π",
+                "6π",
+                "7π",
+                "8π"
+              ],
+              "y": [
+                -3,
+                3
+              ],
+              "sm": true
+            },
+            "First highest point (5π/2, 0), first lowest point (π/2, −2)": {
+              "kind": "wave",
+              "fs": [
+                {
+                  "f": "cos",
+                  "a": -1,
+                  "b": 0.5,
+                  "h": 1.5707963267948966,
+                  "k": -1
+                }
+              ],
+              "n": [
+                0,
+                8
+              ],
+              "st": 3.141592653589793,
+              "xl": [
+                "0",
+                "π",
+                "2π",
+                "3π",
+                "4π",
+                "5π",
+                "6π",
+                "7π",
+                "8π"
+              ],
+              "y": [
+                -3,
+                3
+              ],
+              "sm": true
+            },
+            "First highest point (7π/2, 2), first lowest point (3π/2, 0)": {
+              "kind": "wave",
+              "fs": [
+                {
+                  "f": "cos",
+                  "a": 1,
+                  "b": 0.5,
+                  "h": -1.5707963267948966,
+                  "k": 1
+                }
+              ],
+              "n": [
+                0,
+                8
+              ],
+              "st": 3.141592653589793,
+              "xl": [
+                "0",
+                "π",
+                "2π",
+                "3π",
+                "4π",
+                "5π",
+                "6π",
+                "7π",
+                "8π"
+              ],
+              "y": [
+                -3,
+                3
+              ],
+              "sm": true
+            }
+          }
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Take 1/2 out of the parentheses in 2 cos((1/2)x + π/4). What do you get?",
+          "answer": "2 cos((1/2)(x + π/2))",
+          "wrong": [
+            {
+              "option": "2 cos((1/2)(x − π/4))",
+              "text": "π/4 must be divided by 1/2, and the sign stays the same. 1/2 × π/2 = π/4, so 2 cos((1/2)(x + π/2)) is the same. Now you can read the move: π/2 to the left."
+            },
+            {
+              "option": "2 cos((1/2)(x + π/8))",
+              "text": "Divide π/4 by 1/2. Do not multiply. 1/2 × π/2 = π/4, so 2 cos((1/2)(x + π/2)) is the same. Now you can read the move: π/2 to the left."
+            },
+            {
+              "option": "2 cos((1/2)(x − π/2))",
+              "text": "The sign stays the same. 1/2 × π/2 = π/4, so 2 cos((1/2)(x + π/2)) is the same. Now you can read the move: π/2 to the left."
+            }
+          ],
+          "right": "2 cos((1/2)(x + π/2)). 1/2 × π/2 = π/4, so 2 cos((1/2)(x + π/2)) is the same. Now you can read the move: π/2 to the left."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "f(x) = 6 cos((π/6)(x − 4)) − 1. What is f(28)?",
+          "answer": "5",
+          "wrong": [
+            {
+              "option": "−7",
+              "text": "Count half periods: after each one, the graph goes from highest to lowest or back. x − 4 = 24, and the period is 2π ÷ (π/6) = 12. So that is 2 periods, and the cosine is 1: f(28) = 6 − 1 = 5."
+            },
+            {
+              "option": "7",
+              "text": "Check the sign of the last number. x − 4 = 24, and the period is 2π ÷ (π/6) = 12. So that is 2 periods, and the cosine is 1: f(28) = 6 − 1 = 5."
+            },
+            {
+              "option": "6",
+              "text": "The number at the end is missing: subtract 1. x − 4 = 24, and the period is 2π ÷ (π/6) = 12. So that is 2 periods, and the cosine is 1: f(28) = 6 − 1 = 5."
+            }
+          ],
+          "right": "5. x − 4 = 24, and the period is 2π ÷ (π/6) = 12. So that is 2 periods, and the cosine is 1: f(28) = 6 − 1 = 5."
+        }
+      ]
+    }
+  ]
+}

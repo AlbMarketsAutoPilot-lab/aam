@@ -1,0 +1,442 @@
+{
+  "id": "alg2-7.6.3",
+  "number": "7.6.3",
+  "name": "Graph translations of sine and cosine functions",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "One wave, two names",
+      "text": "Move a sine a quarter of its period to the left, and you get a cosine. Move a cosine a quarter of its period to the right, and you get a sine. So every wave can be written with a sine or with a cosine. You may choose the one that is easier:\n- Use a cosine if you see a highest point.\n- Use a sine if you see where the graph crosses its midline and goes up."
+    },
+    {
+      "heading": "Example 1: See it",
+      "text": "This graph has a highest point at (π/2, 2), and it crosses its midline at (0, 0). So it is y = 2 sin x, and it is also y = 2 cos(x − π/2).",
+      "kind": "example",
+      "pic": {
+        "kind": "wave",
+        "fs": [
+          {
+            "f": "sin",
+            "a": 2,
+            "b": 1,
+            "h": 0,
+            "k": 0
+          }
+        ],
+        "n": [
+          0,
+          6
+        ],
+        "st": 1.5707963267948966,
+        "xl": [
+          "0",
+          "π/2",
+          "π",
+          "3π/2",
+          "2π",
+          "5π/2",
+          "3π"
+        ],
+        "y": [
+          -3,
+          3
+        ],
+        "pts": [
+          [
+            0,
+            0
+          ],
+          [
+            1.5707963267948966,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: Move and compare",
+      "text": "Move y = 20 sin x to the left by π. Put 0 into the new rule: 20 sin π is 0, and then the graph goes down. So it is y = −20 sin x.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: With a period",
+      "text": "Write y = 20 cos(7x) as a sine. The period is 2π/7, and a quarter of it is π/14. The sine must move to the left: y = 20 sin(7(x + π/14)).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Start of the wave",
+      "text": "At x = π/9, a graph is on its midline and goes up. So it is a sine with x − π/9. If it had its highest point there, it would be a cosine with x − π/9.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Turned over and moved",
+      "text": "y = −20 cos(x − π/2). Move the cosine π/2 to the right, and then turn it over. At x = π/2, the graph now has a lowest point.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Daylight in a year",
+      "text": "In many places, the hours of daylight go up and down like a wave, with a period of 12 months. So b is 2π/12, or π/6. D(t) = 3 cos((π/6)(t − 6)) + 11 gives the hours in month t. The longest days come in June, for t = 6: there are 14 hours. In December, the cosine is −1, and there are 8 hours.\nFor April, t is 4. The angle is −π/3, and its cosine is 1/2. So a day has 12.5 hours of daylight.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Go back to the month",
+      "text": "In which months does a day have 9.5 hours of daylight, if D(t) = 3 cos((π/6)(t − 6)) + 11?\n1. Subtract 11: −1.5 is left. Divide by 3: the cosine must be −1/2.\n2. That is so for the angles 2π/3 and −2π/3.\n3. One month is π/6, so these are 4 months after June and 4 months before June: October and February.\nIf the rule has a sine, first find its highest point, a quarter of the period after its start. Then count from there in the same way.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A wave comes to most heights two times in each period. So look for two months, not one.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put one point of the graph into both rules. Do they give the same value?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Sine and cosine are a quarter of a period apart.\n- Half a period turns the graph over.\n- Equal heights lie at equal distances from a highest or lowest point.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "The graph of y = 3 sin x is moved π/2 to the right. Which function has the new graph?",
+          "answer": "y = −3 cos x",
+          "wrong": [
+            {
+              "option": "y = 3 sin x",
+              "text": "For x = 0, that function is 0, and then it goes up. Follow one point of the graph as it moves. Write x − π/2 in the place of x, and put in 0: the new graph starts at (0, −3)."
+            },
+            {
+              "option": "y = −3 sin x",
+              "text": "For x = 0, that function is 0, and then it goes down. Follow one point of the graph as it moves. Write x − π/2 in the place of x, and put in 0: the new graph starts at (0, −3)."
+            },
+            {
+              "option": "y = 3 cos x",
+              "text": "For x = 0, that function is 3. Follow one point of the graph as it moves. Write x − π/2 in the place of x, and put in 0: the new graph starts at (0, −3)."
+            }
+          ],
+          "right": "y = −3 cos x. Write x − π/2 in the place of x, and put in 0: the new graph starts at (0, −3)."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Which function has this graph?",
+          "answer": "f(x) = 2 sin x − 3",
+          "wrong": [
+            {
+              "option": "f(x) = 2 cos x + 3",
+              "text": "Both the kind of function and the midline are wrong. The midline is y = −3. At x = 0, the graph is on its midline and goes up, so it is a sine."
+            },
+            {
+              "option": "f(x) = 2 sin x + 3",
+              "text": "The dashed midline is y = −3. The midline is y = −3. At x = 0, the graph is on its midline and goes up, so it is a sine."
+            },
+            {
+              "option": "f(x) = −2 sin x − 3",
+              "text": "Look at the start of the graph: that one is turned over. The midline is y = −3. At x = 0, the graph is on its midline and goes up, so it is a sine."
+            }
+          ],
+          "right": "f(x) = 2 sin x − 3. The midline is y = −3. At x = 0, the graph is on its midline and goes up, so it is a sine.",
+          "pic": {
+            "kind": "wave",
+            "fs": [
+              {
+                "f": "sin",
+                "a": 2,
+                "b": 1,
+                "h": 0,
+                "k": -3
+              }
+            ],
+            "n": [
+              0,
+              6
+            ],
+            "st": 1.5707963267948966,
+            "xl": [
+              "0",
+              "π/2",
+              "π",
+              "3π/2",
+              "2π",
+              "5π/2",
+              "3π"
+            ],
+            "y": [
+              -6,
+              1
+            ],
+            "mid": -3
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "y = 9 cos(2x). Write it as a sine function with the same graph.",
+          "answer": "y = 9 sin(2(x + π/4))",
+          "wrong": [
+            {
+              "option": "y = 9 sin(2x)",
+              "text": "Sine and cosine start at different points of the wave. A move is needed. A sine and a cosine are a quarter of a period apart. Here that is π ÷ 4 = π/4. A sine must move to the left, so that its highest point comes to the y-axis."
+            },
+            {
+              "option": "y = 9 sin(2(x + π/2))",
+              "text": "A quarter of the period is π/4, not π/2. A sine and a cosine are a quarter of a period apart. Here that is π ÷ 4 = π/4. A sine must move to the left, so that its highest point comes to the y-axis."
+            },
+            {
+              "option": "y = 9 sin(2(x − π/4))",
+              "text": "That one is turned over. x − h moves a graph to the right, and x + h moves it to the left. A sine and a cosine are a quarter of a period apart. Here that is π ÷ 4 = π/4. A sine must move to the left, so that its highest point comes to the y-axis."
+            }
+          ],
+          "right": "y = 9 sin(2(x + π/4)). A sine and a cosine are a quarter of a period apart. Here that is π ÷ 4 = π/4. A sine must move to the left, so that its highest point comes to the y-axis."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Which function has this graph?",
+          "answer": "f(x) = sin((1/2)(x − 3π/2))",
+          "wrong": [
+            {
+              "option": "f(x) = sin((1/2)(x + 3π/2))",
+              "text": "Here x − h moves a graph to the right, and x + h moves it to the left. At x = 3π/2, the graph crosses its midline and goes up, like a sine at 0. So it is sin((1/2)(x − 3π/2))."
+            },
+            {
+              "option": "f(x) = sin(x − 3π/2)",
+              "text": "That wave has the period 2π. Here it is 4π. At x = 3π/2, the graph crosses its midline and goes up, like a sine at 0. So it is sin((1/2)(x − 3π/2))."
+            },
+            {
+              "option": "f(x) = cos((1/2)(x − 3π/2))",
+              "text": "At x = 3π/2, that one has a highest point. At x = 3π/2, the graph crosses its midline and goes up, like a sine at 0. So it is sin((1/2)(x − 3π/2))."
+            }
+          ],
+          "right": "f(x) = sin((1/2)(x − 3π/2)). At x = 3π/2, the graph crosses its midline and goes up, like a sine at 0. So it is sin((1/2)(x − 3π/2)).",
+          "pic": {
+            "kind": "wave",
+            "fs": [
+              {
+                "f": "sin",
+                "a": 1,
+                "b": 0.5,
+                "h": 4.71238898038469,
+                "k": 0
+              }
+            ],
+            "n": [
+              0,
+              12
+            ],
+            "st": 1.5707963267948966,
+            "xl": [
+              "0",
+              "π/2",
+              "π",
+              "3π/2",
+              "2π",
+              "5π/2",
+              "3π",
+              "7π/2",
+              "4π",
+              "9π/2",
+              "5π",
+              "11π/2",
+              "6π"
+            ],
+            "y": [
+              -2,
+              2
+            ],
+            "pts": [
+              [
+                4.71238898038469,
+                0
+              ]
+            ]
+          }
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "In a town, D(t) = 3 cos((π/6)(t − 7)) + 12 gives the hours of daylight on a day in month t. t = 1 is January, t = 2 is February, and so on. How long is a day in January, in hours of daylight?",
+          "answer": "9",
+          "wrong": [
+            {
+              "option": "15",
+              "text": "Check the sign of the cosine. January is t = 1. The cosine of −π is −1. So it is 3 × (−1) + 12 = 9."
+            },
+            {
+              "option": "12",
+              "text": "That is the mean. Here, the cosine is not 0. January is t = 1. The cosine of −π is −1. So it is 3 × (−1) + 12 = 9."
+            },
+            {
+              "option": "10",
+              "text": "That is 1 too much: check your work. January is t = 1. The cosine of −π is −1. So it is 3 × (−1) + 12 = 9."
+            }
+          ],
+          "right": "9. January is t = 1. The cosine of −π is −1. So it is 3 × (−1) + 12 = 9."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "y = −2 cos((1/2)(x + π)) + 1. Which graph is right?",
+          "answer": "First highest point (π, 3), first lowest point (3π, −1)",
+          "wrong": [
+            {
+              "option": "First highest point (2π, 3), first lowest point (0, −1)",
+              "text": "The move to the side is missing. Move the cosine π to the left, and turn it over, because −2 is negative. The midline is y = 1."
+            },
+            {
+              "option": "First highest point (0, 3), first lowest point (2π, −1)",
+              "text": "The move to the side is missing, and the sign in front is not used. Move the cosine π to the left, and turn it over, because −2 is negative. The midline is y = 1."
+            },
+            {
+              "option": "First highest point (3π, 3), first lowest point (π, −1)",
+              "text": "The minus sign in front turns the graph over. Move the cosine π to the left, and turn it over, because −2 is negative. The midline is y = 1."
+            }
+          ],
+          "right": "First highest point (π, 3), first lowest point (3π, −1). Move the cosine π to the left, and turn it over, because −2 is negative. The midline is y = 1.",
+          "optionPics": {
+            "First highest point (π, 3), first lowest point (3π, −1)": {
+              "kind": "wave",
+              "fs": [
+                {
+                  "f": "cos",
+                  "a": -2,
+                  "b": 0.5,
+                  "h": -3.141592653589793,
+                  "k": 1
+                }
+              ],
+              "n": [
+                0,
+                8
+              ],
+              "st": 3.141592653589793,
+              "xl": [
+                "0",
+                "π",
+                "2π",
+                "3π",
+                "4π",
+                "5π",
+                "6π",
+                "7π",
+                "8π"
+              ],
+              "y": [
+                -2,
+                4
+              ],
+              "sm": true
+            },
+            "First highest point (2π, 3), first lowest point (0, −1)": {
+              "kind": "wave",
+              "fs": [
+                {
+                  "f": "cos",
+                  "a": -2,
+                  "b": 0.5,
+                  "h": 0,
+                  "k": 1
+                }
+              ],
+              "n": [
+                0,
+                8
+              ],
+              "st": 3.141592653589793,
+              "xl": [
+                "0",
+                "π",
+                "2π",
+                "3π",
+                "4π",
+                "5π",
+                "6π",
+                "7π",
+                "8π"
+              ],
+              "y": [
+                -2,
+                4
+              ],
+              "sm": true
+            },
+            "First highest point (0, 3), first lowest point (2π, −1)": {
+              "kind": "wave",
+              "fs": [
+                {
+                  "f": "cos",
+                  "a": 2,
+                  "b": 0.5,
+                  "h": 0,
+                  "k": 1
+                }
+              ],
+              "n": [
+                0,
+                8
+              ],
+              "st": 3.141592653589793,
+              "xl": [
+                "0",
+                "π",
+                "2π",
+                "3π",
+                "4π",
+                "5π",
+                "6π",
+                "7π",
+                "8π"
+              ],
+              "y": [
+                -2,
+                4
+              ],
+              "sm": true
+            },
+            "First highest point (3π, 3), first lowest point (π, −1)": {
+              "kind": "wave",
+              "fs": [
+                {
+                  "f": "cos",
+                  "a": 2,
+                  "b": 0.5,
+                  "h": -3.141592653589793,
+                  "k": 1
+                }
+              ],
+              "n": [
+                0,
+                8
+              ],
+              "st": 3.141592653589793,
+              "xl": [
+                "0",
+                "π",
+                "2π",
+                "3π",
+                "4π",
+                "5π",
+                "6π",
+                "7π",
+                "8π"
+              ],
+              "y": [
+                -2,
+                4
+              ],
+              "sm": true
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

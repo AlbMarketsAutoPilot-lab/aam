@@ -1,0 +1,203 @@
+{
+  "id": "alg2-7.2.1",
+  "number": "7.2.1",
+  "name": "Convert between radians and degrees",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "A second way to measure angles",
+      "text": "A full turn has 360°. People chose this number long ago. But there is a more natural way: compare the arc of the angle with the radius of its circle.\nAn angle has **1 radian** if its arc is exactly as long as the radius. The whole circle is 2π times as long as the radius. So a full turn has 2π radians, and half a turn has π radians:\n180° = π radians\n- From degrees to radians: divide by 180 and multiply by π. Simplify the fraction.\n- From radians to degrees: put 180° in the place of π."
+    },
+    {
+      "heading": "Example 1: See it",
+      "text": "This angle has 1 radian. Its arc is as long as the radius. It is a little more than 57°.",
+      "kind": "example",
+      "pic": {
+        "kind": "ucirc",
+        "d": 57.29577951308232,
+        "sec": true,
+        "r": "radius",
+        "arc": "radius",
+        "lab": "1"
+      }
+    },
+    {
+      "heading": "Example 2: Degrees to radians",
+      "text": "10° is 10π/180, and that is π/18. 170° is 170π/180, or 17π/18.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Radians to degrees",
+      "text": "11π/18: put in 180° for π. 180° divided by 18 is 10°, and 11 times 10° is 110°.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Angles to know by heart",
+      "text": "- 30° = π/6, 45° = π/4, 60° = π/3, 90° = π/2\n- 180° = π, 270° = 3π/2, 360° = 2π",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Parts of a turn, and negative angles",
+      "text": "A full turn is 2π. So 1/18 of a turn is 2π/18, or π/9. An angle with a minus sign turns clockwise: −10° is −π/18.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Radians without π",
+      "text": "An angle of 1.2 radians is a real angle, too. π is about 3.14, so half of π is about 1.57. The axes cut the plane into four quadrants. Going counterclockwise from the positive x-axis, they are called Quadrant I, II, III and IV.\n- Quadrant I: from 0 to 1.57\n- Quadrant II: from 1.57 to 3.14\n- Quadrant III: from 3.14 to 4.71\n- Quadrant IV: from 4.71 to 6.28\nSo 1.2 radians end in Quadrant I.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: A triangle",
+      "text": "In a triangle, angle A has 2π/9 radians. Angle B is 60° greater than angle C. How large is angle B in radians?\n1. 2π/9 is 40°. So B and C are 140° together.\n2. Without the 60°, 80° are left for two equal angles. So C is 40°, and B is 100°.\n3. 100° is 5π/9.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A half turn is π, and a full turn is 2π. Do not write 180° for 2π.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Compare with the angles that you know. 50° must be a little less than π/3.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- 180° is π radians.\n- To compare angles, write all of them in the same unit.\n- An angle with the sign ° is in degrees. Without it, it is in radians.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "How many radians are 340°?",
+          "answer": "17π/9",
+          "wrong": [
+            {
+              "option": "11π/6",
+              "text": "Check: 11π/6 is 330°. 180° is π radians. So 340° is 340π/180 = 17π/9. Both numbers were divided by 20."
+            },
+            {
+              "option": "34π/9",
+              "text": "180° is π radians, not 2π. 180° is π radians. So 340° is 340π/180 = 17π/9. Both numbers were divided by 20."
+            },
+            {
+              "option": "17/9",
+              "text": "π is missing. 180° is π radians. So 340° is 340π/180 = 17π/9. Both numbers were divided by 20."
+            }
+          ],
+          "right": "17π/9. 180° is π radians. So 340° is 340π/180 = 17π/9. Both numbers were divided by 20."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "How many degrees are 11π/12 radians?",
+          "answer": "165°",
+          "wrong": [
+            {
+              "option": "15°",
+              "text": "That is what is missing to 180°. 180° is π radians. So π/12 is 180° ÷ 12 = 15°, and 11 times as much is 165°."
+            },
+            {
+              "option": "155°",
+              "text": "That is 10° too little: check your work. 180° is π radians. So π/12 is 180° ÷ 12 = 15°, and 11 times as much is 165°."
+            },
+            {
+              "option": "145°",
+              "text": "That is 20° too little: check your work. 180° is π radians. So π/12 is 180° ÷ 12 = 15°, and 11 times as much is 165°."
+            }
+          ],
+          "right": "165°. 180° is π radians. So π/12 is 180° ÷ 12 = 15°, and 11 times as much is 165°."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "How many radians are 660°?",
+          "answer": "11π/3",
+          "wrong": [
+            {
+              "option": "−11π/3",
+              "text": "The sign of the angle stays the same. 180° is π radians. So divide by 180 and write π: 660π/180 = 11π/3."
+            },
+            {
+              "option": "22π/3",
+              "text": "180° is π radians, not 2π. 180° is π radians. So divide by 180 and write π: 660π/180 = 11π/3."
+            },
+            {
+              "option": "11π/6",
+              "text": "360° is 2π radians, not π. 180° is π radians. So divide by 180 and write π: 660π/180 = 11π/3."
+            }
+          ],
+          "right": "11π/3. 180° is π radians. So divide by 180 and write π: 660π/180 = 11π/3."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "A turntable makes 5/6 of a full turn. Through how many radians does it turn?",
+          "answer": "5π/3",
+          "wrong": [
+            {
+              "option": "5π/6",
+              "text": "A full turn is 2π radians, not π. A full turn is 2π radians. 5/6 × 2π = 5π/3."
+            },
+            {
+              "option": "π/3",
+              "text": "That is the rest of the turn. A full turn is 2π radians. 5/6 × 2π = 5π/3."
+            },
+            {
+              "option": "5/6",
+              "text": "That is the part of a turn. Multiply it by 2π. A full turn is 2π radians. 5/6 × 2π = 5π/3."
+            }
+          ],
+          "right": "5π/3. A full turn is 2π radians. 5/6 × 2π = 5π/3."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Which angle is the greatest?",
+          "answer": "π/2",
+          "wrong": [
+            {
+              "option": "55°",
+              "text": "That is 11π/36 radians. Write all angles in degrees to compare them. In degrees, the angles are 50°, 55°, 60°, 90°. So the greatest one is 90°."
+            },
+            {
+              "option": "5π/18",
+              "text": "That is 50°. Write all angles in degrees to compare them. In degrees, the angles are 50°, 55°, 60°, 90°. So the greatest one is 90°."
+            },
+            {
+              "option": "60°",
+              "text": "That is π/3 radians. Write all angles in degrees to compare them. In degrees, the angles are 50°, 55°, 60°, 90°. So the greatest one is 90°."
+            }
+          ],
+          "right": "π/2. In degrees, the angles are 50°, 55°, 60°, 90°. So the greatest one is 90°."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "An angle of 3.3 radians starts at the positive x-axis and turns counterclockwise. Which quadrant does it end in?",
+          "answer": "Quadrant III",
+          "wrong": [
+            {
+              "option": "Quadrant IV",
+              "text": "Angles there lie between 3π/2 and 2π. That is between 4.71 and 6.28. π is about 3.14, and half of it is about 1.57. So 3.3 lies between π and 3π/2."
+            },
+            {
+              "option": "Quadrant II",
+              "text": "Angles there lie between π/2 and π. That is between 1.57 and 3.14. π is about 3.14, and half of it is about 1.57. So 3.3 lies between π and 3π/2."
+            },
+            {
+              "option": "Quadrant I",
+              "text": "Angles there lie between 0 and π/2. That is between 0 and 1.57. π is about 3.14, and half of it is about 1.57. So 3.3 lies between π and 3π/2."
+            }
+          ],
+          "right": "Quadrant III. π is about 3.14, and half of it is about 1.57. So 3.3 lies between π and 3π/2."
+        }
+      ]
+    }
+  ]
+}

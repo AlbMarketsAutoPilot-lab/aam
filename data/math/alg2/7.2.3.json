@@ -1,0 +1,200 @@
+{
+  "id": "alg2-7.2.3",
+  "number": "7.2.3",
+  "name": "Coterminal angles",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Different angles, the same end",
+      "text": "Put an angle on the coordinate plane: its corner is at (0, 0), and it starts at the positive x-axis. A positive angle turns counterclockwise. A negative angle turns clockwise.\nAn angle can have more than a full turn. After a full turn, you are at the same place again. So different angles can end at the same place. They are called **coterminal**. \"Terminal\" means at the end.\nCoterminal angles differ by full turns: by 360°, 720° and so on, or by 2π, 4π and so on."
+    },
+    {
+      "heading": "Example 1: See it",
+      "text": "An angle of 410° makes a full turn and then 50° more. So it is coterminal with 50°.",
+      "kind": "example",
+      "pic": {
+        "kind": "ucirc",
+        "d": 410,
+        "lab": "410°"
+      }
+    },
+    {
+      "heading": "Example 2: A large angle",
+      "text": "Which angle between 0° and 360° is coterminal with 1,084°? Subtract 360° until the angle is small enough: 724°, 364°, 4°. It is 4°.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A negative angle",
+      "text": "−356°: add a full turn. It is coterminal with 4°.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: With radians",
+      "text": "15π/7: a full turn is 2π, or 14π/7. Take it away, and π/7 is left.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A negative partner",
+      "text": "Which negative angle is coterminal with 3π/7? Subtract 14π/7: −11π/7.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Is it coterminal?",
+      "text": "Are 17° and 557° coterminal? The difference is 540°. That is one and a half turns, and not a whole number of full turns. So they are not. They end on opposite sides.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Count them",
+      "text": "How many angles between −4π and 3π are coterminal with 7°?\n1. In degrees, the interval goes from −720° to 540°.\n2. Go down from 7°: −353° and −713° are inside. −1,073° is too far.\n3. Go up from 7°: 367° is inside. 727° is too far.\n4. So there are 4 angles: −713°, −353°, 7° and 367°.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Half a turn is not enough. 180° more brings you to the opposite side. And −40° is not coterminal with 40°, because it turns the other way.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Subtract the two angles. Is the difference a whole number of full turns?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Add or subtract 360° or 2π, as often as you like.\n- With radians, write 2π with the same denominator first.\n- To mix degrees and radians, change one of them.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Which angle is coterminal with 220°?",
+          "answer": "580°",
+          "wrong": [
+            {
+              "option": "−220°",
+              "text": "That turns the same amount, but in the other direction. Coterminal angles differ by full turns of 360°: 220° + 360° = 580°."
+            },
+            {
+              "option": "310°",
+              "text": "That is only a quarter turn more. Coterminal angles differ by full turns of 360°: 220° + 360° = 580°."
+            },
+            {
+              "option": "400°",
+              "text": "That is half a turn more. It ends on the opposite side. Coterminal angles differ by full turns of 360°: 220° + 360° = 580°."
+            }
+          ],
+          "right": "580°. Coterminal angles differ by full turns of 360°: 220° + 360° = 580°."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "An angle of 450° ends at the same place as an angle between 0° and 360°. Which one?",
+          "answer": "90°",
+          "wrong": [
+            {
+              "option": "80°",
+              "text": "That is 10° too little: check your work. Subtract one full turn: 450° − 360° = 90°."
+            },
+            {
+              "option": "180°",
+              "text": "A full turn has 360°. Subtract one full turn: 450° − 360° = 90°."
+            },
+            {
+              "option": "270°",
+              "text": "Take away full turns of 360°, not half turns. Subtract one full turn: 450° − 360° = 90°."
+            }
+          ],
+          "right": "90°. Subtract one full turn: 450° − 360° = 90°."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Which angle between 0 and 2π is coterminal with 8π/3?",
+          "answer": "2π/3",
+          "wrong": [
+            {
+              "option": "5π/3",
+              "text": "Take away full turns of 2π, not half turns of π. One full turn is 2π = 6π/3. Take it away once: 2π/3 is left."
+            },
+            {
+              "option": "π",
+              "text": "One full turn is 6π/3. Check the subtraction. One full turn is 2π = 6π/3. Take it away once: 2π/3 is left."
+            },
+            {
+              "option": "π/3",
+              "text": "One full turn is 6π/3. Check the subtraction. One full turn is 2π = 6π/3. Take it away once: 2π/3 is left."
+            }
+          ],
+          "right": "2π/3. One full turn is 2π = 6π/3. Take it away once: 2π/3 is left."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Which negative angle is coterminal with 4π/5?",
+          "answer": "−6π/5",
+          "wrong": [
+            {
+              "option": "−7π/5",
+              "text": "One full turn is 10π/5. Check the subtraction. Subtract one full turn: 4π/5 − 10π/5 = −6π/5."
+            },
+            {
+              "option": "−π/5",
+              "text": "That is half a turn away. Use full turns of 2π. Subtract one full turn: 4π/5 − 10π/5 = −6π/5."
+            },
+            {
+              "option": "−4π/5",
+              "text": "That turns the same amount in the other direction. It ends somewhere else. Subtract one full turn: 4π/5 − 10π/5 = −6π/5."
+            }
+          ],
+          "right": "−6π/5. Subtract one full turn: 4π/5 − 10π/5 = −6π/5."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Which angle is NOT coterminal with 5π/3?",
+          "answer": "2π/3",
+          "wrong": [
+            {
+              "option": "17π/3",
+              "text": "The difference from 5π/3 is 4π: 2 full turns. So it is coterminal. The difference between 2π/3 and 5π/3 is π. That is no whole number of full turns."
+            },
+            {
+              "option": "23π/3",
+              "text": "The difference from 5π/3 is 6π: 3 full turns. So it is coterminal. The difference between 2π/3 and 5π/3 is π. That is no whole number of full turns."
+            },
+            {
+              "option": "11π/3",
+              "text": "The difference from 5π/3 is 2π: one full turn. So it is coterminal. The difference between 2π/3 and 5π/3 is π. That is no whole number of full turns."
+            }
+          ],
+          "right": "2π/3. The difference between 2π/3 and 5π/3 is π. That is no whole number of full turns."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "What is the smallest positive angle that is coterminal with 31π/6, in degrees?",
+          "answer": "210°",
+          "wrong": [
+            {
+              "option": "−210°",
+              "text": "That turns the other way. It ends somewhere else. 31π/6 is 930°. Subtract 2 full turns: 210°."
+            },
+            {
+              "option": "570°",
+              "text": "That is coterminal, too. But there is a smaller one. 31π/6 is 930°. Subtract 2 full turns: 210°."
+            },
+            {
+              "option": "220°",
+              "text": "That is 10° too much: check your work. 31π/6 is 930°. Subtract 2 full turns: 210°."
+            }
+          ],
+          "right": "210°. 31π/6 is 930°. Subtract 2 full turns: 210°."
+        }
+      ]
+    }
+  ]
+}

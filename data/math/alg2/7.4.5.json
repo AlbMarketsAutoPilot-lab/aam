@@ -1,0 +1,515 @@
+{
+  "id": "alg2-7.4.5",
+  "number": "7.4.5",
+  "name": "Graph cosine functions",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Five key points for a cosine graph",
+      "text": "For y = a cos(bx), cut the period into four equal parts again. The cosine starts at its highest point:\n- start: a\n- after one quarter: 0\n- after two quarters: −a\n- after three quarters: 0\n- after the whole period: a"
+    },
+    {
+      "heading": "Example 1: See it",
+      "text": "This is y = 6 cos(2x). The period is π, so a quarter is π/4. The key points are (0, 6), (π/4, 0), (π/2, −6), (3π/4, 0) and (π, 6).",
+      "kind": "example",
+      "pic": {
+        "kind": "wave",
+        "fs": [
+          {
+            "f": "cos",
+            "a": 6,
+            "b": 2,
+            "h": 0,
+            "k": 0
+          }
+        ],
+        "n": [
+          0,
+          6
+        ],
+        "st": 0.7853981633974483,
+        "xl": [
+          "0",
+          "π/4",
+          "π/2",
+          "3π/4",
+          "π",
+          "5π/4",
+          "3π/2"
+        ],
+        "y": [
+          -7,
+          7
+        ],
+        "pts": [
+          [
+            0,
+            6
+          ],
+          [
+            0.7853981633974483,
+            0
+          ],
+          [
+            1.5707963267948966,
+            -6
+          ],
+          [
+            2.356194490192345,
+            0
+          ],
+          [
+            3.141592653589793,
+            6
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: The zeros",
+      "text": "y = 20 cos(7x). The period is 2π/7, and a quarter of it is π/14. The graph crosses the x-axis at π/14, then at 3π/14, and then again after every half period.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Turned over",
+      "text": "y = −20 cos(7x) starts at its lowest point, (0, −20). Its first highest point comes after half a period: (π/7, 20).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: The highest point after the start",
+      "text": "y = 20 cos(7x) starts at a highest point on the y-axis. The next one to the right comes after a whole period, at (2π/7, 20).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Above or below the x-axis",
+      "text": "y = 20 cos(7x) is negative between π/14 and 3π/14. Then it is positive between 3π/14 and 5π/14.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A table of key points",
+      "text": "y = −20 cos(7x) for x = 0, π/14, π/7, 3π/14 and 2π/7. The cosine is 1, 0, −1, 0 and 1. Multiply by −20: the values are −20, 0, 20, 0 and −20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: The sum of all solutions",
+      "text": "20 cos(10x) = 11 has many solutions between 0 and 2π. What is their sum?\n1. There are 10 waves, and each one comes to the height 11 two times. So there are 20 solutions.\n2. The graph looks the same on both sides of x = π. So the solutions make pairs. The two numbers of a pair are equally far from π, and their sum is 2π.\n3. There are 10 pairs. So the sum is 20π.\nYou do not need to know a single solution.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The first zero of a cosine comes after a quarter of its period, not after half of it.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put x = 0 into the rule. The graph must start at this height.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Heights of the key points: a, 0, −a, 0, a.\n- The graph is symmetric about the y-axis and about every highest and lowest point.\n- A negative a: start at the lowest point.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Which graph belongs to y = 2 cos(2x)?",
+          "answer": "First highest point (0, 2), first lowest point (π/2, −2)",
+          "wrong": [
+            {
+              "option": "First highest point (π/2, 2), first lowest point (0, −2)",
+              "text": "That graph starts at its lowest point. Look at the sign in front. The amplitude is 2, and the period is 2π ÷ 2 = π. The graph starts at (0, 2)."
+            },
+            {
+              "option": "First highest point (0, 2), first lowest point (π, −2)",
+              "text": "That wave has the period 2π. Here it is π. The amplitude is 2, and the period is 2π ÷ 2 = π. The graph starts at (0, 2)."
+            },
+            {
+              "option": "First highest point (π/4, 2), first lowest point (3π/4, −2)",
+              "text": "That is a sine graph. For x = 0, the cosine is 1. The amplitude is 2, and the period is 2π ÷ 2 = π. The graph starts at (0, 2)."
+            }
+          ],
+          "right": "First highest point (0, 2), first lowest point (π/2, −2). The amplitude is 2, and the period is 2π ÷ 2 = π. The graph starts at (0, 2).",
+          "optionPics": {
+            "First highest point (0, 2), first lowest point (π/2, −2)": {
+              "kind": "wave",
+              "fs": [
+                {
+                  "f": "cos",
+                  "a": 2,
+                  "b": 2,
+                  "h": 0,
+                  "k": 0
+                }
+              ],
+              "n": [
+                0,
+                8
+              ],
+              "st": 0.7853981633974483,
+              "xl": [
+                "0",
+                "π/4",
+                "π/2",
+                "3π/4",
+                "π",
+                "5π/4",
+                "3π/2",
+                "7π/4",
+                "2π"
+              ],
+              "y": [
+                -3,
+                3
+              ],
+              "sm": true
+            },
+            "First highest point (π/2, 2), first lowest point (0, −2)": {
+              "kind": "wave",
+              "fs": [
+                {
+                  "f": "cos",
+                  "a": -2,
+                  "b": 2,
+                  "h": 0,
+                  "k": 0
+                }
+              ],
+              "n": [
+                0,
+                8
+              ],
+              "st": 0.7853981633974483,
+              "xl": [
+                "0",
+                "π/4",
+                "π/2",
+                "3π/4",
+                "π",
+                "5π/4",
+                "3π/2",
+                "7π/4",
+                "2π"
+              ],
+              "y": [
+                -3,
+                3
+              ],
+              "sm": true
+            },
+            "First highest point (0, 2), first lowest point (π, −2)": {
+              "kind": "wave",
+              "fs": [
+                {
+                  "f": "cos",
+                  "a": 2,
+                  "b": 1,
+                  "h": 0,
+                  "k": 0
+                }
+              ],
+              "n": [
+                0,
+                8
+              ],
+              "st": 0.7853981633974483,
+              "xl": [
+                "0",
+                "π/4",
+                "π/2",
+                "3π/4",
+                "π",
+                "5π/4",
+                "3π/2",
+                "7π/4",
+                "2π"
+              ],
+              "y": [
+                -3,
+                3
+              ],
+              "sm": true
+            },
+            "First highest point (π/4, 2), first lowest point (3π/4, −2)": {
+              "kind": "wave",
+              "fs": [
+                {
+                  "f": "sin",
+                  "a": 2,
+                  "b": 2,
+                  "h": 0,
+                  "k": 0
+                }
+              ],
+              "n": [
+                0,
+                8
+              ],
+              "st": 0.7853981633974483,
+              "xl": [
+                "0",
+                "π/4",
+                "π/2",
+                "3π/4",
+                "π",
+                "5π/4",
+                "3π/2",
+                "7π/4",
+                "2π"
+              ],
+              "y": [
+                -3,
+                3
+              ],
+              "sm": true
+            }
+          }
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "y = 2 cos(5x). To the right of the y-axis, where does the graph cross the x-axis for the second time?",
+          "answer": "x = 3π/10",
+          "wrong": [
+            {
+              "option": "x = π/10",
+              "text": "Count the quarters of the period once more. The period is 2π/5, and a quarter of it is π/10. The graph starts at (0, 2) and crosses the x-axis after one quarter and again after three quarters."
+            },
+            {
+              "option": "x = 3π/2",
+              "text": "That is right for y = cos x. Divide by 5. The period is 2π/5, and a quarter of it is π/10. The graph starts at (0, 2) and crosses the x-axis after one quarter and again after three quarters."
+            },
+            {
+              "option": "x = 2π/5",
+              "text": "There, the graph has a highest or a lowest point. The period is 2π/5, and a quarter of it is π/10. The graph starts at (0, 2) and crosses the x-axis after one quarter and again after three quarters."
+            }
+          ],
+          "right": "x = 3π/10. The period is 2π/5, and a quarter of it is π/10. The graph starts at (0, 2) and crosses the x-axis after one quarter and again after three quarters."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "y = −cos((1/2)x). Which graph is right?",
+          "answer": "First highest point (2π, 1), first lowest point (0, −1)",
+          "wrong": [
+            {
+              "option": "First highest point (0, 1), first lowest point (2π, −1)",
+              "text": "That graph starts at its highest point. Look at the sign in front. The amplitude is 1, and the period is 2π ÷ (1/2) = 4π. The graph starts at (0, −1)."
+            },
+            {
+              "option": "First highest point (4π, 1), first lowest point (0, −1)",
+              "text": "That wave has the period 8π. Here it is 4π. The amplitude is 1, and the period is 2π ÷ (1/2) = 4π. The graph starts at (0, −1)."
+            },
+            {
+              "option": "First highest point (π, 1), first lowest point (0, −1)",
+              "text": "That wave has the period 2π. Here it is 4π. The amplitude is 1, and the period is 2π ÷ (1/2) = 4π. The graph starts at (0, −1)."
+            }
+          ],
+          "right": "First highest point (2π, 1), first lowest point (0, −1). The amplitude is 1, and the period is 2π ÷ (1/2) = 4π. The graph starts at (0, −1).",
+          "optionPics": {
+            "First highest point (2π, 1), first lowest point (0, −1)": {
+              "kind": "wave",
+              "fs": [
+                {
+                  "f": "cos",
+                  "a": -1,
+                  "b": 0.5,
+                  "h": 0,
+                  "k": 0
+                }
+              ],
+              "n": [
+                0,
+                8
+              ],
+              "st": 3.141592653589793,
+              "xl": [
+                "0",
+                "π",
+                "2π",
+                "3π",
+                "4π",
+                "5π",
+                "6π",
+                "7π",
+                "8π"
+              ],
+              "y": [
+                -2,
+                2
+              ],
+              "sm": true
+            },
+            "First highest point (0, 1), first lowest point (2π, −1)": {
+              "kind": "wave",
+              "fs": [
+                {
+                  "f": "cos",
+                  "a": 1,
+                  "b": 0.5,
+                  "h": 0,
+                  "k": 0
+                }
+              ],
+              "n": [
+                0,
+                8
+              ],
+              "st": 3.141592653589793,
+              "xl": [
+                "0",
+                "π",
+                "2π",
+                "3π",
+                "4π",
+                "5π",
+                "6π",
+                "7π",
+                "8π"
+              ],
+              "y": [
+                -2,
+                2
+              ],
+              "sm": true
+            },
+            "First highest point (4π, 1), first lowest point (0, −1)": {
+              "kind": "wave",
+              "fs": [
+                {
+                  "f": "cos",
+                  "a": -1,
+                  "b": 0.25,
+                  "h": 0,
+                  "k": 0
+                }
+              ],
+              "n": [
+                0,
+                8
+              ],
+              "st": 3.141592653589793,
+              "xl": [
+                "0",
+                "π",
+                "2π",
+                "3π",
+                "4π",
+                "5π",
+                "6π",
+                "7π",
+                "8π"
+              ],
+              "y": [
+                -2,
+                2
+              ],
+              "sm": true
+            },
+            "First highest point (π, 1), first lowest point (0, −1)": {
+              "kind": "wave",
+              "fs": [
+                {
+                  "f": "cos",
+                  "a": -1,
+                  "b": 1,
+                  "h": 0,
+                  "k": 0
+                }
+              ],
+              "n": [
+                0,
+                8
+              ],
+              "st": 3.141592653589793,
+              "xl": [
+                "0",
+                "π",
+                "2π",
+                "3π",
+                "4π",
+                "5π",
+                "6π",
+                "7π",
+                "8π"
+              ],
+              "y": [
+                -2,
+                2
+              ],
+              "sm": true
+            }
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "y = 2 cos((1/2)x). Where is the first highest point to the right of the y-axis?",
+          "answer": "(4π, 2)",
+          "wrong": [
+            {
+              "option": "(2π, 2)",
+              "text": "There, the graph has its lowest point. The period is 4π, and a quarter of it is π. This wave starts at (0, 2). So it comes to the highest point after four quarters."
+            },
+            {
+              "option": "(8π, 2)",
+              "text": "Cut one period into four equal parts once more. The period is 4π, and a quarter of it is π. This wave starts at (0, 2). So it comes to the highest point after four quarters."
+            },
+            {
+              "option": "(4π, −2)",
+              "text": "The highest value is 2. The period is 4π, and a quarter of it is π. This wave starts at (0, 2). So it comes to the highest point after four quarters."
+            }
+          ],
+          "right": "(4π, 2). The period is 4π, and a quarter of it is π. This wave starts at (0, 2). So it comes to the highest point after four quarters."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "y = −cos((1/2)x). Where does the whole graph lie below the x-axis?",
+          "answer": "3π < x < 5π",
+          "wrong": [
+            {
+              "option": "2π < x < 4π",
+              "text": "The graph crosses the x-axis in the middle of this interval. A quarter of the period is π. The graph starts at −1 and crosses the x-axis at x = π, x = 3π and x = 5π. Between the first two, it lies above the x-axis."
+            },
+            {
+              "option": "0 < x < 2π",
+              "text": "The graph crosses the x-axis in the middle of this interval. A quarter of the period is π. The graph starts at −1 and crosses the x-axis at x = π, x = 3π and x = 5π. Between the first two, it lies above the x-axis."
+            },
+            {
+              "option": "0 < x < 4π",
+              "text": "That is a whole wave. It lies above and below the x-axis. A quarter of the period is π. The graph starts at −1 and crosses the x-axis at x = π, x = 3π and x = 5π. Between the first two, it lies above the x-axis."
+            }
+          ],
+          "right": "3π < x < 5π. A quarter of the period is π. The graph starts at −1 and crosses the x-axis at x = π, x = 3π and x = 5π. Between the first two, it lies above the x-axis."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "y = −7 cos((π/8)x). What are the y-values for x = 0, 4, 8, 12, 16?",
+          "answer": "−7, 0, 7, 0, −7",
+          "wrong": [
+            {
+              "option": "7, 0, −7, 0, 7",
+              "text": "Check the sign: for x = 0, the cosine is 1. The x-values are the five key points: a quarter of the period is 4. There, the cosine is 1, 0, −1, 0 and 1. Multiply by −7."
+            },
+            {
+              "option": "0, −7, 0, 7, 0",
+              "text": "Those are the values of a sine. The x-values are the five key points: a quarter of the period is 4. There, the cosine is 1, 0, −1, 0 and 1. Multiply by −7."
+            },
+            {
+              "option": "−7, 0, −7, 0, −7",
+              "text": "After half a period, the cosine is −1. The x-values are the five key points: a quarter of the period is 4. There, the cosine is 1, 0, −1, 0 and 1. Multiply by −7."
+            }
+          ],
+          "right": "−7, 0, 7, 0, −7. The x-values are the five key points: a quarter of the period is 4. There, the cosine is 1, 0, −1, 0 and 1. Multiply by −7."
+        }
+      ]
+    }
+  ]
+}

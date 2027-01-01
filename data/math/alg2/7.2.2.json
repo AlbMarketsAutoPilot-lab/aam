@@ -1,0 +1,417 @@
+{
+  "id": "alg2-7.2.2",
+  "number": "7.2.2",
+  "name": "Radians and arc length",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Arc length with radians",
+      "text": "One radian cuts off an arc as long as the radius. Two radians cut off an arc of two radii, and so on. So with radians, the length of an arc is very easy:\narc = radius × angle\nIn letters, s = rθ. The angle must be in radians."
+    },
+    {
+      "heading": "Example 1: See it",
+      "text": "The radius is 50, and the angle is 2π/5. The arc is 50 times 2π/5, and that is 20π.",
+      "kind": "example",
+      "pic": {
+        "kind": "ucirc",
+        "d": 72,
+        "sec": true,
+        "r": "50",
+        "arc": "20π",
+        "lab": "2π/5"
+      }
+    },
+    {
+      "heading": "Example 2: A number without π",
+      "text": "The radius is 70 cm, and the angle is 1.1 radians. The arc is 77 cm long.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Find the radius",
+      "text": "An angle of π/9 cuts off an arc of 10π cm. Divide the arc by the angle: 10π divided by π/9 is 90. So the radius is 90 cm.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Find the angle",
+      "text": "On a circle with a radius of 100 cm, an arc is 20π cm long. The angle is arc divided by radius: π/5. In degrees, that is 36°.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: An angle in degrees",
+      "text": "The angle is 20°, and the radius is 90 cm. First change to radians: 20° is π/9. So the arc is 10π cm long.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A clock",
+      "text": "A minute hand turns through a full turn, 2π, in 60 minutes. In 12 minutes, that is a fifth of it: 2π/5. If the hand is 50 cm long, its tip moves 20π cm.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: All around a slice",
+      "text": "A slice of a circle has a radius of 45 cm and an angle of 20°. How long is the line all around it?\n1. 20° is π/9. The arc is 5π cm.\n2. There are also two straight edges, each as long as the radius: 90 cm.\n3. All around, it is 90 + 5π cm. You cannot make this shorter, because π is not a whole number.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Never put degrees into arc = radius × angle. Change them to radians first.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "The whole circle is 2π times the radius. Your arc must be shorter than that.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Arc: radius times angle.\n- Radius: arc divided by angle.\n- Angle in radians: arc divided by radius.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "The angle of this slice is 4π/5. How long is its arc?",
+          "answer": "24π cm",
+          "wrong": [
+            {
+              "option": "12π cm",
+              "text": "Do not divide by 2. Multiply the radius by the angle. The arc is radius times angle in radians: 30 × 4π/5 = 24π."
+            },
+            {
+              "option": "360π cm",
+              "text": "That is the number for the area. The arc is radius times angle. The arc is radius times angle in radians: 30 × 4π/5 = 24π."
+            },
+            {
+              "option": "36π cm",
+              "text": "That is the other part of the circle. The arc is radius times angle in radians: 30 × 4π/5 = 24π."
+            }
+          ],
+          "right": "24π cm. The arc is radius times angle in radians: 30 × 4π/5 = 24π.",
+          "pic": {
+            "kind": "ucirc",
+            "d": 144,
+            "sec": true,
+            "r": "30 cm",
+            "lab": "4π/5",
+            "arc": "?"
+          }
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "A circle has a radius of 5 centimeters. An angle of 0.5 radians cuts off an arc. How long is it?",
+          "answer": "2.5 cm",
+          "wrong": [
+            {
+              "option": "1.25 cm",
+              "text": "Do not divide by 2. One radian cuts off an arc as long as the radius. So 0.5 radians make 5 × 0.5 = 2.5 centimeters."
+            },
+            {
+              "option": "1.5 cm",
+              "text": "That is 1 cm too little: check your work. One radian cuts off an arc as long as the radius. So 0.5 radians make 5 × 0.5 = 2.5 centimeters."
+            },
+            {
+              "option": "6.25 cm",
+              "text": "That is the number for the area of the slice. One radian cuts off an arc as long as the radius. So 0.5 radians make 5 × 0.5 = 2.5 centimeters."
+            }
+          ],
+          "right": "2.5 cm. One radian cuts off an arc as long as the radius. So 0.5 radians make 5 × 0.5 = 2.5 centimeters."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "An angle of π/3 cuts off an arc of 4π/3 centimeters. How long is the radius of this circle?",
+          "answer": "4 cm",
+          "wrong": [
+            {
+              "option": "2 cm",
+              "text": "Divide by π/3 and not by twice as much. Arc = radius × angle. So the radius is arc ÷ angle: 4π/3 ÷ π/3 = 4."
+            },
+            {
+              "option": "8 cm",
+              "text": "That is the diameter. Arc = radius × angle. So the radius is arc ÷ angle: 4π/3 ÷ π/3 = 4."
+            },
+            {
+              "option": "5 cm",
+              "text": "That is 1 cm too much: check your work. Arc = radius × angle. So the radius is arc ÷ angle: 4π/3 ÷ π/3 = 4."
+            }
+          ],
+          "right": "4 cm. Arc = radius × angle. So the radius is arc ÷ angle: 4π/3 ÷ π/3 = 4."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "The minute hand of a clock is 38 centimeters long. What distance does its tip travel in 50 minutes?",
+          "answer": "190π/3 cm",
+          "wrong": [
+            {
+              "option": "38π/3 cm",
+              "text": "That is the way of the other 10 minutes. In 50 minutes, the hand turns through 50/60 × 2π = 5π/3. So its tip moves 38 × 5π/3 = 190π/3 centimeters."
+            },
+            {
+              "option": "95π/3 cm",
+              "text": "A full turn is 2π radians, not π. In 50 minutes, the hand turns through 50/60 × 2π = 5π/3. So its tip moves 38 × 5π/3 = 190π/3 centimeters."
+            },
+            {
+              "option": "380π/3 cm",
+              "text": "The hand is the radius, not the diameter. In 50 minutes, the hand turns through 50/60 × 2π = 5π/3. So its tip moves 38 × 5π/3 = 190π/3 centimeters."
+            }
+          ],
+          "right": "190π/3 cm. In 50 minutes, the hand turns through 50/60 × 2π = 5π/3. So its tip moves 38 × 5π/3 = 190π/3 centimeters."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "A circle has a radius of 30 centimeters. What is the length of the arc for an angle of 210°?",
+          "answer": "35π cm",
+          "wrong": [
+            {
+              "option": "35π/2 cm",
+              "text": "210° is 7π/6, not 7π/12. 210° is 7π/6 in radians. So the arc is 30 × 7π/6 = 35π centimeters long."
+            },
+            {
+              "option": "6,300 cm",
+              "text": "The angle must be in radians first. 210° is 7π/6 in radians. So the arc is 30 × 7π/6 = 35π centimeters long."
+            },
+            {
+              "option": "70π cm",
+              "text": "That uses the diameter. 210° is 7π/6 in radians. So the arc is 30 × 7π/6 = 35π centimeters long."
+            }
+          ],
+          "right": "35π cm. 210° is 7π/6 in radians. So the arc is 30 × 7π/6 = 35π centimeters long."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "On a circle with a radius of 36 centimeters, an arc is 9π centimeters long. What is its angle in degrees?",
+          "answer": "45°",
+          "wrong": [
+            {
+              "option": "135°",
+              "text": "That is the rest of a half turn. The angle is 9π ÷ 36 = π/4. With 180° in the place of π, that is 45°."
+            },
+            {
+              "option": "90°",
+              "text": "Arc ÷ radius gives radians, and π radians is 180°. The angle is 9π ÷ 36 = π/4. With 180° in the place of π, that is 45°."
+            },
+            {
+              "option": "315°",
+              "text": "That is the angle of the other arc. The angle is 9π ÷ 36 = π/4. With 180° in the place of π, that is 45°."
+            }
+          ],
+          "right": "45°. The angle is 9π ÷ 36 = π/4. With 180° in the place of π, that is 45°."
+        }
+      ]
+    }
+  ],
+  "us": {
+    "intro": [
+      {
+        "heading": "Arc length with radians",
+        "text": "One radian cuts off an arc as long as the radius. Two radians cut off an arc of two radii, and so on. So with radians, the length of an arc is very easy:\narc = radius × angle\nIn letters, s = rθ. The angle must be in radians."
+      },
+      {
+        "heading": "Example 1: See it",
+        "text": "The radius is 50, and the angle is 2π/5. The arc is 50 times 2π/5, and that is 20π.",
+        "kind": "example",
+        "pic": {
+          "kind": "ucirc",
+          "d": 72,
+          "sec": true,
+          "r": "50",
+          "arc": "20π",
+          "lab": "2π/5"
+        }
+      },
+      {
+        "heading": "Example 2: A number without π",
+        "text": "The radius is 60 in., and the angle is 1.1 radians. The arc is 66 in. long.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: Find the radius",
+        "text": "An angle of π/9 cuts off an arc of 6π in. Divide the arc by the angle: 6π divided by π/9 is 54. So the radius is 54 in.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: Find the angle",
+        "text": "On a circle with a radius of 50 in., an arc is 10π in. long. The angle is arc divided by radius: π/5. In degrees, that is 36°.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: An angle in degrees",
+        "text": "The angle is 20°, and the radius is 45 in. First change to radians: 20° is π/9. So the arc is 5π in. long.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 6: A clock",
+        "text": "A minute hand turns through a full turn, 2π, in 60 minutes. In 12 minutes, that is a fifth of it: 2π/5. If the hand is 25 in. long, its tip moves 10π in.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 7: All around a slice",
+        "text": "A slice of a circle has a radius of 18 in. and an angle of 20°. How long is the line all around it?\n1. 20° is π/9. The arc is 2π in.\n2. There are also two straight edges, each as long as the radius: 36 in.\n3. All around, it is 36 + 2π in. You cannot make this shorter, because π is not a whole number.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "Never put degrees into arc = radius × angle. Change them to radians first.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "The whole circle is 2π times the radius. Your arc must be shorter than that.",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- Arc: radius times angle.\n- Radius: arc divided by angle.\n- Angle in radians: arc divided by radius.",
+        "kind": "sum"
+      }
+    ],
+    "sets": [
+      {
+        "questions": [
+          {
+            "level": "easy",
+            "points": 1,
+            "question": "The angle of this slice is 2π/3. How long is its arc?",
+            "answer": "2π in.",
+            "wrong": [
+              {
+                "option": "π in.",
+                "text": "Do not divide by 2. Multiply the radius by the angle. The arc is radius times angle in radians: 3 × 2π/3 = 2π."
+              },
+              {
+                "option": "4π in.",
+                "text": "That uses twice the radius. The arc is radius times angle in radians: 3 × 2π/3 = 2π."
+              },
+              {
+                "option": "3π in.",
+                "text": "That is the number for the area. The arc is radius times angle. The arc is radius times angle in radians: 3 × 2π/3 = 2π."
+              }
+            ],
+            "right": "2π in. The arc is radius times angle in radians: 3 × 2π/3 = 2π.",
+            "pic": {
+              "kind": "ucirc",
+              "d": 120,
+              "sec": true,
+              "r": "3 in.",
+              "lab": "2π/3",
+              "arc": "?"
+            }
+          },
+          {
+            "level": "easy",
+            "points": 1,
+            "question": "A circle has a radius of 21 inches. How long is the arc of an angle of 3.5 radians?",
+            "answer": "73.5 in.",
+            "wrong": [
+              {
+                "option": "147 in.",
+                "text": "That uses twice the radius. One radian cuts off an arc as long as the radius. So 3.5 radians make 21 × 3.5 = 73.5 inches."
+              },
+              {
+                "option": "771.75 in.",
+                "text": "That is the number for the area of the slice. One radian cuts off an arc as long as the radius. So 3.5 radians make 21 × 3.5 = 73.5 inches."
+              },
+              {
+                "option": "74.5 in.",
+                "text": "That is 1 in. too much: check your work. One radian cuts off an arc as long as the radius. So 3.5 radians make 21 × 3.5 = 73.5 inches."
+              }
+            ],
+            "right": "73.5 in. One radian cuts off an arc as long as the radius. So 3.5 radians make 21 × 3.5 = 73.5 inches."
+          },
+          {
+            "level": "medium",
+            "points": 3,
+            "question": "An angle of 2π/9 cuts off an arc of 20π/3 inches. How long is the radius of this circle?",
+            "answer": "30 in.",
+            "wrong": [
+              {
+                "option": "15 in.",
+                "text": "Divide by 2π/9 and not by twice as much. Arc = radius × angle. So the radius is arc ÷ angle: 20π/3 ÷ 2π/9 = 30."
+              },
+              {
+                "option": "29 in.",
+                "text": "That is 1 in. too little: check your work. Arc = radius × angle. So the radius is arc ÷ angle: 20π/3 ÷ 2π/9 = 30."
+              },
+              {
+                "option": "60 in.",
+                "text": "That is the diameter. Arc = radius × angle. So the radius is arc ÷ angle: 20π/3 ÷ 2π/9 = 30."
+              }
+            ],
+            "right": "30 in. Arc = radius × angle. So the radius is arc ÷ angle: 20π/3 ÷ 2π/9 = 30."
+          },
+          {
+            "level": "medium",
+            "points": 3,
+            "question": "The minute hand of a clock is 12 inches long. How far does its tip move in 50 minutes?",
+            "answer": "20π in.",
+            "wrong": [
+              {
+                "option": "4π in.",
+                "text": "That is the way of the other 10 minutes. In 50 minutes, the hand turns through 50/60 × 2π = 5π/3. So its tip moves 12 × 5π/3 = 20π inches."
+              },
+              {
+                "option": "10π in.",
+                "text": "A full turn is 2π radians, not π. In 50 minutes, the hand turns through 50/60 × 2π = 5π/3. So its tip moves 12 × 5π/3 = 20π inches."
+              },
+              {
+                "option": "24π in.",
+                "text": "That is the way of a whole hour. In 50 minutes, the hand turns through 50/60 × 2π = 5π/3. So its tip moves 12 × 5π/3 = 20π inches."
+              }
+            ],
+            "right": "20π in. In 50 minutes, the hand turns through 50/60 × 2π = 5π/3. So its tip moves 12 × 5π/3 = 20π inches."
+          },
+          {
+            "level": "hard",
+            "points": 6,
+            "question": "A circle has a radius of 25 inches. How long is the arc of an angle of 36°?",
+            "answer": "5π in.",
+            "wrong": [
+              {
+                "option": "45π in.",
+                "text": "That is the other part of the circle. 36° is π/5 in radians. So the arc is 25 × π/5 = 5π inches long."
+              },
+              {
+                "option": "10π in.",
+                "text": "That uses the diameter. 36° is π/5 in radians. So the arc is 25 × π/5 = 5π inches long."
+              },
+              {
+                "option": "5π/2 in.",
+                "text": "36° is π/5, not π/10. 36° is π/5 in radians. So the arc is 25 × π/5 = 5π inches long."
+              }
+            ],
+            "right": "5π in. 36° is π/5 in radians. So the arc is 25 × π/5 = 5π inches long."
+          },
+          {
+            "level": "hard",
+            "points": 6,
+            "question": "On a circle with a radius of 12 inches, an arc is 10π inches long. How many degrees has its angle?",
+            "answer": "150°",
+            "wrong": [
+              {
+                "option": "300°",
+                "text": "Arc ÷ radius gives radians, and π radians is 180°. The angle is 10π ÷ 12 = 5π/6. With 180° in the place of π, that is 150°."
+              },
+              {
+                "option": "210°",
+                "text": "That is the angle of the other arc. The angle is 10π ÷ 12 = 5π/6. With 180° in the place of π, that is 150°."
+              },
+              {
+                "option": "160°",
+                "text": "That is 10° too much: check your work. The angle is 10π ÷ 12 = 5π/6. With 180° in the place of π, that is 150°."
+              }
+            ],
+            "right": "150°. The angle is 10π ÷ 12 = 5π/6. With 180° in the place of π, that is 150°."
+          }
+        ]
+      }
+    ]
+  }
+}

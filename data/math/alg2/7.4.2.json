@@ -1,0 +1,405 @@
+{
+  "id": "alg2-7.4.2",
+  "number": "7.4.2",
+  "name": "Write equations of cosine functions from graphs",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "The cosine starts at the top",
+      "text": "The cosine is the first coordinate of the point on the unit circle. For the angle 0, this point is (1, 0). So the cosine starts at 1, its highest value. After a quarter of a turn, it is 0. After half a turn, it is −1. Then it goes back.\nf(x) = a cos(bx) has the amplitude a without its sign, and the period 2π divided by b, just like the sine. Only the start is different:\n- A sine starts on its midline.\n- A cosine starts at its highest point. If a is negative, it starts at its lowest point."
+    },
+    {
+      "heading": "Example 1: See it",
+      "text": "This is the graph of f(x) = 6 cos(3x). It starts at (0, 6). One wave is 2π/3 long.",
+      "kind": "example",
+      "pic": {
+        "kind": "wave",
+        "fs": [
+          {
+            "f": "cos",
+            "a": 6,
+            "b": 3,
+            "h": 0,
+            "k": 0
+          }
+        ],
+        "n": [
+          0,
+          6
+        ],
+        "st": 0.5235987755982988,
+        "xl": [
+          "0",
+          "π/6",
+          "π/3",
+          "π/2",
+          "2π/3",
+          "5π/6",
+          "π"
+        ],
+        "y": [
+          -7,
+          7
+        ],
+        "pts": [
+          [
+            0,
+            6
+          ],
+          [
+            0.5235987755982988,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: Sine or cosine?",
+      "text": "Look at the y-axis. A graph goes through (0, 0): that is a sine. A graph has its highest or lowest point there: that is a cosine.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Find a",
+      "text": "A cosine graph goes through (0, −20). The cosine of 0 is 1. So a is −20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Find b",
+      "text": "From one highest point to the next one, it is π/5. That is the period. So b is 2π divided by π/5, and that is 10.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: From the top to the bottom",
+      "text": "A cosine starts at its highest point, (0, 20). Its first lowest point is (7π, −20). That is half a wave, so the period is 14π. b is 2π divided by 14π, or 1/7.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Numbers without π",
+      "text": "The wave starts at its lowest point, (0, −7), and it is 20 long. Then b is 2π/20, or π/10. So the rule is f(x) = −7 cos((π/10)x).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: From a zero",
+      "text": "f(x) = a cos(bx) goes through (0, 20), and b is positive. It first crosses the x-axis at x = π/10. What is f(2π/15)?\n1. The cosine is 0 after a quarter of a wave. So the period is four times π/10, or 2π/5, and b is 5.\n2. For x = 0, the value is 20. So f(x) = 20 cos(5x).\n3. Put in 2π/15: inside, it is 2π/3. Its cosine is −1/2. So the value is −10.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A cosine crosses the x-axis after a quarter of its period. A sine does so after half of it.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put x = 0 into your rule. Do you get the height on the y-axis?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- The start of the wave tells you sine or cosine.\n- The value at 0 is a.\n- b = 2π divided by the period.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Which function has this graph?",
+          "answer": "f(x) = −3 cos x",
+          "wrong": [
+            {
+              "option": "f(x) = 3 cos x",
+              "text": "That graph starts at (0, 3). The graph starts at (0, −3), at its lowest point. A cosine graph starts at its highest or lowest point."
+            },
+            {
+              "option": "f(x) = −3 sin x",
+              "text": "That graph goes through (0, 0) and falls first. The graph starts at (0, −3), at its lowest point. A cosine graph starts at its highest or lowest point."
+            },
+            {
+              "option": "f(x) = 3 sin x",
+              "text": "That graph goes through (0, 0) and rises first. The graph starts at (0, −3), at its lowest point. A cosine graph starts at its highest or lowest point."
+            }
+          ],
+          "right": "f(x) = −3 cos x. The graph starts at (0, −3), at its lowest point. A cosine graph starts at its highest or lowest point.",
+          "pic": {
+            "kind": "wave",
+            "fs": [
+              {
+                "f": "cos",
+                "a": -3,
+                "b": 1,
+                "h": 0,
+                "k": 0
+              }
+            ],
+            "n": [
+              0,
+              6
+            ],
+            "st": 1.5707963267948966,
+            "xl": [
+              "0",
+              "π/2",
+              "π",
+              "3π/2",
+              "2π",
+              "5π/2",
+              "3π"
+            ],
+            "y": [
+              -4,
+              4
+            ]
+          }
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "The graph shows f(x) = 3 cos(bx). Find b.",
+          "answer": "5",
+          "wrong": [
+            {
+              "option": "20",
+              "text": "π/10 is only a quarter of a wave. One wave is 2π/5 long. So b = 2π ÷ (2π/5) = 5."
+            },
+            {
+              "option": "6",
+              "text": "Divide 2π by the length of one wave. One wave is 2π/5 long. So b = 2π ÷ (2π/5) = 5."
+            },
+            {
+              "option": "10",
+              "text": "One wave is 2π/5 long. Divide 2π by it, not 4π. So b = 2π ÷ (2π/5) = 5."
+            }
+          ],
+          "right": "5. One wave is 2π/5 long. So b = 2π ÷ (2π/5) = 5.",
+          "pic": {
+            "kind": "wave",
+            "fs": [
+              {
+                "f": "cos",
+                "a": 3,
+                "b": 5,
+                "h": 0,
+                "k": 0
+              }
+            ],
+            "n": [
+              0,
+              6
+            ],
+            "st": 0.3141592653589793,
+            "xl": [
+              "0",
+              "π/10",
+              "π/5",
+              "3π/10",
+              "2π/5",
+              "π/2",
+              "3π/5"
+            ],
+            "y": [
+              -4,
+              4
+            ]
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Find the rule that belongs to this graph.",
+          "answer": "f(x) = 2 cos(3x)",
+          "wrong": [
+            {
+              "option": "f(x) = 2 cos((3/2)x)",
+              "text": "That wave has the period 4π/3. Here it is 2π/3. The graph goes 2 up and 2 down, so the amplitude is 2. It starts at its highest point. One wave is 2π/3 long, and 2π ÷ 3 = 2π/3. So the rule is f(x) = 2 cos(3x)."
+            },
+            {
+              "option": "f(x) = 2 cos(6x)",
+              "text": "That wave has the period π/3. Here it is 2π/3. The graph goes 2 up and 2 down, so the amplitude is 2. It starts at its highest point. One wave is 2π/3 long, and 2π ÷ 3 = 2π/3. So the rule is f(x) = 2 cos(3x)."
+            },
+            {
+              "option": "f(x) = 4 cos(3x)",
+              "text": "The amplitude is the distance from the midline to the highest point: 2. The graph goes 2 up and 2 down, so the amplitude is 2. It starts at its highest point. One wave is 2π/3 long, and 2π ÷ 3 = 2π/3. So the rule is f(x) = 2 cos(3x)."
+            }
+          ],
+          "right": "f(x) = 2 cos(3x). The graph goes 2 up and 2 down, so the amplitude is 2. It starts at its highest point. One wave is 2π/3 long, and 2π ÷ 3 = 2π/3. So the rule is f(x) = 2 cos(3x).",
+          "pic": {
+            "kind": "wave",
+            "fs": [
+              {
+                "f": "cos",
+                "a": 2,
+                "b": 3,
+                "h": 0,
+                "k": 0
+              }
+            ],
+            "n": [
+              0,
+              6
+            ],
+            "st": 0.5235987755982988,
+            "xl": [
+              "0",
+              "π/6",
+              "π/3",
+              "π/2",
+              "2π/3",
+              "5π/6",
+              "π"
+            ],
+            "y": [
+              -3,
+              3
+            ],
+            "pts": [
+              [
+                0,
+                2
+              ],
+              [
+                0.5235987755982988,
+                0
+              ]
+            ]
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Find the rule that belongs to this graph.",
+          "answer": "f(x) = 4 cos(2x)",
+          "wrong": [
+            {
+              "option": "f(x) = 4 sin(4x)",
+              "text": "Both the start of the wave and its period are wrong. The graph starts at (0, 4), so it is a cosine with a = 4. One wave is π long, and 2π ÷ 2 = π."
+            },
+            {
+              "option": "f(x) = 4 cos(4x)",
+              "text": "That wave has the period π/2. Here it is π. The graph starts at (0, 4), so it is a cosine with a = 4. One wave is π long, and 2π ÷ 2 = π."
+            },
+            {
+              "option": "f(x) = −4 cos(2x)",
+              "text": "That graph starts at (0, −4). The graph starts at (0, 4), so it is a cosine with a = 4. One wave is π long, and 2π ÷ 2 = π."
+            }
+          ],
+          "right": "f(x) = 4 cos(2x). The graph starts at (0, 4), so it is a cosine with a = 4. One wave is π long, and 2π ÷ 2 = π.",
+          "pic": {
+            "kind": "wave",
+            "fs": [
+              {
+                "f": "cos",
+                "a": 4,
+                "b": 2,
+                "h": 0,
+                "k": 0
+              }
+            ],
+            "n": [
+              0,
+              6
+            ],
+            "st": 0.7853981633974483,
+            "xl": [
+              "0",
+              "π/4",
+              "π/2",
+              "3π/4",
+              "π",
+              "5π/4",
+              "3π/2"
+            ],
+            "y": [
+              -5,
+              5
+            ]
+          }
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Find the rule that belongs to this graph.",
+          "answer": "f(x) = −cos((π/12)x)",
+          "wrong": [
+            {
+              "option": "f(x) = −cos((π/24)x)",
+              "text": "That wave has the period 48. Here it is 24. The graph goes 1 up and 1 down, so the amplitude is 1. It starts at its lowest point. One wave is 24 long, and 2π ÷ (π/12) = 24. So the rule is f(x) = −cos((π/12)x)."
+            },
+            {
+              "option": "f(x) = −2 cos((π/12)x)",
+              "text": "The amplitude is the distance from the midline to the highest point: 1. The graph goes 1 up and 1 down, so the amplitude is 1. It starts at its lowest point. One wave is 24 long, and 2π ÷ (π/12) = 24. So the rule is f(x) = −cos((π/12)x)."
+            },
+            {
+              "option": "f(x) = −cos((π/6)x)",
+              "text": "That wave has the period 12. Here it is 24. The graph goes 1 up and 1 down, so the amplitude is 1. It starts at its lowest point. One wave is 24 long, and 2π ÷ (π/12) = 24. So the rule is f(x) = −cos((π/12)x)."
+            }
+          ],
+          "right": "f(x) = −cos((π/12)x). The graph goes 1 up and 1 down, so the amplitude is 1. It starts at its lowest point. One wave is 24 long, and 2π ÷ (π/12) = 24. So the rule is f(x) = −cos((π/12)x).",
+          "pic": {
+            "kind": "wave",
+            "fs": [
+              {
+                "f": "cos",
+                "a": -1,
+                "b": 0.2617993877991494,
+                "h": 0,
+                "k": 0
+              }
+            ],
+            "n": [
+              0,
+              6
+            ],
+            "st": 6,
+            "xl": [
+              "0",
+              "6",
+              "12",
+              "18",
+              "24",
+              "30",
+              "36"
+            ],
+            "y": [
+              -2,
+              2
+            ],
+            "pts": [
+              [
+                0,
+                -1
+              ],
+              [
+                6,
+                0
+              ]
+            ]
+          }
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "A cosine graph starts at the point (0, 5). Its first lowest point is (2π, −5). What is its rule?",
+          "answer": "f(x) = 5 cos((1/2)x)",
+          "wrong": [
+            {
+              "option": "f(x) = 5 cos x",
+              "text": "From a highest to the next lowest point, it is only half a wave. So the period is 4π. Half a wave is 2π long, so the period is 4π. 2π ÷ (1/2) = 4π, and that is the number in front of x."
+            },
+            {
+              "option": "f(x) = 5 cos(2x)",
+              "text": "The period is 2π divided by the number in front of x. Here that is 2π ÷ (1/2) = 4π. Half a wave is 2π long, so the period is 4π. 2π ÷ (1/2) = 4π, and that is the number in front of x."
+            },
+            {
+              "option": "f(x) = −5 cos((1/2)x)",
+              "text": "That graph starts at (0, −5). Half a wave is 2π long, so the period is 4π. 2π ÷ (1/2) = 4π, and that is the number in front of x."
+            }
+          ],
+          "right": "f(x) = 5 cos((1/2)x). Half a wave is 2π long, so the period is 4π. 2π ÷ (1/2) = 4π, and that is the number in front of x."
+        }
+      ]
+    }
+  ]
+}

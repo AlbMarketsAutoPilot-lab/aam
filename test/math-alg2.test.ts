@@ -18,6 +18,7 @@ import { checkT3 } from "./alg2/check03";
 import { checkT4 } from "./alg2/check04";
 import { checkT5 } from "./alg2/check05";
 import { checkT6 } from "./alg2/check06";
+import { checkT7 } from "./alg2/check07";
 
 /** the extra hard questions, by Topic: test/alg2/extraNN.ts */
 const EXTRA = Object.fromEntries(Object.entries(import.meta.glob<{ X: Checks }>("./alg2/extra*.ts", { eager: true })).map(([f, m]) => [String(Number(/extra(\d+)/.exec(f)![1])), m.X])) as Record<string, Checks | undefined>;
@@ -38,6 +39,7 @@ function checkA2(q: Question, id: string): boolean {
   if (id.startsWith("alg2-4.")) { const t4 = checkT4(q, id); expect(t4, `a Topic 4 question this test does not know: ${q.question}`).not.toBeNull(); return t4!; }
   if (id.startsWith("alg2-5.")) { const t5 = checkT5(q, id); expect(t5, `a Topic 5 question this test does not know: ${q.question}`).not.toBeNull(); return t5!; }
   if (id.startsWith("alg2-6.")) { const t6 = checkT6(q, id); expect(t6, `a Topic 6 question this test does not know: ${q.question}`).not.toBeNull(); return t6!; }
+  if (id.startsWith("alg2-7.")) { const t7 = checkT7(q, id); expect(t7, `a Topic 7 question this test does not know: ${q.question}`).not.toBeNull(); return t7!; }
   return false;
 }
 
