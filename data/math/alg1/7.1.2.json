@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "Combine like terms",
-      "text": "Like terms have the same letters with the same exponents. To add polynomials, add the numbers in front of like terms. The exponents do not change: 3x² and 4x² make 7x². To subtract a polynomial, change the sign of every term in its parentheses, and then add. If a polynomial is missing in a sum, subtract the one you know from the sum. For a profit, subtract the costs from the money that comes in."
+      "text": "**Like terms** have the same letters with the same exponents. Only such terms can be added: 30x² + 41x² = 71x². But 30x² + 41x stays as it is.\n- To add polynomials, combine the like terms.\n- To subtract, change **every** sign in the second parentheses, and then combine."
     },
     {
-      "heading": "Example",
-      "text": "(100x² − 20x) − (30x² − 50x + 40): the signs change to −30x², +50x and −40. The result is **70x² + 30x − 40**."
+      "heading": "Example 1: Add",
+      "text": "(30x² + 20x − 15) + (11x² − 50x + 40) = 41x² − 30x + 25.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Subtract",
+      "text": "(30x² + 20x − 15) − (11x² − 50x + 40) = 30x² + 20x − 15 − 11x² + 50x − 40 = 19x² + 70x − 55.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A term is missing",
+      "text": "(20x³ + 70) − (30x² − 15x + 25). Nothing is like 30x². So the result is 20x³ − 30x² + 15x + 45.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Two letters",
+      "text": "(25a² + 31ab) + (16ab − 12b²) = 25a² + 47ab − 12b². ab and ba are the same.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: What was subtracted?",
+      "text": "From 50x² + 30x you subtract a polynomial and get 20x² + 41x. It was (50x² + 30x) − (20x² + 41x) = 30x² − 11x.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Money",
+      "text": "A café takes in 40x² + 95x dollars and pays 15x² + 30x + 800. Left are 25x² + 65x − 800 dollars. The 800 is taken away, too.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: The sum and the difference are known",
+      "text": "The sum of two polynomials is 50x² − 14x + 30. The first one minus the second one is 20x² + 40x − 72. Which polynomial is the first one?\n1. Add the two: (first + second) + (first − second) is two times the first one.\n2. 50x² + 20x² = 70x², −14x + 40x = 26x and 30 − 72 = −42.\n3. Divide every term by 2: the first one is 35x² + 13x − 21.\n4. The second one is the sum minus the first one: 15x² − 27x + 51.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A minus sign in front of parentheses belongs to **all** terms in them.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put in x = 1. The sum of the numbers must fit, too.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Same letters, same exponents: combine.\n- Subtract: turn every sign around.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -20,128 +66,128 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "Which polynomial is equal to (7x² − 8x + 3) + (7x² + 7x − 4)?",
-          "answer": "14x² − x − 1",
+          "question": "Which polynomial is equal to (9x² − 9x − 12) + (−x² − 4x + 7)?",
+          "answer": "8x² − 13x − 5",
           "wrong": [
             {
-              "option": "14x² − 15x + 7",
-              "text": "Add every term of the second polynomial. Only its own signs count. 7x² + 7x² = 14x², −8x + 7x = −x and 3 − 4 = −1."
+              "option": "−8x² − 13x − 5",
+              "text": "Check the sign of the term with x². 9x² − x² = 8x², −9x − 4x = −13x and −12 + 7 = −5."
             },
             {
-              "option": "14x² − x + 1",
-              "text": "Check the sign of the number without a letter. 7x² + 7x² = 14x², −8x + 7x = −x and 3 − 4 = −1."
+              "option": "8x² − 13x + 5",
+              "text": "Check the sign of the number without a letter. 9x² − x² = 8x², −9x − 4x = −13x and −12 + 7 = −5."
             },
             {
-              "option": "14x² + x − 1",
-              "text": "Check the sign of the term with x. 7x² + 7x² = 14x², −8x + 7x = −x and 3 − 4 = −1."
+              "option": "8x⁴ − 13x² − 5",
+              "text": "Like terms keep their exponent. Only the numbers in front are added. 9x² − x² = 8x², −9x − 4x = −13x and −12 + 7 = −5."
             }
           ],
-          "right": "14x² − x − 1. 7x² + 7x² = 14x², −8x + 7x = −x and 3 − 4 = −1."
+          "right": "8x² − 13x − 5. 9x² − x² = 8x², −9x − 4x = −13x and −12 + 7 = −5."
         },
         {
           "level": "easy",
           "points": 1,
-          "question": "Subtract: (−7n² + 3n + 5) − (8n² + 14n + 9). Which polynomial do you get?",
-          "answer": "−15n² − 11n − 4",
+          "question": "Subtract: (−9x² − x − 15) − (2x² − 10x − 5). Which polynomial do you get?",
+          "answer": "−11x² + 9x − 10",
           "wrong": [
             {
-              "option": "15n² + 11n + 4",
-              "text": "The order is switched: the second polynomial is subtracted from the first one. Change every sign of the second polynomial, then combine: −7n² − 8n² = −15n², 3n − 14n = −11n and 5 − 9 = −4."
+              "option": "11x² − 9x + 10",
+              "text": "The order is switched: the second polynomial is subtracted from the first one. Change every sign of the second polynomial, then combine: −9x² − 2x² = −11x², −x + 10x = 9x and −15 + 5 = −10."
             },
             {
-              "option": "n² + 17n + 14",
-              "text": "That is the sum. Here the second polynomial is subtracted. Change every sign of the second polynomial, then combine: −7n² − 8n² = −15n², 3n − 14n = −11n and 5 − 9 = −4."
+              "option": "−11x² − 11x − 20",
+              "text": "The minus sign belongs to every term in the second parentheses, not only to the first one. Change every sign of the second polynomial, then combine: −9x² − 2x² = −11x², −x + 10x = 9x and −15 + 5 = −10."
             },
             {
-              "option": "−15n² + 17n + 14",
-              "text": "The minus sign belongs to every term in the second parentheses, not only to the first one. Change every sign of the second polynomial, then combine: −7n² − 8n² = −15n², 3n − 14n = −11n and 5 − 9 = −4."
+              "option": "−7x² − 11x − 20",
+              "text": "That is the sum. Here the second polynomial is subtracted. Change every sign of the second polynomial, then combine: −9x² − 2x² = −11x², −x + 10x = 9x and −15 + 5 = −10."
             }
           ],
-          "right": "−15n² − 11n − 4. Change every sign of the second polynomial, then combine: −7n² − 8n² = −15n², 3n − 14n = −11n and 5 − 9 = −4."
+          "right": "−11x² + 9x − 10. Change every sign of the second polynomial, then combine: −9x² − 2x² = −11x², −x + 10x = 9x and −15 + 5 = −10."
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "Add: (−9t + 11t³ − 3) + (11t − 6t³ + 12t²). Which polynomial do you get?",
-          "answer": "5t³ + 12t² + 2t − 3",
+          "question": "Add: (8 + 4k − 12k⁴) + (7k − 2 − 7k³). Which polynomial do you get?",
+          "answer": "−12k⁴ − 7k³ + 11k + 6",
           "wrong": [
             {
-              "option": "17t³ − 12t² + 2t − 3",
-              "text": "Add every term of the second polynomial. Only its own signs count. 11t³ − 6t³ = 5t³ and −9t + 11t = 2t."
+              "option": "−12k⁴ − 7k³ − 11k + 6",
+              "text": "Check the sign of the term with k. 4k + 7k = 11k and 8 − 2 = 6."
             },
             {
-              "option": "5t⁶ + 12t⁴ + 2t² − 3",
-              "text": "Like terms keep their exponent. Only the numbers in front are added. 11t³ − 6t³ = 5t³ and −9t + 11t = 2t."
+              "option": "−12k⁸ − 7k⁶ + 11k² + 6",
+              "text": "Like terms keep their exponent. Only the numbers in front are added. 4k + 7k = 11k and 8 − 2 = 6."
             },
             {
-              "option": "5t³ − 12t² + 2t − 3",
-              "text": "Check the sign of the term with t². 11t³ − 6t³ = 5t³ and −9t + 11t = 2t."
+              "option": "−12k⁴ − 7k³ + 11k − 6",
+              "text": "Check the sign of the number without a letter. 4k + 7k = 11k and 8 − 2 = 6."
             }
           ],
-          "right": "5t³ + 12t² + 2t − 3. 11t³ − 6t³ = 5t³ and −9t + 11t = 2t."
+          "right": "−12k⁴ − 7k³ + 11k + 6. 4k + 7k = 11k and 8 − 2 = 6."
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "Which polynomial do you subtract from −8n² + 6n − 13 to get −2n² − 4n − 5?",
-          "answer": "−6n² + 10n − 8",
+          "question": "(6n² + n − 12) + ? = 14n² + 2n − 7. Which polynomial is missing?",
+          "answer": "8n² + n + 5",
           "wrong": [
             {
-              "option": "6n² − 10n + 8",
-              "text": "All signs are the other way around. Start with the first polynomial, and subtract the result. Subtract the result from the first polynomial: −8n² + 2n² = −6n², 6n + 4n = 10n and −13 + 5 = −8."
+              "option": "−8n² − n − 5",
+              "text": "The order is switched: start with the sum, and subtract the known polynomial. Subtract the known polynomial from the sum: 14n² − 6n² = 8n², 2n − n = n and −7 + 12 = 5."
             },
             {
-              "option": "−6n² + 2n − 18",
-              "text": "Subtract every term of the result, not only the first one. Subtract the result from the first polynomial: −8n² + 2n² = −6n², 6n + 4n = 10n and −13 + 5 = −8."
+              "option": "20n² + 3n − 19",
+              "text": "Subtract the known polynomial from the sum. Do not add it. Subtract the known polynomial from the sum: 14n² − 6n² = 8n², 2n − n = n and −7 + 12 = 5."
             },
             {
-              "option": "−10n² + 2n − 18",
-              "text": "Take the result away from the first polynomial. Do not add it. Subtract the result from the first polynomial: −8n² + 2n² = −6n², 6n + 4n = 10n and −13 + 5 = −8."
+              "option": "8n² + 3n − 19",
+              "text": "Subtract every term of the known polynomial, not only the first one. Subtract the known polynomial from the sum: 14n² − 6n² = 8n², 2n − n = n and −7 + 12 = 5."
             }
           ],
-          "right": "−6n² + 10n − 8. Subtract the result from the first polynomial: −8n² + 2n² = −6n², 6n + 4n = 10n and −13 + 5 = −8."
+          "right": "8n² + n + 5. Subtract the known polynomial from the sum: 14n² − 6n² = 8n², 2n − n = n and −7 + 12 = 5."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "Which polynomial is equal to (3p² − 6pq + 12q²) − (−3p² + 9pq + 2q²)?",
-          "answer": "6p² − 15pq + 10q²",
+          "question": "Subtract: (−3m² − 2mn + 6n²) − (8n² + 7mn + 6m²). Which polynomial do you get?",
+          "answer": "−9m² − 9mn − 2n²",
           "wrong": [
             {
-              "option": "−6p² + 15pq − 10q²",
-              "text": "The order is switched: the second polynomial is subtracted from the first one. Change every sign of the second polynomial, then combine: 3p² + 3p² = 6p², −6pq − 9pq = −15pq and 12q² − 2q² = 10q²."
+              "option": "3m² + 5mn + 14n²",
+              "text": "That is the sum. Here the second polynomial is subtracted. Change every sign of the second polynomial, then combine: −3m² − 6m² = −9m², −2mn − 7mn = −9mn and 6n² − 8n² = −2n²."
             },
             {
-              "option": "3pq + 14q²",
-              "text": "That is the sum. Here the second polynomial is subtracted. Change every sign of the second polynomial, then combine: 3p² + 3p² = 6p², −6pq − 9pq = −15pq and 12q² − 2q² = 10q²."
+              "option": "3m² + 5mn − 2n²",
+              "text": "The minus sign belongs to every term in the second parentheses, not only to the first one. Change every sign of the second polynomial, then combine: −3m² − 6m² = −9m², −2mn − 7mn = −9mn and 6n² − 8n² = −2n²."
             },
             {
-              "option": "6p² + 3pq + 14q²",
-              "text": "The minus sign belongs to every term in the second parentheses, not only to the first one. Change every sign of the second polynomial, then combine: 3p² + 3p² = 6p², −6pq − 9pq = −15pq and 12q² − 2q² = 10q²."
+              "option": "9m² + 9mn + 2n²",
+              "text": "The order is switched: the second polynomial is subtracted from the first one. Change every sign of the second polynomial, then combine: −3m² − 6m² = −9m², −2mn − 7mn = −9mn and 6n² − 8n² = −2n²."
             }
           ],
-          "right": "6p² − 15pq + 10q². Change every sign of the second polynomial, then combine: 3p² + 3p² = 6p², −6pq − 9pq = −15pq and 12q² − 2q² = 10q²."
+          "right": "−9m² − 9mn − 2n². Change every sign of the second polynomial, then combine: −3m² − 6m² = −9m², −2mn − 7mn = −9mn and 6n² − 8n² = −2n²."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "Which polynomial is equal to (4m² − 7m + 2) − (m² − 9m − 6) + (6m² + 6m + 3)?",
-          "answer": "9m² + 8m + 11",
+          "question": "For x concert tickets, a theater gets 6x² + 51x dollars and pays 3x² + 12x + 300 dollars. How much is left?",
+          "answer": "3x² + 39x − 300",
           "wrong": [
             {
-              "option": "11m² − 10m − 1",
-              "text": "The second polynomial is subtracted, not added. Change every sign of the second polynomial, then combine: 4m² − m² + 6m² = 9m², −7m + 9m + 6m = 8m and 2 + 6 + 3 = 11."
+              "option": "9x² + 63x + 300",
+              "text": "The costs are taken away, not added. Take the costs away from the money that comes in: (6x² + 51x) − (3x² + 12x + 300)."
             },
             {
-              "option": "−3m² − 4m + 5",
-              "text": "The minus sign belongs only to the second polynomial. The third one is added. Change every sign of the second polynomial, then combine: 4m² − m² + 6m² = 9m², −7m + 9m + 6m = 8m and 2 + 6 + 3 = 11."
+              "option": "−3x² − 39x + 300",
+              "text": "The order is switched: take the costs away from the money that comes in. Take the costs away from the money that comes in: (6x² + 51x) − (3x² + 12x + 300)."
             },
             {
-              "option": "9m² − 10m − 1",
-              "text": "The minus sign belongs to every term of the second polynomial. Change every sign of the second polynomial, then combine: 4m² − m² + 6m² = 9m², −7m + 9m + 6m = 8m and 2 + 6 + 3 = 11."
+              "option": "3x² + 39x + 300",
+              "text": "The fixed costs are taken away, too. Take the costs away from the money that comes in: (6x² + 51x) − (3x² + 12x + 300)."
             }
           ],
-          "right": "9m² + 8m + 11. Change every sign of the second polynomial, then combine: 4m² − m² + 6m² = 9m², −7m + 9m + 6m = 8m and 2 + 6 + 3 = 11."
+          "right": "3x² + 39x − 300. Take the costs away from the money that comes in: (6x² + 51x) − (3x² + 12x + 300)."
         }
       ]
     }

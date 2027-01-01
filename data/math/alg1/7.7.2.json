@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "Step by step to the end",
-      "text": "First take out the GCF of all terms. Then count the terms that are left. With two terms, look for a difference of squares. With three terms, look for a perfect square or for two numbers with the right product and sum. In x⁴ + 5x² + 6, treat x² like one letter. With four terms, make groups. After each step, look at every factor again: a difference of squares can hide there. It is factored completely when no factor can be split any more."
+      "text": "\"Factor completely\" means: go on until nothing can be factored any more.\n1. Take out the **GCF**.\n2. Count the terms. Two: difference of squares? Three: product and sum? Four: grouping?\n3. Look at each factor again."
     },
     {
-      "heading": "Example",
-      "text": "10x³ − 1,000x: take out 10x, and x² − 100 is left. That is a difference of squares, so it is **10x(x + 10)(x − 10)**."
+      "heading": "Example 1: GCF, then squares",
+      "text": "20x³ − 2,000x = 20x(x² − 100) = 20x(x + 10)(x − 10).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: GCF, then product and sum",
+      "text": "10x² + 500x + 6,000 = 10(x² + 50x + 600) = 10(x + 20)(x + 30).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: x² as one letter",
+      "text": "x⁴ + 50x² + 600. Think of x² as one letter: (x² + 20)(x² + 30).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Four terms",
+      "text": "x³ + 20x² − 100x − 2,000 = (x² − 100)(x + 20) = (x + 10)(x − 10)(x + 20).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A perfect square inside",
+      "text": "10x³ − 400x² + 4,000x = 10x(x² − 40x + 400) = 10x(x − 20)².",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A missing side",
+      "text": "A box has the volume 10x³ + 500x² + 6,000x. It is 10x high and x + 20 wide. Divide by 10x: x² + 50x + 600. So the length is x + 30.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Compare the factors",
+      "text": "20x⁴ − 100x³ − 3,000x² is the same as 20x²(x + m)(x + n), and m is greater than n. What is m − n?\n1. Take 20x² out: x² − 5x − 150.\n2. The product is −150, and the sum is −5: 10 and −15.\n3. m is the greater one: m = 10 and n = −15.\n4. m − n = 10 − (−15) = 25.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A GCF that you forget is the most frequent mistake. Look for it first.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Multiply everything back, or put in x = 1.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- GCF, then count the terms, then look again.",
+      "kind": "sum"
     }
   ],
   "sets": [

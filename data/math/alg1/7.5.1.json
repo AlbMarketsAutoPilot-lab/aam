@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "Product and sum",
-      "text": "In (x + p)(x + q), the last number is the product of p and q, and the number in front of x is their sum. So to factor x² + bx + c, look for two numbers with the product c and the sum b. If c is positive, both have the same sign, the sign of b. If c is negative, the signs are different, and the larger number has the sign of b. List the pairs of factors of c and test their sums. Multiply back to check."
+      "text": "(x + p)(x + q) = x² + (p + q)x + pq. So to factor x² + bx + c, find two numbers with\n- the **product** c and\n- the **sum** b."
     },
     {
-      "heading": "Example",
-      "text": "x² + 90x − 1,000: the numbers 100 and −10 have the product −1,000 and the sum 90. It is **(x + 100)(x − 10)**."
+      "heading": "Example 1: Both positive",
+      "text": "x² + 50x + 600: 20 × 30 = 600 and 20 + 30 = 50. So it is (x + 20)(x + 30).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Both negative",
+      "text": "x² − 50x + 600: −20 and −30. Their product is positive, and their sum is −50. So it is (x − 20)(x − 30).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Different signs",
+      "text": "x² + 10x − 600: 30 and −20. The product is negative, so the signs are different. The larger one is positive, because the sum is positive. So it is (x + 30)(x − 20).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Make a list",
+      "text": "x² − 21x − 100: pairs with the product −100 are 1 and −100, 2 and −50, 4 and −25, 5 and −20. The sum −21 belongs to 4 and −25. So (x + 4)(x − 25).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Two letters",
+      "text": "x² + 21xy + 20y² = (x + 20y)(x + y). The numbers are 20 and 1.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: It does not always work",
+      "text": "x² + 10x + 20: the pairs of 20 have the sums 21, 12 and 9. None of them is 10. So it cannot be factored with whole numbers.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: One factor is known",
+      "text": "(x − 25) is a factor of x² + kx − 400. What is k?\n1. The other factor is (x + q).\n2. The product of the two numbers is −400: −25 × q = −400. So q = 16.\n3. k is their sum: −25 + 16 = −9.\n4. Check: (x − 25)(x + 16) = x² − 9x − 400.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Look at the sign of the last term first. Plus: equal signs. Minus: different signs.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Multiply back, and compare the middle term.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Product = last number, sum = middle number.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -20,128 +66,128 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "Factor k² + 11k + 30. Which product is it?",
-          "answer": "(k + 5)(k + 6)",
+          "question": "Which product is equal to x² − 16x + 60?",
+          "answer": "(x − 6)(x − 10)",
           "wrong": [
             {
-              "option": "(k − 10)(k − 3)",
-              "text": "The first and the last term fit, but the middle term would be −13k. You need two numbers with the product 30 and the sum 11: 5 and 6."
+              "option": "(x + 12)(x + 5)",
+              "text": "The first and the last term fit, but the middle term would be 17x. You need two numbers with the product 60 and the sum −16: −6 and −10."
             },
             {
-              "option": "(k − 1)(k − 30)",
-              "text": "The first and the last term fit, but the middle term would be −31k. You need two numbers with the product 30 and the sum 11: 5 and 6."
+              "option": "(x − 5)(x − 12)",
+              "text": "The first and the last term fit, but the middle term would be −17x. You need two numbers with the product 60 and the sum −16: −6 and −10."
             },
             {
-              "option": "(k − 5)(k − 6)",
-              "text": "The first and the last term fit, but the middle term would be −11k. You need two numbers with the product 30 and the sum 11: 5 and 6."
+              "option": "(x − 6)(x + 10)",
+              "text": "Multiplied out, that is x² + 4x − 60. You need two numbers with the product 60 and the sum −16: −6 and −10."
             }
           ],
-          "right": "(k + 5)(k + 6). You need two numbers with the product 30 and the sum 11: 5 and 6."
+          "right": "(x − 6)(x − 10). You need two numbers with the product 60 and the sum −16: −6 and −10."
         },
         {
           "level": "easy",
           "points": 1,
-          "question": "Factor x² + 7x − 8. Which product is it?",
-          "answer": "(x + 8)(x − 1)",
+          "question": "How do you factor n² + n − 90?",
+          "answer": "(n + 10)(n − 9)",
           "wrong": [
             {
-              "option": "(x + 1)(x − 8)",
-              "text": "The first and the last term fit, but the middle term would be −7x. You need two numbers with the product −8 and the sum 7: 8 and −1."
+              "option": "(n + 18)(n − 5)",
+              "text": "The first and the last term fit, but the middle term would be 13n. You need two numbers with the product −90 and the sum 1: 10 and −9."
             },
             {
-              "option": "(x − 2)(x + 4)",
-              "text": "The first and the last term fit, but the middle term would be 2x. You need two numbers with the product −8 and the sum 7: 8 and −1."
+              "option": "(n − 10)(n − 9)",
+              "text": "Multiplied out, that is n² − 19n + 90. You need two numbers with the product −90 and the sum 1: 10 and −9."
             },
             {
-              "option": "(x − 8)(x − 1)",
-              "text": "Multiplied out, that is x² − 9x + 8. You need two numbers with the product −8 and the sum 7: 8 and −1."
+              "option": "(n − 10)(n + 9)",
+              "text": "The first and the last term fit, but the middle term would be −n. You need two numbers with the product −90 and the sum 1: 10 and −9."
             }
           ],
-          "right": "(x + 8)(x − 1). You need two numbers with the product −8 and the sum 7: 8 and −1."
+          "right": "(n + 10)(n − 9). You need two numbers with the product −90 and the sum 1: 10 and −9."
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "a² − 9a − 52 is a product of two binomials. Which one is a factor of it?",
-          "answer": "a − 13",
+          "question": "m² + 15m + 36 is a product of two binomials. Which one is a factor of it?",
+          "answer": "m + 12",
           "wrong": [
             {
-              "option": "a − 4",
-              "text": "The other number would be 13, but then the sum is 9, not −9. It is (a − 13)(a + 4): the numbers have the product −52 and the sum −9."
+              "option": "m + 15",
+              "text": "36 cannot be divided by 15. It is (m + 12)(m + 3): the numbers have the product 36 and the sum 15."
             },
             {
-              "option": "a + 2",
-              "text": "The other number would be −26, but then the sum is −24, not −9. It is (a − 13)(a + 4): the numbers have the product −52 and the sum −9."
+              "option": "m − 1",
+              "text": "The other number would be −36, but then the sum is −37, not 15. It is (m + 12)(m + 3): the numbers have the product 36 and the sum 15."
             },
             {
-              "option": "a + 26",
-              "text": "The other number would be −2, but then the sum is 24, not −9. It is (a − 13)(a + 4): the numbers have the product −52 and the sum −9."
+              "option": "m − 9",
+              "text": "The other number would be −4, but then the sum is −13, not 15. It is (m + 12)(m + 3): the numbers have the product 36 and the sum 15."
             }
           ],
-          "right": "a − 13. It is (a − 13)(a + 4): the numbers have the product −52 and the sum −9."
+          "right": "m + 12. It is (m + 12)(m + 3): the numbers have the product 36 and the sum 15."
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "Which two numbers help you factor x² − 25x + 150?",
-          "answer": "−15 and −10",
+          "question": "Which two numbers help you factor x² + x − 42?",
+          "answer": "−6 and 7",
           "wrong": [
             {
-              "option": "15 and 10",
-              "text": "Their product is 150, but their sum is 25. Their product is 150, and their sum is −25."
+              "option": "6 and −7",
+              "text": "Their product is −42, but their sum is −1. Their product is −42, and their sum is 1."
             },
             {
-              "option": "−12 and −13",
-              "text": "Their sum is −25, but their product is 156. Their product is 150, and their sum is −25."
+              "option": "−2 and 21",
+              "text": "Their product is −42, but their sum is 19. Their product is −42, and their sum is 1."
             },
             {
-              "option": "−1 and −150",
-              "text": "Their product is 150, but their sum is −151. Their product is 150, and their sum is −25."
+              "option": "2 and −21",
+              "text": "Their product is −42, but their sum is −19. Their product is −42, and their sum is 1."
             }
           ],
-          "right": "−15 and −10. Their product is 150, and their sum is −25."
+          "right": "−6 and 7. Their product is −42, and their sum is 1."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "Which product is equal to x² + 8xy + 15y²?",
-          "answer": "(x + 3y)(x + 5y)",
+          "question": "Factor x² − 14xy + 40y². Which product is it?",
+          "answer": "(x − 10y)(x − 4y)",
           "wrong": [
             {
-              "option": "(x + 15y)(x + y)",
-              "text": "The first and the last term fit, but the middle term would be 16xy. You need two numbers with the product 15 and the sum 8: 3 and 5."
+              "option": "(x + y)(x + 40y)",
+              "text": "The first and the last term fit, but the middle term would be 41xy. You need two numbers with the product 40 and the sum −14: −10 and −4."
             },
             {
-              "option": "(x − y)(x − 15y)",
-              "text": "The first and the last term fit, but the middle term would be −16xy. You need two numbers with the product 15 and the sum 8: 3 and 5."
+              "option": "(x − 5y)(x − 8y)",
+              "text": "The first and the last term fit, but the middle term would be −13xy. You need two numbers with the product 40 and the sum −14: −10 and −4."
             },
             {
-              "option": "(x + 3y)(x − 5y)",
-              "text": "Multiplied out, that is x² − 2xy − 15y². You need two numbers with the product 15 and the sum 8: 3 and 5."
+              "option": "(x + 10y)(x + 4y)",
+              "text": "The first and the last term fit, but the middle term would be 14xy. You need two numbers with the product 40 and the sum −14: −10 and −4."
             }
           ],
-          "right": "(x + 3y)(x + 5y). You need two numbers with the product 15 and the sum 8: 3 and 5."
+          "right": "(x − 10y)(x − 4y). You need two numbers with the product 40 and the sum −14: −10 and −4."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "x² + bx − 60 is a product of two binomials with whole numbers. Which value can b have?",
-          "answer": "−4",
+          "question": "x² + bx − 40 is a product of two binomials with whole numbers. Which value can b have?",
+          "answer": "−6",
           "wrong": [
+            {
+              "option": "−4",
+              "text": "No two whole numbers have the product −40 and the sum −4. −10 and 4 have the product −40 and the sum −6."
+            },
             {
               "option": "−5",
-              "text": "No two whole numbers have the product −60 and the sum −5. 6 and −10 have the product −60 and the sum −4."
+              "text": "No two whole numbers have the product −40 and the sum −5. −10 and 4 have the product −40 and the sum −6."
             },
             {
-              "option": "−8",
-              "text": "No two whole numbers have the product −60 and the sum −8. 6 and −10 have the product −60 and the sum −4."
-            },
-            {
-              "option": "−6",
-              "text": "No two whole numbers have the product −60 and the sum −6. 6 and −10 have the product −60 and the sum −4."
+              "option": "−2",
+              "text": "No two whole numbers have the product −40 and the sum −2. −10 and 4 have the product −40 and the sum −6."
             }
           ],
-          "right": "−4. 6 and −10 have the product −60 and the sum −4."
+          "right": "−6. −10 and 4 have the product −40 and the sum −6."
         }
       ]
     }

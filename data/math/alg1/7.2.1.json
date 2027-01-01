@@ -7,11 +7,78 @@
   "intro": [
     {
       "heading": "Every part is side times side",
-      "text": "Write the terms of one factor above the rectangle and the terms of the other factor on the left. Each part inside is the product of its two sides: multiply the numbers, and add the exponents of x. A negative side gives negative parts. Then add all parts and combine like terms. They often stand on a diagonal. If a side is missing, divide a part by the side you know. If both sides are missing, look for what the parts of a row have in common."
+      "text": "An **area model** shows a product. The two factors are the sides of a rectangle. Write one term above each column and one on the left of each row. Each part is the product of its two sides. The whole area is the sum of all parts."
     },
     {
-      "heading": "Example",
-      "text": "The sides x + 100 and x + 20: the parts are x², 20x, 100x and 2,000. Together they are **x² + 120x + 2,000**."
+      "heading": "Example 1: One row",
+      "text": "20x × (30x + 7): the parts are 600x² and 140x. So the product is 600x² + 140x.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Two rows",
+      "text": "This model shows (10x + 7)(x + 20). The parts are 10x², 7x, 200x and 140. Together: 10x² + 207x + 140.",
+      "kind": "example",
+      "pic": {
+        "kind": "agrid",
+        "tops": [
+          "10x",
+          "7"
+        ],
+        "sides": [
+          "x",
+          "20"
+        ],
+        "parts": [
+          [
+            "10x²",
+            "7x"
+          ],
+          [
+            "200x",
+            "140"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 3: Negative terms",
+      "text": "In (x − 30)(x + 50), write −30 on a side. The parts are x², 50x, −30x and −1,500. Together: x² + 20x − 1,500.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Six parts",
+      "text": "(x + 20)(x² + 10x + 30): x³, 10x², 30x in the first row, and 20x², 200x, 600 in the second one. Together: x³ + 30x² + 230x + 600.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A side is missing",
+      "text": "A part is 150x², and one side is 10x. Divide: the other side is 15x.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Find both factors",
+      "text": "The parts are 20x² and 50x in the first row, and 60x and 150 in the second one. The first row has 10x in common: 10x(2x + 5). The second one has 30: 30(2x + 5). So the product is (10x + 30)(2x + 5).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: One part is missing",
+      "text": "A model has 30x² and 90x in the first row, and 55x and k in the second one. What is k?\n1. In the first row, the second part is 90x. Divide it by the first part: 90 ÷ 30 = 3.\n2. In each row, the same two lengths stand above. So this quotient is the same in the second row.\n3. k ÷ 55 = 3, so k = 165.\n4. Check: (30x + 55)(x + 3) has the parts 30x², 90x, 55x and 165.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Multiply the letters, too: x times x is x², and x times a number keeps one x.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put in x = 1, and compare: 17 × 21 = 357 and 10 + 207 + 140 = 357.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- One part for each pair of terms. Add all parts.",
+      "kind": "sum"
     }
   ],
   "sets": [

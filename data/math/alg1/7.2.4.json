@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "Four products",
-      "text": "In (a + b)(c + d), each term of the first binomial is multiplied by each term of the second one. That gives four products: first times first, the two middle ones, and last times last. Mind the signs. The two middle products are often like terms, so combine them. Never forget them: (x + 20)(x + 30) is more than x² + 600. If a number is missing in a factor, use the last number, which is the product of the two last terms."
+      "text": "(a + b)(c + d) has four products:\n1. First × first\n2. Outer × outer\n3. Inner × inner\n4. Last × last\nOften the two middle ones are like terms. Then add them."
     },
     {
-      "heading": "Example",
-      "text": "(10x − 7)(10x + 20): the products are 100x², 200x, −70x and −140. The result is **100x² + 130x − 140**."
+      "heading": "Example 1: Plus and plus",
+      "text": "(x + 20)(x + 30) = x² + 30x + 20x + 600 = x² + 50x + 600.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Plus and minus",
+      "text": "(x + 20)(x − 30) = x² − 30x + 20x − 600 = x² − 10x − 600.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Minus and minus",
+      "text": "(x − 20)(x − 30) = x² − 50x + 600. The last term is positive again.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Numbers in front",
+      "text": "(10x + 3)(20x − 1) = 200x² − 10x + 60x − 3 = 200x² + 50x − 3.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Two letters",
+      "text": "(10x + y)(x − 20y) = 10x² − 200xy + xy − 20y² = 10x² − 199xy − 20y².",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Solve an equation",
+      "text": "(x + 10)(x + 20) = x² + 260. The left side is x² + 30x + 200. So 30x + 200 = 260, and x = 2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Two missing numbers",
+      "text": "For every x, (11x + k)(x + 12) = 11x² + mx − 120. What is m?\n1. The last terms: k × 12 = −120, so k = −10.\n2. The outer terms: 11x × 12 = 132x.\n3. The inner terms: −10 × x = −10x.\n4. So m = 132 − 10 = 122.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "(x + 20)(x + 30) is not x² + 600. The two middle products are missing there.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put in x = 1: 21 × 31 = 651, and 1 + 50 + 600 = 651.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- First, outer, inner, last. Then combine.",
+      "kind": "sum"
     }
   ],
   "sets": [

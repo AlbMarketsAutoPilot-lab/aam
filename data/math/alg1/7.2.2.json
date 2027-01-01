@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "Each term times each term",
-      "text": "To multiply two polynomials, multiply every term of the first one by every term of the second one. Multiply the numbers with their signs, and add the exponents of equal letters. Two terms times three terms give six products. Then combine like terms. With three factors, multiply two of them first. If you need only one term of the result, look for the products that give its exponent. If a product is subtracted, keep it in parentheses and change every sign."
+      "text": "To multiply two polynomials, multiply **each** term of the first one by **each** term of the second one. Then combine like terms.\n- Multiply the numbers in front.\n- Add the exponents of equal letters."
     },
     {
-      "heading": "Example",
-      "text": "20x²(5x³ − 30x): the products are 100x⁵ and −600x³. So the result is **100x⁵ − 600x³**."
+      "heading": "Example 1: A monomial in front",
+      "text": "20x²(30x³ − 7x) = 600x⁵ − 140x³.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Two letters",
+      "text": "10a²b × (15ab³ + 2a) = 150a³b⁴ + 20a³b.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Binomial times trinomial",
+      "text": "(x + 20)(x² + 30x − 5). The products: x³, 30x², −5x, 20x², 600x, −100. Together: x³ + 50x² + 595x − 100.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Only one coefficient",
+      "text": "Which coefficient has x² in (30x − 20)(x² + 11x + 1)? Two products give x²: 30x × 11x = 330x² and −20 × x² = −20x². Together: 310.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Three factors",
+      "text": "(x + 10)(x − 10)(x + 20). First (x + 10)(x − 10) = x² − 100. Then times (x + 20): x³ + 20x² − 100x − 2,000.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Subtract a product",
+      "text": "30x(x + 1) − (x + 10)(x + 20) = 30x² + 30x − (x² + 30x + 200) = 29x² − 200. The minus sign belongs to the whole product.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: One coefficient leads to another one",
+      "text": "In (x² + kx + 20)(11x + 10), the coefficient of x is 370. What is the coefficient of x²?\n1. The terms with x are kx × 10 and 20 × 11x. So 10k + 220 = 370.\n2. Then 10k = 150 and k = 15.\n3. The terms with x² are x² × 10 and 15x × 11x = 165x².\n4. The coefficient of x² is 10 + 165 = 175.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The number of products is the number of terms times the number of terms: 2 × 3 = 6.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put in x = 1 on both sides.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Each with each, then combine.",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -20,128 +66,128 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "Multiply 2n²(7n⁴ + 9n + 1). Which polynomial do you get?",
-          "answer": "14n⁶ + 18n³ + 2n²",
+          "question": "Expand −9k²(−5k³ + 8k² + 3k). What is it in standard form?",
+          "answer": "45k⁵ − 72k⁴ − 27k³",
           "wrong": [
             {
-              "option": "14n⁶ + 9n + 1",
-              "text": "Multiply 2n² by every term in the parentheses. The products are 14n⁶, 18n³ and 2n²."
+              "option": "45k⁶ − 72k⁴ − 27k²",
+              "text": "The exponents are added, not multiplied. The products are 45k⁵, −72k⁴ and −27k³."
             },
             {
-              "option": "14n⁸ + 18n² + 2",
-              "text": "The exponents are added, not multiplied. The products are 14n⁶, 18n³ and 2n²."
+              "option": "−45k⁵ + 72k⁴ + 27k³",
+              "text": "The sign of the factor in front counts for every term. The products are 45k⁵, −72k⁴ and −27k³."
             },
             {
-              "option": "14n⁶ − 18n³ + 2n²",
-              "text": "Check the sign of the term with n³. The products are 14n⁶, 18n³ and 2n²."
+              "option": "45k⁵ + 8k² + 3k",
+              "text": "Multiply −9k² by every term in the parentheses. The products are 45k⁵, −72k⁴ and −27k³."
             }
           ],
-          "right": "14n⁶ + 18n³ + 2n². The products are 14n⁶, 18n³ and 2n²."
+          "right": "45k⁵ − 72k⁴ − 27k³. The products are 45k⁵, −72k⁴ and −27k³."
         },
         {
           "level": "easy",
           "points": 1,
-          "question": "Which polynomial is the product 2p³q²(3p³q² − 6q³)?",
-          "answer": "6p⁶q⁴ − 12p³q⁵",
+          "question": "Multiply −4a²b²(7a²b² − 4ab³). Which polynomial do you get?",
+          "answer": "−28a⁴b⁴ + 16a³b⁵",
           "wrong": [
             {
-              "option": "6p⁹q⁴ − 12q⁶",
-              "text": "The exponents of equal letters are added, not multiplied. The products are 6p⁶q⁴ and −12p³q⁵."
+              "option": "−28a⁴b⁴ − 4ab³",
+              "text": "Multiply −4a²b² by both terms. The products are −28a⁴b⁴ and 16a³b⁵."
             },
             {
-              "option": "6p⁶q⁴ − 6q³",
-              "text": "Multiply 2p³q² by both terms. The products are 6p⁶q⁴ and −12p³q⁵."
+              "option": "3a⁴b⁴ − 8a³b⁵",
+              "text": "The numbers in front are multiplied, not added. The products are −28a⁴b⁴ and 16a³b⁵."
             },
             {
-              "option": "5p⁶q⁴ − 4p³q⁵",
-              "text": "The numbers in front are multiplied, not added. The products are 6p⁶q⁴ and −12p³q⁵."
+              "option": "−28a⁴b⁴ + 16a²b⁶",
+              "text": "The exponents of equal letters are added, not multiplied. The products are −28a⁴b⁴ and 16a³b⁵."
             }
           ],
-          "right": "6p⁶q⁴ − 12p³q⁵. The products are 6p⁶q⁴ and −12p³q⁵."
+          "right": "−28a⁴b⁴ + 16a³b⁵. The products are −28a⁴b⁴ and 16a³b⁵."
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "Which polynomial is the product (4m − 7)(m² − 7m + 7)?",
-          "answer": "4m³ − 35m² + 77m − 49",
+          "question": "Expand (3x − 2)(x² + 4x + 7). What is it in standard form?",
+          "answer": "3x³ + 10x² + 13x − 14",
           "wrong": [
             {
-              "option": "4m³ − 35m² + 28m − 49",
-              "text": "The product 49m is missing. The products are 4m³, −28m², 28m, −7m², 49m and −49."
+              "option": "3x³ + 10x² + 13x",
+              "text": "The product −14 is missing. The products are 3x³, 12x², 21x, −2x², −8x and −14."
             },
             {
-              "option": "4m³ − 28m² + 28m",
-              "text": "Multiply −7 by every term, too. The products are 4m³, −28m², 28m, −7m², 49m and −49."
+              "option": "3x³ + 12x² + 21x",
+              "text": "Multiply −2 by every term, too. The products are 3x³, 12x², 21x, −2x², −8x and −14."
             },
             {
-              "option": "4m³ − 21m² + 77m − 49",
-              "text": "One of the products is −7m². Check its sign. The products are 4m³, −28m², 28m, −7m², 49m and −49."
+              "option": "3x³ + 10x² + 29x − 14",
+              "text": "One of the products is −8x. Check its sign. The products are 3x³, 12x², 21x, −2x², −8x and −14."
             }
           ],
-          "right": "4m³ − 35m² + 77m − 49. The products are 4m³, −28m², 28m, −7m², 49m and −49."
+          "right": "3x³ + 10x² + 13x − 14. The products are 3x³, 12x², 21x, −2x², −8x and −14."
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "Multiply (2a − 5)(3a² + 3a + 1). Which number stands in front of a²?",
-          "answer": "−9",
+          "question": "Multiply (6n − 5)(−4n² − 2n + 3). Which number stands in front of n?",
+          "answer": "28",
           "wrong": [
             {
-              "option": "9",
-              "text": "The two terms with a² are 6a² and −15a². Check the signs. The terms with a² are 6a² and −15a². Together they are −9a²."
+              "option": "−28",
+              "text": "The two terms with n are 18n and 10n. Check the signs. The terms with n are 18n and 10n. Together they are 28n."
             },
             {
-              "option": "21",
-              "text": "Check the sign of the second product, −15a². The terms with a² are 6a² and −15a². Together they are −9a²."
+              "option": "29",
+              "text": "That is 1 too much. The terms with n are 18n and 10n. Together they are 28n."
             },
             {
-              "option": "6",
-              "text": "Two products give a term with a². This is only one of them. The terms with a² are 6a² and −15a². Together they are −9a²."
+              "option": "8",
+              "text": "Check the sign of the second product, 10n. The terms with n are 18n and 10n. Together they are 28n."
             }
           ],
-          "right": "−9. The terms with a² are 6a² and −15a². Together they are −9a²."
+          "right": "28. The terms with n are 18n and 10n. Together they are 28n."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "Which polynomial is the product (m + 4)(m + 3)(m − 4)?",
-          "answer": "m³ + 3m² − 16m − 48",
+          "question": "Which polynomial is the product (k − 5)(k − 2)(k + 2)?",
+          "answer": "k³ − 5k² − 4k + 20",
           "wrong": [
             {
-              "option": "m³ + 3m² − 28m − 48",
-              "text": "The product 12m is missing. The first two factors give m² + 7m + 12. Then multiply each of its terms by m and by −4."
+              "option": "k³ + 20",
+              "text": "Only the first terms and the last terms are multiplied. Many products are missing. The first two factors give k² − 7k + 10. Then multiply each of its terms by k and by 2."
             },
             {
-              "option": "m³ − 48",
-              "text": "Only the first terms and the last terms are multiplied. Many products are missing. The first two factors give m² + 7m + 12. Then multiply each of its terms by m and by −4."
+              "option": "k³ − 5k² − 14k + 20",
+              "text": "The product 10k is missing. The first two factors give k² − 7k + 10. Then multiply each of its terms by k and by 2."
             },
             {
-              "option": "m³ + 3m² + 40m − 48",
-              "text": "One of the products is −28m. Check its sign. The first two factors give m² + 7m + 12. Then multiply each of its terms by m and by −4."
+              "option": "k³ − 7k² + 10k",
+              "text": "Multiply 2 by every term, too. The first two factors give k² − 7k + 10. Then multiply each of its terms by k and by 2."
             }
           ],
-          "right": "m³ + 3m² − 16m − 48. The first two factors give m² + 7m + 12. Then multiply each of its terms by m and by −4."
+          "right": "k³ − 5k² − 4k + 20. The first two factors give k² − 7k + 10. Then multiply each of its terms by k and by 2."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "Which polynomial is equal to 2m(m + 3) − (m − 3)(m − 6)?",
-          "answer": "m² + 15m − 18",
+          "question": "Which polynomial is equal to 6t(t + 8) − (t + 5)(t + 1)?",
+          "answer": "5t² + 42t − 5",
           "wrong": [
             {
-              "option": "m² + 6m − 18",
-              "text": "The middle terms of the second product are missing. The products are 2m² + 6m and m² − 9m + 18. Subtract every term of the second one."
+              "option": "5t² + 48t − 5",
+              "text": "The middle terms of the second product are missing. The products are 6t² + 48t and t² + 6t + 5. Subtract every term of the second one."
             },
             {
-              "option": "m² − 3m + 18",
-              "text": "The minus sign belongs to every term of the second product. The products are 2m² + 6m and m² − 9m + 18. Subtract every term of the second one."
+              "option": "5t² + 54t + 5",
+              "text": "The minus sign belongs to every term of the second product. The products are 6t² + 48t and t² + 6t + 5. Subtract every term of the second one."
             },
             {
-              "option": "3m² − 3m + 18",
-              "text": "The second product is subtracted, not added. The products are 2m² + 6m and m² − 9m + 18. Subtract every term of the second one."
+              "option": "7t² + 54t + 5",
+              "text": "The second product is subtracted, not added. The products are 6t² + 48t and t² + 6t + 5. Subtract every term of the second one."
             }
           ],
-          "right": "m² + 15m − 18. The products are 2m² + 6m and m² − 9m + 18. Subtract every term of the second one."
+          "right": "5t² + 42t − 5. The products are 6t² + 48t and t² + 6t + 5. Subtract every term of the second one."
         }
       ]
     }

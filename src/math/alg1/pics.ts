@@ -31,3 +31,9 @@ export const curves = (fs: ((x: number) => number)[], wx: P2, wy: P2, o: { sy?: 
   };
   return { kind: "win", x: wx, y: wy, ...(o.sy ? { sy: o.sy } : {}), crv: fs.map(one), ...(o.n ? { n: o.n } : {}), ...(o.pts ? { pts: o.pts } : {}), ...(o.sm ? { sm: true } : {}) } as CountPic;
 };
+/** algebra tiles: rows of loose tiles, each with the numbers of x², x and 1 (negative: red tiles) */
+export const tiles2 = (sets: number[][], names?: string[], sm?: true): CountPic => ({ kind: "atiles", sets: sets.map((s) => s.flatMap((n) => [Math.max(n, 0), Math.max(-n, 0)])), ...(names ? { names } : {}), ...(sm ? { sm } : {}) }) as CountPic;
+/** a rectangle of tiles: its sides as [x-tiles, 1-tiles] */
+export const rect = (top: P2, left: P2, o: { bare?: true; open?: true } = {}): CountPic => ({ kind: "atiles", top, left, ...o }) as CountPic;
+/** an area model */
+export const model = (tops: string[], sides: string[], parts: string[][]): CountPic => ({ kind: "agrid", tops, sides, parts }) as CountPic;

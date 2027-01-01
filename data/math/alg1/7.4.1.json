@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "Largest number, lowest exponents",
-      "text": "The GCF is the greatest common factor: the largest monomial that divides all the given ones. Find the greatest number that divides all numbers in front. Then look at each letter: take its lowest exponent, because x² divides x⁵, but x⁵ does not divide x². A letter that is missing in one of the monomials does not belong to the GCF. To find the other factor, divide the monomial by the GCF: divide the numbers and subtract the exponents."
+      "text": "The **greatest common factor** (GCF) of monomials has two parts:\n1. The greatest number that divides all numbers in front.\n2. Each letter that is in **every** term, with its **lowest** exponent."
     },
     {
-      "heading": "Example",
-      "text": "100x⁹y² and 150x⁷y³: the number is 50, and the lowest exponents are 7 and 2. The GCF is **50x⁷y²**."
+      "heading": "Example 1: Two monomials",
+      "text": "30x⁴ and 45x²: the number is 15, and the lowest exponent is 2. The GCF is 15x².",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Two letters",
+      "text": "60a³b and 84ab⁵: the number is 12. The lowest exponents are 1 and 1. The GCF is 12ab.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A letter is missing",
+      "text": "50x²y and 75x³: y is not in the second one. So the GCF is 25x².",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Three monomials",
+      "text": "40n³, 60n² and 100n⁵: the number is 20, and the GCF is 20n².",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: No common letter",
+      "text": "22a² and 33b: only the numbers have a common factor. The GCF is 11.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A common side",
+      "text": "Two rectangles have the areas 90x³ and 105x². Their common side is the GCF, 15x². The other sides are 6x and 7.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Find the missing number",
+      "text": "The GCF of 240x² and kx⁵ is 20x². k is a whole number from 110 to 150. What is k?\n1. 20 must divide k. So k is 120 or 140.\n2. 240 and 120: the greatest common factor is 120. That is too large.\n3. 240 = 20 × 12 and 140 = 20 × 7. 12 and 7 have nothing in common, so the greatest common factor is 20.\n4. So k = 140. The lowest exponent, 2, fits, too.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not take the highest exponent. x⁴ does not divide x².",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Divide each monomial by your GCF. The results must have nothing in common.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Numbers: greatest common factor. Letters: lowest exponent.",
+      "kind": "sum"
     }
   ],
   "sets": [

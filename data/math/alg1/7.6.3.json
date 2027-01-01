@@ -7,11 +7,68 @@
   "intro": [
     {
       "heading": "From tiles to sides",
-      "text": "Take the tiles of a polynomial and build one full rectangle. The large squares go into one corner and the small squares into the opposite one. The long tiles fill the two other corners. The small squares must make a rectangle whose sides fit the long tiles. Then read the two sides: they are the factors. If the rectangle is a square, both factors are equal. Red tiles are negative, and so are the parts of the sides that belong to them."
+      "text": "Now go the other way: you have the tiles, and you look for the **sides** of the rectangle. The sides are the two factors.\n1. Put the large squares in a corner.\n2. Put the small squares into a rectangle at the opposite corner.\n3. Fill the two other parts with the long tiles. All of them must fit."
     },
     {
-      "heading": "Example",
-      "text": "x², 30 long tiles and 200 small ones: the small ones lie 20 by 10, and 20 and 10 have the sum 30. The sides are **(x + 20)(x + 10)**."
+      "heading": "Example 1: Read the sides",
+      "text": "This rectangle is x + 4 long and x + 2 high. So the tiles show x² + 6x + 8 = (x + 4)(x + 2).",
+      "kind": "example",
+      "pic": {
+        "kind": "atiles",
+        "top": [
+          1,
+          4
+        ],
+        "left": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: Find the sides",
+      "text": "x² + 7x + 12. The 12 small squares can be 1 by 12, 2 by 6 or 3 by 4. The sums are 13, 8 and 7. With 7 long tiles, only 3 by 4 works: (x + 3)(x + 4).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Two large squares",
+      "text": "2x² + 7x + 3 has the sides 2x + 1 and x + 3. The long tiles: 2 × 3 = 6 and 1 more.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Red tiles",
+      "text": "x² − 5x + 6: the long tiles are red, and the small ones are not. So both sides have red small tiles: (x − 2)(x − 3).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Make a full square",
+      "text": "x² + 10x with some small squares. Put 5 long tiles on each side. The corner needs 5 × 5 = 25 small squares: (x + 5)².",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: No rectangle",
+      "text": "x² + 3x + 4. 1 by 4 needs 5 long tiles, and 2 by 2 needs 4. With 3 long tiles, no rectangle is possible.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Once around",
+      "text": "5 large squares, 27 long tiles and 10 small squares make one rectangle. Which polynomial is its perimeter?\n1. The tiles show 5x² + 27x + 10.\n2. Product 50, sum 27: 2 and 25. So the sides are 5x + 2 and x + 5.\n3. Length plus width: 6x + 7.\n4. The perimeter is 12x + 14.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The number of small squares is the **product** of the two numbers at the sides, not their sum.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Count the long tiles of both parts. Did you use all of them?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Sides of the rectangle = factors.",
+      "kind": "sum"
     }
   ],
   "sets": [

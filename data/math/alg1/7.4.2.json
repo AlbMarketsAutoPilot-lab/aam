@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "The GCF goes in front",
-      "text": "Factoring is multiplying backward. Find the GCF of all terms and write it in front of parentheses. Then divide each term by it: divide the numbers and subtract the exponents. If a term is equal to the GCF, a 1 stays in its place. If you take out a negative factor, every sign in the parentheses changes. A polynomial is factored completely when the terms in the parentheses have nothing in common any more. Multiply back to check."
+      "text": "To **factor out** the GCF:\n1. Find the GCF of all terms.\n2. Write it in front of parentheses.\n3. Divide **every** term by it, and write the results in the parentheses."
     },
     {
-      "heading": "Example",
-      "text": "700x⁵ − 300x³: the greatest number is 100, and the lowest exponent is 3. The GCF is 100x³, so it is **100x³(7x² − 3)**."
+      "heading": "Example 1: Two terms",
+      "text": "30x³ + 45x² = 15x²(2x + 3).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Three terms",
+      "text": "60x⁴ − 100x³ + 20x² = 20x²(3x² − 5x + 1). The last term divided by itself is 1, not 0.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Two letters",
+      "text": "26a²b − 39ab³ = 13ab(2a − 3b²).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A minus sign in front",
+      "text": "−22x² + 33x = −11x(2x − 3). Every sign in the parentheses turns around.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Find a side",
+      "text": "A rectangle has the area 50x³ + 110x² and the width 10x. Its length is 5x² + 11x.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Is it finished?",
+      "text": "24x² + 36x = 6x(4x + 6). The parentheses still have the factor 2. So 6x is not the greatest one. Finished: 12x(2x + 3).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Find k and m",
+      "text": "For every x, 132x⁴ − 77x³ + kx² = 11x²(mx² − 7x + 13). What is k + m?\n1. The first terms: 11 × m = 132, so m = 12.\n2. The last terms: k = 11 × 13 = 143.\n3. The middle terms fit: 11 × (−7) = −77.\n4. k + m = 143 + 12 = 155.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not lose a term. Three terms outside give three terms in the parentheses.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Multiply back. You must get the first polynomial again.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- GCF × (what is left of each term).",
+      "kind": "sum"
     }
   ],
   "sets": [
@@ -20,128 +66,128 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "Factor out the GCF of 108x⁵ + 48x². Which product do you get?",
-          "answer": "12x²(9x³ + 4)",
+          "question": "Which product shows 48a⁶ − 54a³ with the GCF in front?",
+          "answer": "6a³(8a³ − 9)",
           "wrong": [
             {
-              "option": "12x²(9x⁵ + 4x²)",
-              "text": "Divide the letters, too: subtract the exponents. The GCF is 12x². Divide each term by it: 9x³ and 4."
+              "option": "6a³(8a⁴ − 9)",
+              "text": "Subtract the exponents of the first term again. The GCF is 6a³. Divide each term by it: 8a³ and −9."
             },
             {
-              "option": "12x²(−9x³ + 4)",
-              "text": "Check the sign of the term with x³. The GCF is 12x². Divide each term by it: 9x³ and 4."
+              "option": "6a³(8a³ − 10)",
+              "text": "Divide the last term again. The GCF is 6a³. Divide each term by it: 8a³ and −9."
             },
             {
-              "option": "12x²(9x⁴ + 4)",
-              "text": "Subtract the exponents of the first term again. The GCF is 12x². Divide each term by it: 9x³ and 4."
+              "option": "6a³(8a³ + 9)",
+              "text": "Check the sign of the number without a letter. The GCF is 6a³. Divide each term by it: 8a³ and −9."
             }
           ],
-          "right": "12x²(9x³ + 4). The GCF is 12x². Divide each term by it: 9x³ and 4."
+          "right": "6a³(8a³ − 9). The GCF is 6a³. Divide each term by it: 8a³ and −9."
         },
         {
           "level": "easy",
           "points": 1,
-          "question": "Factor out the GCF of 42x⁴ − 18x² + 36x. Which product do you get?",
-          "answer": "6x(7x³ − 3x + 6)",
+          "question": "Which product shows 4a⁴ + 24a³ + 12a with the GCF in front?",
+          "answer": "4a(a³ + 6a² + 3)",
           "wrong": [
             {
-              "option": "6x(7x³ − 3x + 7)",
-              "text": "Divide the last term again. The GCF is 6x. Divide each term by it: 7x³, −3x and 6."
+              "option": "4a(a⁴ + 6a³ + 3a)",
+              "text": "Divide the letters, too: subtract the exponents. The GCF is 4a. Divide each term by it: a³, 6a² and 3."
             },
             {
-              "option": "6x(7x³ + 3x + 6)",
-              "text": "Check the sign of the term with x. The GCF is 6x. Divide each term by it: 7x³, −3x and 6."
+              "option": "4a(a³ − 6a² + 3)",
+              "text": "Check the sign of the term with a². The GCF is 4a. Divide each term by it: a³, 6a² and 3."
             },
             {
-              "option": "6x(−7x³ − 3x + 6)",
-              "text": "Check the sign of the term with x³. The GCF is 6x. Divide each term by it: 7x³, −3x and 6."
+              "option": "4a(a³ + 6a² − 3)",
+              "text": "Check the sign of the number without a letter. The GCF is 4a. Divide each term by it: a³, 6a² and 3."
             }
           ],
-          "right": "6x(7x³ − 3x + 6). The GCF is 6x. Divide each term by it: 7x³, −3x and 6."
+          "right": "4a(a³ + 6a² + 3). The GCF is 4a. Divide each term by it: a³, 6a² and 3."
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "Factor out the GCF of 54p³q − 18p²q² + 9pq³. Which product do you get?",
-          "answer": "9pq(6p² − 2pq + q²)",
+          "question": "Factor out the GCF of 5p⁵q² + 30p²q⁴. Which product do you get?",
+          "answer": "5p²q²(p³ + 6q²)",
           "wrong": [
             {
-              "option": "9pq(6p³ − 2pq + q²)",
-              "text": "Subtract the exponents of the first term again. The GCF is 9pq. Divide each term by it: 6p², −2pq and q²."
+              "option": "5p²q²(p³ + 30p²q⁴)",
+              "text": "Divide every term by 5p²q², not only the first one. The GCF is 5p²q². Divide each term by it: p³ and 6q²."
             },
             {
-              "option": "9pq(6p² − 2pq + 2q²)",
-              "text": "Divide the last term again. The GCF is 9pq. Divide each term by it: 6p², −2pq and q²."
+              "option": "5p²q²(−p³ + 6q²)",
+              "text": "Check the sign of the term with p³. The GCF is 5p²q². Divide each term by it: p³ and 6q²."
             },
             {
-              "option": "9pq(−6p² − 2pq + q²)",
-              "text": "Check the sign of the term with p². The GCF is 9pq. Divide each term by it: 6p², −2pq and q²."
+              "option": "5p²q²(p⁵q² + 6p²q⁴)",
+              "text": "Divide the letters, too: subtract the exponents. The GCF is 5p²q². Divide each term by it: p³ and 6q²."
             }
           ],
-          "right": "9pq(6p² − 2pq + q²). The GCF is 9pq. Divide each term by it: 6p², −2pq and q²."
+          "right": "5p²q²(p³ + 6q²). The GCF is 5p²q². Divide each term by it: p³ and 6q²."
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "You take 3k out of 3k⁵ − 21k² − 3k. What stays in the parentheses?",
-          "answer": "k⁴ − 7k − 1",
+          "question": "36y⁷ + 54y⁴ − 9y³ = 9y³( ? ). Which polynomial belongs in the parentheses?",
+          "answer": "4y⁴ + 6y − 1",
           "wrong": [
             {
-              "option": "k⁵ − 7k − 1",
-              "text": "Subtract the exponents of the first term again. Divide each term by 3k."
+              "option": "4y⁷ + 6y⁴ − y³",
+              "text": "Divide the letters, too: subtract the exponents. Divide each term by 9y³."
             },
             {
-              "option": "k⁴ − 21k² − 3k",
-              "text": "Divide every term by 3k, not only the first one. Divide each term by 3k."
+              "option": "4y⁴ + 6y",
+              "text": "−9y³ divided by 9y³ is −1. This term may not disappear. Divide each term by 9y³."
             },
             {
-              "option": "k⁴ − 7k",
-              "text": "−3k divided by 3k is −1. This term may not disappear. Divide each term by 3k."
+              "option": "4y⁴ + 54y⁴ − 9y³",
+              "text": "Divide every term by 9y³, not only the first one. Divide each term by 9y³."
             }
           ],
-          "right": "k⁴ − 7k − 1. Divide each term by 3k."
+          "right": "4y⁴ + 6y − 1. Divide each term by 9y³."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "Factor out −4a from −28a³ + 16a² − 32a. Which product do you get?",
-          "answer": "−4a(7a² − 4a + 8)",
+          "question": "Write −7x⁵ − 28x⁴ + 21x³ as a product with −7x³ in front. Which one is right?",
+          "answer": "−7x³(x² + 4x − 3)",
           "wrong": [
             {
-              "option": "4a(7a² − 4a + 8)",
-              "text": "The factor in front is negative. Divide each term by −4a: 7a², −4a and 8."
+              "option": "−7x³(x² − 4x + 3)",
+              "text": "A negative factor in front changes every sign in the parentheses. Divide each term by −7x³: x², 4x and −3."
             },
             {
-              "option": "−4a(7a² − 4a − 8)",
-              "text": "Check the sign of the last term. Divide each term by −4a: 7a², −4a and 8."
+              "option": "−7x³(x² − 28x⁴ + 21x³)",
+              "text": "Divide every term by −7x³, not only the first one. Divide each term by −7x³: x², 4x and −3."
             },
             {
-              "option": "−4a(7a² + 16a² − 32a)",
-              "text": "Divide every term by −4a, not only the first one. Divide each term by −4a: 7a², −4a and 8."
+              "option": "−7x³(x² + 4x + 3)",
+              "text": "Check the sign of the last term. Divide each term by −7x³: x², 4x and −3."
             }
           ],
-          "right": "−4a(7a² − 4a + 8). Divide each term by −4a: 7a², −4a and 8."
+          "right": "−7x³(x² + 4x − 3). Divide each term by −7x³: x², 4x and −3."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "A rectangle has the area 120a⁵ + 140a³ and the width 4a². Which polynomial is its length?",
-          "answer": "30a³ + 35a",
+          "question": "The area of a rectangle is 24m⁵ − 32m⁴. One side is 2m². How long is the other side?",
+          "answer": "12m³ − 16m²",
           "wrong": [
             {
-              "option": "120a⁵ + 140a³ − 4a²",
-              "text": "Divide the area by the width. Do not subtract. Divide both terms by 4a²."
+              "option": "12m⁵ − 16m⁴",
+              "text": "Divide the letters, too: subtract the exponents. Divide both terms by 2m²."
             },
             {
-              "option": "6a² + 7",
-              "text": "That is what is left after taking out 20a³. The width is only 4a². Divide both terms by 4a²."
+              "option": "12m³ − 32m⁴",
+              "text": "Divide both terms of the area by the width. Divide both terms by 2m²."
             },
             {
-              "option": "30a³ + 140a³",
-              "text": "Divide both terms of the area by the width. Divide both terms by 4a²."
+              "option": "3m − 4",
+              "text": "That is what is left after taking out 8m⁴. The width is only 2m². Divide both terms by 2m²."
             }
           ],
-          "right": "30a³ + 35a. Divide both terms by 4a²."
+          "right": "12m³ − 16m². Divide both terms by 2m²."
         }
       ]
     }

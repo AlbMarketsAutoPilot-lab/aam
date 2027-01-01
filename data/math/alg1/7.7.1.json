@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "Look for squares",
-      "text": "A difference of two squares is a sum times a difference: a² − b² = (a + b)(a − b). A perfect square has a square at each end, and its middle term is twice the product of the two roots: a² + 2ab + b² = (a + b)². With a minus sign in the middle, it is (a − b)². A sum of two squares cannot be factored with whole numbers. Take out a common factor first, and look at the end whether a factor can be factored again."
+      "text": "Some polynomials have a special form:\n- Square minus square: a² − b² = (a + b)(a − b).\n- Perfect square: a² + 2ab + b² = (a + b)² and a² − 2ab + b² = (a − b)².\nSo first look: are the first and the last term squares?"
     },
     {
-      "heading": "Example",
-      "text": "10,000x² − 169: the squares belong to 100x and 13. So it is **(100x + 13)(100x − 13)**."
+      "heading": "Example 1: Square minus square",
+      "text": "400x² − 1 = (20x + 1)(20x − 1). 400x² is the square of 20x.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A perfect square",
+      "text": "x² + 40x + 400. The ends are the squares of x and 20, and the middle term is 2 × 20x = 40x. So it is (x + 20)².",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: With a minus sign",
+      "text": "100x² − 60x + 9 = (10x − 3)². The middle term tells the sign.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Test the middle term",
+      "text": "x² + 50x + 400. The ends are squares, but 2 × 20x is 40x, not 50x. It is not a perfect square. It is (x + 10)(x + 40).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Two times",
+      "text": "x⁴ − 10,000 = (x² + 100)(x² − 100) = (x² + 100)(x + 10)(x − 10). Go on until nothing is left to factor.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Plus between the squares",
+      "text": "x² + 400 cannot be factored with whole numbers. Only a **difference** of squares can.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: The number in front is missing",
+      "text": "kx² − 340x + 289 is the square of a binomial. Which number is k?\n1. The last term is 289 = 17².\n2. The middle term is twice the product. Half of 340 is 170.\n3. 170 ÷ 17 = 10. So the first term is the square of 10x.\n4. k = 100. The binomial is 10x − 17.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not forget the \"twice\" in the middle term.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Multiply back: square, twice the product, square.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Two terms with minus: sum times difference.\n- Three terms with squares at the ends: test the middle.",
+      "kind": "sum"
     }
   ],
   "sets": [

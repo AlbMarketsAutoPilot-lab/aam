@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "Two groups, one common factor",
-      "text": "With four terms, make two groups of two. Take the GCF out of each group. If both groups now have the same binomial in parentheses, it is a common factor: take it out, too. What stood in front of the parentheses makes the second factor. If the third term is negative, take out a negative number, and mind the signs. If the binomials are not equal, change the order of the terms. Take out a factor that all four terms have first."
+      "text": "With four terms, try **grouping**:\n1. Make two groups of two terms.\n2. Factor the GCF out of each group.\n3. If both parentheses are equal, take them out as a common factor."
     },
     {
-      "heading": "Example",
-      "text": "x³ + 20x² + 30x + 600: the groups are x²(x + 20) and 30(x + 20). So it is **(x² + 30)(x + 20)**."
+      "heading": "Example 1: Parentheses in common",
+      "text": "x(x + 20) + 30(x + 20) = (x + 30)(x + 20). Both parts have the factor x + 20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Four terms",
+      "text": "x³ + 20x² + 3x + 60 = x²(x + 20) + 3(x + 20) = (x² + 3)(x + 20).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A minus sign",
+      "text": "x³ + 10x² − 7x − 70 = x²(x + 10) − 7(x + 10) = (x² − 7)(x + 10). Take −7 out, so that the parentheses are equal.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A number in front",
+      "text": "20x³ + 30x² + 22x + 33 = 10x²(2x + 3) + 11(2x + 3) = (10x² + 11)(2x + 3).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Two letters",
+      "text": "ab + 20a + 11b + 220 = a(b + 20) + 11(b + 20) = (a + 11)(b + 20).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A common factor first",
+      "text": "10x⁴ + 200x³ + 30x² + 600x = 10x(x³ + 20x² + 3x + 60) = 10x(x² + 3)(x + 20).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Make grouping possible",
+      "text": "12x³ + 5x² + 132x + k can be factored by grouping. Which number is k?\n1. The first group is x²(12x + 5).\n2. The second group must have the same parentheses. 132x is 11 times 12x.\n3. So k is 11 times 5: k = 55.\n4. The product is (x² + 11)(12x + 5).",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "If the two parentheses differ only in their signs, take a negative number out of the second group.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Multiply back. You must get four terms again.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Group, take out, take out again.",
+      "kind": "sum"
     }
   ],
   "sets": [

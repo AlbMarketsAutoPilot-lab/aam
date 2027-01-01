@@ -7,11 +7,57 @@
   "intro": [
     {
       "heading": "Terms, degree and standard form",
-      "text": "A polynomial is a sum of terms. In each term, a number stands in front of powers of letters, and all exponents are whole numbers: no letter under a line, under a root or in an exponent. One term is a monomial, two are a binomial, and three are a trinomial. The degree is the highest exponent. Degree 1 is called linear, 2 is quadratic, and 3 is cubic. If a term has two letters, add its exponents. Standard form starts with the highest exponent, and its number is the leading coefficient. Combine like terms before you name a polynomial."
+      "text": "A **polynomial** is a sum of terms. In each term, the exponents of the letters are 0, 1, 2, 3 and so on.\n- The **degree** of a term is the sum of the exponents of its letters.\n- The **degree** of the polynomial is the highest degree of its terms.\n- **Standard form**: the highest exponent comes first.\nNames by degree: 1 linear, 2 quadratic, 3 cubic. Names by number of terms: monomial (1), binomial (2), trinomial (3)."
     },
     {
-      "heading": "Example",
-      "text": "100x − 30x⁸ + 70 has the degree 8. In standard form, it is **−30x⁸ + 100x + 70**."
+      "heading": "Example 1: Degree and name",
+      "text": "40x³ − 50x has the degree 3 and two terms. It is a cubic binomial.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Standard form",
+      "text": "20 − 70x² + 30x becomes −70x² + 30x + 20. Each sign moves together with the term behind it.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Is it a polynomial?",
+      "text": "60x² + 11 is one. 60/x + 11 and √x + 11 are not, because the letter stands under a line or under a root. 6^(x) is not one either.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: The numbers can be anything",
+      "text": "0.25x² − √7 is a polynomial. Only the **letters** must have exponents 0, 1, 2 and so on.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Combine first",
+      "text": "25x⁴ + 30x − 25x⁴ + 1. The terms with x⁴ add up to 0. What is left is 30x + 1, a linear binomial.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Two letters",
+      "text": "In 30a⁴b⁷, the degree is 4 + 7 = 11. In 30a⁴b⁷ − 90a¹⁰, the degrees are 11 and 10. So the polynomial has the degree 11.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: The letter is in two exponents",
+      "text": "For which k does 20a^(k)b⁹ + 30a²b^(k + 11) have the degree 30?\n1. The first term has the degree k + 9.\n2. The second one has the degree 2 + k + 11 = k + 13.\n3. k + 13 is greater, whatever k is. So k + 13 = 30.\n4. k = 17. Check: the degrees are 26 and 30.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The first term is not always the one with the highest exponent.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Write the degree of each term below it. Take the greatest number.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Degree: highest sum of exponents in one term.\n- Name: degree and number of terms.",
+      "kind": "sum"
     }
   ],
   "sets": [
