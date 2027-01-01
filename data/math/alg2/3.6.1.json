@@ -1,0 +1,195 @@
+{
+  "id": "alg2-3.6.1",
+  "number": "3.6.1",
+  "name": "Rational root theorem",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Where to look for zeros",
+      "text": "How do you find the first zero of a cubic? The **rational root theorem** gives you a list. If all coefficients are whole numbers, every zero that is a whole number or a fraction has this form:\n- The number above the line divides the last number of f(x).\n- The number below the line divides the leading coefficient.\n- It can be positive or negative."
+    },
+    {
+      "heading": "Example 1: Write the list",
+      "text": "f(x) = 2x³ + 30x² + 40x − 25. Above the line: 1, 5 or 25. Below the line: 1 or 2. So the list is ±1, ±5, ±25, ±1/2, ±5/2, ±25/2. Those are 12 numbers.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Test the list",
+      "text": "f(x) = x³ − 700x + 6,000. 10 divides 6,000, and f(10) = 1,000 − 7,000 + 6,000 = 0. So 10 is a zero.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Go on",
+      "text": "Divide f(x) from Example 2 by (x − 10): x² + 10x − 600 = (x − 20)(x + 30). So the zeros are −30, 10 and 20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A fraction",
+      "text": "f(x) = 2x³ + 39x² + 80x − 50. Test 1/2 with synthetic division: the last row is 2, 40, 100, 0. So 1/2 is a zero, and (2x − 1) is a factor.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Save time",
+      "text": "If all coefficients are positive, no positive number can be a zero. So test only the negative ones. Begin with small numbers like 1, −1, 2 and −2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: All three zeros",
+      "text": "f(x) = 2x³ − 25x² − 200x + 2,500. f(10) = 0. Divide by (x − 10): 2x² − 5x − 250. That is (2x − 25)(x + 10). The zeros are −10, 10 and 25/2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Not on the list",
+      "text": "What is the greatest zero of f(x) = x³ − 50x² + 750x − 3,500?\n1. Test the list: f(10) = 0.\n2. Divide by (x − 10): x² − 40x + 350.\n3. The quadratic formula gives 20 ± 5√2. These zeros have a root, so they are not on the list.\n4. The greatest zero is 20 + 5√2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The list shows only what is possible. Most numbers on it are no zeros. You must test them.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Is the number above the line from the last number, and the number below it from the first one?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Last number above, first number below.\n- After one zero, divide. Then solve the quadratic.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "f(x) = 2x³ − 8x² + 9x + 7. Which number is possible as a zero by the rational root theorem?",
+          "answer": "−1/2",
+          "wrong": [
+            {
+              "option": "−1/7",
+              "text": "The number above the line must divide 7, and the number below it must divide 2. Above the line stands a number that divides 7, below it one that divides 2. 1/2 fits, with + or −."
+            },
+            {
+              "option": "−2/7",
+              "text": "The number above the line must divide 7, and the number below it must divide 2. Above the line stands a number that divides 7, below it one that divides 2. 1/2 fits, with + or −."
+            },
+            {
+              "option": "−7/4",
+              "text": "The number above the line must divide 7, and the number below it must divide 2. Above the line stands a number that divides 7, below it one that divides 2. 1/2 fits, with + or −."
+            }
+          ],
+          "right": "−1/2. Above the line stands a number that divides 7, below it one that divides 2. 1/2 fits, with + or −."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "f(x) = 5x³ + 8x² + 8x + 16. How many possible zeros are on the list of the rational root theorem? Count positive and negative ones.",
+          "answer": "20",
+          "wrong": [
+            {
+              "option": "3",
+              "text": "That is the greatest possible number of zeros, not the length of the list. The list is ±1/5, ±2/5, ±4/5, ±1, ±8/5, ±2, ±16/5, ±4, ±8, ±16. Those are 10 numbers with + and 10 with −: 20."
+            },
+            {
+              "option": "10",
+              "text": "The fractions with 5 below the line belong to the list, too. The list is ±1/5, ±2/5, ±4/5, ±1, ±8/5, ±2, ±16/5, ±4, ±8, ±16. Those are 10 numbers with + and 10 with −: 20."
+            },
+            {
+              "option": "19",
+              "text": "That is 1 too little: check your work. The list is ±1/5, ±2/5, ±4/5, ±1, ±8/5, ±2, ±16/5, ±4, ±8, ±16. Those are 10 numbers with + and 10 with −: 20."
+            }
+          ],
+          "right": "20. The list is ±1/5, ±2/5, ±4/5, ±1, ±8/5, ±2, ±16/5, ±4, ±8, ±16. Those are 10 numbers with + and 10 with −: 20."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "f(x) = x³ − 3x² − 16x − 12. Which of these numbers is a zero of f?",
+          "answer": "6",
+          "wrong": [
+            {
+              "option": "−4",
+              "text": "Here f(−4) = −60, not 0. Test the numbers that divide 12. f(6) = 0."
+            },
+            {
+              "option": "2",
+              "text": "Here f(2) = −48, not 0. Test the numbers that divide 12. f(6) = 0."
+            },
+            {
+              "option": "1",
+              "text": "Here f(1) = −30, not 0. Test the numbers that divide 12. f(6) = 0."
+            }
+          ],
+          "right": "6. Test the numbers that divide 12. f(6) = 0."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "f(x) = 3x³ + 11x² + 2x − 2. Test the numbers. Which one is a zero of f?",
+          "answer": "1/3",
+          "wrong": [
+            {
+              "option": "2/3",
+              "text": "Here f(2/3) = 46/9, not 0. f(1/3) = 0. So (3x − 1) is a factor: f(x) = (3x − 1)(x² + 4x + 2)."
+            },
+            {
+              "option": "−2/3",
+              "text": "Here f(−2/3) = 2/3, not 0. f(1/3) = 0. So (3x − 1) is a factor: f(x) = (3x − 1)(x² + 4x + 2)."
+            },
+            {
+              "option": "−1/3",
+              "text": "Here f(−1/3) = −14/9, not 0. f(1/3) = 0. So (3x − 1) is a factor: f(x) = (3x − 1)(x² + 4x + 2)."
+            }
+          ],
+          "right": "1/3. f(1/3) = 0. So (3x − 1) is a factor: f(x) = (3x − 1)(x² + 4x + 2)."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "f(x) = x³ + x² − 10x + 8. Find all zeros of f.",
+          "answer": "−4, 1 and 2",
+          "wrong": [
+            {
+              "option": "−2, 1 and 4",
+              "text": "The product of the zeros must be −8, and each one must give 0. Test the numbers that divide 8: f(1) = 0. Divide by (x − 1): x² + 2x − 8. That is (x + 4)(x − 2)."
+            },
+            {
+              "option": "−4, −1 and 2",
+              "text": "Here f(−1) is not 0. Check each number. Test the numbers that divide 8: f(1) = 0. Divide by (x − 1): x² + 2x − 8. That is (x + 4)(x − 2)."
+            },
+            {
+              "option": "−2, −1 and 4",
+              "text": "Here f(−1) is not 0. Look at the signs. Test the numbers that divide 8: f(1) = 0. Divide by (x − 1): x² + 2x − 8. That is (x + 4)(x − 2)."
+            }
+          ],
+          "right": "−4, 1 and 2. Test the numbers that divide 8: f(1) = 0. Divide by (x − 1): x² + 2x − 8. That is (x + 4)(x − 2)."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "f(x) = 2x³ + 9x² − 8x − 15. What are all zeros of f?",
+          "answer": "−5, −1 and 3/2",
+          "wrong": [
+            {
+              "option": "−5, −1 and 3",
+              "text": "The factor (2x − 3) is 0 at x = 3/2. Test the numbers that divide 15: f(−5) = 0. Divide by (x + 5): 2x² − x − 3. That is (2x − 3)(x + 1)."
+            },
+            {
+              "option": "−5, −3/2 and −1",
+              "text": "Here f(−3/2) is not 0. Check the sign of the fraction. Test the numbers that divide 15: f(−5) = 0. Divide by (x + 5): 2x² − x − 3. That is (2x − 3)(x + 1)."
+            },
+            {
+              "option": "1, 3/2 and 5",
+              "text": "Here f(5) is not 0. Check the signs of the whole zeros. Test the numbers that divide 15: f(−5) = 0. Divide by (x + 5): 2x² − x − 3. That is (2x − 3)(x + 1)."
+            }
+          ],
+          "right": "−5, −1 and 3/2. Test the numbers that divide 15: f(−5) = 0. Divide by (x + 5): 2x² − x − 3. That is (2x − 3)(x + 1)."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "id": "alg2-3.2.1",
+  "number": "3.2.1",
+  "name": "Add and subtract polynomials",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Like terms only",
+      "text": "**Like terms** have the same power of x, such as 20x³ and 40x³. To add polynomials, add the numbers in front of like terms. To subtract, change every sign of the second polynomial first. Then add.\n(f + g)(x) means f(x) + g(x), and (f − g)(x) means f(x) − g(x)."
+    },
+    {
+      "heading": "Example 1: Add",
+      "text": "f(x) = 20x³ + 30x − 50 and g(x) = 40x³ − 10x + 80. Then (f + g)(x) = 60x³ + 20x + 30.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A missing term",
+      "text": "f(x) = 20x³ + 70 and g(x) = 50x² + 10. f has no term with x², so count it as 0. The sum is 20x³ + 50x² + 80.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Subtract",
+      "text": "(50x² − 20x + 30) − (10x² − 60x + 90)\n1. Change all signs of the second polynomial: −10x² + 60x − 90.\n2. Add: 40x² + 40x − 60.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Multiples",
+      "text": "f(x) = 3x² + 20 and g(x) = 5x² − 40. What is 10f(x) − 2g(x)?\n1. 10f(x) = 30x² + 200.\n2. −2g(x) = −10x² + 80.\n3. Together: 20x² + 280.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Fractions",
+      "text": "(1/4)x² and (1/2)x² are like terms, too. 1/4 and 2/4 make 3/4, so the sum is (3/4)x².",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: The way back",
+      "text": "You subtract 20x² + 30 from a polynomial and get 50x² − 10. Go back and add: the polynomial is 70x² + 20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Make a term go away",
+      "text": "f(x) = 40x³ + 30x² + 20 and g(x) = 10x³ + 50x² − 60. The number k is chosen so that f(x) + k × g(x) has the degree 2.\n1. The terms with x³ must add up to 0: 40 + 10k = 0, so k = −4.\n2. −4g(x) = −40x³ − 200x² + 240.\n3. Add f(x): −170x² + 260.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A minus sign in front of parentheses belongs to every term in them, not only to the first one.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put x = 1 into the polynomials. Do the values fit your answer?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Add only terms with the same exponent. The exponents stay.\n- To subtract, change every sign of the second polynomial.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "f(x) = x³ − 11x² + 7 and g(x) = −6x³ + 7x + 5. What is (f + g)(x)?",
+          "answer": "−5x³ − 11x² + 7x + 12",
+          "wrong": [
+            {
+              "option": "7x³ − 11x² − 7x + 2",
+              "text": "That is the difference. Here you add. Add the numbers of terms with the same exponent. A term that is missing counts as 0."
+            },
+            {
+              "option": "−5x³ + 11x² + 7x + 12",
+              "text": "Check the sign of the term with x². Add the numbers of terms with the same exponent. A term that is missing counts as 0."
+            },
+            {
+              "option": "−5x³ − 11x² + 7x + 2",
+              "text": "Check the numbers without x. Add the numbers of terms with the same exponent. A term that is missing counts as 0."
+            }
+          ],
+          "right": "−5x³ − 11x² + 7x + 12. Add the numbers of terms with the same exponent. A term that is missing counts as 0."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "f(x) = −5x³ + 6x² − 8x + 5 and g(x) = x³ + 5x² + 8x + 9. What is (f − g)(x)?",
+          "answer": "−6x³ + x² − 16x − 4",
+          "wrong": [
+            {
+              "option": "−4x³ + 11x² + 14",
+              "text": "That is the sum. Here you subtract. Change every sign of g(x), then add the terms with the same exponent."
+            },
+            {
+              "option": "6x³ − x² + 16x + 4",
+              "text": "That is g(x) − f(x). The order counts. Change every sign of g(x), then add the terms with the same exponent."
+            },
+            {
+              "option": "−6x³ + 11x² + 14",
+              "text": "The minus sign belongs to every term of g(x), not only to the first one. Change every sign of g(x), then add the terms with the same exponent."
+            }
+          ],
+          "right": "−6x³ + x² − 16x − 4. Change every sign of g(x), then add the terms with the same exponent."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "f(x) = x³ − x² − 5x − 5 and g(x) = −4x³ + 6x + 1. What is 5f(x) − 3g(x)?",
+          "answer": "17x³ − 5x² − 43x − 28",
+          "wrong": [
+            {
+              "option": "5x³ − x² − 11x − 6",
+              "text": "The factors 5 and 3 are missing. 5f(x) = 5x³ − 5x² − 25x − 25 and −3g(x) = 12x³ − 18x − 3. Then add terms with the same exponent."
+            },
+            {
+              "option": "17x³ − x² − 11x − 6",
+              "text": "Multiply every term by the number in front, not only the first one. 5f(x) = 5x³ − 5x² − 25x − 25 and −3g(x) = 12x³ − 18x − 3. Then add terms with the same exponent."
+            },
+            {
+              "option": "−7x³ − 5x² − 7x − 22",
+              "text": "Subtract 3g(x), do not add it. 5f(x) = 5x³ − 5x² − 25x − 25 and −3g(x) = 12x³ − 18x − 3. Then add terms with the same exponent."
+            }
+          ],
+          "right": "17x³ − 5x² − 43x − 28. 5f(x) = 5x³ − 5x² − 25x − 25 and −3g(x) = 12x³ − 18x − 3. Then add terms with the same exponent."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "You subtract −5x³ − 2x² − 2x − 3 from a polynomial and get x⁴ − 2x³ + 6x − 9. Which polynomial is it?",
+          "answer": "x⁴ − 7x³ − 2x² + 4x − 12",
+          "wrong": [
+            {
+              "option": "x⁴ + 3x³ + 2x² + 8x − 6",
+              "text": "Go back from the difference: add what was subtracted. Add both polynomials that you know: that is the way back."
+            },
+            {
+              "option": "x⁴ − 7x³ + 2x² + 8x − 6",
+              "text": "The sign counts for every term, not only for the first one. Add both polynomials that you know: that is the way back."
+            },
+            {
+              "option": "−x⁴ − 3x³ − 2x² − 8x + 6",
+              "text": "Look at the signs: this polynomial does not fit. Add both polynomials that you know: that is the way back."
+            }
+          ],
+          "right": "x⁴ − 7x³ − 2x² + 4x − 12. Add both polynomials that you know: that is the way back."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "f(x) = (−5/4)x² + 9x − 3/4 and g(x) = (−5/4)x² − 6x + 3/2. Find f(x) + g(x).",
+          "answer": "(−5/2)x² + 3x + 3/4",
+          "wrong": [
+            {
+              "option": "(−5/4)x² + 3x + 3/4",
+              "text": "Add only the numbers above the line. The number below the line stays. The numbers in front of x² add up to −5/2, those in front of x to 3, and the last ones to 3/4."
+            },
+            {
+              "option": "15x − 9/4",
+              "text": "That is the difference. Here you add. The numbers in front of x² add up to −5/2, those in front of x to 3, and the last ones to 3/4."
+            },
+            {
+              "option": "(−5/2)x² − 3x + 3/4",
+              "text": "Check the sign of the middle term. The numbers in front of x² add up to −5/2, those in front of x to 3, and the last ones to 3/4."
+            }
+          ],
+          "right": "(−5/2)x² + 3x + 3/4. The numbers in front of x² add up to −5/2, those in front of x to 3, and the last ones to 3/4."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "f(x) = x³ − 9x² − 6x − 7 and (f + g)(x) = x³ + 6x² + x + 6. Find g(−3).",
+          "answer": "127",
+          "wrong": [
+            {
+              "option": "−97",
+              "text": "That is f(−3). (f + g)(−3) = 30 and f(−3) = −97. So g(−3) = 30 − (−97) = 127."
+            },
+            {
+              "option": "−67",
+              "text": "Here f(−3) is a part of the sum, so subtract it. (f + g)(−3) = 30 and f(−3) = −97. So g(−3) = 30 − (−97) = 127."
+            },
+            {
+              "option": "169",
+              "text": "That is the value at x = 3. (f + g)(−3) = 30 and f(−3) = −97. So g(−3) = 30 − (−97) = 127."
+            }
+          ],
+          "right": "127. (f + g)(−3) = 30 and f(−3) = −97. So g(−3) = 30 − (−97) = 127."
+        }
+      ]
+    }
+  ]
+}

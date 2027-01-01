@@ -1,0 +1,195 @@
+{
+  "id": "alg2-3.6.3",
+  "number": "3.6.3",
+  "name": "Conjugate root theorems",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Zeros that come in pairs",
+      "text": "Two numbers that differ only in one sign are **conjugates**: 20 + √30 and 20 − √30, or 30 + 40i and 30 − 40i.\n- If all coefficients are **rational**, that is whole numbers or fractions, zeros with a square root come in pairs.\n- If all coefficients are real, zeros with i come in pairs."
+    },
+    {
+      "heading": "Example 1: With a square root",
+      "text": "A polynomial function with rational coefficients has the zero 20 + √30. Then 20 − √30 is a zero, too.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: With i",
+      "text": "A polynomial function with real coefficients has the zero 30 − 40i. Then 30 + 40i is a zero, too. The real part 30 keeps its sign.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The least degree",
+      "text": "The zeros are 50, 20 + √3 and 10i. The number 50 has no partner. The other two have one each. So there are at least 5 zeros, and the least degree is 5.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: The factor of a pair",
+      "text": "20 ± √30 has the sum 40 and the product 400 − 30 = 370. So the pair gives the factor x² − 40x + 370. In front of x stands the opposite of the sum.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Find f(0)",
+      "text": "f has the degree 3, real coefficients and the leading coefficient 3. Two zeros are 10 and 20 + 10i.\n1. The third zero is 20 − 10i. The pair has the sum 40 and the product 400 + 100 = 500.\n2. f(x) = 3(x − 10)(x² − 40x + 500).\n3. f(0) = 3 × (−10) × 500 = −15,000.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: The third zero",
+      "text": "f(x) = x³ − 50x² + 770x − 3,700 has the zero 20 + √30. The pair gives the factor x² − 40x + 370. Divide by it: x − 10 is left. So 10 is the third zero.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: A root and an i",
+      "text": "f has rational coefficients, the degree 4 and the leading coefficient 2. Two zeros are 20 + √30 and 10 + 30i. What is the number without x?\n1. The pair with the root has the product 370.\n2. The pair with i has the product 100 + 900 = 1,000.\n3. f(0) = 2 × 370 × 1,000 = 740,000.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The product of 20 ± √30 has a minus sign: 400 − 30. The product of 20 ± 10i has a plus sign: 400 + 100.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Does each zero with a root or with i have its partner?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Only the sign of the root or of the part with i changes.\n- A pair gives a factor with x².",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "A polynomial function with rational coefficients has the zero −3 + √6. Which number is certainly a zero, too?",
+          "answer": "−3 − √6",
+          "wrong": [
+            {
+              "option": "3 − √6",
+              "text": "Only the sign in front of the root changes. The whole number keeps its sign. With rational coefficients, zeros with a square root come in pairs: −3 ± √6."
+            },
+            {
+              "option": "−3 − i√6",
+              "text": "The root stays. No i comes in. With rational coefficients, zeros with a square root come in pairs: −3 ± √6."
+            },
+            {
+              "option": "√6",
+              "text": "The conjugate keeps the whole number, too. With rational coefficients, zeros with a square root come in pairs: −3 ± √6."
+            }
+          ],
+          "right": "−3 − √6. With rational coefficients, zeros with a square root come in pairs: −3 ± √6."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "A polynomial function with rational coefficients has the zeros 6 and 4 + √10. What is its least possible degree?",
+          "answer": "3",
+          "wrong": [
+            {
+              "option": "4",
+              "text": "Count again: a whole number has no partner, the others have one. 6 counts once. The zeros with a square root or with i come in pairs. That makes 3 zeros, so the degree is at least 3."
+            },
+            {
+              "option": "5",
+              "text": "That is 2 too much: check your work. 6 counts once. The zeros with a square root or with i come in pairs. That makes 3 zeros, so the degree is at least 3."
+            },
+            {
+              "option": "6",
+              "text": "That is 3 too much: check your work. 6 counts once. The zeros with a square root or with i come in pairs. That makes 3 zeros, so the degree is at least 3."
+            }
+          ],
+          "right": "3. 6 counts once. The zeros with a square root or with i come in pairs. That makes 3 zeros, so the degree is at least 3."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "A quadratic function with rational coefficients starts with x² and has the zero 8 − √10. What is f(x)?",
+          "answer": "x² − 16x + 54",
+          "wrong": [
+            {
+              "option": "x² − 8x + 54",
+              "text": "The sum of both zeros is twice 8. The zeros are 8 ± √10. Their sum is 16, and their product is 64 − 10 = 54."
+            },
+            {
+              "option": "x² − 16x + 74",
+              "text": "The product is 64 − 10, with a minus sign. The zeros are 8 ± √10. Their sum is 16, and their product is 64 − 10 = 54."
+            },
+            {
+              "option": "x² − 16x − 36",
+              "text": "The square of √10 is 10. The zeros are 8 ± √10. Their sum is 16, and their product is 64 − 10 = 54."
+            }
+          ],
+          "right": "x² − 16x + 54. The zeros are 8 ± √10. Their sum is 16, and their product is 64 − 10 = 54."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "f is a polynomial function with real coefficients and the degree 3. Its leading coefficient is 1, and two of its zeros are −1 and 1 + 6i. Find f(0).",
+          "answer": "37",
+          "wrong": [
+            {
+              "option": "−35",
+              "text": "(1 + 6i)(1 − 6i) = 1 + 36, with a plus sign. The third zero is 1 − 6i. f(x) = (x + 1)(x² − 2x + 37), so f(0) = 1 × 1 × 37 = 37."
+            },
+            {
+              "option": "−37",
+              "text": "Here f(0) is 1 × 1 × 37. Look at the sign of 1. The third zero is 1 − 6i. f(x) = (x + 1)(x² − 2x + 37), so f(0) = 1 × 1 × 37 = 37."
+            },
+            {
+              "option": "1",
+              "text": "The pair of zeros with i gives a factor, too. The third zero is 1 − 6i. f(x) = (x + 1)(x² − 2x + 37), so f(0) = 1 × 1 × 37 = 37."
+            }
+          ],
+          "right": "37. The third zero is 1 − 6i. f(x) = (x + 1)(x² − 2x + 37), so f(0) = 1 × 1 × 37 = 37."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "f is a polynomial function with rational coefficients and the degree 3. It starts with x³ and has the zeros −2 and 4 + √2. What is f(x) in standard form?",
+          "answer": "x³ − 6x² − 2x + 28",
+          "wrong": [
+            {
+              "option": "x³ + 10x² + 30x + 28",
+              "text": "The pair gives the factor x² − 8x + 14. Look at its middle term. The third zero is 4 − √2. The pair gives x² − 8x + 14. Multiply it by (x + 2)."
+            },
+            {
+              "option": "x³ − 2x² + 6x + 28",
+              "text": "The sum of the pair is twice 4. The third zero is 4 − √2. The pair gives x² − 8x + 14. Multiply it by (x + 2)."
+            },
+            {
+              "option": "x³ − 6x² + 2x + 36",
+              "text": "The product of the pair is 16 − 2. The third zero is 4 − √2. The pair gives x² − 8x + 14. Multiply it by (x + 2)."
+            }
+          ],
+          "right": "x³ − 6x² − 2x + 28. The third zero is 4 − √2. The pair gives x² − 8x + 14. Multiply it by (x + 2)."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "f(x) = x³ + 5x² − 4x − 30 has the zero −1 + √11. One zero of f is a whole number. Which one is it?",
+          "answer": "−3",
+          "wrong": [
+            {
+              "option": "3",
+              "text": "The number is right, but its sign is wrong. The conjugate −1 − √11 is a zero, too. The pair gives the factor x² + 2x − 10. Divide f(x) by it: (x + 3) is left."
+            },
+            {
+              "option": "−2",
+              "text": "That is the sum of the pair. The conjugate −1 − √11 is a zero, too. The pair gives the factor x² + 2x − 10. Divide f(x) by it: (x + 3) is left."
+            },
+            {
+              "option": "30",
+              "text": "That is the product of all three zeros. Divide it by the product of the pair, −10. The conjugate −1 − √11 is a zero, too. The pair gives the factor x² + 2x − 10. Divide f(x) by it: (x + 3) is left."
+            }
+          ],
+          "right": "−3. The conjugate −1 − √11 is a zero, too. The pair gives the factor x² + 2x − 10. Divide f(x) by it: (x + 3) is left."
+        }
+      ]
+    }
+  ]
+}

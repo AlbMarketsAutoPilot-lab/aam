@@ -1,0 +1,291 @@
+{
+  "id": "alg2-3.4.2",
+  "number": "3.4.2",
+  "name": "Divide polynomials using synthetic division",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "A short way to divide",
+      "text": "**Synthetic division** is a short way to divide by (x − c). You write only the numbers:\n1. Write c on the left and the coefficients in the first row.\n2. Bring the first number down.\n3. Multiply it by c, write the product in the next column and add.\n4. Go on to the end.\nThe last row has the numbers of the quotient. Its last number is the remainder."
+    },
+    {
+      "heading": "Example 1: See it",
+      "text": "(2x³ − 50x² + 230x − 550) ÷ (x − 20). Bring 2 down. 2 × 20 = 40, and −50 + 40 = −10. Then −200 and 230 make 30. Then 600 and −550 make 50. The quotient is 2x² − 10x + 30, and the remainder is 50.",
+      "kind": "example",
+      "pic": {
+        "kind": "synd",
+        "c": "20",
+        "rows": [
+          [
+            "2",
+            "−50",
+            "230",
+            "−550"
+          ],
+          [
+            "",
+            "40",
+            "−200",
+            "600"
+          ],
+          [
+            "2",
+            "−10",
+            "30",
+            "50"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: The number on the left",
+      "text": "(x + 30) is 0 at x = −30. So −30 stands on the left. For (x − 30), it is 30.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Missing terms",
+      "text": "5x⁴ − 100x + 20 has no terms with x³ and x². Write a 0 for each: 5, 0, 0, −100, 20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Read the last row",
+      "text": "The last row is 3, 20, −40, 90. There are three numbers before the remainder, so the quotient begins with x²: 3x² + 20x − 40. The remainder is 90.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Work it out",
+      "text": "(x³ + 8,000) ÷ (x + 20): −20 on the left, and 1, 0, 0, 8,000 in the first row. The last row is 1, −20, 400, 0. So the quotient is x² − 20x + 400.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: The way back",
+      "text": "The first row begins with 1, 50 and the last row with 1, 80. In the second column, 30 was added. That is 1 times the number on the left. So 30 stands on the left.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: A number in front of x",
+      "text": "Divide (4x² + 18x − 10) ÷ (2x − 1).\n1. (2x − 1) is 0 at x = 1/2. Write 1/2 on the left and 4, 18, −10 in the row.\n2. The last row is 4, 20, 0. So dividing by (x − 1/2) gives 4x + 20.\n3. (2x − 1) is twice (x − 1/2). So the quotient is only half as big: 2x + 10.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "In synthetic division, you add in each column. In long division, you subtract.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Is the degree of your quotient one less than the degree of the polynomial?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- (x − c): c on the left. (x + c): −c on the left.\n- A missing term gets a 0.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "You divide (2x³ + 2x² + 7) ÷ (x − 7) with synthetic division. How does it begin? The number on the left stands before the bar.",
+          "answer": "7 | 2, 2, 0, 7",
+          "wrong": [
+            {
+              "option": "−7 | 2, 2, 7",
+              "text": "Write a 0 for the missing term, and look at the sign on the left: (x − 7) is 0 at x = 7. (x − 7) is 0 at x = 7, so 7 stands on the left. The term with x is missing, so it gets a 0."
+            },
+            {
+              "option": "7 | 2, 2, 7",
+              "text": "The term with x is missing in the polynomial. Write a 0 for it. (x − 7) is 0 at x = 7, so 7 stands on the left. The term with x is missing, so it gets a 0."
+            },
+            {
+              "option": "−7 | 2, 2, 0, 7",
+              "text": "The divisor is (x − 7). It is 0 at x = 7. (x − 7) is 0 at x = 7, so 7 stands on the left. The term with x is missing, so it gets a 0."
+            }
+          ],
+          "right": "7 | 2, 2, 0, 7. (x − 7) is 0 at x = 7, so 7 stands on the left. The term with x is missing, so it gets a 0."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "The picture shows a synthetic division. Which number belongs in the place of the question mark?",
+          "answer": "9",
+          "wrong": [
+            {
+              "option": "−9",
+              "text": "The number is right, but its sign is wrong. Multiply the last sum by the number on the left: 3 × 3 = 9."
+            },
+            {
+              "option": "6",
+              "text": "Multiply by 3, do not add it. Multiply the last sum by the number on the left: 3 × 3 = 9."
+            },
+            {
+              "option": "3",
+              "text": "Multiply 3 by the number on the left, 3. Multiply the last sum by the number on the left: 3 × 3 = 9."
+            }
+          ],
+          "right": "9. Multiply the last sum by the number on the left: 3 × 3 = 9.",
+          "pic": {
+            "kind": "synd",
+            "c": "3",
+            "rows": [
+              [
+                "1",
+                "−2",
+                "0",
+                "−12"
+              ],
+              [
+                "",
+                "3",
+                "3",
+                "?"
+              ],
+              [
+                "1",
+                "1",
+                "3",
+                "−3"
+              ]
+            ]
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "The picture shows a finished synthetic division. What are the quotient and the remainder?",
+          "answer": "x² + 7x − 30, remainder 118",
+          "wrong": [
+            {
+              "option": "x² − 7x − 30, remainder 118",
+              "text": "Check the sign of the term with x. The last row has the numbers of the quotient, which begins with x². Its last number, 118, is the remainder."
+            },
+            {
+              "option": "x² + 7x − 30, remainder −118",
+              "text": "The remainder keeps its sign. The last row has the numbers of the quotient, which begins with x². Its last number, 118, is the remainder."
+            },
+            {
+              "option": "x + 7, remainder −30",
+              "text": "Only the last number of the row is the remainder. The last row has the numbers of the quotient, which begins with x². Its last number, 118, is the remainder."
+            }
+          ],
+          "right": "x² + 7x − 30, remainder 118. The last row has the numbers of the quotient, which begins with x². Its last number, 118, is the remainder.",
+          "pic": {
+            "kind": "synd",
+            "c": "−4",
+            "rows": [
+              [
+                "1",
+                "11",
+                "−2",
+                "−2"
+              ],
+              [
+                "",
+                "−4",
+                "−28",
+                "120"
+              ],
+              [
+                "1",
+                "7",
+                "−30",
+                "118"
+              ]
+            ]
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Use synthetic division. What do you get for (x³ − x² − 34x + 48) ÷ (x + 6)?",
+          "answer": "x² − 7x + 8",
+          "wrong": [
+            {
+              "option": "x³ − 7x² + 8x",
+              "text": "The quotient has the degree 2, one less than the polynomial. Write −6 on the left and 1, −1, −34, 48 in the first row. The last row is 1, −7, 8, 0."
+            },
+            {
+              "option": "x² + 5x − 76",
+              "text": "Add the numbers in each column, do not subtract them. Write −6 on the left and 1, −1, −34, 48 in the first row. The last row is 1, −7, 8, 0."
+            },
+            {
+              "option": "x² + 5x − 4",
+              "text": "(x + 6) is 0 at x = −6. So −6 stands on the left, not 6. Write −6 on the left and 1, −1, −34, 48 in the first row. The last row is 1, −7, 8, 0."
+            }
+          ],
+          "right": "x² − 7x + 8. Write −6 on the left and 1, −1, −34, 48 in the first row. The last row is 1, −7, 8, 0."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Use synthetic division. What is the quotient of (x⁴ − 256) ÷ (x − 4)?",
+          "answer": "x³ + 4x² + 16x + 64",
+          "wrong": [
+            {
+              "option": "1",
+              "text": "Write a 0 for every missing term. The first row is 1, 0, 0, 0, −256, with a 0 for each missing term. The last row is 1, 4, 16, 64, 0."
+            },
+            {
+              "option": "x⁴ + 4x³ + 16x² + 64x",
+              "text": "The quotient has the degree 3, one less than the polynomial. The first row is 1, 0, 0, 0, −256, with a 0 for each missing term. The last row is 1, 4, 16, 64, 0."
+            },
+            {
+              "option": "x³ − 4x² + 16x − 64",
+              "text": "(x − 4) is 0 at x = 4. So 4 stands on the left. The first row is 1, 0, 0, 0, −256, with a 0 for each missing term. The last row is 1, 4, 16, 64, 0."
+            }
+          ],
+          "right": "x³ + 4x² + 16x + 64. The first row is 1, 0, 0, 0, −256, with a 0 for each missing term. The last row is 1, 4, 16, 64, 0."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "In this synthetic division, the number on the left and the second row are missing. What is the number on the left?",
+          "answer": "2",
+          "wrong": [
+            {
+              "option": "0",
+              "text": "Subtract: 1 − (−1). In the second column, 1 − (−1) = 2 was added. That is 1 times the number on the left, so it is 2 ÷ 1 = 2."
+            },
+            {
+              "option": "1",
+              "text": "That is the first number of both rows. In the second column, 1 − (−1) = 2 was added. That is 1 times the number on the left, so it is 2 ÷ 1 = 2."
+            },
+            {
+              "option": "−2",
+              "text": "The number is right, but its sign is wrong. In the second column, 1 − (−1) = 2 was added. That is 1 times the number on the left, so it is 2 ÷ 1 = 2."
+            }
+          ],
+          "right": "2. In the second column, 1 − (−1) = 2 was added. That is 1 times the number on the left, so it is 2 ÷ 1 = 2.",
+          "pic": {
+            "kind": "synd",
+            "c": "?",
+            "rows": [
+              [
+                "1",
+                "−1",
+                "−10",
+                "−1"
+              ],
+              [
+                "",
+                "?",
+                "?",
+                "?"
+              ],
+              [
+                "1",
+                "1",
+                "−8",
+                "−17"
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

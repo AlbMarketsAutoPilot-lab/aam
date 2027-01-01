@@ -60,3 +60,31 @@ export function agrid(p: AGrid): string {
   });
   return card([-sw - 4, -32, W, y], `An area model. Lengths above: ${p.tops.map(nm).join(", ")}. Lengths on the left: ${p.sides.map(nm).join(", ")}. Areas: ${p.parts.map((r) => r.map(nm).join(", ")).join("; ")}.`, s + late);
 }
+
+/** Algebra 2: synthetic division: `c` on the left, and under each other the numbers, the products and the sums */
+export type Synd = { kind: "synd"; c: string; rows: string[][] };
+/** long division: the divisor, the quotient so far, the polynomial, and rows that begin at the column `at`; `line`: a line under it */
+export type LDiv = { kind: "ldiv"; d: string; q: string[]; p: string[]; rows: { at: number; c: string[]; line?: true }[] };
+/** the rows of Pascal's triangle */
+export type Pasc = { kind: "pasc"; rows: string[][] };
+const wd = (t: string) => [...t].reduce((a, c) => a + (/[⁰¹²³⁴⁵⁶⁷⁸⁹]/.test(c) ? 7 : c === " " ? 6 : 12), 0);
+export function synd(p: Synd): string {
+  const w = Math.max(50, ...p.rows.flat().map((t) => wd(t) + 18)), h = 40, n = p.rows[0].length, W = n * w, cw = wd(p.c) + 22; let s = "";
+  const at = (i: number) => i * w + w / 2;
+  s += `<rect x="${f1((n - 1) * w + 3)}" y="${2 * h + 5}" width="${w - 6}" height="${h - 4}" rx="6" fill="#f6dfb5" ${S2}/><path d="M0 -4V${2 * h}H${W}" fill="none" stroke="${INK}" stroke-width="2.6" stroke-linecap="round"/>`;
+  p.rows.forEach((r, j) => r.forEach((t, i) => { if (t) s += mark(at(i), j * h + 25 + (j === 2 ? 5 : 0), t, "middle"); })); s += mark(-12, 25, p.c, "end");
+  const nm = (t: string) => (t === "?" ? "unknown" : t || "empty"); return card([-cw - 4, -10, W + 6, 3 * h + 8], `Synthetic division with ${nm(p.c)}. First row: ${p.rows[0].map(nm).join(", ")}. Second row: ${p.rows[1].map(nm).join(", ")}. Last row: ${p.rows[2].map(nm).join(", ")}.`, s);
+}
+export function ldiv(p: LDiv): string {
+  const n = p.p.length, off = p.rows[0].c.length - 1, w = p.p.map((t, i) => Math.max(wd(t), ...p.rows.map((r) => wd(r.c[i - r.at] ?? "")), wd(p.q[i - off] ?? "")) + 12), X0 = [0]; w.forEach((v, i) => X0.push(X0[i] + v)); const h = 32; let s = "", y = 0;
+  const cell = (i: number, yy: number, t: string) => { if (t) s += mark(X0[i + 1] - 4, yy, t, "end"); };
+  p.q.forEach((t, i) => cell(off + i, -12, t));
+  s += `<path d="M-6 ${h - 4}q9 -16 0 -34H${X0[n] + 4}" fill="none" stroke="${INK}" stroke-width="2.6" stroke-linecap="round"/>` + mark(-14, 22, p.d, "end"); p.p.forEach((t, i) => cell(i, 22, t)); y = h;
+  for (const r of p.rows) { r.c.forEach((t, j) => cell(r.at + j, y + 22, t)); y += h; if (r.line) s += `<path d="M${X0[r.at] + 2} ${y - 2}H${X0[r.at + r.c.length]}" stroke="${INK}" stroke-width="2.2"/>`; }
+  return card([-wd(p.d) - 22, -36, X0[n] + 12, y + 4], `Long division of ${p.p.join(" ")} by ${p.d}. Quotient so far: ${p.q.join(" ")}. Rows: ${p.rows.map((r) => r.c.map((t) => (t === "?" ? "unknown" : t)).join(" ")).join("; ")}.`, s);
+}
+export function pasc(p: Pasc): string {
+  const n = p.rows.length, w = Math.max(40, ...p.rows.flat().map((t) => wd(t) + 14)), h = 34; let s = "";
+  p.rows.forEach((r, i) => r.forEach((t, k) => { const x = (k - i / 2) * w; s += `<rect x="${f1(x - w / 2 + 2)}" y="${i * h}" width="${w - 4}" height="${h - 5}" rx="7" fill="${t === "?" ? "#fffaf0" : ["#a4cbec", "#b9dfae"][i % 2]}" ${S2}/>` + mark(x, i * h + 22, t, "middle"); }));
+  return card([-(n * w) / 2 - 4, -5, (n * w) / 2 + 4, n * h + 2], `Pascal's triangle. ${p.rows.map((r, i) => `Row ${i}: ${r.map((t) => (t === "?" ? "unknown" : t)).join(", ")}`).join(". ")}.`, s);
+}

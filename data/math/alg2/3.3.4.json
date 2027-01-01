@@ -1,0 +1,290 @@
+{
+  "id": "alg2-3.3.4",
+  "number": "3.3.4",
+  "name": "Pascal's triangle",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "A triangle of numbers",
+      "text": "Pascal's triangle begins with 1 at the top. Each row begins and ends with 1. Every other number is the sum of the two numbers above it.\nWe call a row by its beginning: the row 1, 4, 6, 4, 1 is the row that begins with 1, 4. It has five numbers, one more than its second number."
+    },
+    {
+      "heading": "Example 1: See it",
+      "text": "In the last row, 10 stands below 4 and 6. The next row would begin with 1, 6 and then 15, because 5 and 10 make 15.",
+      "kind": "example",
+      "pic": {
+        "kind": "pasc",
+        "rows": [
+          [
+            "1"
+          ],
+          [
+            "1",
+            "1"
+          ],
+          [
+            "1",
+            "2",
+            "1"
+          ],
+          [
+            "1",
+            "3",
+            "3",
+            "1"
+          ],
+          [
+            "1",
+            "4",
+            "6",
+            "4",
+            "1"
+          ],
+          [
+            "1",
+            "5",
+            "10",
+            "10",
+            "5",
+            "1"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: From row to row",
+      "text": "A row begins with 1, 20, 190, 1,140. The next row begins with 1, then 21, 210 and 1,330. Each number is the sum of two neighbors.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The sum of a row",
+      "text": "The sums are 1, 2, 4, 8, 16 and so on. They double from row to row. So the row that begins with 1, 20 has the sum 2²⁰, which is 1,048,576.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Left and right",
+      "text": "Each row is the same from both sides. The row that begins with 1, 30 has 31 numbers. Its third number is 435. The third number from the right is 435, too. It has the place 29.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Two rows down",
+      "text": "Three neighbors are 190, 1,140 and 4,845. What stands two rows below 1,140?\n1. The next row has 190 + 1,140 = 1,330 and 1,140 + 4,845 = 5,985.\n2. Below them stands 1,330 + 5,985 = 7,315.\nThe middle number counts twice.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Along a diagonal",
+      "text": "The second numbers of the rows are 1, 2, 3, 4 and so on. Add them from 1 to 20. The sum is the third number of the next row, which begins with 1, 21: it is 210. Sums along a diagonal always stand one row lower and one place further.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Find the row first",
+      "text": "The third number of a row is 190. What is the sum of the row?\n1. Third numbers are sums: 1, 3, 6, 10 and so on. Add 1, 2, 3 up to 19, and you get 190.\n2. The third number of the row that begins with 1, 20 is the sum up to 19. So that is the row.\n3. Its sum is 2²⁰.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A row that begins with 1, 20 has 21 numbers, not 20.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Is your row the same from the left and from the right?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Add the two numbers above.\n- The row that begins with 1, n has the sum 2ⁿ.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "This is Pascal's triangle. Which number is missing?",
+          "answer": "6",
+          "wrong": [
+            {
+              "option": "4",
+              "text": "That is another number of this row. Add the two numbers above it: 3 + 3 = 6."
+            },
+            {
+              "option": "3",
+              "text": "That is only one of the two numbers above it. Add both. Add the two numbers above it: 3 + 3 = 6."
+            },
+            {
+              "option": "9",
+              "text": "Add the two numbers above it, do not multiply. Add the two numbers above it: 3 + 3 = 6."
+            }
+          ],
+          "right": "6. Add the two numbers above it: 3 + 3 = 6.",
+          "pic": {
+            "kind": "pasc",
+            "rows": [
+              [
+                "1"
+              ],
+              [
+                "1",
+                "1"
+              ],
+              [
+                "1",
+                "2",
+                "1"
+              ],
+              [
+                "1",
+                "3",
+                "3",
+                "1"
+              ],
+              [
+                "1",
+                "4",
+                "?",
+                "4",
+                "1"
+              ],
+              [
+                "1",
+                "5",
+                "10",
+                "10",
+                "5",
+                "1"
+              ],
+              [
+                "1",
+                "6",
+                "15",
+                "20",
+                "15",
+                "6",
+                "1"
+              ],
+              [
+                "1",
+                "7",
+                "21",
+                "35",
+                "35",
+                "21",
+                "7",
+                "1"
+              ]
+            ]
+          }
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "A row of Pascal's triangle begins with 1, 10, 45, 120. What is the third number of the next row?",
+          "answer": "55",
+          "wrong": [
+            {
+              "option": "11",
+              "text": "That is the second number of the next row. It stands below the second and the third number of this row: 10 + 45 = 55."
+            },
+            {
+              "option": "165",
+              "text": "That is the fourth number of the next row. It also begins with 1. It stands below the second and the third number of this row: 10 + 45 = 55."
+            },
+            {
+              "option": "90",
+              "text": "Add two different neighbors of the row. It stands below the second and the third number of this row: 10 + 45 = 55."
+            }
+          ],
+          "right": "55. It stands below the second and the third number of this row: 10 + 45 = 55."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "All the numbers of a row of Pascal's triangle add up to 64. Which number is the second one in this row?",
+          "answer": "6",
+          "wrong": [
+            {
+              "option": "7",
+              "text": "That is how many numbers the row has. 64 = 2⁶. The row with this sum begins with 1, 6."
+            },
+            {
+              "option": "32",
+              "text": "The sum is a power of 2. Which power is it? 64 = 2⁶. The row with this sum begins with 1, 6."
+            },
+            {
+              "option": "8",
+              "text": "2⁸ is already 256. 64 = 2⁶. The row with this sum begins with 1, 6."
+            }
+          ],
+          "right": "6. 64 = 2⁶. The row with this sum begins with 1, 6."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "In the row that begins with 1, 8, there are 9 numbers. The second one is 8. At which other place in the row does 8 stand? Count from the left.",
+          "answer": "8",
+          "wrong": [
+            {
+              "option": "7",
+              "text": "The row has 9 numbers, not 8. The row is the same from both sides. The second place from the right is place number 9 − 1 = 8."
+            },
+            {
+              "option": "2",
+              "text": "That is the place that you know. Look at the other half of the row. The row is the same from both sides. The second place from the right is place number 9 − 1 = 8."
+            },
+            {
+              "option": "4",
+              "text": "The row is the same from both sides. Count from its end. The second place from the right is place number 9 − 1 = 8."
+            }
+          ],
+          "right": "8. The row is the same from both sides. The second place from the right is place number 9 − 1 = 8."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Three neighbors in a row of Pascal's triangle are 35, 35 and 21. Which number stands two rows below 35, exactly under it?",
+          "answer": "126",
+          "wrong": [
+            {
+              "option": "91",
+              "text": "The middle number 35 counts twice: it is in both sums. The next row has 35 + 35 = 70 and 35 + 21 = 56. Below them: 70 + 56 = 126."
+            },
+            {
+              "option": "70",
+              "text": "That is a number in the next row. Go one row further. The next row has 35 + 35 = 70 and 35 + 21 = 56. Below them: 70 + 56 = 126."
+            },
+            {
+              "option": "56",
+              "text": "That is a number in the next row. Go one row further. The next row has 35 + 35 = 70 and 35 + 21 = 56. Below them: 70 + 56 = 126."
+            }
+          ],
+          "right": "126. The next row has 35 + 35 = 70 and 35 + 21 = 56. Below them: 70 + 56 = 126."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "The third numbers of the rows are 1, 3, 6, 10 and so on. You add them up to 28, which stands in the row that begins with 1, 8. What is the sum?",
+          "answer": "84",
+          "wrong": [
+            {
+              "option": "120",
+              "text": "That is one row too far down. The sum along a diagonal stands one row lower and one place further: it is the fourth number of the row that begins with 1, 9, 28 + 56 = 84."
+            },
+            {
+              "option": "256",
+              "text": "That is the sum of a whole row. Here you add along a diagonal. The sum along a diagonal stands one row lower and one place further: it is the fourth number of the row that begins with 1, 9, 28 + 56 = 84."
+            },
+            {
+              "option": "85",
+              "text": "That is 1 too much: check your work. The sum along a diagonal stands one row lower and one place further: it is the fourth number of the row that begins with 1, 9, 28 + 56 = 84."
+            }
+          ],
+          "right": "84. The sum along a diagonal stands one row lower and one place further: it is the fourth number of the row that begins with 1, 9, 28 + 56 = 84."
+        }
+      ]
+    }
+  ]
+}

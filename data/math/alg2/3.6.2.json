@@ -1,0 +1,608 @@
+{
+  "id": "alg2-3.6.2",
+  "number": "3.6.2",
+  "name": "Fundamental Theorem of Algebra",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "How many zeros?",
+      "text": "The **Fundamental Theorem of Algebra** says: a polynomial of degree n has exactly n zeros, if you count\n- the real zeros and the zeros that are not real, and\n- each zero with its multiplicity.\nIf all coefficients are real, the zeros that are not real come in pairs, like 30 + 20i and 30 − 20i."
+    },
+    {
+      "heading": "Example 1: Look at the degree",
+      "text": "f(x) = 50x³ − 30x²⁰ + 40 has the degree 20. So it has exactly 20 zeros.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Count with multiplicity",
+      "text": "f(x) = (x − 30)⁴(x² + 50). The zero 30 counts four times. x² + 50 gives two zeros with i. Together, that makes 6, the degree of f.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: See it",
+      "text": "This function has the degree 3. Its graph crosses the x-axis only once, so there is one real zero. The other two zeros are not real.",
+      "kind": "example",
+      "pic": {
+        "kind": "win",
+        "x": [
+          -5,
+          5
+        ],
+        "y": [
+          -5,
+          5
+        ],
+        "crv": [
+          [
+            [
+              -3.036,
+              -5
+            ],
+            [
+              -3,
+              -4.75
+            ],
+            [
+              -2.9,
+              -4.097
+            ],
+            [
+              -2.8,
+              -3.488
+            ],
+            [
+              -2.7,
+              -2.921
+            ],
+            [
+              -2.6,
+              -2.394
+            ],
+            [
+              -2.5,
+              -1.906
+            ],
+            [
+              -2.4,
+              -1.456
+            ],
+            [
+              -2.3,
+              -1.042
+            ],
+            [
+              -2.2,
+              -0.662
+            ],
+            [
+              -2.1,
+              -0.315
+            ],
+            [
+              -2,
+              0
+            ],
+            [
+              -1.9,
+              0.285
+            ],
+            [
+              -1.8,
+              0.542
+            ],
+            [
+              -1.7,
+              0.772
+            ],
+            [
+              -1.6,
+              0.976
+            ],
+            [
+              -1.5,
+              1.156
+            ],
+            [
+              -1.4,
+              1.314
+            ],
+            [
+              -1.3,
+              1.451
+            ],
+            [
+              -1.2,
+              1.568
+            ],
+            [
+              -1.1,
+              1.667
+            ],
+            [
+              -1,
+              1.75
+            ],
+            [
+              -0.9,
+              1.818
+            ],
+            [
+              -0.8,
+              1.872
+            ],
+            [
+              -0.7,
+              1.914
+            ],
+            [
+              -0.6,
+              1.946
+            ],
+            [
+              -0.5,
+              1.969
+            ],
+            [
+              -0.4,
+              1.984
+            ],
+            [
+              -0.3,
+              1.993
+            ],
+            [
+              -0.2,
+              1.998
+            ],
+            [
+              -0.1,
+              2
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0.1,
+              2
+            ],
+            [
+              0.2,
+              2.002
+            ],
+            [
+              0.3,
+              2.007
+            ],
+            [
+              0.4,
+              2.016
+            ],
+            [
+              0.5,
+              2.031
+            ],
+            [
+              0.6,
+              2.054
+            ],
+            [
+              0.7,
+              2.086
+            ],
+            [
+              0.8,
+              2.128
+            ],
+            [
+              0.9,
+              2.182
+            ],
+            [
+              1,
+              2.25
+            ],
+            [
+              1.1,
+              2.333
+            ],
+            [
+              1.2,
+              2.432
+            ],
+            [
+              1.3,
+              2.549
+            ],
+            [
+              1.4,
+              2.686
+            ],
+            [
+              1.5,
+              2.844
+            ],
+            [
+              1.6,
+              3.024
+            ],
+            [
+              1.7,
+              3.228
+            ],
+            [
+              1.8,
+              3.458
+            ],
+            [
+              1.9,
+              3.715
+            ],
+            [
+              2,
+              4
+            ],
+            [
+              2.1,
+              4.315
+            ],
+            [
+              2.2,
+              4.662
+            ],
+            [
+              2.289,
+              5
+            ]
+          ]
+        ],
+        "pts": [
+          [
+            -2,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 4: Pairs",
+      "text": "A function with real coefficients has the degree 21. The zeros that are not real come in pairs, so their number is even. 21 is odd. So the number of real zeros is odd: 1, 3, 5 and so on up to 21. There is always at least one.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Look at the factors",
+      "text": "f(x) = (x³ − 1,000)(x² + 50). x³ − 1,000 has the real zero 10 and two zeros that are not real. x² + 50 has two more. So 4 zeros are not real.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Find them all",
+      "text": "10 is a zero of f(x) = x³ − 30x² + 400x − 2,000. Divide by (x − 10): x² − 20x + 200. Its discriminant is 400 − 800 = −400. So the other zeros are 10 ± 10i.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: A high degree",
+      "text": "How many zeros of f(x) = x¹⁰ + 50x⁶ − 600x² are not real?\n1. Take out x²: the zero 0 counts twice, and it is real.\n2. With u = x⁴: u² + 50u − 600 = (u + 60)(u − 10).\n3. x⁴ = 10 has four solutions. Two of them are real.\n4. x⁴ = −60 has four solutions, and none of them is real.\nSo 6 zeros are not real.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The graph shows only the real zeros. If it touches the x-axis, that zero counts at least twice.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Add the real zeros and the others. Do you get the degree?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Degree n: exactly n zeros.\n- Real coefficients: the zeros that are not real come in pairs.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "f(x) = −3(x + 3)²(x² + 5). How many zeros does f have? Count all of them, real or not, each with its multiplicity.",
+          "answer": "4",
+          "wrong": [
+            {
+              "option": "2",
+              "text": "Count every zero with its multiplicity. The degree of f is 4. By the Fundamental Theorem of Algebra, f has exactly 4 zeros, counted with multiplicity."
+            },
+            {
+              "option": "3",
+              "text": "The degree is 4, so there are 4 zeros. The degree of f is 4. By the Fundamental Theorem of Algebra, f has exactly 4 zeros, counted with multiplicity."
+            },
+            {
+              "option": "1",
+              "text": "That is 3 too little: check your work. The degree of f is 4. By the Fundamental Theorem of Algebra, f has exactly 4 zeros, counted with multiplicity."
+            }
+          ],
+          "right": "4. The degree of f is 4. By the Fundamental Theorem of Algebra, f has exactly 4 zeros, counted with multiplicity."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "A polynomial function has the degree 9. Its zero −8 has the multiplicity 3, and its zero 9 has the multiplicity 1. All other zeros are counted with multiplicity. How many are there?",
+          "answer": "5",
+          "wrong": [
+            {
+              "option": "6",
+              "text": "The multiplicities are 3 and 1. Subtract both from 9. There are 9 zeros in all. 9 − 3 − 1 = 5 are left."
+            },
+            {
+              "option": "9",
+              "text": "That is the number of all zeros. There are 9 zeros in all. 9 − 3 − 1 = 5 are left."
+            },
+            {
+              "option": "7",
+              "text": "Count each of the two zeros with its multiplicity. There are 9 zeros in all. 9 − 3 − 1 = 5 are left."
+            }
+          ],
+          "right": "5. There are 9 zeros in all. 9 − 3 − 1 = 5 are left."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "The graph shows a polynomial function with the degree 4. The graph touches the x-axis at one point, and this zero has the multiplicity 2. How many of its zeros are not real?",
+          "answer": "2",
+          "wrong": [
+            {
+              "option": "4",
+              "text": "That would be all 4 zeros. But the graph shows real zeros, too. There are 4 zeros in all. 2 of them are real, so 2 are not real."
+            },
+            {
+              "option": "1",
+              "text": "There are 4 zeros in all. Take away the real ones, which the graph shows. 2 of them are real, so 2 are not real."
+            },
+            {
+              "option": "0",
+              "text": "There are 4 zeros in all. Take away the real ones, which the graph shows. 2 of them are real, so 2 are not real."
+            }
+          ],
+          "right": "2. There are 4 zeros in all. 2 of them are real, so 2 are not real.",
+          "pic": {
+            "kind": "win",
+            "x": [
+              -5,
+              5
+            ],
+            "y": [
+              -10,
+              10
+            ],
+            "sy": 2,
+            "crv": [
+              [
+                [
+                  -2.222,
+                  10
+                ],
+                [
+                  -2.2,
+                  9.533
+                ],
+                [
+                  -2.1,
+                  7.629
+                ],
+                [
+                  -2,
+                  6
+                ],
+                [
+                  -1.9,
+                  4.621
+                ],
+                [
+                  -1.8,
+                  3.469
+                ],
+                [
+                  -1.7,
+                  2.521
+                ],
+                [
+                  -1.6,
+                  1.757
+                ],
+                [
+                  -1.5,
+                  1.156
+                ],
+                [
+                  -1.4,
+                  0.701
+                ],
+                [
+                  -1.3,
+                  0.373
+                ],
+                [
+                  -1.2,
+                  0.157
+                ],
+                [
+                  -1.1,
+                  0.037
+                ],
+                [
+                  -1,
+                  0
+                ],
+                [
+                  -0.9,
+                  0.033
+                ],
+                [
+                  -0.8,
+                  0.125
+                ],
+                [
+                  -0.7,
+                  0.265
+                ],
+                [
+                  -0.6,
+                  0.445
+                ],
+                [
+                  -0.5,
+                  0.656
+                ],
+                [
+                  -0.4,
+                  0.893
+                ],
+                [
+                  -0.3,
+                  1.149
+                ],
+                [
+                  -0.2,
+                  1.421
+                ],
+                [
+                  -0.1,
+                  1.705
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  0.1,
+                  2.305
+                ],
+                [
+                  0.2,
+                  2.621
+                ],
+                [
+                  0.3,
+                  2.949
+                ],
+                [
+                  0.4,
+                  3.293
+                ],
+                [
+                  0.5,
+                  3.656
+                ],
+                [
+                  0.6,
+                  4.045
+                ],
+                [
+                  0.7,
+                  4.465
+                ],
+                [
+                  0.8,
+                  4.925
+                ],
+                [
+                  0.9,
+                  5.433
+                ],
+                [
+                  1,
+                  6
+                ],
+                [
+                  1.1,
+                  6.637
+                ],
+                [
+                  1.2,
+                  7.357
+                ],
+                [
+                  1.3,
+                  8.173
+                ],
+                [
+                  1.4,
+                  9.101
+                ],
+                [
+                  1.486,
+                  10
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "A polynomial function with real coefficients has the degree 6. Count its zeros with their multiplicity. Which number of real zeros is possible?",
+          "answer": "4",
+          "wrong": [
+            {
+              "option": "7",
+              "text": "There are only 6 zeros in all. The zeros that are not real come in pairs. Here 2 zeros are not real, and 4 are real."
+            },
+            {
+              "option": "3",
+              "text": "Then 3 zeros would not be real. But they always come in pairs. The zeros that are not real come in pairs. Here 2 zeros are not real, and 4 are real."
+            },
+            {
+              "option": "8",
+              "text": "There are only 6 zeros in all. The zeros that are not real come in pairs. Here 2 zeros are not real, and 4 are real."
+            }
+          ],
+          "right": "4. The zeros that are not real come in pairs. Here 2 zeros are not real, and 4 are real."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "f(x) = (x³ − 64)(x² + 1). How many zeros of f are not real?",
+          "answer": "4",
+          "wrong": [
+            {
+              "option": "5",
+              "text": "That is the number of all zeros. x³ − 64 has one real zero and two others. x² + 1 has two zeros that are not real."
+            },
+            {
+              "option": "6",
+              "text": "That is 2 too much: check your work. x³ − 64 has one real zero and two others. x² + 1 has two zeros that are not real."
+            },
+            {
+              "option": "7",
+              "text": "That is 3 too much: check your work. x³ − 64 has one real zero and two others. x² + 1 has two zeros that are not real."
+            }
+          ],
+          "right": "4. x³ − 64 has one real zero and two others. x² + 1 has two zeros that are not real."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "f(x) = x³ − 6x² + 18x − 40, and f(4) = 0. What are all zeros of f, real or not?",
+          "answer": "4 and 1 ± 3i",
+          "wrong": [
+            {
+              "option": "4 and −1 ± 3i",
+              "text": "The quotient is x² − 2x + 10. −b/2 is 1. Divide by (x − 4): the quotient is x² − 2x + 10. Its discriminant is 4 − 40 = −36, so it has two zeros with i."
+            },
+            {
+              "option": "4, −2 and 4",
+              "text": "The discriminant is negative, so the zeros have an i. Divide by (x − 4): the quotient is x² − 2x + 10. Its discriminant is 4 − 40 = −36, so it has two zeros with i."
+            },
+            {
+              "option": "4 and 2 ± 6i",
+              "text": "Divide both parts by 2 in the quadratic formula. Divide by (x − 4): the quotient is x² − 2x + 10. Its discriminant is 4 − 40 = −36, so it has two zeros with i."
+            }
+          ],
+          "right": "4 and 1 ± 3i. Divide by (x − 4): the quotient is x² − 2x + 10. Its discriminant is 4 − 40 = −36, so it has two zeros with i."
+        }
+      ]
+    }
+  ]
+}

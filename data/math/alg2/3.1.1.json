@@ -1,0 +1,439 @@
+{
+  "id": "alg2-3.1.1",
+  "number": "3.1.1",
+  "name": "Polynomial vocabulary",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "The words for polynomials",
+      "text": "A **polynomial** is a sum of terms like 7x⁴, −20x or 50. Every exponent is a whole number, 0 or greater.\n- The **degree** is the highest exponent.\n- The **leading coefficient** is the number in front of the highest power.\n- The **end behavior** says where the graph goes far on the left and far on the right.\n- At a **turning point**, the graph changes from rising to falling, or from falling to rising."
+    },
+    {
+      "heading": "Example 1: Name the parts",
+      "text": "f(x) = 7x⁴ − 20x + 50 has three terms. Its degree is 4, and its leading coefficient is 7.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: The degree without multiplying out",
+      "text": "f(x) = 50(x − 20)²(x + 30)⁵. The highest power comes from x² times x⁵. So add the exponents: the degree is 7. The number 50 in front changes nothing.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The leading coefficient",
+      "text": "f(x) = (20x − 1)(5x + 30)(x + 40). Multiply only the terms with x: 20x × 5x × x = 100x³. The leading coefficient is 100.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: See it",
+      "text": "This graph has the degree 3 and a positive leading coefficient. It goes left down and right up, and it has two turning points.",
+      "kind": "example",
+      "pic": {
+        "kind": "win",
+        "x": [
+          -5,
+          5
+        ],
+        "y": [
+          -5,
+          5
+        ],
+        "crv": [
+          [
+            [
+              -2.761,
+              -5
+            ],
+            [
+              -2.7,
+              -4.442
+            ],
+            [
+              -2.6,
+              -3.588
+            ],
+            [
+              -2.5,
+              -2.812
+            ],
+            [
+              -2.4,
+              -2.112
+            ],
+            [
+              -2.3,
+              -1.483
+            ],
+            [
+              -2.2,
+              -0.924
+            ],
+            [
+              -2.1,
+              -0.431
+            ],
+            [
+              -2,
+              0
+            ],
+            [
+              -1.9,
+              0.371
+            ],
+            [
+              -1.8,
+              0.684
+            ],
+            [
+              -1.7,
+              0.943
+            ],
+            [
+              -1.6,
+              1.152
+            ],
+            [
+              -1.5,
+              1.313
+            ],
+            [
+              -1.4,
+              1.428
+            ],
+            [
+              -1.3,
+              1.502
+            ],
+            [
+              -1.2,
+              1.536
+            ],
+            [
+              -1.1,
+              1.535
+            ],
+            [
+              -1,
+              1.5
+            ],
+            [
+              -0.9,
+              1.436
+            ],
+            [
+              -0.8,
+              1.344
+            ],
+            [
+              -0.7,
+              1.229
+            ],
+            [
+              -0.6,
+              1.092
+            ],
+            [
+              -0.5,
+              0.938
+            ],
+            [
+              -0.4,
+              0.768
+            ],
+            [
+              -0.3,
+              0.586
+            ],
+            [
+              -0.2,
+              0.396
+            ],
+            [
+              -0.1,
+              0.199
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0.1,
+              -0.199
+            ],
+            [
+              0.2,
+              -0.396
+            ],
+            [
+              0.3,
+              -0.586
+            ],
+            [
+              0.4,
+              -0.768
+            ],
+            [
+              0.5,
+              -0.937
+            ],
+            [
+              0.6,
+              -1.092
+            ],
+            [
+              0.7,
+              -1.229
+            ],
+            [
+              0.8,
+              -1.344
+            ],
+            [
+              0.9,
+              -1.436
+            ],
+            [
+              1,
+              -1.5
+            ],
+            [
+              1.1,
+              -1.534
+            ],
+            [
+              1.2,
+              -1.536
+            ],
+            [
+              1.3,
+              -1.501
+            ],
+            [
+              1.4,
+              -1.428
+            ],
+            [
+              1.5,
+              -1.312
+            ],
+            [
+              1.6,
+              -1.152
+            ],
+            [
+              1.7,
+              -0.943
+            ],
+            [
+              1.8,
+              -0.684
+            ],
+            [
+              1.9,
+              -0.37
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2.1,
+              0.43
+            ],
+            [
+              2.2,
+              0.924
+            ],
+            [
+              2.3,
+              1.483
+            ],
+            [
+              2.4,
+              2.112
+            ],
+            [
+              2.5,
+              2.813
+            ],
+            [
+              2.6,
+              3.588
+            ],
+            [
+              2.7,
+              4.442
+            ],
+            [
+              2.761,
+              5
+            ]
+          ]
+        ],
+        "pts": []
+      }
+    },
+    {
+      "heading": "Example 5: The ends",
+      "text": "Only the term with the highest power decides, and it need not stand first. In f(x) = 20x³ − 30x⁶ + 50x, that is −30x⁶.\n- An even exponent: both ends go the same way. An odd exponent: they go different ways.\n- A negative number in front: the right end goes down.\nHere both ends go down.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Turning points",
+      "text": "A polynomial of degree 20 has at most 19 turning points, one less than the degree. Now the other way: a graph turns 9 times. So its degree is at least 10. After an odd number of turns, both ends go the same way, so the degree is even: 10, 12, 14 and so on.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: A missing number",
+      "text": "f(x) = (k² − 400)x⁴ + (k − 20)x³ + 50x² has the degree 3. What is k?\n1. The term with x⁴ must go: k² = 400, so k is 20 or −20.\n2. The term with x³ must stay. With k = 20, it would go, too.\n3. So k = −20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The first term is not always the leading term. Look for the highest exponent.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Does your answer for the ends fit both the exponent and the sign?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- The degree of a product is the sum of the degrees.\n- Degree n: at most n − 1 turning points.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "f(x) = −2(x − 5)³(x + 9)³(x² + 3). What is the degree of f?",
+          "answer": "8",
+          "wrong": [
+            {
+              "option": "3",
+              "text": "That is only the highest exponent outside of the parentheses. Add the degrees of the factors: 3 + 3 + 2 = 8. The number −2 in front does not change the degree."
+            },
+            {
+              "option": "7",
+              "text": "The factor with x² has the degree 2, not 1. Add the degrees of the factors: 3 + 3 + 2 = 8. The number −2 in front does not change the degree."
+            },
+            {
+              "option": "18",
+              "text": "The exponents are added, not multiplied. Add the degrees of the factors: 3 + 3 + 2 = 8. The number −2 in front does not change the degree."
+            }
+          ],
+          "right": "8. Add the degrees of the factors: 3 + 3 + 2 = 8. The number −2 in front does not change the degree."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "f(x) = (x − 7)(−2x + 7)(−3x − 2). Which leading coefficient does f have?",
+          "answer": "6",
+          "wrong": [
+            {
+              "option": "1",
+              "text": "That is only the number in front of the first x. The term with x³ comes from x × (−2x) × (−3x) = 6x³. So the leading coefficient is 6."
+            },
+            {
+              "option": "2",
+              "text": "All three factors have a number in front of x. The term with x³ comes from x × (−2x) × (−3x) = 6x³. So the leading coefficient is 6."
+            },
+            {
+              "option": "98",
+              "text": "That is the number without x, the product of the last numbers. The term with x³ comes from x × (−2x) × (−3x) = 6x³. So the leading coefficient is 6."
+            }
+          ],
+          "right": "6. The term with x³ comes from x × (−2x) × (−3x) = 6x³. So the leading coefficient is 6."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "f(x) = 7x⁵ − 2x⁶ − 6x − 6. Which end behavior does the graph have?",
+          "answer": "Left down, right down",
+          "wrong": [
+            {
+              "option": "Left up, right up",
+              "text": "The sign of the leading coefficient −2 decides, not the sign of the first term. The term −2x⁶ leads. The exponent is even, so both ends go the same way. The number −2 is negative, so the right end goes down."
+            },
+            {
+              "option": "Left up, right down",
+              "text": "The highest exponent is 6. It is even, so both ends go the same way. The term −2x⁶ leads. The exponent is even, so both ends go the same way. The number −2 is negative, so the right end goes down."
+            },
+            {
+              "option": "Left down, right up",
+              "text": "The highest exponent is 6. It is even, so both ends go the same way. The term −2x⁶ leads. The exponent is even, so both ends go the same way. The number −2 is negative, so the right end goes down."
+            }
+          ],
+          "right": "Left down, right down. The term −2x⁶ leads. The exponent is even, so both ends go the same way. The number −2 is negative, so the right end goes down."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "f(x) = 4x⁸ + 9x³ − 2. How many turning points can the graph have at most?",
+          "answer": "7",
+          "wrong": [
+            {
+              "option": "2",
+              "text": "That is one less than the number of terms. The degree counts. The degree is 8. A polynomial of degree 8 has at most 8 − 1 = 7 turning points."
+            },
+            {
+              "option": "9",
+              "text": "Subtract 1 from the degree, do not add it. The degree is 8. A polynomial of degree 8 has at most 8 − 1 = 7 turning points."
+            },
+            {
+              "option": "8",
+              "text": "The degree is 8. The graph turns at most one time less. A polynomial of degree 8 has at most 8 − 1 = 7 turning points."
+            }
+          ],
+          "right": "7. The degree is 8. A polynomial of degree 8 has at most 8 − 1 = 7 turning points."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Which function has this end behavior: left up, right up?",
+          "answer": "f(x) = 4(x − 6)²(x + 3)²",
+          "wrong": [
+            {
+              "option": "f(x) = −2(x − 4)(x + 5)",
+              "text": "Its degree is even and the number in front is negative: left down, right down. Add the exponents to find the degree. Its degree is even and the number in front is positive."
+            },
+            {
+              "option": "f(x) = (x + 4)²(x − 2)",
+              "text": "Its degree is odd and the number in front is positive: left down, right up. Add the exponents to find the degree. Its degree is even and the number in front is positive."
+            },
+            {
+              "option": "f(x) = −4(x + 3)(x − 4)²",
+              "text": "Its degree is odd and the number in front is negative: left up, right down. Add the exponents to find the degree. Its degree is even and the number in front is positive."
+            }
+          ],
+          "right": "f(x) = 4(x − 6)²(x + 3)². Add the exponents to find the degree. Its degree is even and the number in front is positive."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "The graph of a polynomial function has exactly 4 turning points. Which degree can the function have?",
+          "answer": "5",
+          "wrong": [
+            {
+              "option": "6",
+              "text": "After 4 turns, the ends go different ways, so the degree is odd. For 4 turning points, the degree is at least 5. With an even number of turns, the ends go different ways, so the degree is odd."
+            },
+            {
+              "option": "3",
+              "text": "A polynomial of degree 3 has at most 2 turning points. For 4 turning points, the degree is at least 5. With an even number of turns, the ends go different ways, so the degree is odd."
+            },
+            {
+              "option": "8",
+              "text": "After 4 turns, the ends go different ways, so the degree is odd. For 4 turning points, the degree is at least 5. With an even number of turns, the ends go different ways, so the degree is odd."
+            }
+          ],
+          "right": "5. For 4 turning points, the degree is at least 5. With an even number of turns, the ends go different ways, so the degree is odd."
+        }
+      ]
+    }
+  ]
+}

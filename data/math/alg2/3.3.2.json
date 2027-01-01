@@ -1,0 +1,195 @@
+{
+  "id": "alg2-3.3.2",
+  "number": "3.3.2",
+  "name": "Factor using a quadratic pattern",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "A quadratic in disguise",
+      "text": "In x⁴ + 50x² + 600, the exponent 4 is twice the exponent 2. Write u for x². Then you have u² + 50u + 600, and you can factor it as usual. At the end, put x² back in. This works whenever one exponent is twice the other one."
+    },
+    {
+      "heading": "Example 1: Find u",
+      "text": "In 20x¹⁰ + 30x⁵ − 50, the exponent 10 is twice 5. So u = x⁵, and the expression is 20u² + 30u − 50.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Two numbers",
+      "text": "x⁴ + 50x² + 600: the numbers 20 and 30 have the product 600 and the sum 50. So it is (x² + 20)(x² + 30).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A number in front",
+      "text": "3x⁴ + 70x² + 200 is 3u² + 70u + 200, which is (3u + 10)(u + 20). So it is (3x² + 10)(x² + 20).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Factor again",
+      "text": "x⁴ − 10,000 is a difference of squares: (x² + 100)(x² − 100). The second factor is one, too. So it is (x² + 100)(x + 10)(x − 10).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Cubes at the end",
+      "text": "x⁶ − 1,030x³ + 30,000 with u = x³ is (u − 1,000)(u − 30).\n- x³ − 1,000 is a difference of cubes: (x − 10)(x² + 10x + 100).\n- x³ − 30 stays, because 30 is no cube of a whole number.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Two letters",
+      "text": "x⁴ − 70x²y² − 3,000y⁴. The numbers −100 and 30 have the product −3,000 and the sum −70. So it is (x² − 100y²)(x² + 30y²). The first factor gives (x + 10y)(x − 10y).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Two cubes",
+      "text": "Factor x⁶ − 7,000x³ − 8,000,000 completely.\n1. With u = x³: (u + 1,000)(u − 8,000).\n2. x³ + 1,000 = (x + 10)(x² − 10x + 100).\n3. x³ − 8,000 = (x − 20)(x² + 20x + 400).\nThe result has all four factors.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A sum like x² + 100 cannot be factored with real numbers. But look at every difference once more.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Multiply the last numbers of all factors. Do you get the last number of the expression?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- One exponent is twice the other one: write u.\n- Put x back in, then look for squares and cubes.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "You want to write 5x⁸ + 5x⁴ − 9 as a quadratic expression in u. What is u?",
+          "answer": "u = x⁴",
+          "wrong": [
+            {
+              "option": "u = x",
+              "text": "Then the degree in u would still be 8. The higher exponent 8 is twice the exponent 4. With u = x⁴, you get 5u² + 5u − 9."
+            },
+            {
+              "option": "u = x²",
+              "text": "Then x⁸ would be u⁴, not u². The higher exponent 8 is twice the exponent 4. With u = x⁴, you get 5u² + 5u − 9."
+            },
+            {
+              "option": "u = 5x⁴",
+              "text": "Then u² would be 25x⁸. The higher exponent 8 is twice the exponent 4. With u = x⁴, you get 5u² + 5u − 9."
+            }
+          ],
+          "right": "u = x⁴. The higher exponent 8 is twice the exponent 4. With u = x⁴, you get 5u² + 5u − 9."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Factor t¹⁰ − 8t⁵ + 12.",
+          "answer": "(t⁵ − 2)(t⁵ − 6)",
+          "wrong": [
+            {
+              "option": "(t⁵ − 2)(t⁵ + 6)",
+              "text": "The product of both numbers must be 12. Write u for t⁵. Two numbers with the product 12 and the sum −8: −2 and −6."
+            },
+            {
+              "option": "(t⁴ − 2)(t⁴ − 6)",
+              "text": "Here t¹⁰ = t⁵ × t⁵. Write u for t⁵. Two numbers with the product 12 and the sum −8: −2 and −6."
+            },
+            {
+              "option": "(t⁵ − 8)(t⁵ + 12)",
+              "text": "−8 is the sum and 12 is the product of the two numbers. Write u for t⁵. Two numbers with the product 12 and the sum −8: −2 and −6."
+            }
+          ],
+          "right": "(t⁵ − 2)(t⁵ − 6). Write u for t⁵. Two numbers with the product 12 and the sum −8: −2 and −6."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Which product is equal to 2x⁴ − x² − 21?",
+          "answer": "(2x² − 7)(x² + 3)",
+          "wrong": [
+            {
+              "option": "(2x − 7)(x + 3)",
+              "text": "That is the product with u. Put x² back in. With u = x², you get 2u² − u − 21 = (2u − 7)(u + 3). Then put x² back in."
+            },
+            {
+              "option": "(2x² + 7)(x² − 3)",
+              "text": "The middle term would be x². With u = x², you get 2u² − u − 21 = (2u − 7)(u + 3). Then put x² back in."
+            },
+            {
+              "option": "(2x² + 3)(x² − 7)",
+              "text": "The middle term would be −11x². With u = x², you get 2u² − u − 21 = (2u − 7)(u + 3). Then put x² back in."
+            }
+          ],
+          "right": "(2x² − 7)(x² + 3). With u = x², you get 2u² − u − 21 = (2u − 7)(u + 3). Then put x² back in."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Factor 81x⁴ − 1 completely.",
+          "answer": "(9x² + 1)(3x + 1)(3x − 1)",
+          "wrong": [
+            {
+              "option": "(9x² + 1)(3x − 1)²",
+              "text": "9x² − 1 is a difference of squares: one factor with +, one with −. It is a difference of two squares: (9x² + 1)(9x² − 1). The second factor is a difference of two squares, too."
+            },
+            {
+              "option": "(9x² − 1)(3x + 1)(3x − 1)",
+              "text": "One of the first two factors has a plus sign: (9x² + 1). It is a difference of two squares: (9x² + 1)(9x² − 1). The second factor is a difference of two squares, too."
+            },
+            {
+              "option": "(3x − 1)⁴",
+              "text": "A difference of two fourth powers is not the fourth power of a difference. It is a difference of two squares: (9x² + 1)(9x² − 1). The second factor is a difference of two squares, too."
+            }
+          ],
+          "right": "(9x² + 1)(3x + 1)(3x − 1). It is a difference of two squares: (9x² + 1)(9x² − 1). The second factor is a difference of two squares, too."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Which product is x⁶ + 14x³ + 48, factored completely with whole numbers?",
+          "answer": "(x + 2)(x² − 2x + 4)(x³ + 6)",
+          "wrong": [
+            {
+              "option": "(x − 2)(x² + 2x + 4)(x³ + 6)",
+              "text": "One number is 8, so the factor is (x³ + 8). With u = x³, you get (x³ + 8)(x³ + 6). The first factor is a sum of cubes, and 6 is no cube."
+            },
+            {
+              "option": "(x + 2)³(x³ + 6)",
+              "text": "(x³ + 8) is a sum of cubes, not the cube of a sum. With u = x³, you get (x³ + 8)(x³ + 6). The first factor is a sum of cubes, and 6 is no cube."
+            },
+            {
+              "option": "(x + 2)(x² + 2x + 4)(x³ + 6)",
+              "text": "In the factors of cubes, the middle term has the other sign than the first factor. With u = x³, you get (x³ + 8)(x³ + 6). The first factor is a sum of cubes, and 6 is no cube."
+            }
+          ],
+          "right": "(x + 2)(x² − 2x + 4)(x³ + 6). With u = x³, you get (x³ + 8)(x³ + 6). The first factor is a sum of cubes, and 6 is no cube."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Which product is 3a⁴ − 36a²b² + 81b⁴, factored completely with whole numbers?",
+          "answer": "3(a + 3b)(a − 3b)(a² − 3b²)",
+          "wrong": [
+            {
+              "option": "3(a + 3b)(a − 3b)(a² + 3b²)",
+              "text": "The middle number must be −12. Look at the signs. Take out 3 first. Two numbers with the product 27 and the sum −12: −9 and −3. (a² − 9b²) can be factored again."
+            },
+            {
+              "option": "3(a² + 9b²)(a² + 3b²)",
+              "text": "Both signs have changed places. Multiply it out to check. Take out 3 first. Two numbers with the product 27 and the sum −12: −9 and −3. (a² − 9b²) can be factored again."
+            },
+            {
+              "option": "3(a + 9b)(a − 9b)(a² − 3b²)",
+              "text": "Take the square root of 9: 3. Take out 3 first. Two numbers with the product 27 and the sum −12: −9 and −3. (a² − 9b²) can be factored again."
+            }
+          ],
+          "right": "3(a + 3b)(a − 3b)(a² − 3b²). Take out 3 first. Two numbers with the product 27 and the sum −12: −9 and −3. (a² − 9b²) can be factored again."
+        }
+      ]
+    }
+  ]
+}

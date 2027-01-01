@@ -1,0 +1,195 @@
+{
+  "id": "alg2-3.5.6",
+  "number": "3.5.6",
+  "name": "Factor polynomials",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Which way to factor?",
+      "text": "You know many ways to factor. This order helps:\n1. Take out the greatest common factor.\n2. Two terms: look for squares and cubes.\n3. Three terms: find two numbers, or write u for x².\n4. Four terms: group.\n5. Look at every factor once more. Can you factor it again?"
+    },
+    {
+      "heading": "Example 1: Choose the way",
+      "text": "- 50x³ + 20x: take out 10x.\n- x³ + 8,000: two cubes.\n- x³ + 50x² − 900x − 45,000: four terms, so group.\n- x⁴ − 500x² + 40,000: write u for x².",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: The common factor first",
+      "text": "2x⁴ + 100x³ + 1,200x² = 2x²(x² + 50x + 600) = 2x²(x + 20)(x + 30).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Group, then squares",
+      "text": "x³ + 50x² − 900x − 45,000 = (x + 50)(x² − 900). The second factor is a difference of squares: (x + 50)(x + 30)(x − 30).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Group, then cubes",
+      "text": "x⁴ + 20x³ + 1,000x + 20,000 = x³(x + 20) + 1,000(x + 20) = (x + 20)(x³ + 1,000). With the sum of cubes: (x + 20)(x + 10)(x² − 10x + 100).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Three steps",
+      "text": "3x⁵ − 900x³ − 120,000x\n1. Take out 3x: 3x(x⁴ − 300x² − 40,000).\n2. With u = x²: 3x(x² − 400)(x² + 100).\n3. Factor the difference of squares: 3x(x + 20)(x − 20)(x² + 100).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Squares and cubes at once",
+      "text": "x⁶ − 1,000,000 is a difference of squares and of cubes. Begin with the squares: (x³ + 1,000)(x³ − 1,000). Both are patterns for cubes, so there are four factors: (x + 10)(x² − 10x + 100)(x − 10)(x² + 10x + 100).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Add and take away",
+      "text": "x⁴ + 40,000 looks as if it could not be factored. But try this:\n1. Add 400x² and take it away: x⁴ + 400x² + 40,000 − 400x².\n2. The first three terms are (x² + 200)².\n3. (x² + 200)² − (20x)² is a difference of squares: (x² + 20x + 200)(x² − 20x + 200).",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "\"Completely\" means that no factor can be factored again. Check the last step twice.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put x = 1 into the polynomial and into your product. Both must give the same number.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- First the common factor, always.\n- A sum of squares like x² + 100 stays.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "You want to factor x³ − 27. What do you do first?",
+          "answer": "Use the pattern for cubes",
+          "wrong": [
+            {
+              "option": "Write u for x²",
+              "text": "The exponents are not 4, 2 and 0. There are two cubes and no other term."
+            },
+            {
+              "option": "Factor by grouping",
+              "text": "For grouping, you need four terms. There are two cubes and no other term."
+            },
+            {
+              "option": "Take out 7x",
+              "text": "Not every term has the factor 7x. There are two cubes and no other term."
+            }
+          ],
+          "right": "Use the pattern for cubes. There are two cubes and no other term."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Factor 5x⁵ − 20x⁴ − 160x³ completely with whole numbers.",
+          "answer": "5x³(x − 8)(x + 4)",
+          "wrong": [
+            {
+              "option": "−5x³(x − 8)(x + 4)",
+              "text": "The sign in front must be +. Take out 5x³: 5x³(x² − 4x − 32). Two numbers with the product −32 and the sum −4: −8 and 4."
+            },
+            {
+              "option": "5x³(x + 8)(x + 4)",
+              "text": "The last number in the parentheses must be −32. Take out 5x³: 5x³(x² − 4x − 32). Two numbers with the product −32 and the sum −4: −8 and 4."
+            },
+            {
+              "option": "5x³(x − 8)(x − 4)",
+              "text": "The last number in the parentheses must be −32. Take out 5x³: 5x³(x² − 4x − 32). Two numbers with the product −32 and the sum −4: −8 and 4."
+            }
+          ],
+          "right": "5x³(x − 8)(x + 4). Take out 5x³: 5x³(x² − 4x − 32). Two numbers with the product −32 and the sum −4: −8 and 4."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Which product is 3x³ + 8x² − 3x − 8, factored completely with whole numbers?",
+          "answer": "(3x + 8)(x + 1)(x − 1)",
+          "wrong": [
+            {
+              "option": "(3x + 8)(x² + 1)",
+              "text": "The last two terms give −(3x + 8), with a minus sign. Group: x²(3x + 8) − (3x + 8). That is (3x + 8)(x² − 1), and the second factor is a difference of squares."
+            },
+            {
+              "option": "(3x + 8)(x − 1)²",
+              "text": "Here x² − 1 is a difference of squares: one factor with +, one with −. Group: x²(3x + 8) − (3x + 8). That is (3x + 8)(x² − 1), and the second factor is a difference of squares."
+            },
+            {
+              "option": "(3x − 8)(x + 1)(x − 1)",
+              "text": "The first two terms give x²(3x + 8). Group: x²(3x + 8) − (3x + 8). That is (3x + 8)(x² − 1), and the second factor is a difference of squares."
+            }
+          ],
+          "right": "(3x + 8)(x + 1)(x − 1). Group: x²(3x + 8) − (3x + 8). That is (3x + 8)(x² − 1), and the second factor is a difference of squares."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Which product is x⁴ − 4x³ + 8x − 32, factored completely with whole numbers?",
+          "answer": "(x − 4)(x + 2)(x² − 2x + 4)",
+          "wrong": [
+            {
+              "option": "(x − 4)(x + 2)³",
+              "text": "Here x³ + 8 is a sum of cubes, not a cube. Group: x³(x − 4) + 8(x − 4) = (x − 4)(x³ + 8). The second factor is a sum of cubes."
+            },
+            {
+              "option": "(x − 4)(x + 2)(x² + 2x + 4)",
+              "text": "In the pattern for cubes, the middle term has the other sign than the first factor. Group: x³(x − 4) + 8(x − 4) = (x − 4)(x³ + 8). The second factor is a sum of cubes."
+            },
+            {
+              "option": "(x + 4)(x + 2)(x² − 2x + 4)",
+              "text": "The first two terms give x³(x − 4). Group: x³(x − 4) + 8(x − 4) = (x − 4)(x³ + 8). The second factor is a sum of cubes."
+            }
+          ],
+          "right": "(x − 4)(x + 2)(x² − 2x + 4). Group: x³(x − 4) + 8(x − 4) = (x − 4)(x³ + 8). The second factor is a sum of cubes."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Factor 3x⁵ + 15x³ − 18x completely with whole numbers.",
+          "answer": "3x(x + 1)(x − 1)(x² + 6)",
+          "wrong": [
+            {
+              "option": "3x(x − 1)²(x² + 6)",
+              "text": "Here x² − 1 is a difference of squares: one factor with +, one with −. Take out 3x. With u = x², the rest is (u − 1)(u + 6). Only x² − 1 can be factored again."
+            },
+            {
+              "option": "3x(x² + 1)(x² − 6)",
+              "text": "The middle term in the parentheses must be 5x². Take out 3x. With u = x², the rest is (u − 1)(u + 6). Only x² − 1 can be factored again."
+            },
+            {
+              "option": "3x(x + 1)(x − 1)(x² − 6)",
+              "text": "In the parentheses, the last number must be −6. Take out 3x. With u = x², the rest is (u − 1)(u + 6). Only x² − 1 can be factored again."
+            }
+          ],
+          "right": "3x(x + 1)(x − 1)(x² + 6). Take out 3x. With u = x², the rest is (u − 1)(u + 6). Only x² − 1 can be factored again."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Which product is y⁶ − 64, factored completely with whole numbers?",
+          "answer": "(y + 2)(y − 2)(y² − 2y + 4)(y² + 2y + 4)",
+          "wrong": [
+            {
+              "option": "(y − 2)²(y² + 2y + 4)²",
+              "text": "Here y⁶ − 64 is a difference of squares first: one factor with +, one with −. It is a difference of squares: (y³ + 8)(y³ − 8). Then use the pattern for cubes in both factors."
+            },
+            {
+              "option": "(y + 2)(y − 2)(y² + 2y + 4)(y² + 2y + 4)",
+              "text": "One of the two long factors has a minus sign in the middle. It is a difference of squares: (y³ + 8)(y³ − 8). Then use the pattern for cubes in both factors."
+            },
+            {
+              "option": "(y + 2)(y − 2)(y² − 2y − 4)(y² + 2y − 4)",
+              "text": "The last numbers of the long factors are squares, so they are positive. It is a difference of squares: (y³ + 8)(y³ − 8). Then use the pattern for cubes in both factors."
+            }
+          ],
+          "right": "(y + 2)(y − 2)(y² − 2y + 4)(y² + 2y + 4). It is a difference of squares: (y³ + 8)(y³ − 8). Then use the pattern for cubes in both factors."
+        }
+      ]
+    }
+  ]
+}

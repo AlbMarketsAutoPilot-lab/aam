@@ -1,0 +1,225 @@
+{
+  "id": "alg2-3.3.5",
+  "number": "3.3.5",
+  "name": "Pascal's triangle and the Binomial Theorem",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "The triangle gives the coefficients",
+      "text": "The rows of Pascal's triangle are the coefficients of the powers of a sum. For (a + b)ⁿ, take the row that begins with 1, n. So you need no calculation for the coefficients."
+    },
+    {
+      "heading": "Example 1: Which row?",
+      "text": "For (a + b)²⁰, you need the row that begins with 1, 20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Use the row",
+      "text": "(x + 10)³ needs the row 1, 3, 3, 1. Multiply its numbers by 1, 10, 100 and 1,000: x³ + 30x² + 300x + 1,000. The last row in the picture is the one for the exponent 4.",
+      "kind": "example",
+      "pic": {
+        "kind": "pasc",
+        "rows": [
+          [
+            "1"
+          ],
+          [
+            "1",
+            "1"
+          ],
+          [
+            "1",
+            "2",
+            "1"
+          ],
+          [
+            "1",
+            "3",
+            "3",
+            "1"
+          ],
+          [
+            "1",
+            "4",
+            "6",
+            "4",
+            "1"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 3: A minus sign",
+      "text": "(x − 10)⁴ needs the row 1, 4, 6, 4, 1. The odd powers of −10 are negative: x⁴ − 40x³ + 600x² − 4,000x + 10,000.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Two letters",
+      "text": "(x + 10y)³: the second term is 10y, so its powers are 10y, 100y² and 1,000y³. The result is x³ + 30x²y + 300xy² + 1,000y³.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A number in front of x",
+      "text": "(20x + 1)³: the powers of 20x are 8,000x³, 400x² and 20x. With the row 1, 3, 3, 1, you get 8,000x³ + 1,200x² + 60x + 1.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A cube in your head",
+      "text": "21 = 20 + 1. So 21³ = 8,000 + 1,200 + 60 + 1 = 9,261. The row 1, 3, 3, 1 is already in these numbers.\nFor a number like 19, use 20 − 1. Then every second sign is minus.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Two powers",
+      "text": "What is (x + 20)³ − (x − 20)³?\n1. (x + 20)³ = x³ + 60x² + 1,200x + 8,000.\n2. (x − 20)³ = x³ − 60x² + 1,200x − 8,000.\n3. Subtract. Equal terms go away, and the others come twice: 120x² + 16,000.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The row gives only the first part of each coefficient. The powers of both terms belong to it, too.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "How many terms do you have? It must be one more than the exponent.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Exponent n: the row that begins with 1, n.\n- Multiply each number of the row by the powers of both terms.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "You expand (x + y)⁶. Which numbers are the coefficients?",
+          "answer": "1, 6, 15, 20, 15, 6, 1",
+          "wrong": [
+            {
+              "option": "1, 6, 11, 16, 11, 6, 1",
+              "text": "Each number is the sum of the two numbers above it. These numbers only grow by equal steps. The second number of the row is the exponent: 1, 6, …"
+            },
+            {
+              "option": "1, 5, 10, 10, 5, 1",
+              "text": "This row begins with 1, 5. It belongs to the exponent 5. The second number of the row is the exponent: 1, 6, …"
+            },
+            {
+              "option": "1, 7, 21, 35, 35, 21, 7, 1",
+              "text": "This row begins with 1, 7. It belongs to the exponent 7. The second number of the row is the exponent: 1, 6, …"
+            }
+          ],
+          "right": "1, 6, 15, 20, 15, 6, 1. The second number of the row is the exponent: 1, 6, …"
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "What is (t + 1)⁶, multiplied out?",
+          "answer": "t⁶ + 6t⁵ + 15t⁴ + 20t³ + 15t² + 6t + 1",
+          "wrong": [
+            {
+              "option": "t⁶ − 6t⁵ + 15t⁴ − 20t³ + 15t² − 6t + 1",
+              "text": "Both terms are positive, so all signs are plus. The coefficients are 1, 6, 15, 20, 15, 6, 1. Multiply them by the powers of 1."
+            },
+            {
+              "option": "t⁶ + t⁵ + t⁴ + t³ + t² + t + 1",
+              "text": "The coefficients of the Binomial Theorem are missing. The coefficients are 1, 6, 15, 20, 15, 6, 1. Multiply them by the powers of 1."
+            },
+            {
+              "option": "t⁶ + 1",
+              "text": "The middle terms are missing. The coefficients are 1, 6, 15, 20, 15, 6, 1. Multiply them by the powers of 1."
+            }
+          ],
+          "right": "t⁶ + 6t⁵ + 15t⁴ + 20t³ + 15t² + 6t + 1. The coefficients are 1, 6, 15, 20, 15, 6, 1. Multiply them by the powers of 1."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "What is (x − 2y)⁴, multiplied out?",
+          "answer": "x⁴ − 8x³y + 24x²y² − 32xy³ + 16y⁴",
+          "wrong": [
+            {
+              "option": "x⁴ − 4x³y + 6x²y² − 4xy³ + y⁴",
+              "text": "The powers of 2 are missing. The row is 1, 4, 6, 4, 1. Multiply its numbers by 1, −2, 4, −8 and so on."
+            },
+            {
+              "option": "x⁴ − 8x³y − 12x²y² − 8xy³ − 2y⁴",
+              "text": "The power belongs to the 2, too: (2y)² = 4y². The row is 1, 4, 6, 4, 1. Multiply its numbers by 1, −2, 4, −8 and so on."
+            },
+            {
+              "option": "x⁴ + 8x³y + 24x²y² + 32xy³ + 16y⁴",
+              "text": "An odd power of a negative term is negative. The row is 1, 4, 6, 4, 1. Multiply its numbers by 1, −2, 4, −8 and so on."
+            }
+          ],
+          "right": "x⁴ − 8x³y + 24x²y² − 32xy³ + 16y⁴. The row is 1, 4, 6, 4, 1. Multiply its numbers by 1, −2, 4, −8 and so on."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "A row of Pascal's triangle is 1, 6, 15, 20, 15, 6, 1. What is the coefficient of x⁴ in (x + 2)⁶?",
+          "answer": "60",
+          "wrong": [
+            {
+              "option": "−60",
+              "text": "Look at the sign of 2². In the term with x⁴, 2 has the exponent 2, and the row has 15 there. 15 × 4 = 60."
+            },
+            {
+              "option": "15",
+              "text": "Multiply by 2², too. In the term with x⁴, 2 has the exponent 2, and the row has 15 there. 15 × 4 = 60."
+            },
+            {
+              "option": "120",
+              "text": "The exponents in a term add up to 6, so 2 has the exponent 2. In the term with x⁴, 2 has the exponent 2, and the row has 15 there. 15 × 4 = 60."
+            }
+          ],
+          "right": "60. In the term with x⁴, 2 has the exponent 2, and the row has 15 there. 15 × 4 = 60."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "What is (3y + 1)⁴, multiplied out?",
+          "answer": "81y⁴ + 108y³ + 54y² + 12y + 1",
+          "wrong": [
+            {
+              "option": "81y⁴ − 108y³ + 54y² − 12y + 1",
+              "text": "Both terms are positive, so all signs are plus. The coefficients are 1, 4, 6, 4, 1. Multiply them by the powers of 3y and 1."
+            },
+            {
+              "option": "81y⁴ + 1",
+              "text": "The middle terms are missing. The coefficients are 1, 4, 6, 4, 1. Multiply them by the powers of 3y and 1."
+            },
+            {
+              "option": "81y⁴ + 27y³ + 9y² + 3y + 1",
+              "text": "The coefficients of the Binomial Theorem are missing. The coefficients are 1, 4, 6, 4, 1. Multiply them by the powers of 3y and 1."
+            }
+          ],
+          "right": "81y⁴ + 108y³ + 54y² + 12y + 1. The coefficients are 1, 4, 6, 4, 1. Multiply them by the powers of 3y and 1."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Work out 7³ with a row of Pascal's triangle: 7 = 10 − 3. What is 7³?",
+          "answer": "343",
+          "wrong": [
+            {
+              "option": "163",
+              "text": "The third number of the row is 3. The row is 1, 3, 3, 1. 1,000 − 900 + 270 − 27 = 343."
+            },
+            {
+              "option": "1,243",
+              "text": "The second term is 3 × 100 × (−3). The row is 1, 3, 3, 1. 1,000 − 900 + 270 − 27 = 343."
+            },
+            {
+              "option": "973",
+              "text": "The middle terms are missing. The row is 1, 3, 3, 1. 1,000 − 900 + 270 − 27 = 343."
+            }
+          ],
+          "right": "343. The row is 1, 3, 3, 1. 1,000 − 900 + 270 − 27 = 343."
+        }
+      ]
+    }
+  ]
+}

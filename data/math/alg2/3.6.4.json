@@ -1,0 +1,195 @@
+{
+  "id": "alg2-3.6.4",
+  "number": "3.6.4",
+  "name": "Write a polynomial from its zeros",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "From zeros to the rule",
+      "text": "Each zero c gives a factor (x − c). So you can build the rule:\n1. Write all factors. A zero with the multiplicity 2 gives its factor twice.\n2. Write a number a in front. A given point or the leading coefficient tells you a.\n3. Multiply out, if you need the **standard form**, with the highest power first."
+    },
+    {
+      "heading": "Example 1: Three zeros",
+      "text": "The zeros are 10, 20 and −30, and f(x) begins with x³. So f(x) = (x − 10)(x − 20)(x + 30) = x³ − 700x + 6,000.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: With multiplicity",
+      "text": "The leading coefficient is 50. The zero 20 has the multiplicity 3, and the zero −30 has the multiplicity 1. So f(x) = 50(x − 20)³(x + 30).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: With a point",
+      "text": "The zeros are 10, 20 and −30, and f(0) = 12,000. At x = 0, the factors give (−10) × (−20) × 30 = 6,000. So 6,000a = 12,000, and a = 2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Zeros with a root",
+      "text": "The zeros are 20 and ±√50. The pair gives x² − 50. So f(x) = (x − 20)(x² − 50) = x³ − 20x² − 50x + 1,000. In the same way, ±20i gives x² + 400.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Another value",
+      "text": "The zeros are 10, 20 and 30, and f(0) = −3,000. What is f(40)?\n1. At x = 0, the factors give −6,000. So a = 1/2.\n2. At x = 40, they give 30 × 20 × 10 = 6,000.\n3. f(40) is half of that: 3,000.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A fraction",
+      "text": "For the zero 3/20, use the factor (20x − 3). It is 0 at x = 3/20, and there is no fraction in the rule. With the zero 10, you get (20x − 3)(x − 10) = 20x² − 203x + 30.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: A zero with i",
+      "text": "f has the degree 3 and real coefficients. Two zeros are 10 and 20 + 10i, and f(0) = −10,000. What is f(20)?\n1. 20 − 10i is a zero, too. The pair gives x² − 40x + 500.\n2. f(x) = a(x − 10)(x² − 40x + 500). At x = 0: −5,000a = −10,000, so a = 2.\n3. f(20) = 2 × 10 × 100 = 2,000.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The zero −30 gives (x + 30), not (x − 30).",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put each zero into your rule. Is the value 0?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Zero c: factor (x − c).\n- Do not forget the number in front.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "f is a polynomial function with the degree 3. It starts with x³ and has the zeros −4, 0 and 6. What is f(x) in standard form?",
+          "answer": "x³ − 2x² − 24x",
+          "wrong": [
+            {
+              "option": "x³ + 2x² − 24x",
+              "text": "The zeros add up to 2. In front of x² stands the opposite. f(x) = x(x + 4)(x − 6). Multiply the factors one after the other."
+            },
+            {
+              "option": "x³ − 24",
+              "text": "Multiply every term by every term. The middle terms are missing. f(x) = x(x + 4)(x − 6). Multiply the factors one after the other."
+            },
+            {
+              "option": "x³ − 2x² + 24x",
+              "text": "Check the sign of the term with x. f(x) = x(x + 4)(x − 6). Multiply the factors one after the other."
+            }
+          ],
+          "right": "x³ − 2x² − 24x. f(x) = x(x + 4)(x − 6). Multiply the factors one after the other."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "A polynomial function has the leading coefficient 4. Its zero 5 has the multiplicity 2, and its zero −2 has the multiplicity 1. It has no other zeros. What is its rule?",
+          "answer": "f(x) = 4(x − 5)²(x + 2)",
+          "wrong": [
+            {
+              "option": "f(x) = 4(x − 5)³(x + 2)",
+              "text": "The exponent of (x − 5) is the multiplicity 2. The multiplicity is the exponent of the factor: (x − 5)² and (x + 2). The number 4 stands in front."
+            },
+            {
+              "option": "f(x) = 4(x − 5)(x + 2)²",
+              "text": "The two exponents have changed places. The multiplicity is the exponent of the factor: (x − 5)² and (x + 2). The number 4 stands in front."
+            },
+            {
+              "option": "f(x) = −4(x − 5)²(x + 2)",
+              "text": "The leading coefficient is 4. The multiplicity is the exponent of the factor: (x − 5)² and (x + 2). The number 4 stands in front."
+            }
+          ],
+          "right": "f(x) = 4(x − 5)²(x + 2). The multiplicity is the exponent of the factor: (x − 5)² and (x + 2). The number 4 stands in front."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "A polynomial function with the degree 3 has the zeros −1, 4 and 5. Its graph goes through (3, 4). Find its leading coefficient.",
+          "answer": "1/2",
+          "wrong": [
+            {
+              "option": "2",
+              "text": "Divide 4 by 8, not the other way around. f(x) = a(x + 1)(x − 4)(x − 5). At x = 3, the factors give 4 × (−1) × (−2) = 8. So a = 4 ÷ 8 = 1/2."
+            },
+            {
+              "option": "8",
+              "text": "That is the product of the factors at x = 3. Compare it with 4. f(x) = a(x + 1)(x − 4)(x − 5). At x = 3, the factors give 4 × (−1) × (−2) = 8. So a = 4 ÷ 8 = 1/2."
+            },
+            {
+              "option": "4",
+              "text": "That is the height at x = 3. Divide it by the product of the factors. f(x) = a(x + 1)(x − 4)(x − 5). At x = 3, the factors give 4 × (−1) × (−2) = 8. So a = 4 ÷ 8 = 1/2."
+            }
+          ],
+          "right": "1/2. f(x) = a(x + 1)(x − 4)(x − 5). At x = 3, the factors give 4 × (−1) × (−2) = 8. So a = 4 ÷ 8 = 1/2."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "f is a polynomial function with the degree 3. It starts with x³ and has the zeros 1 and ±√3. Which standard form does f(x) have?",
+          "answer": "x³ − x² − 3x + 3",
+          "wrong": [
+            {
+              "option": "x³ + 3",
+              "text": "Multiply every term by every term. The middle terms are missing. The pair ±√3 gives the factor x² − 3. Multiply it by (x − 1)."
+            },
+            {
+              "option": "x³ + x² − 3x − 3",
+              "text": "The zero 1 gives the factor (x − 1). The pair ±√3 gives the factor x² − 3. Multiply it by (x − 1)."
+            },
+            {
+              "option": "x³ − x² − 9x + 9",
+              "text": "The square of √3 is 3. The pair ±√3 gives the factor x² − 3. Multiply it by (x − 1)."
+            }
+          ],
+          "right": "x³ − x² − 3x + 3. The pair ±√3 gives the factor x² − 3. Multiply it by (x − 1)."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "f is a polynomial function with the degree 3 and the zeros −4, 1 and 2. f(−1) = −18. Find f(−3).",
+          "answer": "−20",
+          "wrong": [
+            {
+              "option": "20",
+              "text": "The number is right, but its sign is wrong. With f(x) = a(x + 4)(x − 1)(x − 2), f(−1) = 18a = −18, so a = −1. Then f(−3) = −1 × 20 = −20."
+            },
+            {
+              "option": "−18",
+              "text": "That is f(−1). With f(x) = a(x + 4)(x − 1)(x − 2), f(−1) = 18a = −18, so a = −1. Then f(−3) = −1 × 20 = −20."
+            },
+            {
+              "option": "2",
+              "text": "The leading coefficient is a factor. Nothing is added. With f(x) = a(x + 4)(x − 1)(x − 2), f(−1) = 18a = −18, so a = −1. Then f(−3) = −1 × 20 = −20."
+            }
+          ],
+          "right": "−20. With f(x) = a(x + 4)(x − 1)(x − 2), f(−1) = 18a = −18, so a = −1. Then f(−3) = −1 × 20 = −20."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "f is a polynomial function with the degree 3. Its zeros are −4, 7/5 and 2, and its leading coefficient is 5. What is f(x) in standard form?",
+          "answer": "5x³ + 3x² − 54x + 56",
+          "wrong": [
+            {
+              "option": "5x³ − 17x² − 134x + 56",
+              "text": "The zero 7/5 belongs to the factor (5x − 7). f(x) = (5x − 7)(x + 4)(x − 2): (5x − 7) is 0 at x = 7/5. Multiply the factors one after the other."
+            },
+            {
+              "option": "7x³ + 9x² − 66x + 40",
+              "text": "(7x − 5) is 0 at x = 5/7. f(x) = (5x − 7)(x + 4)(x − 2): (5x − 7) is 0 at x = 7/5. Multiply the factors one after the other."
+            },
+            {
+              "option": "5x³ − 25x² − 110x + 280",
+              "text": "The zero 7/5 belongs to the factor (5x − 7). f(x) = (5x − 7)(x + 4)(x − 2): (5x − 7) is 0 at x = 7/5. Multiply the factors one after the other."
+            }
+          ],
+          "right": "5x³ + 3x² − 54x + 56. f(x) = (5x − 7)(x + 4)(x − 2): (5x − 7) is 0 at x = 7/5. Multiply the factors one after the other."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "id": "alg2-3.3.1",
+  "number": "3.3.1",
+  "name": "Factor sums and differences of cubes",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Two cubes",
+      "text": "The sum and the difference of two cubes can always be factored:\n- a³ + b³ = (a + b)(a² − ab + b²)\n- a³ − b³ = (a − b)(a² + ab + b²)\nThe first factor has the same sign as the two cubes. The middle term of the second factor has the other sign. The last sign is always plus.\nGood to know: 1, 8, 27, 64, 125, 216, 343, 512, 729 and 1,000 are cubes."
+    },
+    {
+      "heading": "Example 1: A sum",
+      "text": "x³ + 1,000 is x³ + 10³. So it is (x + 10)(x² − 10x + 100).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A difference",
+      "text": "x³ − 8,000 is x³ − 20³. So it is (x − 20)(x² + 20x + 400).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A number in front",
+      "text": "1,000x³ − 27 is (10x)³ − 3³. So a = 10x and b = 3: (10x − 3)(100x² + 30x + 9).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Take out a factor first",
+      "text": "50x⁴ + 50,000x has the common factor 50x. That gives 50x(x³ + 1,000). Now use the sum of cubes: 50x(x + 10)(x² − 10x + 100).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Two letters",
+      "text": "x³ + 8,000y³ is x³ + (20y)³. So it is (x + 20y)(x² − 20xy + 400y²).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A sum in the cube",
+      "text": "Factor (x + 10)³ − 8. Write u for x + 10.\n1. u³ − 2³ = (u − 2)(u² + 2u + 4).\n2. u − 2 is x + 8.\n3. u² + 2u + 4 is x² + 20x + 100 + 2x + 20 + 4, which is x² + 22x + 124.\nSo the result is (x + 8)(x² + 22x + 124).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Without a and b",
+      "text": "For two numbers, a + b = 20 and ab = 30. What is a³ + b³?\n1. (a + b)² = a² + 2ab + b². So a² − ab + b² is (a + b)² − 3ab.\n2. That is 400 − 90 = 310.\n3. a³ + b³ = 20 × 310 = 6,200.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The middle term of the second factor is ab, not 2ab. It is not a perfect square, and you cannot factor it again.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Multiply the two factors. All middle terms must go away.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Same sign, other sign, plus.\n- Look for a common factor first.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Factor x³ − 125.",
+          "answer": "(x − 5)(x² + 5x + 25)",
+          "wrong": [
+            {
+              "option": "(x + 5)(x² − 5x + 25)",
+              "text": "The first factor has the sign of the sum or difference of the cubes: −. 125 is 5³. Use a³ − b³ = (a − b)(a² + ab + b²) with b = 5."
+            },
+            {
+              "option": "(x − 5)(x² + 10x + 25)",
+              "text": "The middle term is the product, not twice the product. 125 is 5³. Use a³ − b³ = (a − b)(a² + ab + b²) with b = 5."
+            },
+            {
+              "option": "(x − 5)(x² + 5x − 25)",
+              "text": "The last term is a square, so it is positive. 125 is 5³. Use a³ − b³ = (a − b)(a² + ab + b²) with b = 5."
+            }
+          ],
+          "right": "(x − 5)(x² + 5x + 25). 125 is 5³. Use a³ − b³ = (a − b)(a² + ab + b²) with b = 5."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Which product is equal to 216x³ + 1?",
+          "answer": "(6x + 1)(36x² − 6x + 1)",
+          "wrong": [
+            {
+              "option": "(6x − 1)(36x² + 6x + 1)",
+              "text": "The first factor has the sign of the sum or difference of the cubes: +. 216x³ = (6x)³ and 1 = 1³. The second factor has the two squares and, with the other sign, the product 6x."
+            },
+            {
+              "option": "(6x + 1)(6x² − 6x + 1)",
+              "text": "The first term of the second factor is (6x)² = 36x². 216x³ = (6x)³ and 1 = 1³. The second factor has the two squares and, with the other sign, the product 6x."
+            },
+            {
+              "option": "(6x + 1)³",
+              "text": "The cube of a sum has middle terms. This is a sum or difference of two cubes. 216x³ = (6x)³ and 1 = 1³. The second factor has the two squares and, with the other sign, the product 6x."
+            }
+          ],
+          "right": "(6x + 1)(36x² − 6x + 1). 216x³ = (6x)³ and 1 = 1³. The second factor has the two squares and, with the other sign, the product 6x."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Factor 54x³ − 128 completely.",
+          "answer": "2(3x − 4)(9x² + 12x + 16)",
+          "wrong": [
+            {
+              "option": "2(3x + 4)(9x² − 12x + 16)",
+              "text": "The first factor has the sign of the sum or difference of the cubes: −. Take out 2 first: 2(27x³ − 64). In the parentheses is a difference of two cubes."
+            },
+            {
+              "option": "2(3x − 4)³",
+              "text": "The cube of a sum has middle terms. This is a sum or difference of two cubes. Take out 2 first: 2(27x³ − 64). In the parentheses is a difference of two cubes."
+            },
+            {
+              "option": "2(3x − 4)(9x² + 12x − 16)",
+              "text": "The last term is a square, so it is positive. Take out 2 first: 2(27x³ − 64). In the parentheses is a difference of two cubes."
+            }
+          ],
+          "right": "2(3x − 4)(9x² + 12x + 16). Take out 2 first: 2(27x³ − 64). In the parentheses is a difference of two cubes."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Which product is equal to 125m³ + 343n³?",
+          "answer": "(5m + 7n)(25m² − 35mn + 49n²)",
+          "wrong": [
+            {
+              "option": "(5m + 7n)(25m² − 35mn − 49n²)",
+              "text": "The last term is a square, so it is positive. The cubes belong to 5m and 7n. The middle term is their product, 35mn, with the sign −."
+            },
+            {
+              "option": "(5m − 7n)(25m² + 35mn + 49n²)",
+              "text": "The first factor has the sign of the sum or difference of the cubes: +. The cubes belong to 5m and 7n. The middle term is their product, 35mn, with the sign −."
+            },
+            {
+              "option": "(5m + 7n)(25m² − 70mn + 49n²)",
+              "text": "The middle term is the product, not twice the product. The cubes belong to 5m and 7n. The middle term is their product, 35mn, with the sign −."
+            }
+          ],
+          "right": "(5m + 7n)(25m² − 35mn + 49n²). The cubes belong to 5m and 7n. The middle term is their product, 35mn, with the sign −."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Factor (x + 6)³ + 216.",
+          "answer": "(x + 12)(x² + 6x + 36)",
+          "wrong": [
+            {
+              "option": "(x + 6)(x² + 6x + 36)",
+              "text": "The first factor has the 6, too. Write u for x + 6: u³ + 216 = (u + 6)(u² − 6u + 36). Then put x + 6 back in and combine like terms."
+            },
+            {
+              "option": "(x + 12)(x² + 18x + 108)",
+              "text": "The middle term of the second factor has the other sign. Write u for x + 6: u³ + 216 = (u + 6)(u² − 6u + 36). Then put x + 6 back in and combine like terms."
+            },
+            {
+              "option": "(x + 12)(x² − 6x + 36)",
+              "text": "In the second factor, put x + 6 in for x, too. Write u for x + 6: u³ + 216 = (u + 6)(u² − 6u + 36). Then put x + 6 back in and combine like terms."
+            }
+          ],
+          "right": "(x + 12)(x² + 6x + 36). Write u for x + 6: u³ + 216 = (u + 6)(u² − 6u + 36). Then put x + 6 back in and combine like terms."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "For two numbers a and b, a³ − b³ = 1,115 and a − b = 5. Find a² + ab + b².",
+          "answer": "223",
+          "wrong": [
+            {
+              "option": "25",
+              "text": "That is (a − b)². Its middle term is different. a³ − b³ = (a − b)(a² + ab + b²). So the second factor is 1,115 ÷ 5 = 223."
+            },
+            {
+              "option": "1,110",
+              "text": "The two factors are multiplied, so divide 1,115 by 5. a³ − b³ = (a − b)(a² + ab + b²). So the second factor is 1,115 ÷ 5 = 223."
+            },
+            {
+              "option": "372",
+              "text": "A third of the cubes does not help. Use the two factors. a³ − b³ = (a − b)(a² + ab + b²). So the second factor is 1,115 ÷ 5 = 223."
+            }
+          ],
+          "right": "223. a³ − b³ = (a − b)(a² + ab + b²). So the second factor is 1,115 ÷ 5 = 223."
+        }
+      ]
+    }
+  ]
+}

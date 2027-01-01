@@ -1,0 +1,645 @@
+{
+  "id": "alg2-3.1.2",
+  "number": "3.1.2",
+  "name": "Domain and range of polynomial functions",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Which x, which heights?",
+      "text": "The **domain** of every polynomial function is all real numbers: you can put in any x. The **range** holds all heights that the graph reaches. It depends on the degree.\n- Odd degree: one end goes up, the other one down. Every height is reached, so the range is (−∞, ∞).\n- Even degree: both ends go the same way. The range begins at the lowest point or ends at the highest point."
+    },
+    {
+      "heading": "Example 1: An odd degree",
+      "text": "f(x) = 20x³ − 50x + 30 has the degree 3. Domain and range are both (−∞, ∞).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: See it",
+      "text": "Both ends go up, and the two lowest points have the height −3. So the range is [−3, ∞). The turning point in the middle does not count.",
+      "kind": "example",
+      "pic": {
+        "kind": "win",
+        "x": [
+          -5,
+          5
+        ],
+        "y": [
+          -5,
+          5
+        ],
+        "crv": [
+          [
+            [
+              -3.107,
+              5
+            ],
+            [
+              -3.1,
+              4.868
+            ],
+            [
+              -3,
+              3.25
+            ],
+            [
+              -2.9,
+              1.862
+            ],
+            [
+              -2.8,
+              0.686
+            ],
+            [
+              -2.7,
+              -0.294
+            ],
+            [
+              -2.6,
+              -1.096
+            ],
+            [
+              -2.5,
+              -1.734
+            ],
+            [
+              -2.4,
+              -2.226
+            ],
+            [
+              -2.3,
+              -2.584
+            ],
+            [
+              -2.2,
+              -2.824
+            ],
+            [
+              -2.1,
+              -2.958
+            ],
+            [
+              -2,
+              -3
+            ],
+            [
+              -1.9,
+              -2.962
+            ],
+            [
+              -1.8,
+              -2.856
+            ],
+            [
+              -1.7,
+              -2.692
+            ],
+            [
+              -1.6,
+              -2.482
+            ],
+            [
+              -1.5,
+              -2.234
+            ],
+            [
+              -1.4,
+              -1.96
+            ],
+            [
+              -1.3,
+              -1.666
+            ],
+            [
+              -1.2,
+              -1.362
+            ],
+            [
+              -1.1,
+              -1.054
+            ],
+            [
+              -1,
+              -0.75
+            ],
+            [
+              -0.9,
+              -0.456
+            ],
+            [
+              -0.8,
+              -0.178
+            ],
+            [
+              -0.7,
+              0.08
+            ],
+            [
+              -0.6,
+              0.312
+            ],
+            [
+              -0.5,
+              0.516
+            ],
+            [
+              -0.4,
+              0.686
+            ],
+            [
+              -0.3,
+              0.822
+            ],
+            [
+              -0.2,
+              0.92
+            ],
+            [
+              -0.1,
+              0.98
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0.1,
+              0.98
+            ],
+            [
+              0.2,
+              0.92
+            ],
+            [
+              0.3,
+              0.822
+            ],
+            [
+              0.4,
+              0.686
+            ],
+            [
+              0.5,
+              0.516
+            ],
+            [
+              0.6,
+              0.312
+            ],
+            [
+              0.7,
+              0.08
+            ],
+            [
+              0.8,
+              -0.178
+            ],
+            [
+              0.9,
+              -0.456
+            ],
+            [
+              1,
+              -0.75
+            ],
+            [
+              1.1,
+              -1.054
+            ],
+            [
+              1.2,
+              -1.362
+            ],
+            [
+              1.3,
+              -1.666
+            ],
+            [
+              1.4,
+              -1.96
+            ],
+            [
+              1.5,
+              -2.234
+            ],
+            [
+              1.6,
+              -2.482
+            ],
+            [
+              1.7,
+              -2.692
+            ],
+            [
+              1.8,
+              -2.856
+            ],
+            [
+              1.9,
+              -2.962
+            ],
+            [
+              2,
+              -3
+            ],
+            [
+              2.1,
+              -2.958
+            ],
+            [
+              2.2,
+              -2.824
+            ],
+            [
+              2.3,
+              -2.584
+            ],
+            [
+              2.4,
+              -2.226
+            ],
+            [
+              2.5,
+              -1.734
+            ],
+            [
+              2.6,
+              -1.096
+            ],
+            [
+              2.7,
+              -0.294
+            ],
+            [
+              2.8,
+              0.686
+            ],
+            [
+              2.9,
+              1.862
+            ],
+            [
+              3,
+              3.25
+            ],
+            [
+              3.1,
+              4.868
+            ],
+            [
+              3.107,
+              5
+            ]
+          ]
+        ],
+        "pts": [
+          [
+            -2,
+            -3
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            -3
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 3: From the turning points",
+      "text": "The degree is 4, and the leading coefficient is negative. The turning points are (−20, 300), (10, −50) and (30, 120). Both ends go down, so the highest turning point counts: the range is (−∞, 300].",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Only a part of the graph",
+      "text": "f(x) = 2x³ + 50 has the domain [0, 10]. The graph rises everywhere. So look at the two ends: f(0) = 50 and f(10) = 2,050. The range is [50, 2,050].",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A square in the rule",
+      "text": "f(x) = (x² + 30)² + 100. x² is never negative, so x² + 30 is at least 30. The least value is 900 + 100 = 1,000, at x = 0.\nBut in g(x) = (x² − 30)² + 100, the square can be 0. There the least value is 100.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A new function",
+      "text": "f has the range [20, ∞), and g(x) = −5f(x) + 30. The end 20 becomes −100 + 30 = −70. The factor is negative, so the graph turns upside down. The range of g is (−∞, −70].",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Find the number",
+      "text": "f(x) = x⁴ − 40x² + k has the range [−100, ∞). What is k?\n1. Complete the square: f(x) = (x² − 20)² + k − 400.\n2. The square can be 0, so the least value is k − 400.\n3. k − 400 = −100, so k = 300.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A picture shows only a part of the graph. The ends go on.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Is every height in your range really reached by the graph?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Odd degree: the range is all real numbers.\n- Even degree: find the lowest or the highest point.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "What is the range of f(x) = 7x⁷ + 2x − 10?",
+          "answer": "(−∞, ∞)",
+          "wrong": [
+            {
+              "option": "(−∞, −10]",
+              "text": "That would need a highest point. The exponent 7 is odd, so one end goes up without end. The highest exponent is odd. One end goes up and the other one down, so every height is reached."
+            },
+            {
+              "option": "[−10, ∞)",
+              "text": "That would need a lowest point. The exponent 7 is odd, so one end goes down without end. The highest exponent is odd. One end goes up and the other one down, so every height is reached."
+            },
+            {
+              "option": "[0, ∞)",
+              "text": "An odd power can be negative, too. The highest exponent is odd. One end goes up and the other one down, so every height is reached."
+            }
+          ],
+          "right": "(−∞, ∞). The highest exponent is odd. One end goes up and the other one down, so every height is reached."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "The graph shows a polynomial function with the degree 4. What is its range?",
+          "answer": "(−∞, 0]",
+          "wrong": [
+            {
+              "option": "(−∞, −3]",
+              "text": "The middle turning point is not the highest one. Both ends go down, and the highest points have the height 0."
+            },
+            {
+              "option": "[−3, 0]",
+              "text": "The graph goes on past the picture, down on both sides. Both ends go down, and the highest points have the height 0."
+            },
+            {
+              "option": "(−∞, ∞)",
+              "text": "That is the domain. The range says which heights are reached. Both ends go down, and the highest points have the height 0."
+            }
+          ],
+          "right": "(−∞, 0]. Both ends go down, and the highest points have the height 0.",
+          "pic": {
+            "kind": "win",
+            "x": [
+              -5,
+              5
+            ],
+            "y": [
+              -5,
+              5
+            ],
+            "crv": [
+              [
+                [
+                  -2.513,
+                  -5
+                ],
+                [
+                  -2.5,
+                  -4.687
+                ],
+                [
+                  -2.4,
+                  -2.765
+                ],
+                [
+                  -2.3,
+                  -1.428
+                ],
+                [
+                  -2.2,
+                  -0.581
+                ],
+                [
+                  -2.1,
+                  -0.132
+                ],
+                [
+                  -2,
+                  0
+                ],
+                [
+                  -1.9,
+                  -0.108
+                ],
+                [
+                  -1.8,
+                  -0.389
+                ],
+                [
+                  -1.7,
+                  -0.78
+                ],
+                [
+                  -1.6,
+                  -1.229
+                ],
+                [
+                  -1.5,
+                  -1.687
+                ],
+                [
+                  -1.4,
+                  -2.117
+                ],
+                [
+                  -1.3,
+                  -2.484
+                ],
+                [
+                  -1.2,
+                  -2.765
+                ],
+                [
+                  -1.1,
+                  -2.94
+                ],
+                [
+                  -1,
+                  -3
+                ],
+                [
+                  -0.9,
+                  -2.94
+                ],
+                [
+                  -0.8,
+                  -2.765
+                ],
+                [
+                  -0.7,
+                  -2.484
+                ],
+                [
+                  -0.6,
+                  -2.117
+                ],
+                [
+                  -0.5,
+                  -1.687
+                ],
+                [
+                  -0.4,
+                  -1.229
+                ],
+                [
+                  -0.3,
+                  -0.78
+                ],
+                [
+                  -0.2,
+                  -0.389
+                ],
+                [
+                  -0.1,
+                  -0.108
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  0.1,
+                  -0.132
+                ],
+                [
+                  0.2,
+                  -0.581
+                ],
+                [
+                  0.3,
+                  -1.428
+                ],
+                [
+                  0.4,
+                  -2.765
+                ],
+                [
+                  0.5,
+                  -4.687
+                ],
+                [
+                  0.513,
+                  -5
+                ]
+              ]
+            ],
+            "pts": [
+              [
+                -2,
+                0
+              ],
+              [
+                -1,
+                -3
+              ],
+              [
+                0,
+                0
+              ]
+            ]
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "A polynomial function has the degree 4 and the leading coefficient 3. Its turning points are (−1, −5), (0, 2) and (3, −133). Which range does it have?",
+          "answer": "[−133, ∞)",
+          "wrong": [
+            {
+              "option": "[−1, ∞)",
+              "text": "The range is about heights, the second numbers of the points. The degree is even, and the leading coefficient is positive. Both ends go up, so the lowest turning point counts: −133."
+            },
+            {
+              "option": "[2, ∞)",
+              "text": "That is the middle turning point. Its neighbors are lower. The degree is even, and the leading coefficient is positive. Both ends go up, so the lowest turning point counts: −133."
+            },
+            {
+              "option": "[−133, 2]",
+              "text": "Both ends go on without end, up. The degree is even, and the leading coefficient is positive. Both ends go up, so the lowest turning point counts: −133."
+            }
+          ],
+          "right": "[−133, ∞). The degree is even, and the leading coefficient is positive. Both ends go up, so the lowest turning point counts: −133."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "f(x) = −x³ + 4 has the domain [−3, 4]. Which range does it have?",
+          "answer": "[−60, 31]",
+          "wrong": [
+            {
+              "option": "(−∞, ∞)",
+              "text": "Here x has only the values of the domain, so the heights have ends, too. The graph falls everywhere, so the ends of the domain give the ends of the range: f(−3) = 31 and f(4) = −60."
+            },
+            {
+              "option": "[−3, 4]",
+              "text": "That is the domain. Put both ends into the rule. The graph falls everywhere, so the ends of the domain give the ends of the range: f(−3) = 31 and f(4) = −60."
+            },
+            {
+              "option": "[−64, 27]",
+              "text": "Do not forget the 4 at the end. The graph falls everywhere, so the ends of the domain give the ends of the range: f(−3) = 31 and f(4) = −60."
+            }
+          ],
+          "right": "[−60, 31]. The graph falls everywhere, so the ends of the domain give the ends of the range: f(−3) = 31 and f(4) = −60."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "What is the range of f(x) = (x² + 2)² − 14?",
+          "answer": "[−10, ∞)",
+          "wrong": [
+            {
+              "option": "(−∞, ∞)",
+              "text": "That is the domain. The degree is even, so the heights have an end. x² is at least 0, so x² + 2 is at least 2. The least value is at x = 0: 1 × 4 − 14 = −10."
+            },
+            {
+              "option": "[−14, ∞)",
+              "text": "The parentheses are never 0, because x² + 2 is at least 2. x² is at least 0, so x² + 2 is at least 2. The least value is at x = 0: 1 × 4 − 14 = −10."
+            },
+            {
+              "option": "[−12, ∞)",
+              "text": "The 2 stands inside the square. It does not move the heights. x² is at least 0, so x² + 2 is at least 2. The least value is at x = 0: 1 × 4 − 14 = −10."
+            }
+          ],
+          "right": "[−10, ∞). x² is at least 0, so x² + 2 is at least 2. The least value is at x = 0: 1 × 4 − 14 = −10."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "f is a polynomial function with the range (−∞, −3]. g(x) = 4f(x) − 12. Which range does g have?",
+          "answer": "(−∞, −24]",
+          "wrong": [
+            {
+              "option": "(−∞, 0]",
+              "text": "Look at the sign of the last number. The end −3 becomes 4 × (−3) − 12 = −24. The factor is positive, so the direction stays."
+            },
+            {
+              "option": "(−∞, −12]",
+              "text": "Then subtract 12. The end −3 becomes 4 × (−3) − 12 = −24. The factor is positive, so the direction stays."
+            },
+            {
+              "option": "(−∞, −15]",
+              "text": "Multiply −3 by 4 first. The end −3 becomes 4 × (−3) − 12 = −24. The factor is positive, so the direction stays."
+            }
+          ],
+          "right": "(−∞, −24]. The end −3 becomes 4 × (−3) − 12 = −24. The factor is positive, so the direction stays."
+        }
+      ]
+    }
+  ]
+}

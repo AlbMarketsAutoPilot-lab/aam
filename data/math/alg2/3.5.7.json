@@ -1,0 +1,472 @@
+{
+  "id": "alg2-3.5.7",
+  "number": "3.5.7",
+  "name": "Solve quadratic inequalities",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Where is it positive?",
+      "text": "To solve an inequality like x² − 50x + 600 > 0, find the zeros first. They cut the number line into parts. In each part, the sign stays the same.\nIf the parabola opens up, it is below the x-axis **between** the zeros and above it **outside**."
+    },
+    {
+      "heading": "Example 1: Only a square",
+      "text": "x² < 400. The square is 400 at −20 and 20. Between them, it is less: (−20, 20). For x² > 400, the solution is (−∞, −20) or (20, ∞).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: See it",
+      "text": "The graph has the zeros −1 and 3. It is below the x-axis for x in (−1, 3) and above it for x in (−∞, −1) or (3, ∞).",
+      "kind": "example",
+      "pic": {
+        "kind": "win",
+        "x": [
+          -5,
+          5
+        ],
+        "y": [
+          -5,
+          5
+        ],
+        "crv": [
+          [
+            [
+              -2,
+              5
+            ],
+            [
+              -2,
+              5
+            ],
+            [
+              -1.9,
+              4.41
+            ],
+            [
+              -1.8,
+              3.84
+            ],
+            [
+              -1.7,
+              3.29
+            ],
+            [
+              -1.6,
+              2.76
+            ],
+            [
+              -1.5,
+              2.25
+            ],
+            [
+              -1.4,
+              1.76
+            ],
+            [
+              -1.3,
+              1.29
+            ],
+            [
+              -1.2,
+              0.84
+            ],
+            [
+              -1.1,
+              0.41
+            ],
+            [
+              -1,
+              0
+            ],
+            [
+              -0.9,
+              -0.39
+            ],
+            [
+              -0.8,
+              -0.76
+            ],
+            [
+              -0.7,
+              -1.11
+            ],
+            [
+              -0.6,
+              -1.44
+            ],
+            [
+              -0.5,
+              -1.75
+            ],
+            [
+              -0.4,
+              -2.04
+            ],
+            [
+              -0.3,
+              -2.31
+            ],
+            [
+              -0.2,
+              -2.56
+            ],
+            [
+              -0.1,
+              -2.79
+            ],
+            [
+              0,
+              -3
+            ],
+            [
+              0.1,
+              -3.19
+            ],
+            [
+              0.2,
+              -3.36
+            ],
+            [
+              0.3,
+              -3.51
+            ],
+            [
+              0.4,
+              -3.64
+            ],
+            [
+              0.5,
+              -3.75
+            ],
+            [
+              0.6,
+              -3.84
+            ],
+            [
+              0.7,
+              -3.91
+            ],
+            [
+              0.8,
+              -3.96
+            ],
+            [
+              0.9,
+              -3.99
+            ],
+            [
+              1,
+              -4
+            ],
+            [
+              1.1,
+              -3.99
+            ],
+            [
+              1.2,
+              -3.96
+            ],
+            [
+              1.3,
+              -3.91
+            ],
+            [
+              1.4,
+              -3.84
+            ],
+            [
+              1.5,
+              -3.75
+            ],
+            [
+              1.6,
+              -3.64
+            ],
+            [
+              1.7,
+              -3.51
+            ],
+            [
+              1.8,
+              -3.36
+            ],
+            [
+              1.9,
+              -3.19
+            ],
+            [
+              2,
+              -3
+            ],
+            [
+              2.1,
+              -2.79
+            ],
+            [
+              2.2,
+              -2.56
+            ],
+            [
+              2.3,
+              -2.31
+            ],
+            [
+              2.4,
+              -2.04
+            ],
+            [
+              2.5,
+              -1.75
+            ],
+            [
+              2.6,
+              -1.44
+            ],
+            [
+              2.7,
+              -1.11
+            ],
+            [
+              2.8,
+              -0.76
+            ],
+            [
+              2.9,
+              -0.39
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3.1,
+              0.41
+            ],
+            [
+              3.2,
+              0.84
+            ],
+            [
+              3.3,
+              1.29
+            ],
+            [
+              3.4,
+              1.76
+            ],
+            [
+              3.5,
+              2.25
+            ],
+            [
+              3.6,
+              2.76
+            ],
+            [
+              3.7,
+              3.29
+            ],
+            [
+              3.8,
+              3.84
+            ],
+            [
+              3.9,
+              4.41
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              4,
+              5
+            ]
+          ]
+        ],
+        "pts": [
+          [
+            -1,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 3: Terms on both sides",
+      "text": "x² + 10x ≤ 40x + 1,000\n1. Bring everything to one side: x² − 30x − 1,000 ≤ 0.\n2. Factor: (x + 20)(x − 50) ≤ 0.\n3. Between the zeros, it is negative. The zeros belong to the solution, because the sign is ≤: [−20, 50].",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Special cases",
+      "text": "x² − 40x + 400 is (x − 20)². A square is never negative.\n- (x − 20)² < 0 has no solution.\n- (x − 20)² ≤ 0 has only the solution 20.\n- (x − 20)² > 0 is true for all numbers except 20.\n- (x − 20)² ≥ 0 is true for all real numbers.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A negative number in front",
+      "text": "−x² + 50x − 600 ≥ 0. The zeros are 20 and 30. This parabola opens down, so it is positive between the zeros: [20, 30].",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Zeros with a root",
+      "text": "x² − 20x + 50 < 0. The quadratic formula gives 10 ± 5√2. So the solution is (10 − 5√2, 10 + 5√2).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Two inequalities at once",
+      "text": "How many integers solve both x² − 30x − 1,000 ≤ 0 and x² > 400? Integers are …, −2, −1, 0, 1, 2, …\n1. The first one has the solution [−20, 50].\n2. The second one needs x < −20 or x > 20.\n3. Both are true for 21, 22 and so on up to 50. Those are 30 integers.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Do not just take the root on both sides. x² > 400 also has negative solutions.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put one number from each part into the inequality.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Zeros first, then look at the parts.\n- With < or >, the ends do not belong. With ≤ or ≥, they do.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "What is the solution of 2x² ≥ 450?",
+          "answer": "(−∞, −15] or [15, ∞)",
+          "wrong": [
+            {
+              "option": "[−15, 15]",
+              "text": "For x = 0, x² is less than 225. Divide by 2. x² = 225 at x = −15 and x = 15. Outside of them, x² is greater."
+            },
+            {
+              "option": "[15, ∞)",
+              "text": "The square of a negative number is positive, so x = −16 is a solution, too. Divide by 2. x² = 225 at x = −15 and x = 15. Outside of them, x² is greater."
+            },
+            {
+              "option": "(−∞, −225] or [225, ∞)",
+              "text": "Take the square root of 225. Divide by 2. x² = 225 at x = −15 and x = 15. Outside of them, x² is greater."
+            }
+          ],
+          "right": "(−∞, −15] or [15, ∞). Divide by 2. x² = 225 at x = −15 and x = 15. Outside of them, x² is greater."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "For which x is x² − 2x − 80 > 0?",
+          "answer": "(−∞, −8) or (10, ∞)",
+          "wrong": [
+            {
+              "option": "(−∞, −10) or (8, ∞)",
+              "text": "Look at the signs of the zeros. x² − 2x − 80 = (x + 8)(x − 10), so the zeros are −8 and 10. Between the zeros, the values are negative, and outside they are positive. So the solution lies outside."
+            },
+            {
+              "option": "(−∞, −8] or [10, ∞)",
+              "text": "The sign is >, so the two ends do not belong to the solution. x² − 2x − 80 = (x + 8)(x − 10), so the zeros are −8 and 10. Between the zeros, the values are negative, and outside they are positive. So the solution lies outside."
+            },
+            {
+              "option": "(10, ∞)",
+              "text": "There is a second part, left of the smaller zero. x² − 2x − 80 = (x + 8)(x − 10), so the zeros are −8 and 10. Between the zeros, the values are negative, and outside they are positive. So the solution lies outside."
+            }
+          ],
+          "right": "(−∞, −8) or (10, ∞). x² − 2x − 80 = (x + 8)(x − 10), so the zeros are −8 and 10. Between the zeros, the values are negative, and outside they are positive. So the solution lies outside."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "What is the solution of x² − 10x + 28 > 2x + 1?",
+          "answer": "(−∞, 3) or (9, ∞)",
+          "wrong": [
+            {
+              "option": "(−∞, −9) or (−3, ∞)",
+              "text": "Look at the signs of the zeros. Bring everything to one side: x² − 12x + 27 > 0, that is (x − 3)(x − 9) > 0. Between the zeros, the values are negative, and outside they are positive. So the solution lies outside."
+            },
+            {
+              "option": "(3, 9)",
+              "text": "Put a number between 3 and 9 in. It does not solve the inequality. Bring everything to one side: x² − 12x + 27 > 0, that is (x − 3)(x − 9) > 0. Between the zeros, the values are negative, and outside they are positive. So the solution lies outside."
+            },
+            {
+              "option": "(9, ∞)",
+              "text": "There is a second part, left of the smaller zero. Bring everything to one side: x² − 12x + 27 > 0, that is (x − 3)(x − 9) > 0. Between the zeros, the values are negative, and outside they are positive. So the solution lies outside."
+            }
+          ],
+          "right": "(−∞, 3) or (9, ∞). Bring everything to one side: x² − 12x + 27 > 0, that is (x − 3)(x − 9) > 0. Between the zeros, the values are negative, and outside they are positive. So the solution lies outside."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "What is the solution of x² + 4x + 4 > 0?",
+          "answer": "All numbers except −2",
+          "wrong": [
+            {
+              "option": "All real numbers",
+              "text": "Not every number fits. Look at (x + 2)². x² + 4x + 4 = (x + 2)². A square is never negative, and it is 0 only at x = −2."
+            },
+            {
+              "option": "No solution",
+              "text": "Put x = −2 or another number in. There are solutions. x² + 4x + 4 = (x + 2)². A square is never negative, and it is 0 only at x = −2."
+            },
+            {
+              "option": "Only x = −2",
+              "text": "At x = −2, the value is 0. Is that a solution, and are there others? x² + 4x + 4 = (x + 2)². A square is never negative, and it is 0 only at x = −2."
+            }
+          ],
+          "right": "All numbers except −2. x² + 4x + 4 = (x + 2)². A square is never negative, and it is 0 only at x = −2."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "For which x is −3x² + (14)x + 49 > 0?",
+          "answer": "(−7/3, 7)",
+          "wrong": [
+            {
+              "option": "[−7/3, 7]",
+              "text": "The sign is >, so the two ends do not belong to the solution. The zeros are −7/3 and 7. The parabola opens down, so the values are positive between them. The solution lies between the zeros."
+            },
+            {
+              "option": "(−∞, 7)",
+              "text": "The solution has two ends. Check a number far on the left. The zeros are −7/3 and 7. The parabola opens down, so the values are positive between them. The solution lies between the zeros."
+            },
+            {
+              "option": "(−∞, −7/3) or (7, ∞)",
+              "text": "The number in front of x² is negative: between the zeros, the values are positive. The zeros are −7/3 and 7. The parabola opens down, so the values are positive between them. The solution lies between the zeros."
+            }
+          ],
+          "right": "(−7/3, 7). The zeros are −7/3 and 7. The parabola opens down, so the values are positive between them. The solution lies between the zeros."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "What is the solution of x² − 2x − 12 ≤ 0?",
+          "answer": "[1 − √13, 1 + √13]",
+          "wrong": [
+            {
+              "option": "[1 − 13, 1 + 13]",
+              "text": "The distance from 1 to the zeros is √13. The zeros are 1 ± √13. Between them, the values are negative. The zeros belong to the solution."
+            },
+            {
+              "option": "(−∞, 1 − √13] or [1 + √13, ∞)",
+              "text": "Put x = 1 in. The value is −13. The zeros are 1 ± √13. Between them, the values are negative. The zeros belong to the solution."
+            },
+            {
+              "option": "[−1 − √13, −1 + √13]",
+              "text": "In the quadratic formula stands −b, and −b/2 is 1. The zeros are 1 ± √13. Between them, the values are negative. The zeros belong to the solution."
+            }
+          ],
+          "right": "[1 − √13, 1 + √13]. The zeros are 1 ± √13. Between them, the values are negative. The zeros belong to the solution."
+        }
+      ]
+    }
+  ]
+}

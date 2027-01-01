@@ -1,0 +1,219 @@
+{
+  "id": "alg2-3.5.3",
+  "number": "3.5.3",
+  "name": "Factor a polynomial given a root",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "One zero opens the door",
+      "text": "A cubic is hard to factor. But if you know one zero c, you can divide by (x − c). The remainder is 0, and the quotient is a quadratic. For a quadratic, you know many ways."
+    },
+    {
+      "heading": "Example 1: See it",
+      "text": "10 is a zero of f(x) = x³ − 60x² + 1,100x − 6,000. Divide by (x − 10): the last row is 1, −50, 600, 0. So the quotient is x² − 50x + 600, which is (x − 20)(x − 30). Then f(x) = (x − 10)(x − 20)(x − 30).",
+      "kind": "example",
+      "pic": {
+        "kind": "synd",
+        "c": "10",
+        "rows": [
+          [
+            "1",
+            "−60",
+            "1,100",
+            "−6,000"
+          ],
+          [
+            "",
+            "10",
+            "−500",
+            "6,000"
+          ],
+          [
+            "1",
+            "−50",
+            "600",
+            "0"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: The other zeros",
+      "text": "In Example 1, the other two zeros are 20 and 30. Each factor is 0 at its zero.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A number in front",
+      "text": "10 is a zero of f(x) = 3x³ + 40x² − 500x − 2,000. The quotient is 3x² + 70x + 200. That is (3x + 10)(x + 20). So f(x) = (x − 10)(3x + 10)(x + 20).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: No more factors",
+      "text": "After a division, x² + 20x + 500 is left. Its discriminant is 400 − 2,000, which is negative. So you cannot factor it, and it stays as it is.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Two zeros of a quartic",
+      "text": "10 and 20 are zeros of a function with the degree 4. Divide by (x − 10), then divide the quotient by (x − 20). Now x² + 70x + 1,200 is left: (x + 30)(x + 40). The other zeros are −30 and −40.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Use the quadratic formula",
+      "text": "x² − 20x + 50 is left. Its discriminant is 400 − 200 = 200, and √200 is 10√2. So the other zeros are 10 ± 5√2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Find k first",
+      "text": "10 is a zero of f(x) = x³ + kx² − 1,000x + 8,000. What is the greater one of the other two zeros?\n1. f(10) = 1,000 + 100k − 10,000 + 8,000 = 0. So k = 10.\n2. Divide by (x − 10): x² + 20x − 800.\n3. That is (x − 20)(x + 40). The zeros are 20 and −40, so the greater one is 20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "For the zero −10, divide by (x + 10). In synthetic division, −10 stands on the left.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Multiply the last numbers of all factors. Do you get the last number of f(x)?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Divide by x minus the zero.\n- Then factor the quotient, or use the quadratic formula.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "1 is a zero of f(x) = x³ − 13x² + 47x − 35. Factor f(x) completely.",
+          "answer": "(x − 1)(x − 7)(x − 5)",
+          "wrong": [
+            {
+              "option": "(x − 1)(x + 7)(x + 5)",
+              "text": "Check the signs in the factors of x² − 12x + 35. Divide by (x − 1): the quotient is x² − 12x + 35. Two numbers with the product 35 and the sum −12: −7 and −5."
+            },
+            {
+              "option": "(x + 1)(x + 7)(x + 5)",
+              "text": "Each factor is x minus the zero. All signs are wrong. Divide by (x − 1): the quotient is x² − 12x + 35. Two numbers with the product 35 and the sum −12: −7 and −5."
+            },
+            {
+              "option": "(x − 1)(x − 7)(x + 5)",
+              "text": "The last numbers must have the product 35. Divide by (x − 1): the quotient is x² − 12x + 35. Two numbers with the product 35 and the sum −12: −7 and −5."
+            }
+          ],
+          "right": "(x − 1)(x − 7)(x − 5). Divide by (x − 1): the quotient is x² − 12x + 35. Two numbers with the product 35 and the sum −12: −7 and −5."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "7 is a zero of f(x) = 3x³ − 3x² − 174x + 336. Find the other two zeros.",
+          "answer": "−8 and 2",
+          "wrong": [
+            {
+              "option": "−1 and 2",
+              "text": "Divide by (x − 7) first. Then factor the quotient. Divide by (x − 7): the quotient is 3x² + 18x − 48. That is 3(x − 2)(x + 8), so the other zeros are −8 and 2."
+            },
+            {
+              "option": "2 and 8",
+              "text": "The product of both zeros must be −16. Divide by (x − 7): the quotient is 3x² + 18x − 48. That is 3(x − 2)(x + 8), so the other zeros are −8 and 2."
+            },
+            {
+              "option": "−8 and −2",
+              "text": "The product of both zeros must be −16. Divide by (x − 7): the quotient is 3x² + 18x − 48. That is 3(x − 2)(x + 8), so the other zeros are −8 and 2."
+            }
+          ],
+          "right": "−8 and 2. Divide by (x − 7): the quotient is 3x² + 18x − 48. That is 3(x − 2)(x + 8), so the other zeros are −8 and 2."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "1 is a zero of f(x) = 3x³ − 20x² + 27x − 10. What is f(x), factored completely with whole numbers?",
+          "answer": "(x − 1)(3x − 2)(x − 5)",
+          "wrong": [
+            {
+              "option": "(x − 1)(3x − 5)(x − 2)",
+              "text": "The middle term of the quotient must be −17x. Divide by (x − 1): the quotient is 3x² − 17x + 10. Factored, that is (3x − 2)(x − 5)."
+            },
+            {
+              "option": "(x + 1)(3x − 2)(x − 5)",
+              "text": "The zero 1 belongs to the factor (x − 1). Divide by (x − 1): the quotient is 3x² − 17x + 10. Factored, that is (3x − 2)(x − 5)."
+            },
+            {
+              "option": "(x − 1)(x − 2)(x − 5)",
+              "text": "The leading coefficient is 3, not 1. Divide by (x − 1): the quotient is 3x² − 17x + 10. Factored, that is (3x − 2)(x − 5)."
+            }
+          ],
+          "right": "(x − 1)(3x − 2)(x − 5). Divide by (x − 1): the quotient is 3x² − 17x + 10. Factored, that is (3x − 2)(x − 5)."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "−1 is a zero of f(x) = x³ + 3x² + 13x + 11. Factor f(x) as far as you can with whole numbers.",
+          "answer": "(x + 1)(x² + 2x + 11)",
+          "wrong": [
+            {
+              "option": "(x + 1)(x² + 3x + 13)",
+              "text": "Those are the numbers of f(x). Divide first. Divide by (x + 1): the quotient is x² + 2x + 11. Its discriminant 4 − 44 is negative, so you cannot factor it again with whole numbers."
+            },
+            {
+              "option": "(x + 1)(x² − 2x + 11)",
+              "text": "Check the sign of the middle term of the quotient. Divide by (x + 1): the quotient is x² + 2x + 11. Its discriminant 4 − 44 is negative, so you cannot factor it again with whole numbers."
+            },
+            {
+              "option": "(x + 1)(x² + 2x − 11)",
+              "text": "Check the sign of the last number of the quotient. Divide by (x + 1): the quotient is x² + 2x + 11. Its discriminant 4 − 44 is negative, so you cannot factor it again with whole numbers."
+            }
+          ],
+          "right": "(x + 1)(x² + 2x + 11). Divide by (x + 1): the quotient is x² + 2x + 11. Its discriminant 4 − 44 is negative, so you cannot factor it again with whole numbers."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "4 and −5 are zeros of f(x) = x⁴ − 4x³ − 19x² + 106x − 120. What are the other two zeros?",
+          "answer": "2 and 3",
+          "wrong": [
+            {
+              "option": "−3 and −2",
+              "text": "The quotient is (x − 2)(x − 3). Each factor is x minus the zero. Divide by (x − 4) first: x³ − 19x + 30. Then divide by (x + 5): x² − 5x + 6. That is (x − 2)(x − 3)."
+            },
+            {
+              "option": "5 and 6",
+              "text": "Those are the sum and the product of the two zeros. Divide by (x − 4) first: x³ − 19x + 30. Then divide by (x + 5): x² − 5x + 6. That is (x − 2)(x − 3)."
+            },
+            {
+              "option": "−2 and 3",
+              "text": "The product of both zeros must be 6. Divide by (x − 4) first: x³ − 19x + 30. Then divide by (x + 5): x² − 5x + 6. That is (x − 2)(x − 3)."
+            }
+          ],
+          "right": "2 and 3. Divide by (x − 4) first: x³ − 19x + 30. Then divide by (x + 5): x² − 5x + 6. That is (x − 2)(x − 3)."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "2 is a zero of f(x) = x³ + 4x² − 13x + 2. Find the other two zeros.",
+          "answer": "−3 ± √10",
+          "wrong": [
+            {
+              "option": "−3 ± i√10",
+              "text": "The number under the root is positive, so there is no i. Divide by (x − 2): the quotient is x² + 6x − 1. The quadratic formula gives (−6 ± √40)/2 = −3 ± √10."
+            },
+            {
+              "option": "−6 ± 2√10",
+              "text": "In the quadratic formula, divide both parts by 2. Divide by (x − 2): the quotient is x² + 6x − 1. The quadratic formula gives (−6 ± √40)/2 = −3 ± √10."
+            },
+            {
+              "option": "3 ± √10",
+              "text": "The quotient is x² + 6x − 1. −b/2 is −3. Divide by (x − 2): the quotient is x² + 6x − 1. The quadratic formula gives (−6 ± √40)/2 = −3 ± √10."
+            }
+          ],
+          "right": "−3 ± √10. Divide by (x − 2): the quotient is x² + 6x − 1. The quadratic formula gives (−6 ± √40)/2 = −3 ± √10."
+        }
+      ]
+    }
+  ]
+}

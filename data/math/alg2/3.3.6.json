@@ -1,0 +1,195 @@
+{
+  "id": "alg2-3.3.6",
+  "number": "3.3.6",
+  "name": "Binomial Theorem II",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "One number of the triangle",
+      "text": "For big powers, you do not want to write the whole triangle. C(n, k) is the number that stands in front of aⁿ⁻ᵏbᵏ in (a + b)ⁿ. Read it as \"n choose k\": in how many ways can you choose k things out of n?\nTo find C(n, k), multiply k factors from n down. Then divide by the numbers from 1 to k."
+    },
+    {
+      "heading": "Example 1: Work it out",
+      "text": "C(20, 3) has three factors from 20 down: 20 × 19 × 18 = 6,840. Divide by 1 × 2 × 3 = 6: you get 1,140.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Why choose?",
+      "text": "(a + b)²⁰ is a product of 20 factors. For a¹⁷b³, you choose b in 3 of the 20 factors. So C(20, 3) stands in front.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A short way",
+      "text": "To choose 18 of 20 things is the same as to leave out 2. So C(20, 18) = C(20, 2) = 190.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: The number of a term",
+      "text": "What is the third term of (x + 10)²⁰? The first term has k = 0, so the third one has k = 2: C(20, 2) × x¹⁸ × 10² = 19,000x¹⁸.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A number in front of x",
+      "text": "What is the coefficient of x² in (20x − 1)¹²?\n1. 20x has the exponent 2, so −1 has the exponent 10.\n2. C(12, 10) = C(12, 2) = 66.\n3. 66 × 400 × 1 = 26,400.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A power inside",
+      "text": "What is the coefficient of x⁵⁴ in (x³ + 2)²⁰? x⁵⁴ is (x³)¹⁸. So 2 has the exponent 2: C(20, 2) × 4 = 760.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: The term without x",
+      "text": "Multiply out (x³ + 10/x)⁴. Which term has no x?\n1. One factor x³ is taken away by three factors 1/x.\n2. So 10/x has the exponent 3, and x³ has the exponent 1.\n3. The term is C(4, 3) × 10³ = 4 × 1,000 = 4,000.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The fifth term has k = 4, not k = 5, because the first term has k = 0.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Do the two exponents in your term add up to n?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- C(n, k): k factors from n down, divided by 1 × 2 × … × k.\n- C(n, k) and C(n, n − k) are equal.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Work out C(14, 4). Which number is it?",
+          "answer": "1,001",
+          "wrong": [
+            {
+              "option": "56",
+              "text": "That is the product of both numbers. Use the formula with factors that go down. Take 4 factors from 14 down and divide by the numbers from 1 to 4: 14 × 13 × 12 × 11 ÷ (1 × 2 × 3 × 4) = 1,001."
+            },
+            {
+              "option": "6,006",
+              "text": "Divide by all numbers from 1 to 4. Take 4 factors from 14 down and divide by the numbers from 1 to 4: 14 × 13 × 12 × 11 ÷ (1 × 2 × 3 × 4) = 1,001."
+            },
+            {
+              "option": "24,024",
+              "text": "Divide by 1 × 2 × 3 × 4, too. Take 4 factors from 14 down and divide by the numbers from 1 to 4: 14 × 13 × 12 × 11 ÷ (1 × 2 × 3 × 4) = 1,001."
+            }
+          ],
+          "right": "1,001. Take 4 factors from 14 down and divide by the numbers from 1 to 4: 14 × 13 × 12 × 11 ÷ (1 × 2 × 3 × 4) = 1,001."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "You expand (m + n)¹⁵. Which number stands in front of m¹¹n⁴?",
+          "answer": "C(15, 4)",
+          "wrong": [
+            {
+              "option": "C(11, 4)",
+              "text": "The first number is the exponent of the parentheses, 15. You choose n in 4 of the 15 factors. That is possible in C(15, 4) ways."
+            },
+            {
+              "option": "11 × 4",
+              "text": "The two exponents are not multiplied. You choose n in 4 of the 15 factors. That is possible in C(15, 4) ways."
+            },
+            {
+              "option": "C(15, 3)",
+              "text": "The second number is the exponent of n, 4. You choose n in 4 of the 15 factors. That is possible in C(15, 4) ways."
+            }
+          ],
+          "right": "C(15, 4). You choose n in 4 of the 15 factors. That is possible in C(15, 4) ways."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "You expand (x + 5)⁶, with the highest power of x first. What is the third term?",
+          "answer": "375x⁴",
+          "wrong": [
+            {
+              "option": "−375x⁴",
+              "text": "Look at the sign of 5². In the third term, 5 has the exponent 2: C(6, 2) = 15 and 5² = 25. So the coefficient is 375."
+            },
+            {
+              "option": "30x⁵",
+              "text": "That is the second term. In the third term, 5 has the exponent 2: C(6, 2) = 15 and 5² = 25. So the coefficient is 375."
+            },
+            {
+              "option": "15x⁴",
+              "text": "The power of 5 is missing. In the third term, 5 has the exponent 2: C(6, 2) = 15 and 5² = 25. So the coefficient is 375."
+            }
+          ],
+          "right": "375x⁴. In the third term, 5 has the exponent 2: C(6, 2) = 15 and 5² = 25. So the coefficient is 375."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "What is the coefficient of x⁵ in (x + 3)⁸?",
+          "answer": "1,512",
+          "wrong": [
+            {
+              "option": "1,890",
+              "text": "Use C(8, 3): 3 is the exponent of 3. 3 has the exponent 8 − 5 = 3. So the coefficient is C(8, 3) × 3³ = 56 × 27 = 1,512."
+            },
+            {
+              "option": "5,670",
+              "text": "That is the coefficient of x⁴. 3 has the exponent 8 − 5 = 3. So the coefficient is C(8, 3) × 3³ = 56 × 27 = 1,512."
+            },
+            {
+              "option": "4,536",
+              "text": "The exponents in a term add up to 8, so 3 has the exponent 3. 3 has the exponent 8 − 5 = 3. So the coefficient is C(8, 3) × 3³ = 56 × 27 = 1,512."
+            }
+          ],
+          "right": "1,512. 3 has the exponent 8 − 5 = 3. So the coefficient is C(8, 3) × 3³ = 56 × 27 = 1,512."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "What is the coefficient of x⁴ in (2x + 5)⁶?",
+          "answer": "6,000",
+          "wrong": [
+            {
+              "option": "240",
+              "text": "The power of 5 is missing. C(6, 2) × 2⁴ × 5² = 15 × 16 × 25 = 6,000."
+            },
+            {
+              "option": "375",
+              "text": "The 2 in front of x has a power, too: 2⁴. C(6, 2) × 2⁴ × 5² = 15 × 16 × 25 = 6,000."
+            },
+            {
+              "option": "37,500",
+              "text": "The two exponents have changed places. C(6, 2) × 2⁴ × 5² = 15 × 16 × 25 = 6,000."
+            }
+          ],
+          "right": "6,000. C(6, 2) × 2⁴ × 5² = 15 × 16 × 25 = 6,000."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Which coefficient does x⁸ have in (x² + 2)⁷?",
+          "answer": "280",
+          "wrong": [
+            {
+              "option": "35",
+              "text": "The power of 2 is missing. x⁸ = (x²)⁴, so 2 has the exponent 3. C(7, 3) × 2³ = 35 × 8 = 280."
+            },
+            {
+              "option": "560",
+              "text": "That is the coefficient of x⁶. x⁸ = (x²)⁴, so 2 has the exponent 3. C(7, 3) × 2³ = 35 × 8 = 280."
+            },
+            {
+              "option": "290",
+              "text": "That is 10 too much: check your work. x⁸ = (x²)⁴, so 2 has the exponent 3. C(7, 3) × 2³ = 35 × 8 = 280."
+            }
+          ],
+          "right": "280. x⁸ = (x²)⁴, so 2 has the exponent 3. C(7, 3) × 2³ = 35 × 8 = 280."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "id": "alg2-3.3.3",
+  "number": "3.3.3",
+  "name": "Binomial Theorem I",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Powers of a sum",
+      "text": "The **Binomial Theorem** says what (a + b)ⁿ is without multiplying step by step.\n- There are n + 1 terms.\n- The exponent of a goes down from n to 0. The exponent of b goes up from 0 to n. Together they are always n.\n- The coefficients begin with 1 and n. For the next one, multiply by the exponent of a and divide by the number of the term."
+    },
+    {
+      "heading": "Example 1: The exponents",
+      "text": "In (a + b)²⁰, one term has a¹³. The exponents add up to 20, so this term has b⁷.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: The next coefficient",
+      "text": "(x + y)²⁰ begins with x²⁰ + 20x¹⁹y. The second term has the coefficient 20 and the exponent 19. So the third coefficient is 20 × 19 ÷ 2 = 190.\nFor small powers, this rule gives:\n- exponent 3: 1, 3, 3, 1\n- exponent 4: 1, 4, 6, 4, 1\n- exponent 5: 1, 5, 10, 10, 5, 1",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Multiply out",
+      "text": "(x + 10)⁴ has the coefficients 1, 4, 6, 4, 1. Multiply them by 1, 10, 100, 1,000 and 10,000: x⁴ + 40x³ + 600x² + 4,000x + 10,000.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A minus sign",
+      "text": "In (x − 10)⁴, b is −10. Its odd powers are negative: x⁴ − 40x³ + 600x² − 4,000x + 10,000.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A power inside",
+      "text": "(x² + 10)³: put x² in for a. The exponents of x are 6, 4, 2 and 0: x⁶ + 30x⁴ + 300x² + 1,000.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Only one term",
+      "text": "What is the coefficient of x² in (x + 10)⁵? With x², 10 has the exponent 3. The coefficients are 1, 5, 10, 10, so it is the fourth term: 10 × 1,000 = 10,000.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Find k first",
+      "text": "k is positive. In (x + k)³, the coefficient of x is 1,200. What is the number without x?\n1. The term with x is 3k²x. So 3k² = 1,200, k² = 400 and k = 20.\n2. The number without x is k³ = 8,000.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The power belongs to the whole second number: in (x + 10)⁴, the third term has 10², not 10.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put x = 1 into the power and into your sum. Both must give the same number.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- The exponents in each term add up to n.\n- Coefficient times power of the second number: both belong to each term.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "You expand (a + b)¹¹. How many terms do you get?",
+          "answer": "12",
+          "wrong": [
+            {
+              "option": "10",
+              "text": "The exponents of a go from 11 down to 0. The exponents of a are 11, 10, … down to 0. Those are 11 + 1 = 12 terms."
+            },
+            {
+              "option": "22",
+              "text": "Like terms are combined, so there are fewer terms. The exponents of a are 11, 10, … down to 0. Those are 11 + 1 = 12 terms."
+            },
+            {
+              "option": "13",
+              "text": "That is 1 too much: check your work. The exponents of a are 11, 10, … down to 0. Those are 11 + 1 = 12 terms."
+            }
+          ],
+          "right": "12. The exponents of a are 11, 10, … down to 0. Those are 11 + 1 = 12 terms."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Expand (x + 5)⁴. What do you get?",
+          "answer": "x⁴ + 20x³ + 150x² + 500x + 625",
+          "wrong": [
+            {
+              "option": "x⁴ + 4x³ + 6x² + 4x + 625",
+              "text": "The powers of 5 belong to the terms, too. The coefficients are 1, 4, 6, 4, 1. Multiply them by the powers of 5."
+            },
+            {
+              "option": "x⁴ + 625",
+              "text": "The middle terms are missing. The coefficients are 1, 4, 6, 4, 1. Multiply them by the powers of 5."
+            },
+            {
+              "option": "x⁴ − 20x³ + 150x² − 500x + 625",
+              "text": "Both terms are positive, so all signs are plus. The coefficients are 1, 4, 6, 4, 1. Multiply them by the powers of 5."
+            }
+          ],
+          "right": "x⁴ + 20x³ + 150x² + 500x + 625. The coefficients are 1, 4, 6, 4, 1. Multiply them by the powers of 5."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "One term of (a + b)⁷ is 21a⁵b². The next term has a⁴b³. Which coefficient does the next term have?",
+          "answer": "35",
+          "wrong": [
+            {
+              "option": "28",
+              "text": "The next coefficient comes from a multiplication and a division. Multiply by the exponent of a and divide by the number of the term, 3: 21 × 5 ÷ 3 = 35."
+            },
+            {
+              "option": "105",
+              "text": "Then divide by 3, because this is term number 3. Multiply by the exponent of a and divide by the number of the term, 3: 21 × 5 ÷ 3 = 35."
+            },
+            {
+              "option": "36",
+              "text": "That is 1 too much: check your work. Multiply by the exponent of a and divide by the number of the term, 3: 21 × 5 ÷ 3 = 35."
+            }
+          ],
+          "right": "35. Multiply by the exponent of a and divide by the number of the term, 3: 21 × 5 ÷ 3 = 35."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "What is (t − 4)⁴, multiplied out?",
+          "answer": "t⁴ − 16t³ + 96t² − 256t + 256",
+          "wrong": [
+            {
+              "option": "t⁴ − 16t³ − 96t² − 256t − 256",
+              "text": "An even power of a negative number is positive, so the signs take turns. The coefficients are 1, 4, 6, 4, 1. Multiply them by the powers of −4."
+            },
+            {
+              "option": "t⁴ − 4t³ + 16t² − 64t + 256",
+              "text": "The coefficients of the Binomial Theorem are missing. The coefficients are 1, 4, 6, 4, 1. Multiply them by the powers of −4."
+            },
+            {
+              "option": "t⁴ + 16t³ + 96t² + 256t + 256",
+              "text": "The minus sign stays in every odd power. The coefficients are 1, 4, 6, 4, 1. Multiply them by the powers of −4."
+            }
+          ],
+          "right": "t⁴ − 16t³ + 96t² − 256t + 256. The coefficients are 1, 4, 6, 4, 1. Multiply them by the powers of −4."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Expand (x² − 4)³. What do you get?",
+          "answer": "x⁶ − 12x⁴ + 48x² − 64",
+          "wrong": [
+            {
+              "option": "x⁶ + 12x⁴ + 48x² + 64",
+              "text": "Look at the signs of the odd powers. Put x² in for a and −4 for b. The coefficients are 1, 3, 3, 1, and the exponents of x go down by 2."
+            },
+            {
+              "option": "x⁶ − 64",
+              "text": "The middle terms are missing. Put x² in for a and −4 for b. The coefficients are 1, 3, 3, 1, and the exponents of x go down by 2."
+            },
+            {
+              "option": "x⁶ − 4x⁴ + 16x² − 64",
+              "text": "The coefficients of the Binomial Theorem are missing. Put x² in for a and −4 for b. The coefficients are 1, 3, 3, 1, and the exponents of x go down by 2."
+            }
+          ],
+          "right": "x⁶ − 12x⁴ + 48x² − 64. Put x² in for a and −4 for b. The coefficients are 1, 3, 3, 1, and the exponents of x go down by 2."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "What is the coefficient of x³ in (x + 4)⁶?",
+          "answer": "1,280",
+          "wrong": [
+            {
+              "option": "64",
+              "text": "That is only the power of 4. The coefficient 20 is missing. The coefficients begin with 1, 6, 15, 20. In the term with x³, the exponent of 4 is 3: 20 × 64 = 1,280."
+            },
+            {
+              "option": "20",
+              "text": "The power 4³ belongs to the coefficient, too. The coefficients begin with 1, 6, 15, 20. In the term with x³, the exponent of 4 is 3: 20 × 64 = 1,280."
+            },
+            {
+              "option": "5,120",
+              "text": "The exponents in a term add up to 6, so 4 has the exponent 3. The coefficients begin with 1, 6, 15, 20. In the term with x³, the exponent of 4 is 3: 20 × 64 = 1,280."
+            }
+          ],
+          "right": "1,280. The coefficients begin with 1, 6, 15, 20. In the term with x³, the exponent of 4 is 3: 20 × 64 = 1,280."
+        }
+      ]
+    }
+  ]
+}

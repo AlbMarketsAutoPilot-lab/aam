@@ -1,0 +1,195 @@
+{
+  "id": "alg2-3.5.2",
+  "number": "3.5.2",
+  "name": "Factor theorem",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Factors and zeros",
+      "text": "The remainder of f(x) ÷ (x − c) is f(c). If it is 0, nothing is left, and (x − c) is a factor. This is the **factor theorem**:\n- If f(c) = 0, then (x − c) is a factor of f(x).\n- If (x − c) is a factor of f(x), then f(c) = 0."
+    },
+    {
+      "heading": "Example 1: Test a factor",
+      "text": "f(x) = x² − 50x + 600. f(20) = 400 − 1,000 + 600 = 0. So (x − 20) is a factor.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: No factor",
+      "text": "Is (x + 20) a factor of the same f(x)? It is 0 at x = −20. f(−20) = 400 + 1,000 + 600 = 2,000, not 0. So it is no factor.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Find a coefficient",
+      "text": "(x − 10) is a factor of x³ + kx² − 3,000. So the value at x = 10 is 0: 1,000 + 100k − 3,000 = 0. That gives k = 20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Sums of powers",
+      "text": "(−10)⁵ = −100,000. So x⁵ + 100,000 is 0 at x = −10, and (x + 10) is a factor. This works for every odd exponent.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: The last factor",
+      "text": "f has the degree 3 and the leading coefficient 2. (x − 10) and (x + 20) are factors, and f(0) = −12,000. At x = 0, each factor gives its last number: 2 × (−10) × 20 × n = −12,000. So n = 30, and the third factor is (x + 30).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A factor of f(x) − 50",
+      "text": "You know that f(20) = 50. Then f(x) − 50 is 0 at x = 20. So (x − 20) is a factor of f(x) − 50.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: A factor with x²",
+      "text": "x² − 30x + 200 is a factor of x³ + ax² + bx − 6,000. What are a and b?\n1. x² − 30x + 200 = (x − 10)(x − 20).\n2. The last numbers: 200 × (−30) = −6,000. So the third factor is (x − 30).\n3. Multiply: x³ − 60x² + 1,100x − 6,000.\nSo a = −60 and b = 1,100.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "f(20) = 0 belongs to (x − 20), not to (x + 20).",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put the zero of your factor into f(x). Is the value 0?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- f(c) = 0 and \"(x − c) is a factor\" say the same.\n- To test (x + c), put x = −c in.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "f(x) = x³ + 3x² − 11x + 42. Which of these is a factor of f(x)?",
+          "answer": "x + 6",
+          "wrong": [
+            {
+              "option": "x + 5",
+              "text": "Here f(−5) = 47, not 0. So this is not a factor. f(−6) = 0, so (x + 6) is a factor."
+            },
+            {
+              "option": "x − 6",
+              "text": "Here f(6) = 300, not 0. So this is not a factor. f(−6) = 0, so (x + 6) is a factor."
+            },
+            {
+              "option": "x − 7",
+              "text": "Here f(7) = 455, not 0. So this is not a factor. f(−6) = 0, so (x + 6) is a factor."
+            }
+          ],
+          "right": "x + 6. f(−6) = 0, so (x + 6) is a factor."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "x + 4 is a factor of a polynomial f(x). What is certainly true?",
+          "answer": "f(−4) = 0",
+          "wrong": [
+            {
+              "option": "f(x) is divided by −4",
+              "text": "The factor is an expression with x, not a number. The factor x + 4 is 0 at x = −4. So the whole product is 0 there."
+            },
+            {
+              "option": "The degree of f is 4",
+              "text": "A factor does not tell you the degree of f. The factor x + 4 is 0 at x = −4. So the whole product is 0 there."
+            },
+            {
+              "option": "f(4) = 0",
+              "text": "Here x + 4 is 0 at x = −4. Look at the sign. The factor x + 4 is 0 at x = −4. So the whole product is 0 there."
+            }
+          ],
+          "right": "f(−4) = 0. The factor x + 4 is 0 at x = −4. So the whole product is 0 there."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "x − 1 is a factor of 3x³ − x² + kx − 9. Find k.",
+          "answer": "7",
+          "wrong": [
+            {
+              "option": "1",
+              "text": "That is the zero. Put it in for x. The value at x = 1 must be 0: −7 + k = 0. So k = 7."
+            },
+            {
+              "option": "−13",
+              "text": "The factor is 0 at x = 1, not at x = −1. The value at x = 1 must be 0: −7 + k = 0. So k = 7."
+            },
+            {
+              "option": "−7",
+              "text": "The number is right, but its sign is wrong. The value at x = 1 must be 0: −7 + k = 0. So k = 7."
+            }
+          ],
+          "right": "7. The value at x = 1 must be 0: −7 + k = 0. So k = 7."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "By which expression can you divide x⁵ + 243 without a remainder?",
+          "answer": "x + 3",
+          "wrong": [
+            {
+              "option": "x² + 9",
+              "text": "The power x⁵ has an odd exponent. This expression leaves a remainder. (−3)⁵ = −243, so the value at x = −3 is 0. By the factor theorem, x + 3 is a factor."
+            },
+            {
+              "option": "x + 4",
+              "text": "Put x = −4 in. The value is not 0. (−3)⁵ = −243, so the value at x = −3 is 0. By the factor theorem, x + 3 is a factor."
+            },
+            {
+              "option": "x + 243",
+              "text": "Put x = −243 in: that is much too far from 0. Take the root first. (−3)⁵ = −243, so the value at x = −3 is 0. By the factor theorem, x + 3 is a factor."
+            }
+          ],
+          "right": "x + 3. (−3)⁵ = −243, so the value at x = −3 is 0. By the factor theorem, x + 3 is a factor."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "f is a polynomial function with the degree 3 and the leading coefficient 1. x − 3 and x − 7 are factors of f(x), and f(0) = −21. What is the third factor with x?",
+          "answer": "x − 1",
+          "wrong": [
+            {
+              "option": "x + 21",
+              "text": "Here f(0) is the product of all numbers, also of −3 and −7. f(0) is the product of the numbers: 1 × (−3) × (−7) × n = −21. So n = −1, and the factor is x − 1."
+            },
+            {
+              "option": "x − 11",
+              "text": "The last numbers of the factors are multiplied, not added. f(0) is the product of the numbers: 1 × (−3) × (−7) × n = −21. So n = −1, and the factor is x − 1."
+            },
+            {
+              "option": "x + 1",
+              "text": "Then f(0) would be 21. f(0) is the product of the numbers: 1 × (−3) × (−7) × n = −21. So n = −1, and the factor is x − 1."
+            }
+          ],
+          "right": "x − 1. f(0) is the product of the numbers: 1 × (−3) × (−7) × n = −21. So n = −1, and the factor is x − 1."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "f is a polynomial function with f(−4) = 11, f(5) = −12 and f(−2) = 0. Which expression is certainly a factor of f(x) + 12?",
+          "answer": "x − 5",
+          "wrong": [
+            {
+              "option": "x + 12",
+              "text": "−12 is a value of f, not an x. At x = 5, the value is −12 + 12 = 0. By the factor theorem, x − 5 is a factor."
+            },
+            {
+              "option": "x + 4",
+              "text": "At x = −4, f(x) + 12 is 23, not 0. At x = 5, the value is −12 + 12 = 0. By the factor theorem, x − 5 is a factor."
+            },
+            {
+              "option": "x + 2",
+              "text": "That is a factor of f(x). At x = −2, f(x) + 12 is 12. At x = 5, the value is −12 + 12 = 0. By the factor theorem, x − 5 is a factor."
+            }
+          ],
+          "right": "x − 5. At x = 5, the value is −12 + 12 = 0. By the factor theorem, x − 5 is a factor."
+        }
+      ]
+    }
+  ]
+}

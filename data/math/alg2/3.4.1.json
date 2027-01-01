@@ -1,0 +1,269 @@
+{
+  "id": "alg2-3.4.1",
+  "number": "3.4.1",
+  "name": "Divide polynomials using long division",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Divide like numbers",
+      "text": "Long division of polynomials works like long division of numbers. Repeat four steps:\n1. Divide the leading terms.\n2. Multiply the result by the whole divisor.\n3. Subtract.\n4. Bring the next term down.\nStop when the degree of what is left is less than the degree of the divisor. That is the **remainder**."
+    },
+    {
+      "heading": "Example 1: See it",
+      "text": "(2x² + 50x + 200) ÷ (x + 20)\n1. 2x² ÷ x = 2x. Multiply: 2x² + 40x. Subtract: 10x is left. Bring 200 down.\n2. 10x ÷ x = 10. Multiply: 10x + 200. Subtract: 0 is left.\nThe quotient is 2x + 10.",
+      "kind": "example",
+      "pic": {
+        "kind": "ldiv",
+        "d": "x + 20",
+        "q": [
+          "2x",
+          "+ 10"
+        ],
+        "p": [
+          "2x²",
+          "+ 50x",
+          "+ 200"
+        ],
+        "rows": [
+          {
+            "at": 0,
+            "c": [
+              "−(2x²",
+              "+ 40x)"
+            ],
+            "line": true
+          },
+          {
+            "at": 1,
+            "c": [
+              "10x",
+              "+ 200"
+            ]
+          },
+          {
+            "at": 1,
+            "c": [
+              "−(10x",
+              "+ 200)"
+            ],
+            "line": true
+          },
+          {
+            "at": 2,
+            "c": [
+              "0"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: A third step",
+      "text": "(x³ + 30x² + 150x − 500) ÷ (x + 10) gives x², then 20x, then −50. So the quotient is x² + 20x − 50.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: With a remainder",
+      "text": "(x² + 50x + 630) ÷ (x + 20) gives x + 30, and 30 is left. Write the remainder over the divisor: x + 30 + 30/(x + 20).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Missing terms",
+      "text": "(x³ − 1,000) ÷ (x − 10) has no terms with x² and x. Write x³ + 0x² + 0x − 1,000. The quotient is x² + 10x + 100.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A divisor with x²",
+      "text": "(x³ + 20x² + 50x + 300) ÷ (x² + 10)\n1. x³ ÷ x² = x. What is left begins with 20x² + 40x.\n2. 20x² ÷ x² = 20. Then 40x + 100 is left.\nThe degree 1 is less than 2, so stop. The remainder is 40x + 100.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A number in front of x",
+      "text": "(6x² + 70x + 200) ÷ (3x + 20): 6x² ÷ 3x = 2x. Then 30x is left, and 30x ÷ 3x = 10. The quotient is 2x + 10.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Find the divisor",
+      "text": "You divide x² + 70x + 1,230 by a polynomial. The quotient is x + 30, and the remainder is 30. What did you divide by?\n1. Take the remainder away: x² + 70x + 1,200.\n2. That is the divisor times (x + 30). So divide by (x + 30).\n3. The divisor is x + 40.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "You subtract the whole row. So both signs of the row change.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Multiply the quotient by the divisor and add the remainder. You must get the polynomial back.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Divide, multiply, subtract, bring down.\n- Write missing terms with the number 0.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Divide (2x³ + 5x² − 2x − 8) ÷ (x + 2). What is the quotient?",
+          "answer": "2x² + x − 4",
+          "wrong": [
+            {
+              "option": "2x² − x − 4",
+              "text": "Check the sign of the term with x. Subtract the whole product in every step. Start with 2x³ ÷ x = 2x². Check: (2x² + x − 4)(x + 2) gives the polynomial back."
+            },
+            {
+              "option": "2x² + 9x − 4",
+              "text": "In the first step, subtract 2x²(x + 2): change both signs. Start with 2x³ ÷ x = 2x². Check: (2x² + x − 4)(x + 2) gives the polynomial back."
+            },
+            {
+              "option": "2x³ + x² − 4x",
+              "text": "Divide the leading terms: the exponent goes down by 1. Start with 2x³ ÷ x = 2x². Check: (2x² + x − 4)(x + 2) gives the polynomial back."
+            }
+          ],
+          "right": "2x² + x − 4. Start with 2x³ ÷ x = 2x². Check: (2x² + x − 4)(x + 2) gives the polynomial back."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "The picture shows the first step of a long division. What stands in the place of the question mark?",
+          "answer": "15x² + 8x",
+          "wrong": [
+            {
+              "option": "15x + 8",
+              "text": "The exponents stay: here are terms with x² and x. −x² − (−16x²) = 15x². Then the next term, 8x, comes down."
+            },
+            {
+              "option": "−15x² + 8x",
+              "text": "The sign of the term with x² is wrong. Subtract the lower number from the upper one. −x² − (−16x²) = 15x². Then the next term, 8x, comes down."
+            },
+            {
+              "option": "−17x² + 8x",
+              "text": "You subtract: −x² − (−16x²). −x² − (−16x²) = 15x². Then the next term, 8x, comes down."
+            }
+          ],
+          "right": "15x² + 8x. −x² − (−16x²) = 15x². Then the next term, 8x, comes down.",
+          "pic": {
+            "kind": "ldiv",
+            "d": "x − 4",
+            "q": [
+              "4x²"
+            ],
+            "p": [
+              "4x³",
+              "− x²",
+              "+ 8x",
+              "− 1"
+            ],
+            "rows": [
+              {
+                "at": 0,
+                "c": [
+                  "−(4x³",
+                  "− 16x²)"
+                ],
+                "line": true
+              },
+              {
+                "at": 1,
+                "c": [
+                  "?",
+                  ""
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "What is (2x³ + 9x² + 2x − 12) ÷ (x + 4)?",
+          "answer": "2x² + x − 2 − 4/(x + 4)",
+          "wrong": [
+            {
+              "option": "2x² + x − 2",
+              "text": "There is a remainder: −4. The quotient is 2x² + x − 2, and the remainder is −4. Write the remainder over (x + 4)."
+            },
+            {
+              "option": "2x² + x − 2 + 4/(x + 4)",
+              "text": "Check the sign of the remainder. The quotient is 2x² + x − 2, and the remainder is −4. Write the remainder over (x + 4)."
+            },
+            {
+              "option": "2x² + x − 2 − 4/(x − 4)",
+              "text": "The remainder is divided by (x + 4). The quotient is 2x² + x − 2, and the remainder is −4. Write the remainder over (x + 4)."
+            }
+          ],
+          "right": "2x² + x − 2 − 4/(x + 4). The quotient is 2x² + x − 2, and the remainder is −4. Write the remainder over (x + 4)."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "What is the remainder of (x⁴ + 5x² + 16) ÷ (x − 1)?",
+          "answer": "22",
+          "wrong": [
+            {
+              "option": "16",
+              "text": "That is only the last number of the polynomial. Write the missing terms as 0x³ and 0x. Then the quotient is x³ + x² + 6x + 6, and 22 is left."
+            },
+            {
+              "option": "6",
+              "text": "Do not forget the last number, 16. Write the missing terms as 0x³ and 0x. Then the quotient is x³ + x² + 6x + 6, and 22 is left."
+            },
+            {
+              "option": "−22",
+              "text": "The number is right, but its sign is wrong. Write the missing terms as 0x³ and 0x. Then the quotient is x³ + x² + 6x + 6, and 22 is left."
+            }
+          ],
+          "right": "22. Write the missing terms as 0x³ and 0x. Then the quotient is x³ + x² + 6x + 6, and 22 is left."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "What is the remainder of (2x³ + 3x² − x − 1) ÷ (x² + 2x − 4)?",
+          "answer": "9x − 5",
+          "wrong": [
+            {
+              "option": "−9x − 5",
+              "text": "Check the sign of the term with x. The quotient is 2x − 1. Its product with (x² + 2x − 4) is 2x³ + 3x² − 10x + 4. What is left is 9x − 5."
+            },
+            {
+              "option": "9x − 1",
+              "text": "In the last step, subtract the product of the last numbers, too. The quotient is 2x − 1. Its product with (x² + 2x − 4) is 2x³ + 3x² − 10x + 4. What is left is 9x − 5."
+            },
+            {
+              "option": "−9x + 5",
+              "text": "Both signs are wrong. Subtract the lower row from the upper one. The quotient is 2x − 1. Its product with (x² + 2x − 4) is 2x³ + 3x² − 10x + 4. What is left is 9x − 5."
+            }
+          ],
+          "right": "9x − 5. The quotient is 2x − 1. Its product with (x² + 2x − 4) is 2x³ + 3x² − 10x + 4. What is left is 9x − 5."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "What do you get for (6x³ − 3x² − 28x − 15) ÷ (2x + 3)?",
+          "answer": "3x² − 6x − 5",
+          "wrong": [
+            {
+              "option": "3x² − 6x + 5",
+              "text": "Check the sign of the last number. Start with 6x³ ÷ 2x = 3x². Check: (3x² − 6x − 5)(2x + 3) gives the polynomial back."
+            },
+            {
+              "option": "3x² − 12x − 5",
+              "text": "In the second step, divide by 2x, not by x. Start with 6x³ ÷ 2x = 3x². Check: (3x² − 6x − 5)(2x + 3) gives the polynomial back."
+            },
+            {
+              "option": "3x² + 6x − 5",
+              "text": "Check the sign of the term with x. Subtract the whole product in every step. Start with 6x³ ÷ 2x = 3x². Check: (3x² − 6x − 5)(2x + 3) gives the polynomial back."
+            }
+          ],
+          "right": "3x² − 6x − 5. Start with 6x³ ÷ 2x = 3x². Check: (3x² − 6x − 5)(2x + 3) gives the polynomial back."
+        }
+      ]
+    }
+  ]
+}

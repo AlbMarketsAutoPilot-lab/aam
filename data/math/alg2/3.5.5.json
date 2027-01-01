@@ -1,0 +1,385 @@
+{
+  "id": "alg2-3.5.5",
+  "number": "3.5.5",
+  "name": "Solve cubic and quartic polynomial equations by factoring",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Solve by factoring",
+      "text": "To solve an equation with x³ or x⁴, do three steps:\n1. Bring everything to one side, so that 0 stands on the other side.\n2. Factor.\n3. Set each factor to 0."
+    },
+    {
+      "heading": "Example 1: Take out x",
+      "text": "x³ − 50x² + 600x = 0 is x(x − 20)(x − 30) = 0. The solutions are 0, 20 and 30. Never divide by x: you would lose the solution 0.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Group",
+      "text": "x³ + 30x² − 400x − 12,000 = 0\n1. x²(x + 30) − 400(x + 30) = 0.\n2. (x + 30)(x² − 400) = 0.\nThe solutions are −30, −20 and 20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Write u for x²",
+      "text": "x⁴ − 500x² + 40,000 = 0 is (u − 100)(u − 400) = 0. So x² is 100 or 400. There are four solutions: ±10 and ±20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A problem",
+      "text": "A wooden box has a square bottom with the side x. It is 30 centimeters higher than x. Its volume in cubic centimeters is 1,000 times the number x. How long is x?\n1. x²(x + 30) = 1,000x, so x(x² + 30x − 1,000) = 0.\n2. x(x − 20)(x + 50) = 0.\n3. A length is positive, so x is 20 centimeters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Solutions with i",
+      "text": "x³ − 1,000 = 0 is (x − 10)(x² + 10x + 100) = 0. The second factor has the discriminant 100 − 400 = −300. So the solutions are 10 and −5 ± 5i√3.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Two real ones, two with i",
+      "text": "x⁴ + 300x² − 40,000 = 0 is (u − 100)(u + 400) = 0. x² = 100 gives ±10, and x² = −400 gives ±20i.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: A cube and a box",
+      "text": "A cube has the side x. A box is 20 centimeters high, x wide and x + 40 long. Both have the same volume. How do their surface areas differ?\n1. x³ = 20x(x + 40), so x(x² − 20x − 800) = 0. That is x(x − 40)(x + 20) = 0, and x is 40.\n2. The cube has 6 × 1,600 = 9,600 square centimeters.\n3. The box is 20 by 40 by 80. Its surface area is 2 × (800 + 1,600 + 3,200) = 11,200 square centimeters.\n4. The difference is 1,600 square centimeters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Not every solution of the equation fits a problem. A length is never 0 or negative.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put your solutions into the first equation, before you factored it.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- One side must be 0.\n- An equation of degree n has at most n solutions.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Solve x³ − 9x² + 14x = 0.",
+          "answer": "0, 2 and 7",
+          "wrong": [
+            {
+              "option": "−7, −2 and 0",
+              "text": "Look at the signs: each factor must become 0. Take out x: x(x² − 9x + 14) = 0. That is x(x − 7)(x − 2) = 0."
+            },
+            {
+              "option": "−7, 0 and 2",
+              "text": "The product of the other two solutions must be 14. Take out x: x(x² − 9x + 14) = 0. That is x(x − 7)(x − 2) = 0."
+            },
+            {
+              "option": "−2, 0 and 7",
+              "text": "The product of the other two solutions must be 14. Take out x: x(x² − 9x + 14) = 0. That is x(x − 7)(x − 2) = 0."
+            }
+          ],
+          "right": "0, 2 and 7. Take out x: x(x² − 9x + 14) = 0. That is x(x − 7)(x − 2) = 0."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Solve x³ + x² − 64x − 64 = 0.",
+          "answer": "−8, −1 and 8",
+          "wrong": [
+            {
+              "option": "−8, 1 and 8",
+              "text": "The factor (x + 1) is 0 at x = −1. Group: x²(x + 1) − 64(x + 1) = (x + 1)(x² − 64). So x = −1 or x² = 64."
+            },
+            {
+              "option": "−64, −1 and 64",
+              "text": "Take the square root of 64. Group: x²(x + 1) − 64(x + 1) = (x + 1)(x² − 64). So x = −1 or x² = 64."
+            },
+            {
+              "option": "−1 and 8",
+              "text": "Here x² = 64 has two solutions, one of them negative. Group: x²(x + 1) − 64(x + 1) = (x + 1)(x² − 64). So x = −1 or x² = 64."
+            }
+          ],
+          "right": "−8, −1 and 8. Group: x²(x + 1) − 64(x + 1) = (x + 1)(x² − 64). So x = −1 or x² = 64."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "What are the solutions of x⁴ − 5x² + 4 = 0?",
+          "answer": "−2, −1, 1 and 2",
+          "wrong": [
+            {
+              "option": "1 and 2",
+              "text": "Here x² = 1 and x² = 4 have two solutions each. With u = x², you get (u − 1)(u − 4) = 0. So x² is 1 or 4."
+            },
+            {
+              "option": "1 and 4",
+              "text": "Those are the solutions for u = x². Go back to x. With u = x², you get (u − 1)(u − 4) = 0. So x² is 1 or 4."
+            },
+            {
+              "option": "−2 and 2",
+              "text": "Here x² = 1 gives solutions, too. With u = x², you get (u − 1)(u − 4) = 0. So x² is 1 or 4."
+            }
+          ],
+          "right": "−2, −1, 1 and 2. With u = x², you get (u − 1)(u − 4) = 0. So x² is 1 or 4."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "A glass vase has the shape of a box with a square bottom. Each side of the bottom is x centimeters long, and the glass vase is 4 centimeters higher than that. Its volume in cubic centimeters is 672 times the number x. How long is a side of the bottom?",
+          "answer": "24 centimeters",
+          "wrong": [
+            {
+              "option": "23 centimeters",
+              "text": "Put this x into both sides of the equation. They are not equal. The volume is x²(x + 4), so x²(x + 4) = 672x. Bring everything to one side: x(x² + 4x − 672) = 0, that is x(x − 24)(x + 28) = 0. Only 24 is a possible length."
+            },
+            {
+              "option": "22 centimeters",
+              "text": "That is 2 centimeters too little: check your work. The volume is x²(x + 4), so x²(x + 4) = 672x. Bring everything to one side: x(x² + 4x − 672) = 0, that is x(x − 24)(x + 28) = 0. Only 24 is a possible length."
+            },
+            {
+              "option": "28 centimeters",
+              "text": "That is the height. The volume is x²(x + 4), so x²(x + 4) = 672x. Bring everything to one side: x(x² + 4x − 672) = 0, that is x(x − 24)(x + 28) = 0. Only 24 is a possible length."
+            }
+          ],
+          "right": "24 centimeters. The volume is x²(x + 4), so x²(x + 4) = 672x. Bring everything to one side: x(x² + 4x − 672) = 0, that is x(x − 24)(x + 28) = 0. Only 24 is a possible length."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "What are all solutions of x³ + 125 = 0, real or not?",
+          "answer": "−5 and (5 ± 5i√3)/2",
+          "wrong": [
+            {
+              "option": "−5 and (−5 ± 5i√3)/2",
+              "text": "The second factor is x² − 5x + 25. −b is 5. Factor: (x + 5)(x² − 5x + 25) = 0. The discriminant of the second factor is 25 − 100 = −75."
+            },
+            {
+              "option": "−5 and (5 ± 5√5)/2",
+              "text": "The discriminant is negative: b² − 4ac with c positive. Factor: (x + 5)(x² − 5x + 25) = 0. The discriminant of the second factor is 25 − 100 = −75."
+            },
+            {
+              "option": "Only −5",
+              "text": "That is the only real solution. The second factor gives two more. Factor: (x + 5)(x² − 5x + 25) = 0. The discriminant of the second factor is 25 − 100 = −75."
+            }
+          ],
+          "right": "−5 and (5 ± 5i√3)/2. Factor: (x + 5)(x² − 5x + 25) = 0. The discriminant of the second factor is 25 − 100 = −75."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "What are all solutions of x⁴ + 7x² − 8 = 0, real or not?",
+          "answer": "±1 and ±2i√2",
+          "wrong": [
+            {
+              "option": "±i and ±2√2",
+              "text": "The signs have changed places: look at the last number and the middle one. With u = x², you get (u − 1)(u + 8) = 0. So x² is 1 or −8."
+            },
+            {
+              "option": "±i and ±2i√2",
+              "text": "Here x² = 1 has real solutions. With u = x², you get (u − 1)(u + 8) = 0. So x² is 1 or −8."
+            },
+            {
+              "option": "±1",
+              "text": "Those are the real solutions. x² = −8 gives two more. With u = x², you get (u − 1)(u + 8) = 0. So x² is 1 or −8."
+            }
+          ],
+          "right": "±1 and ±2i√2. With u = x², you get (u − 1)(u + 8) = 0. So x² is 1 or −8."
+        }
+      ]
+    }
+  ],
+  "us": {
+    "intro": [
+      {
+        "heading": "Solve by factoring",
+        "text": "To solve an equation with x³ or x⁴, do three steps:\n1. Bring everything to one side, so that 0 stands on the other side.\n2. Factor.\n3. Set each factor to 0."
+      },
+      {
+        "heading": "Example 1: Take out x",
+        "text": "x³ − 50x² + 600x = 0 is x(x − 20)(x − 30) = 0. The solutions are 0, 20 and 30. Never divide by x: you would lose the solution 0.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: Group",
+        "text": "x³ + 30x² − 400x − 12,000 = 0\n1. x²(x + 30) − 400(x + 30) = 0.\n2. (x + 30)(x² − 400) = 0.\nThe solutions are −30, −20 and 20.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: Write u for x²",
+        "text": "x⁴ − 500x² + 40,000 = 0 is (u − 100)(u − 400) = 0. So x² is 100 or 400. There are four solutions: ±10 and ±20.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: A problem",
+        "text": "A wooden box has a square bottom with the side x. It is 30 inches higher than x. Its volume in cubic inches is 1,000 times the number x. How long is x?\n1. x²(x + 30) = 1,000x, so x(x² + 30x − 1,000) = 0.\n2. x(x − 20)(x + 50) = 0.\n3. A length is positive, so x is 20 inches.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: Solutions with i",
+        "text": "x³ − 1,000 = 0 is (x − 10)(x² + 10x + 100) = 0. The second factor has the discriminant 100 − 400 = −300. So the solutions are 10 and −5 ± 5i√3.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 6: Two real ones, two with i",
+        "text": "x⁴ + 300x² − 40,000 = 0 is (u − 100)(u + 400) = 0. x² = 100 gives ±10, and x² = −400 gives ±20i.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 7: A cube and a box",
+        "text": "A cube has the side x. A box is 20 inches high, x wide and x + 40 long. Both have the same volume. How do their surface areas differ?\n1. x³ = 20x(x + 40), so x(x² − 20x − 800) = 0. That is x(x − 40)(x + 20) = 0, and x is 40.\n2. The cube has 6 × 1,600 = 9,600 square inches.\n3. The box is 20 by 40 by 80. Its surface area is 2 × (800 + 1,600 + 3,200) = 11,200 square inches.\n4. The difference is 1,600 square inches.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "Not every solution of the equation fits a problem. A length is never 0 or negative.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "Put your solutions into the first equation, before you factored it.",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "- One side must be 0.\n- An equation of degree n has at most n solutions.",
+        "kind": "sum"
+      }
+    ],
+    "sets": [
+      {
+        "questions": [
+          {
+            "level": "easy",
+            "points": 1,
+            "question": "What are the solutions of x³ + 5x² − 14x = 0?",
+            "answer": "−7, 0 and 2",
+            "wrong": [
+              {
+                "option": "−7, −2 and 0",
+                "text": "The product of the other two solutions must be −14. Take out x: x(x² + 5x − 14) = 0. That is x(x − 2)(x + 7) = 0."
+              },
+              {
+                "option": "0, 2 and 7",
+                "text": "The product of the other two solutions must be −14. Take out x: x(x² + 5x − 14) = 0. That is x(x − 2)(x + 7) = 0."
+              },
+              {
+                "option": "−7 and 2",
+                "text": "The factor x can be 0, too: at x = 0. Take out x: x(x² + 5x − 14) = 0. That is x(x − 2)(x + 7) = 0."
+              }
+            ],
+            "right": "−7, 0 and 2. Take out x: x(x² + 5x − 14) = 0. That is x(x − 2)(x + 7) = 0."
+          },
+          {
+            "level": "easy",
+            "points": 1,
+            "question": "What are the solutions of x³ − 8x² − 49x + 392 = 0?",
+            "answer": "−7, 7 and 8",
+            "wrong": [
+              {
+                "option": "−49, 8 and 49",
+                "text": "Take the square root of 49. Group: x²(x − 8) − 49(x − 8) = (x − 8)(x² − 49). So x = 8 or x² = 49."
+              },
+              {
+                "option": "Only 8",
+                "text": "Here x² − 49 can be 0, too. Group: x²(x − 8) − 49(x − 8) = (x − 8)(x² − 49). So x = 8 or x² = 49."
+              },
+              {
+                "option": "−8, −7 and 7",
+                "text": "The factor (x − 8) is 0 at x = 8. Group: x²(x − 8) − 49(x − 8) = (x − 8)(x² − 49). So x = 8 or x² = 49."
+              }
+            ],
+            "right": "−7, 7 and 8. Group: x²(x − 8) − 49(x − 8) = (x − 8)(x² − 49). So x = 8 or x² = 49."
+          },
+          {
+            "level": "medium",
+            "points": 3,
+            "question": "What are the solutions of x⁴ − 117x² + 2,916 = 0?",
+            "answer": "−9, −6, 6 and 9",
+            "wrong": [
+              {
+                "option": "−9 and −6",
+                "text": "Each square also has a positive root. With u = x², you get (u − 36)(u − 81) = 0. So x² is 36 or 81."
+              },
+              {
+                "option": "−81, −36, 36 and 81",
+                "text": "Those are the numbers for x². Take the square roots. With u = x², you get (u − 36)(u − 81) = 0. So x² is 36 or 81."
+              },
+              {
+                "option": "36 and 81",
+                "text": "Those are the solutions for u = x². Go back to x. With u = x², you get (u − 36)(u − 81) = 0. So x² is 36 or 81."
+              }
+            ],
+            "right": "−9, −6, 6 and 9. With u = x², you get (u − 36)(u − 81) = 0. So x² is 36 or 81."
+          },
+          {
+            "level": "medium",
+            "points": 3,
+            "question": "A glass vase has the shape of a box with a square bottom. Each side of the bottom is x inches long, and the glass vase is 8 inches higher than that. Its volume in cubic inches is 65 times the number x. How long is each side of the bottom?",
+            "answer": "5 inches",
+            "wrong": [
+              {
+                "option": "8 inches",
+                "text": "The height is not x: x(x + 8) = 65. The volume is x²(x + 8), so x²(x + 8) = 65x. Bring everything to one side: x(x² + 8x − 65) = 0, that is x(x − 5)(x + 13) = 0. Only 5 is a possible length."
+              },
+              {
+                "option": "18 inches",
+                "text": "That is x and the height together. The height alone is x + 8. The volume is x²(x + 8), so x²(x + 8) = 65x. Bring everything to one side: x(x² + 8x − 65) = 0, that is x(x − 5)(x + 13) = 0. Only 5 is a possible length."
+              },
+              {
+                "option": "13 inches",
+                "text": "That is the height. The volume is x²(x + 8), so x²(x + 8) = 65x. Bring everything to one side: x(x² + 8x − 65) = 0, that is x(x − 5)(x + 13) = 0. Only 5 is a possible length."
+              }
+            ],
+            "right": "5 inches. The volume is x²(x + 8), so x²(x + 8) = 65x. Bring everything to one side: x(x² + 8x − 65) = 0, that is x(x − 5)(x + 13) = 0. Only 5 is a possible length."
+          },
+          {
+            "level": "hard",
+            "points": 6,
+            "question": "What are all solutions of x³ + 64 = 0, real or not?",
+            "answer": "−4 and 2 ± 2i√3",
+            "wrong": [
+              {
+                "option": "Only −4",
+                "text": "That is the only real solution. The second factor gives two more. Factor: (x + 4)(x² − 4x + 16) = 0. The discriminant of the second factor is 16 − 64 = −48."
+              },
+              {
+                "option": "−4 and 2 ± 2√5",
+                "text": "The discriminant is negative: b² − 4ac with c positive. Factor: (x + 4)(x² − 4x + 16) = 0. The discriminant of the second factor is 16 − 64 = −48."
+              },
+              {
+                "option": "−4 and −2 ± 2i√3",
+                "text": "The second factor is x² − 4x + 16. −b is 4. Factor: (x + 4)(x² − 4x + 16) = 0. The discriminant of the second factor is 16 − 64 = −48."
+              }
+            ],
+            "right": "−4 and 2 ± 2i√3. Factor: (x + 4)(x² − 4x + 16) = 0. The discriminant of the second factor is 16 − 64 = −48."
+          },
+          {
+            "level": "hard",
+            "points": 6,
+            "question": "Solve x⁴ − 45x² − 196 = 0. Give all solutions, also those with i.",
+            "answer": "±7 and ±2i",
+            "wrong": [
+              {
+                "option": "±7 and ±4i",
+                "text": "Take the square root of 4, too. With u = x², you get (u − 49)(u + 4) = 0. So x² is 49 or −4."
+              },
+              {
+                "option": "±7 and ±2",
+                "text": "Here x² = −4 has no real solution. Its solutions have an i. With u = x², you get (u − 49)(u + 4) = 0. So x² is 49 or −4."
+              },
+              {
+                "option": "±7i and ±2",
+                "text": "The signs have changed places: look at the last number and the middle one. With u = x², you get (u − 49)(u + 4) = 0. So x² is 49 or −4."
+              }
+            ],
+            "right": "±7 and ±2i. With u = x², you get (u − 49)(u + 4) = 0. So x² is 49 or −4."
+          }
+        ]
+      }
+    ]
+  }
+}

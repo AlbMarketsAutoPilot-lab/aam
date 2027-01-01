@@ -70,5 +70,6 @@ For Geometry: the same three prompts with "Geometry" instead of "Algebra 2".
 | Algebra 2, set-up | done: `src/math/alg2/` (`shared.ts`, `build.ts`), new signs ∑ and matrices (`src/ui/math-text.ts`), V as a border (`hp` with `v`), `test/alg2/kit.ts` for the checkers |
 | Algebra 2, Topic 1 (Linear Functions and Systems, 26 chapters; US: 1.1.5, 1.6.4, 1.7.2) | written; its checker (`test/alg2/check01.ts`, `extra01.ts`) is **written, never run yet**: first mistakes may be its own |
 | Algebra 2, Topic 2 (Quadratic Functions and Equations, 22 chapters; US: 2.1.3, 2.6.2) | written; `quad02.ts` holds its helpers (fractions in rules, numbers with i), new picture `arch`; its checker (`test/alg2/check02.ts`, `extra02.ts`, numbers with i in `kit.ts`) is **written, never run yet**. Extra question of 2.4.1 differs from the plan (greatest or least value of f, because products of numbers with i come later). In introductions avoid "² − 4" when answers contain "b² − 4ac": the maker then never ends |
-| Algebra 2, Topic 3 and on | waits for the owner's list |
+| Algebra 2, Topic 3 (Polynomial Functions, 26 chapters; US: 3.5.5) | written; questions in `t03a.ts` (Lessons 1 to 4) and `t03b.ts` (Lessons 5 to 7); `poly03.ts` holds its helpers (polynomials as lists of numbers, division, zeros); new pictures `synd`, `ldiv`, `pasc` (`src/render/art-poly.ts`); its checker (`test/alg2/check03.ts`, `extra03.ts`) is **written, never run yet** |
+| Algebra 2, Topic 4 and on | waits for the owner's list |
 | Geometry | after Algebra 2; waits for the owner's Topic list |

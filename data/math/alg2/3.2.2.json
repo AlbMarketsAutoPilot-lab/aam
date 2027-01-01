@@ -1,0 +1,195 @@
+{
+  "id": "alg2-3.2.2",
+  "number": "3.2.2",
+  "name": "Multiply polynomials",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Every term times every term",
+      "text": "To multiply two polynomials, multiply every term of the first one by every term of the second one. Then combine like terms. With three factors, multiply two of them first."
+    },
+    {
+      "heading": "Example 1: Three factors",
+      "text": "(x + 10)(x + 20)(x − 30)\n1. Two factors: x² + 30x + 200.\n2. Times x: x³ + 30x² + 200x. Times −30: −30x² − 900x − 6,000.\n3. Together: x³ − 700x − 6,000.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: The cube of a sum",
+      "text": "(x + 20)³ is (x + 20)(x + 20)(x + 20).\n1. The square is x² + 40x + 400.\n2. Times (x + 20): x³ + 60x² + 1,200x + 8,000.\nThe pattern is (a + b)³ = a³ + 3a²b + 3ab² + b³.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Nine products",
+      "text": "(x² + 20x + 30)(x² − 10x + 50) has three terms times three terms.\n- x⁴ comes once.\n- x³: −10 and 20 make 10.\n- x²: 50, −200 and 30 make −120.\n- x: 1,000 and −300 make 700.\n- The last numbers give 1,500.\nSo the product is x⁴ + 10x³ − 120x² + 700x + 1,500.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Only one coefficient",
+      "text": "What is the number in front of x in (3x² + 20x − 50)(x² + 40x + 60)? Two products have x: 20x × 60 and −50 × 40x. That is 1,200 and −2,000, together −800.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Use a pattern",
+      "text": "(x + 20)²(x − 20)² is the square of (x + 20)(x − 20), which is x² − 400. Its square is x⁴ − 800x² + 160,000.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Compare the coefficients",
+      "text": "(x + 10)(x² + ax + b) = x³ + 30x² + 250x + 500 for every x.\n1. The last numbers: 10b = 500, so b = 50.\n2. In front of x²: a + 10 = 30, so a = 20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Two missing numbers",
+      "text": "In (x² + ax + 20)(x² + bx + 30), the coefficient of x³ is −10, and the coefficient of x is −100. What is the coefficient of x²?\n1. x³ gives a + b = −10.\n2. x gives 30a + 20b = −100.\n3. Together, a = 10 and b = −20.\n4. x² gives 30 + 20 + ab = −150.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "(x + 20)³ is not x³ + 8,000. The middle terms belong to it.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Put x = 1 into the factors and into your product. Both must give the same number.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- Every term meets every term.\n- Exponents are added, and numbers are multiplied.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Multiply (x − 1)(x − 5)(x + 3). Which polynomial do you get?",
+          "answer": "x³ − 3x² − 13x + 15",
+          "wrong": [
+            {
+              "option": "x³ + 3x² − 13x − 15",
+              "text": "Look at the signs in the parentheses. Multiply two factors first: (x − 5)(x + 3) = x² − 2x − 15. Then multiply by (x − 1)."
+            },
+            {
+              "option": "x³ − 3x² + 13x + 15",
+              "text": "Check the sign of the term with x. Multiply two factors first: (x − 5)(x + 3) = x² − 2x − 15. Then multiply by (x − 1)."
+            },
+            {
+              "option": "x³ − 3x² − 13x − 3",
+              "text": "The last numbers are multiplied, not added. Multiply two factors first: (x − 5)(x + 3) = x² − 2x − 15. Then multiply by (x − 1)."
+            }
+          ],
+          "right": "x³ − 3x² − 13x + 15. Multiply two factors first: (x − 5)(x + 3) = x² − 2x − 15. Then multiply by (x − 1)."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Multiply (3x + 5)³. Which polynomial do you get?",
+          "answer": "27x³ + 135x² + 225x + 125",
+          "wrong": [
+            {
+              "option": "27x³ + 45x² + 75x + 125",
+              "text": "Each of the two middle terms comes three times. Square first: 9x² + 30x + 25. Then multiply by (3x + 5) once more."
+            },
+            {
+              "option": "27x³ + 125",
+              "text": "The cube of a sum is not the sum of the cubes. The middle terms are missing. Square first: 9x² + 30x + 25. Then multiply by (3x + 5) once more."
+            },
+            {
+              "option": "9x² + 30x + 25",
+              "text": "That is only the square. Multiply by the factor once more. Square first: 9x² + 30x + 25. Then multiply by (3x + 5) once more."
+            }
+          ],
+          "right": "27x³ + 135x² + 225x + 125. Square first: 9x² + 30x + 25. Then multiply by (3x + 5) once more."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "What is (x² + 2x + 4)(x² − 2x + 5) in standard form?",
+          "answer": "x⁴ + 5x² + 2x + 20",
+          "wrong": [
+            {
+              "option": "x⁴ − 4x² + 2x + 20",
+              "text": "Three products have x². Two of them are missing. There are nine products. The ones with x² are 5x², −4x², 4x², together 5x²."
+            },
+            {
+              "option": "x⁴ + 5x² − 2x + 20",
+              "text": "Check the sign of the term with x. There are nine products. The ones with x² are 5x², −4x², 4x², together 5x²."
+            },
+            {
+              "option": "x⁴ − 4x² + 20",
+              "text": "Multiply every term by every term of the other factor: nine products. There are nine products. The ones with x² are 5x², −4x², 4x², together 5x²."
+            }
+          ],
+          "right": "x⁴ + 5x² + 2x + 20. There are nine products. The ones with x² are 5x², −4x², 4x², together 5x²."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "You multiply (x² + 4x − 8)(2x² + 2x − 7). What is the coefficient of x³?",
+          "answer": "10",
+          "wrong": [
+            {
+              "option": "−10",
+              "text": "The number is right, but its sign is wrong. The products with x³ have the numbers 2 and 8. Together, that is 10."
+            },
+            {
+              "option": "4",
+              "text": "Multiply the terms whose exponents add up to 3. The products with x³ have the numbers 2 and 8. Together, that is 10."
+            },
+            {
+              "option": "−6",
+              "text": "Look at the signs of the products with x³. The products with x³ have the numbers 2 and 8. Together, that is 10."
+            }
+          ],
+          "right": "10. The products with x³ have the numbers 2 and 8. Together, that is 10."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "What is (x + 4)²(x − 4)² in standard form?",
+          "answer": "x⁴ − 32x² + 256",
+          "wrong": [
+            {
+              "option": "x⁴ − 16x² + 256",
+              "text": "The middle term of a square is twice the product. Use (x + 4)(x − 4) = x² − 16, and square it."
+            },
+            {
+              "option": "x⁴ − 256",
+              "text": "(x + 4)(x − 4) comes twice, so square x² − 16. Use (x + 4)(x − 4) = x² − 16, and square it."
+            },
+            {
+              "option": "x⁴ + 256",
+              "text": "The square of a difference has a middle term. Use (x + 4)(x − 4) = x² − 16, and square it."
+            }
+          ],
+          "right": "x⁴ − 32x² + 256. Use (x + 4)(x − 4) = x² − 16, and square it."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "(x + 3)(x² + ax + b) = x³ + 8x² + 7x − 24 is true for every x. Find b.",
+          "answer": "−8",
+          "wrong": [
+            {
+              "option": "5",
+              "text": "That is a. Compare the numbers without x: 3 × b = −24, so b = −8."
+            },
+            {
+              "option": "7",
+              "text": "That is the number in front of x in the product. It has two parts. Compare the numbers without x: 3 × b = −24, so b = −8."
+            },
+            {
+              "option": "8",
+              "text": "The number is right, but its sign is wrong. Compare the numbers without x: 3 × b = −24, so b = −8."
+            }
+          ],
+          "right": "−8. Compare the numbers without x: 3 × b = −24, so b = −8."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "id": "alg2-3.4.3",
+  "number": "3.4.3",
+  "name": "Evaluate polynomials using synthetic division",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "The remainder is a value",
+      "text": "Divide f(x) by (x − c), and call the remainder r. Then f(x) = (x − c) × quotient + r. Put x = c in: the first part is 0, so f(c) = r.\nThis is the **remainder theorem**: the remainder of f(x) ÷ (x − c) is f(c). So synthetic division also finds values."
+    },
+    {
+      "heading": "Example 1: See it",
+      "text": "f(x) = x³ − 20x² + 30x + 50. What is f(20)? Write 20 on the left. The last row is 1, 0, 30, 650. So f(20) = 650.",
+      "kind": "example",
+      "pic": {
+        "kind": "synd",
+        "c": "20",
+        "rows": [
+          [
+            "1",
+            "−20",
+            "30",
+            "50"
+          ],
+          [
+            "",
+            "20",
+            "0",
+            "600"
+          ],
+          [
+            "1",
+            "0",
+            "30",
+            "650"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: Read it",
+      "text": "In a finished synthetic division, −30 stands on the left, and the last number is 400. So f(−30) = 400.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Very high powers",
+      "text": "What is the remainder of 30x¹⁰⁰ + 20x⁵¹ + 10, divided by (x + 1)? You need no division. Put x = −1 in: an even power of −1 is 1, and an odd one is −1. So the remainder is 30 − 20 + 10 = 20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Missing terms",
+      "text": "f(x) = −x⁴ + 90x² + 500. What is f(−10)? The first row is −1, 0, 90, 0, 500. The last row is −1, 10, −10, 100, −500. So f(−10) = −500.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Find a coefficient",
+      "text": "Divide x³ + kx² − 500 by (x − 10). The remainder is 3,500. What is k?\n1. f(10) = 1,000 + 100k − 500 = 3,500.\n2. So 100k = 3,000, and k = 30.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A fraction",
+      "text": "f(x) = 8x³ + 20x² − 30x + 10. For f(1/2), write 1/2 on the left. The last row is 8, 24, −18, 1. So f(1/2) = 1.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Two remainders",
+      "text": "f(x) ÷ (x − 10) has the remainder 250, and f(x) ÷ (x − 30) has the remainder 650. What is the remainder of f(x) ÷ ((x − 10)(x − 30))?\n1. The divisor has the degree 2. So the remainder is mx + b.\n2. f(10) = 250 and f(30) = 650. So 10m + b = 250 and 30m + b = 650.\n3. Subtract: 20m = 400, so m = 20 and b = 50.\nThe remainder is 20x + 50.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "(x + 30) belongs to f(−30), not to f(30).",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "For small numbers, put x into the rule. Do you get the last number of the row?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- The remainder of f(x) ÷ (x − c) is f(c).\n- Only the last number of the last row is the value.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "f(x) = x³ + 3x − 7. What is f(−3)? Use synthetic division.",
+          "answer": "−43",
+          "wrong": [
+            {
+              "option": "43",
+              "text": "The number is right, but its sign is wrong. The last row is 1, −3, 12, −43. Its last number is the remainder, and that is f(−3)."
+            },
+            {
+              "option": "−36",
+              "text": "Add the last number, −7, too. The last row is 1, −3, 12, −43. Its last number is the remainder, and that is f(−3)."
+            },
+            {
+              "option": "12",
+              "text": "That is the number before the last one. The last one is the value. The last row is 1, −3, 12, −43. Its last number is the remainder, and that is f(−3)."
+            }
+          ],
+          "right": "−43. The last row is 1, −3, 12, −43. Its last number is the remainder, and that is f(−3)."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "The picture shows a synthetic division of f(x). What is f(−6)?",
+          "answer": "−339",
+          "wrong": [
+            {
+              "option": "58",
+              "text": "Only the last number of the last row is the remainder. When you divide f(x) by (x + 6), the remainder is f(−6). It is the last number of the last row."
+            },
+            {
+              "option": "9",
+              "text": "That is f(0), the last number of the polynomial. When you divide f(x) by (x + 6), the remainder is f(−6). It is the last number of the last row."
+            },
+            {
+              "option": "−348",
+              "text": "Only the last number of the last row is the remainder. When you divide f(x) by (x + 6), the remainder is f(−6). It is the last number of the last row."
+            }
+          ],
+          "right": "−339. When you divide f(x) by (x + 6), the remainder is f(−6). It is the last number of the last row.",
+          "pic": {
+            "kind": "synd",
+            "c": "−6",
+            "rows": [
+              [
+                "1",
+                "−4",
+                "−2",
+                "9"
+              ],
+              [
+                "",
+                "−6",
+                "60",
+                "−348"
+              ],
+              [
+                "1",
+                "−10",
+                "58",
+                "−339"
+              ]
+            ]
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "You divide 4x⁸⁰ − 2x¹⁴ + 2 by (x + 1). What is the remainder?",
+          "answer": "4",
+          "wrong": [
+            {
+              "option": "−4",
+              "text": "The number is right, but its sign is wrong. The remainder is the value at x = −1. An even power of −1 is 1, an odd one is −1: 4 − 2 + 2 = 4."
+            },
+            {
+              "option": "2",
+              "text": "Add the last number, 2, too. The remainder is the value at x = −1. An even power of −1 is 1, an odd one is −1: 4 − 2 + 2 = 4."
+            },
+            {
+              "option": "8",
+              "text": "Look at which exponents are even and which are odd. The remainder is the value at x = −1. An even power of −1 is 1, an odd one is −1: 4 − 2 + 2 = 4."
+            }
+          ],
+          "right": "4. The remainder is the value at x = −1. An even power of −1 is 1, an odd one is −1: 4 − 2 + 2 = 4."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "f(x) = 2x⁴ − 4x² − 8. What is f(−2)? Use synthetic division.",
+          "answer": "8",
+          "wrong": [
+            {
+              "option": "−8",
+              "text": "The number is right, but its sign is wrong. The first row is 2, 0, −4, 0, −8. The last row is 2, −4, 4, −8, 8, and its last number is f(−2)."
+            },
+            {
+              "option": "7",
+              "text": "That is 1 too little: check your work. The first row is 2, 0, −4, 0, −8. The last row is 2, −4, 4, −8, 8, and its last number is f(−2)."
+            },
+            {
+              "option": "16",
+              "text": "Add the last number, −8, too. The first row is 2, 0, −4, 0, −8. The last row is 2, −4, 4, −8, 8, and its last number is f(−2)."
+            }
+          ],
+          "right": "8. The first row is 2, 0, −4, 0, −8. The last row is 2, −4, 4, −8, 8, and its last number is f(−2)."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "When you divide 2x³ + kx² − 9x + 11 by (x − 2), the remainder is −27. What is k?",
+          "answer": "−9",
+          "wrong": [
+            {
+              "option": "−36",
+              "text": "That is 4k. Divide it by 4. Put x = 2 in. The value must be −27: 9 + 4k = −27. So k = −9."
+            },
+            {
+              "option": "−27",
+              "text": "That is the remainder. Put x = 2 in. The value must be −27: 9 + 4k = −27. So k = −9."
+            },
+            {
+              "option": "9",
+              "text": "The number is right, but its sign is wrong. Put x = 2 in. The value must be −27: 9 + 4k = −27. So k = −9."
+            }
+          ],
+          "right": "−9. Put x = 2 in. The value must be −27: 9 + 4k = −27. So k = −9."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "f(x) = 6x³ − 6x² − 7x − 8. What is f(3/2)?",
+          "answer": "−47/4",
+          "wrong": [
+            {
+              "option": "−125/4",
+              "text": "That is f(−3/2). Look at the sign. Write 3/2 on the left. The last row is 6, 3, −5/2, −47/4, and its last number is f(3/2)."
+            },
+            {
+              "option": "−12",
+              "text": "That is 1/4 too little: check your work. Write 3/2 on the left. The last row is 6, 3, −5/2, −47/4, and its last number is f(3/2)."
+            },
+            {
+              "option": "−5/2",
+              "text": "That is the number before the last one in the last row. Write 3/2 on the left. The last row is 6, 3, −5/2, −47/4, and its last number is f(3/2)."
+            }
+          ],
+          "right": "−47/4. Write 3/2 on the left. The last row is 6, 3, −5/2, −47/4, and its last number is f(3/2)."
+        }
+      ]
+    }
+  ]
+}

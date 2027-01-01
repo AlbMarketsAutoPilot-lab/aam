@@ -1,0 +1,195 @@
+{
+  "id": "alg2-3.6.5",
+  "number": "3.6.5",
+  "name": "Complex conjugate theorem",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "One zero gives you two",
+      "text": "The **complex conjugate theorem** says: if f has real coefficients and a + bi is a zero, then a − bi is a zero, too. So one zero with i helps you twice:\n1. Write down its conjugate.\n2. The pair gives the factor x² − 2ax + a² + b². Its coefficients are real.\n3. Divide f(x) by this factor."
+    },
+    {
+      "heading": "Example 1: The partner",
+      "text": "f has real coefficients and the zero −50 + 30i. Then −50 − 30i is a zero, too. Only the part with i changes its sign.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: The factor",
+      "text": "The zero is 20 + 30i. The pair has the sum 40 and the product 400 + 900 = 1,300. So the factor is x² − 40x + 1,300.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The real zero of a cubic",
+      "text": "f(x) = x³ − 50x² + 1,700x − 13,000 has the zero 20 + 30i. Divide by x² − 40x + 1,300: x − 10 is left. So the real zero is 10.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Only a part with i",
+      "text": "f(x) = x³ − 30x² + 400x − 12,000 has the zero 20i. Then −20i is a zero, too, and the pair gives x² + 400. Divide by it: x − 30 is left. The third zero is 30.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A quartic",
+      "text": "f(x) = x⁴ − 90x³ + 3,100x² − 59,000x + 600,000 has the zero 10 + 20i.\n1. 10 − 20i is a zero, too. The factor is x² − 20x + 500.\n2. Divide by it: x² − 70x + 1,200 is left.\n3. That is (x − 30)(x − 40). The other zeros are 30 and 40.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Use the quadratic formula",
+      "text": "f(x) = x⁴ − 20x³ + 950x² − 18,000x + 45,000 has the zero 30i. The pair gives x² + 900. Divide by it: x² − 20x + 50 is left. Its zeros are 10 ± 5√2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Two missing coefficients",
+      "text": "10 + 20i is a zero of f(x) = x³ + ax² + bx − 15,000, and a and b are real. What is the real zero?\n1. The pair gives the factor x² − 20x + 500.\n2. The last factor is (x − c). The last numbers give −c × 500 = −15,000.\n3. So c = 30. You do not need a and b.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The theorem needs real coefficients. Without them, the conjugate need not be a zero.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Does the last number of your factor have a plus sign? a² + b² is always positive.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "- a + bi and a − bi come together.\n- Divide by the factor of the pair.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "A polynomial function with real coefficients and the degree 4 has the zeros −9 + 7i and −5 − 3i. Which other two zeros does it have?",
+          "answer": "−9 − 7i and −5 + 3i",
+          "wrong": [
+            {
+              "option": "−9 + 3i and −5 − 7i",
+              "text": "Each zero has its own conjugate. The parts do not mix. With real coefficients, zeros with i come in pairs. Only the sign of the part with i changes."
+            },
+            {
+              "option": "9 + 7i and 5 − 3i",
+              "text": "Only the parts with i change their signs. With real coefficients, zeros with i come in pairs. Only the sign of the part with i changes."
+            },
+            {
+              "option": "9 − 7i and 5 + 3i",
+              "text": "The real parts keep their signs. With real coefficients, zeros with i come in pairs. Only the sign of the part with i changes."
+            }
+          ],
+          "right": "−9 − 7i and −5 + 3i. With real coefficients, zeros with i come in pairs. Only the sign of the part with i changes."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "f(x) has real coefficients, and −5 − 3i is a zero of f. Which quadratic expression is a factor of f(x)?",
+          "answer": "x² + 10x + 34",
+          "wrong": [
+            {
+              "option": "x² + 5x + 34",
+              "text": "The sum of the pair is twice −5. −5 + 3i is a zero, too. The sum of the pair is −10, and the product is 25 + 9 = 34."
+            },
+            {
+              "option": "x² + 10x + 16",
+              "text": "(−5 − 3i)(−5 + 3i) = 25 + 9, with a plus sign. −5 + 3i is a zero, too. The sum of the pair is −10, and the product is 25 + 9 = 34."
+            },
+            {
+              "option": "x² − 10x + 34",
+              "text": "The sum of the pair is −10. In front of x stands its opposite. −5 + 3i is a zero, too. The sum of the pair is −10, and the product is 25 + 9 = 34."
+            }
+          ],
+          "right": "x² + 10x + 34. −5 + 3i is a zero, too. The sum of the pair is −10, and the product is 25 + 9 = 34."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "f(x) = x³ − 18x² + 106x − 208 has the zero 5 + i. Find the real zero of f.",
+          "answer": "8",
+          "wrong": [
+            {
+              "option": "10",
+              "text": "That is the sum of the pair. The pair 5 ± i gives the factor x² − 10x + 26. Divide by it: x − 8 is left. It is 0 at x = 8."
+            },
+            {
+              "option": "18",
+              "text": "Divide by x² − 10x + 26, the factor of the pair. The pair 5 ± i gives the factor x² − 10x + 26. Divide by it: x − 8 is left. It is 0 at x = 8."
+            },
+            {
+              "option": "13",
+              "text": "The conjugate is a zero, too. Take both away from the sum of the zeros. The pair 5 ± i gives the factor x² − 10x + 26. Divide by it: x − 8 is left. It is 0 at x = 8."
+            }
+          ],
+          "right": "8. The pair 5 ± i gives the factor x² − 10x + 26. Divide by it: x − 8 is left. It is 0 at x = 8."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "f(x) = x³ + 8x² + 16x + 128 has the zero 4i. Find the other two zeros.",
+          "answer": "−8 and −4i",
+          "wrong": [
+            {
+              "option": "−16 and −4i",
+              "text": "That comes from the product of the pair. Divide f(x) by x² + 16. −4i is a zero, too. The pair gives the factor x² + 16. Divide by it: x + 8 is left."
+            },
+            {
+              "option": "−8 and 8",
+              "text": "The conjugate of 4i is a zero, too. −4i is a zero, too. The pair gives the factor x² + 16. Divide by it: x + 8 is left."
+            },
+            {
+              "option": "−8 and −4",
+              "text": "The conjugate has an i, too. −4i is a zero, too. The pair gives the factor x² + 16. Divide by it: x + 8 is left."
+            }
+          ],
+          "right": "−8 and −4i. −4i is a zero, too. The pair gives the factor x² + 16. Divide by it: x + 8 is left."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "f(x) = x⁴ − 10x³ + 48x² − 166x + 255 has the zero 1 + 4i. What are the other three zeros?",
+          "answer": "1 − 4i, 3 and 5",
+          "wrong": [
+            {
+              "option": "1 − 4i, −3 and 5",
+              "text": "The product of the two real zeros must be 15. The pair gives the factor x² − 2x + 17. Divide by it: x² − 8x + 15 = (x − 5)(x − 3)."
+            },
+            {
+              "option": "−1 − 4i, 3 and 5",
+              "text": "In the conjugate, the real part keeps its sign. The pair gives the factor x² − 2x + 17. Divide by it: x² − 8x + 15 = (x − 5)(x − 3)."
+            },
+            {
+              "option": "−1 + 4i, 3 and 5",
+              "text": "In the conjugate, only the part with i changes its sign. The pair gives the factor x² − 2x + 17. Divide by it: x² − 8x + 15 = (x − 5)(x − 3)."
+            }
+          ],
+          "right": "1 − 4i, 3 and 5. The pair gives the factor x² − 2x + 17. Divide by it: x² − 8x + 15 = (x − 5)(x − 3)."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "f(x) = x⁴ − 2x³ + 32x² − 72x − 144 has the zero 6i. What are the other three zeros?",
+          "answer": "−6i and 1 ± √5",
+          "wrong": [
+            {
+              "option": "−6 and 1 ± √5",
+              "text": "The conjugate has an i, too. The pair gives the factor x² + 36. Divide by it: x² − 2x − 4 is left. The quadratic formula gives 1 ± √5."
+            },
+            {
+              "option": "−6i and 1 ± i√5",
+              "text": "The discriminant of the quotient is positive, so these zeros are real. The pair gives the factor x² + 36. Divide by it: x² − 2x − 4 is left. The quadratic formula gives 1 ± √5."
+            },
+            {
+              "option": "−6i and 2 ± 2√5",
+              "text": "Divide both parts by 2 in the quadratic formula. The pair gives the factor x² + 36. Divide by it: x² − 2x − 4 is left. The quadratic formula gives 1 ± √5."
+            }
+          ],
+          "right": "−6i and 1 ± √5. The pair gives the factor x² + 36. Divide by it: x² − 2x − 4 is left. The quadratic formula gives 1 ± √5."
+        }
+      ]
+    }
+  ]
+}
