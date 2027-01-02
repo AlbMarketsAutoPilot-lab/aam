@@ -23,8 +23,11 @@ const base = (s: Skill) => (rnd: Rnd) => {
   const seen = new Set<string>();
   return six((i,l) => re(() => {
     const q = s(rnd, l, [0,1,3,4,6,7][i]);
-    if (!q || seen.has(q.question + q.answer)) return;
-    seen.add(q.question + q.answer);
+    if (!q) return;
+    // Different coefficients can conceal the same equation, so compare all its roots.
+    const key = q.question.startsWith("Find all solutions") ? q.answer : q.question + q.answer;
+    if (seen.has(key)) return;
+    seen.add(key);
     return q;
   }));
 };

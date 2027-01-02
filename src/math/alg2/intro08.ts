@@ -19,7 +19,7 @@ Many angles have the same sine. To give just one answer, each inverse has its ow
 - Arcsin returns angles from −90° through 90°.
 - Arccos returns angles from 0° through 180°.
 - Arctan returns angles strictly between −90° and 90°.
-Set your calculator to degrees. For a familiar ratio, you can work backward from the unit circle instead.`, [
+Set your calculator to degrees. When combining two inverses, find each principal angle before adding or subtracting. For a familiar ratio, you can work backward from the unit circle instead.`, [
     ["Start at the circle", "The height at 30° is 1/2. Since 30° is in the arcsin range, arcsin(1/2) is 30°."],
     ["Use the horizontal coordinate", "Cosine is negative on the left. The angle in the upper half with cosine −1/2 is 120°. Thus arccos(−1/2) is 120°."],
     ["A negative slope", "The line at −45° has slope −1. Its angle lies in the allowed interval, so arctan(−1) is −45°."],
@@ -64,7 +64,7 @@ An inverse chooses a single angle. Read the range before simplifying.
 - Arcsin uses the right half of the circle, from −π/2 to π/2.
 - Arccos uses the upper half, from 0 to π.
 - Arctan uses the open interval between −π/2 and π/2.
-Keep π as a symbol. Add or subtract fractions using a common denominator.`, [
+For a sum or difference, first find each principal angle separately. Keep π as a symbol. Add or subtract fractions using a common denominator.`, [
     ["A familiar height", "The sine at π/6 is 1/2. The angle is in range, so arcsin(1/2) is π/6."],
     ["A familiar slope", "The tangent at π/4 is 1. The negative slope −1 gives the inverse angle −π/4."],
     ["Choose the upper half", "For arccos(−√2/2), the reference angle is π/4. Go to Quadrant II to get 3π/4."],
@@ -222,7 +222,7 @@ Look at the scale before counting squares. If the labels two squares apart diffe
 1. Add the real parts and divide by two.
 2. Add the imaginary coefficients and divide by two.
 3. Put the two averages together.
-If you know the midpoint M and just one endpoint A, work backward. Twice M is the sum of the endpoints. Subtract A to get the missing endpoint.`, [
+If you know the midpoint M and just one endpoint A, work backward. The movement from either endpoint to M is half the movement to the other end. Twice M is the sum of the endpoints. Subtract A to get the missing endpoint.`, [
     ["Read the segment", "The endpoints are −4 + 2i and 2 + 4i. The horizontal average is −1 and the vertical average is 3. The midpoint is −1 + 3i."],
     ["A horizontal segment", "For 1 − 2i and 7 − 2i, the height remains −2. The real parts average to 4. Use 4 − 2i."],
     ["Cross the origin", "The numbers 5 + 3i and −5 − 3i cancel. Their midpoint is zero."],
@@ -250,7 +250,7 @@ The letter i labels a direction. Use the coefficient alone when you square the v
   plus: guide("Add a movement to a point",
     `A complex number has two useful meanings on a graph. It can name a point, or it can describe the movement from zero to that point. To add two numbers, start at the first point and copy the second movement there. Keep its direction and length unchanged.
 The real parts combine because both describe horizontal moves. The imaginary coefficients combine because both describe vertical moves. A movement to the left can cancel part of a movement to the right. The same happens with up and down.
-To undo an addition, subtract the known movement from the endpoint.`, [
+To undo an addition, subtract the known movement from the endpoint. If two identical moves take you there, divide each component of the total movement by two.`, [
     ["Two plotted points", "Start at the red point 2 + i. The blue point −3 + 2i tells you to move three left and two up. The sum is −1 + 3i."],
     ["A downward move", "Start at 3 + 2i and add 1 − 5i. The new horizontal position is 4 and the new height is −3. Use 4 − 3i."],
     ["Cancel one part", "Add 7 − 2i and −7 + 4i. The horizontal moves cancel. Two units upward remain, giving 2i."],
@@ -262,7 +262,7 @@ To undo an addition, subtract the known movement from the endpoint.`, [
 
   minus: guide("Find the movement between two points",
     `For two complex numbers A and B, the difference A − B describes the displacement from B to A. Picture an arrow with its tail at B and its tip at A. Its horizontal component is the real part of A minus the real part of B. The vertical component is the corresponding difference in imaginary coefficients.
-You can also add the negative of B. Reflect B through the origin to reverse both directions and add that movement to A. This gives the same answer. A displacement keeps its direction even when you move the whole arrow to start at zero.`, [
+You can also add the negative of B. Reflect B through the origin to reverse both directions and add that movement to A. This gives the same answer. To undo two identical moves, find the full displacement and halve both components. A displacement keeps its direction even when you move the whole arrow to start at zero.`, [
     ["From blue to red", "Let A be 3 + i and B be −1 + 3i. To reach red from blue, move four right and two down. The difference is 4 − 2i."],
     ["Subtract a negative", "From 2 + 5i subtract 1 − 3i. The imaginary coefficient becomes 5 plus 3. The result is 1 + 8i."],
     ["Horizontal change", "Subtract 6 + 4i from 2 + 4i. The equal heights cancel. Four units left give −4."],
@@ -275,14 +275,14 @@ You can also add the negative of B. Reflect B through the origin to reverse both
   parts: guide("A length and a direction",
     `Draw a segment from the origin to a nonzero complex number z = a + bi. The length is called the modulus, written |z|. The direction is called an argument, written θ. Measure counterclockwise from the positive real axis.
 The real and imaginary coordinates are the legs of a right triangle. The modulus r is the positive square root of a² + b². Divide both coordinates by r to get cos θ and sin θ. The signs tell you the quadrant, and the absolute values help you recognize a reference angle.
-Choose the argument in one turn beginning at zero. The number zero itself has no argument because it has no direction.`, [
+A counterclockwise quarter turn adds 90° or π/2. A reflection across the imaginary axis reverses the real part. Choose the argument in one turn beginning at zero. The number zero itself has no argument because it has no direction.`, [
     ["A familiar triangle", "For 3 + 4i, the squares add to 25. The modulus is 5. Its argument is arctan(4/3), about 53.1°."],
     ["A point on an axis", "The number −6i points straight down. Its modulus is 6 and its argument is 270°."],
     ["Equal components", "For 2 + 2i, the modulus is √8, or 2√2. Equal positive coordinates give an argument of 45°."],
     ["Use the quadrant", "For −3 + 3i, the reference angle is 45°. The point is in Quadrant II, so the argument is 135°."],
     ["In radians", "The same angle is three quarters of π. Write the pair as (3√2, 3π/4)."],
     ["Take the negative", "Negating 4i moves the point from the top to the bottom. The modulus stays 4 and the angle becomes 3π/2."],
-    ["Reflect in the real axis", "For −√3 + i, the radius is 2 and the angle is 5π/6. Reflection changes the height to −1. The new argument is 2π minus 5π/6, or 7π/6. The pair is (2, 7π/6)."]
+    ["Reflect in the real axis", "For −√3 + i, the radius is 2 and the angle is 5π/6. Double the number, then reflect it across the real axis. The radius doubles to 4. The new argument is 2π minus 5π/6, or 7π/6. The pair is (4, 7π/6)."]
   ], "Tangent alone cannot distinguish opposite rays.", "Rebuild both coordinates using the radius and the angle.", "Length comes from the squares. Direction comes from both signs."),
 
   polar: guide("Write a point as a rotation and a length",
@@ -291,40 +291,40 @@ Choose the argument in one turn beginning at zero. The number zero itself has no
 2. Divide a and b by r. Read the two ratios as cosine and sine, in that order.
 3. Find the angle with both values. Use the requested range and angle unit.
 4. Write the radius outside the parentheses. Use the same angle twice inside.
-A positive radius stretches the point on the unit circle to its correct distance.`, [
+A counterclockwise quarter turn adds 90° or π/2. A reflection across the imaginary axis reverses the real part. A positive radius stretches the point on the unit circle to its correct distance.`, [
     ["Positive real axis", "For 7, the distance is 7 and the angle is zero. Its polar form is 7(cos 0° + i sin 0°)."],
     ["Positive imaginary axis", "The point 5i is five units above zero. Use 5(cos 90° + i sin 90°)."],
     ["A first quadrant point", "For √3 + i, the squares add to 4. Divide by 2 to get √3/2 and 1/2. Use 2(cos 30° + i sin 30°)."],
     ["Go left", "For −√3 + i, cosine is negative and sine is positive. The new angle is 150°. The radius remains 2."],
     ["Radians below the axis", "For 1 − i, the radius is √2. The direction is 7π/4. Use √2(cos 7π/4 + i sin 7π/4)."],
     ["Opposite ray", "Negate √3 + i. Add π to π/6 and keep the radius. Use 2(cos 7π/6 + i sin 7π/6)."],
-    ["Reflect before converting", "Reflect −1 − √3i across the real axis. The new point is −1 + √3i. The radius is 2 and the normalized coordinates are −1/2 and √3/2. Write 2(cos 2π/3 + i sin 2π/3)."]
+    ["Reflect before converting", "Double −1 − √3i and reflect across the real axis. The new point is −2 + 2√3i. The radius is 4 and the normalized coordinates are −1/2 and √3/2. Write 4(cos 2π/3 + i sin 2π/3)."]
   ], "The radius multiplies both parts.", "Check whether the signs of sine and cosine match the final point.", "Normalize the coordinates to find the direction."),
 
   rect: guide("Recover the horizontal and vertical parts",
     `Polar form r(cos θ + i sin θ) gives the radius and angle of a point. Drop a perpendicular from the point to the real axis. The horizontal position is r cos θ and the signed height is r sin θ. Put those numbers into a + bi.
-Begin by reducing a large or negative angle to a familiar position. Add or subtract a full turn, 360° or 2π, as often as needed. Identify the reference angle. Use the quadrant to choose the signs. Exact sine and cosine values let you keep square roots in the answer.`, [
+A counterclockwise quarter turn adds 90° or π/2. A reflection across the imaginary axis reverses the real part. Begin by reducing a large or negative angle to a familiar position. Add or subtract a full turn, 360° or 2π, as often as needed. Identify the reference angle. Use the quadrant to choose the signs. Exact sine and cosine values let you keep square roots in the answer.`, [
     ["An axis", "For radius 9 and angle 180°, cosine is −1 and sine is zero. The number is −9."],
     ["Two components", "For radius 8 and angle 30°, multiply √3/2 and 1/2 by 8. The result is 4√3 + 4i."],
     ["Negative real part", "At 120° the cosine is −1/2 and the sine is √3/2. With radius 6, the point is −3 + 3√3i."],
     ["Equal magnitudes", "For radius 4 and angle 225°, both ratios are −√2/2. This gives −2√2 − 2√2i."],
     ["A negative angle", "An angle of −π/3 ends at 5π/3. With radius 10 the horizontal part is 5 and the height is −5√3. Write 5 − 5√3i."],
     ["An extra turn", "For 13π/6, subtract 2π to get π/6. Radius 6 gives 3√3 + 3i."],
-    ["Reflect a ray", "Take radius 4 and angle 17π/6. Remove a turn to get 5π/6. Reflection across the real axis changes this to 7π/6. Multiply the two ratios by 4 to get −2√3 − 2i."]
+    ["Reflect a ray", "Take radius 4 and angle 17π/6. Remove a turn to get 5π/6. Reflection across the real axis changes this to 7π/6. Double the radius to 8. Multiply the two ratios by 8 to get −4√3 − 4i."]
   ], "Attach i only to the vertical component.", "The squared components should add to the square of the radius.", "Multiply cosine and sine by the same radius."),
 
   mixed: guide("Move between the two forms",
     `Think of a complex number as one point with two descriptions. If the description gives a real part and an imaginary part, you already know the coordinates. If it gives a radius and an angle, you know where to point and how far to go.
 - For polar form, calculate the distance from zero. Divide the coordinates by that distance and identify the angle on the unit circle.
 - For rectangular form, multiply the radius by cosine for the real part and by sine for the imaginary coefficient.
-A drawing can save work. Taking the negative rotates a point half a turn. Reflecting across the real axis keeps the horizontal part and reverses the vertical part.`, [
+A counterclockwise quarter turn adds 90° or π/2. A reflection across the imaginary axis reverses the real part. A drawing can save work. Taking the negative rotates a point half a turn. Reflecting across the real axis keeps the horizontal part and reverses the vertical part.`, [
     ["Read the coordinates", "For 2 + 2√3i, the sum of squares is 16. The radius is 4 and the normalized coordinates are 1/2 and √3/2. Use 4(cos 60° + i sin 60°)."],
     ["Go back", "Multiply 4 by cos 60° and sin 60°. The components are 2 and 2√3, giving the original number."],
     ["A vertical ray", "For −8i the radius is 8. The angle is 270°, giving 8(cos 270° + i sin 270°)."],
     ["A diagonal", "Radius 6 and angle 3π/4 give a negative horizontal part and positive height. The result is −3√2 + 3√2i."],
     ["A half turn", "The negative of 2 + 2√3i has the same radius. Add π to π/3, giving 4(cos 4π/3 + i sin 4π/3)."],
     ["Remove an extra turn", "Radius 2 at 7π/3 gives the same point as radius 2 at π/3. Its rectangular form is 1 + √3i."],
-    ["Reflect after reducing", "For radius 6 at −π/6, the point is 3√3 − 3i. Reflect across the real axis. The radius stays 6, the angle becomes π/6 and the number becomes 3√3 + 3i."]
+    ["Reflect after reducing", "For radius 6 at −π/6, the point is 3√3 − 3i. Double it and reflect across the real axis. The radius becomes 12 and the angle becomes π/6. The result is 6√3 + 6i."]
   ], "Check the requested form and angle unit before selecting an answer.", "Convert back and compare both coordinates.", "Use the description that makes the next step easiest.")
 }, {
   degrees: { "Example 1: Start at the circle": uc(30, {lab:"30°"}).pic! },

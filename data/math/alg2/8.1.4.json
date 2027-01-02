@@ -7,7 +7,7 @@
   "intro": [
     {
       "heading": "Principal angles in radians",
-      "text": "In radian mode, a full turn measures 2π. The coordinates of the unit circle stay the same. Only the labels on the angles change. It helps to picture π/2 at the top, π on the left and 3π/2 at the bottom.\nAn inverse chooses a single angle. Read the range before simplifying.\n- Arcsin uses the right half of the circle, from −π/2 to π/2.\n- Arccos uses the upper half, from 0 to π.\n- Arctan uses the open interval between −π/2 and π/2.\nKeep π as a symbol. Add or subtract fractions using a common denominator."
+      "text": "In radian mode, a full turn measures 2π. The coordinates of the unit circle stay the same. Only the labels on the angles change. It helps to picture π/2 at the top, π on the left and 3π/2 at the bottom.\nAn inverse chooses a single angle. Read the range before simplifying.\n- Arcsin uses the right half of the circle, from −π/2 to π/2.\n- Arccos uses the upper half, from 0 to π.\n- Arctan uses the open interval between −π/2 and π/2.\nFor a sum or difference, first find each principal angle separately. Keep π as a symbol. Add or subtract fractions using a common denominator."
     },
     {
       "heading": "Example 1: A familiar height",
@@ -70,16 +70,16 @@
           "answer": "π/3",
           "wrong": [
             {
-              "option": "π/6",
-              "text": "That uses the complementary reference angle. The input to arcsin is √3/2. In [−π/2, π/2], the angle with this sine is π/3."
+              "option": "2π/3",
+              "text": "The angle returned by arcsin must lie in [−π/2, π/2]. The input to arcsin is √3/2. In [−π/2, π/2], the angle with this sine is π/3."
+            },
+            {
+              "option": "4π/3",
+              "text": "A half turn takes the angle outside the inverse range. The input to arcsin is √3/2. In [−π/2, π/2], the angle with this sine is π/3."
             },
             {
               "option": "−2π/3",
               "text": "Keep the angle in the principal range. The input to arcsin is √3/2. In [−π/2, π/2], the angle with this sine is π/3."
-            },
-            {
-              "option": "−π/3",
-              "text": "Check the sign of the principal angle. The input to arcsin is √3/2. In [−π/2, π/2], the angle with this sine is π/3."
             }
           ],
           "right": "π/3. The input to arcsin is √3/2. In [−π/2, π/2], the angle with this sine is π/3."
@@ -87,97 +87,30 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "Find the exact value in radians of arccos(√2/2).",
-          "answer": "π/4",
-          "wrong": [
-            {
-              "option": "−3π/4",
-              "text": "Keep the angle in the principal range. The input to arccos is √2/2. In [0, π], the angle with this cosine is π/4."
-            },
-            {
-              "option": "5π/4",
-              "text": "A half turn takes the angle outside the inverse range. The input to arccos is √2/2. In [0, π], the angle with this cosine is π/4."
-            },
-            {
-              "option": "−π/4",
-              "text": "Check the sign of the principal angle. The input to arccos is √2/2. In [0, π], the angle with this cosine is π/4."
-            }
-          ],
-          "right": "π/4. The input to arccos is √2/2. In [0, π], the angle with this cosine is π/4."
-        },
-        {
-          "level": "medium",
-          "points": 3,
-          "question": "Find the exact value in radians of arctan(−√3/3).",
-          "answer": "−π/6",
-          "wrong": [
-            {
-              "option": "7π/6",
-              "text": "The angle returned by arctan must lie in (−π/2, π/2). The input to arctan is −√3/3. In (−π/2, π/2), the angle with this tangent is −π/6."
-            },
-            {
-              "option": "π/6",
-              "text": "Check the sign of the principal angle. The input to arctan is −√3/3. In (−π/2, π/2), the angle with this tangent is −π/6."
-            },
-            {
-              "option": "5π/6",
-              "text": "A half turn takes the angle outside the inverse range. The input to arctan is −√3/3. In (−π/2, π/2), the angle with this tangent is −π/6."
-            }
-          ],
-          "right": "−π/6. The input to arctan is −√3/3. In (−π/2, π/2), the angle with this tangent is −π/6."
-        },
-        {
-          "level": "medium",
-          "points": 3,
-          "question": "Find the exact value in radians of arccos(cos(11π/6)).",
+          "question": "Find the exact value in radians of arccos(√3/2).",
           "answer": "π/6",
           "wrong": [
             {
-              "option": "π/3",
-              "text": "That uses the complementary reference angle. The input to arccos is √3/2. In [0, π], the angle with this cosine is π/6."
-            },
-            {
-              "option": "5π/6",
-              "text": "The angle returned by arccos must lie in [0, π]. The input to arccos is √3/2. In [0, π], the angle with this cosine is π/6."
-            },
-            {
               "option": "7π/6",
               "text": "A half turn takes the angle outside the inverse range. The input to arccos is √3/2. In [0, π], the angle with this cosine is π/6."
+            },
+            {
+              "option": "−π/6",
+              "text": "Check the sign of the principal angle. The input to arccos is √3/2. In [0, π], the angle with this cosine is π/6."
+            },
+            {
+              "option": "π/3",
+              "text": "That uses the complementary reference angle. The input to arccos is √3/2. In [0, π], the angle with this cosine is π/6."
             }
           ],
           "right": "π/6. The input to arccos is √3/2. In [0, π], the angle with this cosine is π/6."
         },
         {
-          "level": "hard",
-          "points": 6,
-          "question": "Find the exact value in radians of arccos(cos(10π/3)).",
-          "answer": "2π/3",
-          "wrong": [
-            {
-              "option": "5π/3",
-              "text": "A half turn takes the angle outside the inverse range. The input to arccos is −1/2. In [0, π], the angle with this cosine is 2π/3."
-            },
-            {
-              "option": "−π/3",
-              "text": "Keep the angle in the principal range. The input to arccos is −1/2. In [0, π], the angle with this cosine is 2π/3."
-            },
-            {
-              "option": "−π/6",
-              "text": "That uses the complementary reference angle. The input to arccos is −1/2. In [0, π], the angle with this cosine is 2π/3."
-            }
-          ],
-          "right": "2π/3. The input to arccos is −1/2. In [0, π], the angle with this cosine is 2π/3."
-        },
-        {
-          "level": "hard",
-          "points": 6,
-          "question": "Find the exact value in radians of arctan(tan(11π/3)).",
+          "level": "medium",
+          "points": 3,
+          "question": "Find the exact value in radians of arctan(−√3).",
           "answer": "−π/3",
           "wrong": [
-            {
-              "option": "π/3",
-              "text": "Check the sign of the principal angle. The input to arctan is −√3. In (−π/2, π/2), the angle with this tangent is −π/3."
-            },
             {
               "option": "4π/3",
               "text": "The angle returned by arctan must lie in (−π/2, π/2). The input to arctan is −√3. In (−π/2, π/2), the angle with this tangent is −π/3."
@@ -185,9 +118,76 @@
             {
               "option": "−4π/3",
               "text": "Keep the angle in the principal range. The input to arctan is −√3. In (−π/2, π/2), the angle with this tangent is −π/3."
+            },
+            {
+              "option": "2π/3",
+              "text": "A half turn takes the angle outside the inverse range. The input to arctan is −√3. In (−π/2, π/2), the angle with this tangent is −π/3."
             }
           ],
           "right": "−π/3. The input to arctan is −√3. In (−π/2, π/2), the angle with this tangent is −π/3."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Find the exact value in radians of arcsin(sin(7π/6)).",
+          "answer": "−π/6",
+          "wrong": [
+            {
+              "option": "7π/6",
+              "text": "The functions cancel directly only inside the inverse range. The input to arcsin is −1/2. In [−π/2, π/2], the angle with this sine is −π/6."
+            },
+            {
+              "option": "π/6",
+              "text": "Check the sign of the principal angle. The input to arcsin is −1/2. In [−π/2, π/2], the angle with this sine is −π/6."
+            },
+            {
+              "option": "5π/6",
+              "text": "A half turn takes the angle outside the inverse range. The input to arcsin is −1/2. In [−π/2, π/2], the angle with this sine is −π/6."
+            }
+          ],
+          "right": "−π/6. The input to arcsin is −1/2. In [−π/2, π/2], the angle with this sine is −π/6."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Find the exact value in radians of 19π/12 + 2arctan(tan(11π/3)).",
+          "answer": "11π/12",
+          "wrong": [
+            {
+              "option": "5π/4",
+              "text": "Multiply the inverse angle by the coefficient first. The input to arctan is −√3. In (−π/2, π/2), the angle with this tangent is −π/3. Now add −2π/3 to 19π/12."
+            },
+            {
+              "option": "9π/4",
+              "text": "Check the sign before the inverse. The input to arctan is −√3. In (−π/2, π/2), the angle with this tangent is −π/3. Now add −2π/3 to 19π/12."
+            },
+            {
+              "option": "−13π/12",
+              "text": "Keep the angle in the principal range. The input to arctan is −√3. In (−π/2, π/2), the angle with this tangent is −π/3. Now add −2π/3 to 19π/12."
+            }
+          ],
+          "right": "11π/12. The input to arctan is −√3. In (−π/2, π/2), the angle with this tangent is −π/3. Now add −2π/3 to 19π/12."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Find the exact value in radians of arccos(√3/2) + arcsin(sin(9π/4)).",
+          "answer": "5π/12",
+          "wrong": [
+            {
+              "option": "−π/12",
+              "text": "Check the sign of the principal angle. arccos(√3/2) gives π/6. The input to arcsin is √2/2. In [−π/2, π/2], the angle with this sine is π/4. Now add π/4 to π/6."
+            },
+            {
+              "option": "17π/12",
+              "text": "A half turn takes the angle outside the inverse range. arccos(√3/2) gives π/6. The input to arcsin is √2/2. In [−π/2, π/2], the angle with this sine is π/4. Now add π/4 to π/6."
+            },
+            {
+              "option": "11π/12",
+              "text": "The angle returned by arcsin must lie in [−π/2, π/2]. arccos(√3/2) gives π/6. The input to arcsin is √2/2. In [−π/2, π/2], the angle with this sine is π/4. Now add π/4 to π/6."
+            }
+          ],
+          "right": "5π/12. arccos(√3/2) gives π/6. The input to arcsin is √2/2. In [−π/2, π/2], the angle with this sine is π/4. Now add π/4 to π/6."
         }
       ]
     }

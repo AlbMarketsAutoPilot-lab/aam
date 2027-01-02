@@ -7,7 +7,7 @@
   "intro": [
     {
       "heading": "Halfway in both directions",
-      "text": "The midpoint of a segment in the complex plane is a complex number. To reach it, travel halfway from one endpoint to the other. That means covering half the horizontal change and half the vertical change. You can get the same result by averaging the endpoints.\n1. Add the real parts and divide by two.\n2. Add the imaginary coefficients and divide by two.\n3. Put the two averages together.\nIf you know the midpoint M and just one endpoint A, work backward. Twice M is the sum of the endpoints. Subtract A to get the missing endpoint."
+      "text": "The midpoint of a segment in the complex plane is a complex number. To reach it, travel halfway from one endpoint to the other. That means covering half the horizontal change and half the vertical change. You can get the same result by averaging the endpoints.\n1. Add the real parts and divide by two.\n2. Add the imaginary coefficients and divide by two.\n3. Put the two averages together.\nIf you know the midpoint M and just one endpoint A, work backward. The movement from either endpoint to M is half the movement to the other end. Twice M is the sum of the endpoints. Subtract A to get the missing endpoint."
     },
     {
       "heading": "Example 1: Read the segment",
@@ -219,23 +219,23 @@
         {
           "level": "hard",
           "points": 6,
-          "question": "One endpoint is 1 − 8i and the midpoint is 4 − 7i. Find the other endpoint as a complex number.",
+          "question": "One endpoint is 2 − 7i and the midpoint is 4.5 − 6.5i. Find the other endpoint as a complex number.",
           "answer": "7 − 6i",
           "wrong": [
             {
               "option": "6 + 7i",
-              "text": "A quarter turn moves the point to a different ray. Double the midpoint to recover the sum 8 − 14i. Subtract 1 − 8i from that sum."
+              "text": "A quarter turn moves the point to a different ray. Double the midpoint to recover the sum 9 − 13i. Subtract 2 − 7i from that sum."
             },
             {
-              "option": "5 − 15i",
-              "text": "Use twice the midpoint minus the known endpoint. Double the midpoint to recover the sum 8 − 14i. Subtract 1 − 8i from that sum."
+              "option": "6.5 − 13.5i",
+              "text": "Use twice the midpoint minus the known endpoint. Double the midpoint to recover the sum 9 − 13i. Subtract 2 − 7i from that sum."
             },
             {
               "option": "7 + 6i",
-              "text": "That reverses the vertical direction. Double the midpoint to recover the sum 8 − 14i. Subtract 1 − 8i from that sum."
+              "text": "That reverses the vertical direction. Double the midpoint to recover the sum 9 − 13i. Subtract 2 − 7i from that sum."
             }
           ],
-          "right": "7 − 6i. Double the midpoint to recover the sum 8 − 14i. Subtract 1 − 8i from that sum."
+          "right": "7 − 6i. Double the midpoint to recover the sum 9 − 13i. Subtract 2 − 7i from that sum."
         }
       ]
     }

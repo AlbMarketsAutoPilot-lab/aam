@@ -7,7 +7,7 @@
   "intro": [
     {
       "heading": "Add a movement to a point",
-      "text": "A complex number has two useful meanings on a graph. It can name a point, or it can describe the movement from zero to that point. To add two numbers, start at the first point and copy the second movement there. Keep its direction and length unchanged.\nThe real parts combine because both describe horizontal moves. The imaginary coefficients combine because both describe vertical moves. A movement to the left can cancel part of a movement to the right. The same happens with up and down.\nTo undo an addition, subtract the known movement from the endpoint."
+      "text": "A complex number has two useful meanings on a graph. It can name a point, or it can describe the movement from zero to that point. To add two numbers, start at the first point and copy the second movement there. Keep its direction and length unchanged.\nThe real parts combine because both describe horizontal moves. The imaginary coefficients combine because both describe vertical moves. A movement to the left can cancel part of a movement to the right. The same happens with up and down.\nTo undo an addition, subtract the known movement from the endpoint. If two identical moves take you there, divide each component of the total movement by two."
     },
     {
       "heading": "Example 1: Two plotted points",
@@ -95,32 +95,32 @@
           "level": "easy",
           "points": 1,
           "question": "The red point is A and the blue point is B. Find A + B as a complex number.",
-          "answer": "5",
+          "answer": "6 + i",
           "wrong": [
             {
-              "option": "5i",
-              "text": "A quarter turn moves the point to a different ray. Add horizontal parts together and vertical parts together. Start at (3, −1) and move by (2, 1) to (5, 0)."
+              "option": "6 − 7i",
+              "text": "Check the sign on the imaginary part of the second number. Add horizontal parts together and vertical parts together. Start at (5, −3) and move by (1, 4) to (6, 1)."
             },
             {
-              "option": "5 − 2i",
-              "text": "Check the sign on the imaginary part of the second number. Add horizontal parts together and vertical parts together. Start at (3, −1) and move by (2, 1) to (5, 0)."
+              "option": "−6 − i",
+              "text": "That reflects the point through the origin. Add horizontal parts together and vertical parts together. Start at (5, −3) and move by (1, 4) to (6, 1)."
             },
             {
-              "option": "1 − 2i",
-              "text": "That uses the other operation. Add horizontal parts together and vertical parts together. Start at (3, −1) and move by (2, 1) to (5, 0)."
+              "option": "4 − 7i",
+              "text": "That uses the other operation. Add horizontal parts together and vertical parts together. Start at (5, −3) and move by (1, 4) to (6, 1)."
             }
           ],
-          "right": "5. Add horizontal parts together and vertical parts together. Start at (3, −1) and move by (2, 1) to (5, 0).",
+          "right": "6 + i. Add horizontal parts together and vertical parts together. Start at (5, −3) and move by (1, 4) to (6, 1).",
           "pic": {
             "kind": "argand",
             "points": [
               [
-                3,
-                -1
+                5,
+                -3
               ],
               [
-                2,
-                1
+                1,
+                4
               ]
             ],
             "step": 1
@@ -129,107 +129,117 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "Find (−3 + i) + (3 + 3i) in the complex plane.",
-          "answer": "4i",
+          "question": "Find (1 − 2i) + (−5 − 3i) in the complex plane.",
+          "answer": "−4 − 5i",
           "wrong": [
             {
-              "option": "−4i",
-              "text": "That reflects the point through the origin. Add horizontal parts together and vertical parts together. Start at (−3, 1) and move by (3, 3) to (0, 4)."
+              "option": "−4 + 5i",
+              "text": "That reverses the vertical direction. Add horizontal parts together and vertical parts together. Start at (1, −2) and move by (−5, −3) to (−4, −5)."
             },
             {
-              "option": "4",
-              "text": "The real part comes first, along the horizontal axis. Add horizontal parts together and vertical parts together. Start at (−3, 1) and move by (3, 3) to (0, 4)."
+              "option": "5 − 4i",
+              "text": "A quarter turn moves the point to a different ray. Add horizontal parts together and vertical parts together. Start at (1, −2) and move by (−5, −3) to (−4, −5)."
             },
             {
-              "option": "−2i",
-              "text": "Check the sign on the imaginary part of the second number. Add horizontal parts together and vertical parts together. Start at (−3, 1) and move by (3, 3) to (0, 4)."
+              "option": "6 − 5i",
+              "text": "Check the sign on the real part of the second number. Add horizontal parts together and vertical parts together. Start at (1, −2) and move by (−5, −3) to (−4, −5)."
             }
           ],
-          "right": "4i. Add horizontal parts together and vertical parts together. Start at (−3, 1) and move by (3, 3) to (0, 4)."
+          "right": "−4 − 5i. Add horizontal parts together and vertical parts together. Start at (1, −2) and move by (−5, −3) to (−4, −5)."
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "Find (−4 + 3i) + (10 − 2i) in the complex plane.",
-          "answer": "6 + i",
+          "question": "Find (−5 − 8i) + (5 − 9i) in the complex plane.",
+          "answer": "−17i",
           "wrong": [
             {
-              "option": "−6 + i",
-              "text": "That reverses the horizontal direction. Add horizontal parts together and vertical parts together. Start at (−4, 3) and move by (10, −2) to (6, 1)."
+              "option": "17",
+              "text": "A quarter turn moves the point to a different ray. Add horizontal parts together and vertical parts together. Start at (−5, −8) and move by (5, −9) to (0, −17)."
             },
             {
-              "option": "−1 + 6i",
-              "text": "A quarter turn moves the point to a different ray. Add horizontal parts together and vertical parts together. Start at (−4, 3) and move by (10, −2) to (6, 1)."
+              "option": "−10 + i",
+              "text": "That uses the other operation. Add horizontal parts together and vertical parts together. Start at (−5, −8) and move by (5, −9) to (0, −17)."
             },
             {
-              "option": "6 − i",
-              "text": "That reverses the vertical direction. Add horizontal parts together and vertical parts together. Start at (−4, 3) and move by (10, −2) to (6, 1)."
+              "option": "17i",
+              "text": "That reflects the point through the origin. Add horizontal parts together and vertical parts together. Start at (−5, −8) and move by (5, −9) to (0, −17)."
             }
           ],
-          "right": "6 + i. Add horizontal parts together and vertical parts together. Start at (−4, 3) and move by (10, −2) to (6, 1)."
+          "right": "−17i. Add horizontal parts together and vertical parts together. Start at (−5, −8) and move by (5, −9) to (0, −17)."
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "Starting at −4 − 12i, move by the vector (−12, 4). Find the endpoint as a complex number.",
-          "answer": "−16 − 8i",
+          "question": "Starting at 8 + 9i, move by the vector (12, −8). Find the endpoint as a complex number.",
+          "answer": "20 + i",
           "wrong": [
             {
-              "option": "8 − 16i",
-              "text": "That uses the other operation. Add horizontal parts together and vertical parts together. Start at (−4, −12) and move by (−12, 4) to (−16, −8)."
+              "option": "−4 + 17i",
+              "text": "That uses the other operation. Add horizontal parts together and vertical parts together. Start at (8, 9) and move by (12, −8) to (20, 1)."
             },
             {
-              "option": "−16 − 16i",
-              "text": "Check the sign on the imaginary part of the second number. Add horizontal parts together and vertical parts together. Start at (−4, −12) and move by (−12, 4) to (−16, −8)."
+              "option": "20 − i",
+              "text": "That reverses the vertical direction. Add horizontal parts together and vertical parts together. Start at (8, 9) and move by (12, −8) to (20, 1)."
             },
             {
-              "option": "−8 − 16i",
-              "text": "The real part comes first, along the horizontal axis. Add horizontal parts together and vertical parts together. Start at (−4, −12) and move by (−12, 4) to (−16, −8)."
+              "option": "20 + 17i",
+              "text": "Check the sign on the imaginary part of the second number. Add horizontal parts together and vertical parts together. Start at (8, 9) and move by (12, −8) to (20, 1)."
             }
           ],
-          "right": "−16 − 8i. Add horizontal parts together and vertical parts together. Start at (−4, −12) and move by (−12, 4) to (−16, −8)."
+          "right": "20 + i. Add horizontal parts together and vertical parts together. Start at (8, 9) and move by (12, −8) to (20, 1)."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "Solve for w in the complex plane.\n(−3 − 12i) + w = 6 − 5i",
-          "answer": "9 + 7i",
+          "question": "Solve for w in the complex plane.\n(11 + 10i) + w = 15 + 14i",
+          "answer": "4 + 4i",
           "wrong": [
             {
-              "option": "−9 − 7i",
-              "text": "That gives the negative of w. Subtract −3 − 12i from 6 − 5i to recover the missing addend."
+              "option": "26 + 24i",
+              "text": "Check which operation undoes the known term. Subtract 11 + 10i from 15 + 14i to recover the missing addend."
             },
             {
-              "option": "−9 + 7i",
-              "text": "That reverses the horizontal direction. Subtract −3 − 12i from 6 − 5i to recover the missing addend."
+              "option": "−4 − 4i",
+              "text": "That reflects the point through the origin. Subtract 11 + 10i from 15 + 14i to recover the missing addend."
             },
             {
-              "option": "9 − 7i",
-              "text": "That reverses the vertical direction. Subtract −3 − 12i from 6 − 5i to recover the missing addend."
+              "option": "−4 + 4i",
+              "text": "That reverses the horizontal direction. Subtract 11 + 10i from 15 + 14i to recover the missing addend."
             }
           ],
-          "right": "9 + 7i. Subtract −3 − 12i from 6 − 5i to recover the missing addend."
+          "right": "4 + 4i. Subtract 11 + 10i from 15 + 14i to recover the missing addend."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "Solve for w in the complex plane.\nw + (12 + 11i) = 15 + 8i",
-          "answer": "3 − 3i",
+          "question": "The plotted point is P. Solve for w in the complex plane.\nw + (9 − i) = P",
+          "answer": "−7 − 4i",
           "wrong": [
             {
-              "option": "−3 + 3i",
-              "text": "That gives the negative of w. Subtract 12 + 11i from both sides."
+              "option": "11 − 6i",
+              "text": "Check which operation undoes the known term. Read P as 2 − 5i. Subtract 9 − i from both sides."
             },
             {
-              "option": "27 + 19i",
-              "text": "Check which operation undoes the known term. Subtract 12 + 11i from both sides."
+              "option": "−7 + 4i",
+              "text": "That reverses the vertical direction. Read P as 2 − 5i. Subtract 9 − i from both sides."
             },
             {
-              "option": "15 + 8i",
-              "text": "That leaves the combined value instead of isolating w. Subtract 12 + 11i from both sides."
+              "option": "7 − 4i",
+              "text": "That reverses the horizontal direction. Read P as 2 − 5i. Subtract 9 − i from both sides."
             }
           ],
-          "right": "3 − 3i. Subtract 12 + 11i from both sides."
+          "right": "−7 − 4i. Read P as 2 − 5i. Subtract 9 − i from both sides.",
+          "pic": {
+            "kind": "argand",
+            "points": [
+              [
+                2,
+                -5
+              ]
+            ],
+            "step": 1
+          }
         }
       ]
     }

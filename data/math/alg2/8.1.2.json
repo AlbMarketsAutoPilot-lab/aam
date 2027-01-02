@@ -70,16 +70,16 @@
           "answer": "240°, 300°",
           "wrong": [
             {
-              "option": "150°, 210°",
-              "text": "This exchanges sine and cosine. In one turn, x can match 240°, 300°."
-            },
-            {
               "option": "240°",
               "text": "Keep the principal branch as well. In one turn, x can match 240°, 300°."
             },
             {
-              "option": "300°",
-              "text": "One inverse value misses the second branch. In one turn, x can match 240°, 300°."
+              "option": "120°, 300°",
+              "text": "Only tangent among the three primary functions repeats every half turn. In one turn, x can match 240°, 300°."
+            },
+            {
+              "option": "30°, 330°",
+              "text": "A quarter turn exchanges the two coordinates and changes one sign. In one turn, x can match 240°, 300°."
             }
           ],
           "right": "240°, 300°. In one turn, x can match 240°, 300°."
@@ -87,107 +87,107 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "Find all solutions for 0° ≤ x < 360°.\ncos(x) = −1/2",
-          "answer": "120°, 240°",
+          "question": "Find all solutions for 0° ≤ x < 360°.\ncos(x) = √2/2",
+          "answer": "45°, 315°",
           "wrong": [
             {
-              "option": "210°, 330°",
-              "text": "A quarter turn exchanges the two coordinates and changes one sign. In one turn, x can match 120°, 240°."
+              "option": "45°, 225°",
+              "text": "Only tangent among the three primary functions repeats every half turn. In one turn, x can match 45°, 315°."
             },
             {
-              "option": "120°",
-              "text": "One inverse value misses the second branch. In one turn, x can match 120°, 240°."
+              "option": "45°",
+              "text": "One inverse value misses the second branch. In one turn, x can match 45°, 315°."
             },
             {
-              "option": "120°, 300°",
-              "text": "Only tangent among the three primary functions repeats every half turn. In one turn, x can match 120°, 240°."
+              "option": "45°, 135°",
+              "text": "That uses the symmetry of sine. In one turn, x can match 45°, 315°."
             }
           ],
-          "right": "120°, 240°. In one turn, x can match 120°, 240°."
+          "right": "45°, 315°. In one turn, x can match 45°, 315°."
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "Find all solutions for 0° ≤ x < 360°.\n2 sin(x) + 8 = √3 + 8",
-          "answer": "60°, 120°",
+          "question": "Find all solutions for 0° ≤ x < 360°.\n6 sin(x) + 1 = −2",
+          "answer": "210°, 330°",
           "wrong": [
             {
-              "option": "120°",
-              "text": "Keep the principal branch as well. Subtract 8 and divide by 2. This gives sin(x) = √3/2. In one turn, x can match 60°, 120°."
+              "option": "210°",
+              "text": "Keep the principal branch as well. Subtract 1 and divide by 6. This gives sin(x) = −1/2. In one turn, x can match 210°, 330°."
             },
             {
-              "option": "240°, 300°",
-              "text": "Reflecting across the horizontal axis changes the sine. Subtract 8 and divide by 2. This gives sin(x) = √3/2. In one turn, x can match 60°, 120°."
+              "option": "150°, 330°",
+              "text": "Only tangent among the three primary functions repeats every half turn. Subtract 1 and divide by 6. This gives sin(x) = −1/2. In one turn, x can match 210°, 330°."
             },
             {
-              "option": "60°",
-              "text": "One inverse value misses the second branch. Subtract 8 and divide by 2. This gives sin(x) = √3/2. In one turn, x can match 60°, 120°."
+              "option": "60°, 300°",
+              "text": "A quarter turn exchanges the two coordinates and changes one sign. Subtract 1 and divide by 6. This gives sin(x) = −1/2. In one turn, x can match 210°, 330°."
             }
           ],
-          "right": "60°, 120°. Subtract 8 and divide by 2. This gives sin(x) = √3/2. In one turn, x can match 60°, 120°."
+          "right": "210°, 330°. Subtract 1 and divide by 6. This gives sin(x) = −1/2. In one turn, x can match 210°, 330°."
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "Find all solutions for 0° ≤ x < 360°.\n2 cos(x) + 2 = 1",
-          "answer": "120°, 240°",
+          "question": "Find all solutions for 0° ≤ x < 360°.\n6 cos(x) + 7 = 3√3 + 7",
+          "answer": "30°, 330°",
           "wrong": [
-            {
-              "option": "120°, 300°",
-              "text": "Only tangent among the three primary functions repeats every half turn. Subtract 2 and divide by 2. This gives cos(x) = −1/2. In one turn, x can match 120°, 240°."
-            },
             {
               "option": "60°, 120°",
-              "text": "That uses the symmetry of sine. Subtract 2 and divide by 2. This gives cos(x) = −1/2. In one turn, x can match 120°, 240°."
+              "text": "This exchanges sine and cosine. Subtract 7 and divide by 6. This gives cos(x) = √3/2. In one turn, x can match 30°, 330°."
             },
             {
-              "option": "210°, 330°",
-              "text": "A quarter turn exchanges the two coordinates and changes one sign. Subtract 2 and divide by 2. This gives cos(x) = −1/2. In one turn, x can match 120°, 240°."
+              "option": "150°, 210°",
+              "text": "Reflecting across the vertical axis changes the cosine. Subtract 7 and divide by 6. This gives cos(x) = √3/2. In one turn, x can match 30°, 330°."
+            },
+            {
+              "option": "30°, 150°",
+              "text": "That uses the symmetry of sine. Subtract 7 and divide by 6. This gives cos(x) = √3/2. In one turn, x can match 30°, 330°."
             }
           ],
-          "right": "120°, 240°. Subtract 2 and divide by 2. This gives cos(x) = −1/2. In one turn, x can match 120°, 240°."
+          "right": "30°, 330°. Subtract 7 and divide by 6. This gives cos(x) = √3/2. In one turn, x can match 30°, 330°."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "Find all solutions for 0° ≤ x < 360°.\ncos(2x) = √3/2",
-          "answer": "15°, 165°, 195°, 345°",
+          "question": "Find all solutions for 0° ≤ x < 360°.\ntan(2x) = 1",
+          "answer": "22.5°, 112.5°, 202.5°, 292.5°",
           "wrong": [
             {
-              "option": "75°, 105°, 255°, 285°",
-              "text": "Reflecting across the vertical axis changes the cosine. In one turn, 2x can match 30°, 330°. Halve each angle, then add 180° to each for the next turn."
+              "option": "67.5°, 157.5°, 247.5°, 337.5°",
+              "text": "Reflecting across the horizontal axis changes the sine. In one turn, 2x can match 45°, 225°. Halve each angle, then add 180° to each for the next turn."
+            },
+            {
+              "option": "22.5°, 67.5°, 202.5°, 247.5°",
+              "text": "That uses the symmetry of sine. In one turn, 2x can match 45°, 225°. Halve each angle, then add 180° to each for the next turn."
+            },
+            {
+              "option": "45°, 225°",
+              "text": "Divide the adjusted angles by two and include both turns. In one turn, 2x can match 45°, 225°. Halve each angle, then add 180° to each for the next turn."
+            }
+          ],
+          "right": "22.5°, 112.5°, 202.5°, 292.5°. In one turn, 2x can match 45°, 225°. Halve each angle, then add 180° to each for the next turn."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Find all solutions for 0° ≤ x < 360°.\ntan(2x + 75°) = √3/3",
+          "answer": "67.5°, 157.5°, 247.5°, 337.5°",
+          "wrong": [
+            {
+              "option": "67.5°, 247.5°",
+              "text": "Keep the principal branch as well. In one turn, 2x + 75° can match 30°, 210°. Subtract 75° and wrap around a full turn. Halve each angle, then add 180° to each for the next turn."
             },
             {
               "option": "15°, 105°, 195°, 285°",
-              "text": "Only tangent among the three primary functions repeats every half turn. In one turn, 2x can match 30°, 330°. Halve each angle, then add 180° to each for the next turn."
+              "text": "The inner angle still contains a shift. In one turn, 2x + 75° can match 30°, 210°. Subtract 75° and wrap around a full turn. Halve each angle, then add 180° to each for the next turn."
             },
             {
-              "option": "15°, 195°",
-              "text": "One inverse value misses the second branch. In one turn, 2x can match 30°, 330°. Halve each angle, then add 180° to each for the next turn."
+              "option": "37.5°, 157.5°, 217.5°, 337.5°",
+              "text": "That uses the symmetry of sine. In one turn, 2x + 75° can match 30°, 210°. Subtract 75° and wrap around a full turn. Halve each angle, then add 180° to each for the next turn."
             }
           ],
-          "right": "15°, 165°, 195°, 345°. In one turn, 2x can match 30°, 330°. Halve each angle, then add 180° to each for the next turn."
-        },
-        {
-          "level": "hard",
-          "points": 6,
-          "question": "Find all solutions for 0° ≤ x < 360°.\nsin(2x + 35°) = −1/2",
-          "answer": "87.5°, 147.5°, 267.5°, 327.5°",
-          "wrong": [
-            {
-              "option": "2.5°, 122.5°, 182.5°, 302.5°",
-              "text": "Undo the angle shift in the opposite direction. In one turn, 2x + 35° can match 210°, 330°. Subtract 35° and wrap around a full turn. Halve each angle, then add 180° to each for the next turn."
-            },
-            {
-              "option": "57.5°, 177.5°, 237.5°, 357.5°",
-              "text": "Reflecting across the horizontal axis changes the sine. In one turn, 2x + 35° can match 210°, 330°. Subtract 35° and wrap around a full turn. Halve each angle, then add 180° to each for the next turn."
-            },
-            {
-              "option": "42.5°, 102.5°, 222.5°, 282.5°",
-              "text": "This exchanges sine and cosine. In one turn, 2x + 35° can match 210°, 330°. Subtract 35° and wrap around a full turn. Halve each angle, then add 180° to each for the next turn."
-            }
-          ],
-          "right": "87.5°, 147.5°, 267.5°, 327.5°. In one turn, 2x + 35° can match 210°, 330°. Subtract 35° and wrap around a full turn. Halve each angle, then add 180° to each for the next turn."
+          "right": "67.5°, 157.5°, 247.5°, 337.5°. In one turn, 2x + 75° can match 30°, 210°. Subtract 75° and wrap around a full turn. Halve each angle, then add 180° to each for the next turn."
         }
       ]
     }

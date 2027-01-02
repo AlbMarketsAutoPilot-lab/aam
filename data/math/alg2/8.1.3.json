@@ -70,16 +70,16 @@
           "answer": "45°, 135°",
           "wrong": [
             {
-              "option": "225°, 315°",
-              "text": "Reflecting across the horizontal axis changes the sine. Take reciprocals to get sin(x) = √2/2. In one turn, x can match 45°, 135°."
+              "option": "45°, 315°",
+              "text": "That uses the symmetry of cosine. Take reciprocals to get sin(x) = √2/2. In one turn, x can match 45°, 135°."
+            },
+            {
+              "option": "45°, 225°",
+              "text": "Only tangent among the three primary functions repeats every half turn. Take reciprocals to get sin(x) = √2/2. In one turn, x can match 45°, 135°."
             },
             {
               "option": "135°, 225°",
               "text": "A quarter turn exchanges the two coordinates and changes one sign. Take reciprocals to get sin(x) = √2/2. In one turn, x can match 45°, 135°."
-            },
-            {
-              "option": "45°, 315°",
-              "text": "This exchanges sine and cosine. Take reciprocals to get sin(x) = √2/2. In one turn, x can match 45°, 135°."
             }
           ],
           "right": "45°, 135°. Take reciprocals to get sin(x) = √2/2. In one turn, x can match 45°, 135°."
@@ -87,107 +87,107 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "Find all solutions for 0° ≤ x < 360°.\nsec(x) = 2√3/3",
-          "answer": "30°, 330°",
+          "question": "Find all solutions for 0° ≤ x < 360°.\nsec(x) = √2",
+          "answer": "45°, 315°",
           "wrong": [
             {
-              "option": "60°, 120°",
-              "text": "A quarter turn exchanges the two coordinates and changes one sign. Take reciprocals to get cos(x) = √3/2. In one turn, x can match 30°, 330°."
+              "option": "45°, 135°",
+              "text": "A quarter turn exchanges the two coordinates and changes one sign. Take reciprocals to get cos(x) = √2/2. In one turn, x can match 45°, 315°."
             },
             {
-              "option": "150°, 210°",
-              "text": "Reflecting across the vertical axis changes the cosine. Take reciprocals to get cos(x) = √3/2. In one turn, x can match 30°, 330°."
+              "option": "45°, 225°",
+              "text": "Only tangent among the three primary functions repeats every half turn. Take reciprocals to get cos(x) = √2/2. In one turn, x can match 45°, 315°."
             },
             {
-              "option": "30°, 150°",
-              "text": "That uses the symmetry of sine. Take reciprocals to get cos(x) = √3/2. In one turn, x can match 30°, 330°."
+              "option": "315°",
+              "text": "Keep the principal branch as well. Take reciprocals to get cos(x) = √2/2. In one turn, x can match 45°, 315°."
             }
           ],
-          "right": "30°, 330°. Take reciprocals to get cos(x) = √3/2. In one turn, x can match 30°, 330°."
+          "right": "45°, 315°. Take reciprocals to get cos(x) = √2/2. In one turn, x can match 45°, 315°."
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "Find all solutions for 0° ≤ x < 360°.\n4 csc(x) + 9 = −8√3/3 + 9",
-          "answer": "240°, 300°",
+          "question": "Find all solutions for 0° ≤ x < 360°.\n6 csc(x) + 1 = 4√3 + 1",
+          "answer": "60°, 120°",
           "wrong": [
-            {
-              "option": "60°, 300°",
-              "text": "That uses the symmetry of cosine. Subtract 9 and divide by 4. Take reciprocals to get sin(x) = −√3/2. In one turn, x can match 240°, 300°."
-            },
-            {
-              "option": "60°, 120°",
-              "text": "Reflecting across the horizontal axis changes the sine. Subtract 9 and divide by 4. Take reciprocals to get sin(x) = −√3/2. In one turn, x can match 240°, 300°."
-            },
             {
               "option": "150°, 210°",
-              "text": "This exchanges sine and cosine. Subtract 9 and divide by 4. Take reciprocals to get sin(x) = −√3/2. In one turn, x can match 240°, 300°."
-            }
-          ],
-          "right": "240°, 300°. Subtract 9 and divide by 4. Take reciprocals to get sin(x) = −√3/2. In one turn, x can match 240°, 300°."
-        },
-        {
-          "level": "medium",
-          "points": 3,
-          "question": "Find all solutions for 0° ≤ x < 360°.\n2 csc(x) + 9 = −4√3/3 + 9",
-          "answer": "240°, 300°",
-          "wrong": [
-            {
-              "option": "120°, 300°",
-              "text": "Only tangent among the three primary functions repeats every half turn. Subtract 9 and divide by 2. Take reciprocals to get sin(x) = −√3/2. In one turn, x can match 240°, 300°."
-            },
-            {
-              "option": "30°, 330°",
-              "text": "A quarter turn exchanges the two coordinates and changes one sign. Subtract 9 and divide by 2. Take reciprocals to get sin(x) = −√3/2. In one turn, x can match 240°, 300°."
-            },
-            {
-              "option": "300°",
-              "text": "One inverse value misses the second branch. Subtract 9 and divide by 2. Take reciprocals to get sin(x) = −√3/2. In one turn, x can match 240°, 300°."
-            }
-          ],
-          "right": "240°, 300°. Subtract 9 and divide by 2. Take reciprocals to get sin(x) = −√3/2. In one turn, x can match 240°, 300°."
-        },
-        {
-          "level": "hard",
-          "points": 6,
-          "question": "Find all solutions for 0° ≤ x < 360°.\n(cos(x))² = 1/4",
-          "answer": "60°, 120°, 240°, 300°",
-          "wrong": [
-            {
-              "option": "120°, 240°",
-              "text": "The opposite square root works too. Take both square roots. The values of cos(x) are ±1/2. In one turn, x can match 60°, 120°, 240°, 300°."
-            },
-            {
-              "option": "60°, 120°",
-              "text": "That uses the symmetry of sine. Take both square roots. The values of cos(x) are ±1/2. In one turn, x can match 60°, 120°, 240°, 300°."
+              "text": "A quarter turn exchanges the two coordinates and changes one sign. Subtract 1 and divide by 6. Take reciprocals to get sin(x) = √3/2. In one turn, x can match 60°, 120°."
             },
             {
               "option": "120°",
-              "text": "One inverse value misses the second branch. Take both square roots. The values of cos(x) are ±1/2. In one turn, x can match 60°, 120°, 240°, 300°."
+              "text": "Keep the principal branch as well. Subtract 1 and divide by 6. Take reciprocals to get sin(x) = √3/2. In one turn, x can match 60°, 120°."
+            },
+            {
+              "option": "30°, 330°",
+              "text": "This exchanges sine and cosine. Subtract 1 and divide by 6. Take reciprocals to get sin(x) = √3/2. In one turn, x can match 60°, 120°."
             }
           ],
-          "right": "60°, 120°, 240°, 300°. Take both square roots. The values of cos(x) are ±1/2. In one turn, x can match 60°, 120°, 240°, 300°."
+          "right": "60°, 120°. Subtract 1 and divide by 6. Take reciprocals to get sin(x) = √3/2. In one turn, x can match 60°, 120°."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Find all solutions for 0° ≤ x < 360°.\n6 sec(x) + 4 = −6√2 + 4",
+          "answer": "135°, 225°",
+          "wrong": [
+            {
+              "option": "45°, 135°",
+              "text": "That uses the symmetry of sine. Subtract 4 and divide by 6. Take reciprocals to get cos(x) = −√2/2. In one turn, x can match 135°, 225°."
+            },
+            {
+              "option": "45°, 315°",
+              "text": "Reflecting across the vertical axis changes the cosine. Subtract 4 and divide by 6. Take reciprocals to get cos(x) = −√2/2. In one turn, x can match 135°, 225°."
+            },
+            {
+              "option": "225°, 315°",
+              "text": "A quarter turn exchanges the two coordinates and changes one sign. Subtract 4 and divide by 6. Take reciprocals to get cos(x) = −√2/2. In one turn, x can match 135°, 225°."
+            }
+          ],
+          "right": "135°, 225°. Subtract 4 and divide by 6. Take reciprocals to get cos(x) = −√2/2. In one turn, x can match 135°, 225°."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "Find all solutions for 0° ≤ x < 360°.\n(cos(x − 10°))² = 3/4",
-          "answer": "40°, 160°, 220°, 340°",
+          "question": "Find all solutions for 0° ≤ x < 360°.\n(cos(x))² = 1/2",
+          "answer": "45°, 135°, 225°, 315°",
           "wrong": [
             {
-              "option": "220°",
-              "text": "Keep the principal branch as well. Take both square roots. The values of cos(x − 10°) are ±√3/2. In one turn, x − 10° can match 30°, 150°, 210°, 330°. Add 10° and wrap around a full turn."
+              "option": "45°, 315°",
+              "text": "That uses the symmetry of cosine. Take both square roots. The values of cos(x) are ±√2/2. In one turn, x can match 45°, 135°, 225°, 315°."
             },
             {
-              "option": "160°, 220°",
-              "text": "That uses the symmetry of cosine. Take both square roots. The values of cos(x − 10°) are ±√3/2. In one turn, x − 10° can match 30°, 150°, 210°, 330°. Add 10° and wrap around a full turn."
+              "option": "45°, 225°",
+              "text": "Only tangent among the three primary functions repeats every half turn. Take both square roots. The values of cos(x) are ±√2/2. In one turn, x can match 45°, 135°, 225°, 315°."
             },
             {
-              "option": "70°, 130°, 250°, 310°",
-              "text": "A quarter turn exchanges the two coordinates and changes one sign. Take both square roots. The values of cos(x − 10°) are ±√3/2. In one turn, x − 10° can match 30°, 150°, 210°, 330°. Add 10° and wrap around a full turn."
+              "option": "45°, 135°",
+              "text": "That uses the symmetry of sine. Take both square roots. The values of cos(x) are ±√2/2. In one turn, x can match 45°, 135°, 225°, 315°."
             }
           ],
-          "right": "40°, 160°, 220°, 340°. Take both square roots. The values of cos(x − 10°) are ±√3/2. In one turn, x − 10° can match 30°, 150°, 210°, 330°. Add 10° and wrap around a full turn."
+          "right": "45°, 135°, 225°, 315°. Take both square roots. The values of cos(x) are ±√2/2. In one turn, x can match 45°, 135°, 225°, 315°."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Find all solutions for 0° ≤ x < 360°.\n(sin(x − 15°))² = 1/2",
+          "answer": "60°, 150°, 240°, 330°",
+          "wrong": [
+            {
+              "option": "240°, 330°",
+              "text": "That uses the symmetry of sine. Take both square roots. The values of sin(x − 15°) are ±√2/2. In one turn, x − 15° can match 45°, 135°, 225°, 315°. Add 15° and wrap around a full turn."
+            },
+            {
+              "option": "60°, 330°",
+              "text": "That uses the symmetry of cosine. Take both square roots. The values of sin(x − 15°) are ±√2/2. In one turn, x − 15° can match 45°, 135°, 225°, 315°. Add 15° and wrap around a full turn."
+            },
+            {
+              "option": "45°, 135°, 225°, 315°",
+              "text": "The inner angle still contains a shift. Take both square roots. The values of sin(x − 15°) are ±√2/2. In one turn, x − 15° can match 45°, 135°, 225°, 315°. Add 15° and wrap around a full turn."
+            }
+          ],
+          "right": "60°, 150°, 240°, 330°. Take both square roots. The values of sin(x − 15°) are ±√2/2. In one turn, x − 15° can match 45°, 135°, 225°, 315°. Add 15° and wrap around a full turn."
         }
       ]
     }

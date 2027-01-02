@@ -7,7 +7,7 @@
   "intro": [
     {
       "heading": "Find the movement between two points",
-      "text": "For two complex numbers A and B, the difference A − B describes the displacement from B to A. Picture an arrow with its tail at B and its tip at A. Its horizontal component is the real part of A minus the real part of B. The vertical component is the corresponding difference in imaginary coefficients.\nYou can also add the negative of B. Reflect B through the origin to reverse both directions and add that movement to A. This gives the same answer. A displacement keeps its direction even when you move the whole arrow to start at zero."
+      "text": "For two complex numbers A and B, the difference A − B describes the displacement from B to A. Picture an arrow with its tail at B and its tip at A. Its horizontal component is the real part of A minus the real part of B. The vertical component is the corresponding difference in imaginary coefficients.\nYou can also add the negative of B. Reflect B through the origin to reverse both directions and add that movement to A. This gives the same answer. To undo two identical moves, find the full displacement and halve both components. A displacement keeps its direction even when you move the whole arrow to start at zero."
     },
     {
       "heading": "Example 1: From blue to red",
@@ -91,32 +91,32 @@
           "level": "easy",
           "points": 1,
           "question": "The red point is A and the blue point is B. Find A − B as a complex number.",
-          "answer": "−2 − 9i",
+          "answer": "−2 + i",
           "wrong": [
             {
-              "option": "9 − 2i",
-              "text": "A quarter turn moves the point to a different ray. Subtract both coordinates of the second point, including their signs. Start at (3, −5) and move by (−5, −4) to (−2, −9)."
+              "option": "−6 + i",
+              "text": "Check the sign on the real part of the second number. Subtract both coordinates of the second point, including their signs. Start at (−4, −3) and move by (2, 4) to (−2, 1)."
             },
             {
-              "option": "−2 − i",
-              "text": "Check the sign on the imaginary part of the second number. Subtract both coordinates of the second point, including their signs. Start at (3, −5) and move by (−5, −4) to (−2, −9)."
+              "option": "1 − 2i",
+              "text": "The real part comes first, along the horizontal axis. Subtract both coordinates of the second point, including their signs. Start at (−4, −3) and move by (2, 4) to (−2, 1)."
             },
             {
-              "option": "−9 − 2i",
-              "text": "The real part comes first, along the horizontal axis. Subtract both coordinates of the second point, including their signs. Start at (3, −5) and move by (−5, −4) to (−2, −9)."
+              "option": "−6 − 7i",
+              "text": "That uses the other operation. Subtract both coordinates of the second point, including their signs. Start at (−4, −3) and move by (2, 4) to (−2, 1)."
             }
           ],
-          "right": "−2 − 9i. Subtract both coordinates of the second point, including their signs. Start at (3, −5) and move by (−5, −4) to (−2, −9).",
+          "right": "−2 + i. Subtract both coordinates of the second point, including their signs. Start at (−4, −3) and move by (2, 4) to (−2, 1).",
           "pic": {
             "kind": "argand",
             "points": [
               [
-                3,
-                -5
+                -4,
+                -3
               ],
               [
-                5,
-                4
+                -2,
+                -4
               ]
             ],
             "step": 1
@@ -125,107 +125,117 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "Find (1 + 2i) − (−3 − 5i) in the complex plane.",
-          "answer": "4 + 7i",
+          "question": "Find (4 + 3i) − (−1 − i) in the complex plane.",
+          "answer": "5 + 4i",
           "wrong": [
             {
-              "option": "−7 + 4i",
-              "text": "A quarter turn moves the point to a different ray. Subtract both coordinates of the second point, including their signs. Start at (1, 2) and move by (3, 5) to (4, 7)."
+              "option": "−5 − 4i",
+              "text": "That reflects the point through the origin. Subtract both coordinates of the second point, including their signs. Start at (4, 3) and move by (1, 1) to (5, 4)."
             },
             {
-              "option": "7 + 4i",
-              "text": "The real part comes first, along the horizontal axis. Subtract both coordinates of the second point, including their signs. Start at (1, 2) and move by (3, 5) to (4, 7)."
+              "option": "5 − 4i",
+              "text": "That reverses the vertical direction. Subtract both coordinates of the second point, including their signs. Start at (4, 3) and move by (1, 1) to (5, 4)."
             },
             {
-              "option": "−4 + 7i",
-              "text": "That reverses the horizontal direction. Subtract both coordinates of the second point, including their signs. Start at (1, 2) and move by (3, 5) to (4, 7)."
+              "option": "−4 + 5i",
+              "text": "A quarter turn moves the point to a different ray. Subtract both coordinates of the second point, including their signs. Start at (4, 3) and move by (1, 1) to (5, 4)."
             }
           ],
-          "right": "4 + 7i. Subtract both coordinates of the second point, including their signs. Start at (1, 2) and move by (3, 5) to (4, 7)."
+          "right": "5 + 4i. Subtract both coordinates of the second point, including their signs. Start at (4, 3) and move by (1, 1) to (5, 4)."
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "Find (8 + 2i) − (11 + 8i) in the complex plane.",
-          "answer": "−3 − 6i",
+          "question": "Find (−7 + 11i) − (11 + 11i) in the complex plane.",
+          "answer": "−18",
           "wrong": [
             {
-              "option": "−3 + 6i",
-              "text": "That reverses the vertical direction. Subtract both coordinates of the second point, including their signs. Start at (8, 2) and move by (−11, −8) to (−3, −6)."
+              "option": "−18i",
+              "text": "The real part comes first, along the horizontal axis. Subtract both coordinates of the second point, including their signs. Start at (−7, 11) and move by (−11, −11) to (−18, 0)."
             },
             {
-              "option": "−6 − 3i",
-              "text": "The real part comes first, along the horizontal axis. Subtract both coordinates of the second point, including their signs. Start at (8, 2) and move by (−11, −8) to (−3, −6)."
+              "option": "−18 + 22i",
+              "text": "Check the sign on the imaginary part of the second number. Subtract both coordinates of the second point, including their signs. Start at (−7, 11) and move by (−11, −11) to (−18, 0)."
             },
             {
-              "option": "3 − 6i",
-              "text": "That reverses the horizontal direction. Subtract both coordinates of the second point, including their signs. Start at (8, 2) and move by (−11, −8) to (−3, −6)."
+              "option": "18",
+              "text": "That reflects the point through the origin. Subtract both coordinates of the second point, including their signs. Start at (−7, 11) and move by (−11, −11) to (−18, 0)."
             }
           ],
-          "right": "−3 − 6i. Subtract both coordinates of the second point, including their signs. Start at (8, 2) and move by (−11, −8) to (−3, −6)."
+          "right": "−18. Subtract both coordinates of the second point, including their signs. Start at (−7, 11) and move by (−11, −11) to (−18, 0)."
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "Which displacement takes −5 + 2i to 5 + 6i?",
-          "answer": "10 + 4i",
+          "question": "Which displacement takes 5 + 4i to 6 − 10i?",
+          "answer": "1 − 14i",
           "wrong": [
             {
-              "option": "−4 + 10i",
-              "text": "A quarter turn moves the point to a different ray. Subtract both coordinates of the second point, including their signs. Start at (5, 6) and move by (5, −2) to (10, 4)."
+              "option": "−1 − 14i",
+              "text": "That reverses the horizontal direction. Subtract both coordinates of the second point, including their signs. Start at (6, −10) and move by (−5, −4) to (1, −14)."
             },
             {
-              "option": "4i",
-              "text": "Check the sign on the real part of the second number. Subtract both coordinates of the second point, including their signs. Start at (5, 6) and move by (5, −2) to (10, 4)."
+              "option": "1 − 6i",
+              "text": "Check the sign on the imaginary part of the second number. Subtract both coordinates of the second point, including their signs. Start at (6, −10) and move by (−5, −4) to (1, −14)."
             },
             {
-              "option": "10 − 4i",
-              "text": "That reverses the vertical direction. Subtract both coordinates of the second point, including their signs. Start at (5, 6) and move by (5, −2) to (10, 4)."
+              "option": "−1 + 14i",
+              "text": "That reflects the point through the origin. Subtract both coordinates of the second point, including their signs. Start at (6, −10) and move by (−5, −4) to (1, −14)."
             }
           ],
-          "right": "10 + 4i. Subtract both coordinates of the second point, including their signs. Start at (5, 6) and move by (5, −2) to (10, 4)."
+          "right": "1 − 14i. Subtract both coordinates of the second point, including their signs. Start at (6, −10) and move by (−5, −4) to (1, −14)."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "Solve for w in the complex plane.\n(−3 − 4i) − w = −14 − 7i",
-          "answer": "11 + 3i",
+          "question": "Solve for w in the complex plane.\n(10 − i) − w = 17 − 11i",
+          "answer": "−7 + 10i",
           "wrong": [
             {
-              "option": "−3 + 11i",
-              "text": "A quarter turn moves the point to a different ray. Subtract −14 − 7i from −3 − 4i to recover the number taken away."
+              "option": "10 − 7i",
+              "text": "The real part comes first, along the horizontal axis. Subtract 17 − 11i from 10 − i to recover the number taken away."
             },
             {
-              "option": "−11 − 3i",
-              "text": "That reflects the point through the origin. Subtract −14 − 7i from −3 − 4i to recover the number taken away."
+              "option": "27 − 12i",
+              "text": "Check which operation undoes the known term. Subtract 17 − 11i from 10 − i to recover the number taken away."
             },
             {
-              "option": "−14 − 7i",
-              "text": "That leaves the combined value instead of isolating w. Subtract −14 − 7i from −3 − 4i to recover the number taken away."
+              "option": "7 − 10i",
+              "text": "That reflects the point through the origin. Subtract 17 − 11i from 10 − i to recover the number taken away."
             }
           ],
-          "right": "11 + 3i. Subtract −14 − 7i from −3 − 4i to recover the number taken away."
+          "right": "−7 + 10i. Subtract 17 − 11i from 10 − i to recover the number taken away."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "Solve for w in the complex plane.\nw − (1 − 11i) = 4 + 14i",
-          "answer": "5 + 3i",
+          "question": "The plotted point is P. Solve for w in the complex plane.\nw − (−11 − 11i) = P",
+          "answer": "−8 − 8i",
           "wrong": [
             {
-              "option": "−5 + 3i",
-              "text": "That reverses the horizontal direction. Add 1 − 11i to both sides."
+              "option": "−8 + 8i",
+              "text": "That reverses the vertical direction. Read P as 3 + 3i. Add −11 − 11i to both sides."
             },
             {
-              "option": "4 + 14i",
-              "text": "That leaves the combined value instead of isolating w. Add 1 − 11i to both sides."
+              "option": "8 + 8i",
+              "text": "That reflects the point through the origin. Read P as 3 + 3i. Add −11 − 11i to both sides."
             },
             {
-              "option": "−5 − 3i",
-              "text": "That gives the negative of w. Add 1 − 11i to both sides."
+              "option": "3 + 3i",
+              "text": "That leaves the combined value instead of isolating w. Read P as 3 + 3i. Add −11 − 11i to both sides."
             }
           ],
-          "right": "5 + 3i. Add 1 − 11i to both sides."
+          "right": "−8 − 8i. Read P as 3 + 3i. Add −11 − 11i to both sides.",
+          "pic": {
+            "kind": "argand",
+            "points": [
+              [
+                3,
+                3
+              ]
+            ],
+            "step": 1
+          }
         }
       ]
     }

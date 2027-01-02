@@ -8,12 +8,19 @@ type Match = (o: string) => boolean;
 const D = Math.PI / 180, sin = (v: number) => Math.sin(v*D), cos = (v: number) => Math.cos(v*D);
 const nums = (s: string) => [...s.matchAll(/\d+(?:\.\d+)?/g)].map(m => Number(m[0]));
 const val = (v: number): Match => o => near(ev(o),v);
-const rounded = (n: number, angle = false): Match => val((Math.round(n*10 + 1e-9)/10)*(angle ? D : 1));
+const rounded = (n: number, angle = false): Match => o => {
+  expect(o, "Unit of every measurement choice").toMatch(angle ? /°$/ : / (m|ft)$/);
+  return near(ev(o),(Math.round(n*10 + 1e-9)/10)*(angle ? D : 1));
+};
 
 function inverse(t: string): Match {
-  const [,prefix,fn,arg] = / of (.*)arc(sin|cos|tan)\((.*)\)\.$/.exec(t)!;
-  const x = mu(arg), a = fn === "sin" ? Math.asin(x) : fn === "cos" ? Math.acos(x) : Math.atan(x);
-  const answer = mu(prefix + "x",{x:a});
+  const values: Record<string,number> = {};
+  const expression = t.split(" of ")[1].slice(0,-1).replace(/arc(sin|cos|tan)\(([^()]*(?:\([^()]*\))?)\)/g, (_,fn,arg) => {
+    const x = mu(arg), name = "x" in values ? "y" : "x";
+    values[name] = fn === "sin" ? Math.asin(x) : fn === "cos" ? Math.acos(x) : Math.atan(x);
+    return name;
+  });
+  const answer = mu(expression,values);
   return o => near(ev(o), answer) && (t.includes("radians") ? !o.includes("°") : o.includes("°"));
 }
 
@@ -59,12 +66,14 @@ const third = (a: number,b: number,C: number) => Math.hypot(a-b*cos(C), b*sin(C)
 const facing = (a: number,b: number,c: number) => Math.acos((b*b+c*c-a*a)/(2*b*c))/D;
 function triangle(t: string): Match {
   const [a,b,c] = nums(t.split("Given ")[1]);
+  if (t.includes("a = b =")) return rounded(2*a*sin(b/2));
   if (t.includes("a + b =")) return rounded(third((a+b)/2,(a-b)/2,c)+(t.includes("perimeter") ? a : 0));
   if (t.includes("perimeter is")) return rounded(a*sin(b+c)/(sin(b)+sin(c)+sin(b+c)));
   if (t.includes(", B =")) return rounded(a*sin(c)/sin(b+c));
   if (t.includes("a =") && t.includes(", A =")) {
     const B = t.includes("and C =") ? 180-b-c : c, C = 180-b-B;
     const y = a*sin(B)/sin(b), z = a*sin(C)/sin(b);
+    if (t.includes("absolute difference")) return rounded(Math.abs(y-z));
     return rounded(t.includes("find b.") ? y : t.includes("find c.") ? z : a+y+z);
   }
   if (t.includes("and A =")) {
@@ -78,6 +87,7 @@ function triangle(t: string): Match {
     return rounded(t.includes("largest") ? Math.max(A,C,180-A-C) : t.includes("find A.") ? A : C,true);
   }
   const z = third(a,b,c);
+  if (t.includes("two shorter sides")) return rounded(a+b+z-Math.max(a,b,z));
   if (t.includes("find A.")) return rounded(facing(a,b,z),true);
   return rounded(t.includes("perimeter") ? a+b+z : z);
 }
@@ -137,6 +147,9 @@ function complex(q: Question, id: string): Match {
     };
   }
   if (id === "8.4.2") {
+    if (t.includes("blue point is the midpoint")) return is(sum(scaled(pts[1],2),pts[0],-1));
+    const change = /^Find the displacement from (.+) to the midpoint of (.+) and (.+)\./.exec(t);
+    if (change) return is(sum(scaled(sum(read(change[2]),read(change[3])),0.5),read(change[1]),-1));
     let m = /^One segment has endpoints (.+) and (.+)\. .* midpoint (.+)\. Find/.exec(t);
     if (m) return is(sum(sum(scaled(read(m[3]),2),read(m[1]),-1),read(m[2]),-1));
     m = /^One endpoint is (.+) and the midpoint is (.+)\. Find/.exec(t);
@@ -147,16 +160,22 @@ function complex(q: Question, id: string): Match {
   if (id === "8.4.3") {
     const [,x,y] = /(?:between |endpoint |midpoint of )(.+?) and (?:midpoint )?(.+?)\./.exec(t) ?? [];
     const diff = sum(pts[0] ?? read(x),pts[1] ?? read(y),-1);
+    if (t.includes("squared distance")) return val(Math.hypot(...diff)**2);
     return val(Math.hypot(...diff)*(t.includes("full length") ? 2 : t.includes("midpoint") ? 0.5 : 1));
   }
   const sign = id === "8.4.4" ? 1 : -1;
-  if (pts.length) return is(sum(pts[0],pts[1],sign));
+  if (pts.length === 2) return is(sum(pts[0],pts[1],sign));
+  const twice = /^Start at (.+)\. (Add|Subtract) the vector (\(.+\)) twice/.exec(t);
+  if (twice) {
+    const v = read(twice[3]), k = twice[2] === "Add" ? 1 : -1;
+    return is(sum(sum(read(twice[1]),v,k),v,k));
+  }
   if (t.includes("Solve for w")) {
     const [lhs,rhs] = t.split("\n")[1].split(" = ");
-    const terms = lhs.match(/\([^)]+\)|w/g)!;
+    const terms = lhs.match(/\([^)]+\)|2?w/g)!;
     return o => {
-      const [a,b,c] = terms.map(v => read(v === "w" ? o : v.slice(1,-1)));
-      return same(sum(sum(a,b,sign),c ?? [0,0]),read(rhs));
+      const [a,b,c] = terms.map(v => v === "2w" ? scaled(read(o),2) : read(v === "w" ? o : v.slice(1,-1)));
+      return same(sum(sum(a,b,sign),c ?? [0,0]),rhs === "P" ? pts[0] : read(rhs));
     };
   }
   const move = /^Starting at (.+), move by the vector (\(.+\))\./.exec(t);
@@ -169,7 +188,9 @@ function complex(q: Question, id: string): Match {
 
 function polar(t: string): Match {
   const [a,b] = read(/^Let z = (.+?)\. Find/.exec(t)![1]);
-  const p: P = t.includes("reflection") ? [a,-b] : t.includes("of −z") ? [-a,-b] : [a,b];
+  const point: P = t.includes("imaginary axis") ? [-a,b] : t.includes("real axis") ? [a,-b] :
+    t.includes("quarter turn") ? [-b,a] : t.includes("of −z") ? [-a,-b] : [a,b];
+  const p = scaled(point,t.includes("2z") ? 2 : 1);
   const radius = Math.hypot(...p), tau = 2*Math.PI, angle = (Math.atan2(p[1],p[0])+tau)%tau;
   if (t.includes("the modulus of")) return val(radius);
   if (t.includes("the argument of")) return val(angle);

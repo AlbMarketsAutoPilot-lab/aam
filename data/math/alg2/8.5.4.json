@@ -7,7 +7,7 @@
   "intro": [
     {
       "heading": "Move between the two forms",
-      "text": "Think of a complex number as one point with two descriptions. If the description gives a real part and an imaginary part, you already know the coordinates. If it gives a radius and an angle, you know where to point and how far to go.\n- For polar form, calculate the distance from zero. Divide the coordinates by that distance and identify the angle on the unit circle.\n- For rectangular form, multiply the radius by cosine for the real part and by sine for the imaginary coefficient.\nA drawing can save work. Taking the negative rotates a point half a turn. Reflecting across the real axis keeps the horizontal part and reverses the vertical part."
+      "text": "Think of a complex number as one point with two descriptions. If the description gives a real part and an imaginary part, you already know the coordinates. If it gives a radius and an angle, you know where to point and how far to go.\n- For polar form, calculate the distance from zero. Divide the coordinates by that distance and identify the angle on the unit circle.\n- For rectangular form, multiply the radius by cosine for the real part and by sine for the imaginary coefficient.\nA counterclockwise quarter turn adds 90° or π/2. A reflection across the imaginary axis reverses the real part. A drawing can save work. Taking the negative rotates a point half a turn. Reflecting across the real axis keeps the horizontal part and reverses the vertical part."
     },
     {
       "heading": "Example 1: Read the coordinates",
@@ -41,7 +41,7 @@
     },
     {
       "heading": "Example 7: Reflect after reducing",
-      "text": "For radius 6 at −π/6, the point is 3√3 − 3i. Reflect across the real axis. The radius stays 6, the angle becomes π/6 and the number becomes 3√3 + 3i.",
+      "text": "For radius 6 at −π/6, the point is 3√3 − 3i. Double it and reflect across the real axis. The radius becomes 12 and the angle becomes π/6. The result is 6√3 + 6i.",
       "kind": "example"
     },
     {
@@ -66,128 +66,128 @@
         {
           "level": "easy",
           "points": 1,
-          "question": "Let z = 12. Find the polar form of z. Use 0 ≤ θ < 360°.",
-          "answer": "12(cos 0° + i sin 0°)",
+          "question": "Let z = −14i. Find the polar form of z. Use 0 ≤ θ < 360°.",
+          "answer": "14(cos 270° + i sin 270°)",
           "wrong": [
             {
-              "option": "12(cos 90° + i sin 90°)",
-              "text": "That turns the ray one quarter turn too far. The squared coordinates add to 144, so the radius is 12. The point 12 has cosine 1 and sine 0 after division by the radius. These locate the ray at 0°."
+              "option": "196(cos 270° + i sin 270°)",
+              "text": "The sum of the squares is the squared modulus. The squared coordinates add to 196, so the radius is 14. Divide both coordinates by 14 to get cosine 0 and sine −1. These give 270°."
             },
             {
-              "option": "12(cos 180° + i sin 180°)",
-              "text": "That describes the opposite ray. The squared coordinates add to 144, so the radius is 12. The point 12 has cosine 1 and sine 0 after division by the radius. These locate the ray at 0°."
+              "option": "28(cos 270° + i sin 270°)",
+              "text": "That doubles the radius. The squared coordinates add to 196, so the radius is 14. Divide both coordinates by 14 to get cosine 0 and sine −1. These give 270°."
             },
             {
               "option": "14(cos 0° + i sin 0°)",
-              "text": "Check the scale factor multiplying both coordinates. The squared coordinates add to 144, so the radius is 12. The point 12 has cosine 1 and sine 0 after division by the radius. These locate the ray at 0°."
+              "text": "That turns the ray one quarter turn too far. The squared coordinates add to 196, so the radius is 14. Divide both coordinates by 14 to get cosine 0 and sine −1. These give 270°."
             }
           ],
-          "right": "12(cos 0° + i sin 0°). The squared coordinates add to 144, so the radius is 12. The point 12 has cosine 1 and sine 0 after division by the radius. These locate the ray at 0°."
+          "right": "14(cos 270° + i sin 270°). The squared coordinates add to 196, so the radius is 14. Divide both coordinates by 14 to get cosine 0 and sine −1. These give 270°."
         },
         {
           "level": "easy",
           "points": 1,
-          "question": "Let z = 14(cos 45° + i sin 45°). Find the rectangular form of z.",
-          "answer": "7√2 + 7√2i",
+          "question": "Let z = 22(cos 45° + i sin 45°). Find the rectangular form of z.",
+          "answer": "11√2 + 11√2i",
           "wrong": [
             {
-              "option": "8√2 + 8√2i",
-              "text": "Check the scale factor multiplying both coordinates. Reduce the angle to 45°. Multiply its cosine by 14 for the real part and its sine by 14 for the imaginary part."
+              "option": "11√2/2 + (11√2/2)i",
+              "text": "That halves the radius. The given radius is 22 and the original angle in one turn is 45°. Multiply cos(45°) and sin(45°) by 22 for the real and imaginary parts."
             },
             {
-              "option": "7√2 − 7√2i",
-              "text": "That reverses the imaginary coordinate. Reduce the angle to 45°. Multiply its cosine by 14 for the real part and its sine by 14 for the imaginary part."
+              "option": "22√2 + 22√2i",
+              "text": "That doubles the radius. The given radius is 22 and the original angle in one turn is 45°. Multiply cos(45°) and sin(45°) by 22 for the real and imaginary parts."
             },
             {
-              "option": "14√2 + 14√2i",
-              "text": "That doubles the radius. Reduce the angle to 45°. Multiply its cosine by 14 for the real part and its sine by 14 for the imaginary part."
+              "option": "11√2 − 11√2i",
+              "text": "That reverses the imaginary coordinate. The given radius is 22 and the original angle in one turn is 45°. Multiply cos(45°) and sin(45°) by 22 for the real and imaginary parts."
             }
           ],
-          "right": "7√2 + 7√2i. Reduce the angle to 45°. Multiply its cosine by 14 for the real part and its sine by 14 for the imaginary part."
+          "right": "11√2 + 11√2i. The given radius is 22 and the original angle in one turn is 45°. Multiply cos(45°) and sin(45°) by 22 for the real and imaginary parts."
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "Let z = 20(cos 135° + i sin 135°). Find the rectangular form of z.",
-          "answer": "−10√2 + 10√2i",
+          "question": "Let z = 14(cos 240° + i sin 240°). Find the rectangular form of z.",
+          "answer": "−7 − 7√3i",
           "wrong": [
             {
-              "option": "−5√2 + 5√2i",
-              "text": "That halves the radius. Reduce the angle to 135°. Multiply its cosine by 20 for the real part and its sine by 20 for the imaginary part."
+              "option": "−98 − 98√3i",
+              "text": "The sum of the squares is the squared modulus. The given radius is 14 and the original angle in one turn is 240°. Multiply cos(240°) and sin(240°) by 14 for the real and imaginary parts."
             },
             {
-              "option": "−11√2 + 11√2i",
-              "text": "Check the scale factor multiplying both coordinates. Reduce the angle to 135°. Multiply its cosine by 20 for the real part and its sine by 20 for the imaginary part."
+              "option": "7 − 7√3i",
+              "text": "That reverses the real coordinate. The given radius is 14 and the original angle in one turn is 240°. Multiply cos(240°) and sin(240°) by 14 for the real and imaginary parts."
             },
             {
-              "option": "10√2 − 10√2i",
-              "text": "That interchanges sine and cosine. Reduce the angle to 135°. Multiply its cosine by 20 for the real part and its sine by 20 for the imaginary part."
+              "option": "−14 − 14√3i",
+              "text": "That doubles the radius. The given radius is 14 and the original angle in one turn is 240°. Multiply cos(240°) and sin(240°) by 14 for the real and imaginary parts."
             }
           ],
-          "right": "−10√2 + 10√2i. Reduce the angle to 135°. Multiply its cosine by 20 for the real part and its sine by 20 for the imaginary part."
+          "right": "−7 − 7√3i. The given radius is 14 and the original angle in one turn is 240°. Multiply cos(240°) and sin(240°) by 14 for the real and imaginary parts."
         },
         {
           "level": "medium",
           "points": 3,
-          "question": "Let z = 11 + 11√3i. Find the polar form of z. Use 0 ≤ θ < 2π.",
-          "answer": "22(cos π/3 + i sin π/3)",
+          "question": "Let z = −11 + 11√3i. Find the polar form of z. Use 0 ≤ θ < 2π.",
+          "answer": "22(cos 2π/3 + i sin 2π/3)",
           "wrong": [
             {
-              "option": "11(cos π/3 + i sin π/3)",
-              "text": "That halves the radius. The squared coordinates add to 484, so the radius is 22. The point 11 + 11√3i has cosine 1/2 and sine √3/2 after division by the radius. These locate the ray at π/3."
+              "option": "22(cos 11π/6 + i sin 11π/6)",
+              "text": "That interchanges sine and cosine. The squared coordinates add to 484, so the radius is 22. Divide both coordinates by 22 to get cosine −1/2 and sine √3/2. These give 2π/3."
             },
             {
-              "option": "22(cos π/6 + i sin π/6)",
-              "text": "That interchanges sine and cosine. The squared coordinates add to 484, so the radius is 22. The point 11 + 11√3i has cosine 1/2 and sine √3/2 after division by the radius. These locate the ray at π/3."
+              "option": "22(cos 7π/6 + i sin 7π/6)",
+              "text": "That turns the ray one quarter turn too far. The squared coordinates add to 484, so the radius is 22. Divide both coordinates by 22 to get cosine −1/2 and sine √3/2. These give 2π/3."
             },
             {
-              "option": "22(cos 4π/3 + i sin 4π/3)",
-              "text": "That describes the opposite ray. The squared coordinates add to 484, so the radius is 22. The point 11 + 11√3i has cosine 1/2 and sine √3/2 after division by the radius. These locate the ray at π/3."
+              "option": "22(cos 5π/3 + i sin 5π/3)",
+              "text": "That describes the opposite ray. The squared coordinates add to 484, so the radius is 22. Divide both coordinates by 22 to get cosine −1/2 and sine √3/2. These give 2π/3."
             }
           ],
-          "right": "22(cos π/3 + i sin π/3). The squared coordinates add to 484, so the radius is 22. The point 11 + 11√3i has cosine 1/2 and sine √3/2 after division by the radius. These locate the ray at π/3."
+          "right": "22(cos 2π/3 + i sin 2π/3). The squared coordinates add to 484, so the radius is 22. Divide both coordinates by 22 to get cosine −1/2 and sine √3/2. These give 2π/3."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "Let z = −16√3 − 16i. Find the polar form of z. Use 0 ≤ θ < 360°.",
-          "answer": "32(cos 210° + i sin 210°)",
+          "question": "Let z = 15 + 15√3i. Find the polar form of the reflection of z across the imaginary axis. Use 0 ≤ θ < 360°.",
+          "answer": "30(cos 120° + i sin 120°)",
           "wrong": [
             {
-              "option": "16(cos 210° + i sin 210°)",
-              "text": "That halves the radius. The squared coordinates add to 1,024, so the radius is 32. The point −16√3 − 16i has cosine −√3/2 and sine −1/2 after division by the radius. These locate the ray at 210°."
+              "option": "30(cos 210° + i sin 210°)",
+              "text": "That turns the ray one quarter turn too far. The squared coordinates add to 900, so the radius is 30. Divide both coordinates by 30 to get cosine 1/2 and sine √3/2. These give 60°. Reverse the real coordinate. The new angle is half a turn minus the original angle. This gives radius 30 and angle 120°."
             },
             {
-              "option": "34(cos 210° + i sin 210°)",
-              "text": "Check the scale factor multiplying both coordinates. The squared coordinates add to 1,024, so the radius is 32. The point −16√3 − 16i has cosine −√3/2 and sine −1/2 after division by the radius. These locate the ray at 210°."
+              "option": "900(cos 120° + i sin 120°)",
+              "text": "The sum of the squares is the squared modulus. The squared coordinates add to 900, so the radius is 30. Divide both coordinates by 30 to get cosine 1/2 and sine √3/2. These give 60°. Reverse the real coordinate. The new angle is half a turn minus the original angle. This gives radius 30 and angle 120°."
             },
             {
-              "option": "64(cos 210° + i sin 210°)",
-              "text": "That doubles the radius. The squared coordinates add to 1,024, so the radius is 32. The point −16√3 − 16i has cosine −√3/2 and sine −1/2 after division by the radius. These locate the ray at 210°."
+              "option": "30(cos 330° + i sin 330°)",
+              "text": "That interchanges sine and cosine. The squared coordinates add to 900, so the radius is 30. Divide both coordinates by 30 to get cosine 1/2 and sine √3/2. These give 60°. Reverse the real coordinate. The new angle is half a turn minus the original angle. This gives radius 30 and angle 120°."
             }
           ],
-          "right": "32(cos 210° + i sin 210°). The squared coordinates add to 1,024, so the radius is 32. The point −16√3 − 16i has cosine −√3/2 and sine −1/2 after division by the radius. These locate the ray at 210°."
+          "right": "30(cos 120° + i sin 120°). The squared coordinates add to 900, so the radius is 30. Divide both coordinates by 30 to get cosine 1/2 and sine √3/2. These give 60°. Reverse the real coordinate. The new angle is half a turn minus the original angle. This gives radius 30 and angle 120°."
         },
         {
           "level": "hard",
           "points": 6,
-          "question": "Let z = 24(cos 9π/4 + i sin 9π/4). Find the rectangular form of z.",
-          "answer": "12√2 + 12√2i",
+          "question": "Let z = 32(cos −5π/3 + i sin −5π/3). Find the rectangular form of z rotated a quarter turn counterclockwise about the origin.",
+          "answer": "−16√3 + 16i",
           "wrong": [
             {
-              "option": "13√2 + 13√2i",
-              "text": "Check the scale factor multiplying both coordinates. Reduce the angle to π/4. Multiply its cosine by 24 for the real part and its sine by 24 for the imaginary part."
+              "option": "−17√3 + 17i",
+              "text": "Check the scale factor multiplying both coordinates. The given radius is 32 and the original angle in one turn is π/3. Add a quarter turn and keep the radius. Multiply cos(5π/6) and sin(5π/6) by 32 for the real and imaginary parts."
             },
             {
-              "option": "288√2 + 288√2i",
-              "text": "The sum of the squares is the squared modulus. Reduce the angle to π/4. Multiply its cosine by 24 for the real part and its sine by 24 for the imaginary part."
+              "option": "16 − 16√3i",
+              "text": "That interchanges sine and cosine. The given radius is 32 and the original angle in one turn is π/3. Add a quarter turn and keep the radius. Multiply cos(5π/6) and sin(5π/6) by 32 for the real and imaginary parts."
             },
             {
-              "option": "6√2 + 6√2i",
-              "text": "That halves the radius. Reduce the angle to π/4. Multiply its cosine by 24 for the real part and its sine by 24 for the imaginary part."
+              "option": "−16 − 16√3i",
+              "text": "That turns the ray one quarter turn too far. The given radius is 32 and the original angle in one turn is π/3. Add a quarter turn and keep the radius. Multiply cos(5π/6) and sin(5π/6) by 32 for the real and imaginary parts."
             }
           ],
-          "right": "12√2 + 12√2i. Reduce the angle to π/4. Multiply its cosine by 24 for the real part and its sine by 24 for the imaginary part."
+          "right": "−16√3 + 16i. The given radius is 32 and the original angle in one turn is π/3. Add a quarter turn and keep the radius. Multiply cos(5π/6) and sin(5π/6) by 32 for the real and imaginary parts."
         }
       ]
     }
