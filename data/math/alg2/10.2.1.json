@@ -1,0 +1,185 @@
+{
+  "id": "alg2-10.2.1",
+  "number": "10.2.1",
+  "name": "Multiply two matrices",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Build a matrix product",
+      "text": "To multiply matrices, read across a row of the left factor and down a column of the right factor. Pair entries in order, multiply each pair and add those products. This produces one entry. Its row comes from the left factor and its column comes from the right factor. The number of columns on the left must equal the number of rows on the right. The outer dimensions tell the shape of the answer. Reversing the factors can change the result or make multiplication impossible."
+    },
+    {
+      "heading": "Example 1: Start with the structure",
+      "text": "A matrix with twelve rows and four columns can multiply a four by seven matrix. The common four disappears from the size, leaving twelve by seven.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Read the signs",
+      "text": "Multiply ⟦11, −3⟧ by ⟦2; 4⟧. The products are 22 and −12. Add them to get the single entry 10.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Work backward",
+      "text": "If ⟦x, 11⟧ times ⟦3; 2⟧ gives 40 in the only position, remove 22 and divide by three. This gives x = 6.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Change the form",
+      "text": "Multiply ⟦11; 2⟧ by ⟦3, 4⟧. Each row has one entry. The first produces 33 and 44, the second 6 and 8.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Check a detail",
+      "text": "For ⟦1, 11⟧ times ⟦2, 3; 4, 5⟧, column two gives 3 plus 55. Place 58 in the second position.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Connect the steps",
+      "text": "Pair ⟦11, 2, −4⟧ with ⟦1; 3; 5⟧. Combine 11, 6 and −20. All three terms contribute to −3.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Put it together",
+      "text": "Multiply ⟦x, 11; 1, 2⟧ by ⟦3, 1; 2, 4⟧. A top left entry of 34 leaves 12 after removing 22, so x = 4. Finish the three other pairings to get ⟦34, 48; 7, 9⟧.",
+      "kind": "example"
+    },
+    {
+      "heading": "Check your reasoning",
+      "text": "Check both dimensions first. Then choose a position containing a negative entry and redo that part independently. To check a missing entry, put it back and compare both sides in the same position.",
+      "kind": "check"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "A = ⟦3, −2⟧ and B = ⟦−4; −2⟧. Find entry (1, 1) of AB.",
+          "answer": "−8",
+          "wrong": [
+            {
+              "option": "−16",
+              "text": "That counts the result twice. Row 1 against column 1 gives (3) × (−4) + (−2) × (−2) = −8."
+            },
+            {
+              "option": "−12",
+              "text": "That omits the product in position 2. Row 1 against column 1 gives (3) × (−4) + (−2) × (−2) = −8."
+            },
+            {
+              "option": "−9",
+              "text": "That is one too low. Row 1 against column 1 gives (3) × (−4) + (−2) × (−2) = −8."
+            }
+          ],
+          "right": "−8. Row 1 against column 1 gives (3) × (−4) + (−2) × (−2) = −8."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "A = ⟦1, −3; −1, −1⟧ and B = ⟦1, 3; 1, −5⟧. Find AB.",
+          "answer": "⟦−2, 18; −2, 2⟧",
+          "wrong": [
+            {
+              "option": "⟦−2, 2; −2, 18⟧",
+              "text": "That interchanges the first and last rows. Row 1 against column 1 gives (1) × (1) + (−3) × (1) = −2. Repeat with each row and column."
+            },
+            {
+              "option": "⟦−2, −18; −2, −2⟧",
+              "text": "That reverses signs outside the first column. Row 1 against column 1 gives (1) × (1) + (−3) × (1) = −2. Repeat with each row and column."
+            },
+            {
+              "option": "⟦18, −2; 2, −2⟧",
+              "text": "That reverses the column order. Row 1 against column 1 gives (1) × (1) + (−3) × (1) = −2. Repeat with each row and column."
+            }
+          ],
+          "right": "⟦−2, 18; −2, 2⟧. Row 1 against column 1 gives (1) × (1) + (−3) × (1) = −2. Repeat with each row and column."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "A = ⟦4, 4; 5, −1⟧ and B = ⟦−2; −4⟧. Find AB.",
+          "answer": "⟦−24; −6⟧",
+          "wrong": [
+            {
+              "option": "⟦24; 6⟧",
+              "text": "That drops the negative signs. Row 1 against column 1 gives (4) × (−2) + (4) × (−4) = −24. Repeat with each row and column."
+            },
+            {
+              "option": "⟦−6; −24⟧",
+              "text": "That interchanges the first and last rows. Row 1 against column 1 gives (4) × (−2) + (4) × (−4) = −24. Repeat with each row and column."
+            },
+            {
+              "option": "⟦−24; −18⟧",
+              "text": "That pairs entries in reverse order. Row 1 against column 1 gives (4) × (−2) + (4) × (−4) = −24. Repeat with each row and column."
+            }
+          ],
+          "right": "⟦−24; −6⟧. Row 1 against column 1 gives (4) × (−2) + (4) × (−4) = −24. Repeat with each row and column."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "A = ⟦5, −5, 2; −4, −1, −3⟧ and B = ⟦4, −4; 1, −4; −2, 3⟧. Find entry (2, 1) of AB.",
+          "answer": "−11",
+          "wrong": [
+            {
+              "option": "−17",
+              "text": "That omits the product in position 3. Row 2 against column 1 gives (−4) × (4) + (−1) × (1) + (−3) × (−2) = −11."
+            },
+            {
+              "option": "−22",
+              "text": "That counts the result twice. Row 2 against column 1 gives (−4) × (4) + (−1) × (1) + (−3) × (−2) = −11."
+            },
+            {
+              "option": "−12",
+              "text": "That is one too low. Row 2 against column 1 gives (−4) × (4) + (−1) × (1) + (−3) × (−2) = −11."
+            }
+          ],
+          "right": "−11. Row 2 against column 1 gives (−4) × (4) + (−1) × (1) + (−3) × (−2) = −11."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "A = ⟦−1, −2, −3; 3, −1, −6⟧ and B = ⟦−1, −1; 4, 3; −3, 3⟧. Find AB.",
+          "answer": "⟦2, −14; 11, −24⟧",
+          "wrong": [
+            {
+              "option": "⟦−14, 2; −24, 11⟧",
+              "text": "That reverses the column order. Row 1 against column 1 gives (−1) × (−1) + (−2) × (4) + (−3) × (−3) = 2. Repeat with each row and column."
+            },
+            {
+              "option": "⟦−2, −14; −11, −24⟧",
+              "text": "That reverses signs in the first column. Row 1 against column 1 gives (−1) × (−1) + (−2) × (4) + (−3) × (−3) = 2. Repeat with each row and column."
+            },
+            {
+              "option": "⟦2, 14; 11, 24⟧",
+              "text": "That drops the negative signs. Row 1 against column 1 gives (−1) × (−1) + (−2) × (4) + (−3) × (−3) = 2. Repeat with each row and column."
+            }
+          ],
+          "right": "⟦2, −14; 11, −24⟧. Row 1 against column 1 gives (−1) × (−1) + (−2) × (4) + (−3) × (−3) = 2. Repeat with each row and column."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "A = ⟦−4, 3; −2, −1⟧ and B = ⟦5, −1; 4, −1⟧. Find entry (2, 2) of AB.",
+          "answer": "3",
+          "wrong": [
+            {
+              "option": "2",
+              "text": "That omits the product in position 2. Row 2 against column 2 gives (−2) × (−1) + (−1) × (−1) = 3."
+            },
+            {
+              "option": "4",
+              "text": "That is one too high. Row 2 against column 2 gives (−2) × (−1) + (−1) × (−1) = 3."
+            },
+            {
+              "option": "6",
+              "text": "That counts the result twice. Row 2 against column 2 gives (−2) × (−1) + (−1) × (−1) = 3."
+            }
+          ],
+          "right": "3. Row 2 against column 2 gives (−2) × (−1) + (−1) × (−1) = 3."
+        }
+      ]
+    }
+  ]
+}

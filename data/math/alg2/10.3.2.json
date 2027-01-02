@@ -1,0 +1,277 @@
+{
+  "id": "alg2-10.3.2",
+  "number": "10.3.2",
+  "name": "Add vectors",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Join directed moves",
+      "text": "Components record changes. A positive first component points right and a negative one points left. A positive second component points up and a negative one points down. The arrowhead marks the finish. Moving the entire arrow without turning it or stretching it preserves both changes. Slide the second arrow until its tail touches the head of the first. The sum runs from the original tail to the final head. Add horizontal changes together and vertical changes together. The starting point matters when locating an endpoint."
+    },
+    {
+      "heading": "Example 1: Start with the structure",
+      "text": "Follow ⟨11, 2⟩ with ⟨3, 1⟩. The horizontal moves total fourteen and the vertical moves total three. The sum is ⟨14, 3⟩.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Read the signs",
+      "text": "Combine ⟨12, −4⟩ and ⟨−7, 6⟩. The leftward move takes away seven. The upward move leaves two up, giving ⟨5, 2⟩.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Work backward",
+      "text": "A total of ⟨15, 7⟩ follows a first move of ⟨11, 3⟩. Four more right and four more up complete the sum. The missing move is ⟨4, 4⟩.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Change the form",
+      "text": "Start at (11, 3). The moves ⟨2, 1⟩ and ⟨−1, 4⟩ total ⟨1, 5⟩. Add that to the start to finish at (12, 8).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Check a detail",
+      "text": "Combine ⟨13, 2⟩ with ⟨−13, −2⟩. Both coordinates cancel. The zero vector brings you back to the starting point.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Connect the steps",
+      "text": "Take ⟨11, 3⟩ twice with ⟨−2, 5⟩ between. The two repeated moves total ⟨22, 6⟩. The combined move is ⟨20, 11⟩.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Put it together",
+      "text": "Start at (11, 0) and end at (17, 9). The total change is ⟨6, 9⟩. The first and last moves ⟨1, 4⟩ and ⟨2, 2⟩ contribute ⟨3, 6⟩. The missing middle move is ⟨3, 3⟩.",
+      "kind": "example"
+    },
+    {
+      "heading": "Check your reasoning",
+      "text": "Add all the horizontal changes once and do the same vertically. Include the starting point only when you need a location.",
+      "kind": "check"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "u = ⟨−2, 1⟩ and v = ⟨−2, 1⟩. Find u + v.",
+          "answer": "⟨−4, 2⟩",
+          "wrong": [
+            {
+              "option": "⟨4, −2⟩",
+              "text": "That reverses both directions. Add matching components of ⟨−2, 1⟩ and ⟨−2, 1⟩ to get ⟨−4, 2⟩."
+            },
+            {
+              "option": "⟨−3, 2⟩",
+              "text": "That adds one extra horizontal step. Add matching components of ⟨−2, 1⟩ and ⟨−2, 1⟩ to get ⟨−4, 2⟩."
+            },
+            {
+              "option": "⟨4, 2⟩",
+              "text": "That reverses the horizontal sign. Add matching components of ⟨−2, 1⟩ and ⟨−2, 1⟩ to get ⟨−4, 2⟩."
+            }
+          ],
+          "right": "⟨−4, 2⟩. Add matching components of ⟨−2, 1⟩ and ⟨−2, 1⟩ to get ⟨−4, 2⟩."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "u = ⟨1, −3⟩ and v = ⟨2, −2⟩. Which red arrow represents u + v starting at (0, 0)?",
+          "answer": "(0, 0) to (3, −5)",
+          "wrong": [
+            {
+              "option": "(0, 0) to (3, 5)",
+              "text": "That reverses the vertical change. Add matching components of ⟨1, −3⟩ and ⟨2, −2⟩ to get ⟨3, −5⟩. Move from the specified tail."
+            },
+            {
+              "option": "(0, 0) to (−3, −5)",
+              "text": "That reverses the horizontal change. Add matching components of ⟨1, −3⟩ and ⟨2, −2⟩ to get ⟨3, −5⟩. Move from the specified tail."
+            },
+            {
+              "option": "(3, −5) to (0, 0)",
+              "text": "That arrow runs backward. Add matching components of ⟨1, −3⟩ and ⟨2, −2⟩ to get ⟨3, −5⟩. Move from the specified tail."
+            }
+          ],
+          "right": "(0, 0) to (3, −5). Add matching components of ⟨1, −3⟩ and ⟨2, −2⟩ to get ⟨3, −5⟩. Move from the specified tail.",
+          "optionPics": {
+            "(0, 0) to (3, −5)": {
+              "kind": "vector",
+              "start": [
+                0,
+                0
+              ],
+              "end": [
+                3,
+                -5
+              ]
+            },
+            "(0, 0) to (3, 5)": {
+              "kind": "vector",
+              "start": [
+                0,
+                0
+              ],
+              "end": [
+                3,
+                5
+              ]
+            },
+            "(0, 0) to (−3, −5)": {
+              "kind": "vector",
+              "start": [
+                0,
+                0
+              ],
+              "end": [
+                -3,
+                -5
+              ]
+            },
+            "(3, −5) to (0, 0)": {
+              "kind": "vector",
+              "start": [
+                3,
+                -5
+              ],
+              "end": [
+                0,
+                0
+              ]
+            }
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "u = ⟨−1, −1⟩ and v = ⟨2, −4⟩. Starting at (2, −4), follow u + v. Where do you finish?",
+          "answer": "(3, −9)",
+          "wrong": [
+            {
+              "option": "(−9, 3)",
+              "text": "That exchanges horizontal and vertical changes. Add matching components of ⟨−1, −1⟩ and ⟨2, −4⟩ to get ⟨1, −5⟩. Add the resulting change to (2, −4)."
+            },
+            {
+              "option": "(−3, −9)",
+              "text": "That reverses the horizontal sign. Add matching components of ⟨−1, −1⟩ and ⟨2, −4⟩ to get ⟨1, −5⟩. Add the resulting change to (2, −4)."
+            },
+            {
+              "option": "(4, −9)",
+              "text": "That adds one extra horizontal step. Add matching components of ⟨−1, −1⟩ and ⟨2, −4⟩ to get ⟨1, −5⟩. Add the resulting change to (2, −4)."
+            }
+          ],
+          "right": "(3, −9). Add matching components of ⟨−1, −1⟩ and ⟨2, −4⟩ to get ⟨1, −5⟩. Add the resulting change to (2, −4)."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "u = ⟨4, 4⟩ and u + v = ⟨2, 9⟩. Find v.",
+          "answer": "⟨−2, 5⟩",
+          "wrong": [
+            {
+              "option": "⟨−2, −5⟩",
+              "text": "That reverses the vertical sign. Isolate the missing components. Check by substitution. Add matching components of ⟨4, 4⟩ and ⟨−2, 5⟩ to get ⟨2, 9⟩."
+            },
+            {
+              "option": "⟨−2, 4⟩",
+              "text": "That goes one step too far down. Isolate the missing components. Check by substitution. Add matching components of ⟨4, 4⟩ and ⟨−2, 5⟩ to get ⟨2, 9⟩."
+            },
+            {
+              "option": "⟨2, 5⟩",
+              "text": "That reverses the horizontal sign. Isolate the missing components. Check by substitution. Add matching components of ⟨4, 4⟩ and ⟨−2, 5⟩ to get ⟨2, 9⟩."
+            }
+          ],
+          "right": "⟨−2, 5⟩. Isolate the missing components. Check by substitution. Add matching components of ⟨4, 4⟩ and ⟨−2, 5⟩ to get ⟨2, 9⟩."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "u = ⟨−8, −2⟩ and v = ⟨−2, 8⟩. Which red arrow represents u + v starting at (6, −1)?",
+          "answer": "(6, −1) to (−4, 5)",
+          "wrong": [
+            {
+              "option": "(−4, 5) to (6, −1)",
+              "text": "That arrow runs backward. Add matching components of ⟨−8, −2⟩ and ⟨−2, 8⟩ to get ⟨−10, 6⟩. Move from the specified tail."
+            },
+            {
+              "option": "(6, −1) to (−4, −7)",
+              "text": "That reverses the vertical change. Add matching components of ⟨−8, −2⟩ and ⟨−2, 8⟩ to get ⟨−10, 6⟩. Move from the specified tail."
+            },
+            {
+              "option": "(6, −1) to (16, 5)",
+              "text": "That reverses the horizontal change. Add matching components of ⟨−8, −2⟩ and ⟨−2, 8⟩ to get ⟨−10, 6⟩. Move from the specified tail."
+            }
+          ],
+          "right": "(6, −1) to (−4, 5). Add matching components of ⟨−8, −2⟩ and ⟨−2, 8⟩ to get ⟨−10, 6⟩. Move from the specified tail.",
+          "optionPics": {
+            "(6, −1) to (−4, 5)": {
+              "kind": "vector",
+              "start": [
+                6,
+                -1
+              ],
+              "end": [
+                -4,
+                5
+              ]
+            },
+            "(−4, 5) to (6, −1)": {
+              "kind": "vector",
+              "start": [
+                -4,
+                5
+              ],
+              "end": [
+                6,
+                -1
+              ]
+            },
+            "(6, −1) to (−4, −7)": {
+              "kind": "vector",
+              "start": [
+                6,
+                -1
+              ],
+              "end": [
+                -4,
+                -7
+              ]
+            },
+            "(6, −1) to (16, 5)": {
+              "kind": "vector",
+              "start": [
+                6,
+                -1
+              ],
+              "end": [
+                16,
+                5
+              ]
+            }
+          }
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "u = ⟨7, −2⟩ and v = ⟨−7, −7⟩. Starting at (−7, −7), follow u + v + u. Where do you finish?",
+          "answer": "(0, −18)",
+          "wrong": [
+            {
+              "option": "(1, −18)",
+              "text": "That adds one extra horizontal step. Add matching components of ⟨7, −2⟩ and ⟨−7, −7⟩ to get ⟨0, −9⟩. Add ⟨7, −2⟩ once more. Add the resulting change to (−7, −7)."
+            },
+            {
+              "option": "(0, −19)",
+              "text": "That goes one step too far down. Add matching components of ⟨7, −2⟩ and ⟨−7, −7⟩ to get ⟨0, −9⟩. Add ⟨7, −2⟩ once more. Add the resulting change to (−7, −7)."
+            },
+            {
+              "option": "(−18, 0)",
+              "text": "That exchanges horizontal and vertical changes. Add matching components of ⟨7, −2⟩ and ⟨−7, −7⟩ to get ⟨0, −9⟩. Add ⟨7, −2⟩ once more. Add the resulting change to (−7, −7)."
+            }
+          ],
+          "right": "(0, −18). Add matching components of ⟨7, −2⟩ and ⟨−7, −7⟩ to get ⟨0, −9⟩. Add ⟨7, −2⟩ once more. Add the resulting change to (−7, −7)."
+        }
+      ]
+    }
+  ]
+}

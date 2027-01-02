@@ -1,0 +1,185 @@
+{
+  "id": "alg2-10.2.4",
+  "number": "10.2.4",
+  "name": "Matrix operation rules",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Trace the dimensions",
+      "text": "To multiply matrices, read across a row of the left factor and down a column of the right factor. Pair entries in order, multiply each pair and add those products. This produces one entry. Its row comes from the left factor and its column comes from the right factor. Work with sizes before doing arithmetic. A sum or difference requires equal sizes. For a product the inner counts agree and the outer counts survive. Give an unknown matrix one symbol for rows and another for columns. Record each restriction as you move through the expression."
+    },
+    {
+      "heading": "Example 1: Start with the structure",
+      "text": "If A has size 12 by 4, adding X requires twelve rows and four columns in X. Both counts must match.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Read the signs",
+      "text": "Multiplying A by −3 changes its entries but keeps the size. A matrix subtracted from that result must still be twelve by four.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Work backward",
+      "text": "If AX is twelve by seven, A needs four rows in X. The product keeps seven columns from X, making X four by seven.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Change the form",
+      "text": "If XA is nine by four, X supplies nine rows and must meet the twelve rows of A. X is nine by twelve.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Check a detail",
+      "text": "Let B be four by seven. AB exists and is twelve by seven. BA fails because seven and twelve do not match.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Connect the steps",
+      "text": "For (AB)X + A, the product must end with four columns to match A. Since AB has seven columns, X is seven by four.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Put it together",
+      "text": "For A(XC) − D, let C be eight by five and D twelve by five. XC must have four rows to follow A. X needs eight columns to precede C. With X four by eight, the final product matches D.",
+      "kind": "example"
+    },
+    {
+      "heading": "Check your reasoning",
+      "text": "Replace each letter by the proposed row and column counts. Check every adjacent pair in each product, then compare the sizes on both sides of each addition or subtraction.",
+      "kind": "check"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "A is 4 by 6. What size must X have for A + X to be defined as described?",
+          "answer": "4 by 6",
+          "wrong": [
+            {
+              "option": "6 by 6",
+              "text": "That repeats the column count. Addition needs matching dimensions. X needs 4 rows and 6 columns."
+            },
+            {
+              "option": "4 by 4",
+              "text": "That repeats the row count. Addition needs matching dimensions. X needs 4 rows and 6 columns."
+            },
+            {
+              "option": "6 by 4",
+              "text": "That exchanges rows and columns. Addition needs matching dimensions. X needs 4 rows and 6 columns."
+            }
+          ],
+          "right": "4 by 6. Addition needs matching dimensions. X needs 4 rows and 6 columns."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "A is 4 by 2. What size must X have for A − X to be defined as described?",
+          "answer": "4 by 2",
+          "wrong": [
+            {
+              "option": "2 by 2",
+              "text": "That repeats the column count. Subtraction matches both counts. X needs 4 rows and 2 columns."
+            },
+            {
+              "option": "4 by 4",
+              "text": "That repeats the row count. Subtraction matches both counts. X needs 4 rows and 2 columns."
+            },
+            {
+              "option": "2 by 4",
+              "text": "That exchanges rows and columns. Subtraction matches both counts. X needs 4 rows and 2 columns."
+            }
+          ],
+          "right": "4 by 2. Subtraction matches both counts. X needs 4 rows and 2 columns."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "A is 3 by 4 and AX is 3 by 5. What size must X have for AX to be defined as described?",
+          "answer": "4 by 5",
+          "wrong": [
+            {
+              "option": "4 by 4",
+              "text": "That repeats the row count. Match A’s columns and retain the product’s columns. X needs 4 rows and 5 columns."
+            },
+            {
+              "option": "5 by 5",
+              "text": "That repeats the column count. Match A’s columns and retain the product’s columns. X needs 4 rows and 5 columns."
+            },
+            {
+              "option": "5 by 4",
+              "text": "That exchanges rows and columns. Match A’s columns and retain the product’s columns. X needs 4 rows and 5 columns."
+            }
+          ],
+          "right": "4 by 5. Match A’s columns and retain the product’s columns. X needs 4 rows and 5 columns."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "B is 3 by 5 and XB is 2 by 5. What size must X have for XB to be defined as described?",
+          "answer": "2 by 3",
+          "wrong": [
+            {
+              "option": "3 by 2",
+              "text": "That exchanges rows and columns. Keep the output rows and match B’s rows. X needs 2 rows and 3 columns."
+            },
+            {
+              "option": "3 by 3",
+              "text": "That repeats the column count. Keep the output rows and match B’s rows. X needs 2 rows and 3 columns."
+            },
+            {
+              "option": "2 by 2",
+              "text": "That repeats the row count. Keep the output rows and match B’s rows. X needs 2 rows and 3 columns."
+            }
+          ],
+          "right": "2 by 3. Keep the output rows and match B’s rows. X needs 2 rows and 3 columns."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "A is 3 by 5 and B is 3 by 6. What size must X have for AX + B to be defined as described?",
+          "answer": "5 by 6",
+          "wrong": [
+            {
+              "option": "6 by 5",
+              "text": "That exchanges rows and columns. AX must have B’s dimensions. X needs 5 rows and 6 columns."
+            },
+            {
+              "option": "5 by 5",
+              "text": "That repeats the row count. AX must have B’s dimensions. X needs 5 rows and 6 columns."
+            },
+            {
+              "option": "6 by 6",
+              "text": "That repeats the column count. AX must have B’s dimensions. X needs 5 rows and 6 columns."
+            }
+          ],
+          "right": "5 by 6. AX must have B’s dimensions. X needs 5 rows and 6 columns."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "A is 5 by 6 and B is 4 by 6. What size must X have for XA − B to be defined as described?",
+          "answer": "4 by 5",
+          "wrong": [
+            {
+              "option": "5 by 4",
+              "text": "That exchanges rows and columns. XA must match B and the inner counts must agree. X needs 4 rows and 5 columns."
+            },
+            {
+              "option": "5 by 5",
+              "text": "That repeats the column count. XA must match B and the inner counts must agree. X needs 4 rows and 5 columns."
+            },
+            {
+              "option": "4 by 4",
+              "text": "That repeats the row count. XA must match B and the inner counts must agree. X needs 4 rows and 5 columns."
+            }
+          ],
+          "right": "4 by 5. XA must match B and the inner counts must agree. X needs 4 rows and 5 columns."
+        }
+      ]
+    }
+  ]
+}

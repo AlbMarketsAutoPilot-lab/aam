@@ -1,0 +1,185 @@
+{
+  "id": "alg2-10.4.1",
+  "number": "10.4.1",
+  "name": "Determinant of a matrix",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Expand a determinant",
+      "text": "For a two by two matrix ⟦a, b; c, d⟧, the determinant is ad − bc. Keep the signs attached to the entries. A nonzero determinant means the matrix has an inverse. Multiplying a matrix by its inverse in either order gives the identity ⟦1, 0; 0, 1⟧. For a three by three determinant, expand across the first row. Each entry has a minor. Cover its row and column and find the determinant of what remains. Multiply each entry by its minor. Add the first product, subtract the middle product and add the last product."
+    },
+    {
+      "heading": "Example 1: Start with the structure",
+      "text": "In ⟦11, 3; 0, 2⟧ the main diagonal contributes 22. The other product vanishes because it contains zero. The determinant is 22.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Read the signs",
+      "text": "For ⟦11, −3; 2, 4⟧ the products are 44 and −6. Subtracting a negative raises the determinant to 50.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Work backward",
+      "text": "Let ⟦x, 11; 2, 3⟧ have determinant 8. The main product must be 30 since the other product is 22. Thus x = 10.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Change the form",
+      "text": "Consider ⟦11, 0, 0; 2, 3, 1; 5, 4, 2⟧. Only the first term survives. Its minor is 6 less 4, so the determinant is 22.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Check a detail",
+      "text": "Change the first row to ⟦11, 2, 0⟧. The middle minor is 4 less 5, or −1. Subtract twice that number, bringing the result to 24.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Connect the steps",
+      "text": "Use ⟦11, 2, 3⟧ instead. The last minor is 8 less 15, or −7. Add three times −7 to 24. This gives 3.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Put it together",
+      "text": "Replace 11 by x in the last matrix and require determinant 9. The known terms contribute 2 and −21. The equation becomes 2x − 19 = 9. Restore 19 and divide by two to get x = 14.",
+      "kind": "example"
+    },
+    {
+      "heading": "Check your reasoning",
+      "text": "Keep the alternating signs separate from the signs inside the minors. Substitute an unknown back into the whole expansion.",
+      "kind": "check"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Find the determinant of ⟦−2, −1; 0, −1⟧.",
+          "answer": "2",
+          "wrong": [
+            {
+              "option": "4",
+              "text": "That counts the result twice. Use the main diagonal product minus the other product. (−2) × (−1) − (−1) × (0) = 2."
+            },
+            {
+              "option": "3",
+              "text": "That is one too high. Use the main diagonal product minus the other product. (−2) × (−1) − (−1) × (0) = 2."
+            },
+            {
+              "option": "5",
+              "text": "That is 3 too high. Recheck the signed arithmetic. Use the main diagonal product minus the other product. (−2) × (−1) − (−1) × (0) = 2."
+            }
+          ],
+          "right": "2. Use the main diagonal product minus the other product. (−2) × (−1) − (−1) × (0) = 2."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Find the determinant of ⟦1, 4; 2, −1⟧.",
+          "answer": "−9",
+          "wrong": [
+            {
+              "option": "7",
+              "text": "That adds both products. Use the main diagonal product minus the other product. (1) × (−1) − (4) × (2) = −9."
+            },
+            {
+              "option": "−9/2",
+              "text": "That halves the required value. Use the main diagonal product minus the other product. (1) × (−1) − (4) × (2) = −9."
+            },
+            {
+              "option": "9",
+              "text": "That reverses the sign. Use the main diagonal product minus the other product. (1) × (−1) − (4) × (2) = −9."
+            }
+          ],
+          "right": "−9. Use the main diagonal product minus the other product. (1) × (−1) − (4) × (2) = −9."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Find the determinant of ⟦8, −8; 1, 7⟧.",
+          "answer": "64",
+          "wrong": [
+            {
+              "option": "−8",
+              "text": "That uses only the other diagonal. Use the main diagonal product minus the other product. (8) × (7) − (−8) × (1) = 64."
+            },
+            {
+              "option": "63",
+              "text": "That is one too low. Use the main diagonal product minus the other product. (8) × (7) − (−8) × (1) = 64."
+            },
+            {
+              "option": "32",
+              "text": "That halves the required value. Use the main diagonal product minus the other product. (8) × (7) − (−8) × (1) = 64."
+            }
+          ],
+          "right": "64. Use the main diagonal product minus the other product. (8) × (7) − (−8) × (1) = 64."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Find the determinant of ⟦−2, 0, 0; −1, 1, −2; −2, −1, 1⟧.",
+          "answer": "2",
+          "wrong": [
+            {
+              "option": "−2",
+              "text": "That reverses the sign. Delete the top row and each column in turn. The smaller determinants are −1, −5 and 3. Use alternating signs. The last two contributions total 0. Add 2 to obtain 2."
+            },
+            {
+              "option": "1",
+              "text": "That is one too low. Delete the top row and each column in turn. The smaller determinants are −1, −5 and 3. Use alternating signs. The last two contributions total 0. Add 2 to obtain 2."
+            },
+            {
+              "option": "4",
+              "text": "That counts the result twice. Delete the top row and each column in turn. The smaller determinants are −1, −5 and 3. Use alternating signs. The last two contributions total 0. Add 2 to obtain 2."
+            }
+          ],
+          "right": "2. Delete the top row and each column in turn. The smaller determinants are −1, −5 and 3. Use alternating signs. The last two contributions total 0. Add 2 to obtain 2."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Find the determinant of ⟦−1, 0, −2; 4, 4, −4; 4, 4, −1⟧.",
+          "answer": "−12",
+          "wrong": [
+            {
+              "option": "−13",
+              "text": "That is one too low. Delete the top row and each column in turn. The smaller determinants are 12, 12 and 0. Use alternating signs. The last two contributions total 0. Add −12 to obtain −12."
+            },
+            {
+              "option": "12",
+              "text": "That reverses the sign. Delete the top row and each column in turn. The smaller determinants are 12, 12 and 0. Use alternating signs. The last two contributions total 0. Add −12 to obtain −12."
+            },
+            {
+              "option": "−6",
+              "text": "That halves the required value. Delete the top row and each column in turn. The smaller determinants are 12, 12 and 0. Use alternating signs. The last two contributions total 0. Add −12 to obtain −12."
+            }
+          ],
+          "right": "−12. Delete the top row and each column in turn. The smaller determinants are 12, 12 and 0. Use alternating signs. The last two contributions total 0. Add −12 to obtain −12."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Find the determinant of ⟦−1, 5, 4; 3, 2, 5; −3, −5, −2⟧.",
+          "answer": "−102",
+          "wrong": [
+            {
+              "option": "−103",
+              "text": "That is one too low. Delete the top row and each column in turn. The smaller determinants are 21, 9 and −9. Use alternating signs. The last two contributions total −81. Add −21 to obtain −102."
+            },
+            {
+              "option": "−204",
+              "text": "That counts the result twice. Delete the top row and each column in turn. The smaller determinants are 21, 9 and −9. Use alternating signs. The last two contributions total −81. Add −21 to obtain −102."
+            },
+            {
+              "option": "−104",
+              "text": "That is 2 too low. Recheck the signed arithmetic. Delete the top row and each column in turn. The smaller determinants are 21, 9 and −9. Use alternating signs. The last two contributions total −81. Add −21 to obtain −102."
+            }
+          ],
+          "right": "−102. Delete the top row and each column in turn. The smaller determinants are 21, 9 and −9. Use alternating signs. The last two contributions total −81. Add −21 to obtain −102."
+        }
+      ]
+    }
+  ]
+}

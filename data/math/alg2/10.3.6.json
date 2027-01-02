@@ -1,0 +1,365 @@
+{
+  "id": "alg2-10.3.6",
+  "number": "10.3.6",
+  "name": "Find the magnitude and direction of a vector sum",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Describe a resultant",
+      "text": "Components record changes. A positive first component points right and a negative one points left. A positive second component points up and a negative one points down. The arrowhead marks the finish. Moving the entire arrow without turning it or stretching it preserves both changes. Measure direction counterclockwise from positive x. Use angles from 0° up to but excluding 360°. For nonzero components, take the inverse tangent of the absolute vertical change divided by the absolute horizontal change. That gives the reference angle. Use the signs to pick the quadrant. Keep calculator precision until the last step. Add matching components before finding length or direction. The magnitude is the square root of the sum of the squared components."
+    },
+    {
+      "heading": "Example 1: Start with the structure",
+      "text": "Combine ⟨29, 0⟩ m with ⟨0, 29⟩ m. The sum is ⟨29, 29⟩ m. Equal positive components give 45° and the length is 29√2 m.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Read the signs",
+      "text": "Add ⟨−58, 29⟩ m and ⟨58, 58⟩ m. The horizontal changes cancel. The vertical change is 87 m, so the length is 87 m and the direction is 90°.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Work backward",
+      "text": "A sum of ⟨−87, 116⟩ m comes from ⟨−29, 58⟩ m and ⟨−58, 58⟩ m. The 3–4–5 ratio gives length 145 m. Subtract the reference angle from 180° to get about 127°.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Change the form",
+      "text": "Twice ⟨29, 29⟩ m plus ⟨29, 58⟩ m gives ⟨87, 116⟩ m. The two legs give magnitude 145 m. In the first quadrant the reference angle itself rounds to 53°.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Check a detail",
+      "text": "Combine ⟨29, −58⟩ m and ⟨58, −58⟩ m. The result ⟨87, −116⟩ m has magnitude 145 m. Subtract the reference angle from 360° to obtain about 307°.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Connect the steps",
+      "text": "Reverse ⟨58, 29⟩ m and add ⟨−29, −87⟩ m. This yields ⟨−87, −116⟩ m. Its length is 145 m. Add the reference angle to 180° to get about 233°.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Put it together",
+      "text": "Scale ⟨29, −58⟩ m by −3 before adding ⟨−29, −87⟩ m. The first move becomes ⟨−87, 174⟩ m and the sum becomes ⟨−116, 87⟩ m. The length is 145 m. The arrow points up and left. Subtract the angle with tangent 3/4 from 180° and round to 143°.",
+      "kind": "example"
+    },
+    {
+      "heading": "Check your reasoning",
+      "text": "Use degree mode. Check which side of each axis the final arrow occupies. If both changes cancel, its length is zero and no direction angle exists.",
+      "kind": "check"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "u = ⟨3, 1⟩ m. v = ⟨1, −3⟩ m. Find the magnitude and direction angle of u + v. Measure counterclockwise from positive x, from 0° up to but excluding 360°. Round the angle to the nearest degree.",
+          "answer": "2√5 m, 333°",
+          "wrong": [
+            {
+              "option": "6 m, 333°",
+              "text": "That adds the two leg lengths. The original change is ⟨3, 1⟩ m. After scaling and adding the second vector, use ⟨4, −2⟩ m. The square root of the sum of component squares gives 2√5 m. Use inverse tangent of 2/4. The reference angle is about 26.57°. The signs place the arrow in quadrant IV, giving 333° after rounding."
+            },
+            {
+              "option": "2√5 m, 117°",
+              "text": "That exchanges the components. The original change is ⟨3, 1⟩ m. After scaling and adding the second vector, use ⟨4, −2⟩ m. The square root of the sum of component squares gives 2√5 m. Use inverse tangent of 2/4. The reference angle is about 26.57°. The signs place the arrow in quadrant IV, giving 333° after rounding."
+            },
+            {
+              "option": "2√5 m, 207°",
+              "text": "That reverses the horizontal component. The original change is ⟨3, 1⟩ m. After scaling and adding the second vector, use ⟨4, −2⟩ m. The square root of the sum of component squares gives 2√5 m. Use inverse tangent of 2/4. The reference angle is about 26.57°. The signs place the arrow in quadrant IV, giving 333° after rounding."
+            }
+          ],
+          "right": "2√5 m, 333°. The original change is ⟨3, 1⟩ m. After scaling and adding the second vector, use ⟨4, −2⟩ m. The square root of the sum of component squares gives 2√5 m. Use inverse tangent of 2/4. The reference angle is about 26.57°. The signs place the arrow in quadrant IV, giving 333° after rounding."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "u = ⟨−1, −2⟩ m. v = ⟨−2, 1⟩ m. Find the magnitude and direction angle of u + v. Measure counterclockwise from positive x, from 0° up to but excluding 360°. Round the angle to the nearest degree.",
+          "answer": "√10 m, 198°",
+          "wrong": [
+            {
+              "option": "√10 m, 162°",
+              "text": "That measures clockwise. The original change is ⟨−1, −2⟩ m. After scaling and adding the second vector, use ⟨−3, −1⟩ m. The square root of the sum of component squares gives √10 m. Use inverse tangent of 1/3. The reference angle is about 18.43°. The signs place the arrow in quadrant III, giving 198° after rounding."
+            },
+            {
+              "option": "√10 m, 18°",
+              "text": "That points in the opposite direction. The original change is ⟨−1, −2⟩ m. After scaling and adding the second vector, use ⟨−3, −1⟩ m. The square root of the sum of component squares gives √10 m. Use inverse tangent of 1/3. The reference angle is about 18.43°. The signs place the arrow in quadrant III, giving 198° after rounding."
+            },
+            {
+              "option": "2√2 m, 198°",
+              "text": "That subtracts the component squares. The original change is ⟨−1, −2⟩ m. After scaling and adding the second vector, use ⟨−3, −1⟩ m. The square root of the sum of component squares gives √10 m. Use inverse tangent of 1/3. The reference angle is about 18.43°. The signs place the arrow in quadrant III, giving 198° after rounding."
+            }
+          ],
+          "right": "√10 m, 198°. The original change is ⟨−1, −2⟩ m. After scaling and adding the second vector, use ⟨−3, −1⟩ m. The square root of the sum of component squares gives √10 m. Use inverse tangent of 1/3. The reference angle is about 18.43°. The signs place the arrow in quadrant III, giving 198° after rounding."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "u = ⟨−4, −4⟩ m. v = ⟨6, 5⟩ m. Find the magnitude and direction angle of u + v. Measure counterclockwise from positive x, from 0° up to but excluding 360°. Round the angle to the nearest degree.",
+          "answer": "√5 m, 27°",
+          "wrong": [
+            {
+              "option": "3 m, 27°",
+              "text": "That adds the two leg lengths. The original change is ⟨−4, −4⟩ m. After scaling and adding the second vector, use ⟨2, 1⟩ m. The square root of the sum of component squares gives √5 m. Use inverse tangent of 1/2. The reference angle is about 26.57°. The signs place the arrow in quadrant I, giving 27° after rounding."
+            },
+            {
+              "option": "√5 m, 63°",
+              "text": "That exchanges the components. The original change is ⟨−4, −4⟩ m. After scaling and adding the second vector, use ⟨2, 1⟩ m. The square root of the sum of component squares gives √5 m. Use inverse tangent of 1/2. The reference angle is about 26.57°. The signs place the arrow in quadrant I, giving 27° after rounding."
+            },
+            {
+              "option": "√5 m, 207°",
+              "text": "That points in the opposite direction. The original change is ⟨−4, −4⟩ m. After scaling and adding the second vector, use ⟨2, 1⟩ m. The square root of the sum of component squares gives √5 m. Use inverse tangent of 1/2. The reference angle is about 26.57°. The signs place the arrow in quadrant I, giving 27° after rounding."
+            }
+          ],
+          "right": "√5 m, 27°. The original change is ⟨−4, −4⟩ m. After scaling and adding the second vector, use ⟨2, 1⟩ m. The square root of the sum of component squares gives √5 m. Use inverse tangent of 1/2. The reference angle is about 26.57°. The signs place the arrow in quadrant I, giving 27° after rounding."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "u = ⟨−1, −1⟩ m. v = ⟨5, 4⟩ m. Find the magnitude and direction angle of 2u + v. Measure counterclockwise from positive x, from 0° up to but excluding 360°. Round the angle to the nearest degree.",
+          "answer": "√13 m, 34°",
+          "wrong": [
+            {
+              "option": "√13 m, 214°",
+              "text": "That points in the opposite direction. The original change is ⟨−1, −1⟩ m. After scaling and adding the second vector, use ⟨3, 2⟩ m. The square root of the sum of component squares gives √13 m. Use inverse tangent of 2/3. The reference angle is about 33.69°. The signs place the arrow in quadrant I, giving 34° after rounding."
+            },
+            {
+              "option": "√13 m, 56°",
+              "text": "That exchanges the components. The original change is ⟨−1, −1⟩ m. After scaling and adding the second vector, use ⟨3, 2⟩ m. The square root of the sum of component squares gives √13 m. Use inverse tangent of 2/3. The reference angle is about 33.69°. The signs place the arrow in quadrant I, giving 34° after rounding."
+            },
+            {
+              "option": "5 m, 34°",
+              "text": "That adds the two leg lengths. The original change is ⟨−1, −1⟩ m. After scaling and adding the second vector, use ⟨3, 2⟩ m. The square root of the sum of component squares gives √13 m. Use inverse tangent of 2/3. The reference angle is about 33.69°. The signs place the arrow in quadrant I, giving 34° after rounding."
+            }
+          ],
+          "right": "√13 m, 34°. The original change is ⟨−1, −1⟩ m. After scaling and adding the second vector, use ⟨3, 2⟩ m. The square root of the sum of component squares gives √13 m. Use inverse tangent of 2/3. The reference angle is about 33.69°. The signs place the arrow in quadrant I, giving 34° after rounding."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "u = ⟨−4, 9⟩ m. v = ⟨6, 6⟩ m. Find the magnitude and direction angle of −u + v. Measure counterclockwise from positive x, from 0° up to but excluding 360°. Round the angle to the nearest degree.",
+          "answer": "√109 m, 343°",
+          "wrong": [
+            {
+              "option": "√109 m, 163°",
+              "text": "That points in the opposite direction. The original change is ⟨−4, 9⟩ m. After scaling and adding the second vector, use ⟨10, −3⟩ m. The square root of the sum of component squares gives √109 m. Use inverse tangent of 3/10. The reference angle is about 16.70°. The signs place the arrow in quadrant IV, giving 343° after rounding."
+            },
+            {
+              "option": "√91 m, 343°",
+              "text": "That subtracts the component squares. The original change is ⟨−4, 9⟩ m. After scaling and adding the second vector, use ⟨10, −3⟩ m. The square root of the sum of component squares gives √109 m. Use inverse tangent of 3/10. The reference angle is about 16.70°. The signs place the arrow in quadrant IV, giving 343° after rounding."
+            },
+            {
+              "option": "√109 m, 107°",
+              "text": "That exchanges the components. The original change is ⟨−4, 9⟩ m. After scaling and adding the second vector, use ⟨10, −3⟩ m. The square root of the sum of component squares gives √109 m. Use inverse tangent of 3/10. The reference angle is about 16.70°. The signs place the arrow in quadrant IV, giving 343° after rounding."
+            }
+          ],
+          "right": "√109 m, 343°. The original change is ⟨−4, 9⟩ m. After scaling and adding the second vector, use ⟨10, −3⟩ m. The square root of the sum of component squares gives √109 m. Use inverse tangent of 3/10. The reference angle is about 16.70°. The signs place the arrow in quadrant IV, giving 343° after rounding."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "u = ⟨3, 1⟩ m. v = ⟨2, 9⟩ m. Find the magnitude and direction angle of 4u + v. Measure counterclockwise from positive x, from 0° up to but excluding 360°. Round the angle to the nearest degree.",
+          "answer": "√365 m, 43°",
+          "wrong": [
+            {
+              "option": "3√3 m, 43°",
+              "text": "That subtracts the component squares. The original change is ⟨3, 1⟩ m. After scaling and adding the second vector, use ⟨14, 13⟩ m. The square root of the sum of component squares gives √365 m. Use inverse tangent of 13/14. The reference angle is about 42.88°. The signs place the arrow in quadrant I, giving 43° after rounding."
+            },
+            {
+              "option": "√365 m, 223°",
+              "text": "That points in the opposite direction. The original change is ⟨3, 1⟩ m. After scaling and adding the second vector, use ⟨14, 13⟩ m. The square root of the sum of component squares gives √365 m. Use inverse tangent of 13/14. The reference angle is about 42.88°. The signs place the arrow in quadrant I, giving 43° after rounding."
+            },
+            {
+              "option": "√365 m, 47°",
+              "text": "That exchanges the components. The original change is ⟨3, 1⟩ m. After scaling and adding the second vector, use ⟨14, 13⟩ m. The square root of the sum of component squares gives √365 m. Use inverse tangent of 13/14. The reference angle is about 42.88°. The signs place the arrow in quadrant I, giving 43° after rounding."
+            }
+          ],
+          "right": "√365 m, 43°. The original change is ⟨3, 1⟩ m. After scaling and adding the second vector, use ⟨14, 13⟩ m. The square root of the sum of component squares gives √365 m. Use inverse tangent of 13/14. The reference angle is about 42.88°. The signs place the arrow in quadrant I, giving 43° after rounding."
+        }
+      ]
+    }
+  ],
+  "us": {
+    "intro": [
+      {
+        "heading": "Describe a resultant",
+        "text": "Components record changes. A positive first component points right and a negative one points left. A positive second component points up and a negative one points down. The arrowhead marks the finish. Moving the entire arrow without turning it or stretching it preserves both changes. Measure direction counterclockwise from positive x. Use angles from 0° up to but excluding 360°. For nonzero components, take the inverse tangent of the absolute vertical change divided by the absolute horizontal change. That gives the reference angle. Use the signs to pick the quadrant. Keep calculator precision until the last step. Add matching components before finding length or direction. The magnitude is the square root of the sum of the squared components."
+      },
+      {
+        "heading": "Example 1: Start with the structure",
+        "text": "Combine ⟨37, 0⟩ ft with ⟨0, 37⟩ ft. The sum is ⟨37, 37⟩ ft. Equal positive components give 45° and the length is 37√2 ft.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: Read the signs",
+        "text": "Add ⟨−74, 37⟩ ft and ⟨74, 74⟩ ft. The horizontal changes cancel. The vertical change is 111 ft, so the length is 111 ft and the direction is 90°.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: Work backward",
+        "text": "A sum of ⟨−111, 148⟩ ft comes from ⟨−37, 74⟩ ft and ⟨−74, 74⟩ ft. The 3–4–5 ratio gives length 185 ft. Subtract the reference angle from 180° to get about 127°.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: Change the form",
+        "text": "Twice ⟨37, 37⟩ ft plus ⟨37, 74⟩ ft gives ⟨111, 148⟩ ft. The two legs give magnitude 185 ft. In the first quadrant the reference angle itself rounds to 53°.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: Check a detail",
+        "text": "Combine ⟨37, −74⟩ ft and ⟨74, −74⟩ ft. The result ⟨111, −148⟩ ft has magnitude 185 ft. Subtract the reference angle from 360° to obtain about 307°.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 6: Connect the steps",
+        "text": "Reverse ⟨74, 37⟩ ft and add ⟨−37, −111⟩ ft. This yields ⟨−111, −148⟩ ft. Its length is 185 ft. Add the reference angle to 180° to get about 233°.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 7: Put it together",
+        "text": "Scale ⟨37, −74⟩ ft by −3 before adding ⟨−37, −111⟩ ft. The first move becomes ⟨−111, 222⟩ ft and the sum becomes ⟨−148, 111⟩ ft. The length is 185 ft. The arrow points up and left. Subtract the angle with tangent 3/4 from 180° and round to 143°.",
+        "kind": "example"
+      },
+      {
+        "heading": "Check your reasoning",
+        "text": "Use degree mode. Check which side of each axis the final arrow occupies. If both changes cancel, its length is zero and no direction angle exists.",
+        "kind": "check"
+      }
+    ],
+    "sets": [
+      {
+        "questions": [
+          {
+            "level": "easy",
+            "points": 1,
+            "question": "u = ⟨12, 21⟩ ft. v = ⟨15, 13⟩ ft. Find the magnitude and direction angle of u + v. Measure counterclockwise from positive x, from 0° up to but excluding 360°. Round the angle to the nearest degree.",
+            "answer": "√1,885 ft, 52°",
+            "wrong": [
+              {
+                "option": "√1,885 ft, 128°",
+                "text": "That reverses the horizontal component. The original change is ⟨12, 21⟩ ft. After scaling and adding the second vector, use ⟨27, 34⟩ ft. The square root of the sum of component squares gives √1,885 ft. Use inverse tangent of 34/27. The reference angle is about 51.55°. The signs place the arrow in quadrant I, giving 52° after rounding."
+              },
+              {
+                "option": "√1,885 ft, 232°",
+                "text": "That points in the opposite direction. The original change is ⟨12, 21⟩ ft. After scaling and adding the second vector, use ⟨27, 34⟩ ft. The square root of the sum of component squares gives √1,885 ft. Use inverse tangent of 34/27. The reference angle is about 51.55°. The signs place the arrow in quadrant I, giving 52° after rounding."
+              },
+              {
+                "option": "√1,885 ft, 308°",
+                "text": "That measures clockwise. The original change is ⟨12, 21⟩ ft. After scaling and adding the second vector, use ⟨27, 34⟩ ft. The square root of the sum of component squares gives √1,885 ft. Use inverse tangent of 34/27. The reference angle is about 51.55°. The signs place the arrow in quadrant I, giving 52° after rounding."
+              }
+            ],
+            "right": "√1,885 ft, 52°. The original change is ⟨12, 21⟩ ft. After scaling and adding the second vector, use ⟨27, 34⟩ ft. The square root of the sum of component squares gives √1,885 ft. Use inverse tangent of 34/27. The reference angle is about 51.55°. The signs place the arrow in quadrant I, giving 52° after rounding."
+          },
+          {
+            "level": "easy",
+            "points": 1,
+            "question": "u = ⟨17, −15⟩ ft. v = ⟨19, −12⟩ ft. Find the magnitude and direction angle of u + v. Measure counterclockwise from positive x, from 0° up to but excluding 360°. Round the angle to the nearest degree.",
+            "answer": "45 ft, 323°",
+            "wrong": [
+              {
+                "option": "63 ft, 323°",
+                "text": "That adds the two leg lengths. The original change is ⟨17, −15⟩ ft. After scaling and adding the second vector, use ⟨36, −27⟩ ft. The square root of the sum of component squares gives 45 ft. Use inverse tangent of 27/36. The reference angle is about 36.87°. The signs place the arrow in quadrant IV, giving 323° after rounding."
+              },
+              {
+                "option": "9√7 ft, 323°",
+                "text": "That subtracts the component squares. The original change is ⟨17, −15⟩ ft. After scaling and adding the second vector, use ⟨36, −27⟩ ft. The square root of the sum of component squares gives 45 ft. Use inverse tangent of 27/36. The reference angle is about 36.87°. The signs place the arrow in quadrant IV, giving 323° after rounding."
+              },
+              {
+                "option": "45 ft, 127°",
+                "text": "That exchanges the components. The original change is ⟨17, −15⟩ ft. After scaling and adding the second vector, use ⟨36, −27⟩ ft. The square root of the sum of component squares gives 45 ft. Use inverse tangent of 27/36. The reference angle is about 36.87°. The signs place the arrow in quadrant IV, giving 323° after rounding."
+              }
+            ],
+            "right": "45 ft, 323°. The original change is ⟨17, −15⟩ ft. After scaling and adding the second vector, use ⟨36, −27⟩ ft. The square root of the sum of component squares gives 45 ft. Use inverse tangent of 27/36. The reference angle is about 36.87°. The signs place the arrow in quadrant IV, giving 323° after rounding."
+          },
+          {
+            "level": "medium",
+            "points": 3,
+            "question": "u = ⟨−17, 16⟩ ft. v = ⟨−20, 14⟩ ft. Find the magnitude and direction angle of u + v. Measure counterclockwise from positive x, from 0° up to but excluding 360°. Round the angle to the nearest degree.",
+            "answer": "√2,269 ft, 141°",
+            "wrong": [
+              {
+                "option": "√2,269 ft, 39°",
+                "text": "That reverses the horizontal component. The original change is ⟨−17, 16⟩ ft. After scaling and adding the second vector, use ⟨−37, 30⟩ ft. The square root of the sum of component squares gives √2,269 ft. Use inverse tangent of 30/37. The reference angle is about 39.04°. The signs place the arrow in quadrant II, giving 141° after rounding."
+              },
+              {
+                "option": "√2,269 ft, 309°",
+                "text": "That exchanges the components. The original change is ⟨−17, 16⟩ ft. After scaling and adding the second vector, use ⟨−37, 30⟩ ft. The square root of the sum of component squares gives √2,269 ft. Use inverse tangent of 30/37. The reference angle is about 39.04°. The signs place the arrow in quadrant II, giving 141° after rounding."
+              },
+              {
+                "option": "67 ft, 141°",
+                "text": "That adds the two leg lengths. The original change is ⟨−17, 16⟩ ft. After scaling and adding the second vector, use ⟨−37, 30⟩ ft. The square root of the sum of component squares gives √2,269 ft. Use inverse tangent of 30/37. The reference angle is about 39.04°. The signs place the arrow in quadrant II, giving 141° after rounding."
+              }
+            ],
+            "right": "√2,269 ft, 141°. The original change is ⟨−17, 16⟩ ft. After scaling and adding the second vector, use ⟨−37, 30⟩ ft. The square root of the sum of component squares gives √2,269 ft. Use inverse tangent of 30/37. The reference angle is about 39.04°. The signs place the arrow in quadrant II, giving 141° after rounding."
+          },
+          {
+            "level": "medium",
+            "points": 3,
+            "question": "u = ⟨13, −15⟩ ft. v = ⟨−22, −15⟩ ft. Find the magnitude and direction angle of 2u + v. Measure counterclockwise from positive x, from 0° up to but excluding 360°. Round the angle to the nearest degree.",
+            "answer": "√2,041 ft, 275°",
+            "wrong": [
+              {
+                "option": "7√41 ft, 275°",
+                "text": "That subtracts the component squares. The original change is ⟨13, −15⟩ ft. After scaling and adding the second vector, use ⟨4, −45⟩ ft. The square root of the sum of component squares gives √2,041 ft. Use inverse tangent of 45/4. The reference angle is about 84.92°. The signs place the arrow in quadrant IV, giving 275° after rounding."
+              },
+              {
+                "option": "√2,041 ft, 265°",
+                "text": "That reverses the horizontal component. The original change is ⟨13, −15⟩ ft. After scaling and adding the second vector, use ⟨4, −45⟩ ft. The square root of the sum of component squares gives √2,041 ft. Use inverse tangent of 45/4. The reference angle is about 84.92°. The signs place the arrow in quadrant IV, giving 275° after rounding."
+              },
+              {
+                "option": "√2,041 ft, 85°",
+                "text": "That measures clockwise. The original change is ⟨13, −15⟩ ft. After scaling and adding the second vector, use ⟨4, −45⟩ ft. The square root of the sum of component squares gives √2,041 ft. Use inverse tangent of 45/4. The reference angle is about 84.92°. The signs place the arrow in quadrant IV, giving 275° after rounding."
+              }
+            ],
+            "right": "√2,041 ft, 275°. The original change is ⟨13, −15⟩ ft. After scaling and adding the second vector, use ⟨4, −45⟩ ft. The square root of the sum of component squares gives √2,041 ft. Use inverse tangent of 45/4. The reference angle is about 84.92°. The signs place the arrow in quadrant IV, giving 275° after rounding."
+          },
+          {
+            "level": "hard",
+            "points": 6,
+            "question": "u = ⟨24, 20⟩ ft. v = ⟨−11, 26⟩ ft. Find the magnitude and direction angle of −u + v. Measure counterclockwise from positive x, from 0° up to but excluding 360°. Round the angle to the nearest degree.",
+            "answer": "√1,261 ft, 170°",
+            "wrong": [
+              {
+                "option": "41 ft, 170°",
+                "text": "That adds the two leg lengths. The original change is ⟨24, 20⟩ ft. After scaling and adding the second vector, use ⟨−35, 6⟩ ft. The square root of the sum of component squares gives √1,261 ft. Use inverse tangent of 6/35. The reference angle is about 9.73°. The signs place the arrow in quadrant II, giving 170° after rounding."
+              },
+              {
+                "option": "√1,261 ft, 280°",
+                "text": "That exchanges the components. The original change is ⟨24, 20⟩ ft. After scaling and adding the second vector, use ⟨−35, 6⟩ ft. The square root of the sum of component squares gives √1,261 ft. Use inverse tangent of 6/35. The reference angle is about 9.73°. The signs place the arrow in quadrant II, giving 170° after rounding."
+              },
+              {
+                "option": "√1,261 ft, 10°",
+                "text": "That reverses the horizontal component. The original change is ⟨24, 20⟩ ft. After scaling and adding the second vector, use ⟨−35, 6⟩ ft. The square root of the sum of component squares gives √1,261 ft. Use inverse tangent of 6/35. The reference angle is about 9.73°. The signs place the arrow in quadrant II, giving 170° after rounding."
+              }
+            ],
+            "right": "√1,261 ft, 170°. The original change is ⟨24, 20⟩ ft. After scaling and adding the second vector, use ⟨−35, 6⟩ ft. The square root of the sum of component squares gives √1,261 ft. Use inverse tangent of 6/35. The reference angle is about 9.73°. The signs place the arrow in quadrant II, giving 170° after rounding."
+          },
+          {
+            "level": "hard",
+            "points": 6,
+            "question": "u = ⟨16, −20⟩ ft. v = ⟨24, −11⟩ ft. Find the magnitude and direction angle of 4u + v. Measure counterclockwise from positive x, from 0° up to but excluding 360°. Round the angle to the nearest degree.",
+            "answer": "5√641 ft, 314°",
+            "wrong": [
+              {
+                "option": "√537 ft, 314°",
+                "text": "That subtracts the component squares. The original change is ⟨16, −20⟩ ft. After scaling and adding the second vector, use ⟨88, −91⟩ ft. The square root of the sum of component squares gives 5√641 ft. Use inverse tangent of 91/88. The reference angle is about 45.96°. The signs place the arrow in quadrant IV, giving 314° after rounding."
+              },
+              {
+                "option": "5√641 ft, 46°",
+                "text": "That measures clockwise. The original change is ⟨16, −20⟩ ft. After scaling and adding the second vector, use ⟨88, −91⟩ ft. The square root of the sum of component squares gives 5√641 ft. Use inverse tangent of 91/88. The reference angle is about 45.96°. The signs place the arrow in quadrant IV, giving 314° after rounding."
+              },
+              {
+                "option": "5√641 ft, 226°",
+                "text": "That reverses the horizontal component. The original change is ⟨16, −20⟩ ft. After scaling and adding the second vector, use ⟨88, −91⟩ ft. The square root of the sum of component squares gives 5√641 ft. Use inverse tangent of 91/88. The reference angle is about 45.96°. The signs place the arrow in quadrant IV, giving 314° after rounding."
+              }
+            ],
+            "right": "5√641 ft, 314°. The original change is ⟨16, −20⟩ ft. After scaling and adding the second vector, use ⟨88, −91⟩ ft. The square root of the sum of component squares gives 5√641 ft. Use inverse tangent of 91/88. The reference angle is about 45.96°. The signs place the arrow in quadrant IV, giving 314° after rounding."
+          }
+        ]
+      }
+    ]
+  }
+}

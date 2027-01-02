@@ -1,0 +1,185 @@
+{
+  "id": "alg2-10.2.2",
+  "number": "10.2.2",
+  "name": "Simplify matrix expressions",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Keep products in order",
+      "text": "To multiply matrices, read across a row of the left factor and down a column of the right factor. Pair entries in order, multiply each pair and add those products. This produces one entry. Its row comes from the left factor and its column comes from the right factor. Evaluate parentheses first. A square means a matrix multiplied by itself. Complete products before entrywise sums. A scalar can move through a product, but the order of matrix factors matters."
+    },
+    {
+      "heading": "Example 1: Start with the structure",
+      "text": "Let A = ⟦1, 11; 0, 1⟧. In A² the top right entry combines 11 and 11. The result is ⟦1, 22; 0, 1⟧.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Read the signs",
+      "text": "Let B = ⟦2, 0; 0, 3⟧. With A above, AB scales the columns of A to give ⟦2, 33; 0, 3⟧.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Work backward",
+      "text": "Reverse the order. BA scales the rows of A instead. Its top right entry is 22, so AB and BA differ.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Change the form",
+      "text": "Subtract BA from AB. Matching diagonal entries cancel, leaving ⟦0, 11; 0, 0⟧. The difference records the change in order.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Check a detail",
+      "text": "Square A + B. The sum is ⟦3, 11; 0, 4⟧. The top right entry combines 33 and 44, giving ⟦9, 77; 0, 16⟧.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Connect the steps",
+      "text": "To evaluate (AB)A, multiply the earlier product on the right by A. The upper right becomes 22 plus 33, yielding ⟦2, 55; 0, 3⟧.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Put it together",
+      "text": "Evaluate (A + B)(A − B) + AB. The second factor is ⟦−1, 11; 0, −2⟧. Multiplication gives ⟦−3, 11; 0, −8⟧. Add AB to obtain ⟦−1, 44; 0, −5⟧.",
+      "kind": "example"
+    },
+    {
+      "heading": "Check your reasoning",
+      "text": "Check both dimensions first. Then choose a position containing a negative entry and redo that part independently. To check a missing entry, put it back and compare both sides in the same position.",
+      "kind": "check"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "A = ⟦3, 1; 2, −3⟧. Simplify A².",
+          "answer": "⟦11, 0; 0, 11⟧",
+          "wrong": [
+            {
+              "option": "⟦0, 11; 11, 0⟧",
+              "text": "That interchanges the first and last rows. Row 1 against column 1 gives (3) × (3) + (1) × (2) = 11."
+            },
+            {
+              "option": "⟦6, 2; 4, −6⟧",
+              "text": "That doubles A. Row 1 against column 1 gives (3) × (3) + (1) × (2) = 11."
+            },
+            {
+              "option": "⟦−11, 0; 0, −11⟧",
+              "text": "That changes every sign. Row 1 against column 1 gives (3) × (3) + (1) × (2) = 11."
+            }
+          ],
+          "right": "⟦11, 0; 0, 11⟧. Row 1 against column 1 gives (3) × (3) + (1) × (2) = 11."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "A = ⟦3, −1; 2, −1⟧ and B = ⟦−4, 3; −3, −3⟧. Simplify 2AB.",
+          "answer": "⟦−18, 24; −10, 18⟧",
+          "wrong": [
+            {
+              "option": "⟦18, 24; 10, 18⟧",
+              "text": "That reverses signs in the first column. AB is ⟦−9, 12; −5, 9⟧. Double each entry."
+            },
+            {
+              "option": "⟦18, −24; 10, −18⟧",
+              "text": "That changes every sign. AB is ⟦−9, 12; −5, 9⟧. Double each entry."
+            },
+            {
+              "option": "⟦−18, −24; −10, −18⟧",
+              "text": "That reverses signs outside the first column. AB is ⟦−9, 12; −5, 9⟧. Double each entry."
+            }
+          ],
+          "right": "⟦−18, 24; −10, 18⟧. AB is ⟦−9, 12; −5, 9⟧. Double each entry."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "A = ⟦−5, −1; −2, 1⟧ and B = ⟦−3, −4; −3, −3⟧. Simplify A(A − B).",
+          "answer": "⟦9, −19; 5, −2⟧",
+          "wrong": [
+            {
+              "option": "⟦−19, 9; −2, 5⟧",
+              "text": "That reverses the column order. A − B is ⟦−2, 3; 1, 4⟧. Keep A on the left."
+            },
+            {
+              "option": "⟦9, 19; 5, 2⟧",
+              "text": "That drops the negative signs. A − B is ⟦−2, 3; 1, 4⟧. Keep A on the left."
+            },
+            {
+              "option": "⟦−9, 19; −5, 2⟧",
+              "text": "That changes every sign. A − B is ⟦−2, 3; 1, 4⟧. Keep A on the left."
+            }
+          ],
+          "right": "⟦9, −19; 5, −2⟧. A − B is ⟦−2, 3; 1, 4⟧. Keep A on the left."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "A = ⟦3, 2; −2, −1⟧ and B = ⟦−3, 4; −4, 1⟧. Simplify AB − BA.",
+          "answer": "⟦0, 24; 24, 0⟧",
+          "wrong": [
+            {
+              "option": "⟦0, 0; 0, 0⟧",
+              "text": "That assumes the two products commute. Subtract BA = ⟦−17, −10; −14, −9⟧ from AB = ⟦−17, 14; 10, −9⟧."
+            },
+            {
+              "option": "⟦0, 24; −24, 0⟧",
+              "text": "That reverses signs in the first column. Subtract BA = ⟦−17, −10; −14, −9⟧ from AB = ⟦−17, 14; 10, −9⟧."
+            },
+            {
+              "option": "⟦24, 0; 0, 24⟧",
+              "text": "That reverses the column order. Subtract BA = ⟦−17, −10; −14, −9⟧ from AB = ⟦−17, 14; 10, −9⟧."
+            }
+          ],
+          "right": "⟦0, 24; 24, 0⟧. Subtract BA = ⟦−17, −10; −14, −9⟧ from AB = ⟦−17, 14; 10, −9⟧."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "A = ⟦1, −5; 3, 4⟧ and B = ⟦−4, 3; 4, −1⟧. Simplify A² − 2AB.",
+          "answer": "⟦34, −41; 7, −9⟧",
+          "wrong": [
+            {
+              "option": "⟦−34, −41; −7, −9⟧",
+              "text": "That reverses signs in the first column. A² is ⟦−14, −25; 15, 1⟧. Subtract twice ⟦−24, 8; 4, 5⟧."
+            },
+            {
+              "option": "⟦34, 41; 7, 9⟧",
+              "text": "That drops the negative signs. A² is ⟦−14, −25; 15, 1⟧. Subtract twice ⟦−24, 8; 4, 5⟧."
+            },
+            {
+              "option": "⟦7, −9; 34, −41⟧",
+              "text": "That interchanges the first and last rows. A² is ⟦−14, −25; 15, 1⟧. Subtract twice ⟦−24, 8; 4, 5⟧."
+            }
+          ],
+          "right": "⟦34, −41; 7, −9⟧. A² is ⟦−14, −25; 15, 1⟧. Subtract twice ⟦−24, 8; 4, 5⟧."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "A = ⟦−2, 2; 2, −4⟧ and B = ⟦1, −2; −1, −1⟧, C = ⟦2, 1; −1, −1⟧. Simplify (AB)C.",
+          "answer": "⟦−10, −6; 12, 6⟧",
+          "wrong": [
+            {
+              "option": "⟦−2, 4; −2, −2⟧",
+              "text": "That puts C on the left. First AB = ⟦−4, 2; 6, 0⟧. Multiply on the right by C."
+            },
+            {
+              "option": "⟦12, 6; −10, −6⟧",
+              "text": "That interchanges the first and last rows. First AB = ⟦−4, 2; 6, 0⟧. Multiply on the right by C."
+            },
+            {
+              "option": "⟦10, −6; −12, 6⟧",
+              "text": "That reverses signs in the first column. First AB = ⟦−4, 2; 6, 0⟧. Multiply on the right by C."
+            }
+          ],
+          "right": "⟦−10, −6; 12, 6⟧. First AB = ⟦−4, 2; 6, 0⟧. Multiply on the right by C."
+        }
+      ]
+    }
+  ]
+}

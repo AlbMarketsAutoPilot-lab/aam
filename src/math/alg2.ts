@@ -11,6 +11,7 @@ import { CHAPTERS as T6 } from "./alg2/t06";
 import { CHAPTERS as T7 } from "./alg2/t07";
 import { CHAPTERS as T8 } from "./alg2/t08";
 import { CHAPTERS as T9 } from "./alg2/t09";
+import { CHAPTERS as T10 } from "./alg2/t10";
 import { polish } from "./grammar";
 
-export const ALG2: GkChapter[] = polish([...T1, ...T2, ...T3, ...T4, ...T5, ...T6, ...T7, ...T8, ...T9]);
+export const ALG2: GkChapter[] = polish([...T1, ...T2, ...T3, ...T4, ...T5, ...T6, ...T7, ...T8, ...T9, ...T10]);

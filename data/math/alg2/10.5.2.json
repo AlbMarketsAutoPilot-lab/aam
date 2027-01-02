@@ -1,0 +1,185 @@
+{
+  "id": "alg2-10.5.2",
+  "number": "10.5.2",
+  "name": "Solve matrix equations using inverses",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Choose the side for the inverse",
+      "text": "For a two by two matrix ⟦a, b; c, d⟧, the determinant is ad − bc. Keep the signs attached to the entries. A nonzero determinant means the matrix has an inverse. Multiplying a matrix by its inverse in either order gives the identity ⟦1, 0; 0, 1⟧. To build the inverse, exchange a and d, change the signs of b and c, then divide every entry by the determinant. Leave fractions exact so that rounding cannot spoil a product. To solve AX = B, multiply both sides on the left by the inverse of A. For XA = B, work on the right. To solve a system, write each equation in the same variable order and put constants in a separate column."
+    },
+    {
+      "heading": "Example 1: Start with the structure",
+      "text": "Take A = ⟦11, 2; 5, 1⟧. Its determinant is one. Exchanging the diagonal and changing two signs yields the inverse ⟦1, −2; −5, 11⟧.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Read the signs",
+      "text": "To solve AX = ⟦15; 7⟧, apply that inverse to the column. The first entry is 15 less 14. The second combines −75 and 77. Thus X = ⟦1; 2⟧.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Work backward",
+      "text": "For XA = ⟦21, 4⟧, multiply on the right. The products give 21 less 20 and −42 plus 44. The row is ⟦1, 2⟧.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Change the form",
+      "text": "With 2AX = ⟦30; 14⟧, divide the constants by two. This returns the column ⟦15; 7⟧, yielding X = ⟦1; 2⟧.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Check a detail",
+      "text": "Read 11x + 2y = 26 and 5x + y = 12 as A times a column. Applying the inverse gives x = 2 and y = 2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Connect the steps",
+      "text": "Rewrite y = 12 − 5x by adding 5x to both sides. The coefficient row is now ⟦5, 1⟧ and the constant is 12.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Put it together",
+      "text": "Eleven first scores plus twice the second total 37. One second score plus five first scores totals 17. Restore x, y order to get A. Its determinant is one. Applying the inverse gives 37 less 34 and −185 plus 187, so the scores are 3 and 2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Check your reasoning",
+      "text": "Substitute the ordered pair in both original conditions. For a matrix unknown, multiply back on the original side and restore any scalar.",
+      "kind": "check"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "A = ⟦−2, 0; 0, 2⟧. Solve AX = ⟦−6, 6; −2, −4⟧ using an inverse.",
+          "answer": "⟦3, −3; −1, −2⟧",
+          "wrong": [
+            {
+              "option": "⟦−1, −2; 3, −3⟧",
+              "text": "That interchanges the first and last rows. The determinant is (−2) × (2) − (0) × (0) = −4, so the inverse exists. It is ⟦−1/2, 0; 0, 1/2⟧. Divide the right side by 1 and multiply by the inverse on the left. Row 1 against column 1 gives (−1/2) × (−6) + (0) × (−2) = 3."
+            },
+            {
+              "option": "⟦−3, −3; 1, −2⟧",
+              "text": "That reverses signs in the first column. The determinant is (−2) × (2) − (0) × (0) = −4, so the inverse exists. It is ⟦−1/2, 0; 0, 1/2⟧. Divide the right side by 1 and multiply by the inverse on the left. Row 1 against column 1 gives (−1/2) × (−6) + (0) × (−2) = 3."
+            },
+            {
+              "option": "⟦3, 3; −1, 2⟧",
+              "text": "That reverses signs outside the first column. The determinant is (−2) × (2) − (0) × (0) = −4, so the inverse exists. It is ⟦−1/2, 0; 0, 1/2⟧. Divide the right side by 1 and multiply by the inverse on the left. Row 1 against column 1 gives (−1/2) × (−6) + (0) × (−2) = 3."
+            }
+          ],
+          "right": "⟦3, −3; −1, −2⟧. The determinant is (−2) × (2) − (0) × (0) = −4, so the inverse exists. It is ⟦−1/2, 0; 0, 1/2⟧. Divide the right side by 1 and multiply by the inverse on the left. Row 1 against column 1 gives (−1/2) × (−6) + (0) × (−2) = 3."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "A = ⟦−1, 2; 0, −3⟧. Solve XA = ⟦−4, 2; 1, 7⟧ using an inverse.",
+          "answer": "⟦4, 2; −1, −3⟧",
+          "wrong": [
+            {
+              "option": "⟦4, 2; 1, 3⟧",
+              "text": "That drops the negative signs. The determinant is (−1) × (−3) − (2) × (0) = 3, so the inverse exists. It is ⟦−1, −2/3; 0, −1/3⟧. Divide the right side by 1 and multiply by the inverse on the right. Row 1 against column 1 gives (−4) × (−1) + (2) × (0) = 4."
+            },
+            {
+              "option": "⟦4, −2; −1, 3⟧",
+              "text": "That reverses signs outside the first column. The determinant is (−1) × (−3) − (2) × (0) = 3, so the inverse exists. It is ⟦−1, −2/3; 0, −1/3⟧. Divide the right side by 1 and multiply by the inverse on the right. Row 1 against column 1 gives (−4) × (−1) + (2) × (0) = 4."
+            },
+            {
+              "option": "⟦−1, −3; 4, 2⟧",
+              "text": "That interchanges the first and last rows. The determinant is (−1) × (−3) − (2) × (0) = 3, so the inverse exists. It is ⟦−1, −2/3; 0, −1/3⟧. Divide the right side by 1 and multiply by the inverse on the right. Row 1 against column 1 gives (−4) × (−1) + (2) × (0) = 4."
+            }
+          ],
+          "right": "⟦4, 2; −1, −3⟧. The determinant is (−1) × (−3) − (2) × (0) = 3, so the inverse exists. It is ⟦−1, −2/3; 0, −1/3⟧. Divide the right side by 1 and multiply by the inverse on the right. Row 1 against column 1 gives (−4) × (−1) + (2) × (0) = 4."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "A = ⟦−5, 2; 6, 5⟧. Solve AX = ⟦−35, 15; 5, 19⟧ using an inverse.",
+          "answer": "⟦5, −1; −5, 5⟧",
+          "wrong": [
+            {
+              "option": "⟦−1, 5; 5, −5⟧",
+              "text": "That reverses the column order. The determinant is (−5) × (5) − (2) × (6) = −37, so the inverse exists. It is ⟦−5/37, 2/37; 6/37, 5/37⟧. Divide the right side by 1 and multiply by the inverse on the left. Row 1 against column 1 gives (−5/37) × (−35) + (2/37) × (5) = 5."
+            },
+            {
+              "option": "⟦5, 1; −5, −5⟧",
+              "text": "That reverses signs outside the first column. The determinant is (−5) × (5) − (2) × (6) = −37, so the inverse exists. It is ⟦−5/37, 2/37; 6/37, 5/37⟧. Divide the right side by 1 and multiply by the inverse on the left. Row 1 against column 1 gives (−5/37) × (−35) + (2/37) × (5) = 5."
+            },
+            {
+              "option": "⟦−5, −1; 5, 5⟧",
+              "text": "That reverses signs in the first column. The determinant is (−5) × (5) − (2) × (6) = −37, so the inverse exists. It is ⟦−5/37, 2/37; 6/37, 5/37⟧. Divide the right side by 1 and multiply by the inverse on the left. Row 1 against column 1 gives (−5/37) × (−35) + (2/37) × (5) = 5."
+            }
+          ],
+          "right": "⟦5, −1; −5, 5⟧. The determinant is (−5) × (5) − (2) × (6) = −37, so the inverse exists. It is ⟦−5/37, 2/37; 6/37, 5/37⟧. Divide the right side by 1 and multiply by the inverse on the left. Row 1 against column 1 gives (−5/37) × (−35) + (2/37) × (5) = 5."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "A = ⟦−3, 4; −4, 5⟧. Solve XA = ⟦−2, 2; −10, 12⟧ using an inverse.",
+          "answer": "⟦−2, 2; −2, 4⟧",
+          "wrong": [
+            {
+              "option": "⟦2, −2; 2, −4⟧",
+              "text": "That changes every sign. The determinant is (−3) × (5) − (4) × (−4) = 1, so the inverse exists. It is ⟦5, −4; 4, −3⟧. Divide the right side by 1 and multiply by the inverse on the right. Row 1 against column 1 gives (−2) × (5) + (2) × (4) = −2."
+            },
+            {
+              "option": "⟦2, 2; 2, 4⟧",
+              "text": "That drops the negative signs. The determinant is (−3) × (5) − (4) × (−4) = 1, so the inverse exists. It is ⟦5, −4; 4, −3⟧. Divide the right side by 1 and multiply by the inverse on the right. Row 1 against column 1 gives (−2) × (5) + (2) × (4) = −2."
+            },
+            {
+              "option": "⟦−2, −2; −2, −4⟧",
+              "text": "That reverses signs outside the first column. The determinant is (−3) × (5) − (4) × (−4) = 1, so the inverse exists. It is ⟦5, −4; 4, −3⟧. Divide the right side by 1 and multiply by the inverse on the right. Row 1 against column 1 gives (−2) × (5) + (2) × (4) = −2."
+            }
+          ],
+          "right": "⟦−2, 2; −2, 4⟧. The determinant is (−3) × (5) − (4) × (−4) = 1, so the inverse exists. It is ⟦5, −4; 4, −3⟧. Divide the right side by 1 and multiply by the inverse on the right. Row 1 against column 1 gives (−2) × (5) + (2) × (4) = −2."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "A = ⟦2, 2; 6, −1⟧. Solve 3AX = ⟦−24, 24; 33, 30⟧ using an inverse.",
+          "answer": "⟦1, 2; −5, 2⟧",
+          "wrong": [
+            {
+              "option": "⟦2, 1; 2, −5⟧",
+              "text": "That reverses the column order. The determinant is (2) × (−1) − (2) × (6) = −14, so the inverse exists. It is ⟦1/14, 1/7; 3/7, −1/7⟧. Divide the right side by 3 and multiply by the inverse on the left. Row 1 against column 1 gives (1/14) × (−8) + (1/7) × (11) = 1."
+            },
+            {
+              "option": "⟦−1, 2; 5, 2⟧",
+              "text": "That reverses signs in the first column. The determinant is (2) × (−1) − (2) × (6) = −14, so the inverse exists. It is ⟦1/14, 1/7; 3/7, −1/7⟧. Divide the right side by 3 and multiply by the inverse on the left. Row 1 against column 1 gives (1/14) × (−8) + (1/7) × (11) = 1."
+            },
+            {
+              "option": "⟦−5, 2; 1, 2⟧",
+              "text": "That interchanges the first and last rows. The determinant is (2) × (−1) − (2) × (6) = −14, so the inverse exists. It is ⟦1/14, 1/7; 3/7, −1/7⟧. Divide the right side by 3 and multiply by the inverse on the left. Row 1 against column 1 gives (1/14) × (−8) + (1/7) × (11) = 1."
+            }
+          ],
+          "right": "⟦1, 2; −5, 2⟧. The determinant is (2) × (−1) − (2) × (6) = −14, so the inverse exists. It is ⟦1/14, 1/7; 3/7, −1/7⟧. Divide the right side by 3 and multiply by the inverse on the left. Row 1 against column 1 gives (1/14) × (−8) + (1/7) × (11) = 1."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "A = ⟦6, 4; −2, −2⟧. Solve −2XA = ⟦−44, −36; 28, 20⟧ using an inverse.",
+          "answer": "⟦2, −5; −2, 1⟧",
+          "wrong": [
+            {
+              "option": "⟦−5, 2; 1, −2⟧",
+              "text": "That reverses the column order. The determinant is (6) × (−2) − (4) × (−2) = −4, so the inverse exists. It is ⟦1/2, 1; −1/2, −3/2⟧. Divide the right side by −2 and multiply by the inverse on the right. Row 1 against column 1 gives (22) × (1/2) + (18) × (−1/2) = 2."
+            },
+            {
+              "option": "⟦−3, −1; 10, 6⟧",
+              "text": "That applies the inverse on the wrong side. The determinant is (6) × (−2) − (4) × (−2) = −4, so the inverse exists. It is ⟦1/2, 1; −1/2, −3/2⟧. Divide the right side by −2 and multiply by the inverse on the right. Row 1 against column 1 gives (22) × (1/2) + (18) × (−1/2) = 2."
+            },
+            {
+              "option": "⟦−2, 1; 2, −5⟧",
+              "text": "That interchanges the first and last rows. The determinant is (6) × (−2) − (4) × (−2) = −4, so the inverse exists. It is ⟦1/2, 1; −1/2, −3/2⟧. Divide the right side by −2 and multiply by the inverse on the right. Row 1 against column 1 gives (22) × (1/2) + (18) × (−1/2) = 2."
+            }
+          ],
+          "right": "⟦2, −5; −2, 1⟧. The determinant is (6) × (−2) − (4) × (−2) = −4, so the inverse exists. It is ⟦1/2, 1; −1/2, −3/2⟧. Divide the right side by −2 and multiply by the inverse on the right. Row 1 against column 1 gives (22) × (1/2) + (18) × (−1/2) = 2."
+        }
+      ]
+    }
+  ]
+}

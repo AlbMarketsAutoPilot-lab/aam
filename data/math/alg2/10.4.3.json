@@ -1,0 +1,185 @@
+{
+  "id": "alg2-10.4.3",
+  "number": "10.4.3",
+  "name": "Inverse of a matrix",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Construct an inverse",
+      "text": "For a two by two matrix ⟦a, b; c, d⟧, the determinant is ad − bc. Keep the signs attached to the entries. A nonzero determinant means the matrix has an inverse. Multiplying a matrix by its inverse in either order gives the identity ⟦1, 0; 0, 1⟧. To build the inverse, exchange a and d, change the signs of b and c, then divide every entry by the determinant. Leave fractions exact so that rounding cannot spoil a product."
+    },
+    {
+      "heading": "Example 1: Start with the structure",
+      "text": "For ⟦11, 0; 0, 2⟧ the determinant is 22. Swapping the diagonal and dividing by 22 gives ⟦1/11, 0; 0, 1/2⟧.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Read the signs",
+      "text": "Start with ⟦11, −2; 0, 1⟧. The determinant is 11. Change −2 to 2, then divide to get ⟦1/11, 2/11; 0, 1⟧.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Work backward",
+      "text": "In ⟦11, 2; 5, 1⟧ the products differ by one. The inverse is simply the rearranged matrix ⟦1, −2; −5, 11⟧.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Change the form",
+      "text": "Reverse the rows of the original to get ⟦5, 1; 11, 2⟧. The determinant becomes −1. Division reverses every sign, giving ⟦−2, 1; 11, −5⟧.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Check a detail",
+      "text": "In the inverse of ⟦12, 2; 1, 1⟧, the top right entry uses −2 over the determinant 10. Reduce to −1/5.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Connect the steps",
+      "text": "Try ⟦11, 1; 22, 2⟧. Both diagonal products are 22, so division would be by zero. Stop because no inverse exists.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Put it together",
+      "text": "The determinant of ⟦x, 11; 1, 2⟧ is 13. Add 11 and divide by two to recover x = 12. Swap 12 with 2 and reverse the off-diagonal signs. Divide by 13 for ⟦2/13, −11/13; −1/13, 12/13⟧.",
+      "kind": "example"
+    },
+    {
+      "heading": "Check your reasoning",
+      "text": "Multiply the original by the proposed inverse. Verify the two ones and both zeros before accepting the answer.",
+      "kind": "check"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Find the inverse of ⟦−3, 0; 0, −3⟧.",
+          "answer": "⟦−1/3, 0; 0, −1/3⟧",
+          "wrong": [
+            {
+              "option": "⟦1/3, 0; 0, 1/3⟧",
+              "text": "That drops the negative signs. The determinant is (−3) × (−3) − (0) × (0) = 9. Swap the diagonal entries, negate the other two and divide by 9 to get ⟦−1/3, 0; 0, −1/3⟧."
+            },
+            {
+              "option": "⟦1/3, 0; 0, −1/3⟧",
+              "text": "That reverses signs in the first column. The determinant is (−3) × (−3) − (0) × (0) = 9. Swap the diagonal entries, negate the other two and divide by 9 to get ⟦−1/3, 0; 0, −1/3⟧."
+            },
+            {
+              "option": "⟦0, −1/3; −1/3, 0⟧",
+              "text": "That reverses the column order. The determinant is (−3) × (−3) − (0) × (0) = 9. Swap the diagonal entries, negate the other two and divide by 9 to get ⟦−1/3, 0; 0, −1/3⟧."
+            }
+          ],
+          "right": "⟦−1/3, 0; 0, −1/3⟧. The determinant is (−3) × (−3) − (0) × (0) = 9. Swap the diagonal entries, negate the other two and divide by 9 to get ⟦−1/3, 0; 0, −1/3⟧."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Find the inverse of ⟦1, 3; 0, −1⟧.",
+          "answer": "⟦1, 3; 0, −1⟧",
+          "wrong": [
+            {
+              "option": "⟦−1, 3; 0, −1⟧",
+              "text": "That reverses signs in the first column. The determinant is (1) × (−1) − (3) × (0) = −1. Swap the diagonal entries, negate the other two and divide by −1 to get ⟦1, 3; 0, −1⟧."
+            },
+            {
+              "option": "⟦1, 3; 0, 1⟧",
+              "text": "That drops the negative signs. The determinant is (1) × (−1) − (3) × (0) = −1. Swap the diagonal entries, negate the other two and divide by −1 to get ⟦1, 3; 0, −1⟧."
+            },
+            {
+              "option": "⟦1, −3; 0, 1⟧",
+              "text": "That reverses signs outside the first column. The determinant is (1) × (−1) − (3) × (0) = −1. Swap the diagonal entries, negate the other two and divide by −1 to get ⟦1, 3; 0, −1⟧."
+            }
+          ],
+          "right": "⟦1, 3; 0, −1⟧. The determinant is (1) × (−1) − (3) × (0) = −1. Swap the diagonal entries, negate the other two and divide by −1 to get ⟦1, 3; 0, −1⟧."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Find the inverse of ⟦2, −3; 0, −2⟧.",
+          "answer": "⟦1/2, −3/4; 0, −1/2⟧",
+          "wrong": [
+            {
+              "option": "⟦1/2, 3/4; 0, −1/2⟧",
+              "text": "That skips both sign changes. The determinant is (2) × (−2) − (−3) × (0) = −4. Swap the diagonal entries, negate the other two and divide by −4 to get ⟦1/2, −3/4; 0, −1/2⟧."
+            },
+            {
+              "option": "⟦1/2, 0; −3/4, −1/2⟧",
+              "text": "That exchanges the off-diagonal positions. The determinant is (2) × (−2) − (−3) × (0) = −4. Swap the diagonal entries, negate the other two and divide by −4 to get ⟦1/2, −3/4; 0, −1/2⟧."
+            },
+            {
+              "option": "⟦1/2, 3/4; 0, 1/2⟧",
+              "text": "That reverses signs outside the first column. The determinant is (2) × (−2) − (−3) × (0) = −4. Swap the diagonal entries, negate the other two and divide by −4 to get ⟦1/2, −3/4; 0, −1/2⟧."
+            }
+          ],
+          "right": "⟦1/2, −3/4; 0, −1/2⟧. The determinant is (2) × (−2) − (−3) × (0) = −4. Swap the diagonal entries, negate the other two and divide by −4 to get ⟦1/2, −3/4; 0, −1/2⟧."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Find the inverse of ⟦−1, 3; −2, 1⟧.",
+          "answer": "⟦1/5, −3/5; 2/5, −1/5⟧",
+          "wrong": [
+            {
+              "option": "⟦1/5, 3/5; 2/5, 1/5⟧",
+              "text": "That reverses signs outside the first column. The determinant is (−1) × (1) − (3) × (−2) = 5. Swap the diagonal entries, negate the other two and divide by 5 to get ⟦1/5, −3/5; 2/5, −1/5⟧."
+            },
+            {
+              "option": "⟦−3/5, 1/5; −1/5, 2/5⟧",
+              "text": "That reverses the column order. The determinant is (−1) × (1) − (3) × (−2) = 5. Swap the diagonal entries, negate the other two and divide by 5 to get ⟦1/5, −3/5; 2/5, −1/5⟧."
+            },
+            {
+              "option": "⟦1, −3; 2, −1⟧",
+              "text": "That omits division by the determinant. The determinant is (−1) × (1) − (3) × (−2) = 5. Swap the diagonal entries, negate the other two and divide by 5 to get ⟦1/5, −3/5; 2/5, −1/5⟧."
+            }
+          ],
+          "right": "⟦1/5, −3/5; 2/5, −1/5⟧. The determinant is (−1) × (1) − (3) × (−2) = 5. Swap the diagonal entries, negate the other two and divide by 5 to get ⟦1/5, −3/5; 2/5, −1/5⟧."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Find the inverse of ⟦−1, 5; 5, −3⟧.",
+          "answer": "⟦3/22, 5/22; 5/22, 1/22⟧",
+          "wrong": [
+            {
+              "option": "⟦1/22, 5/22; 5/22, 3/22⟧",
+              "text": "That keeps the diagonal entries in place. The determinant is (−1) × (−3) − (5) × (5) = −22. Swap the diagonal entries, negate the other two and divide by −22 to get ⟦3/22, 5/22; 5/22, 1/22⟧."
+            },
+            {
+              "option": "⟦−3, −5; −5, −1⟧",
+              "text": "That omits division by the determinant. The determinant is (−1) × (−3) − (5) × (5) = −22. Swap the diagonal entries, negate the other two and divide by −22 to get ⟦3/22, 5/22; 5/22, 1/22⟧."
+            },
+            {
+              "option": "⟦3/22, −5/22; −5/22, 1/22⟧",
+              "text": "That skips both sign changes. The determinant is (−1) × (−3) − (5) × (5) = −22. Swap the diagonal entries, negate the other two and divide by −22 to get ⟦3/22, 5/22; 5/22, 1/22⟧."
+            }
+          ],
+          "right": "⟦3/22, 5/22; 5/22, 1/22⟧. The determinant is (−1) × (−3) − (5) × (5) = −22. Swap the diagonal entries, negate the other two and divide by −22 to get ⟦3/22, 5/22; 5/22, 1/22⟧."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Find the inverse of ⟦−2, −1; 5, −2⟧.",
+          "answer": "⟦−2/9, 1/9; −5/9, −2/9⟧",
+          "wrong": [
+            {
+              "option": "⟦−2/9, −1/9; 5/9, −2/9⟧",
+              "text": "That skips both sign changes. The determinant is (−2) × (−2) − (−1) × (5) = 9. Swap the diagonal entries, negate the other two and divide by 9 to get ⟦−2/9, 1/9; −5/9, −2/9⟧."
+            },
+            {
+              "option": "⟦2/9, −1/9; 5/9, 2/9⟧",
+              "text": "That changes every sign. The determinant is (−2) × (−2) − (−1) × (5) = 9. Swap the diagonal entries, negate the other two and divide by 9 to get ⟦−2/9, 1/9; −5/9, −2/9⟧."
+            },
+            {
+              "option": "⟦−2, 1; −5, −2⟧",
+              "text": "That omits division by the determinant. The determinant is (−2) × (−2) − (−1) × (5) = 9. Swap the diagonal entries, negate the other two and divide by 9 to get ⟦−2/9, 1/9; −5/9, −2/9⟧."
+            }
+          ],
+          "right": "⟦−2/9, 1/9; −5/9, −2/9⟧. The determinant is (−2) × (−2) − (−1) × (5) = 9. Swap the diagonal entries, negate the other two and divide by 9 to get ⟦−2/9, 1/9; −5/9, −2/9⟧."
+        }
+      ]
+    }
+  ]
+}

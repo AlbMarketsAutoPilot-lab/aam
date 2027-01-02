@@ -1,0 +1,185 @@
+{
+  "id": "alg2-10.4.2",
+  "number": "10.4.2",
+  "name": "Is a matrix invertible?",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Decide whether an inverse exists",
+      "text": "For a two by two matrix ⟦a, b; c, d⟧, the determinant is ad − bc. Keep the signs attached to the entries. A nonzero determinant means the matrix has an inverse. Multiplying a matrix by its inverse in either order gives the identity ⟦1, 0; 0, 1⟧. A square matrix with zero determinant is singular. When a parameter appears, first find the values making the determinant zero. Those are exactly the values to exclude for invertibility. When an entry contains a sum, solve for the whole entry first and then remove the known addend. For a larger square matrix, expand its determinant first. A quadratic may have two excluded values, one repeated value or no real exclusions."
+    },
+    {
+      "heading": "Example 1: Start with the structure",
+      "text": "The matrix ⟦11, 0; 0, 3⟧ has determinant 33 because the other diagonal contains zero. The matrix is invertible.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Read the signs",
+      "text": "For ⟦11, 2; −22, −4⟧ both diagonal products equal −44. Subtraction gives zero. The second row is a multiple of the first, so the matrix is singular.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Work backward",
+      "text": "For ⟦x, 11; 3, 2⟧, equal products require 2x = 33. Exclude 33/2 and allow every other real value.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Change the form",
+      "text": "With ⟦11, x; 2, 3⟧ the main product is 33. A zero determinant again requires 2x = 33, so exclude 33/2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Check a detail",
+      "text": "Check ⟦0, 11; 2, 0⟧. The main product vanishes but the other is 22. The determinant is −22, which permits inversion.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Connect the steps",
+      "text": "The determinant of ⟦x, 11; 0, x⟧ is x². Both factors vanish together at zero. There is only one excluded value.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Put it together",
+      "text": "For ⟦x, 1; −22, x − 13⟧ the determinant is x² − 13x + 22. Seek two numbers with sum 13 and product 22. Factoring gives (x − 2)(x − 11), so 2 and 11 are precisely the singular values.",
+      "kind": "example"
+    },
+    {
+      "heading": "Check your reasoning",
+      "text": "Check each proposed exclusion in the original determinant. A negative result still permits inversion. Only zero rules it out.",
+      "kind": "check"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Is ⟦−3, −2; 0, 6⟧ invertible? Choose the classification and determinant.",
+          "answer": "Invertible, determinant −18",
+          "wrong": [
+            {
+              "option": "Singular, determinant 0",
+              "text": "That miscalculates the difference of diagonal products. (−3) × (6) − (−2) × (0) = −18. A square matrix is invertible exactly when its determinant is nonzero."
+            },
+            {
+              "option": "Invertible, determinant 0",
+              "text": "That misses the determinant and reverses the test. (−3) × (6) − (−2) × (0) = −18. A square matrix is invertible exactly when its determinant is nonzero."
+            },
+            {
+              "option": "Singular, determinant −18",
+              "text": "That reverses the zero test. (−3) × (6) − (−2) × (0) = −18. A square matrix is invertible exactly when its determinant is nonzero."
+            }
+          ],
+          "right": "Invertible, determinant −18. (−3) × (6) − (−2) × (0) = −18. A square matrix is invertible exactly when its determinant is nonzero."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Is ⟦−1, −1; −1, −1⟧ invertible? Choose the classification and determinant.",
+          "answer": "Singular, determinant 0",
+          "wrong": [
+            {
+              "option": "Invertible, determinant 0",
+              "text": "That reverses the zero test. (−1) × (−1) − (−1) × (−1) = 0. A square matrix is invertible exactly when its determinant is nonzero."
+            },
+            {
+              "option": "Singular, determinant 1",
+              "text": "That misses the determinant and reverses the test. (−1) × (−1) − (−1) × (−1) = 0. A square matrix is invertible exactly when its determinant is nonzero."
+            },
+            {
+              "option": "Invertible, determinant 1",
+              "text": "That miscalculates the difference of diagonal products. (−1) × (−1) − (−1) × (−1) = 0. A square matrix is invertible exactly when its determinant is nonzero."
+            }
+          ],
+          "right": "Singular, determinant 0. (−1) × (−1) − (−1) × (−1) = 0. A square matrix is invertible exactly when its determinant is nonzero."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Is ⟦−1, 3; 2, −7⟧ invertible? Choose the classification and determinant.",
+          "answer": "Invertible, determinant 1",
+          "wrong": [
+            {
+              "option": "Invertible, determinant 0",
+              "text": "That misses the determinant and reverses the test. (−1) × (−7) − (3) × (2) = 1. A square matrix is invertible exactly when its determinant is nonzero."
+            },
+            {
+              "option": "Singular, determinant 0",
+              "text": "That miscalculates the difference of diagonal products. (−1) × (−7) − (3) × (2) = 1. A square matrix is invertible exactly when its determinant is nonzero."
+            },
+            {
+              "option": "Singular, determinant 1",
+              "text": "That reverses the zero test. (−1) × (−7) − (3) × (2) = 1. A square matrix is invertible exactly when its determinant is nonzero."
+            }
+          ],
+          "right": "Invertible, determinant 1. (−1) × (−7) − (3) × (2) = 1. A square matrix is invertible exactly when its determinant is nonzero."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Is ⟦5, −4; −15, 12⟧ invertible? Choose the classification and determinant.",
+          "answer": "Singular, determinant 0",
+          "wrong": [
+            {
+              "option": "Singular, determinant 60",
+              "text": "That misses the determinant and reverses the test. (5) × (12) − (−4) × (−15) = 0. A square matrix is invertible exactly when its determinant is nonzero."
+            },
+            {
+              "option": "Invertible, determinant 0",
+              "text": "That reverses the zero test. (5) × (12) − (−4) × (−15) = 0. A square matrix is invertible exactly when its determinant is nonzero."
+            },
+            {
+              "option": "Invertible, determinant 60",
+              "text": "That miscalculates the difference of diagonal products. (5) × (12) − (−4) × (−15) = 0. A square matrix is invertible exactly when its determinant is nonzero."
+            }
+          ],
+          "right": "Singular, determinant 0. (5) × (12) − (−4) × (−15) = 0. A square matrix is invertible exactly when its determinant is nonzero."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Is ⟦−4, 0, 0; 2, 6, −4; −1, 12, −8⟧ invertible? Choose the classification and determinant.",
+          "answer": "Singular, determinant 0",
+          "wrong": [
+            {
+              "option": "Invertible, determinant 0",
+              "text": "That reverses the zero test. Expand along the first row. Multiply −4 by the minor 0 to get 0. Only zero rules out an inverse."
+            },
+            {
+              "option": "Singular, determinant 192",
+              "text": "That misses the minor and reverses the test. Expand along the first row. Multiply −4 by the minor 0 to get 0. Only zero rules out an inverse."
+            },
+            {
+              "option": "Invertible, determinant 192",
+              "text": "That misreads the minor. Expand along the first row. Multiply −4 by the minor 0 to get 0. Only zero rules out an inverse."
+            }
+          ],
+          "right": "Singular, determinant 0. Expand along the first row. Multiply −4 by the minor 0 to get 0. Only zero rules out an inverse."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Which x must be excluded for ⟦−7, 2; x, −6⟧ to be invertible?",
+          "answer": "21",
+          "wrong": [
+            {
+              "option": "42",
+              "text": "That counts the result twice. A zero determinant makes the diagonal products equal. Divide 42 by 2 to get 21."
+            },
+            {
+              "option": "22",
+              "text": "That is one too high. A zero determinant makes the diagonal products equal. Divide 42 by 2 to get 21."
+            },
+            {
+              "option": "23",
+              "text": "That is 2 too high. Recheck the signed arithmetic. A zero determinant makes the diagonal products equal. Divide 42 by 2 to get 21."
+            }
+          ],
+          "right": "21. A zero determinant makes the diagonal products equal. Divide 42 by 2 to get 21."
+        }
+      ]
+    }
+  ]
+}

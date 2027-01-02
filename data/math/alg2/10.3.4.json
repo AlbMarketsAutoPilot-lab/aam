@@ -1,0 +1,196 @@
+{
+  "id": "alg2-10.3.4",
+  "number": "10.3.4",
+  "name": "Find the magnitude of a vector",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Measure a vector with a right triangle",
+      "text": "Components record changes. A positive first component points right and a negative one points left. A positive second component points up and a negative one points down. The arrowhead marks the finish. Moving the entire arrow without turning it or stretching it preserves both changes. A vector’s magnitude is its length. The horizontal and vertical changes form perpendicular legs. Square each, add the squares and take the nonnegative square root. Take square factors outside a radical in pairs. Opposite arrows have equal lengths."
+    },
+    {
+      "heading": "Example 1: Start with the structure",
+      "text": "The vector ⟨9, 12⟩ has squared length 81 plus 144, or 225. The nonnegative square root gives length 15.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Read the signs",
+      "text": "For ⟨−11, 0⟩, the negative first entry squares to 121. The other square is zero. The length is 11.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Work backward",
+      "text": "An arrow ⟨x, 12⟩ has length 13 and points left. Removing 144 from 169 leaves 25. Select x = −5 because left is negative.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Change the form",
+      "text": "For ⟨18, 18⟩ the squared length is 648. Factor out 324, whose square root is 18. This yields 18√2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Check a detail",
+      "text": "From (11, 2) to (6, 14) the changes are −5 and 12. Their squares total 169. The length is 13.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Connect the steps",
+      "text": "Add ⟨11, 7⟩ and ⟨−3, 8⟩ before measuring. The sum ⟨8, 15⟩ has squared length 289, so its length is 17.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Put it together",
+      "text": "Suppose three times ⟨12, y⟩ has length 39 and the original points down. Divide by three to obtain length 13. Remove 144 from its square, leaving 25. Downward motion selects y = −5.",
+      "kind": "example"
+    },
+    {
+      "heading": "Check your reasoning",
+      "text": "Square your proposed magnitude and compare it with the sum of the component squares. The signs of missing components require separate directional information. For a sum, first recover the missing total change, then remove the known contribution.",
+      "kind": "check"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Find the magnitude of ⟨−2, 2⟩.",
+          "answer": "2√2",
+          "wrong": [
+            {
+              "option": "4",
+              "text": "That counts both squares twice. For ⟨−2, 2⟩, the squares are 4 and 4. Their sum is 8, so the magnitude is 2√2."
+            },
+            {
+              "option": "0",
+              "text": "That subtracts squares. For ⟨−2, 2⟩, the squares are 4 and 4. Their sum is 8, so the magnitude is 2√2."
+            },
+            {
+              "option": "2",
+              "text": "That uses only the horizontal component. For ⟨−2, 2⟩, the squares are 4 and 4. Their sum is 8, so the magnitude is 2√2."
+            }
+          ],
+          "right": "2√2. For ⟨−2, 2⟩, the squares are 4 and 4. Their sum is 8, so the magnitude is 2√2."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Find the magnitude of the red arrow. Each square counts as one.",
+          "answer": "√10",
+          "wrong": [
+            {
+              "option": "2√2",
+              "text": "That subtracts squares. For ⟨−3, −1⟩, the squares are 9 and 1. Their sum is 10, so the magnitude is √10."
+            },
+            {
+              "option": "4",
+              "text": "That follows the two legs. For ⟨−3, −1⟩, the squares are 9 and 1. Their sum is 10, so the magnitude is √10."
+            },
+            {
+              "option": "10",
+              "text": "That leaves the length squared. For ⟨−3, −1⟩, the squares are 9 and 1. Their sum is 10, so the magnitude is √10."
+            }
+          ],
+          "right": "√10. For ⟨−3, −1⟩, the squares are 9 and 1. Their sum is 10, so the magnitude is √10.",
+          "pic": {
+            "kind": "vector",
+            "start": [
+              0,
+              0
+            ],
+            "end": [
+              -3,
+              -1
+            ]
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Find the magnitude of the arrow from (−5, 1) to (5, 5).",
+          "answer": "2√29",
+          "wrong": [
+            {
+              "option": "14",
+              "text": "That follows the two legs. For ⟨10, 4⟩, the squares are 100 and 16. Their sum is 116, so the magnitude is 2√29."
+            },
+            {
+              "option": "2√58",
+              "text": "That counts both squares twice. For ⟨10, 4⟩, the squares are 100 and 16. Their sum is 116, so the magnitude is 2√29."
+            },
+            {
+              "option": "2√21",
+              "text": "That subtracts squares. For ⟨10, 4⟩, the squares are 100 and 16. Their sum is 116, so the magnitude is 2√29."
+            }
+          ],
+          "right": "2√29. For ⟨10, 4⟩, the squares are 100 and 16. Their sum is 116, so the magnitude is 2√29."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Find the magnitude of twice ⟨−2, −3⟩.",
+          "answer": "2√13",
+          "wrong": [
+            {
+              "option": "2√26",
+              "text": "That counts both squares twice. For ⟨−4, −6⟩, the squares are 16 and 36. Their sum is 52, so the magnitude is 2√13."
+            },
+            {
+              "option": "4",
+              "text": "That uses only the horizontal component. For ⟨−4, −6⟩, the squares are 16 and 36. Their sum is 52, so the magnitude is 2√13."
+            },
+            {
+              "option": "10",
+              "text": "That follows the two legs. For ⟨−4, −6⟩, the squares are 16 and 36. Their sum is 52, so the magnitude is 2√13."
+            }
+          ],
+          "right": "2√13. For ⟨−4, −6⟩, the squares are 16 and 36. Their sum is 52, so the magnitude is 2√13."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "u = ⟨−6, −4⟩ and v = ⟨−2, 8⟩. Find the magnitude of u + v.",
+          "answer": "4√5",
+          "wrong": [
+            {
+              "option": "4√3",
+              "text": "That subtracts squares. For ⟨−8, 4⟩, the squares are 64 and 16. Their sum is 80, so the magnitude is 4√5."
+            },
+            {
+              "option": "12",
+              "text": "That follows the two legs. For ⟨−8, 4⟩, the squares are 64 and 16. Their sum is 80, so the magnitude is 4√5."
+            },
+            {
+              "option": "8",
+              "text": "That uses only the horizontal component. For ⟨−8, 4⟩, the squares are 64 and 16. Their sum is 80, so the magnitude is 4√5."
+            }
+          ],
+          "right": "4√5. For ⟨−8, 4⟩, the squares are 64 and 16. Their sum is 80, so the magnitude is 4√5."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Find the magnitude of the arrow from (2, 7) to (−5, −6).",
+          "answer": "√218",
+          "wrong": [
+            {
+              "option": "2√109",
+              "text": "That counts both squares twice. For ⟨−7, −13⟩, the squares are 49 and 169. Their sum is 218, so the magnitude is √218."
+            },
+            {
+              "option": "218",
+              "text": "That leaves the length squared. For ⟨−7, −13⟩, the squares are 49 and 169. Their sum is 218, so the magnitude is √218."
+            },
+            {
+              "option": "20",
+              "text": "That follows the two legs. For ⟨−7, −13⟩, the squares are 49 and 169. Their sum is 218, so the magnitude is √218."
+            }
+          ],
+          "right": "√218. For ⟨−7, −13⟩, the squares are 49 and 169. Their sum is 218, so the magnitude is √218."
+        }
+      ]
+    }
+  ]
+}

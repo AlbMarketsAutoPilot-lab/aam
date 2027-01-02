@@ -1,0 +1,277 @@
+{
+  "id": "alg2-10.3.3",
+  "number": "10.3.3",
+  "name": "Multiply a vector by a scalar",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Scale an arrow",
+      "text": "Components record changes. A positive first component points right and a negative one points left. A positive second component points up and a negative one points down. The arrowhead marks the finish. Moving the entire arrow without turning it or stretching it preserves both changes. A scalar multiplies both components. Its absolute value controls the stretch. A negative factor reverses the arrow. A factor between zero and one shortens it. A factor of zero collapses both components to zero. Scaling acts on the displacement even when the tail is away from the origin."
+    },
+    {
+      "heading": "Example 1: Start with the structure",
+      "text": "Twice ⟨11, 3⟩ repeats the move. The horizontal change becomes 22 and the vertical change becomes 6, giving ⟨22, 6⟩.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Read the signs",
+      "text": "Scale ⟨12, −4⟩ by −3. The horizontal change becomes −36 while the downward component reverses to 12. The result is ⟨−36, 12⟩.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Work backward",
+      "text": "To turn ⟨11, 2⟩ into ⟨−44, −8⟩, divide −44 by 11. The factor −4 also sends 2 to −8.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Change the form",
+      "text": "Half of ⟨13, −6⟩ is ⟨13/2, −3⟩. Keeping thirteen halves avoids any need to round the first change.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Check a detail",
+      "text": "Suppose twice a vector gives ⟨14, −22⟩. Divide both entries by two to recover ⟨7, −11⟩.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Connect the steps",
+      "text": "From (11, 2), follow three times ⟨2, −1⟩. The scaled change is ⟨6, −3⟩. Add it to the tail to reach (17, −1).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Put it together",
+      "text": "Scale ⟨11, −3⟩ so the first change becomes −22. Division gives a factor of −2, making the second change 6. Starting at (8, 7), move left 22 and up six to reach (−14, 13).",
+      "kind": "example"
+    },
+    {
+      "heading": "Check your reasoning",
+      "text": "Check the same factor in both positions. A zero component stays zero, so use a nonzero component to recover a missing factor.",
+      "kind": "check"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Find 2 times ⟨3, −2⟩.",
+          "answer": "⟨6, −4⟩",
+          "wrong": [
+            {
+              "option": "⟨6, −5⟩",
+              "text": "That goes one step too far down. Multiply both entries of ⟨3, −2⟩ by 2. The result is ⟨6, −4⟩."
+            },
+            {
+              "option": "⟨6, 4⟩",
+              "text": "That reverses the vertical sign. Multiply both entries of ⟨3, −2⟩ by 2. The result is ⟨6, −4⟩."
+            },
+            {
+              "option": "⟨−4, 6⟩",
+              "text": "That exchanges horizontal and vertical changes. Multiply both entries of ⟨3, −2⟩ by 2. The result is ⟨6, −4⟩."
+            }
+          ],
+          "right": "⟨6, −4⟩. Multiply both entries of ⟨3, −2⟩ by 2. The result is ⟨6, −4⟩."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "u = ⟨−3, 1⟩. Which arrow shows −2u from the origin?",
+          "answer": "(0, 0) to (6, −2)",
+          "wrong": [
+            {
+              "option": "(0, 0) to (−6, −2)",
+              "text": "That reverses the horizontal change. Multiply both entries of ⟨−3, 1⟩ by −2. The result is ⟨6, −2⟩."
+            },
+            {
+              "option": "(0, 0) to (6, 2)",
+              "text": "That reverses the vertical change. Multiply both entries of ⟨−3, 1⟩ by −2. The result is ⟨6, −2⟩."
+            },
+            {
+              "option": "(6, −2) to (0, 0)",
+              "text": "That arrow runs backward. Multiply both entries of ⟨−3, 1⟩ by −2. The result is ⟨6, −2⟩."
+            }
+          ],
+          "right": "(0, 0) to (6, −2). Multiply both entries of ⟨−3, 1⟩ by −2. The result is ⟨6, −2⟩.",
+          "optionPics": {
+            "(0, 0) to (6, −2)": {
+              "kind": "vector",
+              "start": [
+                0,
+                0
+              ],
+              "end": [
+                6,
+                -2
+              ]
+            },
+            "(0, 0) to (−6, −2)": {
+              "kind": "vector",
+              "start": [
+                0,
+                0
+              ],
+              "end": [
+                -6,
+                -2
+              ]
+            },
+            "(0, 0) to (6, 2)": {
+              "kind": "vector",
+              "start": [
+                0,
+                0
+              ],
+              "end": [
+                6,
+                2
+              ]
+            },
+            "(6, −2) to (0, 0)": {
+              "kind": "vector",
+              "start": [
+                6,
+                -2
+              ],
+              "end": [
+                0,
+                0
+              ]
+            }
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Find −3 times ⟨−2, −1⟩.",
+          "answer": "⟨6, 3⟩",
+          "wrong": [
+            {
+              "option": "⟨6, −3⟩",
+              "text": "That reverses the vertical sign. Multiply both entries of ⟨−2, −1⟩ by −3. The result is ⟨6, 3⟩."
+            },
+            {
+              "option": "⟨3, 6⟩",
+              "text": "That exchanges horizontal and vertical changes. Multiply both entries of ⟨−2, −1⟩ by −3. The result is ⟨6, 3⟩."
+            },
+            {
+              "option": "⟨7, 3⟩",
+              "text": "That adds one extra horizontal step. Multiply both entries of ⟨−2, −1⟩ by −3. The result is ⟨6, 3⟩."
+            }
+          ],
+          "right": "⟨6, 3⟩. Multiply both entries of ⟨−2, −1⟩ by −3. The result is ⟨6, 3⟩."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Find 1/2 times ⟨−3, 3⟩.",
+          "answer": "⟨−3/2, 3/2⟩",
+          "wrong": [
+            {
+              "option": "⟨−3/2, −3/2⟩",
+              "text": "That reverses the vertical sign. Multiply both entries of ⟨−3, 3⟩ by 1/2. The result is ⟨−3/2, 3/2⟩."
+            },
+            {
+              "option": "⟨3/2, −3/2⟩",
+              "text": "That reverses both directions. Multiply both entries of ⟨−3, 3⟩ by 1/2. The result is ⟨−3/2, 3/2⟩."
+            },
+            {
+              "option": "⟨−1/2, 3/2⟩",
+              "text": "That adds one extra horizontal step. Multiply both entries of ⟨−3, 3⟩ by 1/2. The result is ⟨−3/2, 3/2⟩."
+            }
+          ],
+          "right": "⟨−3/2, 3/2⟩. Multiply both entries of ⟨−3, 3⟩ by 1/2. The result is ⟨−3/2, 3/2⟩."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "u = ⟨−6, −7⟩. Which arrow shows 2u from the origin?",
+          "answer": "(0, 0) to (−12, −14)",
+          "wrong": [
+            {
+              "option": "(0, 0) to (12, −14)",
+              "text": "That reverses the horizontal change. Multiply both entries of ⟨−6, −7⟩ by 2. The result is ⟨−12, −14⟩."
+            },
+            {
+              "option": "(−12, −14) to (0, 0)",
+              "text": "That arrow runs backward. Multiply both entries of ⟨−6, −7⟩ by 2. The result is ⟨−12, −14⟩."
+            },
+            {
+              "option": "(0, 0) to (−12, 14)",
+              "text": "That reverses the vertical change. Multiply both entries of ⟨−6, −7⟩ by 2. The result is ⟨−12, −14⟩."
+            }
+          ],
+          "right": "(0, 0) to (−12, −14). Multiply both entries of ⟨−6, −7⟩ by 2. The result is ⟨−12, −14⟩.",
+          "optionPics": {
+            "(0, 0) to (−12, −14)": {
+              "kind": "vector",
+              "start": [
+                0,
+                0
+              ],
+              "end": [
+                -12,
+                -14
+              ]
+            },
+            "(0, 0) to (12, −14)": {
+              "kind": "vector",
+              "start": [
+                0,
+                0
+              ],
+              "end": [
+                12,
+                -14
+              ]
+            },
+            "(−12, −14) to (0, 0)": {
+              "kind": "vector",
+              "start": [
+                -12,
+                -14
+              ],
+              "end": [
+                0,
+                0
+              ]
+            },
+            "(0, 0) to (−12, 14)": {
+              "kind": "vector",
+              "start": [
+                0,
+                0
+              ],
+              "end": [
+                -12,
+                14
+              ]
+            }
+          }
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "u = ⟨7, −4⟩. k = −4. Find the endpoint of ku from (−7, −1).",
+          "answer": "(−35, 15)",
+          "wrong": [
+            {
+              "option": "(35, 15)",
+              "text": "That reverses the horizontal sign. The factor is −28 ÷ (7) = −4. Multiply both entries of ⟨7, −4⟩ by −4. The result is ⟨−28, 16⟩. Add this to (−7, −1)."
+            },
+            {
+              "option": "(−34, 15)",
+              "text": "That adds one extra horizontal step. The factor is −28 ÷ (7) = −4. Multiply both entries of ⟨7, −4⟩ by −4. The result is ⟨−28, 16⟩. Add this to (−7, −1)."
+            },
+            {
+              "option": "(15, −35)",
+              "text": "That exchanges horizontal and vertical changes. The factor is −28 ÷ (7) = −4. Multiply both entries of ⟨7, −4⟩ by −4. The result is ⟨−28, 16⟩. Add this to (−7, −1)."
+            }
+          ],
+          "right": "(−35, 15). The factor is −28 ÷ (7) = −4. Multiply both entries of ⟨7, −4⟩ by −4. The result is ⟨−28, 16⟩. Add this to (−7, −1)."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,365 @@
+{
+  "id": "alg2-10.3.5",
+  "number": "10.3.5",
+  "name": "Find the direction angle of a vector",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Measure a direction",
+      "text": "Components record changes. A positive first component points right and a negative one points left. A positive second component points up and a negative one points down. The arrowhead marks the finish. Moving the entire arrow without turning it or stretching it preserves both changes. Measure direction counterclockwise from positive x. Use angles from 0° up to but excluding 360°. For nonzero components, take the inverse tangent of the absolute vertical change divided by the absolute horizontal change. That gives the reference angle. Use the signs to pick the quadrant. Keep calculator precision until the last step. Translation leaves direction unchanged. A negative factor turns the arrow halfway around. The zero vector has no direction."
+    },
+    {
+      "heading": "Example 1: Start with the structure",
+      "text": "For ⟨29, 0⟩ m, the vertical change vanishes. The arrow points right along the starting ray, so its direction is 0°.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Read the signs",
+      "text": "For ⟨0, −29⟩ m, the motion is straight down. Three quarter turns counterclockwise from positive x give 270°. No division is needed.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Work backward",
+      "text": "A move of ⟨145, 348⟩ m has reference angle given by the inverse tangent of 12/5. Both signs are positive, so round directly to 67°.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Change the form",
+      "text": "For ⟨−145, 348⟩ m, keep the same reference angle. The arrow lies above the negative horizontal axis, so subtract from 180° to obtain about 113°.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Check a detail",
+      "text": "For ⟨−145, −348⟩ m, both components are negative. Move past 180° by the reference angle. The resulting direction rounds to 247°.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Connect the steps",
+      "text": "For ⟨145, −348⟩ m, the reference angle measures the gap below positive x. Subtract it from 360° to obtain about 293°.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Put it together",
+      "text": "On a grid in m, go from (29, 58) to (377, 203). Subtract to obtain ⟨348, 145⟩ m. Multiply by −2 and move the tail. Both components are now negative. Add the reference angle with tangent 5/12 to 180° and round to 203°.",
+      "kind": "example"
+    },
+    {
+      "heading": "Check your reasoning",
+      "text": "Use degree mode. Check which side of each axis the final arrow occupies. If both changes cancel, its length is zero and no direction angle exists.",
+      "kind": "check"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "u = ⟨2, 3⟩ m. Find the direction angle of u. Measure counterclockwise from positive x, from 0° up to but excluding 360°. Round the angle to the nearest degree.",
+          "answer": "56°",
+          "wrong": [
+            {
+              "option": "236°",
+              "text": "That points in the opposite direction. The original change is ⟨2, 3⟩ m. After scaling, use ⟨2, 3⟩ m. Use inverse tangent of 3/2. The reference angle is about 56.31°. The signs place the arrow in quadrant I, giving 56° after rounding."
+            },
+            {
+              "option": "304°",
+              "text": "That measures clockwise. The original change is ⟨2, 3⟩ m. After scaling, use ⟨2, 3⟩ m. Use inverse tangent of 3/2. The reference angle is about 56.31°. The signs place the arrow in quadrant I, giving 56° after rounding."
+            },
+            {
+              "option": "34°",
+              "text": "That exchanges the components. The original change is ⟨2, 3⟩ m. After scaling, use ⟨2, 3⟩ m. Use inverse tangent of 3/2. The reference angle is about 56.31°. The signs place the arrow in quadrant I, giving 56° after rounding."
+            }
+          ],
+          "right": "56°. The original change is ⟨2, 3⟩ m. After scaling, use ⟨2, 3⟩ m. Use inverse tangent of 3/2. The reference angle is about 56.31°. The signs place the arrow in quadrant I, giving 56° after rounding."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "u = ⟨−2, −1⟩ m. Find the direction angle of u. Measure counterclockwise from positive x, from 0° up to but excluding 360°. Round the angle to the nearest degree.",
+          "answer": "207°",
+          "wrong": [
+            {
+              "option": "243°",
+              "text": "That exchanges the components. The original change is ⟨−2, −1⟩ m. After scaling, use ⟨−2, −1⟩ m. Use inverse tangent of 1/2. The reference angle is about 26.57°. The signs place the arrow in quadrant III, giving 207° after rounding."
+            },
+            {
+              "option": "153°",
+              "text": "That measures clockwise. The original change is ⟨−2, −1⟩ m. After scaling, use ⟨−2, −1⟩ m. Use inverse tangent of 1/2. The reference angle is about 26.57°. The signs place the arrow in quadrant III, giving 207° after rounding."
+            },
+            {
+              "option": "27°",
+              "text": "That points in the opposite direction. The original change is ⟨−2, −1⟩ m. After scaling, use ⟨−2, −1⟩ m. Use inverse tangent of 1/2. The reference angle is about 26.57°. The signs place the arrow in quadrant III, giving 207° after rounding."
+            }
+          ],
+          "right": "207°. The original change is ⟨−2, −1⟩ m. After scaling, use ⟨−2, −1⟩ m. Use inverse tangent of 1/2. The reference angle is about 26.57°. The signs place the arrow in quadrant III, giving 207° after rounding."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "u = ⟨3, −4⟩ m. Find the direction angle of u. Measure counterclockwise from positive x, from 0° up to but excluding 360°. Round the angle to the nearest degree.",
+          "answer": "307°",
+          "wrong": [
+            {
+              "option": "143°",
+              "text": "That exchanges the components. The original change is ⟨3, −4⟩ m. After scaling, use ⟨3, −4⟩ m. Use inverse tangent of 4/3. The reference angle is about 53.13°. The signs place the arrow in quadrant IV, giving 307° after rounding."
+            },
+            {
+              "option": "53°",
+              "text": "That measures clockwise. The original change is ⟨3, −4⟩ m. After scaling, use ⟨3, −4⟩ m. Use inverse tangent of 4/3. The reference angle is about 53.13°. The signs place the arrow in quadrant IV, giving 307° after rounding."
+            },
+            {
+              "option": "127°",
+              "text": "That points in the opposite direction. The original change is ⟨3, −4⟩ m. After scaling, use ⟨3, −4⟩ m. Use inverse tangent of 4/3. The reference angle is about 53.13°. The signs place the arrow in quadrant IV, giving 307° after rounding."
+            }
+          ],
+          "right": "307°. The original change is ⟨3, −4⟩ m. After scaling, use ⟨3, −4⟩ m. Use inverse tangent of 4/3. The reference angle is about 53.13°. The signs place the arrow in quadrant IV, giving 307° after rounding."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "u = ⟨1, −4⟩ m. Find the direction angle of 2u. Measure counterclockwise from positive x, from 0° up to but excluding 360°. Round the angle to the nearest degree.",
+          "answer": "284°",
+          "wrong": [
+            {
+              "option": "166°",
+              "text": "That exchanges the components. The original change is ⟨1, −4⟩ m. After scaling, use ⟨2, −8⟩ m. Use inverse tangent of 8/2. The reference angle is about 75.96°. The signs place the arrow in quadrant IV, giving 284° after rounding."
+            },
+            {
+              "option": "76°",
+              "text": "That measures clockwise. The original change is ⟨1, −4⟩ m. After scaling, use ⟨2, −8⟩ m. Use inverse tangent of 8/2. The reference angle is about 75.96°. The signs place the arrow in quadrant IV, giving 284° after rounding."
+            },
+            {
+              "option": "104°",
+              "text": "That points in the opposite direction. The original change is ⟨1, −4⟩ m. After scaling, use ⟨2, −8⟩ m. Use inverse tangent of 8/2. The reference angle is about 75.96°. The signs place the arrow in quadrant IV, giving 284° after rounding."
+            }
+          ],
+          "right": "284°. The original change is ⟨1, −4⟩ m. After scaling, use ⟨2, −8⟩ m. Use inverse tangent of 8/2. The reference angle is about 75.96°. The signs place the arrow in quadrant IV, giving 284° after rounding."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "u = ⟨−6, −3⟩ m. Find the direction angle of −u. Measure counterclockwise from positive x, from 0° up to but excluding 360°. Round the angle to the nearest degree.",
+          "answer": "27°",
+          "wrong": [
+            {
+              "option": "333°",
+              "text": "That measures clockwise. The original change is ⟨−6, −3⟩ m. After scaling, use ⟨6, 3⟩ m. Use inverse tangent of 3/6. The reference angle is about 26.57°. The signs place the arrow in quadrant I, giving 27° after rounding."
+            },
+            {
+              "option": "207°",
+              "text": "That points in the opposite direction. The original change is ⟨−6, −3⟩ m. After scaling, use ⟨6, 3⟩ m. Use inverse tangent of 3/6. The reference angle is about 26.57°. The signs place the arrow in quadrant I, giving 27° after rounding."
+            },
+            {
+              "option": "63°",
+              "text": "That exchanges the components. The original change is ⟨−6, −3⟩ m. After scaling, use ⟨6, 3⟩ m. Use inverse tangent of 3/6. The reference angle is about 26.57°. The signs place the arrow in quadrant I, giving 27° after rounding."
+            }
+          ],
+          "right": "27°. The original change is ⟨−6, −3⟩ m. After scaling, use ⟨6, 3⟩ m. Use inverse tangent of 3/6. The reference angle is about 26.57°. The signs place the arrow in quadrant I, giving 27° after rounding."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "u = ⟨2, −4⟩ m. Find the direction angle of 4u. Measure counterclockwise from positive x, from 0° up to but excluding 360°. Round the angle to the nearest degree.",
+          "answer": "297°",
+          "wrong": [
+            {
+              "option": "243°",
+              "text": "That reverses the horizontal component. The original change is ⟨2, −4⟩ m. After scaling, use ⟨8, −16⟩ m. Use inverse tangent of 16/8. The reference angle is about 63.43°. The signs place the arrow in quadrant IV, giving 297° after rounding."
+            },
+            {
+              "option": "117°",
+              "text": "That points in the opposite direction. The original change is ⟨2, −4⟩ m. After scaling, use ⟨8, −16⟩ m. Use inverse tangent of 16/8. The reference angle is about 63.43°. The signs place the arrow in quadrant IV, giving 297° after rounding."
+            },
+            {
+              "option": "153°",
+              "text": "That exchanges the components. The original change is ⟨2, −4⟩ m. After scaling, use ⟨8, −16⟩ m. Use inverse tangent of 16/8. The reference angle is about 63.43°. The signs place the arrow in quadrant IV, giving 297° after rounding."
+            }
+          ],
+          "right": "297°. The original change is ⟨2, −4⟩ m. After scaling, use ⟨8, −16⟩ m. Use inverse tangent of 16/8. The reference angle is about 63.43°. The signs place the arrow in quadrant IV, giving 297° after rounding."
+        }
+      ]
+    }
+  ],
+  "us": {
+    "intro": [
+      {
+        "heading": "Measure a direction",
+        "text": "Components record changes. A positive first component points right and a negative one points left. A positive second component points up and a negative one points down. The arrowhead marks the finish. Moving the entire arrow without turning it or stretching it preserves both changes. Measure direction counterclockwise from positive x. Use angles from 0° up to but excluding 360°. For nonzero components, take the inverse tangent of the absolute vertical change divided by the absolute horizontal change. That gives the reference angle. Use the signs to pick the quadrant. Keep calculator precision until the last step. Translation leaves direction unchanged. A negative factor turns the arrow halfway around. The zero vector has no direction."
+      },
+      {
+        "heading": "Example 1: Start with the structure",
+        "text": "For ⟨37, 0⟩ ft, the vertical change vanishes. The arrow points right along the starting ray, so its direction is 0°.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: Read the signs",
+        "text": "For ⟨0, −37⟩ ft, the motion is straight down. Three quarter turns counterclockwise from positive x give 270°. No division is needed.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: Work backward",
+        "text": "A move of ⟨185, 444⟩ ft has reference angle given by the inverse tangent of 12/5. Both signs are positive, so round directly to 67°.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: Change the form",
+        "text": "For ⟨−185, 444⟩ ft, keep the same reference angle. The arrow lies above the negative horizontal axis, so subtract from 180° to obtain about 113°.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: Check a detail",
+        "text": "For ⟨−185, −444⟩ ft, both components are negative. Move past 180° by the reference angle. The resulting direction rounds to 247°.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 6: Connect the steps",
+        "text": "For ⟨185, −444⟩ ft, the reference angle measures the gap below positive x. Subtract it from 360° to obtain about 293°.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 7: Put it together",
+        "text": "On a grid in ft, go from (37, 74) to (481, 259). Subtract to obtain ⟨444, 185⟩ ft. Multiply by −2 and move the tail. Both components are now negative. Add the reference angle with tangent 5/12 to 180° and round to 203°.",
+        "kind": "example"
+      },
+      {
+        "heading": "Check your reasoning",
+        "text": "Use degree mode. Check which side of each axis the final arrow occupies. If both changes cancel, its length is zero and no direction angle exists.",
+        "kind": "check"
+      }
+    ],
+    "sets": [
+      {
+        "questions": [
+          {
+            "level": "easy",
+            "points": 1,
+            "question": "u = ⟨19, 14⟩ ft. Find the direction angle of u. Measure counterclockwise from positive x, from 0° up to but excluding 360°. Round the angle to the nearest degree.",
+            "answer": "36°",
+            "wrong": [
+              {
+                "option": "144°",
+                "text": "That reverses the horizontal component. The original change is ⟨19, 14⟩ ft. After scaling, use ⟨19, 14⟩ ft. Use inverse tangent of 14/19. The reference angle is about 36.38°. The signs place the arrow in quadrant I, giving 36° after rounding."
+              },
+              {
+                "option": "324°",
+                "text": "That measures clockwise. The original change is ⟨19, 14⟩ ft. After scaling, use ⟨19, 14⟩ ft. Use inverse tangent of 14/19. The reference angle is about 36.38°. The signs place the arrow in quadrant I, giving 36° after rounding."
+              },
+              {
+                "option": "216°",
+                "text": "That points in the opposite direction. The original change is ⟨19, 14⟩ ft. After scaling, use ⟨19, 14⟩ ft. Use inverse tangent of 14/19. The reference angle is about 36.38°. The signs place the arrow in quadrant I, giving 36° after rounding."
+              }
+            ],
+            "right": "36°. The original change is ⟨19, 14⟩ ft. After scaling, use ⟨19, 14⟩ ft. Use inverse tangent of 14/19. The reference angle is about 36.38°. The signs place the arrow in quadrant I, giving 36° after rounding."
+          },
+          {
+            "level": "easy",
+            "points": 1,
+            "question": "u = ⟨−16, 18⟩ ft. Find the direction angle of u. Measure counterclockwise from positive x, from 0° up to but excluding 360°. Round the angle to the nearest degree.",
+            "answer": "132°",
+            "wrong": [
+              {
+                "option": "48°",
+                "text": "That reverses the horizontal component. The original change is ⟨−16, 18⟩ ft. After scaling, use ⟨−16, 18⟩ ft. Use inverse tangent of 18/16. The reference angle is about 48.37°. The signs place the arrow in quadrant II, giving 132° after rounding."
+              },
+              {
+                "option": "318°",
+                "text": "That exchanges the components. The original change is ⟨−16, 18⟩ ft. After scaling, use ⟨−16, 18⟩ ft. Use inverse tangent of 18/16. The reference angle is about 48.37°. The signs place the arrow in quadrant II, giving 132° after rounding."
+              },
+              {
+                "option": "228°",
+                "text": "That measures clockwise. The original change is ⟨−16, 18⟩ ft. After scaling, use ⟨−16, 18⟩ ft. Use inverse tangent of 18/16. The reference angle is about 48.37°. The signs place the arrow in quadrant II, giving 132° after rounding."
+              }
+            ],
+            "right": "132°. The original change is ⟨−16, 18⟩ ft. After scaling, use ⟨−16, 18⟩ ft. Use inverse tangent of 18/16. The reference angle is about 48.37°. The signs place the arrow in quadrant II, giving 132° after rounding."
+          },
+          {
+            "level": "medium",
+            "points": 3,
+            "question": "u = ⟨−13, −16⟩ ft. Find the direction angle of u. Measure counterclockwise from positive x, from 0° up to but excluding 360°. Round the angle to the nearest degree.",
+            "answer": "231°",
+            "wrong": [
+              {
+                "option": "129°",
+                "text": "That measures clockwise. The original change is ⟨−13, −16⟩ ft. After scaling, use ⟨−13, −16⟩ ft. Use inverse tangent of 16/13. The reference angle is about 50.91°. The signs place the arrow in quadrant III, giving 231° after rounding."
+              },
+              {
+                "option": "51°",
+                "text": "That points in the opposite direction. The original change is ⟨−13, −16⟩ ft. After scaling, use ⟨−13, −16⟩ ft. Use inverse tangent of 16/13. The reference angle is about 50.91°. The signs place the arrow in quadrant III, giving 231° after rounding."
+              },
+              {
+                "option": "219°",
+                "text": "That exchanges the components. The original change is ⟨−13, −16⟩ ft. After scaling, use ⟨−13, −16⟩ ft. Use inverse tangent of 16/13. The reference angle is about 50.91°. The signs place the arrow in quadrant III, giving 231° after rounding."
+              }
+            ],
+            "right": "231°. The original change is ⟨−13, −16⟩ ft. After scaling, use ⟨−13, −16⟩ ft. Use inverse tangent of 16/13. The reference angle is about 50.91°. The signs place the arrow in quadrant III, giving 231° after rounding."
+          },
+          {
+            "level": "medium",
+            "points": 3,
+            "question": "u = ⟨19, 23⟩ ft. Find the direction angle of 2u. Measure counterclockwise from positive x, from 0° up to but excluding 360°. Round the angle to the nearest degree.",
+            "answer": "50°",
+            "wrong": [
+              {
+                "option": "40°",
+                "text": "That exchanges the components. The original change is ⟨19, 23⟩ ft. After scaling, use ⟨38, 46⟩ ft. Use inverse tangent of 46/38. The reference angle is about 50.44°. The signs place the arrow in quadrant I, giving 50° after rounding."
+              },
+              {
+                "option": "230°",
+                "text": "That points in the opposite direction. The original change is ⟨19, 23⟩ ft. After scaling, use ⟨38, 46⟩ ft. Use inverse tangent of 46/38. The reference angle is about 50.44°. The signs place the arrow in quadrant I, giving 50° after rounding."
+              },
+              {
+                "option": "130°",
+                "text": "That reverses the horizontal component. The original change is ⟨19, 23⟩ ft. After scaling, use ⟨38, 46⟩ ft. Use inverse tangent of 46/38. The reference angle is about 50.44°. The signs place the arrow in quadrant I, giving 50° after rounding."
+              }
+            ],
+            "right": "50°. The original change is ⟨19, 23⟩ ft. After scaling, use ⟨38, 46⟩ ft. Use inverse tangent of 46/38. The reference angle is about 50.44°. The signs place the arrow in quadrant I, giving 50° after rounding."
+          },
+          {
+            "level": "hard",
+            "points": 6,
+            "question": "u = ⟨−12, 19⟩ ft. Find the direction angle of −u. Measure counterclockwise from positive x, from 0° up to but excluding 360°. Round the angle to the nearest degree.",
+            "answer": "302°",
+            "wrong": [
+              {
+                "option": "58°",
+                "text": "That measures clockwise. The original change is ⟨−12, 19⟩ ft. After scaling, use ⟨12, −19⟩ ft. Use inverse tangent of 19/12. The reference angle is about 57.72°. The signs place the arrow in quadrant IV, giving 302° after rounding."
+              },
+              {
+                "option": "148°",
+                "text": "That exchanges the components. The original change is ⟨−12, 19⟩ ft. After scaling, use ⟨12, −19⟩ ft. Use inverse tangent of 19/12. The reference angle is about 57.72°. The signs place the arrow in quadrant IV, giving 302° after rounding."
+              },
+              {
+                "option": "238°",
+                "text": "That reverses the horizontal component. The original change is ⟨−12, 19⟩ ft. After scaling, use ⟨12, −19⟩ ft. Use inverse tangent of 19/12. The reference angle is about 57.72°. The signs place the arrow in quadrant IV, giving 302° after rounding."
+              }
+            ],
+            "right": "302°. The original change is ⟨−12, 19⟩ ft. After scaling, use ⟨12, −19⟩ ft. Use inverse tangent of 19/12. The reference angle is about 57.72°. The signs place the arrow in quadrant IV, giving 302° after rounding."
+          },
+          {
+            "level": "hard",
+            "points": 6,
+            "question": "u = ⟨−22, 13⟩ ft. Find the direction angle of 4u. Measure counterclockwise from positive x, from 0° up to but excluding 360°. Round the angle to the nearest degree.",
+            "answer": "149°",
+            "wrong": [
+              {
+                "option": "329°",
+                "text": "That points in the opposite direction. The original change is ⟨−22, 13⟩ ft. After scaling, use ⟨−88, 52⟩ ft. Use inverse tangent of 52/88. The reference angle is about 30.58°. The signs place the arrow in quadrant II, giving 149° after rounding."
+              },
+              {
+                "option": "31°",
+                "text": "That reverses the horizontal component. The original change is ⟨−22, 13⟩ ft. After scaling, use ⟨−88, 52⟩ ft. Use inverse tangent of 52/88. The reference angle is about 30.58°. The signs place the arrow in quadrant II, giving 149° after rounding."
+              },
+              {
+                "option": "301°",
+                "text": "That exchanges the components. The original change is ⟨−22, 13⟩ ft. After scaling, use ⟨−88, 52⟩ ft. Use inverse tangent of 52/88. The reference angle is about 30.58°. The signs place the arrow in quadrant II, giving 149° after rounding."
+              }
+            ],
+            "right": "149°. The original change is ⟨−22, 13⟩ ft. After scaling, use ⟨−88, 52⟩ ft. Use inverse tangent of 52/88. The reference angle is about 30.58°. The signs place the arrow in quadrant II, giving 149° after rounding."
+          }
+        ]
+      }
+    ]
+  }
+}
