@@ -1,0 +1,185 @@
+{
+  "id": "alg2-11.4.3",
+  "number": "11.4.3",
+  "name": "Find confidence intervals for population means",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Build an interval around a sample mean",
+      "text": "For independent observations from a normal population with known standard deviation, divide that deviation by the square root of the sample size. This gives the standard error of the sample mean. Multiply the standard error by the supplied positive critical value to obtain the margin of error. Center the interval at the sample mean. The interval estimates the population mean. It describes uncertainty in an average, so the spread of individual observations needs adjusting. Each endpoint is the same distance from the sample mean. These relationships also let you work backward from incomplete information."
+    },
+    {
+      "heading": "Example 1: Find standard error",
+      "text": "With population spread eight and sixteen observations, divide eight by four. The standard error is two.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Apply the multiplier",
+      "text": "Use critical value 1.5. Multiply two by 1.5 to get a margin of three on each side of the center.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Build both limits",
+      "text": "A sample mean of 44 gives a lower endpoint of 41 and an upper endpoint of 47. Their difference is six.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Reflect an endpoint",
+      "text": "A mean of 32 lies five below the upper endpoint 37. Moving five below the mean gives the lower endpoint 27.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Change the count",
+      "text": "Nine times as many observations triple the square root. Divide the original margin of three by three. At mean 44 the new upper endpoint is 45.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Recover the error",
+      "text": "Limits 41 and 47 average 44. Halving the width gives three. Divide by critical value 1.5 for a standard error of two.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Recover population spread",
+      "text": "An interval from 31 to 39 has margin four. Divide by critical value two to get standard error two. With sixteen observations, multiply by four to recover population spread eight.",
+      "kind": "example"
+    },
+    {
+      "heading": "Check your reasoning",
+      "text": "Use the square root of the count in either direction. Confirm that the recovered parameters produce both given endpoints.",
+      "kind": "check"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "A random sample of 36 from a normal population has mean 146. The known population standard deviation is 30. Use critical value 2. Find the standard error.",
+          "answer": "5",
+          "wrong": [
+            {
+              "option": "10",
+              "text": "That includes a critical multiplier. Divide 30 by the square root of 36 to get standard error 5. Multiply by 2 for margin 10. The endpoints are 136 and 156."
+            },
+            {
+              "option": "6",
+              "text": "That is the divisor. Divide 30 by the square root of 36 to get standard error 5. Multiply by 2 for margin 10. The endpoints are 136 and 156."
+            },
+            {
+              "option": "30",
+              "text": "That describes individual spread. Divide 30 by the square root of 36 to get standard error 5. Multiply by 2 for margin 10. The endpoints are 136 and 156."
+            }
+          ],
+          "right": "5. Divide 30 by the square root of 36 to get standard error 5. Multiply by 2 for margin 10. The endpoints are 136 and 156."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "A random sample of 25 from a normal population has mean 143. The known population standard deviation is 35. Use critical value 2. Find the lower endpoint.",
+          "answer": "129",
+          "wrong": [
+            {
+              "option": "143",
+              "text": "That is the center. Divide 35 by the square root of 25 to get standard error 7. Multiply by 2 for margin 14. The endpoints are 129 and 157."
+            },
+            {
+              "option": "136",
+              "text": "Use the critical multiplier. Divide 35 by the square root of 25 to get standard error 7. Multiply by 2 for margin 14. The endpoints are 129 and 157."
+            },
+            {
+              "option": "157",
+              "text": "That is the opposite bound. Divide 35 by the square root of 25 to get standard error 7. Multiply by 2 for margin 14. The endpoints are 129 and 157."
+            }
+          ],
+          "right": "129. Divide 35 by the square root of 25 to get standard error 7. Multiply by 2 for margin 14. The endpoints are 129 and 157."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "A random sample of 36 from a normal population has mean 132. The known population standard deviation is 54. Use critical value 2. Find both endpoints in increasing order.",
+          "answer": "114 to 150",
+          "wrong": [
+            {
+              "option": "132 to 168",
+              "text": "Center the interval on the sample mean. Divide 54 by the square root of 36 to get standard error 9. Multiply by 2 for margin 18. The endpoints are 114 and 150."
+            },
+            {
+              "option": "123 to 141",
+              "text": "That uses one standard error. Divide 54 by the square root of 36 to get standard error 9. Multiply by 2 for margin 18. The endpoints are 114 and 150."
+            },
+            {
+              "option": "96 to 168",
+              "text": "That doubles each distance. Divide 54 by the square root of 36 to get standard error 9. Multiply by 2 for margin 18. The endpoints are 114 and 150."
+            }
+          ],
+          "right": "114 to 150. Divide 54 by the square root of 36 to get standard error 9. Multiply by 2 for margin 18. The endpoints are 114 and 150."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "A random sample of 144 from a normal population has mean 158. The known population standard deviation is 108. Use critical value 3. Compute the distance between endpoints.",
+          "answer": "54",
+          "wrong": [
+            {
+              "option": "158",
+              "text": "That is the midpoint. Divide 108 by the square root of 144 to get standard error 9. Multiply by 3 for margin 27. The endpoints are 131 and 185. Subtract the lower endpoint from the upper."
+            },
+            {
+              "option": "27",
+              "text": "That covers one side. Divide 108 by the square root of 144 to get standard error 9. Multiply by 3 for margin 27. The endpoints are 131 and 185. Subtract the lower endpoint from the upper."
+            },
+            {
+              "option": "18",
+              "text": "Apply the critical value. Divide 108 by the square root of 144 to get standard error 9. Multiply by 3 for margin 27. The endpoints are 131 and 185. Subtract the lower endpoint from the upper."
+            }
+          ],
+          "right": "54. Divide 108 by the square root of 144 to get standard error 9. Multiply by 3 for margin 27. The endpoints are 131 and 185. Subtract the lower endpoint from the upper."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "A random sample of 36 from a normal population has mean 96. The known population standard deviation is 18. Use critical value 3. With nine times the sample size and the same mean, find the new upper endpoint.",
+          "answer": "99",
+          "wrong": [
+            {
+              "option": "105",
+              "text": "The sample grew. Divide 18 by the square root of 36 to get standard error 3. Multiply by 3 for margin 9. The endpoints are 87 and 105. Divide the margin by three and add to the mean."
+            },
+            {
+              "option": "93",
+              "text": "That gives the lower endpoint. Divide 18 by the square root of 36 to get standard error 3. Multiply by 3 for margin 9. The endpoints are 87 and 105. Divide the margin by three and add to the mean."
+            },
+            {
+              "option": "123",
+              "text": "Larger samples narrow the interval. Divide 18 by the square root of 36 to get standard error 3. Multiply by 3 for margin 9. The endpoints are 87 and 105. Divide the margin by three and add to the mean."
+            }
+          ],
+          "right": "99. Divide 18 by the square root of 36 to get standard error 3. Multiply by 3 for margin 9. The endpoints are 87 and 105. Divide the margin by three and add to the mean."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "A confidence interval for a population mean runs from 108 to 156. The critical value is 3. Find the standard error.",
+          "answer": "8",
+          "wrong": [
+            {
+              "option": "16",
+              "text": "Halve the width first. The midpoint is 132 and half the width is 24. Divide the margin by 3."
+            },
+            {
+              "option": "24",
+              "text": "Remove the multiplier. The midpoint is 132 and half the width is 24. Divide the margin by 3."
+            },
+            {
+              "option": "72",
+              "text": "That applies the factor twice. The midpoint is 132 and half the width is 24. Divide the margin by 3."
+            }
+          ],
+          "right": "8. The midpoint is 132 and half the width is 24. Divide the margin by 3."
+        }
+      ]
+    }
+  ]
+}

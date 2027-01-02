@@ -1,0 +1,185 @@
+{
+  "id": "alg2-11.4.1",
+  "number": "11.4.1",
+  "name": "Find z-values",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Place a score on a common scale",
+      "text": "A normal distribution has a symmetric bell shape centered at its mean. A z-value describes how far a score lies from the mean in standard deviations. Subtract the mean from the observation, then divide by the positive standard deviation. Keep the sign for position and use absolute value for distance. Take the square root first if the problem gives variance."
+    },
+    {
+      "heading": "Example 1: Read direction",
+      "text": "A score of 47 with mean 42 and spread five has signed distance five. Dividing by five places it one standard deviation above average.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Go below average",
+      "text": "A score of 32 in that group lies ten below average. Dividing the signed deviation by five gives z = −2. Its mirror lies ten above the mean at 52.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Recognize variance",
+      "text": "Variance 25 corresponds to standard deviation five. Dividing a deviation of fifteen by five gives a standardized distance of three.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Compare positions",
+      "text": "Subtracting the lower z of −2 from the higher z of one gives a gap of three standard deviations.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Move the center",
+      "text": "Add eight to every value. The mean also rises eight. The numerator and denominator of the standardized score stay unchanged.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Reflect the scale",
+      "text": "Multiplying every score by −3 triples the spread and reverses direction. A score with z = −2 now has z = 2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Rank three groups",
+      "text": "Compare 51 against mean 42 and spread six, 29 against 30 and two, and 36 against 32 and two. The z-values are 1.5, −0.5 and 2. The third ranks highest, followed by the first and second.",
+      "kind": "example"
+    },
+    {
+      "heading": "Check your reasoning",
+      "text": "Use each group's own mean and spread. A larger raw score can occupy a lower relative position.",
+      "kind": "check"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "A normal distribution has mean 71 and standard deviation 10. Find z for 81.",
+          "answer": "1",
+          "wrong": [
+            {
+              "option": "−1",
+              "text": "That reverses the subtraction. The signed distance is 10. Dividing by 10 gives z = 1. Reverse this by adding 10 to 71."
+            },
+            {
+              "option": "100",
+              "text": "That multiplies by the spread. The signed distance is 10. Dividing by 10 gives z = 1. Reverse this by adding 10 to 71."
+            },
+            {
+              "option": "10",
+              "text": "Divide the distance by the spread. The signed distance is 10. Dividing by 10 gives z = 1. Reverse this by adding 10 to 71."
+            }
+          ],
+          "right": "1. The signed distance is 10. Dividing by 10 gives z = 1. Reverse this by adding 10 to 71."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "A normal distribution has mean 100 and standard deviation 8. Find z for 92.",
+          "answer": "−1",
+          "wrong": [
+            {
+              "option": "1",
+              "text": "That reverses the subtraction. The signed distance is −8. Dividing by 8 gives z = −1. Reverse this by adding −8 to 100."
+            },
+            {
+              "option": "−64",
+              "text": "That multiplies by the spread. The signed distance is −8. Dividing by 8 gives z = −1. Reverse this by adding −8 to 100."
+            },
+            {
+              "option": "−8",
+              "text": "Divide the distance by the spread. The signed distance is −8. Dividing by 8 gives z = −1. Reverse this by adding −8 to 100."
+            }
+          ],
+          "right": "−1. The signed distance is −8. Dividing by 8 gives z = −1. Reverse this by adding −8 to 100."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "A score of 58 comes from a normal distribution with mean 72 and variance 196. Find z.",
+          "answer": "−1",
+          "wrong": [
+            {
+              "option": "14",
+              "text": "That is the standard deviation. Take the square root of the variance. The signed distance is −14. Dividing by 14 gives z = −1. Reverse this by adding −14 to 72."
+            },
+            {
+              "option": "−14",
+              "text": "That skips standardization. Take the square root of the variance. The signed distance is −14. Dividing by 14 gives z = −1. Reverse this by adding −14 to 72."
+            },
+            {
+              "option": "1",
+              "text": "Keep the sign of the deviation. Take the square root of the variance. The signed distance is −14. Dividing by 14 gives z = −1. Reverse this by adding −14 to 72."
+            }
+          ],
+          "right": "−1. Take the square root of the variance. The signed distance is −14. Dividing by 14 gives z = −1. Reverse this by adding −14 to 72."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "A normal distribution has mean 64 and standard deviation 6. Scores are 82 and 58. Find the difference between their z-values, first minus second.",
+          "answer": "4",
+          "wrong": [
+            {
+              "option": "3",
+              "text": "That uses the first score alone. The signed distance is 18. Dividing by 6 gives z = 3. Reverse this by adding 18 to 64. The second score has z = −1. Subtracting it adds one."
+            },
+            {
+              "option": "2",
+              "text": "Subtract the negative score. The signed distance is 18. Dividing by 6 gives z = 3. Reverse this by adding 18 to 64. The second score has z = −1. Subtracting it adds one."
+            },
+            {
+              "option": "24",
+              "text": "That is the raw gap. The signed distance is 18. Dividing by 6 gives z = 3. Reverse this by adding 18 to 64. The second score has z = −1. Subtracting it adds one."
+            }
+          ],
+          "right": "4. The signed distance is 18. Dividing by 6 gives z = 3. Reverse this by adding 18 to 64. The second score has z = −1. Subtracting it adds one."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "A normal distribution has mean 76 and standard deviation 16. Multiply every score by −2. Find the new z-value of the transformed 100.",
+          "answer": "−1.5",
+          "wrong": [
+            {
+              "option": "3",
+              "text": "That scales z and misses reflection. The signed distance is 24. Dividing by 16 gives z = 1.5. Reverse this by adding 24 to 76. Reflection flips the sign and the scale factor cancels."
+            },
+            {
+              "option": "−3",
+              "text": "Spread doubles too. The signed distance is 24. Dividing by 16 gives z = 1.5. Reverse this by adding 24 to 76. Reflection flips the sign and the scale factor cancels."
+            },
+            {
+              "option": "1.5",
+              "text": "That ignores reflection. The signed distance is 24. Dividing by 16 gives z = 1.5. Reverse this by adding 24 to 76. Reflection flips the sign and the scale factor cancels."
+            }
+          ],
+          "right": "−1.5. The signed distance is 24. Dividing by 16 gives z = 1.5. Reverse this by adding 24 to 76. Reflection flips the sign and the scale factor cancels."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "A normal distribution has mean 74 and standard deviation 8. A second group has mean 66 and standard deviation 4. For score 50, find the first z minus the second z.",
+          "answer": "1",
+          "wrong": [
+            {
+              "option": "−3",
+              "text": "That uses the first group alone. The signed distance is −24. Dividing by 8 gives z = −3. Reverse this by adding −24 to 74. The second signed distance is −16. Divide by 4, then subtract that result."
+            },
+            {
+              "option": "3",
+              "text": "Changing signs ignores the new center. The signed distance is −24. Dividing by 8 gives z = −3. Reverse this by adding −24 to 74. The second signed distance is −16. Divide by 4, then subtract that result."
+            },
+            {
+              "option": "8",
+              "text": "That compares means only. The signed distance is −24. Dividing by 8 gives z = −3. Reverse this by adding −24 to 74. The second signed distance is −16. Divide by 4, then subtract that result."
+            }
+          ],
+          "right": "1. The signed distance is −24. Dividing by 8 gives z = −3. Reverse this by adding −24 to 74. The second signed distance is −16. Divide by 4, then subtract that result."
+        }
+      ]
+    }
+  ]
+}

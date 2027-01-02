@@ -1,0 +1,185 @@
+{
+  "id": "alg2-11.6.1",
+  "number": "11.6.1",
+  "name": "Analyze the results of an experiment using simulations",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Test a difference by reassignment",
+      "text": "In a randomized experiment, the null hypothesis here says that treatment changes no individual outcome. Keep the observed outcomes fixed and randomly reassign treatment labels under the original design. Compute the same difference in means after each shuffle. These simulated differences show what chance alone could produce. For these exercises estimate a p-value by the share of all simulated results at least as extreme as the observation."
+    },
+    {
+      "heading": "Example 1: Preserve the design",
+      "text": "Two groups have twelve and fifteen participants. Each shuffle must place twelve labels in the first group and fifteen in the second.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Count ties",
+      "text": "For an upper cutoff of 14, three differences equal 14 and six exceed it. Include all nine.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Choose a direction",
+      "text": "A lower-tail test at −14 includes every difference at or below −14. If four of 100 qualify, the estimate is 0.04.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Use both tails",
+      "text": "For a two-sided comparison at magnitude fourteen, combine four negative extremes and nine positive extremes. Discard the 87 central results from the numerator.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Change the count",
+      "text": "Thirteen qualify. To reach twenty without changing the total, seven central results would have to become extreme.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Apply a threshold",
+      "text": "At a cutoff of 0.10 with 100 shuffles, ten extreme results still qualify for rejection when equality counts.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Make a decision",
+      "text": "Among 500 shuffles, eight reach the lower tail and twelve reach the upper tail. Divide twenty by 500 for 0.04. This meets a threshold of 0.05, so reject the no-effect hypothesis.",
+      "kind": "example"
+    },
+    {
+      "heading": "Check your reasoning",
+      "text": "Decide on the tails before comparing counts. Failure to reject means the evidence is insufficient to rule out chance. It does not prove there is no effect.",
+      "kind": "check"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "In a randomized experiment, 400 shuffles of the treatment labels give 2 differences at or below −9, 388 strictly between the cutoffs and 10 at or above 9. What hypothesis does reassignment model?",
+          "answer": "No treatment effect",
+          "wrong": [
+            {
+              "option": "A positive effect",
+              "text": "The shuffle assumes no advantage. Shuffling labels breaks any systematic treatment link."
+            },
+            {
+              "option": "A negative effect",
+              "text": "Neither direction is favored. Shuffling labels breaks any systematic treatment link."
+            },
+            {
+              "option": "Identical individual scores",
+              "text": "Outcomes may still vary. Shuffling labels breaks any systematic treatment link."
+            }
+          ],
+          "right": "No treatment effect. Shuffling labels breaks any systematic treatment link."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "In a randomized experiment, 400 shuffles of the treatment labels give 11 differences at or below −5, 376 strictly between the cutoffs and 13 at or above 5. Which feature must stay fixed in each shuffle?",
+          "answer": "Original group sizes",
+          "wrong": [
+            {
+              "option": "Individual treatment labels",
+              "text": "Shuffling can change individual labels. Reproduce the assignment design while shuffling labels."
+            },
+            {
+              "option": "Tail counts",
+              "text": "Tail totals emerge after repetition. Reproduce the assignment design while shuffling labels."
+            },
+            {
+              "option": "Observed mean difference",
+              "text": "The statistic must vary. Reproduce the assignment design while shuffling labels."
+            }
+          ],
+          "right": "Original group sizes. Reproduce the assignment design while shuffling labels."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "In a randomized experiment, 400 shuffles of the treatment labels give 9 differences at or below −7, 387 strictly between the cutoffs and 4 at or above 7. Estimate the upper-tail probability at 7.",
+          "answer": "0.01",
+          "wrong": [
+            {
+              "option": "0.04",
+              "text": "Use all 400 shuffles. Divide the requested tail count 4 by all 400 shuffles."
+            },
+            {
+              "option": "0.0325",
+              "text": "That includes both tails. Divide the requested tail count 4 by all 400 shuffles."
+            },
+            {
+              "option": "0.9675",
+              "text": "Those are central outcomes. Divide the requested tail count 4 by all 400 shuffles."
+            }
+          ],
+          "right": "0.01. Divide the requested tail count 4 by all 400 shuffles."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "In a randomized experiment, 400 shuffles of the treatment labels give 9 differences at or below −4, 388 strictly between the cutoffs and 3 at or above 4. Estimate the lower-tail probability at −4.",
+          "answer": "0.0225",
+          "wrong": [
+            {
+              "option": "0.03",
+              "text": "That includes both tails. Divide the requested tail count 9 by all 400 shuffles."
+            },
+            {
+              "option": "0.09",
+              "text": "Use all 400 shuffles. Divide the requested tail count 9 by all 400 shuffles."
+            },
+            {
+              "option": "0.97",
+              "text": "Those are central outcomes. Divide the requested tail count 9 by all 400 shuffles."
+            }
+          ],
+          "right": "0.0225. Divide the requested tail count 9 by all 400 shuffles."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "In a randomized experiment, 400 shuffles of the treatment labels give 5 differences at or below −5, 393 strictly between the cutoffs and 2 at or above 5. Estimate the two-sided p-value for observed difference 5.",
+          "answer": "0.0175",
+          "wrong": [
+            {
+              "option": "0.0125",
+              "text": "Include positive extremes. Count both tails including ties. That gives 7 out of 400, or 0.0175."
+            },
+            {
+              "option": "0.9825",
+              "text": "Exclude central outcomes. Count both tails including ties. That gives 7 out of 400, or 0.0175."
+            },
+            {
+              "option": "0.005",
+              "text": "Include negative extremes. Count both tails including ties. That gives 7 out of 400, or 0.0175."
+            }
+          ],
+          "right": "0.0175. Count both tails including ties. That gives 7 out of 400, or 0.0175."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "In a randomized experiment, 400 shuffles of the treatment labels give 6 differences at or below −10, 389 strictly between the cutoffs and 5 at or above 10. How many more extreme results would bring the two-tail count to 40, keeping 400 total?",
+          "answer": "29",
+          "wrong": [
+            {
+              "option": "34",
+              "text": "That ignores the upper tail. Count both tails including ties. That gives 11 out of 400, or 0.0275. Subtract that count from 40."
+            },
+            {
+              "option": "40",
+              "text": "Some already qualify. Count both tails including ties. That gives 11 out of 400, or 0.0275. Subtract that count from 40."
+            },
+            {
+              "option": "35",
+              "text": "That ignores the lower tail. Count both tails including ties. That gives 11 out of 400, or 0.0275. Subtract that count from 40."
+            }
+          ],
+          "right": "29. Count both tails including ties. That gives 11 out of 400, or 0.0275. Subtract that count from 40."
+        }
+      ]
+    }
+  ]
+}

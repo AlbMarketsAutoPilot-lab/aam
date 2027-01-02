@@ -1,0 +1,185 @@
+{
+  "id": "alg2-11.1",
+  "number": "11.1",
+  "name": "Statistical Questions and Variables",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "What varies across the group?",
+      "text": "A statistical question asks about a group and anticipates differences among its members. Each record describes one individual. A variable is a field that can take different values across records. Look at what a value means before deciding how to use it. A number can serve as a label or represent a quantity."
+    },
+    {
+      "heading": "Example 1: Find the variation",
+      "text": "A library asks how many books each visitor borrows. Different visitors can report different counts, so a distribution of answers matters.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Spot a fixed fact",
+      "text": "How many branches does this library have today? One total answers the question. It does not ask how branches differ.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Separate labels from counts",
+      "text": "Branch code 17 identifies a location. Adding branch codes is meaningless. Adding borrowing counts gives a meaningful total.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Classify observations",
+      "text": "A visitor can borrow four or five books, with no count between them. Counts are discrete. A continuous measurement can fall between adjacent scale marks.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Choose the group",
+      "text": "A librarian interviews 18 of 300 visitors to describe all visitors. The 18 form the sample. All 300 form the target population.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Read prediction carefully",
+      "text": "Use past visits to predict future borrowing. Past visits explain the prediction and borrowing is the response. A relationship alone cannot establish cause.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Read a study record",
+      "text": "A librarian predicts visits from loans and records branch code. Loans are the explanatory count, visits are the response count and branch code is categorical. Asking how visits vary across branches anticipates variation.",
+      "kind": "example"
+    },
+    {
+      "heading": "Check your reasoning",
+      "text": "Name the individual, the target group and the fields. State which field is used to predict which outcome before assigning the roles.",
+      "kind": "check"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "The debate club surveys 24 of its 86 members. Which question anticipates variation across members?",
+          "answer": "How many awards does each member report?",
+          "wrong": [
+            {
+              "option": "How many members belong?",
+              "text": "That asks for a single total. Individual counts can differ across the club."
+            },
+            {
+              "option": "What is the club name?",
+              "text": "One name describes the entire club. Individual counts can differ across the club."
+            },
+            {
+              "option": "How many members responded?",
+              "text": "That is one known sample size. Individual counts can differ across the club."
+            }
+          ],
+          "right": "How many awards does each member report? Individual counts can differ across the club."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "The book club surveys 50 of its 140 members. How should the number of entries for each person be recorded?",
+          "answer": "Discrete count",
+          "wrong": [
+            {
+              "option": "Continuous measurement",
+              "text": "Counts cannot vary continuously. The number of entries takes whole values."
+            },
+            {
+              "option": "Sample size",
+              "text": "The sample size is 50, shared by the study. The number of entries takes whole values."
+            },
+            {
+              "option": "Category",
+              "text": "A count has numerical meaning. The number of entries takes whole values."
+            }
+          ],
+          "right": "Discrete count. The number of entries takes whole values."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "The art club surveys 33 of its 92 members. Who forms the sample?",
+          "answer": "The 33 respondents",
+          "wrong": [
+            {
+              "option": "The 59 members outside the sample",
+              "text": "Those members supplied no data. The 33 respondents represent all 92 members."
+            },
+            {
+              "option": "All 92 members",
+              "text": "That swaps the observed group and the target group. The 33 respondents represent all 92 members."
+            },
+            {
+              "option": "Everyone at school",
+              "text": "The study covers only the club. The 33 respondents represent all 92 members."
+            }
+          ],
+          "right": "The 33 respondents. The 33 respondents represent all 92 members."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "The art club surveys 26 of its 82 members. Who is the target population for a claim about the entire club?",
+          "answer": "All 82 members",
+          "wrong": [
+            {
+              "option": "The 56 members outside the sample",
+              "text": "Those members supplied no data. The 26 respondents represent all 82 members."
+            },
+            {
+              "option": "Everyone at school",
+              "text": "The study covers only the club. The 26 respondents represent all 82 members."
+            },
+            {
+              "option": "The 26 respondents",
+              "text": "That swaps the observed group and the target group. The 26 respondents represent all 82 members."
+            }
+          ],
+          "right": "All 82 members. The 26 respondents represent all 82 members."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "The debate club surveys 57 of its 133 members. Researchers use the test score to predict the number of practice sessions. Which variable is explanatory?",
+          "answer": "the test score",
+          "wrong": [
+            {
+              "option": "the number of practice sessions",
+              "text": "That reverses the direction of prediction. The predictor is the test score. The outcome is the number of practice sessions."
+            },
+            {
+              "option": "group name",
+              "text": "This label is outside the prediction. The predictor is the test score. The outcome is the number of practice sessions."
+            },
+            {
+              "option": "Club size",
+              "text": "Membership is fixed across records. The predictor is the test score. The outcome is the number of practice sessions."
+            }
+          ],
+          "right": "the test score. The predictor is the test score. The outcome is the number of practice sessions."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "The art club surveys 70 of its 109 members. Researchers use the test score to predict the number of entries. Which variable is the response?",
+          "answer": "the number of entries",
+          "wrong": [
+            {
+              "option": "Club size",
+              "text": "Membership is fixed across records. The predictor is the test score. The outcome is the number of entries."
+            },
+            {
+              "option": "preferred activity",
+              "text": "This label is outside the prediction. The predictor is the test score. The outcome is the number of entries."
+            },
+            {
+              "option": "the test score",
+              "text": "That reverses the direction of prediction. The predictor is the test score. The outcome is the number of entries."
+            }
+          ],
+          "right": "the number of entries. The predictor is the test score. The outcome is the number of entries."
+        }
+      ]
+    }
+  ]
+}

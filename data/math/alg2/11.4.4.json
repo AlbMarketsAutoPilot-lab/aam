@@ -1,0 +1,185 @@
+{
+  "id": "alg2-11.4.4",
+  "number": "11.4.4",
+  "name": "Interpret confidence intervals for population means",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Read a confidence statement",
+      "text": "A confidence interval lists plausible values for a fixed population mean under the sampling model. Different random samples produce different intervals. A confidence level describes how often the method captures the true mean over many repetitions. It does not specify where individual observations lie. Precision describes the width of the interval. Accuracy concerns closeness to the true value."
+    },
+    {
+      "heading": "Example 1: Identify the target",
+      "text": "An interval from 24 to 36 estimates an unknown population average. Individual scores may fall well beyond either limit.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Read coverage",
+      "text": "For a 90% method used 500 times under its assumptions, expect about 450 intervals to cover the mean and about 50 to miss.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Compare a claim",
+      "text": "A proposed mean of 27 lies inside 24 to 36. A proposed mean of 38 falls outside. Inclusion alone does not prove equality.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Improve precision",
+      "text": "Quadruple the sample size while keeping confidence and population spread fixed. The standard error halves and the interval becomes half as wide.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Look for bias",
+      "text": "A large poll of volunteers gives narrow bounds. People who decline may differ systematically. More responses alone cannot correct that selection process.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Compare widths",
+      "text": "Limits 24 and 36 span twelve. Limits 25 and 33 span eight. The second interval is narrower by four and is more precise.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Evaluate two estimates",
+      "text": "For intervals 11 to 21 and 14 to 18, the widths are ten and four. The second estimate is more precise. A claim of 20 fits only the first interval.",
+      "kind": "example"
+    },
+    {
+      "heading": "Check your reasoning",
+      "text": "Check both bounds, including endpoints unless strict inclusion is requested. Raising confidence while holding other inputs fixed widens the interval.",
+      "kind": "check"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "A 95% confidence interval for a population mean runs from 121 to 133. What is being estimated?",
+          "answer": "Population mean",
+          "wrong": [
+            {
+              "option": "Population size",
+              "text": "These endpoints concern an average. The sample estimates the unknown population average."
+            },
+            {
+              "option": "Individual score",
+              "text": "A mean summarizes a group. The sample estimates the unknown population average."
+            },
+            {
+              "option": "Sample mean",
+              "text": "The sample mean is already known. The sample estimates the unknown population average."
+            }
+          ],
+          "right": "Population mean. The sample estimates the unknown population average."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "A 95% confidence interval for a population mean runs from 133 to 153. What does 95% describe?",
+          "answer": "Long-run coverage",
+          "wrong": [
+            {
+              "option": "Share of people sampled",
+              "text": "Confidence does not specify sample fraction. About 95% of intervals from repeated random samples capture the fixed mean."
+            },
+            {
+              "option": "Chance the fixed mean moves",
+              "text": "The population mean stays fixed. About 95% of intervals from repeated random samples capture the fixed mean."
+            },
+            {
+              "option": "Share of scores inside",
+              "text": "Individual values can fall outside. About 95% of intervals from repeated random samples capture the fixed mean."
+            }
+          ],
+          "right": "Long-run coverage. About 95% of intervals from repeated random samples capture the fixed mean."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "A 95% confidence interval for a population mean runs from 138 to 166. In 360 repetitions, about how many intervals miss the mean?",
+          "answer": "18",
+          "wrong": [
+            {
+              "option": "342",
+              "text": "Those cover the mean. The share that misses is 5%. Take 5% of 360."
+            },
+            {
+              "option": "5",
+              "text": "That counts misses per hundred. The share that misses is 5%. Take 5% of 360."
+            },
+            {
+              "option": "95",
+              "text": "That is a percentage. The share that misses is 5%. Take 5% of 360."
+            }
+          ],
+          "right": "18. The share that misses is 5%. Take 5% of 360."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "A 95% confidence interval for a population mean runs from 117 to 133. Which change alone typically increases precision?",
+          "answer": "Larger random sample",
+          "wrong": [
+            {
+              "option": "Higher sample mean",
+              "text": "Moving the center leaves width unchanged. With the same spread and confidence, more observations reduce standard error."
+            },
+            {
+              "option": "Higher confidence",
+              "text": "This widens the interval. With the same spread and confidence, more observations reduce standard error."
+            },
+            {
+              "option": "Larger population spread",
+              "text": "This increases uncertainty. With the same spread and confidence, more observations reduce standard error."
+            }
+          ],
+          "right": "Larger random sample. With the same spread and confidence, more observations reduce standard error."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "A 95% confidence interval for a population mean runs from 105 to 133. Another 95% interval for the same mean runs from 117 to 127. Which estimate is more precise?",
+          "answer": "Second",
+          "wrong": [
+            {
+              "option": "First",
+              "text": "That interval is wider. Widths are 28 and 10. Narrower bounds indicate greater precision, without guaranteeing accuracy."
+            },
+            {
+              "option": "Neither can be compared",
+              "text": "Both widths are available. Widths are 28 and 10. Narrower bounds indicate greater precision, without guaranteeing accuracy."
+            },
+            {
+              "option": "Equally precise",
+              "text": "Confidence levels alone do not determine precision. Widths are 28 and 10. Narrower bounds indicate greater precision, without guaranteeing accuracy."
+            }
+          ],
+          "right": "Second. Widths are 28 and 10. Narrower bounds indicate greater precision, without guaranteeing accuracy."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "A 95% confidence interval for a population mean runs from 132 to 142. Another 95% interval for the same mean runs from 128 to 144. Find the absolute difference between the widths.",
+          "answer": "6",
+          "wrong": [
+            {
+              "option": "26",
+              "text": "Subtract widths. Widths are 10 and 16. Narrower bounds indicate greater precision, without guaranteeing accuracy."
+            },
+            {
+              "option": "3",
+              "text": "That compares half widths. Widths are 10 and 16. Narrower bounds indicate greater precision, without guaranteeing accuracy."
+            },
+            {
+              "option": "1",
+              "text": "That compares centers. Widths are 10 and 16. Narrower bounds indicate greater precision, without guaranteeing accuracy."
+            }
+          ],
+          "right": "6. Widths are 10 and 16. Narrower bounds indicate greater precision, without guaranteeing accuracy."
+        }
+      ]
+    }
+  ]
+}

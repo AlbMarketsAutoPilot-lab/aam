@@ -1,0 +1,185 @@
+{
+  "id": "alg2-11.3.1",
+  "number": "11.3.1",
+  "name": "Standard deviation of a population",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Measure spread across a whole population",
+      "text": "Start by finding the arithmetic mean. Subtract it from every observation to get signed deviations. They sum to zero, so their average cannot describe spread. Square them before adding. Divide this total by the appropriate divisor to obtain variance. Standard deviation is the nonnegative square root of variance. For a complete population divide by the full count. For comparison, sample variance uses one fewer. Adding the same constant to every entry moves the mean along with the data. Deviations stay unchanged. Multiplication scales standard deviation by the absolute value of the multiplier and variance by its square."
+    },
+    {
+      "heading": "Example 1: Choose a center",
+      "text": "The complete list 14, 18, 22 averages 18. Its signed deviations are −4, zero and 4. Their sum vanishes.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Square distances",
+      "text": "The outer deviations each contribute 16. The central value contributes zero. The sum of squared deviations is 32.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Use the full count",
+      "text": "For values 10 and 14 the mean is 12. Divide eight by two to find variance four. The standard deviation is two.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Change scale",
+      "text": "Add nine to both values. Their spread stays two. Then multiply both by seven. The new standard deviation is fourteen.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Reverse the process",
+      "text": "A population of five has standard deviation two. Square two to get four and multiply by five to recover a squared total of twenty.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Compare conventions",
+      "text": "For the same five observations treated as a sample, divide twenty by four. Sample variance exceeds population variance by one.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Recover missing entries",
+      "text": "Four values average 20 with variance 4.5. Two are 18. The remaining deviations sum to four. Their squares total eighteen minus eight, or ten. Twice ten minus four squared gives a squared difference of four. The deviations differ by two. Half their sum plus half their difference gives three, so the larger value is 23.",
+      "kind": "example"
+    },
+    {
+      "heading": "Check your reasoning",
+      "text": "For deviations a and b, expanding the squares gives (a − b)² = 2(a² + b²) − (a + b)². A zero difference means equal values.",
+      "kind": "check"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "A population has 20 observations. What divisor gives its variance?",
+          "answer": "20",
+          "wrong": [
+            {
+              "option": "40",
+              "text": "Squaring deviations does not double the count. Use the full count, giving 20."
+            },
+            {
+              "option": "19",
+              "text": "That uses the other variance rule. Use the full count, giving 20."
+            },
+            {
+              "option": "21",
+              "text": "Adding one invents an observation. Use the full count, giving 20."
+            }
+          ],
+          "right": "20. Use the full count, giving 20."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "The population values are 33, 57, 57, 33. Find the squared deviation of the first value.",
+          "answer": "144",
+          "wrong": [
+            {
+              "option": "12",
+              "text": "That is the distance before squaring. The mean is 45. The first value lies 12 below it. Squaring gives 144."
+            },
+            {
+              "option": "−12",
+              "text": "That is the signed deviation. The mean is 45. The first value lies 12 below it. Squaring gives 144."
+            },
+            {
+              "option": "24",
+              "text": "That is the range. The mean is 45. The first value lies 12 below it. Squaring gives 144."
+            }
+          ],
+          "right": "144. The mean is 45. The first value lies 12 below it. Squaring gives 144."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "A population of 21 has squared deviations from its mean totaling 189. Find the standard deviation.",
+          "answer": "3",
+          "wrong": [
+            {
+              "option": "189",
+              "text": "That is the undivided total. Divide 189 by 21. The variance is 9 and its square root is 3."
+            },
+            {
+              "option": "21",
+              "text": "That is the divisor. Divide 189 by 21. The variance is 9 and its square root is 3."
+            },
+            {
+              "option": "9",
+              "text": "Take the square root of the variance. Divide 189 by 21. The variance is 9 and its square root is 3."
+            }
+          ],
+          "right": "3. Divide 189 by 21. The variance is 9 and its square root is 3."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "The population values are 40, 48, 48, 40. Compute the standard deviation.",
+          "answer": "4",
+          "wrong": [
+            {
+              "option": "8",
+              "text": "That uses the range. The mean is 44. Each nonzero deviation has magnitude 4. Divide the sum of squares by 4 to get 16, then take its square root."
+            },
+            {
+              "option": "16",
+              "text": "That stops at variance. The mean is 44. Each nonzero deviation has magnitude 4. Divide the sum of squares by 4 to get 16, then take its square root."
+            },
+            {
+              "option": "44",
+              "text": "That measures center. The mean is 44. Each nonzero deviation has magnitude 4. Divide the sum of squares by 4 to get 16, then take its square root."
+            }
+          ],
+          "right": "4. The mean is 44. Each nonzero deviation has magnitude 4. Divide the sum of squares by 4 to get 16, then take its square root."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "A population has variance 121. Multiply every entry by 3, then subtract 28. Find the new standard deviation.",
+          "answer": "33",
+          "wrong": [
+            {
+              "option": "11",
+              "text": "That ignores scaling. The square root of 121 is 11. Scale distances by 3. The subtraction leaves distances unchanged."
+            },
+            {
+              "option": "61",
+              "text": "Translation cannot increase spread. The square root of 121 is 11. Scale distances by 3. The subtraction leaves distances unchanged."
+            },
+            {
+              "option": "363",
+              "text": "Start with the square root. The square root of 121 is 11. Scale distances by 3. The subtraction leaves distances unchanged."
+            }
+          ],
+          "right": "33. The square root of 121 is 11. Scale distances by 3. The subtraction leaves distances unchanged."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "A population of 32 has standard deviation 5. Recover the sum of squared deviations.",
+          "answer": "800",
+          "wrong": [
+            {
+              "option": "25",
+              "text": "That gives only variance. Square 5 and multiply by the divisor 32."
+            },
+            {
+              "option": "775",
+              "text": "That switches variance conventions. Square 5 and multiply by the divisor 32."
+            },
+            {
+              "option": "160",
+              "text": "Square the spread first. Square 5 and multiply by the divisor 32."
+            }
+          ],
+          "right": "800. Square 5 and multiply by the divisor 32."
+        }
+      ]
+    }
+  ]
+}

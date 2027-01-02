@@ -111,7 +111,12 @@ function topicBody(p: MathPerson, grade: string, topic: string): string {
   const go = nextLesson(p);
   let lesson = "", html = "";
   for (const e of COURSE.filter((x) => x.grade.id === grade && x.topic.number === topic)) {
-    if (e.lesson.number !== lesson) html += `${lesson ? "</div>" : ""}<h4>Lesson ${esc(e.lesson.number)} · ${esc(e.lesson.short)}</h4><div class="ls-chapters">`;
+    if (e.lesson.number !== lesson) {
+      if (lesson) html += "</div>";
+      // A standalone lesson has its own playable card with the same number.
+      if (e.number !== e.lesson.number) html += `<h4>Lesson ${esc(e.lesson.number)} · ${esc(e.lesson.short)}</h4>`;
+      html += '<div class="ls-chapters">';
+    }
     lesson = e.lesson.number;
     html += chapterCard(p, e, go?.entry.id === e.id ? T.how[go.how] : "");
   }

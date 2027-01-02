@@ -1,0 +1,185 @@
+{
+  "id": "alg2-11.2.2",
+  "number": "11.2.2",
+  "name": "Experiment design",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "What can a comparison establish?",
+      "text": "An observational study records existing choices. In an experiment the researcher assigns a treatment. Compare the response under different conditions, including a control or usual treatment when appropriate. A confounder is a factor related to both treatment assignment and outcome. Random assignment reduces systematic imbalance. Random sampling addresses a separate question about whom a result represents."
+    },
+    {
+      "heading": "Example 1: Name the roles",
+      "text": "Compare two puzzle layouts by recording correct solutions. Layout is the treatment factor. The number correct is the response.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Check for choice",
+      "text": "Players select a layout. Experts may prefer a difficult layout and also solve more puzzles. Expertise can confound an observational comparison.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Hold conditions fixed",
+      "text": "Assign layouts by coin flip and give identical puzzles. Different puzzles could explain a gap even if layouts had no effect.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Blind the scoring",
+      "text": "Remove layout names from answer sheets. A scorer who cannot identify the treatment has less opportunity to favor one group.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Limit the conclusion",
+      "text": "Randomly assigned volunteers can provide evidence of cause among participants. A random survey of all players can support broader associations without proving causation.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Make pairs",
+      "text": "Match 22 players by experience. There are 11 pairs. Use one independent coin flip per pair to give opposite layouts to the two players.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Control two differences",
+      "text": "Prior performance and familiarity may both matter. Pair players with similar records on both. Randomize within each pair, keep puzzles identical and compare outcomes within pairs.",
+      "kind": "example"
+    },
+    {
+      "heading": "Check your reasoning",
+      "text": "Trace recruitment and treatment allocation separately. Look for any condition besides the intended treatment that changes consistently between groups.",
+      "kind": "check"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "The robotics club compares two practice plans with 118 members. The club measures final scores. Experienced members favor one plan. Identify the treatment factor.",
+          "answer": "Practice plan",
+          "wrong": [
+            {
+              "option": "Club size",
+              "text": "Size is fixed for this club. The plan is the condition under comparison."
+            },
+            {
+              "option": "Final score",
+              "text": "Scores are outcomes. The plan is the condition under comparison."
+            },
+            {
+              "option": "Prior skill",
+              "text": "Prior skill predates treatment. The plan is the condition under comparison."
+            }
+          ],
+          "right": "Practice plan. The plan is the condition under comparison."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "The chess club compares two practice plans with 74 members. The club measures final scores. Experienced members favor one plan. Identify the response.",
+          "answer": "Final score",
+          "wrong": [
+            {
+              "option": "Prior skill",
+              "text": "Prior skill predates treatment. Final scores measure the result."
+            },
+            {
+              "option": "Club size",
+              "text": "Size is fixed for this club. Final scores measure the result."
+            },
+            {
+              "option": "Practice plan",
+              "text": "The plan is the treatment. Final scores measure the result."
+            }
+          ],
+          "right": "Final score. Final scores measure the result."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "The science club compares two practice plans with 82 members. Members choose their own plan. What kind of study is this?",
+          "answer": "Observational study",
+          "wrong": [
+            {
+              "option": "Randomized experiment",
+              "text": "Nobody assigns plans by chance. Researchers record choices without assigning a plan."
+            },
+            {
+              "option": "Matched experiment",
+              "text": "There is no pairing or assignment. Researchers record choices without assigning a plan."
+            },
+            {
+              "option": "Simulation",
+              "text": "The study tracks real members. Researchers record choices without assigning a plan."
+            }
+          ],
+          "right": "Observational study. Researchers record choices without assigning a plan."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "The art club compares two practice plans with 60 members. Which comparison isolates the plan effect?",
+          "answer": "Random assignment and the same test",
+          "wrong": [
+            {
+              "option": "Sorting by skill into separate plans",
+              "text": "Skill would vary with treatment. Chance assignment reduces systematic differences. A common test keeps scoring comparable."
+            },
+            {
+              "option": "Random assignment and different tests",
+              "text": "Test difficulty could change results. Chance assignment reduces systematic differences. A common test keeps scoring comparable."
+            },
+            {
+              "option": "Self-selection and the same test",
+              "text": "Plan preferences may reflect ability. Chance assignment reduces systematic differences. A common test keeps scoring comparable."
+            }
+          ],
+          "right": "Random assignment and the same test. Chance assignment reduces systematic differences. A common test keeps scoring comparable."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "The coding club compares two practice plans with 72 members. Members volunteer and are randomly assigned. Which inference does the design support with strong evidence?",
+          "answer": "Causal effect for participants",
+          "wrong": [
+            {
+              "option": "Association for all students",
+              "text": "Volunteers cannot represent the whole school. Assignment supports causation. Volunteers may differ from others."
+            },
+            {
+              "option": "Causal effect for the whole school",
+              "text": "The school was never sampled. Assignment supports causation. Volunteers may differ from others."
+            },
+            {
+              "option": "No association can be studied",
+              "text": "Both plan and outcome are observed. Assignment supports causation. Volunteers may differ from others."
+            }
+          ],
+          "right": "Causal effect for participants. Assignment supports causation. Volunteers may differ from others."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "The robotics club compares two practice plans with 54 members. A random sample of members chooses plans. Which inference does the design support with strong evidence?",
+          "answer": "Association for the club",
+          "wrong": [
+            {
+              "option": "Causal effect for participants",
+              "text": "There was no random assignment. Random sampling supports generalization. Choice allows confounding."
+            },
+            {
+              "option": "Causal effect for the whole school",
+              "text": "The school was never sampled. Random sampling supports generalization. Choice allows confounding."
+            },
+            {
+              "option": "No association can be studied",
+              "text": "Both plan and outcome are observed. Random sampling supports generalization. Choice allows confounding."
+            }
+          ],
+          "right": "Association for the club. Random sampling supports generalization. Choice allows confounding."
+        }
+      ]
+    }
+  ]
+}

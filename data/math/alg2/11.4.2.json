@@ -1,0 +1,185 @@
+{
+  "id": "alg2-11.4.2",
+  "number": "11.4.2",
+  "name": "Find values of normal variables",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Return from z to the original scale",
+      "text": "A standardized score is a signed distance expressed in standard deviations. To recover the observation, multiply z by the standard deviation and add the mean. A negative product places the observation below the mean. If two scores belong to one distribution, subtract their equations to cancel the common mean. This leaves the score gap equal to the z gap times the standard deviation."
+    },
+    {
+      "heading": "Example 1: Recover a distance",
+      "text": "At z = 1.5 with spread four, multiply to obtain six. This is a distance above the mean.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Recover a score",
+      "text": "For mean 28 and variance sixteen, the spread is four. At z = −2 move eight below the mean to reach twenty.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Recover the center",
+      "text": "If twenty is two standard deviations below average and each deviation is four, add eight to recover the mean of 28.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Find the scale",
+      "text": "A score of 34 lies six above mean 28. Dividing that difference by its z of 1.5 gives spread four.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Find a width",
+      "text": "The region from z = −2 to z = 2 spans four standard deviations. At spread four the width is sixteen.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Interpolate",
+      "text": "Scores 20 and 32 have z-values −2 and one. Divide twelve by three for spread four. One step above twenty gives 24 at z = −1.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Recover both parameters",
+      "text": "Scores 21 and 36 have z-values −1 and 2. Divide their gap of fifteen by three for spread five. Move one spread above 21 for mean 26. Adding two spreads gives 36 again.",
+      "kind": "example"
+    },
+    {
+      "heading": "Check your reasoning",
+      "text": "Keep the subtraction order consistent in both gaps. A negative standard deviation signals that one subtraction was reversed.",
+      "kind": "check"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "A normal distribution has mean 85 and standard deviation 10. Find the score for z = 1.5.",
+          "answer": "100",
+          "wrong": [
+            {
+              "option": "86.5",
+              "text": "Scale z before adding. The signed distance is 15. Dividing by 10 gives z = 1.5. Reverse this by adding 15 to 85."
+            },
+            {
+              "option": "15",
+              "text": "Add back the mean. The signed distance is 15. Dividing by 10 gives z = 1.5. Reverse this by adding 15 to 85."
+            },
+            {
+              "option": "70",
+              "text": "That reflects the score. The signed distance is 15. Dividing by 10 gives z = 1.5. Reverse this by adding 15 to 85."
+            }
+          ],
+          "right": "100. The signed distance is 15. Dividing by 10 gives z = 1.5. Reverse this by adding 15 to 85."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "A normal distribution has mean 70 and standard deviation 12. Find the score for z = −2.5.",
+          "answer": "40",
+          "wrong": [
+            {
+              "option": "67.5",
+              "text": "Scale z before adding. The signed distance is −30. Dividing by 12 gives z = −2.5. Reverse this by adding −30 to 70."
+            },
+            {
+              "option": "−30",
+              "text": "Add back the mean. The signed distance is −30. Dividing by 12 gives z = −2.5. Reverse this by adding −30 to 70."
+            },
+            {
+              "option": "100",
+              "text": "That reflects the score. The signed distance is −30. Dividing by 12 gives z = −2.5. Reverse this by adding −30 to 70."
+            }
+          ],
+          "right": "40. The signed distance is −30. Dividing by 12 gives z = −2.5. Reverse this by adding −30 to 70."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "A normal score of 66 has z = −1.5. The standard deviation is 6. Find the mean.",
+          "answer": "75",
+          "wrong": [
+            {
+              "option": "67.5",
+              "text": "Scale z first. The signed distance is −9. Dividing by 6 gives z = −1.5. Reverse this by adding −9 to 75."
+            },
+            {
+              "option": "−9",
+              "text": "That is a deviation. The signed distance is −9. Dividing by 6 gives z = −1.5. Reverse this by adding −9 to 75."
+            },
+            {
+              "option": "57",
+              "text": "Subtract the signed distance. The signed distance is −9. Dividing by 6 gives z = −1.5. Reverse this by adding −9 to 75."
+            }
+          ],
+          "right": "75. The signed distance is −9. Dividing by 6 gives z = −1.5. Reverse this by adding −9 to 75."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "A normal score of 83 has z = 2. The mean is 67. Find the standard deviation.",
+          "answer": "8",
+          "wrong": [
+            {
+              "option": "16",
+              "text": "Divide by z. The signed distance is 16. Dividing by 8 gives z = 2. Reverse this by adding 16 to 67."
+            },
+            {
+              "option": "64",
+              "text": "That is variance. The signed distance is 16. Dividing by 8 gives z = 2. Reverse this by adding 16 to 67."
+            },
+            {
+              "option": "32",
+              "text": "Divide instead of multiplying. The signed distance is 16. Dividing by 8 gives z = 2. Reverse this by adding 16 to 67."
+            }
+          ],
+          "right": "8. The signed distance is 16. Dividing by 8 gives z = 2. Reverse this by adding 16 to 67."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "A normal distribution has mean 75 and standard deviation 10. Find the width between z = −1 and z = 1.",
+          "answer": "20",
+          "wrong": [
+            {
+              "option": "10",
+              "text": "That covers one side. The signed distance is 10. Dividing by 10 gives z = 1. Reverse this by adding 10 to 75. Double the distance for both sides."
+            },
+            {
+              "option": "2",
+              "text": "Scale the standardized width. The signed distance is 10. Dividing by 10 gives z = 1. Reverse this by adding 10 to 75. Double the distance for both sides."
+            },
+            {
+              "option": "85",
+              "text": "That is the upper endpoint. The signed distance is 10. Dividing by 10 gives z = 1. Reverse this by adding 10 to 75. Double the distance for both sides."
+            }
+          ],
+          "right": "20. The signed distance is 10. Dividing by 10 gives z = 1. Reverse this by adding 10 to 75. Double the distance for both sides."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "In one normal distribution, scores 80 and 113 have z-values −1.5 and 4 respectively. Find the standard deviation.",
+          "answer": "6",
+          "wrong": [
+            {
+              "option": "33",
+              "text": "That is the raw gap. Divide the score gap 33 by the z gap 5.5 to get spread 6. Subtract four spreads from 113 to get mean 89."
+            },
+            {
+              "option": "89",
+              "text": "That is the center. Divide the score gap 33 by the z gap 5.5 to get spread 6. Subtract four spreads from 113 to get mean 89."
+            },
+            {
+              "option": "5.5",
+              "text": "That is the standardized gap. Divide the score gap 33 by the z gap 5.5 to get spread 6. Subtract four spreads from 113 to get mean 89."
+            }
+          ],
+          "right": "6. Divide the score gap 33 by the z gap 5.5 to get spread 6. Subtract four spreads from 113 to get mean 89."
+        }
+      ]
+    }
+  ]
+}

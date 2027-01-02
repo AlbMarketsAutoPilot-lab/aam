@@ -1,0 +1,185 @@
+{
+  "id": "alg2-11.2.1",
+  "number": "11.2.1",
+  "name": "Identify biased samples",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Whose views reach the survey?",
+      "text": "A sample is biased when its selection process systematically favors some outcomes. Increasing its size can leave the bias intact. Compare the people who can enter the sample with the target population. Then ask who chooses to participate and which selected people actually answer. A uniform random draw from a complete list gives each individual the same chance."
+    },
+    {
+      "heading": "Example 1: Notice omissions",
+      "text": "A reader survey uses only the adult register. Younger readers cannot enter. This gap in the list creates undercoverage.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Notice self-selection",
+      "text": "A public link invites comments about library hours. Those with strong opinions may volunteer more often. This is voluntary response bias.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Trace missing replies",
+      "text": "Staff randomly select readers and contact them. If dissatisfied readers rarely reply, nonresponse may make satisfaction look too high.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Preserve representation",
+      "text": "Families account for 30% of accounts. In a proportional sample of 60 accounts, reserve 18 places for families and randomly select within groups.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Weight rates",
+      "text": "Suppose 60% of families and 20% of others want a reading room. With a 30% family share, contributions are 18 and 14 percentage points. Total support is 32%.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Measure bias",
+      "text": "A half-family sample predicts 40% support. Subtract the population rate of 32% to find an upward bias of eight percentage points.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Compare plans",
+      "text": "A 20% family share predicts 28% support. A 55% share predicts 42%. The first misses by four points downward and the second by ten upward. The first has less absolute bias.",
+      "kind": "example"
+    },
+    {
+      "heading": "Check your reasoning",
+      "text": "Multiply each support rate by its group fraction and add. Check that the result lies between the two rates.",
+      "kind": "check"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "A school wants to estimate support for the proposed chess club. Which plan gives every student the same chance of joining a sample of 88?",
+          "answer": "Draw names at random from the school roster",
+          "wrong": [
+            {
+              "option": "Post an open poll",
+              "text": "Volunteers choose themselves. A uniform draw includes every student on the complete roster."
+            },
+            {
+              "option": "Ask the first arrivals",
+              "text": "Arrival order may favor some groups. A uniform draw includes every student on the complete roster."
+            },
+            {
+              "option": "Ask only club applicants",
+              "text": "Applicants already show interest. A uniform draw includes every student on the complete roster."
+            }
+          ],
+          "right": "Draw names at random from the school roster. A uniform draw includes every student on the complete roster."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "A school wants to estimate support for the proposed dance club. Only the 54 applicants can take part. What sampling problem is illustrated?",
+          "answer": "Undercoverage",
+          "wrong": [
+            {
+              "option": "Leading wording",
+              "text": "No survey wording is given. Only 54 applicants have a chance to enter."
+            },
+            {
+              "option": "Voluntary response",
+              "text": "Voluntary response allows people to select themselves. Only 54 applicants have a chance to enter."
+            },
+            {
+              "option": "Nonresponse",
+              "text": "Nonresponse requires selected people to omit a reply. Only 54 applicants have a chance to enter."
+            }
+          ],
+          "right": "Undercoverage. Only 54 applicants have a chance to enter."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "A school wants to estimate support for the proposed chess club. Of a random sample, 73 ignore the survey. What sampling problem is illustrated?",
+          "answer": "Nonresponse",
+          "wrong": [
+            {
+              "option": "Voluntary response",
+              "text": "Voluntary response allows people to select themselves. The 73 missing replies come from selected students."
+            },
+            {
+              "option": "Leading wording",
+              "text": "No survey wording is given. The 73 missing replies come from selected students."
+            },
+            {
+              "option": "Undercoverage",
+              "text": "Undercoverage excludes people before selection. The 73 missing replies come from selected students."
+            }
+          ],
+          "right": "Nonresponse. The 73 missing replies come from selected students."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "A school wants to estimate support for the proposed math club. The school has two groups. Group A has 81% support and group B has 15%. Group A makes up 50% of students. Sample randomly within each group. A sample has 40% from A. Predict the direction of bias.",
+          "answer": "Downward",
+          "wrong": [
+            {
+              "option": "No bias",
+              "text": "The shares differ and support differs. A has higher support. Its share changes from 50% to 40%."
+            },
+            {
+              "option": "Upward",
+              "text": "That reverses the effect of group A. A has higher support. Its share changes from 50% to 40%."
+            },
+            {
+              "option": "Unknown direction",
+              "text": "Both rates and shares are given. A has higher support. Its share changes from 50% to 40%."
+            }
+          ],
+          "right": "Downward. A has higher support. Its share changes from 50% to 40%."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "A school wants to estimate support for the proposed art club. The school has two groups. Group A has 68% support and group B has 11%. Group A makes up 70% of students. Sample randomly within each group. Find school support as a percent.",
+          "answer": "50.9",
+          "wrong": [
+            {
+              "option": "39.5",
+              "text": "That gives both groups equal weight. Weight A by 70% and B by 30%. Their contributions sum to 50.90 percent."
+            },
+            {
+              "option": "28.1",
+              "text": "That swaps the weights. Weight A by 70% and B by 30%. Their contributions sum to 50.90 percent."
+            },
+            {
+              "option": "11",
+              "text": "That ignores A. Weight A by 70% and B by 30%. Their contributions sum to 50.90 percent."
+            }
+          ],
+          "right": "50.9. Weight A by 70% and B by 30%. Their contributions sum to 50.90 percent."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "A school wants to estimate support for the proposed science club. The school has two groups. Group A has 90% support and group B has 14%. Group A makes up 70% of students. Sample randomly within each group. A sample has 80% from A. Find expected sample support as a percent.",
+          "answer": "74.8",
+          "wrong": [
+            {
+              "option": "90",
+              "text": "That ignores B. Weight A by 80% and B by 20%. Their contributions sum to 74.80 percent."
+            },
+            {
+              "option": "29.2",
+              "text": "That swaps the weights. Weight A by 80% and B by 20%. Their contributions sum to 74.80 percent."
+            },
+            {
+              "option": "14",
+              "text": "That ignores A. Weight A by 80% and B by 20%. Their contributions sum to 74.80 percent."
+            }
+          ],
+          "right": "74.8. Weight A by 80% and B by 20%. Their contributions sum to 74.80 percent."
+        }
+      ]
+    }
+  ]
+}

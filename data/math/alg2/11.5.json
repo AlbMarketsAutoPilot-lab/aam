@@ -1,0 +1,185 @@
+{
+  "id": "alg2-11.5",
+  "number": "11.5",
+  "name": "Margin of Error",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Plan for a target margin",
+      "text": "For independent observations from a normal population with known standard deviation, divide that deviation by the square root of the sample size. This gives the standard error of the sample mean. Multiply the standard error by the supplied positive critical value to obtain the margin of error. Center the interval at the sample mean. The full width is twice the margin. For a target margin, divide the product of the critical value and population standard deviation by the target. Square that ratio and round up to a whole observation. Keep an exact whole result unchanged."
+    },
+    {
+      "heading": "Example 1: Read the limits",
+      "text": "An interval from 33 to 43 has width ten. Halve it for margin five. Add five to the lower limit for estimate 38.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Build the margin",
+      "text": "Population spread ten and sixteen observations give standard error 2.5. A critical value of two gives margin five.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Recover the multiplier",
+      "text": "An interval of width ten has margin five. Divide five by standard error 2.5 to recover critical value two.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Increase confidence",
+      "text": "Raising the multiplier from two to three scales the margin by 1.5. A margin of five therefore becomes 7.5.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Combine changes",
+      "text": "Quadrupling sample size halves the margin. Tripling the multiplier then gives three halves of the original margin.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Set a relative goal",
+      "text": "To divide the margin by five, multiply the square root of the count by five. That takes 25 times as many observations in total.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Find the minimum",
+      "text": "With spread ten, multiplier two and target three, square the ratio of twenty to three. The result is 400/9, just over 44. Use 45 observations. With only 44 the target would be exceeded.",
+      "kind": "example"
+    },
+    {
+      "heading": "Check your reasoning",
+      "text": "Keep the ratio exact until the last step. A required total includes the observations already collected.",
+      "kind": "check"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "A confidence interval for a population mean runs from 153 to 177. Find the margin of error.",
+          "answer": "12",
+          "wrong": [
+            {
+              "option": "24",
+              "text": "That is the full width. The midpoint is 165 and half the width is 12."
+            },
+            {
+              "option": "165",
+              "text": "That is the center. The midpoint is 165 and half the width is 12."
+            },
+            {
+              "option": "177",
+              "text": "That is the upper bound. The midpoint is 165 and half the width is 12."
+            }
+          ],
+          "right": "12. The midpoint is 165 and half the width is 12."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "An estimate of 145 has margin 27. Find the interval width.",
+          "answer": "54",
+          "wrong": [
+            {
+              "option": "27",
+              "text": "Include both sides. Each side contributes 27. Double it."
+            },
+            {
+              "option": "172",
+              "text": "That is an endpoint. Each side contributes 27. Double it."
+            },
+            {
+              "option": "118",
+              "text": "That is a lower limit. Each side contributes 27. Double it."
+            }
+          ],
+          "right": "54. Each side contributes 27. Double it."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "A random sample of 169 from a normal population has mean 117. The known population standard deviation is 104. Use critical value 3. Compute the margin of error.",
+          "answer": "24",
+          "wrong": [
+            {
+              "option": "8",
+              "text": "That skips the critical multiplier. Divide 104 by the square root of 169 to get standard error 8. Multiply by 3 for margin 24. The endpoints are 93 and 141."
+            },
+            {
+              "option": "48",
+              "text": "That is full width. Divide 104 by the square root of 169 to get standard error 8. Multiply by 3 for margin 24. The endpoints are 93 and 141."
+            },
+            {
+              "option": "312",
+              "text": "Account for sample size. Divide 104 by the square root of 169 to get standard error 8. Multiply by 3 for margin 24. The endpoints are 93 and 141."
+            }
+          ],
+          "right": "24. Divide 104 by the square root of 169 to get standard error 8. Multiply by 3 for margin 24. The endpoints are 93 and 141."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "A confidence interval for a population mean runs from 89 to 125. The standard error is 9. Recover the critical value.",
+          "answer": "2",
+          "wrong": [
+            {
+              "option": "162",
+              "text": "That multiplies instead of dividing. The midpoint is 107 and half the width is 18. Divide 18 by 9."
+            },
+            {
+              "option": "18",
+              "text": "Divide by standard error. The midpoint is 107 and half the width is 18. Divide 18 by 9."
+            },
+            {
+              "option": "4",
+              "text": "Halve the width first. The midpoint is 107 and half the width is 18. Divide 18 by 9."
+            }
+          ],
+          "right": "2. The midpoint is 107 and half the width is 18. Divide 18 by 9."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "A random sample of 169 from a normal population has mean 123. The known population standard deviation is 117. Use critical value 2. What margin results with four times as many observations?",
+          "answer": "9",
+          "wrong": [
+            {
+              "option": "36",
+              "text": "The sample size enters the denominator. Divide 117 by the square root of 169 to get standard error 9. Multiply by 2 for margin 18. The endpoints are 105 and 141. The square root doubles, halving the margin."
+            },
+            {
+              "option": "18",
+              "text": "The standard error changes. Divide 117 by the square root of 169 to get standard error 9. Multiply by 2 for margin 18. The endpoints are 105 and 141. The square root doubles, halving the margin."
+            },
+            {
+              "option": "4.5",
+              "text": "Use the square root of four. Divide 117 by the square root of 169 to get standard error 9. Multiply by 2 for margin 18. The endpoints are 105 and 141. The square root doubles, halving the margin."
+            }
+          ],
+          "right": "9. Divide 117 by the square root of 169 to get standard error 9. Multiply by 2 for margin 18. The endpoints are 105 and 141. The square root doubles, halving the margin."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "A random sample of 49 from a normal population has mean 125. The known population standard deviation is 28. Use critical value 3. Triple the critical value and quadruple the sample size. Find the new margin.",
+          "answer": "18",
+          "wrong": [
+            {
+              "option": "9",
+              "text": "Take the square root of the size factor. Divide 28 by the square root of 49 to get standard error 4. Multiply by 3 for margin 12. The endpoints are 113 and 137. Multiply by three and divide by two."
+            },
+            {
+              "option": "36",
+              "text": "That ignores sample growth. Divide 28 by the square root of 49 to get standard error 4. Multiply by 3 for margin 12. The endpoints are 113 and 137. Multiply by three and divide by two."
+            },
+            {
+              "option": "6",
+              "text": "That ignores the new critical value. Divide 28 by the square root of 49 to get standard error 4. Multiply by 3 for margin 12. The endpoints are 113 and 137. Multiply by three and divide by two."
+            }
+          ],
+          "right": "18. Divide 28 by the square root of 49 to get standard error 4. Multiply by 3 for margin 12. The endpoints are 113 and 137. Multiply by three and divide by two."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "id": "alg2-11.3.2",
+  "number": "11.3.2",
+  "name": "Standard deviation of a sample",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Estimate spread from a sample",
+      "text": "Start by finding the arithmetic mean. Subtract it from every observation to get signed deviations. They sum to zero, so their average cannot describe spread. Square them before adding. Divide this total by the appropriate divisor to obtain variance. Standard deviation is the nonnegative square root of variance. Estimating the mean from the observations leaves one less independent deviation than the sample size. Once the others are known, the last must balance their sum. Divide by the count minus one to estimate population variance. Adding the same constant to every entry moves the mean along with the data. Deviations stay unchanged. Multiplication scales standard deviation by the absolute value of the multiplier and variance by its square."
+    },
+    {
+      "heading": "Example 1: Count independent deviations",
+      "text": "Five observations give four degrees of freedom. Use four for sample variance and five for population variance on this same list.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Find the mean",
+      "text": "For sample values 9, 11 and 13 the mean is 11. The deviations are −2, zero and 2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Compute sample spread",
+      "text": "Squares four, zero and four total eight. Divide by two for variance four. The square root gives standard deviation two.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Transform observations",
+      "text": "Subtract six from every observation. Spread stays two. Multiplying the resulting values by seven gives standard deviation fourteen.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Recover a total",
+      "text": "A sample of five with standard deviation two has variance four. Multiplying by four degrees of freedom gives a total of sixteen. Adding an observation at the mean leaves the center and total fixed. The new divisor is five, so variance becomes 3.2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Compare divisors",
+      "text": "Dividing sixteen by five instead gives population variance 3.2. Sample variance is larger by 0.8. Keep exact values until the final rounding step.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Fill two gaps",
+      "text": "Five observations have known squared contributions totaling eight. The remaining deviations are −2 and 2. Add both squares to get sixteen. Divide by four and take the square root to get two. If just one deviation is missing, take the opposite of the sum of the others before squaring.",
+      "kind": "example"
+    },
+    {
+      "heading": "Check your reasoning",
+      "text": "Check that each squared term is nonnegative. A pair of opposite deviations adds to zero before squaring but contributes twice the same square afterward.",
+      "kind": "check"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "A sample has 13 observations. What divisor gives its variance?",
+          "answer": "12",
+          "wrong": [
+            {
+              "option": "13",
+              "text": "That uses the other variance rule. Use the count minus one, giving 12."
+            },
+            {
+              "option": "26",
+              "text": "Squaring deviations does not double the count. Use the count minus one, giving 12."
+            },
+            {
+              "option": "14",
+              "text": "Adding one invents an observation. Use the count minus one, giving 12."
+            }
+          ],
+          "right": "12. Use the count minus one, giving 12."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "In a sample, the known deviations sum to 28. One deviation is missing. Find its squared contribution.",
+          "answer": "784",
+          "wrong": [
+            {
+              "option": "−28",
+              "text": "That is the signed deviation. All deviations sum to zero, so the missing one is −28. Square it to obtain 784."
+            },
+            {
+              "option": "28",
+              "text": "Square the magnitude. All deviations sum to zero, so the missing one is −28. Square it to obtain 784."
+            },
+            {
+              "option": "−784",
+              "text": "A square cannot be negative. All deviations sum to zero, so the missing one is −28. Square it to obtain 784."
+            }
+          ],
+          "right": "784. All deviations sum to zero, so the missing one is −28. Square it to obtain 784."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "A sample of 32 has squared deviations from its mean totaling 3,751. Find the standard deviation.",
+          "answer": "11",
+          "wrong": [
+            {
+              "option": "31",
+              "text": "That is the divisor. Divide 3,751 by 31 because one degree of freedom is lost when estimating the mean. The variance is 121 and its square root is 11."
+            },
+            {
+              "option": "3,751",
+              "text": "That is the undivided total. Divide 3,751 by 31 because one degree of freedom is lost when estimating the mean. The variance is 121 and its square root is 11."
+            },
+            {
+              "option": "121",
+              "text": "Take the square root of the variance. Divide 3,751 by 31 because one degree of freedom is lost when estimating the mean. The variance is 121 and its square root is 11."
+            }
+          ],
+          "right": "11. Divide 3,751 by 31 because one degree of freedom is lost when estimating the mean. The variance is 121 and its square root is 11."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "The sample values are 41, 52, 63. Compute the standard deviation.",
+          "answer": "11",
+          "wrong": [
+            {
+              "option": "22",
+              "text": "That uses the range. The mean is 52. Each nonzero deviation has magnitude 11. Divide the sum of squares by 2 to get 121, then take its square root."
+            },
+            {
+              "option": "121",
+              "text": "That stops at variance. The mean is 52. Each nonzero deviation has magnitude 11. Divide the sum of squares by 2 to get 121, then take its square root."
+            },
+            {
+              "option": "52",
+              "text": "That measures center. The mean is 52. Each nonzero deviation has magnitude 11. Divide the sum of squares by 2 to get 121, then take its square root."
+            }
+          ],
+          "right": "11. The mean is 52. Each nonzero deviation has magnitude 11. Divide the sum of squares by 2 to get 121, then take its square root."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "A sample of 29 has variance 81. Add one observation equal to the old mean. Find the new variance to the nearest hundredth.",
+          "answer": "78.21",
+          "wrong": [
+            {
+              "option": "81",
+              "text": "The divisor changed even though the sum did not. The mean stays fixed and the new squared deviation is zero. The old sum of squares is 2,268. The divisor rises to 29. Divide before rounding."
+            },
+            {
+              "option": "75.6",
+              "text": "Use one less than the new count. The mean stays fixed and the new squared deviation is zero. The old sum of squares is 2,268. The divisor rises to 29. Divide before rounding."
+            },
+            {
+              "option": "82",
+              "text": "Adding a value does not add one to variance. The mean stays fixed and the new squared deviation is zero. The old sum of squares is 2,268. The divisor rises to 29. Divide before rounding."
+            }
+          ],
+          "right": "78.21. The mean stays fixed and the new squared deviation is zero. The old sum of squares is 2,268. The divisor rises to 29. Divide before rounding."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "A sample of 29 has standard deviation 4. Recover the sum of squared deviations.",
+          "answer": "448",
+          "wrong": [
+            {
+              "option": "16",
+              "text": "That gives only variance. Square 4 and multiply by the divisor 28."
+            },
+            {
+              "option": "112",
+              "text": "Square the spread first. Square 4 and multiply by the divisor 28."
+            },
+            {
+              "option": "464",
+              "text": "That switches variance conventions. Square 4 and multiply by the divisor 28."
+            }
+          ],
+          "right": "448. Square 4 and multiply by the divisor 28."
+        }
+      ]
+    }
+  ]
+}
