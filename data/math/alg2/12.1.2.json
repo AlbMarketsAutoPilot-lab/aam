@@ -1,0 +1,185 @@
+{
+  "id": "alg2-12.1.2",
+  "number": "12.1.2",
+  "name": "Identify independent events",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Does one event affect the other?",
+      "text": "Two events are independent when learning that one happened leaves the chance of the other unchanged. For numerical evidence, multiply the individual probabilities. Independence holds exactly when this product equals the probability of both events together. If you have counts from equally likely outcomes, multiply the two event counts and divide by the total to predict the overlap under independence. Compare that prediction with the reported overlap."
+    },
+    {
+      "heading": "Example 1",
+      "text": "Draw from four white and three black stones. Return the stone and mix. After white, four of seven stones are still white. The two color results are independent.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2",
+      "text": "Keep that white stone instead. Three of six remaining stones are white. The change from four sevenths to one half shows dependence.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3",
+      "text": "Two disjoint events cannot happen together. If their chances are 1/7 and 2/7, their overlap is zero while their product is 2/49. They are dependent.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4",
+      "text": "Among 80 outcomes, 20 show a dot and 44 show a line. A quarter of 44 gives 11 predicted shared outcomes. Exactly 11 confirms independence.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5",
+      "text": "With the same totals, 14 shared outcomes exceed the prediction by three. The events occur together more frequently than independence predicts.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6",
+      "text": "If 60 of those 80 outcomes lack a dot, subtract from 80 before multiplying. The dot count is still 20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7",
+      "text": "Suppose the chance of missing a star is 8/11 and the chance of missing a ring is 5/7. The positive chances are 3/11 and 2/7. Independence would require an overlap of 6/77.",
+      "kind": "example"
+    },
+    {
+      "heading": "Check your reasoning",
+      "text": "Identify which event each fraction describes. Replace a negative description with its complement before testing the positive events.",
+      "kind": "check"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Draw twice from 3 blue and 14 gold tiles. Return the first tile before mixing again. Are the two color results independent? Give the chance of blue on the second draw after blue on the first.",
+          "answer": "Independent, 3/17",
+          "wrong": [
+            {
+              "option": "Dependent, 1/8",
+              "text": "That removes the first item from both counts. After the first draw, 3 of 17 are blue. The chance stays the same."
+            },
+            {
+              "option": "Dependent, 2/17",
+              "text": "That changes only the favorable count. After the first draw, 3 of 17 are blue. The chance stays the same."
+            },
+            {
+              "option": "Dependent, 3/16",
+              "text": "That reduces only the total. After the first draw, 3 of 17 are blue. The chance stays the same."
+            }
+          ],
+          "right": "Independent, 3/17. After the first draw, 3 of 17 are blue. The chance stays the same."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "A bag has 5 blue and 9 gold beads. Pick a bead, put it back, mix and pick again. Are the two color results independent? Give the chance of gold on the second draw after gold on the first.",
+          "answer": "Independent, 9/14",
+          "wrong": [
+            {
+              "option": "Dependent, 8/13",
+              "text": "That removes the first item from both counts. After the first draw, 9 of 14 are gold. The chance stays the same."
+            },
+            {
+              "option": "Dependent, 9/13",
+              "text": "That reduces only the total. After the first draw, 9 of 14 are gold. The chance stays the same."
+            },
+            {
+              "option": "Dependent, 4/7",
+              "text": "That changes only the favorable count. After the first draw, 9 of 14 are gold. The chance stays the same."
+            }
+          ],
+          "right": "Independent, 9/14. After the first draw, 9 of 14 are gold. The chance stays the same."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "P(A) is 3/8 and P(B) is 2/7. Which P(A and B) would make the events independent?",
+          "answer": "3/28",
+          "wrong": [
+            {
+              "option": "2/7",
+              "text": "That uses B alone. Use complements where needed. Multiply 3/8 by 2/7 for independent events. The result is 3/28."
+            },
+            {
+              "option": "31/56",
+              "text": "That gives the union. Use complements where needed. Multiply 3/8 by 2/7 for independent events. The result is 3/28."
+            },
+            {
+              "option": "3/8",
+              "text": "That uses A alone. Use complements where needed. Multiply 3/8 by 2/7 for independent events. The result is 3/28."
+            }
+          ],
+          "right": "3/28. Use complements where needed. Multiply 3/8 by 2/7 for independent events. The result is 3/28."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Among 165 equally likely results, A occurs in 66, B occurs in 120, and both occur in 49. Compare the observed overlap with what independence predicts.",
+          "answer": "Dependent, more overlap",
+          "wrong": [
+            {
+              "option": "Independent",
+              "text": "Check for exact equality. Independence predicts 66 times 120 divided by 165, or 48 shared outcomes. Compare 49 with 48."
+            },
+            {
+              "option": "Mutually exclusive",
+              "text": "The events do share outcomes. Independence predicts 66 times 120 divided by 165, or 48 shared outcomes. Compare 49 with 48."
+            },
+            {
+              "option": "Dependent, less overlap",
+              "text": "That requires a smaller observed count. Independence predicts 66 times 120 divided by 165, or 48 shared outcomes. Compare 49 with 48."
+            }
+          ],
+          "right": "Dependent, more overlap. Independence predicts 66 times 120 divided by 165, or 48 shared outcomes. Compare 49 with 48."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Among 231 equally likely results, A fails in 154, B occurs in 84, and both occur in 28. Compare the observed overlap with what independence predicts.",
+          "answer": "Independent",
+          "wrong": [
+            {
+              "option": "Dependent, more overlap",
+              "text": "That requires a larger observed count. Independence predicts 77 times 84 divided by 231, or 28 shared outcomes. Compare 28 with 28."
+            },
+            {
+              "option": "Mutually exclusive",
+              "text": "The events do share outcomes. Independence predicts 77 times 84 divided by 231, or 28 shared outcomes. Compare 28 with 28."
+            },
+            {
+              "option": "Dependent, less overlap",
+              "text": "That requires a smaller observed count. Independence predicts 77 times 84 divided by 231, or 28 shared outcomes. Compare 28 with 28."
+            }
+          ],
+          "right": "Independent. Independence predicts 77 times 84 divided by 231, or 28 shared outcomes. Compare 28 with 28."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "P(A) is 1/4 and P(not B) is 1/2. Which P(A and B) would make the events independent?",
+          "answer": "1/8",
+          "wrong": [
+            {
+              "option": "7/8",
+              "text": "That gives the complement of the overlap. Use complements where needed. Multiply 1/4 by 1/2 for independent events. The result is 1/8."
+            },
+            {
+              "option": "1/2",
+              "text": "That uses B alone. Use complements where needed. Multiply 1/4 by 1/2 for independent events. The result is 1/8."
+            },
+            {
+              "option": "5/8",
+              "text": "That gives the union. Use complements where needed. Multiply 1/4 by 1/2 for independent events. The result is 1/8."
+            }
+          ],
+          "right": "1/8. Use complements where needed. Multiply 1/4 by 1/2 for independent events. The result is 1/8."
+        }
+      ]
+    }
+  ]
+}

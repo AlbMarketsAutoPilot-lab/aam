@@ -1,0 +1,185 @@
+{
+  "id": "alg2-12.6",
+  "number": "12.6",
+  "name": "Probability and Decision Making",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Make a decision under uncertainty",
+      "text": "A decision needs a clear goal. You might want the best chance of reaching a target, the least risk of scoring zero or the largest expected score. First remove any plan that breaks a required condition. Then compare the eligible plans using the stated goal. For a plan with several stages, multiply the chance of starting a path by the conditional chance of completing it. Include the score from every possible finish when finding the mean."
+    },
+    {
+      "heading": "Example 1",
+      "text": "Plan Oak scores forty on three of twelve paths. Plan Pine scores ten on nine of twelve. Other scores are zero. To reach ten, Pine offers nine chances against three.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2",
+      "text": "Raise the target to thirty. Only Oak can reach it. Pine’s frequent smaller scores no longer count as successes.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3",
+      "text": "Oak has nine zero paths and Pine has three. A maximum zero risk of one third allows at most four of twelve, leaving only Pine.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4",
+      "text": "Oak averages ten while Pine averages 15/2. With no risk limit, Oak maximizes the expected score even though it succeeds less often.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5",
+      "text": "A new plan reaches a final half the time and wins one third of those finals. Its overall success chance is 1/6. A reward of 72 gives mean twelve.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6",
+      "text": "A rival reaches the final three quarters of the time and wins half of those. Its success rate is 3/8, higher by 5/24. A reward of 24 gives mean nine.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7",
+      "text": "Require at least a quarter chance of success. Multiply the two stages for each plan to get 1/6 and 3/8. The first plan misses the cutoff despite its mean of twelve. Choose the rival with mean nine.",
+      "kind": "example"
+    },
+    {
+      "heading": "Check your reasoning",
+      "text": "A plan exactly at a minimum qualifies. If every plan fails, report that none qualifies. Equal eligible means give a tie when the goal is expected score.",
+      "kind": "check"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Plan A scores 25 on 6 of 20 equally likely paths. Plan B scores 11 on 13 of 20. All other paths score zero. Which plan is more likely to reach 11?",
+          "answer": "Plan B",
+          "wrong": [
+            {
+              "option": "Both tie",
+              "text": "A tie requires equal performance under the rule. Both prizes reach 11. Compare 6 and 13 winning paths."
+            },
+            {
+              "option": "Plan A",
+              "text": "A has the bigger prize. Check the stated goal. Both prizes reach 11. Compare 6 and 13 winning paths."
+            },
+            {
+              "option": "Neither qualifies",
+              "text": "At least one plan meets the goal. Both prizes reach 11. Compare 6 and 13 winning paths."
+            }
+          ],
+          "right": "Plan B. Both prizes reach 11. Compare 6 and 13 winning paths."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Plan A scores 31 on 7 of 20 equally likely paths. Plan B scores 12 on 11 of 20. All other paths score zero. Which plan is more likely to reach 13?",
+          "answer": "Plan A",
+          "wrong": [
+            {
+              "option": "Plan B",
+              "text": "B wins more often. Check the stated goal. Only 31 clears 12."
+            },
+            {
+              "option": "Both tie",
+              "text": "A tie requires equal performance under the rule. Only 31 clears 12."
+            },
+            {
+              "option": "Neither qualifies",
+              "text": "At least one plan meets the goal. Only 31 clears 12."
+            }
+          ],
+          "right": "Plan A. Only 31 clears 12."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Plan A scores 24 on 4 of 20 equally likely paths. Plan B scores 13 on 12 of 20. All other paths score zero. Which plan has the higher mean?",
+          "answer": "Plan B",
+          "wrong": [
+            {
+              "option": "Plan A",
+              "text": "A has the bigger prize. Check the stated goal. The weighted means are 24/5 and 39/5."
+            },
+            {
+              "option": "Neither qualifies",
+              "text": "At least one plan meets the goal. The weighted means are 24/5 and 39/5."
+            },
+            {
+              "option": "Both tie",
+              "text": "A tie requires equal performance under the rule. The weighted means are 24/5 and 39/5."
+            }
+          ],
+          "right": "Plan B. The weighted means are 24/5 and 39/5."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Plan A scores 34 on 5 of 20 equally likely paths. Plan B scores 14 on 11 of 20. All other paths score zero. Which plan maximizes the mean if a score of at least 34 must be possible?",
+          "answer": "Plan A",
+          "wrong": [
+            {
+              "option": "Plan B",
+              "text": "B wins more often. Check the stated goal. B stops at 14, below 34. Only A qualifies."
+            },
+            {
+              "option": "Neither qualifies",
+              "text": "At least one plan meets the goal. B stops at 14, below 34. Only A qualifies."
+            },
+            {
+              "option": "Both tie",
+              "text": "A tie requires equal performance under the rule. B stops at 14, below 34. Only A qualifies."
+            }
+          ],
+          "right": "Plan A. B stops at 14, below 34. Only A qualifies."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "A reaches a final with chance 5/20 and then succeeds with chance 8/10. B reaches it with chance 16/20 and then succeeds with chance 3/10. Success scores 23 for A or 15 for B. All other paths score zero. How much higher is B’s success probability than A’s?",
+          "answer": "1/25",
+          "wrong": [
+            {
+              "option": "11/20",
+              "text": "That compares qualification alone. Multiply the two stage probabilities for each plan. A succeeds on 40 and B on 48 out of 200 paths. Subtract the smaller count from the larger. The result is 1/25."
+            },
+            {
+              "option": "1/5",
+              "text": "That gives A alone. Multiply the two stage probabilities for each plan. A succeeds on 40 and B on 48 out of 200 paths. Subtract the smaller count from the larger. The result is 1/25."
+            },
+            {
+              "option": "6/25",
+              "text": "That gives B alone. Multiply the two stage probabilities for each plan. A succeeds on 40 and B on 48 out of 200 paths. Subtract the smaller count from the larger. The result is 1/25."
+            }
+          ],
+          "right": "1/25. Multiply the two stage probabilities for each plan. A succeeds on 40 and B on 48 out of 200 paths. Subtract the smaller count from the larger. The result is 1/25."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "A reaches a final with chance 6/20 and then succeeds with chance 6/10. B reaches it with chance 14/20 and then succeeds with chance 6/10. Success scores 28 for A or 9 for B. All other paths score zero. Find the expected score for A.",
+          "answer": "126/25",
+          "wrong": [
+            {
+              "option": "441/50",
+              "text": "That adds both expected scores. Multiply the two stage probabilities for each plan. A succeeds on 36 and B on 84 out of 200 paths. Weight the scores to get 126/25 and 189/50. Use A. The result is 126/25."
+            },
+            {
+              "option": "42/5",
+              "text": "That awards A for reaching the final. Multiply the two stage probabilities for each plan. A succeeds on 36 and B on 84 out of 200 paths. Weight the scores to get 126/25 and 189/50. Use A. The result is 126/25."
+            },
+            {
+              "option": "84/5",
+              "text": "That assumes A reaches every final. Multiply the two stage probabilities for each plan. A succeeds on 36 and B on 84 out of 200 paths. Weight the scores to get 126/25 and 189/50. Use A. The result is 126/25."
+            }
+          ],
+          "right": "126/25. Multiply the two stage probabilities for each plan. A succeeds on 36 and B on 84 out of 200 paths. Weight the scores to get 126/25 and 189/50. Use A. The result is 126/25."
+        }
+      ]
+    }
+  ]
+}

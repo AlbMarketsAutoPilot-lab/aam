@@ -1,0 +1,185 @@
+{
+  "id": "alg2-12.3.1",
+  "number": "12.3.1",
+  "name": "Counting principle",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Count choices in stages",
+      "text": "Think of a tree with one branch for every choice. When every branch reaches the same number of next choices, multiply the counts along the stages. If some first choices lead to different numbers of possibilities, work on each group separately. Add the resulting counts when the groups cannot overlap. A useful reverse strategy is to count everything and subtract the cases that break the rule."
+    },
+    {
+      "heading": "Example 1",
+      "text": "Four paper colors and eight stamps give eight branches for each color. Multiplying gives 32 decorated sheets.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2",
+      "text": "Add three border styles. Each of those 32 sheets can now appear in three forms, giving 96 designs.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3",
+      "text": "If four colors give 52 color and stamp pairs, divide 52 by four. Each color must have thirteen stamp choices.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4",
+      "text": "Two letter positions with four choices each followed by a shape from eight give 128 strings with repeats. For different letters the second position has three choices, leaving 96 strings.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5",
+      "text": "With four colors on three stripes, ban adjacent matches only. There are four choices, then three, then three again. The first color may return. This gives 36 flags.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6",
+      "text": "Either a letter or a shape may come first in a pair. With four letters and eight shapes, each order gives 32 possibilities. The two orders give 64 in all.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7",
+      "text": "Build a three-place code from four symbols with repeats. Require at least one circle. There are 64 unrestricted strings. Without a circle each position has three choices, producing 27 forbidden strings. Subtract to leave 37.",
+      "kind": "example"
+    },
+    {
+      "heading": "Check your reasoning",
+      "text": "Ask whether changing the order changes the outcome. A forbidden pair can eliminate several designs if there is still another choice to make.",
+      "kind": "check"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "A badge has 8 shapes and 5 colors. Choose one of each. How many badges are possible?",
+          "answer": "40",
+          "wrong": [
+            {
+              "option": "35",
+              "text": "That leaves out one first choice. Multiply the available choices in order, 8 × 5. The result is 40."
+            },
+            {
+              "option": "32",
+              "text": "That removes one choice at the second stage. Multiply the available choices in order, 8 × 5. The result is 40."
+            },
+            {
+              "option": "13",
+              "text": "That adds the choices. Multiply the available choices in order, 8 × 5. The result is 40."
+            }
+          ],
+          "right": "40. Multiply the available choices in order, 8 × 5. The result is 40."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "A menu offers 8 starters, 3 mains and 4 sides. How many meals use one of each?",
+          "answer": "96",
+          "wrong": [
+            {
+              "option": "24",
+              "text": "That stops before choosing a side. Multiply the available choices in order, 8 × 3 × 4. The result is 96."
+            },
+            {
+              "option": "84",
+              "text": "That leaves out one first choice. Multiply the available choices in order, 8 × 3 × 4. The result is 96."
+            },
+            {
+              "option": "256",
+              "text": "That repeats the first count at the second stage. Multiply the available choices in order, 8 × 3 × 4. The result is 96."
+            }
+          ],
+          "right": "96. Multiply the available choices in order, 8 × 3 × 4. The result is 96."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "A code uses three different symbols from a set of 5. How many codes are possible?",
+          "answer": "60",
+          "wrong": [
+            {
+              "option": "25",
+              "text": "That fills only two unrestricted positions. Multiply the available choices in order, 5 × 4 × 3. The result is 60."
+            },
+            {
+              "option": "125",
+              "text": "That allows every repeat. Multiply the available choices in order, 5 × 4 × 3. The result is 60."
+            },
+            {
+              "option": "20",
+              "text": "That fills only two different positions. Multiply the available choices in order, 5 × 4 × 3. The result is 60."
+            }
+          ],
+          "right": "60. Multiply the available choices in order, 5 × 4 × 3. The result is 60."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "A flag uses 9 colors for three stripes. Adjacent colors must differ. How many flags are possible?",
+          "answer": "576",
+          "wrong": [
+            {
+              "option": "72",
+              "text": "That fills only two different positions. Multiply the available choices in order, 9 × 8 × 8. The first color can return in the last stripe. The result is 576."
+            },
+            {
+              "option": "729",
+              "text": "That allows every repeat. Multiply the available choices in order, 9 × 8 × 8. The first color can return in the last stripe. The result is 576."
+            },
+            {
+              "option": "81",
+              "text": "That fills only two unrestricted positions. Multiply the available choices in order, 9 × 8 × 8. The first color can return in the last stripe. The result is 576."
+            }
+          ],
+          "right": "576. Multiply the available choices in order, 9 × 8 × 8. The first color can return in the last stripe. The result is 576."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "A code uses one of 8 letters and one of 7 digits in either order. How many codes are possible?",
+          "answer": "112",
+          "wrong": [
+            {
+              "option": "58",
+              "text": "That adds the orders to the pair count. There are 56 pairs for each of two orders. The result is 112."
+            },
+            {
+              "option": "15",
+              "text": "That adds the two pools. There are 56 pairs for each of two orders. The result is 112."
+            },
+            {
+              "option": "30",
+              "text": "That adds choices inside each order. There are 56 pairs for each of two orders. The result is 112."
+            }
+          ],
+          "right": "112. There are 56 pairs for each of two orders. The result is 112."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Pick one of 7 covers. Each of 4 special covers has 5 patterns and each other cover has 9 patterns. How many designs are possible?",
+          "answer": "47",
+          "wrong": [
+            {
+              "option": "35",
+              "text": "That treats all covers as special. Add 20 special designs to 27 ordinary designs. The result is 47."
+            },
+            {
+              "option": "20",
+              "text": "That counts special covers only. Add 20 special designs to 27 ordinary designs. The result is 47."
+            },
+            {
+              "option": "27",
+              "text": "That counts ordinary covers only. Add 20 special designs to 27 ordinary designs. The result is 47."
+            }
+          ],
+          "right": "47. Add 20 special designs to 27 ordinary designs. The result is 47."
+        }
+      ]
+    }
+  ]
+}

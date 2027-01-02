@@ -1,0 +1,185 @@
+{
+  "id": "alg2-12.1.3",
+  "number": "12.1.3",
+  "name": "Probability of independent and dependent events",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Follow a sequence",
+      "text": "Multiply chances along a single path. Each factor describes what is available after all earlier steps on that path. With replacement, return the object and mix thoroughly so that the original chances apply again. Without replacement, reduce the total after every draw and reduce the count of the color drawn. To combine orders that cannot happen together, add their probabilities. A complement can save work when many orders qualify."
+    },
+    {
+      "heading": "Example 1",
+      "text": "Use three silver and four bronze chips. Two silvers with replacement have chance 3/7 times 3/7, or 9/49.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2",
+      "text": "For silver then bronze with replacement, use 3/7 followed by 4/7. That gives 12/49 for this specific order.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3",
+      "text": "Without replacement, two silvers have chance 3/7 times 2/6. Cancel common factors to get 1/7.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4",
+      "text": "For bronze then silver without replacement, all three silvers remain after bronze. Multiply 4/7 by 3/6 to get 2/7.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5",
+      "text": "One of each also allows silver then bronze. That path has probability 2/7 as well. The orders together give 4/7.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6",
+      "text": "Three bronze chips without replacement have probability 4/7 times 3/6 times 2/5, or 4/35. At least one silver has the remaining probability of 31/35.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7",
+      "text": "Exactly two silvers in three draws allow the bronze chip to come first, second or last. Silver, silver, bronze gives 3/7 times 2/6 times 4/5, or 4/35. Each order has the same factors in its numerator. Add three copies for 12/35.",
+      "kind": "example"
+    },
+    {
+      "heading": "Check your reasoning",
+      "text": "Read the order twice. A named sequence needs one path, while a color count can include several different paths.",
+      "kind": "check"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Mix 8 red and 14 blue tokens. Draw two at random with replacement. Find the probability of two red.",
+          "answer": "16/121",
+          "wrong": [
+            {
+              "option": "28/121",
+              "text": "That counts one particular mixed order. There are 484 ordered outcomes because the pool resets. Count 8 red choices on both draws. The result is 16/121."
+            },
+            {
+              "option": "56/121",
+              "text": "That counts every order with one blue. There are 484 ordered outcomes because the pool resets. Count 8 red choices on both draws. The result is 16/121."
+            },
+            {
+              "option": "105/121",
+              "text": "That gives the opposite event. There are 484 ordered outcomes because the pool resets. Count 8 red choices on both draws. The result is 16/121."
+            }
+          ],
+          "right": "16/121. There are 484 ordered outcomes because the pool resets. Count 8 red choices on both draws. The result is 16/121."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Mix 6 red and 15 blue tokens. Draw two at random with replacement. Find the probability of red then blue.",
+          "answer": "10/49",
+          "wrong": [
+            {
+              "option": "39/49",
+              "text": "That gives the opposite event. There are 441 ordered outcomes because the pool resets. Count 6 red choices followed by 15 blue choices. The result is 10/49."
+            },
+            {
+              "option": "20/49",
+              "text": "That counts every order with one blue. There are 441 ordered outcomes because the pool resets. Count 6 red choices followed by 15 blue choices. The result is 10/49."
+            },
+            {
+              "option": "4/49",
+              "text": "That counts only all-red outcomes. There are 441 ordered outcomes because the pool resets. Count 6 red choices followed by 15 blue choices. The result is 10/49."
+            }
+          ],
+          "right": "10/49. There are 441 ordered outcomes because the pool resets. Count 6 red choices followed by 15 blue choices. The result is 10/49."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Mix 5 red and 13 blue tokens. Draw two at random without replacement. Find the probability of two red.",
+          "answer": "10/153",
+          "wrong": [
+            {
+              "option": "5/18",
+              "text": "That considers just the first draw being red. There are 306 ordered outcomes because the pool shrinks each time. Count 5 then 4 red choices. The result is 10/153."
+            },
+            {
+              "option": "65/153",
+              "text": "That counts every order with one blue. There are 306 ordered outcomes because the pool shrinks each time. Count 5 then 4 red choices. The result is 10/153."
+            },
+            {
+              "option": "65/306",
+              "text": "That counts one particular mixed order. There are 306 ordered outcomes because the pool shrinks each time. Count 5 then 4 red choices. The result is 10/153."
+            }
+          ],
+          "right": "10/153. There are 306 ordered outcomes because the pool shrinks each time. Count 5 then 4 red choices. The result is 10/153."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Mix 10 red and 19 blue tokens. Draw two at random without replacement. Find the probability of blue then red.",
+          "answer": "95/406",
+          "wrong": [
+            {
+              "option": "95/203",
+              "text": "That counts every order with one blue. There are 812 ordered outcomes because the pool shrinks each time. Count 19 blue choices followed by 10 red choices. The result is 95/406."
+            },
+            {
+              "option": "45/406",
+              "text": "That counts only all-red outcomes. There are 812 ordered outcomes because the pool shrinks each time. Count 19 blue choices followed by 10 red choices. The result is 95/406."
+            },
+            {
+              "option": "19/29",
+              "text": "That considers only a blue first draw. There are 812 ordered outcomes because the pool shrinks each time. Count 19 blue choices followed by 10 red choices. The result is 95/406."
+            }
+          ],
+          "right": "95/406. There are 812 ordered outcomes because the pool shrinks each time. Count 19 blue choices followed by 10 red choices. The result is 95/406."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Mix 10 red and 12 blue tokens. Draw three at random without replacement. Find the probability of red, blue, red in order.",
+          "answer": "9/77",
+          "wrong": [
+            {
+              "option": "6/11",
+              "text": "That considers only a blue first draw. There are 9,240 ordered outcomes because the pool shrinks each time. Count 10 then 12 then 9 choices. The result is 9/77."
+            },
+            {
+              "option": "5/11",
+              "text": "That considers just the first draw being red. There are 9,240 ordered outcomes because the pool shrinks each time. Count 10 then 12 then 9 choices. The result is 9/77."
+            },
+            {
+              "option": "27/77",
+              "text": "That counts every order with one blue. There are 9,240 ordered outcomes because the pool shrinks each time. Count 10 then 12 then 9 choices. The result is 9/77."
+            }
+          ],
+          "right": "9/77. There are 9,240 ordered outcomes because the pool shrinks each time. Count 10 then 12 then 9 choices. The result is 9/77."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Mix 8 red and 12 blue tokens. Draw three at random without replacement. Find the probability of all red.",
+          "answer": "14/285",
+          "wrong": [
+            {
+              "option": "3/5",
+              "text": "That considers only a blue first draw. There are 6,840 ordered outcomes because the pool shrinks each time. Count 8, 7 and 6 choices in turn. The result is 14/285."
+            },
+            {
+              "option": "28/95",
+              "text": "That counts every order with one blue. There are 6,840 ordered outcomes because the pool shrinks each time. Count 8, 7 and 6 choices in turn. The result is 14/285."
+            },
+            {
+              "option": "28/285",
+              "text": "That counts one particular mixed order. There are 6,840 ordered outcomes because the pool shrinks each time. Count 8, 7 and 6 choices in turn. The result is 14/285."
+            }
+          ],
+          "right": "14/285. There are 6,840 ordered outcomes because the pool shrinks each time. Count 8, 7 and 6 choices in turn. The result is 14/285."
+        }
+      ]
+    }
+  ]
+}

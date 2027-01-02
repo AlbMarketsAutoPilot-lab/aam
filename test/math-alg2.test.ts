@@ -23,6 +23,7 @@ import { checkT8 } from "./alg2/check08";
 import { checkT9 } from "./alg2/check09";
 import { checkT10 } from "./alg2/check10";
 import { checkT11 } from "./alg2/check11";
+import { checkT12 } from "./alg2/check12";
 
 /** the extra hard questions, by Topic: test/alg2/extraNN.ts */
 const EXTRA = Object.fromEntries(Object.entries(import.meta.glob<{ X: Checks }>("./alg2/extra*.ts", { eager: true })).map(([f, m]) => [String(Number(/extra(\d+)/.exec(f)![1])), m.X])) as Record<string, Checks | undefined>;
@@ -48,6 +49,7 @@ function checkA2(q: Question, id: string): boolean {
   if (id.startsWith("alg2-9.")) return checkT9(q, id.slice(5));
   if (id.startsWith("alg2-10.")) return checkT10(q, id.slice(5).replace("/us",""));
   if (id.startsWith("alg2-11.")) return checkT11(q, id.slice(5));
+  if (id.startsWith("alg2-12.")) return checkT12(q, id.slice(5));
   return false;
 }
 

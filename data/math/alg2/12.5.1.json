@@ -1,0 +1,185 @@
+{
+  "id": "alg2-12.5.1",
+  "number": "12.5.1",
+  "name": "Expected values of random variables",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Find a long-run mean",
+      "text": "Expected value is a weighted mean. Multiply each possible value by its probability and add the products. A loss contributes a negative term. If outcomes are equally likely, you can instead add all their values and divide by their count. The result describes the average over many repetitions. It can lie between possible scores. To find an expected total, add the expected values of the individual plays."
+    },
+    {
+      "heading": "Example 1",
+      "text": "A draw scores two on one of six equally likely cards and eight on the rest. The total is 42 across six cards, giving a mean of seven.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2",
+      "text": "Four such draws have expected total 28. Even if no draw scores seven, the long-run mean can still be seven.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3",
+      "text": "Replace the first score with a loss of four. Subtract four from forty and divide by six. The new mean is six.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4",
+      "text": "A different variable takes two, eight and fourteen. The outer chances are 1/6 and 1/2, leaving 1/3 for eight. The weighted contributions sum to ten.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5",
+      "text": "Double every value and add four. Doubling changes the mean to twenty. Adding four to every outcome raises the mean to 24.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6",
+      "text": "Restrict the original distribution to values above two. Of five remaining shares, two give eight and three give fourteen. Divide their total of 58 by five to get 58/5.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7",
+      "text": "A variable has mean eleven across six equal shares. Two shares give three, one gives nine and three give an unknown high score. The total must be 66. Remove six and nine to leave 51. Each high score is seventeen.",
+      "kind": "example"
+    },
+    {
+      "heading": "Check your reasoning",
+      "text": "Check that your mean lies between the lowest and highest eligible scores. When the group changes, divide by the probability or size of that group.",
+      "kind": "check"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "X is 8 with probability 2/20 and 17 otherwise. Find E(X).",
+          "answer": "161/10",
+          "wrong": [
+            {
+              "option": "17",
+              "text": "That always takes the high outcome. Weight 8 by 2 and 17 by 18. Divide the sum 322 by 20. The result is 161/10."
+            },
+            {
+              "option": "25/2",
+              "text": "That assumes equal chances. Weight 8 by 2 and 17 by 18. Divide the sum 322 by 20. The result is 161/10."
+            },
+            {
+              "option": "153/10",
+              "text": "That omits the smaller contribution. Weight 8 by 2 and 17 by 18. Divide the sum 322 by 20. The result is 161/10."
+            }
+          ],
+          "right": "161/10. Weight 8 by 2 and 17 by 18. Divide the sum 322 by 20. The result is 161/10."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "A variable takes 4 on 5 of 20 equal outcomes and 17 on the others. Find its expected total over five plays.",
+          "answer": "275/4",
+          "wrong": [
+            {
+              "option": "255/4",
+              "text": "That omits the smaller contribution. Weight 4 by 5 and 17 by 15. Divide the sum 275 by 20 and multiply by five. The result is 275/4."
+            },
+            {
+              "option": "5",
+              "text": "That drops the larger value. Weight 4 by 5 and 17 by 15. Divide the sum 275 by 20 and multiply by five. The result is 275/4."
+            },
+            {
+              "option": "105/2",
+              "text": "That assumes equal chances. Weight 4 by 5 and 17 by 15. Divide the sum 275 by 20 and multiply by five. The result is 275/4."
+            }
+          ],
+          "right": "275/4. Weight 4 by 5 and 17 by 15. Divide the sum 275 by 20 and multiply by five. The result is 275/4."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "X takes −3, 14 and 24 with probabilities 1/10, 3/10 and 3/5, respectively. Find the mean with the loss included.",
+          "answer": "183/10",
+          "wrong": [
+            {
+              "option": "72/5",
+              "text": "That retains only the highest contribution. The retained weights out of 20 are 2, 6 and 12. Multiply by the matching values and divide the sum 366 by 20. The result is 183/10."
+            },
+            {
+              "option": "189/10",
+              "text": "That changes the loss to a gain. The retained weights out of 20 are 2, 6 and 12. Multiply by the matching values and divide the sum 366 by 20. The result is 183/10."
+            },
+            {
+              "option": "141/10",
+              "text": "That omits the middle value. The retained weights out of 20 are 2, 6 and 12. Multiply by the matching values and divide the sum 366 by 20. The result is 183/10."
+            }
+          ],
+          "right": "183/10. The retained weights out of 20 are 2, 6 and 12. Multiply by the matching values and divide the sum 366 by 20. The result is 183/10."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "X takes 4, 17 and 36 with probabilities 1/10, an unknown share and 11/20, respectively. Find E(X) after filling the gap.",
+          "answer": "523/20",
+          "wrong": [
+            {
+              "option": "99/5",
+              "text": "That retains only the highest contribution. The retained weights out of 20 are 2, 7 and 11. Multiply by the matching values and divide the sum 523 by 20. The result is 523/20."
+            },
+            {
+              "option": "127/20",
+              "text": "That omits the highest term. The retained weights out of 20 are 2, 7 and 11. Multiply by the matching values and divide the sum 523 by 20. The result is 523/20."
+            },
+            {
+              "option": "101/5",
+              "text": "That omits the middle value. The retained weights out of 20 are 2, 7 and 11. Multiply by the matching values and divide the sum 523 by 20. The result is 523/20."
+            }
+          ],
+          "right": "523/20. The retained weights out of 20 are 2, 7 and 11. Multiply by the matching values and divide the sum 523 by 20. The result is 523/20."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "X takes 3, 13 and 36 with probabilities 3/20, 9/20 and 2/5, respectively. Find E(3X).",
+          "answer": "621/10",
+          "wrong": [
+            {
+              "option": "207/10",
+              "text": "That uses the original mean. The retained weights out of 20 are 3, 9 and 8. Multiply by the matching values and divide the sum 414 by 20. Multiply by 3. The result is 621/10."
+            },
+            {
+              "option": "891/20",
+              "text": "That omits the middle value. The retained weights out of 20 are 3, 9 and 8. Multiply by the matching values and divide the sum 414 by 20. Multiply by 3. The result is 621/10."
+            },
+            {
+              "option": "216/5",
+              "text": "That retains only the highest contribution. The retained weights out of 20 are 3, 9 and 8. Multiply by the matching values and divide the sum 414 by 20. Multiply by 3. The result is 621/10."
+            }
+          ],
+          "right": "621/10. The retained weights out of 20 are 3, 9 and 8. Multiply by the matching values and divide the sum 414 by 20. Multiply by 3. The result is 621/10."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "X takes −7, 17 and 24 with probabilities 1/10, 7/20 and 11/20, respectively. Find E(2X + 2).",
+          "answer": "389/10",
+          "wrong": [
+            {
+              "option": "27",
+              "text": "That omits the middle value. The retained weights out of 20 are 2, 7 and 11. Multiply by the matching values and divide the sum 369 by 20. Multiply by 2. Add 2 once. The result is 389/10."
+            },
+            {
+              "option": "417/10",
+              "text": "That changes the loss to a gain. The retained weights out of 20 are 2, 7 and 11. Multiply by the matching values and divide the sum 369 by 20. Multiply by 2. Add 2 once. The result is 389/10."
+            },
+            {
+              "option": "409/20",
+              "text": "That omits the multiplier. The retained weights out of 20 are 2, 7 and 11. Multiply by the matching values and divide the sum 369 by 20. Multiply by 2. Add 2 once. The result is 389/10."
+            }
+          ],
+          "right": "389/10. The retained weights out of 20 are 2, 7 and 11. Multiply by the matching values and divide the sum 369 by 20. Multiply by 2. Add 2 once. The result is 389/10."
+        }
+      ]
+    }
+  ]
+}

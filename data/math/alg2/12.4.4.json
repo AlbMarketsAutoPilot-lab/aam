@@ -1,0 +1,572 @@
+{
+  "id": "alg2-12.4.4",
+  "number": "12.4.4",
+  "name": "Graph a discrete probability distribution",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Graph the probability for each value",
+      "text": "Place the possible values along the horizontal axis in increasing order. Draw a separate bar above each value. Its height represents the probability of that value according to the vertical scale. Here the scale counts twentieths, so each small step represents one twentieth of the total probability. Twenty steps represent certainty. The heights must add to twenty. If a probability is given as a percentage, divide the percentage number by five to get the height."
+    },
+    {
+      "heading": "Example 1",
+      "text": "The graph shows heights eight, six and six. The first bar means zero occurs with probability 8/20, or 2/5. Its label gives the outcome and its height gives the chance.",
+      "kind": "example",
+      "pic": {
+        "kind": "bars",
+        "labels": [
+          "0",
+          "1",
+          "2"
+        ],
+        "vals": [
+          8,
+          6,
+          6
+        ],
+        "max": 20,
+        "by": 4
+      }
+    },
+    {
+      "heading": "Example 2",
+      "text": "One and two have equal heights. Each has probability 6/20, or 3/10, even though the two values differ.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3",
+      "text": "The chance of at least one combines the last two bars. Their heights total twelve, giving 12/20 or 3/5.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4",
+      "text": "Zero and two are even. Add eight and six steps to get 14/20, or 7/10.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5",
+      "text": "Among fifty observations, twenty zeros give a relative frequency of 20/50. Multiply by twenty to place the bar at eight steps.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6",
+      "text": "If at most one has probability 70%, the bar for two has the remaining 30%. That is six steps. Subtract the height of zero from fourteen to find one.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7",
+      "text": "For another graph, zero has probability 1/10 and two is twice as likely as one. After two steps for zero, split eighteen steps into three shares. Choose heights two, six and twelve.",
+      "kind": "example"
+    },
+    {
+      "heading": "Check your reasoning",
+      "text": "Check the label under each bar before comparing heights. The tallest bar identifies the most likely outcome, even when it stands above zero.",
+      "kind": "check"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "X takes only the values 0, 1 and 2. The respective chances are 60%, 15% and 25%. Which graph shows probability in twentieths for each value?",
+          "answer": "Bars 12, 3, 5",
+          "wrong": [
+            {
+              "option": "Bars 5, 3, 12",
+              "text": "That exchanges the endpoints. Express the three chances in twentieths. In outcome order the shares are 12, 3 and 5 out of 20."
+            },
+            {
+              "option": "Bars 3, 12, 5",
+              "text": "That swaps zero and one. Express the three chances in twentieths. In outcome order the shares are 12, 3 and 5 out of 20."
+            },
+            {
+              "option": "Bars 5, 12, 3",
+              "text": "That puts the last share first and shifts the others. Express the three chances in twentieths. In outcome order the shares are 12, 3 and 5 out of 20."
+            }
+          ],
+          "right": "Bars 12, 3, 5. Express the three chances in twentieths. In outcome order the shares are 12, 3 and 5 out of 20.",
+          "optionPics": {
+            "Bars 12, 3, 5": {
+              "kind": "bars",
+              "labels": [
+                "0",
+                "1",
+                "2"
+              ],
+              "vals": [
+                12,
+                3,
+                5
+              ],
+              "max": 20,
+              "by": 4
+            },
+            "Bars 5, 3, 12": {
+              "kind": "bars",
+              "labels": [
+                "0",
+                "1",
+                "2"
+              ],
+              "vals": [
+                5,
+                3,
+                12
+              ],
+              "max": 20,
+              "by": 4
+            },
+            "Bars 3, 12, 5": {
+              "kind": "bars",
+              "labels": [
+                "0",
+                "1",
+                "2"
+              ],
+              "vals": [
+                3,
+                12,
+                5
+              ],
+              "max": 20,
+              "by": 4
+            },
+            "Bars 5, 12, 3": {
+              "kind": "bars",
+              "labels": [
+                "0",
+                "1",
+                "2"
+              ],
+              "vals": [
+                5,
+                12,
+                3
+              ],
+              "max": 20,
+              "by": 4
+            }
+          }
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "X takes only the values 0, 1 and 2. In an equally likely pool the counts for 2, 0 and 1 are 30, 21 and 9. Which graph shows probability in twentieths for each value?",
+          "answer": "Bars 7, 3, 10",
+          "wrong": [
+            {
+              "option": "Bars 7, 10, 3",
+              "text": "That swaps one and two. Divide each count by the total of 60 and reorder by value. In outcome order the shares are 7, 3 and 10 out of 20."
+            },
+            {
+              "option": "Bars 10, 3, 7",
+              "text": "That exchanges the endpoints. Divide each count by the total of 60 and reorder by value. In outcome order the shares are 7, 3 and 10 out of 20."
+            },
+            {
+              "option": "Bars 10, 7, 3",
+              "text": "That puts the last share first and shifts the others. Divide each count by the total of 60 and reorder by value. In outcome order the shares are 7, 3 and 10 out of 20."
+            }
+          ],
+          "right": "Bars 7, 3, 10. Divide each count by the total of 60 and reorder by value. In outcome order the shares are 7, 3 and 10 out of 20.",
+          "optionPics": {
+            "Bars 7, 3, 10": {
+              "kind": "bars",
+              "labels": [
+                "0",
+                "1",
+                "2"
+              ],
+              "vals": [
+                7,
+                3,
+                10
+              ],
+              "max": 20,
+              "by": 4
+            },
+            "Bars 7, 10, 3": {
+              "kind": "bars",
+              "labels": [
+                "0",
+                "1",
+                "2"
+              ],
+              "vals": [
+                7,
+                10,
+                3
+              ],
+              "max": 20,
+              "by": 4
+            },
+            "Bars 10, 3, 7": {
+              "kind": "bars",
+              "labels": [
+                "0",
+                "1",
+                "2"
+              ],
+              "vals": [
+                10,
+                3,
+                7
+              ],
+              "max": 20,
+              "by": 4
+            },
+            "Bars 10, 7, 3": {
+              "kind": "bars",
+              "labels": [
+                "0",
+                "1",
+                "2"
+              ],
+              "vals": [
+                10,
+                7,
+                3
+              ],
+              "max": 20,
+              "by": 4
+            }
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "X takes only the values 0, 1 and 2. Among 20 equal chances, 7 give zero and 4 give two. Which graph shows probability in twentieths for each value?",
+          "answer": "Bars 7, 9, 4",
+          "wrong": [
+            {
+              "option": "Bars 4, 9, 7",
+              "text": "That exchanges the endpoints. Subtract the outer counts from 20. In outcome order the shares are 7, 9 and 4 out of 20."
+            },
+            {
+              "option": "Bars 7, 4, 9",
+              "text": "That swaps one and two. Subtract the outer counts from 20. In outcome order the shares are 7, 9 and 4 out of 20."
+            },
+            {
+              "option": "Bars 9, 7, 4",
+              "text": "That swaps zero and one. Subtract the outer counts from 20. In outcome order the shares are 7, 9 and 4 out of 20."
+            }
+          ],
+          "right": "Bars 7, 9, 4. Subtract the outer counts from 20. In outcome order the shares are 7, 9 and 4 out of 20.",
+          "optionPics": {
+            "Bars 7, 9, 4": {
+              "kind": "bars",
+              "labels": [
+                "0",
+                "1",
+                "2"
+              ],
+              "vals": [
+                7,
+                9,
+                4
+              ],
+              "max": 20,
+              "by": 4
+            },
+            "Bars 4, 9, 7": {
+              "kind": "bars",
+              "labels": [
+                "0",
+                "1",
+                "2"
+              ],
+              "vals": [
+                4,
+                9,
+                7
+              ],
+              "max": 20,
+              "by": 4
+            },
+            "Bars 7, 4, 9": {
+              "kind": "bars",
+              "labels": [
+                "0",
+                "1",
+                "2"
+              ],
+              "vals": [
+                7,
+                4,
+                9
+              ],
+              "max": 20,
+              "by": 4
+            },
+            "Bars 9, 7, 4": {
+              "kind": "bars",
+              "labels": [
+                "0",
+                "1",
+                "2"
+              ],
+              "vals": [
+                9,
+                7,
+                4
+              ],
+              "max": 20,
+              "by": 4
+            }
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "X takes only the values 0, 1 and 2. P(X = 2) is 13/20 and P(X = 1) is 1/4. Which graph shows probability in twentieths for each value?",
+          "answer": "Bars 2, 5, 13",
+          "wrong": [
+            {
+              "option": "Bars 13, 5, 2",
+              "text": "That exchanges the endpoints. Subtract the given probabilities from one. In outcome order the shares are 2, 5 and 13 out of 20."
+            },
+            {
+              "option": "Bars 2, 13, 5",
+              "text": "That swaps one and two. Subtract the given probabilities from one. In outcome order the shares are 2, 5 and 13 out of 20."
+            },
+            {
+              "option": "Bars 13, 2, 5",
+              "text": "That puts the last share first and shifts the others. Subtract the given probabilities from one. In outcome order the shares are 2, 5 and 13 out of 20."
+            }
+          ],
+          "right": "Bars 2, 5, 13. Subtract the given probabilities from one. In outcome order the shares are 2, 5 and 13 out of 20.",
+          "optionPics": {
+            "Bars 2, 5, 13": {
+              "kind": "bars",
+              "labels": [
+                "0",
+                "1",
+                "2"
+              ],
+              "vals": [
+                2,
+                5,
+                13
+              ],
+              "max": 20,
+              "by": 4
+            },
+            "Bars 13, 5, 2": {
+              "kind": "bars",
+              "labels": [
+                "0",
+                "1",
+                "2"
+              ],
+              "vals": [
+                13,
+                5,
+                2
+              ],
+              "max": 20,
+              "by": 4
+            },
+            "Bars 2, 13, 5": {
+              "kind": "bars",
+              "labels": [
+                "0",
+                "1",
+                "2"
+              ],
+              "vals": [
+                2,
+                13,
+                5
+              ],
+              "max": 20,
+              "by": 4
+            },
+            "Bars 13, 2, 5": {
+              "kind": "bars",
+              "labels": [
+                "0",
+                "1",
+                "2"
+              ],
+              "vals": [
+                13,
+                2,
+                5
+              ],
+              "max": 20,
+              "by": 4
+            }
+          }
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "X takes only the values 0, 1 and 2. P(X ≤ 1) is 9/20 and P(X = 0) is 1/10. Which graph shows probability in twentieths for each value?",
+          "answer": "Bars 2, 7, 11",
+          "wrong": [
+            {
+              "option": "Bars 2, 11, 7",
+              "text": "That swaps one and two. Remove zero from the lower group. The complement of the lower group gives two. In outcome order the shares are 2, 7 and 11 out of 20."
+            },
+            {
+              "option": "Bars 7, 2, 11",
+              "text": "That swaps zero and one. Remove zero from the lower group. The complement of the lower group gives two. In outcome order the shares are 2, 7 and 11 out of 20."
+            },
+            {
+              "option": "Bars 11, 7, 2",
+              "text": "That exchanges the endpoints. Remove zero from the lower group. The complement of the lower group gives two. In outcome order the shares are 2, 7 and 11 out of 20."
+            }
+          ],
+          "right": "Bars 2, 7, 11. Remove zero from the lower group. The complement of the lower group gives two. In outcome order the shares are 2, 7 and 11 out of 20.",
+          "optionPics": {
+            "Bars 2, 7, 11": {
+              "kind": "bars",
+              "labels": [
+                "0",
+                "1",
+                "2"
+              ],
+              "vals": [
+                2,
+                7,
+                11
+              ],
+              "max": 20,
+              "by": 4
+            },
+            "Bars 2, 11, 7": {
+              "kind": "bars",
+              "labels": [
+                "0",
+                "1",
+                "2"
+              ],
+              "vals": [
+                2,
+                11,
+                7
+              ],
+              "max": 20,
+              "by": 4
+            },
+            "Bars 7, 2, 11": {
+              "kind": "bars",
+              "labels": [
+                "0",
+                "1",
+                "2"
+              ],
+              "vals": [
+                7,
+                2,
+                11
+              ],
+              "max": 20,
+              "by": 4
+            },
+            "Bars 11, 7, 2": {
+              "kind": "bars",
+              "labels": [
+                "0",
+                "1",
+                "2"
+              ],
+              "vals": [
+                11,
+                7,
+                2
+              ],
+              "max": 20,
+              "by": 4
+            }
+          }
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "X takes only the values 0, 1 and 2. P(X ≥ 1) is 13/20 and P(X ≤ 1) is 9/10. Which graph shows probability in twentieths for each value?",
+          "answer": "Bars 7, 11, 2",
+          "wrong": [
+            {
+              "option": "Bars 2, 7, 11",
+              "text": "That puts the last share first and shifts the others. The complement of each range gives the opposite endpoint. The middle fills the gap. In outcome order the shares are 7, 11 and 2 out of 20."
+            },
+            {
+              "option": "Bars 11, 7, 2",
+              "text": "That swaps zero and one. The complement of each range gives the opposite endpoint. The middle fills the gap. In outcome order the shares are 7, 11 and 2 out of 20."
+            },
+            {
+              "option": "Bars 2, 11, 7",
+              "text": "That exchanges the endpoints. The complement of each range gives the opposite endpoint. The middle fills the gap. In outcome order the shares are 7, 11 and 2 out of 20."
+            }
+          ],
+          "right": "Bars 7, 11, 2. The complement of each range gives the opposite endpoint. The middle fills the gap. In outcome order the shares are 7, 11 and 2 out of 20.",
+          "optionPics": {
+            "Bars 7, 11, 2": {
+              "kind": "bars",
+              "labels": [
+                "0",
+                "1",
+                "2"
+              ],
+              "vals": [
+                7,
+                11,
+                2
+              ],
+              "max": 20,
+              "by": 4
+            },
+            "Bars 2, 7, 11": {
+              "kind": "bars",
+              "labels": [
+                "0",
+                "1",
+                "2"
+              ],
+              "vals": [
+                2,
+                7,
+                11
+              ],
+              "max": 20,
+              "by": 4
+            },
+            "Bars 11, 7, 2": {
+              "kind": "bars",
+              "labels": [
+                "0",
+                "1",
+                "2"
+              ],
+              "vals": [
+                11,
+                7,
+                2
+              ],
+              "max": 20,
+              "by": 4
+            },
+            "Bars 2, 11, 7": {
+              "kind": "bars",
+              "labels": [
+                "0",
+                "1",
+                "2"
+              ],
+              "vals": [
+                2,
+                11,
+                7
+              ],
+              "max": 20,
+              "by": 4
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

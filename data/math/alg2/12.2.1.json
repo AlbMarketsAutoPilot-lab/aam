@@ -1,0 +1,185 @@
+{
+  "id": "alg2-12.2.1",
+  "number": "12.2.1",
+  "name": "Find conditional probabilities",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Change the sample space",
+      "text": "Read P(A given B) as the probability of A among outcomes already known to satisfy B. The condition after ‘given’ determines the denominator. The numerator counts outcomes that satisfy both descriptions. In symbols, divide P(A and B) by P(B), provided P(B) is positive. You can also multiply the conditional rate by the size of its group to recover an overlap. Keep a sketch of the four regions nearby."
+    },
+    {
+      "heading": "Example 1",
+      "text": "Of 80 students, 32 sing, 28 dance and 12 do both. Among singers, the chance of dancing is 12/32, or 3/8.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2",
+      "text": "Reverse the condition. Among dancers, those same 12 singers give 12/28, or 3/7. The denominator has changed.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3",
+      "text": "Among singers, 20 skip dance. Divide 20 by 32 for 5/8, the complement of the first conditional rate.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4",
+      "text": "Among the 48 students who do not sing, 16 dance. The chance of dancing in that group is one third.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5",
+      "text": "If only the two totals and the union of 48 are given, add 32 and 28. The excess over 48 recovers the overlap of 12.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6",
+      "text": "Outside the union are 32 students. Among the 48 nonsingers the probability of also skipping dance is 32/48, or two thirds.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7",
+      "text": "At another school 45 sing and 39 dance. Two fifths of singers dance. Multiplying 45 by two fifths recovers 18 shared students. Among dancers the chance of singing is therefore 18/39, or 6/13.",
+      "kind": "example"
+    },
+    {
+      "heading": "Check your reasoning",
+      "text": "Name your restricted group aloud. If you are asked for the joint chance instead, divide the shared count by the entire population.",
+      "kind": "check"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Of 100 equally likely outcomes, 36 satisfy A and 47 satisfy B. Also, 13 satisfy both. Find P(B given A).",
+          "answer": "13/36",
+          "wrong": [
+            {
+              "option": "1",
+              "text": "That uses every A outcome. Use the 13 shared cases. Keep both. There are 13 matches among 36 eligible outcomes. The result is 13/36."
+            },
+            {
+              "option": "23/36",
+              "text": "That reverses the requested outcome within the group. Use the 13 shared cases. Keep both. There are 13 matches among 36 eligible outcomes. The result is 13/36."
+            },
+            {
+              "option": "5/6",
+              "text": "That counts outcomes outside both events. Use the 13 shared cases. Keep both. There are 13 matches among 36 eligible outcomes. The result is 13/36."
+            }
+          ],
+          "right": "13/36. Use the 13 shared cases. Keep both. There are 13 matches among 36 eligible outcomes. The result is 13/36."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Of 100 equally likely outcomes, 36 satisfy A and 43 satisfy B. Also, 16 satisfy both. Find P(A given B).",
+          "answer": "16/43",
+          "wrong": [
+            {
+              "option": "27/43",
+              "text": "That reverses the requested outcome within the group. Use the 16 shared cases. Keep both. There are 16 matches among 43 eligible outcomes. The result is 16/43."
+            },
+            {
+              "option": "4/9",
+              "text": "That conditions on A. Use the 16 shared cases. Keep both. There are 16 matches among 43 eligible outcomes. The result is 16/43."
+            },
+            {
+              "option": "37/43",
+              "text": "That counts outcomes outside both events. Use the 16 shared cases. Keep both. There are 16 matches among 43 eligible outcomes. The result is 16/43."
+            }
+          ],
+          "right": "16/43. Use the 16 shared cases. Keep both. There are 16 matches among 43 eligible outcomes. The result is 16/43."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Of 100 equally likely outcomes, 32 satisfy A and 41 satisfy B. Also, 11 satisfy both. Find P(A and B).",
+          "answer": "11/100",
+          "wrong": [
+            {
+              "option": "3/10",
+              "text": "That uses B alone outside A. Use the 11 shared cases. Keep both. There are 11 matches among 100 eligible outcomes. The result is 11/100."
+            },
+            {
+              "option": "21/100",
+              "text": "That uses A alone outside B. Use the 11 shared cases. Keep both. There are 11 matches among 100 eligible outcomes. The result is 11/100."
+            },
+            {
+              "option": "41/100",
+              "text": "That uses every B outcome. Use the 11 shared cases. Keep both. There are 11 matches among 100 eligible outcomes. The result is 11/100."
+            }
+          ],
+          "right": "11/100. Use the 11 shared cases. Keep both. There are 11 matches among 100 eligible outcomes. The result is 11/100."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Of 100 equally likely outcomes, 25 satisfy A and 47 satisfy B. Also, 18 satisfy both. Find P(B given not A).",
+          "answer": "29/75",
+          "wrong": [
+            {
+              "option": "6/25",
+              "text": "That uses only the shared cases. Use the 18 shared cases. Remove the overlap from B. There are 29 matches among 75 eligible outcomes. The result is 29/75."
+            },
+            {
+              "option": "1/3",
+              "text": "That uses every A outcome. Use the 18 shared cases. Remove the overlap from B. There are 29 matches among 75 eligible outcomes. The result is 29/75."
+            },
+            {
+              "option": "47/75",
+              "text": "That uses every B outcome. Use the 18 shared cases. Remove the overlap from B. There are 29 matches among 75 eligible outcomes. The result is 29/75."
+            }
+          ],
+          "right": "29/75. Use the 18 shared cases. Remove the overlap from B. There are 29 matches among 75 eligible outcomes. The result is 29/75."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Of 100 equally likely outcomes, 35 satisfy A and 43 satisfy B. Also, 18 satisfy only A. Find P(B given A).",
+          "answer": "17/35",
+          "wrong": [
+            {
+              "option": "17/100",
+              "text": "That keeps the full sample space. Subtract 18 from 35 to get 17 shared cases. Keep both. There are 17 matches among 35 eligible outcomes. The result is 17/35."
+            },
+            {
+              "option": "18/35",
+              "text": "That reverses the requested outcome within the group. Subtract 18 from 35 to get 17 shared cases. Keep both. There are 17 matches among 35 eligible outcomes. The result is 17/35."
+            },
+            {
+              "option": "17/43",
+              "text": "That conditions on B. Subtract 18 from 35 to get 17 shared cases. Keep both. There are 17 matches among 35 eligible outcomes. The result is 17/35."
+            }
+          ],
+          "right": "17/35. Subtract 18 from 35 to get 17 shared cases. Keep both. There are 17 matches among 35 eligible outcomes. The result is 17/35."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Of 100 equally likely outcomes, 34 satisfy A and 47 satisfy B. Also, 74 satisfy at least one. Find P(not A given B).",
+          "answer": "40/47",
+          "wrong": [
+            {
+              "option": "27/47",
+              "text": "That uses A alone outside B. Subtract the union from the sum of the counts to get 7 shared cases. Remove the overlap from B. There are 40 matches among 47 eligible outcomes. The result is 40/47."
+            },
+            {
+              "option": "1",
+              "text": "That uses every B outcome. Subtract the union from the sum of the counts to get 7 shared cases. Remove the overlap from B. There are 40 matches among 47 eligible outcomes. The result is 40/47."
+            },
+            {
+              "option": "34/47",
+              "text": "That uses every A outcome. Subtract the union from the sum of the counts to get 7 shared cases. Remove the overlap from B. There are 40 matches among 47 eligible outcomes. The result is 40/47."
+            }
+          ],
+          "right": "40/47. Subtract the union from the sum of the counts to get 7 shared cases. Remove the overlap from B. There are 40 matches among 47 eligible outcomes. The result is 40/47."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "id": "alg2-12.3.3",
+  "number": "12.3.3",
+  "name": "Find probabilities using combinations and permutations",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Count favorable selections",
+      "text": "Random selection without replacement makes every group of a fixed size equally likely. Use the same kind of outcome above and below the fraction bar. For ordered draws, count successive positions in both places. For unordered groups, use combinations in both. To count groups with a fixed color split, choose the required number of each color separately, then multiply. Add different splits only when a group cannot belong to both."
+    },
+    {
+      "heading": "Example 1",
+      "text": "Use four striped and five plain cards. Two ordered draws give nine choices followed by eight. Twelve of the 72 orders are both striped, so the probability is 1/6.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2",
+      "text": "Without order there are C(9, 2), or 36 pairs. Six striped pairs give the same probability of 1/6.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3",
+      "text": "One of each type gives four choices times five choices, or 20 pairs. Divide by 36 for 5/9.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4",
+      "text": "Three cards give 84 groups. For exactly one stripe, choose one of four striped cards and two of five plain cards. That gives 40 groups and probability 10/21.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5",
+      "text": "At most one stripe also allows all plain. Add ten all-plain groups to 40 and divide by 84 to get 25/42.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6",
+      "text": "Both types present excludes all striped and all plain. Remove four and ten groups from 84 for a probability of 70/84, or 5/6.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7",
+      "text": "Choose four cards and require at least two stripes and one plain. Two stripes give six times ten groups. Three stripes give four times five groups. Together that is 80 of 126 possible groups, or 40/63.",
+      "kind": "example"
+    },
+    {
+      "heading": "Check your reasoning",
+      "text": "List the allowed counts before calculating. Choosing no cards of a type contributes one way, so it leaves the other count unchanged.",
+      "kind": "check"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Randomly select 2 different cards from 8 red and 11 blue cards. What is the probability of both red?",
+          "answer": "28/171",
+          "wrong": [
+            {
+              "option": "88/171",
+              "text": "That requires just one red. Count ordered draws. Multiply 2 descending factors starting at 8 and divide by the matching product starting at 19. Cancel the common order factor to get 28 of 171 groups. The result is 28/171."
+            },
+            {
+              "option": "143/171",
+              "text": "That counts the complement. Count ordered draws. Multiply 2 descending factors starting at 8 and divide by the matching product starting at 19. Cancel the common order factor to get 28 of 171 groups. The result is 28/171."
+            },
+            {
+              "option": "8/19",
+              "text": "That uses a single draw. Count ordered draws. Multiply 2 descending factors starting at 8 and divide by the matching product starting at 19. Cancel the common order factor to get 28 of 171 groups. The result is 28/171."
+            }
+          ],
+          "right": "28/171. Count ordered draws. Multiply 2 descending factors starting at 8 and divide by the matching product starting at 19. Cancel the common order factor to get 28 of 171 groups. The result is 28/171."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Randomly select 2 different cards from 6 red and 15 blue cards. What is the probability of both blue?",
+          "answer": "1/2",
+          "wrong": [
+            {
+              "option": "3/7",
+              "text": "That requires just one red. There are 210 groups. Choose red and blue cards separately and multiply for each red count. For 0 red, the counts are 105. Use 105 favorable groups. The result is 1/2."
+            },
+            {
+              "option": "2/7",
+              "text": "That uses a single draw. There are 210 groups. Choose red and blue cards separately and multiply for each red count. For 0 red, the counts are 105. Use 105 favorable groups. The result is 1/2."
+            },
+            {
+              "option": "1/14",
+              "text": "That requires exactly two red. There are 210 groups. Choose red and blue cards separately and multiply for each red count. For 0 red, the counts are 105. Use 105 favorable groups. The result is 1/2."
+            }
+          ],
+          "right": "1/2. There are 210 groups. Choose red and blue cards separately and multiply for each red count. For 0 red, the counts are 105. Use 105 favorable groups. The result is 1/2."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Randomly select 3 different cards from 7 red and 17 blue cards. What is the probability of all red?",
+          "answer": "35/2,024",
+          "wrong": [
+            {
+              "option": "168/253",
+              "text": "That allows any positive red count. Count ordered draws. Multiply 3 descending factors starting at 7 and divide by the matching product starting at 24. Cancel the common order factor to get 35 of 2,024 groups. The result is 35/2,024."
+            },
+            {
+              "option": "85/253",
+              "text": "That requires all blue. Count ordered draws. Multiply 3 descending factors starting at 7 and divide by the matching product starting at 24. Cancel the common order factor to get 35 of 2,024 groups. The result is 35/2,024."
+            },
+            {
+              "option": "357/2,024",
+              "text": "That requires exactly two red. Count ordered draws. Multiply 3 descending factors starting at 7 and divide by the matching product starting at 24. Cancel the common order factor to get 35 of 2,024 groups. The result is 35/2,024."
+            }
+          ],
+          "right": "35/2,024. Count ordered draws. Multiply 3 descending factors starting at 7 and divide by the matching product starting at 24. Cancel the common order factor to get 35 of 2,024 groups. The result is 35/2,024."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Randomly select 3 different cards from 7 red and 13 blue cards. What is the probability of exactly one red?",
+          "answer": "91/190",
+          "wrong": [
+            {
+              "option": "143/570",
+              "text": "That requires all blue. There are 1,140 groups. Choose red and blue cards separately and multiply for each red count. For 1 red, the counts are 546. Use 546 favorable groups. The result is 91/190."
+            },
+            {
+              "option": "7/20",
+              "text": "That uses a single draw. There are 1,140 groups. Choose red and blue cards separately and multiply for each red count. For 1 red, the counts are 546. Use 546 favorable groups. The result is 91/190."
+            },
+            {
+              "option": "91/380",
+              "text": "That requires exactly two red. There are 1,140 groups. Choose red and blue cards separately and multiply for each red count. For 1 red, the counts are 546. Use 546 favorable groups. The result is 91/190."
+            }
+          ],
+          "right": "91/190. There are 1,140 groups. Choose red and blue cards separately and multiply for each red count. For 1 red, the counts are 546. Use 546 favorable groups. The result is 91/190."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Randomly select 4 different cards from 9 red and 16 blue cards. What is the probability of at most one red?",
+          "answer": "686/1,265",
+          "wrong": [
+            {
+              "option": "504/1,265",
+              "text": "That requires just one red. There are 12,650 groups. Choose red and blue cards separately and multiply for each red count. For 0 or 1 red, the counts are 1,820 and 5,040. Use 6,860 favorable groups. The result is 686/1,265."
+            },
+            {
+              "option": "63/6,325",
+              "text": "That requires all red. There are 12,650 groups. Choose red and blue cards separately and multiply for each red count. For 0 or 1 red, the counts are 1,820 and 5,040. Use 6,860 favorable groups. The result is 686/1,265."
+            },
+            {
+              "option": "579/1,265",
+              "text": "That counts the complement. There are 12,650 groups. Choose red and blue cards separately and multiply for each red count. For 0 or 1 red, the counts are 1,820 and 5,040. Use 6,860 favorable groups. The result is 686/1,265."
+            }
+          ],
+          "right": "686/1,265. There are 12,650 groups. Choose red and blue cards separately and multiply for each red count. For 0 or 1 red, the counts are 1,820 and 5,040. Use 6,860 favorable groups. The result is 686/1,265."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Randomly select 4 different cards from 8 red and 13 blue cards. What is the probability of at least two red?",
+          "answer": "142/285",
+          "wrong": [
+            {
+              "option": "143/1,197",
+              "text": "That requires all blue. There are 5,985 groups. Choose red and blue cards separately and multiply for each red count. For 2 or 3 or 4 red, the counts are 2,184 and 728 and 70. Use 2,982 favorable groups. The result is 142/285."
+            },
+            {
+              "option": "2,288/5,985",
+              "text": "That requires just one red. There are 5,985 groups. Choose red and blue cards separately and multiply for each red count. For 2 or 3 or 4 red, the counts are 2,184 and 728 and 70. Use 2,982 favorable groups. The result is 142/285."
+            },
+            {
+              "option": "2/171",
+              "text": "That requires all red. There are 5,985 groups. Choose red and blue cards separately and multiply for each red count. For 2 or 3 or 4 red, the counts are 2,184 and 728 and 70. Use 2,982 favorable groups. The result is 142/285."
+            }
+          ],
+          "right": "142/285. There are 5,985 groups. Choose red and blue cards separately and multiply for each red count. For 2 or 3 or 4 red, the counts are 2,184 and 728 and 70. Use 2,982 favorable groups. The result is 142/285."
+        }
+      ]
+    }
+  ]
+}

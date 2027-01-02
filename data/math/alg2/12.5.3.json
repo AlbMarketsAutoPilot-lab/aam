@@ -1,0 +1,185 @@
+{
+  "id": "alg2-12.5.3",
+  "number": "12.5.3",
+  "name": "Choose the better bet",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Compare two games",
+      "text": "Start with the goal. The chance of a positive award and the expected net score describe different features of a game. For a prize paid only on success, multiply the prize by the success probability. Subtract the cost of entry once per play. Compare the two resulting means on the same basis. To compare different numbers of plays, multiply each mean by its own number of plays before finding a difference."
+    },
+    {
+      "heading": "Example 1",
+      "text": "Game Red awards 42 with probability 1/6. Game Blue awards twelve with probability 2/3. Blue pays more often because two thirds exceeds one sixth.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2",
+      "text": "Red averages seven before costs. Blue averages eight. Despite the larger possible award in Red, Blue has the higher expected prize.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3",
+      "text": "Suppose Red costs one and Blue costs four. Red now averages six net while Blue averages four net. The preferred game changes after fees.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4",
+      "text": "Red minus Blue gives positive two. Reversing the subtraction gives negative two. The distance between their means is two either way.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5",
+      "text": "Five plays of each give expected totals of thirty and twenty. Multiplying both means by the same positive number preserves their order.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6",
+      "text": "Two plays of Red average twelve in total. Subtract one Blue mean to get eight. For one play of each together, add six and four to get ten.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7",
+      "text": "Keep Blue at four net. A new game costs three and awards an unknown prize one seventh of the time. It needs a gross mean above seven. A prize of 49 gives a tie, so the smallest whole prize that wins is fifty.",
+      "kind": "example"
+    },
+    {
+      "heading": "Check your reasoning",
+      "text": "Check the word ‘higher’. Equality is enough for a tie. For a strict improvement, take the first whole prize above the break-even value.",
+      "kind": "check"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Game A pays 13 with probability 1/5. Game B pays 8 with probability 13/20. Other payouts are zero. Which has the higher probability of a positive payout?",
+          "answer": "Game B",
+          "wrong": [
+            {
+              "option": "Equal chances",
+              "text": "Equality requires matching values. Compare 4 with 13 winning chances out of 20."
+            },
+            {
+              "option": "Neither can win",
+              "text": "Both have winning outcomes. Compare 4 with 13 winning chances out of 20."
+            },
+            {
+              "option": "Game A",
+              "text": "A offers the larger prize, but check its frequency. Compare 4 with 13 winning chances out of 20."
+            }
+          ],
+          "right": "Game B. Compare 4 with 13 winning chances out of 20."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Game A pays 21 with probability 7/20. Game B pays 6 with probability 3/5. Other payouts are zero. What is the higher expected payout?",
+          "answer": "147/20",
+          "wrong": [
+            {
+              "option": "147/10",
+              "text": "That uses two plays of A only. Weight each prize by its chance. A averages 147/20 and B averages 18/5. Keep the greater mean. The result is 147/20."
+            },
+            {
+              "option": "219/20",
+              "text": "That combines the means. Weight each prize by its chance. A averages 147/20 and B averages 18/5. Keep the greater mean. The result is 147/20."
+            },
+            {
+              "option": "15/4",
+              "text": "That subtracts B from one A. Weight each prize by its chance. A averages 147/20 and B averages 18/5. Keep the greater mean. The result is 147/20."
+            }
+          ],
+          "right": "147/20. Weight each prize by its chance. A averages 147/20 and B averages 18/5. Keep the greater mean. The result is 147/20."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Game A pays 15 with probability 1/4. Game B pays 6 with probability 4/5. Other payouts are zero. Entry costs are 5 for A and 2 for B. Which has the higher expected net score?",
+          "answer": "Game B",
+          "wrong": [
+            {
+              "option": "Neither can earn a positive net score",
+              "text": "Both prizes exceed their fees. Weight each prize by its chance and subtract its fee. A averages −5/4 and B averages 14/5."
+            },
+            {
+              "option": "Equal means",
+              "text": "Equality requires matching values. Weight each prize by its chance and subtract its fee. A averages −5/4 and B averages 14/5."
+            },
+            {
+              "option": "Game A",
+              "text": "A offers the larger prize, but check its frequency. Weight each prize by its chance and subtract its fee. A averages −5/4 and B averages 14/5."
+            }
+          ],
+          "right": "Game B. Weight each prize by its chance and subtract its fee. A averages −5/4 and B averages 14/5."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Game A pays 13 with probability 7/20. Game B pays 12 with probability 7/10. Other payouts are zero. Entry costs are 4 for A and 4 for B. Find B’s net mean minus A’s.",
+          "answer": "77/20",
+          "wrong": [
+            {
+              "option": "11/10",
+              "text": "That uses two plays of A only. Weight each prize by its chance and subtract its fee. A averages 11/20 and B averages 22/5. Subtract A from B. The result is 77/20."
+            },
+            {
+              "option": "1",
+              "text": "That compares prizes without weighting. Weight each prize by its chance and subtract its fee. A averages 11/20 and B averages 22/5. Subtract A from B. The result is 77/20."
+            },
+            {
+              "option": "−77/20",
+              "text": "That subtracts B from one A. Weight each prize by its chance and subtract its fee. A averages 11/20 and B averages 22/5. Subtract A from B. The result is 77/20."
+            }
+          ],
+          "right": "77/20. Weight each prize by its chance and subtract its fee. A averages 11/20 and B averages 22/5. Subtract A from B. The result is 77/20."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Game A pays 13 with probability 7/20. Game B pays 10 with probability 3/5. Other payouts are zero. Entry costs are 5 for A and 1 for B. Which has the higher expected total net score over six plays each?",
+          "answer": "Game B",
+          "wrong": [
+            {
+              "option": "Game A",
+              "text": "A offers the larger prize, but check its frequency. Weight each prize by its chance and subtract its fee. A averages −9/20 and B averages 5. Multiplying both by six preserves the comparison."
+            },
+            {
+              "option": "Equal means",
+              "text": "Equality requires matching values. Weight each prize by its chance and subtract its fee. A averages −9/20 and B averages 5. Multiplying both by six preserves the comparison."
+            },
+            {
+              "option": "Neither can earn a positive net score",
+              "text": "Both prizes exceed their fees. Weight each prize by its chance and subtract its fee. A averages −9/20 and B averages 5. Multiplying both by six preserves the comparison."
+            }
+          ],
+          "right": "Game B. Weight each prize by its chance and subtract its fee. A averages −9/20 and B averages 5. Multiplying both by six preserves the comparison."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Game A pays 22 with probability 1/5. Game B pays 11 with probability 13/20. Other payouts are zero. Entry costs are 2 for A and 1 for B. Find the expected net difference for two plays of A minus one of B.",
+          "answer": "−27/20",
+          "wrong": [
+            {
+              "option": "11",
+              "text": "That compares prizes without weighting. Weight each prize by its chance and subtract its fee. A averages 12/5 and B averages 123/20. Double A before subtracting B. The result is −27/20."
+            },
+            {
+              "option": "−15/4",
+              "text": "That subtracts B from one A. Weight each prize by its chance and subtract its fee. A averages 12/5 and B averages 123/20. Double A before subtracting B. The result is −27/20."
+            },
+            {
+              "option": "12/5",
+              "text": "That gives A alone. Weight each prize by its chance and subtract its fee. A averages 12/5 and B averages 123/20. Double A before subtracting B. The result is −27/20."
+            }
+          ],
+          "right": "−27/20. Weight each prize by its chance and subtract its fee. A averages 12/5 and B averages 123/20. Double A before subtracting B. The result is −27/20."
+        }
+      ]
+    }
+  ]
+}

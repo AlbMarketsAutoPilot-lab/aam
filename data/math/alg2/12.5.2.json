@@ -1,0 +1,185 @@
+{
+  "id": "alg2-12.5.2",
+  "number": "12.5.2",
+  "name": "Expected values for a game of chance",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "What makes a game fair?",
+      "text": "All game scores here use fictional points. The gross prize is the award before entry. Subtract the cost of playing to get the net score. An entry cost applies even when the prize is zero. The expected net score is the expected prize minus that fixed cost. A fair game has expected net score zero, so the fair entry cost equals the expected prize. A single play can still end in a gain or loss."
+    },
+    {
+      "heading": "Example 1",
+      "text": "On a wheel with twelve equal sectors, four give nine points and the others give zero. The total prize is 36 over twelve sectors, averaging three.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2",
+      "text": "If each play costs five, subtract five from three. The expected net score is negative two. Raising the mean prize by two restores fairness.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3",
+      "text": "Now two formerly blank sectors also pay six each. Add twelve to the old total of 36. The new mean prize is four, the fair entry cost.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4",
+      "text": "With that wheel and an entry cost of five, the expected loss is one per play. Across seven plays the expected loss is seven.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5",
+      "text": "Given a nonzero award, use only the six winning sectors. Their mean prize is eight. After the same fee the conditional net mean is three.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6",
+      "text": "Double the prizes but leave the cost at five. The gross mean doubles from four to eight. Subtract five once to get three.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7",
+      "text": "Another game costs eleven and returns two to everyone. One third qualify, and one fifth of qualifiers receive a bonus. Only one in fifteen receives it. The bonus must contribute nine on average, so a bonus of 135 makes the game fair.",
+      "kind": "example"
+    },
+    {
+      "heading": "Check your reasoning",
+      "text": "Follow each path to its final score. A guaranteed return applies to everyone, while a conditional bonus is weighted by every stage needed to earn it.",
+      "kind": "check"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "A wheel has 20 equal sectors. 2 award 8 points. The rest award zero. Find the mean prize.",
+          "answer": "4/5",
+          "wrong": [
+            {
+              "option": "8",
+              "text": "That assumes every sector gives the first prize. The prizes sum to 16 across 20 eligible sectors. Divide by 20. The result is 4/5."
+            },
+            {
+              "option": "4",
+              "text": "That treats the first prize as equally likely with zero. The prizes sum to 16 across 20 eligible sectors. Divide by 20. The result is 4/5."
+            },
+            {
+              "option": "2/5",
+              "text": "That counts just one sector with the first prize. The prizes sum to 16 across 20 eligible sectors. Divide by 20. The result is 4/5."
+            }
+          ],
+          "right": "4/5. The prizes sum to 16 across 20 eligible sectors. Divide by 20. The result is 4/5."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "A wheel has 20 equal sectors. 5 award 4 points. The rest award zero. Entry costs 7 points per play. Find the mean net score.",
+          "answer": "−6",
+          "wrong": [
+            {
+              "option": "1",
+              "text": "That uses the original gross reward without adjusting for costs or bonuses. The prizes sum to 20 across 20 eligible sectors. Divide by 20. Subtract 7 per play. The result is −6."
+            },
+            {
+              "option": "−3",
+              "text": "That assumes every sector gives the first prize. The prizes sum to 20 across 20 eligible sectors. Divide by 20. Subtract 7 per play. The result is −6."
+            },
+            {
+              "option": "8",
+              "text": "That adds the fee. The prizes sum to 20 across 20 eligible sectors. Divide by 20. Subtract 7 per play. The result is −6."
+            }
+          ],
+          "right": "−6. The prizes sum to 20 across 20 eligible sectors. Divide by 20. Subtract 7 per play. The result is −6."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "A wheel has 20 equal sectors. 2 award 4 points and 10 award 17 points. The rest award zero. Entry costs 3 points per play. Find the expected net change.",
+          "answer": "59/10",
+          "wrong": [
+            {
+              "option": "1",
+              "text": "That assumes every sector gives the first prize. The prizes sum to 178 across 20 eligible sectors. Divide by 20. Subtract 3 per play. The result is 59/10."
+            },
+            {
+              "option": "−13/5",
+              "text": "That omits the larger prize. The prizes sum to 178 across 20 eligible sectors. Divide by 20. Subtract 3 per play. The result is 59/10."
+            },
+            {
+              "option": "119/10",
+              "text": "That adds the fee. The prizes sum to 178 across 20 eligible sectors. Divide by 20. Subtract 3 per play. The result is 59/10."
+            }
+          ],
+          "right": "59/10. The prizes sum to 178 across 20 eligible sectors. Divide by 20. Subtract 3 per play. The result is 59/10."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "A wheel has 20 equal sectors. 5 award 7 points and 6 award 17 points. The rest award zero. What entry cost makes the game fair?",
+          "answer": "137/20",
+          "wrong": [
+            {
+              "option": "7",
+              "text": "That assumes every sector gives the first prize. The prizes sum to 137 across 20 eligible sectors. Divide by 20. A fair cost equals the mean prize. The result is 137/20."
+            },
+            {
+              "option": "7/4",
+              "text": "That omits the larger prize. The prizes sum to 137 across 20 eligible sectors. Divide by 20. A fair cost equals the mean prize. The result is 137/20."
+            },
+            {
+              "option": "137/11",
+              "text": "That divides gross prizes only among winners. The prizes sum to 137 across 20 eligible sectors. Divide by 20. A fair cost equals the mean prize. The result is 137/20."
+            }
+          ],
+          "right": "137/20. The prizes sum to 137 across 20 eligible sectors. Divide by 20. A fair cost equals the mean prize. The result is 137/20."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "A wheel has 20 equal sectors. 4 award 6 points and 6 award 11 points. The rest award zero. Entry costs 5 points per play. How much must the mean prize increase to break even?",
+          "answer": "1/2",
+          "wrong": [
+            {
+              "option": "19/2",
+              "text": "That adds the expected reward to the cost. The mean reward is 9/2. Subtract that from the entry cost of 5 to find the shortfall. The result is 1/2."
+            },
+            {
+              "option": "5",
+              "text": "That assumes the current reward is zero. The mean reward is 9/2. Subtract that from the entry cost of 5 to find the shortfall. The result is 1/2."
+            },
+            {
+              "option": "9/2",
+              "text": "That gives the current reward. The mean reward is 9/2. Subtract that from the entry cost of 5 to find the shortfall. The result is 1/2."
+            }
+          ],
+          "right": "1/2. The mean reward is 9/2. Subtract that from the entry cost of 5 to find the shortfall. The result is 1/2."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "A wheel has 20 equal sectors. 5 award 8 points and 6 award 15 points. The rest award zero. Entry costs 4 points per play. What is the mean net score given a nonzero prize?",
+          "answer": "86/11",
+          "wrong": [
+            {
+              "option": "−4/11",
+              "text": "That omits the larger prize. Restrict the wheel to the 11 winning sectors. The prizes sum to 130 across 11 eligible sectors. Divide by 11. Subtract 4 per play. The result is 86/11."
+            },
+            {
+              "option": "5/2",
+              "text": "That keeps all sectors. Restrict the wheel to the 11 winning sectors. The prizes sum to 130 across 11 eligible sectors. Divide by 11. Subtract 4 per play. The result is 86/11."
+            },
+            {
+              "option": "4",
+              "text": "That assumes every sector gives the first prize. Restrict the wheel to the 11 winning sectors. The prizes sum to 130 across 11 eligible sectors. Divide by 11. Subtract 4 per play. The result is 86/11."
+            }
+          ],
+          "right": "86/11. Restrict the wheel to the 11 winning sectors. The prizes sum to 130 across 11 eligible sectors. Divide by 11. Subtract 4 per play. The result is 86/11."
+        }
+      ]
+    }
+  ]
+}

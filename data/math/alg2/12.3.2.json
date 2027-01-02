@@ -1,0 +1,185 @@
+{
+  "id": "alg2-12.3.2",
+  "number": "12.3.2",
+  "name": "Combinations and permutations",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Does order matter?",
+      "text": "A permutation fills distinct positions. Multiply descending counts because an item already used is no longer available. A factorial, written n!, multiplies every positive whole number from n down to one. A combination counts a group only once. To choose k people from n, multiply k descending counts starting at n and divide by k! to remove all the orders of each group. Write this count as C(n, k)."
+    },
+    {
+      "heading": "Example 1",
+      "text": "Six different drawings can fill six places in 720 orders. Multiply six by five, four, three, two and one.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2",
+      "text": "From eight people choose a speaker and a recorder. Eight choices followed by seven give 56 assignments because the jobs differ.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3",
+      "text": "Choose two helpers from eight with identical jobs. Each pair appeared twice in the 56 assignments. Divide by two for 28 pairs.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4",
+      "text": "A group of four from eight has 24 arrangements. Divide the ordered product of eight, seven, six and five by 24 to obtain 70 groups.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5",
+      "text": "If Pat must join, reserve one place and choose three of the remaining seven. The result is 35 groups. If Pat must lead an ordered list, arrange those three in six orders each.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6",
+      "text": "Require at least one of Pat and Lee. Of the 70 groups, 15 use only the other six people. Remove those to leave 55.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7",
+      "text": "Choose four of eight and then assign a chair and secretary within the group. Each of the 70 groups has four chair choices and three secretary choices. Multiplying gives 840 outcomes.",
+      "kind": "example"
+    },
+    {
+      "heading": "Check your reasoning",
+      "text": "Separate choosing a group from filling jobs. If two candidates are ineligible, take them out of the pool before selecting anyone.",
+      "kind": "check"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "How many orders are there for all 3 different books?",
+          "answer": "6",
+          "wrong": [
+            {
+              "option": "27",
+              "text": "That allows repeated books. Multiply descending factors from 3 to one. The result is 6."
+            },
+            {
+              "option": "3",
+              "text": "That chooses just the first book. Multiply descending factors from 3 to one. The result is 6."
+            },
+            {
+              "option": "12",
+              "text": "That counts each order twice. Multiply descending factors from 3 to one. The result is 6."
+            }
+          ],
+          "right": "6. Multiply descending factors from 3 to one. The result is 6."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "From 14 runners, how many lists of the first two finishers are possible without ties?",
+          "answer": "182",
+          "wrong": [
+            {
+              "option": "14",
+              "text": "That selects just one person. There are 14 winners and 13 remaining choices for second. The result is 182."
+            },
+            {
+              "option": "105",
+              "text": "That includes unordered pairs with repeats. There are 14 winners and 13 remaining choices for second. The result is 182."
+            },
+            {
+              "option": "196",
+              "text": "That allows a repeated person. There are 14 winners and 13 remaining choices for second. The result is 182."
+            }
+          ],
+          "right": "182. There are 14 winners and 13 remaining choices for second. The result is 182."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Choose 4 different songs from 9 for an ordered playlist. How many playlists are possible?",
+          "answer": "3,024",
+          "wrong": [
+            {
+              "option": "56",
+              "text": "That fixes one selection and leaves the rest unordered. Order each of 126 groups in 24 ways. The result is 3,024."
+            },
+            {
+              "option": "6,561",
+              "text": "That orders the selections and allows repeats. Order each of 126 groups in 24 ways. The result is 3,024."
+            },
+            {
+              "option": "70",
+              "text": "That removes one candidate and ignores order. Order each of 126 groups in 24 ways. The result is 3,024."
+            }
+          ],
+          "right": "3,024. Order each of 126 groups in 24 ways. The result is 3,024."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Choose 3 members from 12 for a team. How many teams are possible?",
+          "answer": "220",
+          "wrong": [
+            {
+              "option": "1,320",
+              "text": "That orders every unrestricted group. Divide the 1,320 ordered lists by 6 orders per team. The result is 220."
+            },
+            {
+              "option": "55",
+              "text": "That fixes one selection and leaves the rest unordered. Divide the 1,320 ordered lists by 6 orders per team. The result is 220."
+            },
+            {
+              "option": "165",
+              "text": "That removes one candidate and ignores order. Divide the 1,320 ordered lists by 6 orders per team. The result is 220."
+            }
+          ],
+          "right": "220. Divide the 1,320 ordered lists by 6 orders per team. The result is 220."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "A team of 4 from 13 must exclude Alex and Jo. How many teams qualify?",
+          "answer": "330",
+          "wrong": [
+            {
+              "option": "17,160",
+              "text": "That orders every unrestricted group. Choose 4 members from just 11 eligible people. The result is 330."
+            },
+            {
+              "option": "220",
+              "text": "That fixes one selection and leaves the rest unordered. Choose 4 members from just 11 eligible people. The result is 330."
+            },
+            {
+              "option": "495",
+              "text": "That removes one candidate and ignores order. Choose 4 members from just 11 eligible people. The result is 330."
+            }
+          ],
+          "right": "330. Choose 4 members from just 11 eligible people. The result is 330."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Line up 5 different finalists from 14 with Alex first. How many lineups qualify?",
+          "answer": "17,160",
+          "wrong": [
+            {
+              "option": "715",
+              "text": "That fixes one selection and leaves the rest unordered. Fill 4 ordered places from 13 others. The result is 17,160."
+            },
+            {
+              "option": "240,240",
+              "text": "That orders every unrestricted group. Fill 4 ordered places from 13 others. The result is 17,160."
+            },
+            {
+              "option": "2,002",
+              "text": "That counts unrestricted groups. Fill 4 ordered places from 13 others. The result is 17,160."
+            }
+          ],
+          "right": "17,160. Fill 4 ordered places from 13 others. The result is 17,160."
+        }
+      ]
+    }
+  ]
+}

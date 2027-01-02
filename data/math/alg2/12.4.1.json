@@ -1,0 +1,185 @@
+{
+  "id": "alg2-12.4.1",
+  "number": "12.4.1",
+  "name": "Write a discrete probability distribution",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Build a discrete distribution",
+      "text": "A random variable assigns a number to each outcome. A discrete probability distribution lists each possible value once with its probability. The probabilities must be nonnegative and add to one. Keep the order of the values fixed as you write the matching probabilities. You can combine several results into one value by adding their separate chances. When some probabilities are missing, first find how much of the total is still available."
+    },
+    {
+      "heading": "Example 1",
+      "text": "Among 30 equally likely tickets, six show zero, nine show one and fifteen show two. Divide by 30 to write the ordered list 1/5, 3/10, 1/2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2",
+      "text": "If the counts arrive in the order two, zero, one, move each count with its label. The first probability still uses the six zero tickets.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3",
+      "text": "Suppose zero has probability 20% and one has 30%. Their total is 50%, leaving 50% for two.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4",
+      "text": "With 80% positive and 50% at two, subtract to get 30% at one. The other 20% must be zero.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5",
+      "text": "If 80% are at least one and 50% are at most one, their complements give 20% at zero and 50% at two. One receives the remaining 30%.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6",
+      "text": "Reserve 30% for one and split the remaining 70% between zero and two in the ratio two to five. Seven parts give 10% each, so assign 20% and 50%.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7",
+      "text": "At a different booth, zero takes 1/7. Two is twice as likely as one. Split the remaining 6/7 into three equal parts. The distribution is 1/7, 2/7, 4/7.",
+      "kind": "example"
+    },
+    {
+      "heading": "Check your reasoning",
+      "text": "Read each probability back with its value. A list can sum to one and still assign the right chances to the wrong values.",
+      "kind": "check"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "X takes only the values 0, 1 and 2. The respective chances are 45%, 20% and 35%. Write the probabilities in order for 0, 1 and 2.",
+          "answer": "9/20, 1/5, 7/20",
+          "wrong": [
+            {
+              "option": "7/20, 9/20, 1/5",
+              "text": "That puts the last share first and shifts the others. Express the three chances in twentieths. In outcome order the shares are 9, 4 and 7 out of 20."
+            },
+            {
+              "option": "9/20, 7/20, 1/5",
+              "text": "That swaps one and two. Express the three chances in twentieths. In outcome order the shares are 9, 4 and 7 out of 20."
+            },
+            {
+              "option": "1/5, 9/20, 7/20",
+              "text": "That swaps zero and one. Express the three chances in twentieths. In outcome order the shares are 9, 4 and 7 out of 20."
+            }
+          ],
+          "right": "9/20, 1/5, 7/20. Express the three chances in twentieths. In outcome order the shares are 9, 4 and 7 out of 20."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "X takes only the values 0, 1 and 2. In an equally likely pool the counts for 2, 0 and 1 are 54, 42 and 24. Write the probabilities in order for 0, 1 and 2.",
+          "answer": "7/20, 1/5, 9/20",
+          "wrong": [
+            {
+              "option": "1/5, 7/20, 9/20",
+              "text": "That swaps zero and one. Divide each count by the total of 120 and reorder by value. In outcome order the shares are 7, 4 and 9 out of 20."
+            },
+            {
+              "option": "9/20, 1/5, 7/20",
+              "text": "That exchanges the endpoints. Divide each count by the total of 120 and reorder by value. In outcome order the shares are 7, 4 and 9 out of 20."
+            },
+            {
+              "option": "7/20, 9/20, 1/5",
+              "text": "That swaps one and two. Divide each count by the total of 120 and reorder by value. In outcome order the shares are 7, 4 and 9 out of 20."
+            }
+          ],
+          "right": "7/20, 1/5, 9/20. Divide each count by the total of 120 and reorder by value. In outcome order the shares are 7, 4 and 9 out of 20."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "X takes only the values 0, 1 and 2. Among 20 equal chances, 5 give zero and 13 give two. Write the probabilities in order for 0, 1 and 2.",
+          "answer": "1/4, 1/10, 13/20",
+          "wrong": [
+            {
+              "option": "1/10, 1/4, 13/20",
+              "text": "That swaps zero and one. Subtract the outer counts from 20. In outcome order the shares are 5, 2 and 13 out of 20."
+            },
+            {
+              "option": "13/20, 1/4, 1/10",
+              "text": "That puts the last share first and shifts the others. Subtract the outer counts from 20. In outcome order the shares are 5, 2 and 13 out of 20."
+            },
+            {
+              "option": "13/20, 1/10, 1/4",
+              "text": "That exchanges the endpoints. Subtract the outer counts from 20. In outcome order the shares are 5, 2 and 13 out of 20."
+            }
+          ],
+          "right": "1/4, 1/10, 13/20. Subtract the outer counts from 20. In outcome order the shares are 5, 2 and 13 out of 20."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "X takes only the values 0, 1 and 2. P(X = 2) is 1/4 and P(X = 1) is 3/20. Write the probabilities in order for 0, 1 and 2.",
+          "answer": "3/5, 3/20, 1/4",
+          "wrong": [
+            {
+              "option": "1/4, 3/20, 3/5",
+              "text": "That exchanges the endpoints. Subtract the given probabilities from one. In outcome order the shares are 12, 3 and 5 out of 20."
+            },
+            {
+              "option": "3/20, 3/5, 1/4",
+              "text": "That swaps zero and one. Subtract the given probabilities from one. In outcome order the shares are 12, 3 and 5 out of 20."
+            },
+            {
+              "option": "3/5, 1/4, 3/20",
+              "text": "That swaps one and two. Subtract the given probabilities from one. In outcome order the shares are 12, 3 and 5 out of 20."
+            }
+          ],
+          "right": "3/5, 3/20, 1/4. Subtract the given probabilities from one. In outcome order the shares are 12, 3 and 5 out of 20."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "X takes only the values 0, 1 and 2. P(X ≤ 1) is 9/10 and P(X = 0) is 1/4. Write the probabilities in order for 0, 1 and 2.",
+          "answer": "1/4, 13/20, 1/10",
+          "wrong": [
+            {
+              "option": "1/10, 13/20, 1/4",
+              "text": "That exchanges the endpoints. Remove zero from the lower group. The complement of the lower group gives two. In outcome order the shares are 5, 13 and 2 out of 20."
+            },
+            {
+              "option": "13/20, 1/4, 1/10",
+              "text": "That swaps zero and one. Remove zero from the lower group. The complement of the lower group gives two. In outcome order the shares are 5, 13 and 2 out of 20."
+            },
+            {
+              "option": "1/10, 1/4, 13/20",
+              "text": "That puts the last share first and shifts the others. Remove zero from the lower group. The complement of the lower group gives two. In outcome order the shares are 5, 13 and 2 out of 20."
+            }
+          ],
+          "right": "1/4, 13/20, 1/10. Remove zero from the lower group. The complement of the lower group gives two. In outcome order the shares are 5, 13 and 2 out of 20."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "X takes only the values 0, 1 and 2. P(X ≥ 1) is 13/20 and P(X ≤ 1) is 4/5. Write the probabilities in order for 0, 1 and 2.",
+          "answer": "7/20, 9/20, 1/5",
+          "wrong": [
+            {
+              "option": "1/5, 7/20, 9/20",
+              "text": "That puts the last share first and shifts the others. The complement of each range gives the opposite endpoint. The middle fills the gap. In outcome order the shares are 7, 9 and 4 out of 20."
+            },
+            {
+              "option": "7/20, 1/5, 9/20",
+              "text": "That swaps one and two. The complement of each range gives the opposite endpoint. The middle fills the gap. In outcome order the shares are 7, 9 and 4 out of 20."
+            },
+            {
+              "option": "1/5, 9/20, 7/20",
+              "text": "That exchanges the endpoints. The complement of each range gives the opposite endpoint. The middle fills the gap. In outcome order the shares are 7, 9 and 4 out of 20."
+            }
+          ],
+          "right": "7/20, 9/20, 1/5. The complement of each range gives the opposite endpoint. The middle fills the gap. In outcome order the shares are 7, 9 and 4 out of 20."
+        }
+      ]
+    }
+  ]
+}

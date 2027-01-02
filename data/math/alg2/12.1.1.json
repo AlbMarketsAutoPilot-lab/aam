@@ -1,0 +1,185 @@
+{
+  "id": "alg2-12.1.1",
+  "number": "12.1.1",
+  "name": "Calculate probabilities of events",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Which outcomes count?",
+      "text": "An event is a set of possible results. When every individual result has the same chance, divide the number that meet the description by the total number. For two overlapping groups, picture four separate regions. There are members of the first group alone, members of the second alone, members of both and people outside both. Every person occupies exactly one region."
+    },
+    {
+      "heading": "Example 1",
+      "text": "Among 60 readers, 27 read mysteries. Picking a reader uniformly gives a mystery probability of 27/60, which reduces to 9/20.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2",
+      "text": "Of those readers, 11 also read poetry. Keep the shared region alone for both. Its probability is 11/60.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3",
+      "text": "To count mystery readers who skip poetry, take the 11 shared readers out of 27. That leaves 16, so the probability is 4/15.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4",
+      "text": "If 29 read poetry, adding both groups counts shared readers twice. Subtract 11 once from 56 to get 45 who read either genre.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5",
+      "text": "Outside the union are 15 readers. The chance of neither genre is therefore 15/60, or one quarter.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6",
+      "text": "Exactly one genre excludes all 11 shared readers from the union of 45. The remaining 34 give a probability of 17/30. Both or neither is its complement.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7",
+      "text": "At another library 38 of 72 read fiction, 31 read history and 16 read neither. The union contains 56 readers. The two lists total 69, so 13 names occur twice. The overlap probability is 13/72.",
+      "kind": "example"
+    },
+    {
+      "heading": "Check your reasoning",
+      "text": "Check that your four region counts are nonnegative and add to the population. An inclusive ‘or’ keeps the overlap once.",
+      "kind": "check"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Of 94 students, 18 join the art club and 23 join the music club. 7 join both. A student is chosen at random. What is the probability that this student joins the art club?",
+          "answer": "9/47",
+          "wrong": [
+            {
+              "option": "23/94",
+              "text": "That counts all music members. Use the full art count of 18, including members of both. Divide by 94. The result is 9/47."
+            },
+            {
+              "option": "27/94",
+              "text": "That counts students in exactly one club. Use the full art count of 18, including members of both. Divide by 94. The result is 9/47."
+            },
+            {
+              "option": "41/94",
+              "text": "That adds both lists without removing duplicates. Use the full art count of 18, including members of both. Divide by 94. The result is 9/47."
+            }
+          ],
+          "right": "9/47. Use the full art count of 18, including members of both. Divide by 94. The result is 9/47."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Of 77 students, 16 join the art club and 27 join the music club. 4 join both. A student is chosen at random. What is the probability that this student joins the music club?",
+          "answer": "27/77",
+          "wrong": [
+            {
+              "option": "38/77",
+              "text": "That counts only nonmembers. Keep all 27 music members, even those in art. Divide by 77. The result is 27/77."
+            },
+            {
+              "option": "5/11",
+              "text": "That counts students in exactly one club. Keep all 27 music members, even those in art. Divide by 77. The result is 27/77."
+            },
+            {
+              "option": "12/77",
+              "text": "That counts art alone. Keep all 27 music members, even those in art. Divide by 77. The result is 27/77."
+            }
+          ],
+          "right": "27/77. Keep all 27 music members, even those in art. Divide by 77. The result is 27/77."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Of 77 students, 14 join the art club and 24 join the music club. 3 join both. A student is chosen at random. What is the probability that this student joins art but not music?",
+          "answer": "1/7",
+          "wrong": [
+            {
+              "option": "5/11",
+              "text": "That includes everyone in either club. Remove the 3 shared members from 14. Divide by 77. The result is 1/7."
+            },
+            {
+              "option": "3/77",
+              "text": "That counts just the overlap. Remove the 3 shared members from 14. Divide by 77. The result is 1/7."
+            },
+            {
+              "option": "32/77",
+              "text": "That counts students in exactly one club. Remove the 3 shared members from 14. Divide by 77. The result is 1/7."
+            }
+          ],
+          "right": "1/7. Remove the 3 shared members from 14. Divide by 77. The result is 1/7."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Of 78 students, 19 join the art club and 24 join the music club. 8 join both. A student is chosen at random. What is the probability that this student joins at least one club?",
+          "answer": "35/78",
+          "wrong": [
+            {
+              "option": "4/13",
+              "text": "That counts all music members. Add 19 and 24, then subtract the repeated 8 once. Divide by 78. The result is 35/78."
+            },
+            {
+              "option": "43/78",
+              "text": "That counts only nonmembers. Add 19 and 24, then subtract the repeated 8 once. Divide by 78. The result is 35/78."
+            },
+            {
+              "option": "4/39",
+              "text": "That counts just the overlap. Add 19 and 24, then subtract the repeated 8 once. Divide by 78. The result is 35/78."
+            }
+          ],
+          "right": "35/78. Add 19 and 24, then subtract the repeated 8 once. Divide by 78. The result is 35/78."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Of 69 students, 15 join the art club and 27 join the music club. 4 join both. A student is chosen at random. What is the probability that this student joins exactly one club?",
+          "answer": "34/69",
+          "wrong": [
+            {
+              "option": "4/69",
+              "text": "That counts just the overlap. Remove the shared 4 from each club before adding. Divide by 69. The result is 34/69."
+            },
+            {
+              "option": "11/69",
+              "text": "That counts art alone. Remove the shared 4 from each club before adding. Divide by 69. The result is 34/69."
+            },
+            {
+              "option": "31/69",
+              "text": "That counts only nonmembers. Remove the shared 4 from each club before adding. Divide by 69. The result is 34/69."
+            }
+          ],
+          "right": "34/69. Remove the shared 4 from each club before adding. Divide by 69. The result is 34/69."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Of 86 students, 20 join the art club and 25 join the music club. 10 join both. A student is chosen at random. What is the probability that this student joins music but not art?",
+          "answer": "15/86",
+          "wrong": [
+            {
+              "option": "10/43",
+              "text": "That counts everyone in art. Of the 25 music members, exclude the 10 in art. Divide by 86. The result is 15/86."
+            },
+            {
+              "option": "51/86",
+              "text": "That counts only nonmembers. Of the 25 music members, exclude the 10 in art. Divide by 86. The result is 15/86."
+            },
+            {
+              "option": "35/86",
+              "text": "That includes everyone in either club. Of the 25 music members, exclude the 10 in art. Divide by 86. The result is 15/86."
+            }
+          ],
+          "right": "15/86. Of the 25 music members, exclude the 10 in art. Divide by 86. The result is 15/86."
+        }
+      ]
+    }
+  ]
+}

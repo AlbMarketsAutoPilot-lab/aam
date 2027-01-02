@@ -1,0 +1,185 @@
+{
+  "id": "alg2-12.2.2",
+  "number": "12.2.2",
+  "name": "Independence and conditional probability",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Test a conditional rate",
+      "text": "Independence means the probability of B within A matches the overall probability of B. This test requires a positive chance of A. You may also test within the complement of A when that group exists. If one group has a higher rate than the overall rate, the other must have a lower rate to balance it. Use exact fractions for comparisons because rounding can hide a small difference."
+    },
+    {
+      "heading": "Example 1",
+      "text": "A club admits 70% of all applicants and 70% of returning applicants. With equal rates, admission and returning status are independent.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2",
+      "text": "If only 61% of returning applicants are admitted, knowing that someone is returning lowers the rate by nine percentage points. The events are dependent.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3",
+      "text": "Suppose 30% of new applicants are turned down. Their admission rate is the remaining 70%. Compare that rate with the overall 70% to confirm independence.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4",
+      "text": "With independence and 40% returning applicants, multiply 40% by 70%. The joint chance of returning and being admitted is 28%.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5",
+      "text": "If 28% are admitted returners and 40% return, divide 28 by 40. The resulting 70% recovers the rate among returners.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6",
+      "text": "If admission is independent of returning, a 70% admission rate among returners gives a 30% rejection rate overall.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7",
+      "text": "At another club, 48% return and 18% are rejected returners. Divide 18 by 48 for a rejection rate of 3/8 among returners. Complement to get 5/8 admitted. Under independence the same 5/8 applies among new applicants.",
+      "kind": "example"
+    },
+    {
+      "heading": "Check your reasoning",
+      "text": "Make sure both rates refer to the same outcome. A rejection rate and an admission rate describe opposite events.",
+      "kind": "check"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "P(A) is 36% and P(B) is 64%. P(B given A) is 72%. Are A and B independent? Compare the chance of B given A with its overall chance.",
+          "answer": "Dependent, higher",
+          "wrong": [
+            {
+              "option": "Independent",
+              "text": "Independence needs equal rates. The restricted rate is 72%. Compare it with 64%."
+            },
+            {
+              "option": "Impossible together",
+              "text": "There is a positive overlap. The restricted rate is 72%. Compare it with 64%."
+            },
+            {
+              "option": "Dependent, lower",
+              "text": "Lower requires a negative change. The restricted rate is 72%. Compare it with 64%."
+            }
+          ],
+          "right": "Dependent, higher. The restricted rate is 72%. Compare it with 64%."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "A and B are independent. P(A) is 20%. P(B) is 54%. Find P(B given A).",
+          "answer": "27/50",
+          "wrong": [
+            {
+              "option": "23/50",
+              "text": "That gives the opposite event. Independence keeps B at 54% in either group. Use that same rate. The result is 27/50."
+            },
+            {
+              "option": "54/125",
+              "text": "That counts B outside A. Independence keeps B at 54% in either group. Use that same rate. The result is 27/50."
+            },
+            {
+              "option": "27/250",
+              "text": "That finds the joint chance of A and B. Independence keeps B at 54% in either group. Use that same rate. The result is 27/50."
+            }
+          ],
+          "right": "27/50. Independence keeps B at 54% in either group. Use that same rate. The result is 27/50."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "A and B are independent. P(A) is 20%. P(B given A) is 60%. Find P(not B).",
+          "answer": "2/5",
+          "wrong": [
+            {
+              "option": "12/25",
+              "text": "That counts B outside A. Independence keeps B at 60% in either group. Subtract from 100%. The result is 2/5."
+            },
+            {
+              "option": "2/25",
+              "text": "That counts A without B. Independence keeps B at 60% in either group. Subtract from 100%. The result is 2/5."
+            },
+            {
+              "option": "3/25",
+              "text": "That finds the joint chance of A and B. Independence keeps B at 60% in either group. Subtract from 100%. The result is 2/5."
+            }
+          ],
+          "right": "2/5. Independence keeps B at 60% in either group. Subtract from 100%. The result is 2/5."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "P(A) is 33% and P(B) is 43%. P(B given not A) is 39%. Are A and B independent? Compare the chance of B given not A with its overall chance.",
+          "answer": "Dependent, lower",
+          "wrong": [
+            {
+              "option": "Dependent, higher",
+              "text": "Higher requires a positive change. The restricted rate is 39%. Compare it with 43%."
+            },
+            {
+              "option": "Independent",
+              "text": "Independence needs equal rates. The restricted rate is 39%. Compare it with 43%."
+            },
+            {
+              "option": "Impossible together",
+              "text": "There is a positive overlap. The restricted rate is 39%. Compare it with 43%."
+            }
+          ],
+          "right": "Dependent, lower. The restricted rate is 39%. Compare it with 43%."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "P(A) is 29% and P(B) is 59%. P(A and B) is 1,711/10,000. Are A and B independent? Compare the chance of B given A with its overall chance.",
+          "answer": "Independent",
+          "wrong": [
+            {
+              "option": "Dependent, higher",
+              "text": "Higher requires a positive change. Divide the joint chance by 29%. The restricted rate is 59%. Compare it with 59%."
+            },
+            {
+              "option": "Impossible together",
+              "text": "There is a positive overlap. Divide the joint chance by 29%. The restricted rate is 59%. Compare it with 59%."
+            },
+            {
+              "option": "Dependent, lower",
+              "text": "Lower requires a negative change. Divide the joint chance by 29%. The restricted rate is 59%. Compare it with 59%."
+            }
+          ],
+          "right": "Independent. Divide the joint chance by 29%. The restricted rate is 59%. Compare it with 59%."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "A and B are independent. P(A) is 17%. P(A and B) is 1,003/10,000. Find P(B).",
+          "answer": "59/100",
+          "wrong": [
+            {
+              "option": "4,897/10,000",
+              "text": "That counts B outside A. Divide the joint probability by 17% to get the conditional rate. Independence keeps B at 59% in either group. Use that same rate. The result is 59/100."
+            },
+            {
+              "option": "17/100",
+              "text": "That uses the rate of A. Divide the joint probability by 17% to get the conditional rate. Independence keeps B at 59% in either group. Use that same rate. The result is 59/100."
+            },
+            {
+              "option": "41/100",
+              "text": "That gives the opposite event. Divide the joint probability by 17% to get the conditional rate. Independence keeps B at 59% in either group. Use that same rate. The result is 59/100."
+            }
+          ],
+          "right": "59/100. Divide the joint probability by 17% to get the conditional rate. Independence keeps B at 59% in either group. Use that same rate. The result is 59/100."
+        }
+      ]
+    }
+  ]
+}
