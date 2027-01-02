@@ -3,6 +3,15 @@
 **Read at the start, and nothing more:** this file, `docs/PLAN.md`, the file of the next step if the plan names one,
 `git log --oneline -3`.
 
+## Required first action when Claude resumes work
+
+- [ ] Before starting Topic 9 or making other changes, check the [earlier Claude Code session](https://claude.ai/code/session_01Us8wEMyW7zCEDEbDbVmc9d)
+  and its workspace for an Algebra 2 Topic 8 branch, unmerged or unpushed commits, and uncommitted edits. Check remote branches and open pull requests too.
+  Corrected Topic 8 is already in `main` through `0b36598`. Compare any recovered work with `main`, especially
+  `src/math/alg2/trig08.ts`, `src/math/alg2/t08a.ts`, `src/math/alg2/extra08.ts` and `test/alg2/extra08.ts`.
+  Report the branch name, commit IDs and any unique changes to the owner before merging, overwriting or deleting anything.
+  If access is unavailable, report what remains unverified and leave this item open. Mark it complete once verified and reported.
+
 ## Tokens and quality
 - The owner is on a limited plan: spend as few tokens as possible, **but never sacrifice quality to save them**.
 - Read only what the step needs, by parts (`grep -n`, `sed -n`); the math files are very big. No subagents or web
