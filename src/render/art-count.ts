@@ -18,6 +18,7 @@ import { type AGrid, agrid, type ATiles, atiles, type LDiv, ldiv, type Pasc, pas
 import { type Arch, arch, type Arrows, arrows, type Sketch, sketch, type Win, win } from "./art-func";
 import { type RTri, rtri, type UCirc, ucirc, type Wave, wave } from "./art-trig";
 import { type Argand, argand } from "./art-complex";
+import { type Conic, conic } from "./art-conic";
 import { type Angs, angs } from "./art-angle";
 import { type RSol, rsol } from "./art-solid";
 import { type Scat, scat, type TWay, tway } from "./art-biv";
@@ -152,7 +153,7 @@ export type CountPic =
   | BPlot
   | Spin
   | OTree
-  | Calc | Arrows | Sketch | Win | Arch | ATiles | AGrid | Synd | LDiv | Pasc | RTri | UCirc | Wave | Argand | Angs | Scat | TWay | RSol
+  | Calc | Arrows | Sketch | Win | Arch | ATiles | AGrid | Synd | LDiv | Pasc | RTri | UCirc | Wave | Argand | Conic | Angs | Scat | TWay | RSol
   | OGrid
   | Circ
   | Parts
@@ -939,6 +940,7 @@ function drawn(p: CountPic): string {
     case "ucirc": return ucirc(p);
     case "wave": return wave(p);
     case "argand": return argand(p);
+    case "conic": return conic(p);
     case "angs": return angs(p);
     case "rsol": return rsol(p);
     case "scat": return scat(p);

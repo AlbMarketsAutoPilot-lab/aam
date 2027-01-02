@@ -1,0 +1,437 @@
+{
+  "id": "alg2-9.2.4",
+  "number": "9.2.4",
+  "name": "Graph circles",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Check a graph in two directions",
+      "text": "A circle collects every point at one fixed distance from a center. The horizontal and vertical changes form the legs of a right triangle. Their squares add to the squared radius. In standard form, (x − h)² + (y − k)² = r², the center is (h, k). Mark the center before counting intervals. From the center, move the same distance left, right, up and down. A circle must meet all four points."
+    },
+    {
+      "heading": "Example 1: Separate three numbers",
+      "text": "For (x − 11)² + (y + 12)² = 49 the center is (11, −12). The squared radius is 49, the radius is 7 and the diameter spans 14.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Count intervals",
+      "text": "The left and right edges are at x = −4 and x = 4. Their midpoint has x-coordinate zero. The center is (0, 1), so the equation is x² + (y − 1)² = 16.",
+      "kind": "example",
+      "pic": {
+        "kind": "conic",
+        "curve": "circle",
+        "h": 0,
+        "k": 1,
+        "a": 4,
+        "b": 4,
+        "vertical": false
+      }
+    },
+    {
+      "heading": "Example 3: Travel from the center",
+      "text": "Start at (−12, 11) with radius 6. Add 6 to x alone for the rightmost point (−6, 11). Add 6 to y alone for the highest point (−12, 17).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Use opposite ends",
+      "text": "Average the endpoints (−3, −3) and (3, 5) to find (0, 1). A trip from the center to one end goes three across and four up. That makes the radius 5.",
+      "kind": "example",
+      "pic": {
+        "kind": "conic",
+        "curve": "circle",
+        "h": 0,
+        "k": 1,
+        "a": 5,
+        "b": 5,
+        "vertical": false,
+        "marks": "diameter"
+      }
+    },
+    {
+      "heading": "Example 5: Keep an exact square",
+      "text": "From center (11, 13) to (13, 16), the changes are 2 and 3. Their squares add to 13. Use (x − 11)² + (y − 13)² = 13 even though the radius is √13.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Complete both groups",
+      "text": "In x² + y²−22x + 24y = −216, half of −22 is −11 and half of 24 is 12. Add 121 and 144 on both sides. The new right side is 49.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Use a boundary point to decide",
+      "text": "Divide 3x²+3y²+72x − 66y = −687 by 3 and complete the squares. Look for center (−12, 11) and radius 6. The point (−6, 11) is six to the right, so the curve must pass through it.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A diameter goes all the way through the center. Halve its length before squaring, even when the segment slopes.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Substitute a boundary point. Both squares must be nonnegative and their sum must equal the number on the right.",
+      "kind": "check"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "For this circle, find the matching graph. (x + 1)² + (y + 2)² = 25.",
+          "answer": "(x + 1)² + (y + 2)² = 25",
+          "wrong": [
+            {
+              "option": "(x + 1)² + (y + 2)² = 16",
+              "text": "That circle has a radius one too small. Set the shifted expressions to zero to locate (−1, −2). Use center (−1, −2) and radius 5. The squared radius is 25 and the diameter is 10."
+            },
+            {
+              "option": "(x − 1)² + (y + 2)² = 25",
+              "text": "That reflects the graph across the y-axis. Set the shifted expressions to zero to locate (−1, −2). Use center (−1, −2) and radius 5. The squared radius is 25 and the diameter is 10."
+            },
+            {
+              "option": "(x + 1)² + (y + 2)² = 36",
+              "text": "That radius counts one extra interval. Set the shifted expressions to zero to locate (−1, −2). Use center (−1, −2) and radius 5. The squared radius is 25 and the diameter is 10."
+            }
+          ],
+          "right": "(x + 1)² + (y + 2)² = 25. Set the shifted expressions to zero to locate (−1, −2). Use center (−1, −2) and radius 5. The squared radius is 25 and the diameter is 10.",
+          "optionPics": {
+            "(x + 1)² + (y + 2)² = 25": {
+              "kind": "conic",
+              "curve": "circle",
+              "h": -1,
+              "k": -2,
+              "a": 5,
+              "b": 5,
+              "vertical": false
+            },
+            "(x + 1)² + (y + 2)² = 16": {
+              "kind": "conic",
+              "curve": "circle",
+              "h": -1,
+              "k": -2,
+              "a": 4,
+              "b": 4,
+              "vertical": false
+            },
+            "(x − 1)² + (y + 2)² = 25": {
+              "kind": "conic",
+              "curve": "circle",
+              "h": 1,
+              "k": -2,
+              "a": 5,
+              "b": 5,
+              "vertical": false
+            },
+            "(x + 1)² + (y + 2)² = 36": {
+              "kind": "conic",
+              "curve": "circle",
+              "h": -1,
+              "k": -2,
+              "a": 6,
+              "b": 6,
+              "vertical": false
+            }
+          }
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "For this circle, find the matching graph. Center (1, 1), radius 3.",
+          "answer": "(x − 1)² + (y − 1)² = 9",
+          "wrong": [
+            {
+              "option": "(x + 1)² + (y − 1)² = 9",
+              "text": "That reflects the graph across the y-axis. Square the radius 3 to get 9. Use center (1, 1) and radius 3. The squared radius is 9 and the diameter is 6."
+            },
+            {
+              "option": "(x − 1)² + (y − 1)² = 4",
+              "text": "That circle has a radius one too small. Square the radius 3 to get 9. Use center (1, 1) and radius 3. The squared radius is 9 and the diameter is 6."
+            },
+            {
+              "option": "(x − 1)² + (y − 1)² = 16",
+              "text": "That radius counts one extra interval. Square the radius 3 to get 9. Use center (1, 1) and radius 3. The squared radius is 9 and the diameter is 6."
+            }
+          ],
+          "right": "(x − 1)² + (y − 1)² = 9. Square the radius 3 to get 9. Use center (1, 1) and radius 3. The squared radius is 9 and the diameter is 6.",
+          "optionPics": {
+            "(x − 1)² + (y − 1)² = 9": {
+              "kind": "conic",
+              "curve": "circle",
+              "h": 1,
+              "k": 1,
+              "a": 3,
+              "b": 3,
+              "vertical": false
+            },
+            "(x + 1)² + (y − 1)² = 9": {
+              "kind": "conic",
+              "curve": "circle",
+              "h": -1,
+              "k": 1,
+              "a": 3,
+              "b": 3,
+              "vertical": false
+            },
+            "(x − 1)² + (y − 1)² = 4": {
+              "kind": "conic",
+              "curve": "circle",
+              "h": 1,
+              "k": 1,
+              "a": 2,
+              "b": 2,
+              "vertical": false
+            },
+            "(x − 1)² + (y − 1)² = 16": {
+              "kind": "conic",
+              "curve": "circle",
+              "h": 1,
+              "k": 1,
+              "a": 4,
+              "b": 4,
+              "vertical": false
+            }
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "For this circle, find the matching graph. 2x² + 2y² − 4x + 8y = 40.",
+          "answer": "(x − 1)² + (y + 2)² = 25",
+          "wrong": [
+            {
+              "option": "(x − 1)² + (y − 2)² = 25",
+              "text": "That reflects the graph across the x-axis. Add 2 to both sides for the x square. Add 8 to both sides for the y square. Divide by 2 to get (x − 1)² + (y + 2)² = 25. Use center (1, −2) and radius 5. The squared radius is 25 and the diameter is 10."
+            },
+            {
+              "option": "(x − 1)² + (y + 2)² = 36",
+              "text": "That radius counts one extra interval. Add 2 to both sides for the x square. Add 8 to both sides for the y square. Divide by 2 to get (x − 1)² + (y + 2)² = 25. Use center (1, −2) and radius 5. The squared radius is 25 and the diameter is 10."
+            },
+            {
+              "option": "(x − 1)² + (y + 2)² = 16",
+              "text": "That circle has a radius one too small. Add 2 to both sides for the x square. Add 8 to both sides for the y square. Divide by 2 to get (x − 1)² + (y + 2)² = 25. Use center (1, −2) and radius 5. The squared radius is 25 and the diameter is 10."
+            }
+          ],
+          "right": "(x − 1)² + (y + 2)² = 25. Add 2 to both sides for the x square. Add 8 to both sides for the y square. Divide by 2 to get (x − 1)² + (y + 2)² = 25. Use center (1, −2) and radius 5. The squared radius is 25 and the diameter is 10.",
+          "optionPics": {
+            "(x − 1)² + (y + 2)² = 25": {
+              "kind": "conic",
+              "curve": "circle",
+              "h": 1,
+              "k": -2,
+              "a": 5,
+              "b": 5,
+              "vertical": false
+            },
+            "(x − 1)² + (y − 2)² = 25": {
+              "kind": "conic",
+              "curve": "circle",
+              "h": 1,
+              "k": 2,
+              "a": 5,
+              "b": 5,
+              "vertical": false
+            },
+            "(x − 1)² + (y + 2)² = 36": {
+              "kind": "conic",
+              "curve": "circle",
+              "h": 1,
+              "k": -2,
+              "a": 6,
+              "b": 6,
+              "vertical": false
+            },
+            "(x − 1)² + (y + 2)² = 16": {
+              "kind": "conic",
+              "curve": "circle",
+              "h": 1,
+              "k": -2,
+              "a": 4,
+              "b": 4,
+              "vertical": false
+            }
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "For this circle, find the matching graph. Diameter endpoints (−4, 1) and (6, 1).",
+          "answer": "(x − 1)² + (y − 1)² = 25",
+          "wrong": [
+            {
+              "option": "(x − 1)² + (y − 1)² = 16",
+              "text": "That circle has a radius one too small. Average corresponding coordinates to get (1, 1). Square and add the coordinate changes to get 25. Use center (1, 1) and radius 5. The squared radius is 25 and the diameter is 10."
+            },
+            {
+              "option": "(x − 1)² + (y + 1)² = 25",
+              "text": "That reflects the graph across the x-axis. Average corresponding coordinates to get (1, 1). Square and add the coordinate changes to get 25. Use center (1, 1) and radius 5. The squared radius is 25 and the diameter is 10."
+            },
+            {
+              "option": "(x + 1)² + (y − 1)² = 25",
+              "text": "That reflects the graph across the y-axis. Average corresponding coordinates to get (1, 1). Square and add the coordinate changes to get 25. Use center (1, 1) and radius 5. The squared radius is 25 and the diameter is 10."
+            }
+          ],
+          "right": "(x − 1)² + (y − 1)² = 25. Average corresponding coordinates to get (1, 1). Square and add the coordinate changes to get 25. Use center (1, 1) and radius 5. The squared radius is 25 and the diameter is 10.",
+          "optionPics": {
+            "(x − 1)² + (y − 1)² = 25": {
+              "kind": "conic",
+              "curve": "circle",
+              "h": 1,
+              "k": 1,
+              "a": 5,
+              "b": 5,
+              "vertical": false
+            },
+            "(x − 1)² + (y − 1)² = 16": {
+              "kind": "conic",
+              "curve": "circle",
+              "h": 1,
+              "k": 1,
+              "a": 4,
+              "b": 4,
+              "vertical": false
+            },
+            "(x − 1)² + (y + 1)² = 25": {
+              "kind": "conic",
+              "curve": "circle",
+              "h": 1,
+              "k": -1,
+              "a": 5,
+              "b": 5,
+              "vertical": false
+            },
+            "(x + 1)² + (y − 1)² = 25": {
+              "kind": "conic",
+              "curve": "circle",
+              "h": -1,
+              "k": 1,
+              "a": 5,
+              "b": 5,
+              "vertical": false
+            }
+          }
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "For this circle, find the matching graph. Center (−1, 2), boundary point (−1, −3).",
+          "answer": "(x + 1)² + (y − 2)² = 25",
+          "wrong": [
+            {
+              "option": "(x + 1)² + (y − 2)² = 16",
+              "text": "That circle has a radius one too small. Square and add the coordinate changes to get 25. Use center (−1, 2) and radius 5. The squared radius is 25 and the diameter is 10."
+            },
+            {
+              "option": "(x + 1)² + (y + 2)² = 25",
+              "text": "That reflects the graph across the x-axis. Square and add the coordinate changes to get 25. Use center (−1, 2) and radius 5. The squared radius is 25 and the diameter is 10."
+            },
+            {
+              "option": "(x + 1)² + (y − 2)² = 36",
+              "text": "That radius counts one extra interval. Square and add the coordinate changes to get 25. Use center (−1, 2) and radius 5. The squared radius is 25 and the diameter is 10."
+            }
+          ],
+          "right": "(x + 1)² + (y − 2)² = 25. Square and add the coordinate changes to get 25. Use center (−1, 2) and radius 5. The squared radius is 25 and the diameter is 10.",
+          "optionPics": {
+            "(x + 1)² + (y − 2)² = 25": {
+              "kind": "conic",
+              "curve": "circle",
+              "h": -1,
+              "k": 2,
+              "a": 5,
+              "b": 5,
+              "vertical": false
+            },
+            "(x + 1)² + (y − 2)² = 16": {
+              "kind": "conic",
+              "curve": "circle",
+              "h": -1,
+              "k": 2,
+              "a": 4,
+              "b": 4,
+              "vertical": false
+            },
+            "(x + 1)² + (y + 2)² = 25": {
+              "kind": "conic",
+              "curve": "circle",
+              "h": -1,
+              "k": -2,
+              "a": 5,
+              "b": 5,
+              "vertical": false
+            },
+            "(x + 1)² + (y − 2)² = 36": {
+              "kind": "conic",
+              "curve": "circle",
+              "h": -1,
+              "k": 2,
+              "a": 6,
+              "b": 6,
+              "vertical": false
+            }
+          }
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "For this circle, find the matching graph. 2x² + 2y² − 8x + 8y = 10.",
+          "answer": "(x − 2)² + (y + 2)² = 13",
+          "wrong": [
+            {
+              "option": "(x − 2)² + (y + 2)² = 13/2",
+              "text": "That divides the squared radius between the axes. Either squared change can take the entire value. Add 8 to both sides for the x square. Add 8 to both sides for the y square. Divide by 2 to get (x − 2)² + (y + 2)² = 13. The center is (2, −2). Keep the squared radius 13 on the right. The radius is √13. The radius lies between 3 and 4 because their squares bracket 13."
+            },
+            {
+              "option": "(x − 2)² + (y + 2)² = 13/4",
+              "text": "That treats the radius as a diameter and halves it. Add 8 to both sides for the x square. Add 8 to both sides for the y square. Divide by 2 to get (x − 2)² + (y + 2)² = 13. The center is (2, −2). Keep the squared radius 13 on the right. The radius is √13. The radius lies between 3 and 4 because their squares bracket 13."
+            },
+            {
+              "option": "(x + 2)² + (y + 2)² = 13",
+              "text": "That reflects the center across the y-axis. Add 8 to both sides for the x square. Add 8 to both sides for the y square. Divide by 2 to get (x − 2)² + (y + 2)² = 13. The center is (2, −2). Keep the squared radius 13 on the right. The radius is √13. The radius lies between 3 and 4 because their squares bracket 13."
+            }
+          ],
+          "right": "(x − 2)² + (y + 2)² = 13. Add 8 to both sides for the x square. Add 8 to both sides for the y square. Divide by 2 to get (x − 2)² + (y + 2)² = 13. The center is (2, −2). Keep the squared radius 13 on the right. The radius is √13. The radius lies between 3 and 4 because their squares bracket 13.",
+          "optionPics": {
+            "(x − 2)² + (y + 2)² = 13": {
+              "kind": "conic",
+              "curve": "circle",
+              "h": 2,
+              "k": -2,
+              "a": 3.605551275463989,
+              "b": 3.605551275463989,
+              "vertical": false
+            },
+            "(x − 2)² + (y + 2)² = 13/2": {
+              "kind": "conic",
+              "curve": "circle",
+              "h": 2,
+              "k": -2,
+              "a": 2.5495097567963922,
+              "b": 2.5495097567963922,
+              "vertical": false
+            },
+            "(x − 2)² + (y + 2)² = 13/4": {
+              "kind": "conic",
+              "curve": "circle",
+              "h": 2,
+              "k": -2,
+              "a": 1.8027756377319946,
+              "b": 1.8027756377319946,
+              "vertical": false
+            },
+            "(x + 2)² + (y + 2)² = 13": {
+              "kind": "conic",
+              "curve": "circle",
+              "h": -2,
+              "k": -2,
+              "a": 3.605551275463989,
+              "b": 3.605551275463989,
+              "vertical": false
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

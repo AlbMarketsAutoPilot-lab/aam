@@ -1,0 +1,208 @@
+{
+  "id": "alg2-9.3.3",
+  "number": "9.3.3",
+  "name": "Write equations of ellipses in standard form using properties",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Build an ellipse from its properties",
+      "text": "An ellipse has two perpendicular symmetry axes. In standard form two squared changes divided by positive numbers add to 1. The larger denominator belongs to the major axis. Its square root is the distance a from the center to a vertex. The smaller square root b gives the distance to a co-vertex. Average opposite endpoints to find the center. If one reach is unknown, substitute another point. Subtract the known fraction from 1 and solve for the missing denominator."
+    },
+    {
+      "heading": "Example 1: Halve full lengths",
+      "text": "A vertical major axis of length 18 and minor axis of length 8 give vertical reach 9 and horizontal reach 4. At (12, 11) write (x − 12)²/16 + (y − 11)²/81 = 1.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Read horizontal reach",
+      "text": "In (x − 11)²/64 + (y + 12)²/9 = 1, the center is (11, −12). The horizontal reach is 8 and the vertical reach is 3. The longer direction is horizontal.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Start with the longer direction",
+      "text": "At center (11, −12), move eight left and right for vertices (3, −12) and (19, −12). Move three down and up for co-vertices (11, −15) and (11, −9).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Read a tall ellipse",
+      "text": "The lowest and highest points are (0, −4) and (0, 6). Halfway is (0, 1). The major axis spans 10, while the horizontal axis from x = −3 to x = 3 spans 6.",
+      "kind": "example",
+      "pic": {
+        "kind": "conic",
+        "curve": "ellipse",
+        "h": 0,
+        "k": 1,
+        "a": 5,
+        "b": 3,
+        "vertical": true
+      }
+    },
+    {
+      "heading": "Example 5: Build from the graph",
+      "text": "The horizontal step is 3 and the vertical step is 5. Square each step beneath its own coordinate to get x²/9 + (y − 1)²/25 = 1.",
+      "kind": "example",
+      "pic": {
+        "kind": "conic",
+        "curve": "ellipse",
+        "h": 0,
+        "k": 1,
+        "a": 5,
+        "b": 3,
+        "vertical": true
+      }
+    },
+    {
+      "heading": "Example 6: Use co-vertices",
+      "text": "Co-vertices (7, 12) and (15, 12) give center (11, 12) and horizontal reach 4. A major length of 18 means a vertical reach of 9.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Determine both denominators",
+      "text": "Vertices (1, 12) and (21, 12) put the center at (11, 12) with a = 10. At (17, 16) the first term is 36/100. The other term must be 16/25, so 16/b² = 16/25. Thus b = 5. Write (x − 11)²/100 + (y − 12)²/25 = 1.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The larger denominator can sit under either variable. Take square roots before measuring any step on the coordinate grid.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Substitute an endpoint. One squared change should vanish and the other fraction should equal 1. Try the other axis too.",
+      "kind": "check"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "For this ellipse, find the equation in standard form. Center (−3, 3), vertical major axis of length 10, minor axis of length 6.",
+          "answer": "(y − 3)²/25 + (x + 3)²/9 = 1",
+          "wrong": [
+            {
+              "option": "(y − 3)²/25 + (x − 3)²/9 = 1",
+              "text": "That reverses the sign of the horizontal shift. Halve each full length. The major axis is vertical. The distances along and across it are 5 and 3. The larger denominator puts the major axis along y. From (−3, 3), measure 3 horizontally and 5 vertically. Square those distances for denominators 9 and 25."
+            },
+            {
+              "option": "(y − 3)²/100 + (x + 3)²/9 = 1",
+              "text": "That doubles only the distance along the main axis. Halve each full length. The major axis is vertical. The distances along and across it are 5 and 3. The larger denominator puts the major axis along y. From (−3, 3), measure 3 horizontally and 5 vertically. Square those distances for denominators 9 and 25."
+            },
+            {
+              "option": "(y + 3)²/25 + (x − 3)²/9 = 1",
+              "text": "That reverses both coordinate shifts. Halve each full length. The major axis is vertical. The distances along and across it are 5 and 3. The larger denominator puts the major axis along y. From (−3, 3), measure 3 horizontally and 5 vertically. Square those distances for denominators 9 and 25."
+            }
+          ],
+          "right": "(y − 3)²/25 + (x + 3)²/9 = 1. Halve each full length. The major axis is vertical. The distances along and across it are 5 and 3. The larger denominator puts the major axis along y. From (−3, 3), measure 3 horizontally and 5 vertically. Square those distances for denominators 9 and 25."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "For this ellipse, find the center. Vertices (−2, −1) and (8, −1), minor axis of length 2.",
+          "answer": "(3, −1)",
+          "wrong": [
+            {
+              "option": "(3, 1)",
+              "text": "That reverses the sign of the vertical shift. Average corresponding coordinates to get (3, −1). Halve each full length. The major axis is horizontal. The distances along and across it are 5 and 1. The larger denominator puts the major axis along x. From (3, −1), measure 5 horizontally and 1 vertically."
+            },
+            {
+              "option": "(−3, 1)",
+              "text": "That reverses both coordinate shifts. Average corresponding coordinates to get (3, −1). Halve each full length. The major axis is horizontal. The distances along and across it are 5 and 1. The larger denominator puts the major axis along x. From (3, −1), measure 5 horizontally and 1 vertically."
+            },
+            {
+              "option": "(−3, −1)",
+              "text": "That reverses the sign of the horizontal shift. Average corresponding coordinates to get (3, −1). Halve each full length. The major axis is horizontal. The distances along and across it are 5 and 1. The larger denominator puts the major axis along x. From (3, −1), measure 5 horizontally and 1 vertically."
+            }
+          ],
+          "right": "(3, −1). Average corresponding coordinates to get (3, −1). Halve each full length. The major axis is horizontal. The distances along and across it are 5 and 1. The larger denominator puts the major axis along x. From (3, −1), measure 5 horizontally and 1 vertically."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "For this ellipse, find the equation in standard form. Vertices (−4, −4) and (2, −4), minor axis of length 2.",
+          "answer": "(x + 1)²/9 + (y + 4)²/1 = 1",
+          "wrong": [
+            {
+              "option": "(x + 1)²/36 + (y + 4)²/1 = 1",
+              "text": "That doubles only the distance along the main axis. Average corresponding coordinates to get (−1, −4). Halve each full length. The major axis is horizontal. The distances along and across it are 3 and 1. The larger denominator puts the major axis along x. From (−1, −4), measure 3 horizontally and 1 vertically. Square those distances for denominators 9 and 1."
+            },
+            {
+              "option": "(x + 1)²/9 + (y − 4)²/1 = 1",
+              "text": "That reverses the sign of the vertical shift. Average corresponding coordinates to get (−1, −4). Halve each full length. The major axis is horizontal. The distances along and across it are 3 and 1. The larger denominator puts the major axis along x. From (−1, −4), measure 3 horizontally and 1 vertically. Square those distances for denominators 9 and 1."
+            },
+            {
+              "option": "(y + 4)²/9 + (x + 1)²/1 = 1",
+              "text": "That swaps the horizontal and vertical roles. Average corresponding coordinates to get (−1, −4). Halve each full length. The major axis is horizontal. The distances along and across it are 3 and 1. The larger denominator puts the major axis along x. From (−1, −4), measure 3 horizontally and 1 vertically. Square those distances for denominators 9 and 1."
+            }
+          ],
+          "right": "(x + 1)²/9 + (y + 4)²/1 = 1. Average corresponding coordinates to get (−1, −4). Halve each full length. The major axis is horizontal. The distances along and across it are 3 and 1. The larger denominator puts the major axis along x. From (−1, −4), measure 3 horizontally and 1 vertically. Square those distances for denominators 9 and 1."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "For this ellipse, find the equation in standard form. Vertices (−1, 3) and (9, 3), co-vertices (4, 1) and (4, 5).",
+          "answer": "(x − 4)²/25 + (y − 3)²/4 = 1",
+          "wrong": [
+            {
+              "option": "(x − 4)²/25 + (y + 3)²/4 = 1",
+              "text": "That reverses the sign of the vertical shift. Average corresponding coordinates to get (4, 3). The major axis is horizontal. The distances along and across it are 5 and 2. The larger denominator puts the major axis along x. From (4, 3), measure 5 horizontally and 2 vertically. Square those distances for denominators 25 and 4."
+            },
+            {
+              "option": "(x − 4)²/100 + (y − 3)²/16 = 1",
+              "text": "That uses full lengths as distances from the center. Average corresponding coordinates to get (4, 3). The major axis is horizontal. The distances along and across it are 5 and 2. The larger denominator puts the major axis along x. From (4, 3), measure 5 horizontally and 2 vertically. Square those distances for denominators 25 and 4."
+            },
+            {
+              "option": "(y − 3)²/25 + (x − 4)²/4 = 1",
+              "text": "That swaps the horizontal and vertical roles. Average corresponding coordinates to get (4, 3). The major axis is horizontal. The distances along and across it are 5 and 2. The larger denominator puts the major axis along x. From (4, 3), measure 5 horizontally and 2 vertically. Square those distances for denominators 25 and 4."
+            }
+          ],
+          "right": "(x − 4)²/25 + (y − 3)²/4 = 1. Average corresponding coordinates to get (4, 3). The major axis is horizontal. The distances along and across it are 5 and 2. The larger denominator puts the major axis along x. From (4, 3), measure 5 horizontally and 2 vertically. Square those distances for denominators 25 and 4."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "For this ellipse, find the equation in standard form. Co-vertices (7, 1) and (9, 1), major axis of length 8.",
+          "answer": "(y − 1)²/16 + (x − 8)²/1 = 1",
+          "wrong": [
+            {
+              "option": "(x − 8)²/16 + (y − 1)²/1 = 1",
+              "text": "That swaps the horizontal and vertical roles. Average corresponding coordinates to get (8, 1). Halve each full length. The major axis is vertical. The distances along and across it are 4 and 1. The larger denominator puts the major axis along y. From (8, 1), measure 1 horizontally and 4 vertically. Square those distances for denominators 1 and 16."
+            },
+            {
+              "option": "(y + 1)²/16 + (x − 8)²/1 = 1",
+              "text": "That reverses the sign of the vertical shift. Average corresponding coordinates to get (8, 1). Halve each full length. The major axis is vertical. The distances along and across it are 4 and 1. The larger denominator puts the major axis along y. From (8, 1), measure 1 horizontally and 4 vertically. Square those distances for denominators 1 and 16."
+            },
+            {
+              "option": "(y − 1)²/64 + (x − 8)²/1 = 1",
+              "text": "That doubles only the distance along the main axis. Average corresponding coordinates to get (8, 1). Halve each full length. The major axis is vertical. The distances along and across it are 4 and 1. The larger denominator puts the major axis along y. From (8, 1), measure 1 horizontally and 4 vertically. Square those distances for denominators 1 and 16."
+            }
+          ],
+          "right": "(y − 1)²/16 + (x − 8)²/1 = 1. Average corresponding coordinates to get (8, 1). Halve each full length. The major axis is vertical. The distances along and across it are 4 and 1. The larger denominator puts the major axis along y. From (8, 1), measure 1 horizontally and 4 vertically. Square those distances for denominators 1 and 16."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "For this ellipse, find the minor axis length. Vertices (2, −16) and (2, 24), point on the ellipse (14, 16).",
+          "answer": "30",
+          "wrong": [
+            {
+              "option": "20",
+              "text": "That gives half the other axis. Average corresponding coordinates to get (2, 4). The axial distance is 20. Substituting (14, 16) gives 1 − 9/25 = 16/25 for the second squared fraction. Divide 144 by that fraction to get 225. The larger denominator puts the major axis along y. From (2, 4), measure 15 horizontally and 20 vertically. Double each distance for the full length."
+            },
+            {
+              "option": "40",
+              "text": "That measures the other axis. Average corresponding coordinates to get (2, 4). The axial distance is 20. Substituting (14, 16) gives 1 − 9/25 = 16/25 for the second squared fraction. Divide 144 by that fraction to get 225. The larger denominator puts the major axis along y. From (2, 4), measure 15 horizontally and 20 vertically. Double each distance for the full length."
+            },
+            {
+              "option": "225",
+              "text": "That uses a squared distance. Average corresponding coordinates to get (2, 4). The axial distance is 20. Substituting (14, 16) gives 1 − 9/25 = 16/25 for the second squared fraction. Divide 144 by that fraction to get 225. The larger denominator puts the major axis along y. From (2, 4), measure 15 horizontally and 20 vertically. Double each distance for the full length."
+            }
+          ],
+          "right": "30. Average corresponding coordinates to get (2, 4). The axial distance is 20. Substituting (14, 16) gives 1 − 9/25 = 16/25 for the second squared fraction. Divide 144 by that fraction to get 225. The larger denominator puts the major axis along y. From (2, 4), measure 15 horizontally and 20 vertically. Double each distance for the full length."
+        }
+      ]
+    }
+  ]
+}

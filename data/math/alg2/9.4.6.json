@@ -1,0 +1,208 @@
+{
+  "id": "alg2-9.4.6",
+  "number": "9.4.6",
+  "name": "Find the length of the transverse or conjugate axes of a hyperbola",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Measure the transverse and conjugate axes",
+      "text": "A hyperbola has two branches. In standard form one squared fraction minus another equals 1. The positive term gives the transverse direction. Its denominator is a² and the other denominator is b². Measure a from the center to either vertex. Measure b across that direction to construct the guide rectangle. Double a for the transverse length and b for the conjugate length. Neither one has to be longer. A branch point can reveal the missing length even without a picture."
+    },
+    {
+      "heading": "Example 1: Follow the positive term",
+      "text": "In (y − 11)²/9 − (x + 12)²/25 = 1, the center is (−12, 11). The positive y term makes the branches open up and down even though 9 is smaller.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Step to each vertex",
+      "text": "From (−12, 11), move three down and three up to reach (−12, 8) and (−12, 14). The transverse axis spans 6 and the conjugate axis spans 10.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Inspect the rectangle",
+      "text": "The branches turn at (−4, 1) and (4, 1), so the center is (0, 1). The top edge is at y = 4, three above the center. The upper right corner is (4, 4).",
+      "kind": "example",
+      "pic": {
+        "kind": "conic",
+        "curve": "hyperbola",
+        "h": 0,
+        "k": 1,
+        "a": 4,
+        "b": 3,
+        "vertical": false
+      }
+    },
+    {
+      "heading": "Example 4: Use a corner",
+      "text": "Vertices (11, 7) and (11, 17) have midpoint (11, 12). A rectangle corner at (18, 17) lies seven across from the upper vertex. The horizontal reach is 7 and the vertical reach is 5.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Keep the negative multiplier",
+      "text": "For 4x²−9y²−88x − 216y = 956, add 484 and subtract 1,296 on both sides. This gives 4(x − 11)² − 9(y + 12)² = 144. Divide through for denominators 36 and 16.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Normalize before choosing",
+      "text": "Divide 9(x − 11)² − 4(y + 12)² = −144 by −144. The y term becomes positive, with denominator 36. Move six vertically from (11, −12) to (11, −18) and (11, −6).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Recover a full length",
+      "text": "Center (11, 12) and vertex (17, 12) give a = 6. Substitute (21, 16) to get 100/36 − 16/b² = 1. Thus 16/b² = 16/9 and b is 3. The conjugate length is 6.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A guide rectangle helps you measure the curve. Its corners do not lie on the hyperbola. The vertices sit halfway along opposite edges.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Test a vertex in the equation. Its positive fraction should equal 1 and its subtracted fraction should vanish.",
+      "kind": "check"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "For this hyperbola, find the transverse axis length. (y − 1)²/9 − (x + 3)²/36 = 1.",
+          "answer": "6",
+          "wrong": [
+            {
+              "option": "9",
+              "text": "That uses a squared distance. Set the shifted expressions to zero to locate (−3, 1). The positive term puts the transverse axis along y. From (−3, 1), measure 6 horizontally and 3 vertically. Double each distance for the full length."
+            },
+            {
+              "option": "36",
+              "text": "That squares the full span. Set the shifted expressions to zero to locate (−3, 1). The positive term puts the transverse axis along y. From (−3, 1), measure 6 horizontally and 3 vertically. Double each distance for the full length."
+            },
+            {
+              "option": "12",
+              "text": "That doubles the full span. Set the shifted expressions to zero to locate (−3, 1). The positive term puts the transverse axis along y. From (−3, 1), measure 6 horizontally and 3 vertically. Double each distance for the full length."
+            }
+          ],
+          "right": "6. Set the shifted expressions to zero to locate (−3, 1). The positive term puts the transverse axis along y. From (−3, 1), measure 6 horizontally and 3 vertically. Double each distance for the full length."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "For this hyperbola, find the conjugate axis length. (x − 1)²/9 − (y − 1)²/4 = 1.",
+          "answer": "4",
+          "wrong": [
+            {
+              "option": "3",
+              "text": "That gives half the other axis. Set the shifted expressions to zero to locate (1, 1). The positive term puts the transverse axis along x. From (1, 1), measure 3 horizontally and 2 vertically. Double each distance for the full length."
+            },
+            {
+              "option": "1",
+              "text": "That halves the distance from the center. Set the shifted expressions to zero to locate (1, 1). The positive term puts the transverse axis along x. From (1, 1), measure 3 horizontally and 2 vertically. Double each distance for the full length."
+            },
+            {
+              "option": "2",
+              "text": "That uses the distance from the center. Set the shifted expressions to zero to locate (1, 1). The positive term puts the transverse axis along x. From (1, 1), measure 3 horizontally and 2 vertically. Double each distance for the full length."
+            }
+          ],
+          "right": "4. Set the shifted expressions to zero to locate (1, 1). The positive term puts the transverse axis along x. From (1, 1), measure 3 horizontally and 2 vertically. Double each distance for the full length."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "For this hyperbola, find the conjugate axis length. Each grid square spans 1. Use the dashed guide rectangle.",
+          "answer": "6",
+          "wrong": [
+            {
+              "option": "4",
+              "text": "That gives half the other axis. The extreme grid coordinates −2 and 6 horizontally and −5 and 1 vertically on the rectangle give midpoint (2, −2). The positive term puts the transverse axis along x. From (2, −2), measure 4 horizontally and 3 vertically. Double each distance for the full length."
+            },
+            {
+              "option": "3/2",
+              "text": "That halves the distance from the center. The extreme grid coordinates −2 and 6 horizontally and −5 and 1 vertically on the rectangle give midpoint (2, −2). The positive term puts the transverse axis along x. From (2, −2), measure 4 horizontally and 3 vertically. Double each distance for the full length."
+            },
+            {
+              "option": "3",
+              "text": "That uses the distance from the center. The extreme grid coordinates −2 and 6 horizontally and −5 and 1 vertically on the rectangle give midpoint (2, −2). The positive term puts the transverse axis along x. From (2, −2), measure 4 horizontally and 3 vertically. Double each distance for the full length."
+            }
+          ],
+          "right": "6. The extreme grid coordinates −2 and 6 horizontally and −5 and 1 vertically on the rectangle give midpoint (2, −2). The positive term puts the transverse axis along x. From (2, −2), measure 4 horizontally and 3 vertically. Double each distance for the full length.",
+          "pic": {
+            "kind": "conic",
+            "curve": "hyperbola",
+            "h": 2,
+            "k": -2,
+            "a": 4,
+            "b": 3,
+            "vertical": false
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "For this hyperbola, find the transverse axis length. −18x² + 8y² − 144x + 64y = 232.",
+          "answer": "6",
+          "wrong": [
+            {
+              "option": "3",
+              "text": "That uses the distance from the center. Subtract 288 from both sides for the x square. Add 128 to both sides for the y square. Divide by 72 to get (y + 4)²/9 − (x + 4)²/4 = 1. The positive term puts the transverse axis along y. From (−4, −4), measure 2 horizontally and 3 vertically. Double each distance for the full length."
+            },
+            {
+              "option": "2",
+              "text": "That gives half the other axis. Subtract 288 from both sides for the x square. Add 128 to both sides for the y square. Divide by 72 to get (y + 4)²/9 − (x + 4)²/4 = 1. The positive term puts the transverse axis along y. From (−4, −4), measure 2 horizontally and 3 vertically. Double each distance for the full length."
+            },
+            {
+              "option": "4",
+              "text": "That measures the other axis. Subtract 288 from both sides for the x square. Add 128 to both sides for the y square. Divide by 72 to get (y + 4)²/9 − (x + 4)²/4 = 1. The positive term puts the transverse axis along y. From (−4, −4), measure 2 horizontally and 3 vertically. Double each distance for the full length."
+            }
+          ],
+          "right": "6. Subtract 288 from both sides for the x square. Add 128 to both sides for the y square. Divide by 72 to get (y + 4)²/9 − (x + 4)²/4 = 1. The positive term puts the transverse axis along y. From (−4, −4), measure 2 horizontally and 3 vertically. Double each distance for the full length."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "For this hyperbola, find the conjugate axis length. −18x² + 32y² + 108x − 256y = −638.",
+          "answer": "6",
+          "wrong": [
+            {
+              "option": "3/2",
+              "text": "That halves the distance from the center. Subtract 162 from both sides for the x square. Add 512 to both sides for the y square. Divide by −288 to get (x − 3)²/16 − (y − 4)²/9 = 1. The positive term puts the transverse axis along x. From (3, 4), measure 4 horizontally and 3 vertically. Double each distance for the full length."
+            },
+            {
+              "option": "9",
+              "text": "That uses a squared distance. Subtract 162 from both sides for the x square. Add 512 to both sides for the y square. Divide by −288 to get (x − 3)²/16 − (y − 4)²/9 = 1. The positive term puts the transverse axis along x. From (3, 4), measure 4 horizontally and 3 vertically. Double each distance for the full length."
+            },
+            {
+              "option": "36",
+              "text": "That squares the full span. Subtract 162 from both sides for the x square. Add 512 to both sides for the y square. Divide by −288 to get (x − 3)²/16 − (y − 4)²/9 = 1. The positive term puts the transverse axis along x. From (3, 4), measure 4 horizontally and 3 vertically. Double each distance for the full length."
+            }
+          ],
+          "right": "6. Subtract 162 from both sides for the x square. Add 512 to both sides for the y square. Divide by −288 to get (x − 3)²/16 − (y − 4)²/9 = 1. The positive term puts the transverse axis along x. From (3, 4), measure 4 horizontally and 3 vertically. Double each distance for the full length."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "For this hyperbola, find the transverse axis length. Vertices (−1, 7) and (−1, 9), conjugate axis of length 6.",
+          "answer": "2",
+          "wrong": [
+            {
+              "option": "1",
+              "text": "That uses the distance from the center. Average corresponding coordinates to get (−1, 8). Halve each full length. The transverse axis is vertical. The distances along and across it are 1 and 3. The positive term puts the transverse axis along y. From (−1, 8), measure 3 horizontally and 1 vertically. Double each distance for the full length."
+            },
+            {
+              "option": "1/2",
+              "text": "That halves the distance from the center. Average corresponding coordinates to get (−1, 8). Halve each full length. The transverse axis is vertical. The distances along and across it are 1 and 3. The positive term puts the transverse axis along y. From (−1, 8), measure 3 horizontally and 1 vertically. Double each distance for the full length."
+            },
+            {
+              "option": "3",
+              "text": "That gives half the other axis. Average corresponding coordinates to get (−1, 8). Halve each full length. The transverse axis is vertical. The distances along and across it are 1 and 3. The positive term puts the transverse axis along y. From (−1, 8), measure 3 horizontally and 1 vertically. Double each distance for the full length."
+            }
+          ],
+          "right": "2. Average corresponding coordinates to get (−1, 8). Halve each full length. The transverse axis is vertical. The distances along and across it are 1 and 3. The positive term puts the transverse axis along y. From (−1, 8), measure 3 horizontally and 1 vertically. Double each distance for the full length."
+        }
+      ]
+    }
+  ]
+}

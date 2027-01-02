@@ -1,0 +1,208 @@
+{
+  "id": "alg2-9.4.5",
+  "number": "9.4.5",
+  "name": "Find the vertices of a hyperbola",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Locate both vertices",
+      "text": "A hyperbola has two branches. In standard form one squared fraction minus another equals 1. The positive term gives the transverse direction. Its denominator is a² and the other denominator is b². Measure a from the center to either vertex. Measure b across that direction to construct the guide rectangle. Once the positive term is clear, take the square root of its denominator. Change only that coordinate, once in each direction. Leave the perpendicular coordinate fixed."
+    },
+    {
+      "heading": "Example 1: Follow the positive term",
+      "text": "In (y − 11)²/9 − (x + 12)²/25 = 1, the center is (−12, 11). The positive y term makes the branches open up and down even though 9 is smaller.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Step to each vertex",
+      "text": "From (−12, 11), move three down and three up to reach (−12, 8) and (−12, 14). The transverse axis spans 6 and the conjugate axis spans 10.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Inspect the rectangle",
+      "text": "The branches turn at (−4, 1) and (4, 1), so the center is (0, 1). The top edge is at y = 4, three above the center. The upper right corner is (4, 4).",
+      "kind": "example",
+      "pic": {
+        "kind": "conic",
+        "curve": "hyperbola",
+        "h": 0,
+        "k": 1,
+        "a": 4,
+        "b": 3,
+        "vertical": false
+      }
+    },
+    {
+      "heading": "Example 4: Use a corner",
+      "text": "Vertices (11, 7) and (11, 17) have midpoint (11, 12). A rectangle corner at (18, 17) lies seven across from the upper vertex. The horizontal reach is 7 and the vertical reach is 5.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Keep the negative multiplier",
+      "text": "For 4x²−9y²−88x − 216y = 956, add 484 and subtract 1,296 on both sides. This gives 4(x − 11)² − 9(y + 12)² = 144. Divide through for denominators 36 and 16.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Normalize before choosing",
+      "text": "Divide 9(x − 11)² − 4(y + 12)² = −144 by −144. The y term becomes positive, with denominator 36. Move six vertically from (11, −12) to (11, −18) and (11, −6).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Normalize a scaled equation",
+      "text": "Divide 18x²−8y²−396x − 192y = −1,602 by 2. Complete the squares to obtain 9(x − 11)² − 4(y + 12)² = −288. Divide by −288. The y denominator is 72. Its square root is 6√2, so the vertices are (11, −12 ± 6√2).",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A guide rectangle helps you measure the curve. Its corners do not lie on the hyperbola. The vertices sit halfway along opposite edges.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Test a vertex in the equation. Its positive fraction should equal 1 and its subtracted fraction should vanish.",
+      "kind": "check"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "For this hyperbola, find the vertices. (y − 2)²/1 − (x + 1)²/9 = 1.",
+          "answer": "(−1, 1) and (−1, 3)",
+          "wrong": [
+            {
+              "option": "(1, −3) and (1, −1)",
+              "text": "That reverses both coordinate shifts. Set the shifted expressions to zero to locate (−1, 2). The positive term puts the transverse axis along y. From (−1, 2), measure 3 horizontally and 1 vertically."
+            },
+            {
+              "option": "(−2, 2) and (0, 2)",
+              "text": "That swaps the horizontal and vertical roles. Set the shifted expressions to zero to locate (−1, 2). The positive term puts the transverse axis along y. From (−1, 2), measure 3 horizontally and 1 vertically."
+            },
+            {
+              "option": "(−1, −3) and (−1, −1)",
+              "text": "That reverses the sign of the vertical shift. Set the shifted expressions to zero to locate (−1, 2). The positive term puts the transverse axis along y. From (−1, 2), measure 3 horizontally and 1 vertically."
+            }
+          ],
+          "right": "(−1, 1) and (−1, 3). Set the shifted expressions to zero to locate (−1, 2). The positive term puts the transverse axis along y. From (−1, 2), measure 3 horizontally and 1 vertically."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "For this hyperbola, find the vertices. Each grid square spans 1. Use the dashed guide rectangle.",
+          "answer": "(−2, −2) and (4, −2)",
+          "wrong": [
+            {
+              "option": "(−4, 2) and (2, 2)",
+              "text": "That reverses both coordinate shifts. The extreme grid coordinates −2 and 4 horizontally and −3 and −1 vertically on the rectangle give midpoint (1, −2). The positive term puts the transverse axis along x. From (1, −2), measure 3 horizontally and 1 vertically."
+            },
+            {
+              "option": "(−1/2, −2) and (5/2, −2)",
+              "text": "That halves both distances a second time. The extreme grid coordinates −2 and 4 horizontally and −3 and −1 vertically on the rectangle give midpoint (1, −2). The positive term puts the transverse axis along x. From (1, −2), measure 3 horizontally and 1 vertically."
+            },
+            {
+              "option": "(−5, −2) and (7, −2)",
+              "text": "That uses full lengths as distances from the center. The extreme grid coordinates −2 and 4 horizontally and −3 and −1 vertically on the rectangle give midpoint (1, −2). The positive term puts the transverse axis along x. From (1, −2), measure 3 horizontally and 1 vertically."
+            }
+          ],
+          "right": "(−2, −2) and (4, −2). The extreme grid coordinates −2 and 4 horizontally and −3 and −1 vertically on the rectangle give midpoint (1, −2). The positive term puts the transverse axis along x. From (1, −2), measure 3 horizontally and 1 vertically.",
+          "pic": {
+            "kind": "conic",
+            "curve": "hyperbola",
+            "h": 1,
+            "k": -2,
+            "a": 3,
+            "b": 1,
+            "vertical": false
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "For this hyperbola, find the vertices. −72x² + 50y² + 144x − 500y = 622.",
+          "answer": "(1, −1) and (1, 11)",
+          "wrong": [
+            {
+              "option": "(1, −7) and (1, 17)",
+              "text": "That uses full lengths as distances from the center. Subtract 72 from both sides for the x square. Add 1,250 to both sides for the y square. Divide by 1,800 to get (y − 5)²/36 − (x − 1)²/25 = 1. The positive term puts the transverse axis along y. From (1, 5), measure 5 horizontally and 6 vertically."
+            },
+            {
+              "option": "(−1, −11) and (−1, 1)",
+              "text": "That reverses both coordinate shifts. Subtract 72 from both sides for the x square. Add 1,250 to both sides for the y square. Divide by 1,800 to get (y − 5)²/36 − (x − 1)²/25 = 1. The positive term puts the transverse axis along y. From (1, 5), measure 5 horizontally and 6 vertically."
+            },
+            {
+              "option": "(−1, −1) and (−1, 11)",
+              "text": "That reverses the sign of the horizontal shift. Subtract 72 from both sides for the x square. Add 1,250 to both sides for the y square. Divide by 1,800 to get (y − 5)²/36 − (x − 1)²/25 = 1. The positive term puts the transverse axis along y. From (1, 5), measure 5 horizontally and 6 vertically."
+            }
+          ],
+          "right": "(1, −1) and (1, 11). Subtract 72 from both sides for the x square. Add 1,250 to both sides for the y square. Divide by 1,800 to get (y − 5)²/36 − (x − 1)²/25 = 1. The positive term puts the transverse axis along y. From (1, 5), measure 5 horizontally and 6 vertically."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "For this hyperbola, find the vertices. Center (−3, 4), one vertex (−3, 2), conjugate axis of length 6.",
+          "answer": "(−3, 2) and (−3, 6)",
+          "wrong": [
+            {
+              "option": "(−3, 3) and (−3, 5)",
+              "text": "That halves both distances a second time. The vertex is 2 from the center. Reflect it through (−3, 4) for the other vertex. Half the conjugate length is 3. The positive term puts the transverse axis along y. From (−3, 4), measure 3 horizontally and 2 vertically."
+            },
+            {
+              "option": "(−3, −6) and (−3, −2)",
+              "text": "That reverses the sign of the vertical shift. The vertex is 2 from the center. Reflect it through (−3, 4) for the other vertex. Half the conjugate length is 3. The positive term puts the transverse axis along y. From (−3, 4), measure 3 horizontally and 2 vertically."
+            },
+            {
+              "option": "(3, −6) and (3, −2)",
+              "text": "That reverses both coordinate shifts. The vertex is 2 from the center. Reflect it through (−3, 4) for the other vertex. Half the conjugate length is 3. The positive term puts the transverse axis along y. From (−3, 4), measure 3 horizontally and 2 vertically."
+            }
+          ],
+          "right": "(−3, 2) and (−3, 6). The vertex is 2 from the center. Reflect it through (−3, 4) for the other vertex. Half the conjugate length is 3. The positive term puts the transverse axis along y. From (−3, 4), measure 3 horizontally and 2 vertically."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "For this hyperbola, find the vertices. −12x² + 27y² − 120x + 432y = −1,320.",
+          "answer": "(−5, −10) and (−5, −6)",
+          "wrong": [
+            {
+              "option": "(−5, 6) and (−5, 10)",
+              "text": "That reverses the sign of the vertical shift. Subtract 300 from both sides for the x square. Add 1,728 to both sides for the y square. Divide by 108 to get (y + 8)²/4 − (x + 5)²/9 = 1. The positive term puts the transverse axis along y. From (−5, −8), measure 3 horizontally and 2 vertically."
+            },
+            {
+              "option": "(5, −10) and (5, −6)",
+              "text": "That reverses the sign of the horizontal shift. Subtract 300 from both sides for the x square. Add 1,728 to both sides for the y square. Divide by 108 to get (y + 8)²/4 − (x + 5)²/9 = 1. The positive term puts the transverse axis along y. From (−5, −8), measure 3 horizontally and 2 vertically."
+            },
+            {
+              "option": "(−5, −12) and (−5, −4)",
+              "text": "That uses full lengths as distances from the center. Subtract 300 from both sides for the x square. Add 1,728 to both sides for the y square. Divide by 108 to get (y + 8)²/4 − (x + 5)²/9 = 1. The positive term puts the transverse axis along y. From (−5, −8), measure 3 horizontally and 2 vertically."
+            }
+          ],
+          "right": "(−5, −10) and (−5, −6). Subtract 300 from both sides for the x square. Add 1,728 to both sides for the y square. Divide by 108 to get (y + 8)²/4 − (x + 5)²/9 = 1. The positive term puts the transverse axis along y. From (−5, −8), measure 3 horizontally and 2 vertically."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "For this hyperbola, find the direction of the transverse axis. −18x² + 32y² + 36x − 192y = −558.",
+          "answer": "horizontal",
+          "wrong": [
+            {
+              "option": "vertical",
+              "text": "That switches the two axes. Subtract 18 from both sides for the x square. Add 288 to both sides for the y square. Divide by −288 to get (x − 1)²/16 − (y − 3)²/9 = 1. The positive term puts the transverse axis along x. From (1, 3), measure 4 horizontally and 3 vertically."
+            },
+            {
+              "option": "diagonal rising to the right",
+              "text": "That joins opposite corners of a rectangle. Subtract 18 from both sides for the x square. Add 288 to both sides for the y square. Divide by −288 to get (x − 1)²/16 − (y − 3)²/9 = 1. The positive term puts the transverse axis along x. From (1, 3), measure 4 horizontally and 3 vertically."
+            },
+            {
+              "option": "diagonal falling to the right",
+              "text": "A diagonal would require a rotated axis. Subtract 18 from both sides for the x square. Add 288 to both sides for the y square. Divide by −288 to get (x − 1)²/16 − (y − 3)²/9 = 1. The positive term puts the transverse axis along x. From (1, 3), measure 4 horizontally and 3 vertically."
+            }
+          ],
+          "right": "horizontal. Subtract 18 from both sides for the x square. Add 288 to both sides for the y square. Divide by −288 to get (x − 1)²/16 − (y − 3)²/9 = 1. The positive term puts the transverse axis along x. From (1, 3), measure 4 horizontally and 3 vertically."
+        }
+      ]
+    }
+  ]
+}

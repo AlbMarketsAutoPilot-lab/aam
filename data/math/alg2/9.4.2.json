@@ -1,0 +1,262 @@
+{
+  "id": "alg2-9.4.2",
+  "number": "9.4.2",
+  "name": "Write equations of hyperbolas in standard form from graphs",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Read a hyperbola from its graph",
+      "text": "A hyperbola has two branches. In standard form one squared fraction minus another equals 1. The positive term gives the transverse direction. Its denominator is a² and the other denominator is b². Measure a from the center to either vertex. Measure b across that direction to construct the guide rectangle. Average the coordinates of the two turning points. Count intervals from their midpoint to the sides of the dashed rectangle. Square each distance under the matching variable."
+    },
+    {
+      "heading": "Example 1: Inspect the rectangle",
+      "text": "The branches turn at (−4, 1) and (4, 1), so the center is (0, 1). The top edge is at y = 4, three above the center. The upper right corner is (4, 4).",
+      "kind": "example",
+      "pic": {
+        "kind": "conic",
+        "curve": "hyperbola",
+        "h": 0,
+        "k": 1,
+        "a": 4,
+        "b": 3,
+        "vertical": false
+      }
+    },
+    {
+      "heading": "Example 2: Choose the order",
+      "text": "The branches open sideways. Use the horizontal square first and subtract the vertical square. The half-width is 4 and the half-height is 3, giving x²/16 − (y − 1)²/9 = 1.",
+      "kind": "example",
+      "pic": {
+        "kind": "conic",
+        "curve": "hyperbola",
+        "h": 0,
+        "k": 1,
+        "a": 4,
+        "b": 3,
+        "vertical": false
+      }
+    },
+    {
+      "heading": "Example 3: Follow the positive term",
+      "text": "In (y − 11)²/9 − (x + 12)²/25 = 1, the center is (−12, 11). The positive y term makes the branches open up and down even though 9 is smaller.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Step to each vertex",
+      "text": "From (−12, 11), move three down and three up to reach (−12, 8) and (−12, 14). The transverse axis spans 6 and the conjugate axis spans 10.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Use a corner",
+      "text": "Vertices (11, 7) and (11, 17) have midpoint (11, 12). A rectangle corner at (18, 17) lies seven across from the upper vertex. The horizontal reach is 7 and the vertical reach is 5.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Find the missing edge",
+      "text": "If the center is (11, 12) and the right edge is at x = 18, its distance is 7. The left edge must be at x = 4.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Combine branches and rectangle",
+      "text": "Vertices (11, 7) and (11, 17) give center (11, 12) and vertical reach 5. The corner (18, 17) gives horizontal reach 7. Write (y − 12)²/25 − (x − 11)²/49 = 1.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A guide rectangle helps you measure the curve. Its corners do not lie on the hyperbola. The vertices sit halfway along opposite edges.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Test a vertex in the equation. Its positive fraction should equal 1 and its subtracted fraction should vanish.",
+      "kind": "check"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "For this hyperbola, find the center. Each grid square spans 1. Use the dashed guide rectangle.",
+          "answer": "(−2, −1)",
+          "wrong": [
+            {
+              "option": "(−2, 1)",
+              "text": "That reverses the sign of the vertical shift. The extreme grid coordinates −6 and 2 horizontally and −6 and 4 vertically on the rectangle give midpoint (−2, −1). The positive term puts the transverse axis along y. From (−2, −1), measure 4 horizontally and 5 vertically."
+            },
+            {
+              "option": "(2, −1)",
+              "text": "That reverses the sign of the horizontal shift. The extreme grid coordinates −6 and 2 horizontally and −6 and 4 vertically on the rectangle give midpoint (−2, −1). The positive term puts the transverse axis along y. From (−2, −1), measure 4 horizontally and 5 vertically."
+            },
+            {
+              "option": "(2, 1)",
+              "text": "That reverses both coordinate shifts. The extreme grid coordinates −6 and 2 horizontally and −6 and 4 vertically on the rectangle give midpoint (−2, −1). The positive term puts the transverse axis along y. From (−2, −1), measure 4 horizontally and 5 vertically."
+            }
+          ],
+          "right": "(−2, −1). The extreme grid coordinates −6 and 2 horizontally and −6 and 4 vertically on the rectangle give midpoint (−2, −1). The positive term puts the transverse axis along y. From (−2, −1), measure 4 horizontally and 5 vertically.",
+          "pic": {
+            "kind": "conic",
+            "curve": "hyperbola",
+            "h": -2,
+            "k": -1,
+            "a": 5,
+            "b": 4,
+            "vertical": true
+          }
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "For this hyperbola, find the direction of the transverse axis. Each grid square spans 1. Use the dashed guide rectangle.",
+          "answer": "horizontal",
+          "wrong": [
+            {
+              "option": "vertical",
+              "text": "That switches the two axes. The extreme grid coordinates −3 and −1 horizontally and −6 and 4 vertically on the rectangle give midpoint (−2, −1). The positive term puts the transverse axis along x. From (−2, −1), measure 1 horizontally and 5 vertically."
+            },
+            {
+              "option": "diagonal falling to the right",
+              "text": "A diagonal would require a rotated axis. The extreme grid coordinates −3 and −1 horizontally and −6 and 4 vertically on the rectangle give midpoint (−2, −1). The positive term puts the transverse axis along x. From (−2, −1), measure 1 horizontally and 5 vertically."
+            },
+            {
+              "option": "diagonal rising to the right",
+              "text": "That joins opposite corners of a rectangle. The extreme grid coordinates −3 and −1 horizontally and −6 and 4 vertically on the rectangle give midpoint (−2, −1). The positive term puts the transverse axis along x. From (−2, −1), measure 1 horizontally and 5 vertically."
+            }
+          ],
+          "right": "horizontal. The extreme grid coordinates −3 and −1 horizontally and −6 and 4 vertically on the rectangle give midpoint (−2, −1). The positive term puts the transverse axis along x. From (−2, −1), measure 1 horizontally and 5 vertically.",
+          "pic": {
+            "kind": "conic",
+            "curve": "hyperbola",
+            "h": -2,
+            "k": -1,
+            "a": 1,
+            "b": 5,
+            "vertical": false
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "For this hyperbola, find the transverse axis length. Each grid square spans 1. Use the dashed guide rectangle.",
+          "answer": "6",
+          "wrong": [
+            {
+              "option": "2",
+              "text": "That measures the other axis. The extreme grid coordinates −2 and 0 horizontally and −2 and 4 vertically on the rectangle give midpoint (−1, 1). The positive term puts the transverse axis along y. From (−1, 1), measure 1 horizontally and 3 vertically. Double each distance for the full length."
+            },
+            {
+              "option": "3/2",
+              "text": "That halves the distance from the center. The extreme grid coordinates −2 and 0 horizontally and −2 and 4 vertically on the rectangle give midpoint (−1, 1). The positive term puts the transverse axis along y. From (−1, 1), measure 1 horizontally and 3 vertically. Double each distance for the full length."
+            },
+            {
+              "option": "1",
+              "text": "That gives half the other axis. The extreme grid coordinates −2 and 0 horizontally and −2 and 4 vertically on the rectangle give midpoint (−1, 1). The positive term puts the transverse axis along y. From (−1, 1), measure 1 horizontally and 3 vertically. Double each distance for the full length."
+            }
+          ],
+          "right": "6. The extreme grid coordinates −2 and 0 horizontally and −2 and 4 vertically on the rectangle give midpoint (−1, 1). The positive term puts the transverse axis along y. From (−1, 1), measure 1 horizontally and 3 vertically. Double each distance for the full length.",
+          "pic": {
+            "kind": "conic",
+            "curve": "hyperbola",
+            "h": -1,
+            "k": 1,
+            "a": 3,
+            "b": 1,
+            "vertical": true
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "For this hyperbola, find the equation in standard form. Use the extreme points of the guide rectangle. Each square spans 1.",
+          "answer": "(x + 1)²/9 − (y − 1)²/4 = 1",
+          "wrong": [
+            {
+              "option": "(y − 1)²/9 − (x + 1)²/4 = 1",
+              "text": "That swaps the horizontal and vertical roles. Average −4 and 2 for the horizontal midpoint and −1 and 3 for the vertical midpoint. The half-spans are 3 and 2. The positive term puts the transverse axis along x. From (−1, 1), measure 3 horizontally and 2 vertically. Square those distances for denominators 9 and 4."
+            },
+            {
+              "option": "(x + 1)²/9 − (y + 1)²/4 = 1",
+              "text": "That reverses the sign of the vertical shift. Average −4 and 2 for the horizontal midpoint and −1 and 3 for the vertical midpoint. The half-spans are 3 and 2. The positive term puts the transverse axis along x. From (−1, 1), measure 3 horizontally and 2 vertically. Square those distances for denominators 9 and 4."
+            },
+            {
+              "option": "(x − 1)²/9 − (y − 1)²/4 = 1",
+              "text": "That reverses the sign of the horizontal shift. Average −4 and 2 for the horizontal midpoint and −1 and 3 for the vertical midpoint. The half-spans are 3 and 2. The positive term puts the transverse axis along x. From (−1, 1), measure 3 horizontally and 2 vertically. Square those distances for denominators 9 and 4."
+            }
+          ],
+          "right": "(x + 1)²/9 − (y − 1)²/4 = 1. Average −4 and 2 for the horizontal midpoint and −1 and 3 for the vertical midpoint. The half-spans are 3 and 2. The positive term puts the transverse axis along x. From (−1, 1), measure 3 horizontally and 2 vertically. Square those distances for denominators 9 and 4.",
+          "pic": {
+            "kind": "conic",
+            "curve": "hyperbola",
+            "h": -1,
+            "k": 1,
+            "a": 3,
+            "b": 2,
+            "vertical": false
+          }
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "For this hyperbola, find the denominators under the x and y squares, in that order. Each grid square spans 1. Use the dashed guide rectangle.",
+          "answer": "(4, 25)",
+          "wrong": [
+            {
+              "option": "(4, 100)",
+              "text": "That doubles only the distance along the main axis. The extreme grid coordinates −3 and 1 horizontally and −7 and 3 vertically on the rectangle give midpoint (−1, −2). The positive term puts the transverse axis along y. From (−1, −2), measure 2 horizontally and 5 vertically. Square those distances for denominators 4 and 25."
+            },
+            {
+              "option": "(16, 100)",
+              "text": "That uses full lengths as distances from the center. The extreme grid coordinates −3 and 1 horizontally and −7 and 3 vertically on the rectangle give midpoint (−1, −2). The positive term puts the transverse axis along y. From (−1, −2), measure 2 horizontally and 5 vertically. Square those distances for denominators 4 and 25."
+            },
+            {
+              "option": "(1, 25/4)",
+              "text": "That halves both distances a second time. The extreme grid coordinates −3 and 1 horizontally and −7 and 3 vertically on the rectangle give midpoint (−1, −2). The positive term puts the transverse axis along y. From (−1, −2), measure 2 horizontally and 5 vertically. Square those distances for denominators 4 and 25."
+            }
+          ],
+          "right": "(4, 25). The extreme grid coordinates −3 and 1 horizontally and −7 and 3 vertically on the rectangle give midpoint (−1, −2). The positive term puts the transverse axis along y. From (−1, −2), measure 2 horizontally and 5 vertically. Square those distances for denominators 4 and 25.",
+          "pic": {
+            "kind": "conic",
+            "curve": "hyperbola",
+            "h": -1,
+            "k": -2,
+            "a": 5,
+            "b": 2,
+            "vertical": true
+          }
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "For this hyperbola, find the lengths of the transverse and conjugate axes, in that order. Each grid square spans 1. Use the dashed guide rectangle.",
+          "answer": "(8, 10)",
+          "wrong": [
+            {
+              "option": "(16, 20)",
+              "text": "That uses full lengths as distances from the center. The extreme grid coordinates −3 and 7 horizontally and −3 and 5 vertically on the rectangle give midpoint (2, 1). The positive term puts the transverse axis along y. From (2, 1), measure 5 horizontally and 4 vertically. Double each distance for the full length."
+            },
+            {
+              "option": "(4, 5)",
+              "text": "That halves both distances a second time. The extreme grid coordinates −3 and 7 horizontally and −3 and 5 vertically on the rectangle give midpoint (2, 1). The positive term puts the transverse axis along y. From (2, 1), measure 5 horizontally and 4 vertically. Double each distance for the full length."
+            },
+            {
+              "option": "(16, 10)",
+              "text": "That doubles only the distance along the main axis. The extreme grid coordinates −3 and 7 horizontally and −3 and 5 vertically on the rectangle give midpoint (2, 1). The positive term puts the transverse axis along y. From (2, 1), measure 5 horizontally and 4 vertically. Double each distance for the full length."
+            }
+          ],
+          "right": "(8, 10). The extreme grid coordinates −3 and 7 horizontally and −3 and 5 vertically on the rectangle give midpoint (2, 1). The positive term puts the transverse axis along y. From (2, 1), measure 5 horizontally and 4 vertically. Double each distance for the full length.",
+          "pic": {
+            "kind": "conic",
+            "curve": "hyperbola",
+            "h": 2,
+            "k": 1,
+            "a": 4,
+            "b": 5,
+            "vertical": true
+          }
+        }
+      ]
+    }
+  ]
+}

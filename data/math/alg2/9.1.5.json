@@ -1,0 +1,219 @@
+{
+  "id": "alg2-9.1.5",
+  "number": "9.1.5",
+  "name": "Find the focus or directrix of a parabola",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Place the focus and directrix",
+      "text": "A parabola consists of points equally far from a fixed point, the focus, and a fixed line, the directrix. The symmetry axis passes through the focus at a right angle to that line. The vertex is halfway across the gap. Call the signed step from vertex to focus p. In vertex form the squared term has coefficient 1/(4p). If you know the multiplier, take its reciprocal and divide by four. Move along the axis by this signed amount for the focus. Move back the same distance for the perpendicular line."
+    },
+    {
+      "heading": "Example 1: Measure from the vertex",
+      "text": "For vertex (11, −12) and focus (11, −10), move up two. Now p is 2, so the coefficient is 1/8. Move down two from the vertex for directrix y = −14.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Follow the unsquared variable",
+      "text": "In x = −1/12(y + 11)² + 13, the square can only lower x. Start at (13, −11) and open left. The axis is y = −11.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Work from the line",
+      "text": "With vertex (12, 11) and directrix x = 15, the curve opens left. The focus must be three left at (9, 11). The resulting equation is x = −1/12(y − 11)² + 12.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Bisect the gap",
+      "text": "The focus is (−2, 1) and the dashed line is x = 2. Their halfway point along y = 1 is (0, 1). The signed step is −2, giving x = −1/8(y − 1)².",
+      "kind": "example",
+      "pic": {
+        "kind": "conic",
+        "curve": "parabola",
+        "h": 0,
+        "k": 1,
+        "a": -2,
+        "b": 1,
+        "vertical": false,
+        "marks": "focus"
+      }
+    },
+    {
+      "heading": "Example 5: Make a square",
+      "text": "For x²−22x − 8y = −25, add 121 to both sides. This gives (x − 11)² = 8y + 96. Divide by 8 and isolate y to get y = 1/8(x − 11)² − 12.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Read a marked point",
+      "text": "The graph turns at (0, 1) and passes through (4, 3). The vertical change is 2 while the horizontal change is 4. Divide 2 by 16 to obtain y = 1/8x² + 1.",
+      "kind": "example",
+      "pic": {
+        "kind": "conic",
+        "curve": "parabola",
+        "h": 0,
+        "k": 1,
+        "a": 2,
+        "b": 1,
+        "vertical": true
+      }
+    },
+    {
+      "heading": "Example 7: Start with an ordinary point",
+      "text": "A horizontal parabola turns at (12, 11) and contains (9, 17). Divide −3 by 36 for coefficient −1/12. Its reciprocal divided by four gives −3. The focus is (9, 11) and the directrix is x = 15.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Read the coordinate that makes the square zero. The sign inside the parentheses reverses when you solve for that coordinate.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Test a point on each side of the axis. Opposite changes across the axis should produce the same change along it.",
+      "kind": "check"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "For this parabola, find the focus. y = −1/4(x + 3)² + 3.",
+          "answer": "(−3, 2)",
+          "wrong": [
+            {
+              "option": "(3, −4)",
+              "text": "That reverses both coordinate shifts. Set the shifted expressions to zero to locate (−3, 3). The axis is x = −3. The coefficient −1/4 gives signed focal distance −1 by taking its reciprocal and dividing by 4. Move down toward the focus and the same distance the other way for the directrix."
+            },
+            {
+              "option": "(−3, −4)",
+              "text": "That reverses the sign of the vertical shift. Set the shifted expressions to zero to locate (−3, 3). The axis is x = −3. The coefficient −1/4 gives signed focal distance −1 by taking its reciprocal and dividing by 4. Move down toward the focus and the same distance the other way for the directrix."
+            },
+            {
+              "option": "(3, 2)",
+              "text": "That reverses the sign of the horizontal shift. Set the shifted expressions to zero to locate (−3, 3). The axis is x = −3. The coefficient −1/4 gives signed focal distance −1 by taking its reciprocal and dividing by 4. Move down toward the focus and the same distance the other way for the directrix."
+            }
+          ],
+          "right": "(−3, 2). Set the shifted expressions to zero to locate (−3, 3). The axis is x = −3. The coefficient −1/4 gives signed focal distance −1 by taking its reciprocal and dividing by 4. Move down toward the focus and the same distance the other way for the directrix."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "For this parabola, find the directrix. x = −1/4(y + 1)² − 1.",
+          "answer": "x = 0",
+          "wrong": [
+            {
+              "option": "x = 2",
+              "text": "That reverses the sign of the horizontal shift. Set the shifted expressions to zero to locate (−1, −1). The axis is y = −1. The coefficient −1/4 gives signed focal distance −1 by taking its reciprocal and dividing by 4. Move left toward the focus and the same distance the other way for the directrix."
+            },
+            {
+              "option": "x = −2",
+              "text": "That puts the focus on the wrong side of the vertex. Set the shifted expressions to zero to locate (−1, −1). The axis is y = −1. The coefficient −1/4 gives signed focal distance −1 by taking its reciprocal and dividing by 4. Move left toward the focus and the same distance the other way for the directrix."
+            },
+            {
+              "option": "x = 1",
+              "text": "That uses the entire focus-to-directrix gap. Set the shifted expressions to zero to locate (−1, −1). The axis is y = −1. The coefficient −1/4 gives signed focal distance −1 by taking its reciprocal and dividing by 4. Move left toward the focus and the same distance the other way for the directrix."
+            }
+          ],
+          "right": "x = 0. Set the shifted expressions to zero to locate (−1, −1). The axis is y = −1. The coefficient −1/4 gives signed focal distance −1 by taking its reciprocal and dividing by 4. Move left toward the focus and the same distance the other way for the directrix."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "For this parabola, find the focus. 2x² − 8x − 24y = 112.",
+          "answer": "(2, −2)",
+          "wrong": [
+            {
+              "option": "(2, 8)",
+              "text": "That reverses the sign of the vertical shift. Add 8 to both sides for the x square. Isolate y to get y = 1/12(x − 2)² − 5. The axis is x = 2. The coefficient 1/12 gives signed focal distance 3 by taking its reciprocal and dividing by 4. Move up toward the focus and the same distance the other way for the directrix."
+            },
+            {
+              "option": "(5, −5)",
+              "text": "That exchanges the axis directions. Add 8 to both sides for the x square. Isolate y to get y = 1/12(x − 2)² − 5. The axis is x = 2. The coefficient 1/12 gives signed focal distance 3 by taking its reciprocal and dividing by 4. Move up toward the focus and the same distance the other way for the directrix."
+            },
+            {
+              "option": "(2, −8)",
+              "text": "That puts the focus on the wrong side of the vertex. Add 8 to both sides for the x square. Isolate y to get y = 1/12(x − 2)² − 5. The axis is x = 2. The coefficient 1/12 gives signed focal distance 3 by taking its reciprocal and dividing by 4. Move up toward the focus and the same distance the other way for the directrix."
+            }
+          ],
+          "right": "(2, −2). Add 8 to both sides for the x square. Isolate y to get y = 1/12(x − 2)² − 5. The axis is x = 2. The coefficient 1/12 gives signed focal distance 3 by taking its reciprocal and dividing by 4. Move up toward the focus and the same distance the other way for the directrix."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "For this parabola, find the directrix. 2x² − 20x − 24y = −170.",
+          "answer": "y = 2",
+          "wrong": [
+            {
+              "option": "x = 2",
+              "text": "That exchanges the axis directions. Add 50 to both sides for the x square. Isolate y to get y = 1/12(x − 5)² + 5. The axis is x = 5. The coefficient 1/12 gives signed focal distance 3 by taking its reciprocal and dividing by 4. Move up toward the focus and the same distance the other way for the directrix."
+            },
+            {
+              "option": "y = −1",
+              "text": "That uses the entire focus-to-directrix gap. Add 50 to both sides for the x square. Isolate y to get y = 1/12(x − 5)² + 5. The axis is x = 5. The coefficient 1/12 gives signed focal distance 3 by taking its reciprocal and dividing by 4. Move up toward the focus and the same distance the other way for the directrix."
+            },
+            {
+              "option": "y = −8",
+              "text": "That reverses the sign of the vertical shift. Add 50 to both sides for the x square. Isolate y to get y = 1/12(x − 5)² + 5. The axis is x = 5. The coefficient 1/12 gives signed focal distance 3 by taking its reciprocal and dividing by 4. Move up toward the focus and the same distance the other way for the directrix."
+            }
+          ],
+          "right": "y = 2. Add 50 to both sides for the x square. Isolate y to get y = 1/12(x − 5)² + 5. The axis is x = 5. The coefficient 1/12 gives signed focal distance 3 by taking its reciprocal and dividing by 4. Move up toward the focus and the same distance the other way for the directrix."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "For this parabola, find the focus. Use the two marked points on the curve. Each square spans 1.",
+          "answer": "(4, −1)",
+          "wrong": [
+            {
+              "option": "(2, 1)",
+              "text": "That exchanges the axis directions. The symmetric points have midpoint (4, −1) on y = −1. The turn is at (2, −1). The axis is y = −1. The coefficient 1/8 gives signed focal distance 2 by taking its reciprocal and dividing by 4. Move right toward the focus and the same distance the other way for the directrix."
+            },
+            {
+              "option": "(0, 1)",
+              "text": "That reverses both coordinate shifts. The symmetric points have midpoint (4, −1) on y = −1. The turn is at (2, −1). The axis is y = −1. The coefficient 1/8 gives signed focal distance 2 by taking its reciprocal and dividing by 4. Move right toward the focus and the same distance the other way for the directrix."
+            },
+            {
+              "option": "(6, −1)",
+              "text": "That uses the entire focus-to-directrix gap. The symmetric points have midpoint (4, −1) on y = −1. The turn is at (2, −1). The axis is y = −1. The coefficient 1/8 gives signed focal distance 2 by taking its reciprocal and dividing by 4. Move right toward the focus and the same distance the other way for the directrix."
+            }
+          ],
+          "right": "(4, −1). The symmetric points have midpoint (4, −1) on y = −1. The turn is at (2, −1). The axis is y = −1. The coefficient 1/8 gives signed focal distance 2 by taking its reciprocal and dividing by 4. Move right toward the focus and the same distance the other way for the directrix.",
+          "pic": {
+            "kind": "conic",
+            "curve": "parabola",
+            "h": 2,
+            "k": -1,
+            "a": 2,
+            "b": 1,
+            "vertical": false,
+            "marks": "pair"
+          }
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "For this parabola, find the directrix. 3y² + 60x − 6y = 57.",
+          "answer": "x = 6",
+          "wrong": [
+            {
+              "option": "y = 6",
+              "text": "That exchanges the axis directions. Add 3 to both sides for the y square. Isolate x to get x = −1/20(y − 1)² + 1. The axis is y = 1. The coefficient −1/20 gives signed focal distance −5 by taking its reciprocal and dividing by 4. Move left toward the focus and the same distance the other way for the directrix."
+            },
+            {
+              "option": "x = 11",
+              "text": "That uses the entire focus-to-directrix gap. Add 3 to both sides for the y square. Isolate x to get x = −1/20(y − 1)² + 1. The axis is y = 1. The coefficient −1/20 gives signed focal distance −5 by taking its reciprocal and dividing by 4. Move left toward the focus and the same distance the other way for the directrix."
+            },
+            {
+              "option": "x = −4",
+              "text": "That puts the focus on the wrong side of the vertex. Add 3 to both sides for the y square. Isolate x to get x = −1/20(y − 1)² + 1. The axis is y = 1. The coefficient −1/20 gives signed focal distance −5 by taking its reciprocal and dividing by 4. Move left toward the focus and the same distance the other way for the directrix."
+            }
+          ],
+          "right": "x = 6. Add 3 to both sides for the y square. Isolate x to get x = −1/20(y − 1)² + 1. The axis is y = 1. The coefficient −1/20 gives signed focal distance −5 by taking its reciprocal and dividing by 4. Move left toward the focus and the same distance the other way for the directrix."
+        }
+      ]
+    }
+  ]
+}

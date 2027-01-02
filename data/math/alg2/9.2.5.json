@@ -1,0 +1,265 @@
+{
+  "id": "alg2-9.2.5",
+  "number": "9.2.5",
+  "name": "Write equations of circles in standard form from graphs",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Turn a circle on a grid into an equation",
+      "text": "A circle collects every point at one fixed distance from a center. The horizontal and vertical changes form the legs of a right triangle. Their squares add to the squared radius. In standard form, (x − h)² + (y − k)² = r², the center is (h, k). Opposite edges are symmetric about the center. Average the left and right coordinates and the top and bottom coordinates separately. Count intervals from that center to an edge."
+    },
+    {
+      "heading": "Example 1: Count intervals",
+      "text": "The left and right edges are at x = −4 and x = 4. Their midpoint has x-coordinate zero. The center is (0, 1), so the equation is x² + (y − 1)² = 16.",
+      "kind": "example",
+      "pic": {
+        "kind": "conic",
+        "curve": "circle",
+        "h": 0,
+        "k": 1,
+        "a": 4,
+        "b": 4,
+        "vertical": false
+      }
+    },
+    {
+      "heading": "Example 2: Travel from the center",
+      "text": "Start at (−12, 11) with radius 6. Add 6 to x alone for the rightmost point (−6, 11). Add 6 to y alone for the highest point (−12, 17).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Separate three numbers",
+      "text": "For (x − 11)² + (y + 12)² = 49 the center is (11, −12). The squared radius is 49, the radius is 7 and the diameter spans 14.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Check a point",
+      "text": "For center (11, 13) and radius 5, test (15, 16). The two squared changes add to 25, exactly the squared radius. The point belongs on the boundary.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Keep an exact square",
+      "text": "From center (11, 13) to (13, 16), the changes are 2 and 3. Their squares add to 13. Use (x − 11)² + (y − 13)² = 13 even though the radius is √13.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Read the vertical span",
+      "text": "A bottom at y = −5 and top at y = 17 give a span of 22. The center height is 6 and the radius is 11.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Read a marked diameter",
+      "text": "Average the endpoints (−3, −3) and (3, 5) to find (0, 1). A trip from the center to one end goes three across and four up. That makes the radius 5. The squared radius is 25, giving x² + (y − 1)² = 25.",
+      "kind": "example",
+      "pic": {
+        "kind": "conic",
+        "curve": "circle",
+        "h": 0,
+        "k": 1,
+        "a": 5,
+        "b": 5,
+        "vertical": false,
+        "marks": "diameter"
+      }
+    },
+    {
+      "heading": "Watch out",
+      "text": "A diameter goes all the way through the center. Halve its length before squaring, even when the segment slopes.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Substitute a boundary point. Both squares must be nonnegative and their sum must equal the number on the right.",
+      "kind": "check"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "For this circle, find the center. Each grid square spans 1.",
+          "answer": "(2, 2)",
+          "wrong": [
+            {
+              "option": "(2, −2)",
+              "text": "That reverses the sign of the vertical shift. The extreme grid coordinates −3 and 7 horizontally and −3 and 7 vertically give midpoint (2, 2). Use center (2, 2) and radius 5. The squared radius is 25 and the diameter is 10."
+            },
+            {
+              "option": "(−2, −2)",
+              "text": "That reverses both coordinate shifts. The extreme grid coordinates −3 and 7 horizontally and −3 and 7 vertically give midpoint (2, 2). Use center (2, 2) and radius 5. The squared radius is 25 and the diameter is 10."
+            },
+            {
+              "option": "(−2, 2)",
+              "text": "That reverses the sign of the horizontal shift. The extreme grid coordinates −3 and 7 horizontally and −3 and 7 vertically give midpoint (2, 2). Use center (2, 2) and radius 5. The squared radius is 25 and the diameter is 10."
+            }
+          ],
+          "right": "(2, 2). The extreme grid coordinates −3 and 7 horizontally and −3 and 7 vertically give midpoint (2, 2). Use center (2, 2) and radius 5. The squared radius is 25 and the diameter is 10.",
+          "pic": {
+            "kind": "conic",
+            "curve": "circle",
+            "h": 2,
+            "k": 2,
+            "a": 5,
+            "b": 5,
+            "vertical": false
+          }
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "For this circle, find the radius. Each grid square spans 1.",
+          "answer": "4",
+          "wrong": [
+            {
+              "option": "2",
+              "text": "That halves the distance from the center. The extreme grid coordinates −5 and 3 horizontally and −5 and 3 vertically give midpoint (−1, −1). Use center (−1, −1) and radius 4. The squared radius is 16 and the diameter is 8."
+            },
+            {
+              "option": "3",
+              "text": "That is 1 too small. Check the distance before taking the radius. The extreme grid coordinates −5 and 3 horizontally and −5 and 3 vertically give midpoint (−1, −1). Use center (−1, −1) and radius 4. The squared radius is 16 and the diameter is 8."
+            },
+            {
+              "option": "8",
+              "text": "That gives the full span. The extreme grid coordinates −5 and 3 horizontally and −5 and 3 vertically give midpoint (−1, −1). Use center (−1, −1) and radius 4. The squared radius is 16 and the diameter is 8."
+            }
+          ],
+          "right": "4. The extreme grid coordinates −5 and 3 horizontally and −5 and 3 vertically give midpoint (−1, −1). Use center (−1, −1) and radius 4. The squared radius is 16 and the diameter is 8.",
+          "pic": {
+            "kind": "conic",
+            "curve": "circle",
+            "h": -1,
+            "k": -1,
+            "a": 4,
+            "b": 4,
+            "vertical": false
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "For this circle, find the diameter length. Each grid square spans 1.",
+          "answer": "6",
+          "wrong": [
+            {
+              "option": "12",
+              "text": "That doubles the full span. The extreme grid coordinates −5 and 1 horizontally and −4 and 2 vertically give midpoint (−2, −1). Use center (−2, −1) and radius 3. The squared radius is 9 and the diameter is 6."
+            },
+            {
+              "option": "36",
+              "text": "That squares the full span. The extreme grid coordinates −5 and 1 horizontally and −4 and 2 vertically give midpoint (−2, −1). Use center (−2, −1) and radius 3. The squared radius is 9 and the diameter is 6."
+            },
+            {
+              "option": "9",
+              "text": "That uses a squared distance. The extreme grid coordinates −5 and 1 horizontally and −4 and 2 vertically give midpoint (−2, −1). Use center (−2, −1) and radius 3. The squared radius is 9 and the diameter is 6."
+            }
+          ],
+          "right": "6. The extreme grid coordinates −5 and 1 horizontally and −4 and 2 vertically give midpoint (−2, −1). Use center (−2, −1) and radius 3. The squared radius is 9 and the diameter is 6.",
+          "pic": {
+            "kind": "conic",
+            "curve": "circle",
+            "h": -2,
+            "k": -1,
+            "a": 3,
+            "b": 3,
+            "vertical": false
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "For this circle, find the equation in standard form. Use the extreme points. Each square spans 1.",
+          "answer": "(x + 1)² + (y + 1)² = 9",
+          "wrong": [
+            {
+              "option": "(x + 1)² + (y + 1)² = 16",
+              "text": "That increases the required radius by one. Average −4 and 2 for the horizontal midpoint and −4 and 2 for the vertical midpoint. The half-spans are 3 and 3. Use center (−1, −1) and radius 3. The squared radius is 9 and the diameter is 6."
+            },
+            {
+              "option": "(x + 1)² + (y − 1)² = 9",
+              "text": "That reverses the sign of the vertical shift. Average −4 and 2 for the horizontal midpoint and −4 and 2 for the vertical midpoint. The half-spans are 3 and 3. Use center (−1, −1) and radius 3. The squared radius is 9 and the diameter is 6."
+            },
+            {
+              "option": "(x − 1)² + (y − 1)² = 9",
+              "text": "That reverses both coordinate shifts. Average −4 and 2 for the horizontal midpoint and −4 and 2 for the vertical midpoint. The half-spans are 3 and 3. Use center (−1, −1) and radius 3. The squared radius is 9 and the diameter is 6."
+            }
+          ],
+          "right": "(x + 1)² + (y + 1)² = 9. Average −4 and 2 for the horizontal midpoint and −4 and 2 for the vertical midpoint. The half-spans are 3 and 3. Use center (−1, −1) and radius 3. The squared radius is 9 and the diameter is 6.",
+          "pic": {
+            "kind": "conic",
+            "curve": "circle",
+            "h": -1,
+            "k": -1,
+            "a": 3,
+            "b": 3,
+            "vertical": false
+          }
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "For this circle, find the center. The marked segment is a diameter. Each square spans 1.",
+          "answer": "(2, −1)",
+          "wrong": [
+            {
+              "option": "(−2, 1)",
+              "text": "That reverses both coordinate shifts. Average corresponding coordinates to get (2, −1). Square and add the coordinate changes to get 16. Use center (2, −1) and radius 4. The squared radius is 16 and the diameter is 8."
+            },
+            {
+              "option": "(2, 1)",
+              "text": "That reverses the sign of the vertical shift. Average corresponding coordinates to get (2, −1). Square and add the coordinate changes to get 16. Use center (2, −1) and radius 4. The squared radius is 16 and the diameter is 8."
+            },
+            {
+              "option": "(−2, −1)",
+              "text": "That reverses the sign of the horizontal shift. Average corresponding coordinates to get (2, −1). Square and add the coordinate changes to get 16. Use center (2, −1) and radius 4. The squared radius is 16 and the diameter is 8."
+            }
+          ],
+          "right": "(2, −1). Average corresponding coordinates to get (2, −1). Square and add the coordinate changes to get 16. Use center (2, −1) and radius 4. The squared radius is 16 and the diameter is 8.",
+          "pic": {
+            "kind": "conic",
+            "curve": "circle",
+            "h": 2,
+            "k": -1,
+            "a": 4,
+            "b": 4,
+            "vertical": false,
+            "marks": "straight"
+          }
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "For this circle, find the equation in standard form. The marked segment is a diameter. Each square spans 1.",
+          "answer": "(x − 1)² + (y + 1)² = 25",
+          "wrong": [
+            {
+              "option": "(x − 1)² + (y + 1)² = 36",
+              "text": "That increases the required radius by one. Average corresponding coordinates to get (1, −1). Square and add the coordinate changes to get 25. Use center (1, −1) and radius 5. The squared radius is 25 and the diameter is 10."
+            },
+            {
+              "option": "(x − 1)² + (y + 1)² = 16",
+              "text": "That decreases the required radius by one. Average corresponding coordinates to get (1, −1). Square and add the coordinate changes to get 25. Use center (1, −1) and radius 5. The squared radius is 25 and the diameter is 10."
+            },
+            {
+              "option": "(x + 1)² + (y + 1)² = 25",
+              "text": "That reverses the sign of the horizontal shift. Average corresponding coordinates to get (1, −1). Square and add the coordinate changes to get 25. Use center (1, −1) and radius 5. The squared radius is 25 and the diameter is 10."
+            }
+          ],
+          "right": "(x − 1)² + (y + 1)² = 25. Average corresponding coordinates to get (1, −1). Square and add the coordinate changes to get 25. Use center (1, −1) and radius 5. The squared radius is 25 and the diameter is 10.",
+          "pic": {
+            "kind": "conic",
+            "curve": "circle",
+            "h": 1,
+            "k": -1,
+            "a": 5,
+            "b": 5,
+            "vertical": false,
+            "marks": "straight"
+          }
+        }
+      ]
+    }
+  ]
+}

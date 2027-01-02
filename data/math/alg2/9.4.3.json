@@ -1,0 +1,208 @@
+{
+  "id": "alg2-9.4.3",
+  "number": "9.4.3",
+  "name": "Write equations of hyperbolas in standard form using properties",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Write the equation from given properties",
+      "text": "A hyperbola has two branches. In standard form one squared fraction minus another equals 1. The positive term gives the transverse direction. Its denominator is a² and the other denominator is b². Measure a from the center to either vertex. Measure b across that direction to construct the guide rectangle. The vertices identify the first variable. If the second distance is unknown, use a point on a branch. Subtract 1 from the positive fraction to find the size of the subtracted fraction."
+    },
+    {
+      "heading": "Example 1: Follow the positive term",
+      "text": "In (y − 11)²/9 − (x + 12)²/25 = 1, the center is (−12, 11). The positive y term makes the branches open up and down even though 9 is smaller.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Step to each vertex",
+      "text": "From (−12, 11), move three down and three up to reach (−12, 8) and (−12, 14). The transverse axis spans 6 and the conjugate axis spans 10.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Use a corner",
+      "text": "Vertices (11, 7) and (11, 17) have midpoint (11, 12). A rectangle corner at (18, 17) lies seven across from the upper vertex. The horizontal reach is 7 and the vertical reach is 5.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Inspect the rectangle",
+      "text": "The branches turn at (−4, 1) and (4, 1), so the center is (0, 1). The top edge is at y = 4, three above the center. The upper right corner is (4, 4).",
+      "kind": "example",
+      "pic": {
+        "kind": "conic",
+        "curve": "hyperbola",
+        "h": 0,
+        "k": 1,
+        "a": 4,
+        "b": 3,
+        "vertical": false
+      }
+    },
+    {
+      "heading": "Example 5: Choose the order",
+      "text": "The branches open sideways. Use the horizontal square first and subtract the vertical square. The half-width is 4 and the half-height is 3, giving x²/16 − (y − 1)²/9 = 1.",
+      "kind": "example",
+      "pic": {
+        "kind": "conic",
+        "curve": "hyperbola",
+        "h": 0,
+        "k": 1,
+        "a": 4,
+        "b": 3,
+        "vertical": false
+      }
+    },
+    {
+      "heading": "Example 6: Halve the lengths",
+      "text": "A horizontal transverse length of 18 gives a first denominator of 81. A conjugate length of 8 gives a second denominator of 16.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Solve for the missing denominator",
+      "text": "Vertices (5, 12) and (17, 12) give center (11, 12) and a = 6. At (21, 16), the first fraction is 100/36. Subtract 1 to get 16/9. Since 16/b² = 16/9, b = 3. Write (x − 11)²/36 − (y − 12)²/9 = 1.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A guide rectangle helps you measure the curve. Its corners do not lie on the hyperbola. The vertices sit halfway along opposite edges.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Test a vertex in the equation. Its positive fraction should equal 1 and its subtracted fraction should vanish.",
+      "kind": "check"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "For this hyperbola, find the equation in standard form. Center (−1, −3), vertical transverse axis of length 12, conjugate axis of length 4.",
+          "answer": "(y + 3)²/36 − (x + 1)²/4 = 1",
+          "wrong": [
+            {
+              "option": "(x + 1)²/36 − (y + 3)²/4 = 1",
+              "text": "That swaps the horizontal and vertical roles. Halve each full length. The transverse axis is vertical. The distances along and across it are 6 and 2. The positive term puts the transverse axis along y. From (−1, −3), measure 2 horizontally and 6 vertically. Square those distances for denominators 4 and 36."
+            },
+            {
+              "option": "(y + 3)²/144 − (x + 1)²/4 = 1",
+              "text": "That doubles only the distance along the main axis. Halve each full length. The transverse axis is vertical. The distances along and across it are 6 and 2. The positive term puts the transverse axis along y. From (−1, −3), measure 2 horizontally and 6 vertically. Square those distances for denominators 4 and 36."
+            },
+            {
+              "option": "(y + 3)²/144 − (x + 1)²/16 = 1",
+              "text": "That uses full lengths as distances from the center. Halve each full length. The transverse axis is vertical. The distances along and across it are 6 and 2. The positive term puts the transverse axis along y. From (−1, −3), measure 2 horizontally and 6 vertically. Square those distances for denominators 4 and 36."
+            }
+          ],
+          "right": "(y + 3)²/36 − (x + 1)²/4 = 1. Halve each full length. The transverse axis is vertical. The distances along and across it are 6 and 2. The positive term puts the transverse axis along y. From (−1, −3), measure 2 horizontally and 6 vertically. Square those distances for denominators 4 and 36."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "For this hyperbola, find the center. Vertices (0, 3) and (2, 3), conjugate axis of length 8.",
+          "answer": "(1, 3)",
+          "wrong": [
+            {
+              "option": "(−1, −3)",
+              "text": "That reverses both coordinate shifts. Average corresponding coordinates to get (1, 3). Halve each full length. The transverse axis is horizontal. The distances along and across it are 1 and 4. The positive term puts the transverse axis along x. From (1, 3), measure 1 horizontally and 4 vertically."
+            },
+            {
+              "option": "(1, −3)",
+              "text": "That reverses the sign of the vertical shift. Average corresponding coordinates to get (1, 3). Halve each full length. The transverse axis is horizontal. The distances along and across it are 1 and 4. The positive term puts the transverse axis along x. From (1, 3), measure 1 horizontally and 4 vertically."
+            },
+            {
+              "option": "(−1, 3)",
+              "text": "That reverses the sign of the horizontal shift. Average corresponding coordinates to get (1, 3). Halve each full length. The transverse axis is horizontal. The distances along and across it are 1 and 4. The positive term puts the transverse axis along x. From (1, 3), measure 1 horizontally and 4 vertically."
+            }
+          ],
+          "right": "(1, 3). Average corresponding coordinates to get (1, 3). Halve each full length. The transverse axis is horizontal. The distances along and across it are 1 and 4. The positive term puts the transverse axis along x. From (1, 3), measure 1 horizontally and 4 vertically."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "For this hyperbola, find the equation in standard form. Vertices (−4, −1) and (−4, 9), conjugate axis of length 12.",
+          "answer": "(y − 4)²/25 − (x + 4)²/36 = 1",
+          "wrong": [
+            {
+              "option": "(x + 4)²/25 − (y − 4)²/36 = 1",
+              "text": "That swaps the horizontal and vertical roles. Average corresponding coordinates to get (−4, 4). Halve each full length. The transverse axis is vertical. The distances along and across it are 5 and 6. The positive term puts the transverse axis along y. From (−4, 4), measure 6 horizontally and 5 vertically. Square those distances for denominators 36 and 25."
+            },
+            {
+              "option": "(y − 4)²/100 − (x + 4)²/144 = 1",
+              "text": "That uses full lengths as distances from the center. Average corresponding coordinates to get (−4, 4). Halve each full length. The transverse axis is vertical. The distances along and across it are 5 and 6. The positive term puts the transverse axis along y. From (−4, 4), measure 6 horizontally and 5 vertically. Square those distances for denominators 36 and 25."
+            },
+            {
+              "option": "(y − 4)²/100 − (x + 4)²/36 = 1",
+              "text": "That doubles only the distance along the main axis. Average corresponding coordinates to get (−4, 4). Halve each full length. The transverse axis is vertical. The distances along and across it are 5 and 6. The positive term puts the transverse axis along y. From (−4, 4), measure 6 horizontally and 5 vertically. Square those distances for denominators 36 and 25."
+            }
+          ],
+          "right": "(y − 4)²/25 − (x + 4)²/36 = 1. Average corresponding coordinates to get (−4, 4). Halve each full length. The transverse axis is vertical. The distances along and across it are 5 and 6. The positive term puts the transverse axis along y. From (−4, 4), measure 6 horizontally and 5 vertically. Square those distances for denominators 36 and 25."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "For this hyperbola, find the equation in standard form. Vertices (1, −9) and (1, −1), guide rectangle corner (7, −1).",
+          "answer": "(y + 5)²/16 − (x − 1)²/36 = 1",
+          "wrong": [
+            {
+              "option": "(y − 5)²/16 − (x − 1)²/36 = 1",
+              "text": "That reverses the sign of the vertical shift. Average corresponding coordinates to get (1, −5). The corner is 6 across from the vertex. The positive term puts the transverse axis along y. From (1, −5), measure 6 horizontally and 4 vertically. Square those distances for denominators 36 and 16."
+            },
+            {
+              "option": "(y + 5)²/16 − (x + 1)²/36 = 1",
+              "text": "That reverses the sign of the horizontal shift. Average corresponding coordinates to get (1, −5). The corner is 6 across from the vertex. The positive term puts the transverse axis along y. From (1, −5), measure 6 horizontally and 4 vertically. Square those distances for denominators 36 and 16."
+            },
+            {
+              "option": "(y − 5)²/16 − (x + 1)²/36 = 1",
+              "text": "That reverses both coordinate shifts. Average corresponding coordinates to get (1, −5). The corner is 6 across from the vertex. The positive term puts the transverse axis along y. From (1, −5), measure 6 horizontally and 4 vertically. Square those distances for denominators 36 and 16."
+            }
+          ],
+          "right": "(y + 5)²/16 − (x − 1)²/36 = 1. Average corresponding coordinates to get (1, −5). The corner is 6 across from the vertex. The positive term puts the transverse axis along y. From (1, −5), measure 6 horizontally and 4 vertically. Square those distances for denominators 36 and 16."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "For this hyperbola, find the conjugate axis length. Vertices (1, 8) and (13, 8), point on the hyperbola (17, 20).",
+          "answer": "18",
+          "wrong": [
+            {
+              "option": "36",
+              "text": "That doubles the full span. Average corresponding coordinates to get (7, 8). The axial distance is 6. Substituting (17, 20) gives 25/9 − 1 = 16/9 for the second squared fraction. Divide 144 by that fraction to get 81. The positive term puts the transverse axis along x. From (7, 8), measure 6 horizontally and 9 vertically. Double each distance for the full length."
+            },
+            {
+              "option": "324",
+              "text": "That squares the full span. Average corresponding coordinates to get (7, 8). The axial distance is 6. Substituting (17, 20) gives 25/9 − 1 = 16/9 for the second squared fraction. Divide 144 by that fraction to get 81. The positive term puts the transverse axis along x. From (7, 8), measure 6 horizontally and 9 vertically. Double each distance for the full length."
+            },
+            {
+              "option": "81",
+              "text": "That uses a squared distance. Average corresponding coordinates to get (7, 8). The axial distance is 6. Substituting (17, 20) gives 25/9 − 1 = 16/9 for the second squared fraction. Divide 144 by that fraction to get 81. The positive term puts the transverse axis along x. From (7, 8), measure 6 horizontally and 9 vertically. Double each distance for the full length."
+            }
+          ],
+          "right": "18. Average corresponding coordinates to get (7, 8). The axial distance is 6. Substituting (17, 20) gives 25/9 − 1 = 16/9 for the second squared fraction. Divide 144 by that fraction to get 81. The positive term puts the transverse axis along x. From (7, 8), measure 6 horizontally and 9 vertically. Double each distance for the full length."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "For this hyperbola, find the equation in standard form. Center (−7, 2), one vertex (−7, 0), conjugate axis of length 12.",
+          "answer": "(y − 2)²/4 − (x + 7)²/36 = 1",
+          "wrong": [
+            {
+              "option": "(y − 2)²/16 − (x + 7)²/144 = 1",
+              "text": "That uses full lengths as distances from the center. The vertex is 2 from the center. Reflect it through (−7, 2) for the other vertex. Half the conjugate length is 6. The positive term puts the transverse axis along y. From (−7, 2), measure 6 horizontally and 2 vertically. Square those distances for denominators 36 and 4."
+            },
+            {
+              "option": "(x + 7)²/4 − (y − 2)²/36 = 1",
+              "text": "That swaps the horizontal and vertical roles. The vertex is 2 from the center. Reflect it through (−7, 2) for the other vertex. Half the conjugate length is 6. The positive term puts the transverse axis along y. From (−7, 2), measure 6 horizontally and 2 vertically. Square those distances for denominators 36 and 4."
+            },
+            {
+              "option": "(y + 2)²/4 − (x − 7)²/36 = 1",
+              "text": "That reverses both coordinate shifts. The vertex is 2 from the center. Reflect it through (−7, 2) for the other vertex. Half the conjugate length is 6. The positive term puts the transverse axis along y. From (−7, 2), measure 6 horizontally and 2 vertically. Square those distances for denominators 36 and 4."
+            }
+          ],
+          "right": "(y − 2)²/4 − (x + 7)²/36 = 1. The vertex is 2 from the center. Reflect it through (−7, 2) for the other vertex. Half the conjugate length is 6. The positive term puts the transverse axis along y. From (−7, 2), measure 6 horizontally and 2 vertically. Square those distances for denominators 36 and 4."
+        }
+      ]
+    }
+  ]
+}

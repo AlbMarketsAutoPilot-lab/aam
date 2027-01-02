@@ -1,0 +1,190 @@
+{
+  "id": "alg2-9.2.3",
+  "number": "9.2.3",
+  "name": "Convert equations of circles from general to standard form",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Change the form without changing the circle",
+      "text": "A circle collects every point at one fixed distance from a center. The horizontal and vertical changes form the legs of a right triangle. Their squares add to the squared radius. In standard form, (x − h)² + (y − k)² = r², the center is (h, k). Group the x terms together and the y terms together. Add the square of half of each linear coefficient to both sides. If the two leading coefficients match, divide by their common value first."
+    },
+    {
+      "heading": "Example 1: Complete both groups",
+      "text": "In x² + y²−22x + 24y = −216, half of −22 is −11 and half of 24 is 12. Add 121 and 144 on both sides. The new right side is 49.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Separate three numbers",
+      "text": "For (x − 11)² + (y + 12)² = 49 the center is (11, −12). The squared radius is 49, the radius is 7 and the diameter spans 14.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Remove a shared factor",
+      "text": "Divide 3x²+3y²+72x − 66y = −687 throughout by 3. Completing the squares gives (x + 12)² + (y − 11)² = 36. Its center is (−12, 11).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Keep an exact square",
+      "text": "From center (11, 13) to (13, 16), the changes are 2 and 3. Their squares add to 13. Use (x − 11)² + (y − 13)² = 13 even though the radius is √13.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Leave a missing term alone",
+      "text": "In x² + y²−26y = −120 there is no x term to complete. Add 169 to get x² + (y − 13)² = 49.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Check a point",
+      "text": "For center (11, 13) and radius 5, test (15, 16). The two squared changes add to 25, exactly the squared radius. The point belongs on the boundary.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Work backward from a radius",
+      "text": "In x² + y²−22x + 24y = M, a radius of 7 requires 49 after completion. Subtract 121 and 144 from 49 to find M = −216. The circle is (x − 11)² + (y + 12)² = 49.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Divide every term, including the constant. Leaving one term unscaled changes the circle.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Substitute a boundary point. Both squares must be nonnegative and their sum must equal the number on the right.",
+      "kind": "check"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "For this circle, find the center. x² + y² + 6x + 2y = 26.",
+          "answer": "(−3, −1)",
+          "wrong": [
+            {
+              "option": "(3, −1)",
+              "text": "That reverses the sign of the horizontal shift. Add 9 to both sides for the x square. Add 1 to both sides for the y square. Divide by 1 to get (x + 3)² + (y + 1)² = 36. Use center (−3, −1) and radius 6. The squared radius is 36 and the diameter is 12."
+            },
+            {
+              "option": "(−3, 1)",
+              "text": "That reverses the sign of the vertical shift. Add 9 to both sides for the x square. Add 1 to both sides for the y square. Divide by 1 to get (x + 3)² + (y + 1)² = 36. Use center (−3, −1) and radius 6. The squared radius is 36 and the diameter is 12."
+            },
+            {
+              "option": "(3, 1)",
+              "text": "That reverses both coordinate shifts. Add 9 to both sides for the x square. Add 1 to both sides for the y square. Divide by 1 to get (x + 3)² + (y + 1)² = 36. Use center (−3, −1) and radius 6. The squared radius is 36 and the diameter is 12."
+            }
+          ],
+          "right": "(−3, −1). Add 9 to both sides for the x square. Add 1 to both sides for the y square. Divide by 1 to get (x + 3)² + (y + 1)² = 36. Use center (−3, −1) and radius 6. The squared radius is 36 and the diameter is 12."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "For this circle, find the squared radius. x² + y² − 6x + 6y = −2.",
+          "answer": "16",
+          "wrong": [
+            {
+              "option": "8",
+              "text": "That gives the full span. Add 9 to both sides for the x square. Add 9 to both sides for the y square. Divide by 1 to get (x − 3)² + (y + 3)² = 16. Use center (3, −3) and radius 4. The squared radius is 16 and the diameter is 8."
+            },
+            {
+              "option": "2",
+              "text": "That halves the distance from the center. Add 9 to both sides for the x square. Add 9 to both sides for the y square. Divide by 1 to get (x − 3)² + (y + 3)² = 16. Use center (3, −3) and radius 4. The squared radius is 16 and the diameter is 8."
+            },
+            {
+              "option": "64",
+              "text": "That squares the full span. Add 9 to both sides for the x square. Add 9 to both sides for the y square. Divide by 1 to get (x − 3)² + (y + 3)² = 16. Use center (3, −3) and radius 4. The squared radius is 16 and the diameter is 8."
+            }
+          ],
+          "right": "16. Add 9 to both sides for the x square. Add 9 to both sides for the y square. Divide by 1 to get (x − 3)² + (y + 3)² = 16. Use center (3, −3) and radius 4. The squared radius is 16 and the diameter is 8."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "For this circle, find the center. 3x² + 3y² − 12x − 12y = 3.",
+          "answer": "(2, 2)",
+          "wrong": [
+            {
+              "option": "(2, −2)",
+              "text": "That reverses the sign of the vertical shift. Add 12 to both sides for the x square. Add 12 to both sides for the y square. Divide by 3 to get (x − 2)² + (y − 2)² = 9. Use center (2, 2) and radius 3. The squared radius is 9 and the diameter is 6."
+            },
+            {
+              "option": "(−2, −2)",
+              "text": "That reverses both coordinate shifts. Add 12 to both sides for the x square. Add 12 to both sides for the y square. Divide by 3 to get (x − 2)² + (y − 2)² = 9. Use center (2, 2) and radius 3. The squared radius is 9 and the diameter is 6."
+            },
+            {
+              "option": "(−2, 2)",
+              "text": "That reverses the sign of the horizontal shift. Add 12 to both sides for the x square. Add 12 to both sides for the y square. Divide by 3 to get (x − 2)² + (y − 2)² = 9. Use center (2, 2) and radius 3. The squared radius is 9 and the diameter is 6."
+            }
+          ],
+          "right": "(2, 2). Add 12 to both sides for the x square. Add 12 to both sides for the y square. Divide by 3 to get (x − 2)² + (y − 2)² = 9. Use center (2, 2) and radius 3. The squared radius is 9 and the diameter is 6."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "For this circle, find the equation in standard form. 3x² + 3y² − 12x − 18y = −12.",
+          "answer": "(x − 2)² + (y − 3)² = 9",
+          "wrong": [
+            {
+              "option": "(x − 2)² + (y − 3)² = 4",
+              "text": "That decreases the required radius by one. Add 12 to both sides for the x square. Add 27 to both sides for the y square. Divide by 3 to get (x − 2)² + (y − 3)² = 9. Use center (2, 3) and radius 3. The squared radius is 9 and the diameter is 6."
+            },
+            {
+              "option": "(x − 2)² + (y + 3)² = 9",
+              "text": "That reverses the sign of the vertical shift. Add 12 to both sides for the x square. Add 27 to both sides for the y square. Divide by 3 to get (x − 2)² + (y − 3)² = 9. Use center (2, 3) and radius 3. The squared radius is 9 and the diameter is 6."
+            },
+            {
+              "option": "(x + 2)² + (y + 3)² = 9",
+              "text": "That reverses both coordinate shifts. Add 12 to both sides for the x square. Add 27 to both sides for the y square. Divide by 3 to get (x − 2)² + (y − 3)² = 9. Use center (2, 3) and radius 3. The squared radius is 9 and the diameter is 6."
+            }
+          ],
+          "right": "(x − 2)² + (y − 3)² = 9. Add 12 to both sides for the x square. Add 27 to both sides for the y square. Divide by 3 to get (x − 2)² + (y − 3)² = 9. Use center (2, 3) and radius 3. The squared radius is 9 and the diameter is 6."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "For this circle, find the squared radius. 3x² + 3y² − 24x − 24y = −48.",
+          "answer": "16",
+          "wrong": [
+            {
+              "option": "2",
+              "text": "That halves the distance from the center. Add 48 to both sides for the x square. Add 48 to both sides for the y square. Divide by 3 to get (x − 4)² + (y − 4)² = 16. Use center (4, 4) and radius 4. The squared radius is 16 and the diameter is 8."
+            },
+            {
+              "option": "8",
+              "text": "That gives the full span. Add 48 to both sides for the x square. Add 48 to both sides for the y square. Divide by 3 to get (x − 4)² + (y − 4)² = 16. Use center (4, 4) and radius 4. The squared radius is 16 and the diameter is 8."
+            },
+            {
+              "option": "64",
+              "text": "That squares the full span. Add 48 to both sides for the x square. Add 48 to both sides for the y square. Divide by 3 to get (x − 4)² + (y − 4)² = 16. Use center (4, 4) and radius 4. The squared radius is 16 and the diameter is 8."
+            }
+          ],
+          "right": "16. Add 48 to both sides for the x square. Add 48 to both sides for the y square. Divide by 3 to get (x − 4)² + (y − 4)² = 16. Use center (4, 4) and radius 4. The squared radius is 16 and the diameter is 8."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "For this circle, find the equation in standard form. 2x² + 2y² + 24x − 4y = −16.",
+          "answer": "(x + 6)² + (y − 1)² = 29",
+          "wrong": [
+            {
+              "option": "(x + 6)² + (y + 1)² = 29",
+              "text": "That reverses the sign of the vertical shift. Add 72 to both sides for the x square. Add 2 to both sides for the y square. Divide by 2 to get (x + 6)² + (y − 1)² = 29. The center is (−6, 1). Keep the squared radius 29 on the right. The radius is √29."
+            },
+            {
+              "option": "(x − 6)² + (y + 1)² = 29",
+              "text": "That reverses both coordinate shifts. Add 72 to both sides for the x square. Add 2 to both sides for the y square. Divide by 2 to get (x + 6)² + (y − 1)² = 29. The center is (−6, 1). Keep the squared radius 29 on the right. The radius is √29."
+            },
+            {
+              "option": "(x − 6)² + (y − 1)² = 29",
+              "text": "That reverses the sign of the horizontal shift. Add 72 to both sides for the x square. Add 2 to both sides for the y square. Divide by 2 to get (x + 6)² + (y − 1)² = 29. The center is (−6, 1). Keep the squared radius 29 on the right. The radius is √29."
+            }
+          ],
+          "right": "(x + 6)² + (y − 1)² = 29. Add 72 to both sides for the x square. Add 2 to both sides for the y square. Divide by 2 to get (x + 6)² + (y − 1)² = 29. The center is (−6, 1). Keep the squared radius 29 on the right. The radius is √29."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "id": "alg2-9.1.2",
+  "number": "9.1.2",
+  "name": "Write equations of parabolas in vertex form from graphs",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Read a parabola from its graph",
+      "text": "A parabola consists of points equally far from a fixed point, the focus, and a fixed line, the directrix. The symmetry axis passes through the focus at a right angle to that line. The vertex is halfway across the gap. Call the signed step from vertex to focus p. In vertex form the squared term has coefficient 1/(4p). Use the turn to locate the vertex. Divide change along the axis by squared change across it. A marked point away from the turn lets you determine the width."
+    },
+    {
+      "heading": "Example 1: Read a marked point",
+      "text": "The graph turns at (0, 1) and passes through (4, 3). The vertical change is 2 while the horizontal change is 4. Divide 2 by 16 to obtain y = 1/8x² + 1.",
+      "kind": "example",
+      "pic": {
+        "kind": "conic",
+        "curve": "parabola",
+        "h": 0,
+        "k": 1,
+        "a": 2,
+        "b": 1,
+        "vertical": true
+      }
+    },
+    {
+      "heading": "Example 2: Follow the unsquared variable",
+      "text": "In x = −1/12(y + 11)² + 13, the square can only lower x. Start at (13, −11) and open left. The axis is y = −11.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Use matching heights",
+      "text": "The marked points (−4, 3) and (4, 3) have midpoint (0, 3). The vertical through this midpoint is x = 0. Follow it to the curve to find the vertex (0, 1).",
+      "kind": "example",
+      "pic": {
+        "kind": "conic",
+        "curve": "parabola",
+        "h": 0,
+        "k": 1,
+        "a": 2,
+        "b": 1,
+        "vertical": true,
+        "marks": "pair"
+      }
+    },
+    {
+      "heading": "Example 4: Find the multiplier",
+      "text": "The vertex is (12, 11) and the axis is horizontal. At (9, 17) the change in x is −3. Divide by the squared change in y, which is 36. The multiplier is −1/12.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Measure from the vertex",
+      "text": "For vertex (11, −12) and focus (11, −10), move up two. Now p is 2, so the coefficient is 1/8. Move down two from the vertex for directrix y = −14.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Bisect the gap",
+      "text": "The focus is (−2, 1) and the dashed line is x = 2. Their halfway point along y = 1 is (0, 1). The signed step is −2, giving x = −1/8(y − 1)².",
+      "kind": "example",
+      "pic": {
+        "kind": "conic",
+        "curve": "parabola",
+        "h": 0,
+        "k": 1,
+        "a": -2,
+        "b": 1,
+        "vertical": false,
+        "marks": "focus"
+      }
+    },
+    {
+      "heading": "Example 7: Recover the missing shift",
+      "text": "Two symmetric points (8, 14) and (16, 14) place the axis at x = 12. The vertex has height 12. Divide the rise of 2 by the squared run of 16 to write y = 1/8(x − 12)² + 12.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Read the coordinate that makes the square zero. The sign inside the parentheses reverses when you solve for that coordinate.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Test a point on each side of the axis. Opposite changes across the axis should produce the same change along it.",
+      "kind": "check"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "For this parabola, find the opening direction. Each grid square spans 1.",
+          "answer": "down",
+          "wrong": [
+            {
+              "option": "right",
+              "text": "That swaps variables and reverses the sign. The turn is at (−1, 2). From there the marked point (−3, 1) moves −1 along the axis and −2 across it. The axis is x = −1. The coefficient −1/4 gives signed focal distance −1 by taking its reciprocal and dividing by 4. Move down toward the focus and the same distance the other way for the directrix."
+            },
+            {
+              "option": "up",
+              "text": "That opens away from the focus. The turn is at (−1, 2). From there the marked point (−3, 1) moves −1 along the axis and −2 across it. The axis is x = −1. The coefficient −1/4 gives signed focal distance −1 by taking its reciprocal and dividing by 4. Move down toward the focus and the same distance the other way for the directrix."
+            },
+            {
+              "option": "left",
+              "text": "That squares the other variable. The turn is at (−1, 2). From there the marked point (−3, 1) moves −1 along the axis and −2 across it. The axis is x = −1. The coefficient −1/4 gives signed focal distance −1 by taking its reciprocal and dividing by 4. Move down toward the focus and the same distance the other way for the directrix."
+            }
+          ],
+          "right": "down. The turn is at (−1, 2). From there the marked point (−3, 1) moves −1 along the axis and −2 across it. The axis is x = −1. The coefficient −1/4 gives signed focal distance −1 by taking its reciprocal and dividing by 4. Move down toward the focus and the same distance the other way for the directrix.",
+          "pic": {
+            "kind": "conic",
+            "curve": "parabola",
+            "h": -1,
+            "k": 2,
+            "a": -1,
+            "b": 1,
+            "vertical": true
+          }
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "For this parabola, find the vertex. Each grid square spans 1.",
+          "answer": "(−1, −1)",
+          "wrong": [
+            {
+              "option": "(1, −1)",
+              "text": "That reverses the sign of the horizontal shift. The turn is at (−1, −1). From there the marked point (−2, −3) moves −1 along the axis and −2 across it. The axis is y = −1. The coefficient −1/4 gives signed focal distance −1 by taking its reciprocal and dividing by 4. Move left toward the focus and the same distance the other way for the directrix."
+            },
+            {
+              "option": "(−1, 1)",
+              "text": "That reverses the sign of the vertical shift. The turn is at (−1, −1). From there the marked point (−2, −3) moves −1 along the axis and −2 across it. The axis is y = −1. The coefficient −1/4 gives signed focal distance −1 by taking its reciprocal and dividing by 4. Move left toward the focus and the same distance the other way for the directrix."
+            },
+            {
+              "option": "(1, 1)",
+              "text": "That reverses both coordinate shifts. The turn is at (−1, −1). From there the marked point (−2, −3) moves −1 along the axis and −2 across it. The axis is y = −1. The coefficient −1/4 gives signed focal distance −1 by taking its reciprocal and dividing by 4. Move left toward the focus and the same distance the other way for the directrix."
+            }
+          ],
+          "right": "(−1, −1). The turn is at (−1, −1). From there the marked point (−2, −3) moves −1 along the axis and −2 across it. The axis is y = −1. The coefficient −1/4 gives signed focal distance −1 by taking its reciprocal and dividing by 4. Move left toward the focus and the same distance the other way for the directrix.",
+          "pic": {
+            "kind": "conic",
+            "curve": "parabola",
+            "h": -1,
+            "k": -1,
+            "a": -1,
+            "b": 1,
+            "vertical": false
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "For this parabola, find the coefficient of the squared expression in vertex form. Each grid square spans 1.",
+          "answer": "−1/4",
+          "wrong": [
+            {
+              "option": "1/4",
+              "text": "That reverses the opening. The turn is at (2, −2). From there the marked point (0, −3) moves −1 along the axis and −2 across it. The axis is x = 2. The coefficient −1/4 gives signed focal distance −1 by taking its reciprocal and dividing by 4. Move down toward the focus and the same distance the other way for the directrix."
+            },
+            {
+              "option": "−4",
+              "text": "That skips the reciprocal. The turn is at (2, −2). From there the marked point (0, −3) moves −1 along the axis and −2 across it. The axis is x = 2. The coefficient −1/4 gives signed focal distance −1 by taking its reciprocal and dividing by 4. Move down toward the focus and the same distance the other way for the directrix."
+            },
+            {
+              "option": "−1",
+              "text": "That drops the factor of four. The turn is at (2, −2). From there the marked point (0, −3) moves −1 along the axis and −2 across it. The axis is x = 2. The coefficient −1/4 gives signed focal distance −1 by taking its reciprocal and dividing by 4. Move down toward the focus and the same distance the other way for the directrix."
+            }
+          ],
+          "right": "−1/4. The turn is at (2, −2). From there the marked point (0, −3) moves −1 along the axis and −2 across it. The axis is x = 2. The coefficient −1/4 gives signed focal distance −1 by taking its reciprocal and dividing by 4. Move down toward the focus and the same distance the other way for the directrix.",
+          "pic": {
+            "kind": "conic",
+            "curve": "parabola",
+            "h": 2,
+            "k": -2,
+            "a": -1,
+            "b": 1,
+            "vertical": true
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "For this parabola, find the equation in vertex form. Each grid square spans 1.",
+          "answer": "y = −1/4(x + 2)² − 2",
+          "wrong": [
+            {
+              "option": "x = −1/4(y + 2)² − 2",
+              "text": "That exchanges the axis directions. The turn is at (−2, −2). From there the marked point (−4, −3) moves −1 along the axis and −2 across it. The axis is x = −2. The coefficient −1/4 gives signed focal distance −1 by taking its reciprocal and dividing by 4. Move down toward the focus and the same distance the other way for the directrix."
+            },
+            {
+              "option": "y = −1/8(x + 2)² − 2",
+              "text": "That uses the entire focus-to-directrix gap. The turn is at (−2, −2). From there the marked point (−4, −3) moves −1 along the axis and −2 across it. The axis is x = −2. The coefficient −1/4 gives signed focal distance −1 by taking its reciprocal and dividing by 4. Move down toward the focus and the same distance the other way for the directrix."
+            },
+            {
+              "option": "y = −1/4(x − 2)² − 2",
+              "text": "That reverses the sign of the horizontal shift. The turn is at (−2, −2). From there the marked point (−4, −3) moves −1 along the axis and −2 across it. The axis is x = −2. The coefficient −1/4 gives signed focal distance −1 by taking its reciprocal and dividing by 4. Move down toward the focus and the same distance the other way for the directrix."
+            }
+          ],
+          "right": "y = −1/4(x + 2)² − 2. The turn is at (−2, −2). From there the marked point (−4, −3) moves −1 along the axis and −2 across it. The axis is x = −2. The coefficient −1/4 gives signed focal distance −1 by taking its reciprocal and dividing by 4. Move down toward the focus and the same distance the other way for the directrix.",
+          "pic": {
+            "kind": "conic",
+            "curve": "parabola",
+            "h": -2,
+            "k": -2,
+            "a": -1,
+            "b": 1,
+            "vertical": true
+          }
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "For this parabola, find the equation in vertex form. Use the two marked points on the curve. Each square spans 1.",
+          "answer": "x = −1/4(y − 1)² + 2",
+          "wrong": [
+            {
+              "option": "y = −1/4(x − 2)² + 1",
+              "text": "That exchanges the axis directions. The symmetric points have midpoint (1, 1) on y = 1. The turn is at (2, 1). The axis is y = 1. The coefficient −1/4 gives signed focal distance −1 by taking its reciprocal and dividing by 4. Move left toward the focus and the same distance the other way for the directrix."
+            },
+            {
+              "option": "x = −1/4(y + 1)² − 2",
+              "text": "That reverses both coordinate shifts. The symmetric points have midpoint (1, 1) on y = 1. The turn is at (2, 1). The axis is y = 1. The coefficient −1/4 gives signed focal distance −1 by taking its reciprocal and dividing by 4. Move left toward the focus and the same distance the other way for the directrix."
+            },
+            {
+              "option": "x = −1/4(y − 1)² − 2",
+              "text": "That reverses the sign of the horizontal shift. The symmetric points have midpoint (1, 1) on y = 1. The turn is at (2, 1). The axis is y = 1. The coefficient −1/4 gives signed focal distance −1 by taking its reciprocal and dividing by 4. Move left toward the focus and the same distance the other way for the directrix."
+            }
+          ],
+          "right": "x = −1/4(y − 1)² + 2. The symmetric points have midpoint (1, 1) on y = 1. The turn is at (2, 1). The axis is y = 1. The coefficient −1/4 gives signed focal distance −1 by taking its reciprocal and dividing by 4. Move left toward the focus and the same distance the other way for the directrix.",
+          "pic": {
+            "kind": "conic",
+            "curve": "parabola",
+            "h": 2,
+            "k": 1,
+            "a": -1,
+            "b": 1,
+            "vertical": false,
+            "marks": "pair"
+          }
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "For this parabola, find the equation in vertex form. The dot is the focus and the dashed line is the directrix. Each square spans 1.",
+          "answer": "x = 1/4(y + 1)² + 2",
+          "wrong": [
+            {
+              "option": "x = 1/4(y + 1)² − 2",
+              "text": "That reverses the sign of the horizontal shift. The vertex lies halfway between the focus and the nearest point on the directrix, at (2, −1). The axis is y = −1. The coefficient 1/4 gives signed focal distance 1 by taking its reciprocal and dividing by 4. Move right toward the focus and the same distance the other way for the directrix."
+            },
+            {
+              "option": "x = 1/4(y − 1)² + 2",
+              "text": "That reverses the sign of the vertical shift. The vertex lies halfway between the focus and the nearest point on the directrix, at (2, −1). The axis is y = −1. The coefficient 1/4 gives signed focal distance 1 by taking its reciprocal and dividing by 4. Move right toward the focus and the same distance the other way for the directrix."
+            },
+            {
+              "option": "x = −1/4(y + 1)² + 2",
+              "text": "That puts the focus on the wrong side of the vertex. The vertex lies halfway between the focus and the nearest point on the directrix, at (2, −1). The axis is y = −1. The coefficient 1/4 gives signed focal distance 1 by taking its reciprocal and dividing by 4. Move right toward the focus and the same distance the other way for the directrix."
+            }
+          ],
+          "right": "x = 1/4(y + 1)² + 2. The vertex lies halfway between the focus and the nearest point on the directrix, at (2, −1). The axis is y = −1. The coefficient 1/4 gives signed focal distance 1 by taking its reciprocal and dividing by 4. Move right toward the focus and the same distance the other way for the directrix.",
+          "pic": {
+            "kind": "conic",
+            "curve": "parabola",
+            "h": 2,
+            "k": -1,
+            "a": 1,
+            "b": 1,
+            "vertical": false,
+            "marks": "focus"
+          }
+        }
+      ]
+    }
+  ]
+}

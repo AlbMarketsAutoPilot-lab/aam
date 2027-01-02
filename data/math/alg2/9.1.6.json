@@ -1,0 +1,239 @@
+{
+  "id": "alg2-9.1.6",
+  "number": "9.1.6",
+  "name": "Find the axis of symmetry of a parabola",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Find the mirror line",
+      "text": "A parabola consists of points equally far from a fixed point, the focus, and a fixed line, the directrix. The symmetry axis passes through the focus at a right angle to that line. The vertex is halfway across the gap. Call the signed step from vertex to focus p. In vertex form the squared term has coefficient 1/(4p). The coordinate that stays fixed along the axis is the one inside the square. For a reflection, subtract the original coordinate from twice the fixed value and keep the other coordinate."
+    },
+    {
+      "heading": "Example 1: Identify the turn",
+      "text": "In y = 1/8(x − 11)² − 12, the square vanishes at x = 11. The lowest point is (11, −12). The vertical line x = 11 splits the curve in half.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Follow the unsquared variable",
+      "text": "In x = −1/12(y + 11)² + 13, the square can only lower x. Start at (13, −11) and open left. The axis is y = −11.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Use matching heights",
+      "text": "The marked points (−4, 3) and (4, 3) have midpoint (0, 3). The vertical through this midpoint is x = 0. Follow it to the curve to find the vertex (0, 1).",
+      "kind": "example",
+      "pic": {
+        "kind": "conic",
+        "curve": "parabola",
+        "h": 0,
+        "k": 1,
+        "a": 2,
+        "b": 1,
+        "vertical": true,
+        "marks": "pair"
+      }
+    },
+    {
+      "heading": "Example 4: Measure from the vertex",
+      "text": "For vertex (11, −12) and focus (11, −10), move up two. Now p is 2, so the coefficient is 1/8. Move down two from the vertex for directrix y = −14.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Bisect the gap",
+      "text": "The focus is (−2, 1) and the dashed line is x = 2. Their halfway point along y = 1 is (0, 1). The signed step is −2, giving x = −1/8(y − 1)².",
+      "kind": "example",
+      "pic": {
+        "kind": "conic",
+        "curve": "parabola",
+        "h": 0,
+        "k": 1,
+        "a": -2,
+        "b": 1,
+        "vertical": false,
+        "marks": "focus"
+      }
+    },
+    {
+      "heading": "Example 6: Match the two sides",
+      "text": "For axis y = 11, a point at (13, 15) lies four above the axis. Keep x fixed and go four below instead. Its partner is (13, 7).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Reflect after completing a square",
+      "text": "Add 121 to both sides of x²−22x − 8y = −25. The square (x − 11)² gives axis x = 11. A point at (15, −10) lies four to the right, so its partner is (7, −10).",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Read the coordinate that makes the square zero. The sign inside the parentheses reverses when you solve for that coordinate.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Test a point on each side of the axis. Opposite changes across the axis should produce the same change along it.",
+      "kind": "check"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "For this parabola, find the axis of symmetry. y = 1/4(x − 2)² + 2.",
+          "answer": "x = 2",
+          "wrong": [
+            {
+              "option": "y = 2",
+              "text": "That uses the perpendicular line. Set the shifted expressions to zero to locate (2, 2). The axis is x = 2. The coefficient 1/4 gives signed focal distance 1 by taking its reciprocal and dividing by 4. Move up toward the focus and the same distance the other way for the directrix."
+            },
+            {
+              "option": "x = 3",
+              "text": "That shifts the axis by the focal distance. Set the shifted expressions to zero to locate (2, 2). The axis is x = 2. The coefficient 1/4 gives signed focal distance 1 by taking its reciprocal and dividing by 4. Move up toward the focus and the same distance the other way for the directrix."
+            },
+            {
+              "option": "y = −2",
+              "text": "That exchanges directions and reverses the shift. Set the shifted expressions to zero to locate (2, 2). The axis is x = 2. The coefficient 1/4 gives signed focal distance 1 by taking its reciprocal and dividing by 4. Move up toward the focus and the same distance the other way for the directrix."
+            }
+          ],
+          "right": "x = 2. Set the shifted expressions to zero to locate (2, 2). The axis is x = 2. The coefficient 1/4 gives signed focal distance 1 by taking its reciprocal and dividing by 4. Move up toward the focus and the same distance the other way for the directrix."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "For this parabola, find the axis of symmetry. Each grid square spans 1.",
+          "answer": "y = −2",
+          "wrong": [
+            {
+              "option": "x = −2",
+              "text": "That exchanges directions and reverses the shift. The turn is at (2, −2). From there the marked point (3, 0) moves 1 along the axis and 2 across it. The axis is y = −2. The coefficient 1/4 gives signed focal distance 1 by taking its reciprocal and dividing by 4. Move right toward the focus and the same distance the other way for the directrix."
+            },
+            {
+              "option": "y = 2",
+              "text": "That reverses the sign of the fixed coordinate. The turn is at (2, −2). From there the marked point (3, 0) moves 1 along the axis and 2 across it. The axis is y = −2. The coefficient 1/4 gives signed focal distance 1 by taking its reciprocal and dividing by 4. Move right toward the focus and the same distance the other way for the directrix."
+            },
+            {
+              "option": "x = 2",
+              "text": "That uses the perpendicular line. The turn is at (2, −2). From there the marked point (3, 0) moves 1 along the axis and 2 across it. The axis is y = −2. The coefficient 1/4 gives signed focal distance 1 by taking its reciprocal and dividing by 4. Move right toward the focus and the same distance the other way for the directrix."
+            }
+          ],
+          "right": "y = −2. The turn is at (2, −2). From there the marked point (3, 0) moves 1 along the axis and 2 across it. The axis is y = −2. The coefficient 1/4 gives signed focal distance 1 by taking its reciprocal and dividing by 4. Move right toward the focus and the same distance the other way for the directrix.",
+          "pic": {
+            "kind": "conic",
+            "curve": "parabola",
+            "h": 2,
+            "k": -2,
+            "a": 1,
+            "b": 1,
+            "vertical": false
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "For this parabola, find the axis of symmetry. 2x² + 16x + 40y = −112.",
+          "answer": "x = −4",
+          "wrong": [
+            {
+              "option": "y = 3",
+              "text": "That gives the directrix. Add 32 to both sides for the x square. Isolate y to get y = −1/20(x + 4)² − 2. The axis is x = −4. The coefficient −1/20 gives signed focal distance −5 by taking its reciprocal and dividing by 4. Move down toward the focus and the same distance the other way for the directrix."
+            },
+            {
+              "option": "y = −2",
+              "text": "That uses the perpendicular line. Add 32 to both sides for the x square. Isolate y to get y = −1/20(x + 4)² − 2. The axis is x = −4. The coefficient −1/20 gives signed focal distance −5 by taking its reciprocal and dividing by 4. Move down toward the focus and the same distance the other way for the directrix."
+            },
+            {
+              "option": "y = 2",
+              "text": "That exchanges directions and reverses the shift. Add 32 to both sides for the x square. Isolate y to get y = −1/20(x + 4)² − 2. The axis is x = −4. The coefficient −1/20 gives signed focal distance −5 by taking its reciprocal and dividing by 4. Move down toward the focus and the same distance the other way for the directrix."
+            }
+          ],
+          "right": "x = −4. Add 32 to both sides for the x square. Isolate y to get y = −1/20(x + 4)² − 2. The axis is x = −4. The coefficient −1/20 gives signed focal distance −5 by taking its reciprocal and dividing by 4. Move down toward the focus and the same distance the other way for the directrix."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "For this parabola, find the axis of symmetry. Use the two marked points on the curve. Each square spans 1.",
+          "answer": "x = 1",
+          "wrong": [
+            {
+              "option": "y = 2",
+              "text": "That exchanges directions and reverses the shift. The symmetric points have midpoint (1, 0) on x = 1. The turn is at (1, −2). The axis is x = 1. The coefficient 1/8 gives signed focal distance 2 by taking its reciprocal and dividing by 4. Move up toward the focus and the same distance the other way for the directrix."
+            },
+            {
+              "option": "x = 3",
+              "text": "That shifts the axis by the focal distance. The symmetric points have midpoint (1, 0) on x = 1. The turn is at (1, −2). The axis is x = 1. The coefficient 1/8 gives signed focal distance 2 by taking its reciprocal and dividing by 4. Move up toward the focus and the same distance the other way for the directrix."
+            },
+            {
+              "option": "x = −1",
+              "text": "That reverses the sign of the fixed coordinate. The symmetric points have midpoint (1, 0) on x = 1. The turn is at (1, −2). The axis is x = 1. The coefficient 1/8 gives signed focal distance 2 by taking its reciprocal and dividing by 4. Move up toward the focus and the same distance the other way for the directrix."
+            }
+          ],
+          "right": "x = 1. The symmetric points have midpoint (1, 0) on x = 1. The turn is at (1, −2). The axis is x = 1. The coefficient 1/8 gives signed focal distance 2 by taking its reciprocal and dividing by 4. Move up toward the focus and the same distance the other way for the directrix.",
+          "pic": {
+            "kind": "conic",
+            "curve": "parabola",
+            "h": 1,
+            "k": -2,
+            "a": 2,
+            "b": 1,
+            "vertical": true,
+            "marks": "pair"
+          }
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "For this parabola, find the axis of symmetry. 3x² + 48x + 12y = −144.",
+          "answer": "x = −8",
+          "wrong": [
+            {
+              "option": "x = 8",
+              "text": "That reverses the sign of the fixed coordinate. Add 192 to both sides for the x square. Isolate y to get y = −1/4(x + 8)² + 4. The axis is x = −8. The coefficient −1/4 gives signed focal distance −1 by taking its reciprocal and dividing by 4. Move down toward the focus and the same distance the other way for the directrix."
+            },
+            {
+              "option": "x = −9",
+              "text": "That shifts the axis by the focal distance. Add 192 to both sides for the x square. Isolate y to get y = −1/4(x + 8)² + 4. The axis is x = −8. The coefficient −1/4 gives signed focal distance −1 by taking its reciprocal and dividing by 4. Move down toward the focus and the same distance the other way for the directrix."
+            },
+            {
+              "option": "y = 5",
+              "text": "That gives the directrix. Add 192 to both sides for the x square. Isolate y to get y = −1/4(x + 8)² + 4. The axis is x = −8. The coefficient −1/4 gives signed focal distance −1 by taking its reciprocal and dividing by 4. Move down toward the focus and the same distance the other way for the directrix."
+            }
+          ],
+          "right": "x = −8. Add 192 to both sides for the x square. Isolate y to get y = −1/4(x + 8)² + 4. The axis is x = −8. The coefficient −1/4 gives signed focal distance −1 by taking its reciprocal and dividing by 4. Move down toward the focus and the same distance the other way for the directrix."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "For this parabola, find the axis of symmetry. Symmetric points (−1, 0) and (−1, 4), vertex x-coordinate −2.",
+          "answer": "y = 2",
+          "wrong": [
+            {
+              "option": "y = 3",
+              "text": "That shifts the axis by the focal distance. The symmetric points have midpoint (−1, 2) on y = 2. The turn is at (−2, 2). The axis is y = 2. The coefficient 1/4 gives signed focal distance 1 by taking its reciprocal and dividing by 4. Move right toward the focus and the same distance the other way for the directrix."
+            },
+            {
+              "option": "y = −2",
+              "text": "That reverses the sign of the fixed coordinate. The symmetric points have midpoint (−1, 2) on y = 2. The turn is at (−2, 2). The axis is y = 2. The coefficient 1/4 gives signed focal distance 1 by taking its reciprocal and dividing by 4. Move right toward the focus and the same distance the other way for the directrix."
+            },
+            {
+              "option": "x = −3",
+              "text": "That gives the directrix. The symmetric points have midpoint (−1, 2) on y = 2. The turn is at (−2, 2). The axis is y = 2. The coefficient 1/4 gives signed focal distance 1 by taking its reciprocal and dividing by 4. Move right toward the focus and the same distance the other way for the directrix."
+            }
+          ],
+          "right": "y = 2. The symmetric points have midpoint (−1, 2) on y = 2. The turn is at (−2, 2). The axis is y = 2. The coefficient 1/4 gives signed focal distance 1 by taking its reciprocal and dividing by 4. Move right toward the focus and the same distance the other way for the directrix.",
+          "pic": {
+            "kind": "conic",
+            "curve": "parabola",
+            "h": -2,
+            "k": 2,
+            "a": 1,
+            "b": 1,
+            "vertical": false,
+            "marks": "pair"
+          }
+        }
+      ]
+    }
+  ]
+}
