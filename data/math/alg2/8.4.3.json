@@ -1,0 +1,243 @@
+{
+  "id": "alg2-8.4.3",
+  "number": "8.4.3",
+  "name": "Distance in the complex plane",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Measure a straight path",
+      "text": "Distance in the complex plane is an ordinary nonnegative real number. Imagine walking from one point to the other along the grid. Your horizontal and vertical moves make two perpendicular legs. The direct path between the points is the hypotenuse.\n1. Subtract real parts to find the horizontal change.\n2. Subtract imaginary coefficients to find the vertical change.\n3. Square the changes, add the squares and take the positive square root.\nThe letter i labels a direction. Use the coefficient alone when you square the vertical change. Keep the radical exact and take out any perfect square factors."
+    },
+    {
+      "heading": "Example 1: A path from zero",
+      "text": "The point 3 + 4i is three units right and four up. The squares add to 25, so its distance from zero is 5.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Between two points",
+      "text": "From −2 + i to 2 − 2i the changes are 4 and −3. Their squares add to 25. The distance is 5.",
+      "kind": "example",
+      "pic": {
+        "kind": "argand",
+        "points": [
+          [
+            -2,
+            1
+          ],
+          [
+            2,
+            -2
+          ]
+        ],
+        "step": 1,
+        "path": [
+          [
+            -2,
+            1
+          ],
+          [
+            2,
+            -2
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 3: A vertical path",
+      "text": "The numbers 4 − 6i and 4 + 2i have the same real part. The vertical gap alone gives a distance of 8.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Simplify a radical",
+      "text": "Changes of 2 and 4 give a squared distance of 20. Since 20 is four times five, the distance is 2√5.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Reverse direction",
+      "text": "Changes of −2 and −4 give the same squares. The return journey is also 2√5.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Stop at the midpoint",
+      "text": "A segment from zero to 6 + 8i has length 10. Halfway along it the distance from zero is 5.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Recover the whole",
+      "text": "An endpoint is 1 + i and the midpoint is 4 + 4i. The changes are both 3, giving a half length of √18, or 3√2. Double it to get 6√2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Adding the lengths of the two legs measures a path with a corner.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Square your final length and compare with the sum of the squared gaps.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "Use both gaps and the positive square root.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Find the exact distance between −2 − i and 0.",
+          "answer": "√5",
+          "wrong": [
+            {
+              "option": "1",
+              "text": "That counts only the vertical gap. The horizontal and vertical gaps are 2 and 1. Their squares add to 5. Take the square root."
+            },
+            {
+              "option": "3",
+              "text": "That follows the grid instead of the straight segment. The horizontal and vertical gaps are 2 and 1. Their squares add to 5. Take the square root."
+            },
+            {
+              "option": "√6",
+              "text": "Check the sum of the two squared gaps before simplifying. The horizontal and vertical gaps are 2 and 1. Their squares add to 5. Take the square root."
+            }
+          ],
+          "right": "√5. The horizontal and vertical gaps are 2 and 1. Their squares add to 5. Take the square root."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Find the exact distance between the plotted points.",
+          "answer": "3√5",
+          "wrong": [
+            {
+              "option": "3",
+              "text": "That counts only the vertical gap. The horizontal and vertical gaps are 6 and 3. Their squares add to 45. Take the square root."
+            },
+            {
+              "option": "6",
+              "text": "That counts only the horizontal gap. The horizontal and vertical gaps are 6 and 3. Their squares add to 45. Take the square root."
+            },
+            {
+              "option": "3√3",
+              "text": "Add the squares of the gaps. The horizontal and vertical gaps are 6 and 3. Their squares add to 45. Take the square root."
+            }
+          ],
+          "right": "3√5. The horizontal and vertical gaps are 6 and 3. Their squares add to 45. Take the square root.",
+          "pic": {
+            "kind": "argand",
+            "points": [
+              [
+                -5,
+                -4
+              ],
+              [
+                1,
+                -1
+              ]
+            ],
+            "step": 1,
+            "path": [
+              [
+                -5,
+                -4
+              ],
+              [
+                1,
+                -1
+              ]
+            ]
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Find the exact distance between −3 − 10i and 3 + 12i.",
+          "answer": "2√130",
+          "wrong": [
+            {
+              "option": "8√7",
+              "text": "Add the squares of the gaps. The horizontal and vertical gaps are 6 and 22. Their squares add to 520. Take the square root."
+            },
+            {
+              "option": "22",
+              "text": "That counts only the vertical gap. The horizontal and vertical gaps are 6 and 22. Their squares add to 520. Take the square root."
+            },
+            {
+              "option": "2",
+              "text": "Take differences before squaring. The horizontal and vertical gaps are 6 and 22. Their squares add to 520. Take the square root."
+            }
+          ],
+          "right": "2√130. The horizontal and vertical gaps are 6 and 22. Their squares add to 520. Take the square root."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Find the exact distance between −3 + 9i and 9 − 3i.",
+          "answer": "12√2",
+          "wrong": [
+            {
+              "option": "12",
+              "text": "That counts only the vertical gap. The horizontal and vertical gaps are 12 and 12. Their squares add to 288. Take the square root."
+            },
+            {
+              "option": "6√2",
+              "text": "Take differences before squaring. The horizontal and vertical gaps are 12 and 12. Their squares add to 288. Take the square root."
+            },
+            {
+              "option": "√287",
+              "text": "Check the sum of the two squared gaps before simplifying. The horizontal and vertical gaps are 12 and 12. Their squares add to 288. Take the square root."
+            }
+          ],
+          "right": "12√2. The horizontal and vertical gaps are 12 and 12. Their squares add to 288. Take the square root."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Find the exact distance between 3 − 6i and −7 − 4i. Give the result in simplest radical form if needed.",
+          "answer": "2√26",
+          "wrong": [
+            {
+              "option": "4√6",
+              "text": "Add the squares of the gaps. The horizontal and vertical gaps are 10 and 2. Their squares add to 104. Take the square root."
+            },
+            {
+              "option": "2√29",
+              "text": "Take differences before squaring. The horizontal and vertical gaps are 10 and 2. Their squares add to 104. Take the square root."
+            },
+            {
+              "option": "12",
+              "text": "That follows the grid instead of the straight segment. The horizontal and vertical gaps are 10 and 2. Their squares add to 104. Take the square root."
+            }
+          ],
+          "right": "2√26. The horizontal and vertical gaps are 10 and 2. Their squares add to 104. Take the square root."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Find the exact distance between 9 + 8i and −6 + 11i. Give the result in simplest radical form if needed.",
+          "answer": "3√26",
+          "wrong": [
+            {
+              "option": "3",
+              "text": "That counts only the vertical gap. The horizontal and vertical gaps are 15 and 3. Their squares add to 234. Take the square root."
+            },
+            {
+              "option": "18",
+              "text": "That follows the grid instead of the straight segment. The horizontal and vertical gaps are 15 and 3. Their squares add to 234. Take the square root."
+            },
+            {
+              "option": "√370",
+              "text": "Take differences before squaring. The horizontal and vertical gaps are 15 and 3. Their squares add to 234. Take the square root."
+            }
+          ],
+          "right": "3√26. The horizontal and vertical gaps are 15 and 3. Their squares add to 234. Take the square root."
+        }
+      ]
+    }
+  ]
+}

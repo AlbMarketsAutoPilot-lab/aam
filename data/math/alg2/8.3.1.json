@@ -1,0 +1,195 @@
+{
+  "id": "alg2-8.3.1",
+  "number": "8.3.1",
+  "name": "Find trigonometric ratios using a Pythagorean or reciprocal identity",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "One identity connects two ratios",
+      "text": "An identity is true wherever both sides are defined. The unit circle gives the most useful one. If a point on the circle has coordinates cos θ and sin θ, its distance from the origin is 1. The Pythagorean Theorem gives the first equation below. Dividing it by cosine squared or sine squared gives the other two.\n- sin² θ + cos² θ = 1\n- 1 + tan² θ = sec² θ\n- 1 + cot² θ = csc² θ\nThe reciprocal pairs are sine and cosecant, cosine and secant, tangent and cotangent. Look first for a pair that connects the given ratio directly to the unknown."
+    },
+    {
+      "heading": "Example 1: Turn the ratio over",
+      "text": "If sin θ is 4/5, then csc θ is 5/4. Their product must be 1.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Keep the sign",
+      "text": "If cos θ is −3/5, the reciprocal sec θ is −5/3. Two negative factors give a positive product.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Another pair",
+      "text": "If tan θ is −7/2, then cot θ is −2/7. Both ratios have the same sign.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Use a square",
+      "text": "In Quadrant II, sin θ is 4/5. Subtract 16/25 from 1 to get 9/25. The horizontal coordinate is negative, so cos θ is −3/5.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Find a secant",
+      "text": "In Quadrant III, tan θ is 3/4. Adding 1 to 9/16 gives 25/16. Secant is negative there, so use −5/4.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Work backward",
+      "text": "If csc θ is 13/5 in Quadrant I, subtract 1 from 169/25. The positive square root of 144/25 gives cot θ = 12/5.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Combine the results",
+      "text": "In Quadrant IV, cos θ is 12/13. The missing sine is −5/13 because its square is 25/169. Subtract cosine from sine to get −17/13.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Taking a square root gives a magnitude. Decide the sign separately.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Substitute the two ratios into the original identity.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "Choose the pair, solve for the magnitude and use the quadrant.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Given sin θ = −28/53, find csc θ.",
+          "answer": "−53/28",
+          "wrong": [
+            {
+              "option": "53/45",
+              "text": "That uses sec θ in place of csc θ. csc and sin are reciprocals. Turn −28/53 upside down and keep its sign."
+            },
+            {
+              "option": "45/53",
+              "text": "That uses cos θ in place of csc θ. csc and sin are reciprocals. Turn −28/53 upside down and keep its sign."
+            },
+            {
+              "option": "−28/53",
+              "text": "That uses sin θ in place of csc θ. csc and sin are reciprocals. Turn −28/53 upside down and keep its sign."
+            }
+          ],
+          "right": "−53/28. csc and sin are reciprocals. Turn −28/53 upside down and keep its sign."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Given cos θ = 35/37, find sec θ.",
+          "answer": "37/35",
+          "wrong": [
+            {
+              "option": "−12/37",
+              "text": "That uses sin θ in place of sec θ. sec and cos are reciprocals. Turn 35/37 upside down and keep its sign."
+            },
+            {
+              "option": "−12/35",
+              "text": "That uses tan θ in place of sec θ. sec and cos are reciprocals. Turn 35/37 upside down and keep its sign."
+            },
+            {
+              "option": "35/37",
+              "text": "That uses cos θ in place of sec θ. sec and cos are reciprocals. Turn 35/37 upside down and keep its sign."
+            }
+          ],
+          "right": "37/35. sec and cos are reciprocals. Turn 35/37 upside down and keep its sign."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Given sin θ = 5/13 and θ ends in Quadrant I, find cos θ.",
+          "answer": "12/13",
+          "wrong": [
+            {
+              "option": "−12/13",
+              "text": "Check the sign of cos in Quadrant I. Use sin² θ + cos² θ = 1. The signs place θ in Quadrant I. A point on its ray is (12, 5) with radius 13. So cos θ = 12/13."
+            },
+            {
+              "option": "5/13",
+              "text": "That uses sin θ in place of cos θ. Use sin² θ + cos² θ = 1. The signs place θ in Quadrant I. A point on its ray is (12, 5) with radius 13. So cos θ = 12/13."
+            },
+            {
+              "option": "13/5",
+              "text": "That uses csc θ in place of cos θ. Use sin² θ + cos² θ = 1. The signs place θ in Quadrant I. A point on its ray is (12, 5) with radius 13. So cos θ = 12/13."
+            }
+          ],
+          "right": "12/13. Use sin² θ + cos² θ = 1. The signs place θ in Quadrant I. A point on its ray is (12, 5) with radius 13. So cos θ = 12/13."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Given cos θ = −5/13 and θ ends in Quadrant II, find sin θ.",
+          "answer": "12/13",
+          "wrong": [
+            {
+              "option": "−12/5",
+              "text": "That uses tan θ in place of sin θ. Use sin² θ + cos² θ = 1. The signs place θ in Quadrant II. A point on its ray is (−5, 12) with radius 13. So sin θ = 12/13."
+            },
+            {
+              "option": "−5/12",
+              "text": "That uses cot θ in place of sin θ. Use sin² θ + cos² θ = 1. The signs place θ in Quadrant II. A point on its ray is (−5, 12) with radius 13. So sin θ = 12/13."
+            },
+            {
+              "option": "−13/5",
+              "text": "That uses sec θ in place of sin θ. Use sin² θ + cos² θ = 1. The signs place θ in Quadrant II. A point on its ray is (−5, 12) with radius 13. So sin θ = 12/13."
+            }
+          ],
+          "right": "12/13. Use sin² θ + cos² θ = 1. The signs place θ in Quadrant II. A point on its ray is (−5, 12) with radius 13. So sin θ = 12/13."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Given tan θ = 4/3 and sin θ is positive, find sec θ.",
+          "answer": "5/3",
+          "wrong": [
+            {
+              "option": "3/5",
+              "text": "That uses cos θ in place of sec θ. Use 1 + tan² θ = sec² θ. The signs place θ in Quadrant I. A point on its ray is (3, 4) with radius 5. So sec θ = 5/3."
+            },
+            {
+              "option": "5/4",
+              "text": "That uses csc θ in place of sec θ. Use 1 + tan² θ = sec² θ. The signs place θ in Quadrant I. A point on its ray is (3, 4) with radius 5. So sec θ = 5/3."
+            },
+            {
+              "option": "−5/3",
+              "text": "Check the sign of sec in Quadrant I. Use 1 + tan² θ = sec² θ. The signs place θ in Quadrant I. A point on its ray is (3, 4) with radius 5. So sec θ = 5/3."
+            }
+          ],
+          "right": "5/3. Use 1 + tan² θ = sec² θ. The signs place θ in Quadrant I. A point on its ray is (3, 4) with radius 5. So sec θ = 5/3."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Given cot θ = 7/24 and cos θ is negative, find csc θ.",
+          "answer": "−25/24",
+          "wrong": [
+            {
+              "option": "25/24",
+              "text": "Check the sign of csc in Quadrant III. Use 1 + cot² θ = csc² θ. The signs place θ in Quadrant III. A point on its ray is (−7, −24) with radius 25. So csc θ = −25/24."
+            },
+            {
+              "option": "−24/25",
+              "text": "That uses sin θ in place of csc θ. Use 1 + cot² θ = csc² θ. The signs place θ in Quadrant III. A point on its ray is (−7, −24) with radius 25. So csc θ = −25/24."
+            },
+            {
+              "option": "−25/7",
+              "text": "That uses sec θ in place of csc θ. Use 1 + cot² θ = csc² θ. The signs place θ in Quadrant III. A point on its ray is (−7, −24) with radius 25. So csc θ = −25/24."
+            }
+          ],
+          "right": "−25/24. Use 1 + cot² θ = csc² θ. The signs place θ in Quadrant III. A point on its ray is (−7, −24) with radius 25. So csc θ = −25/24."
+        }
+      ]
+    }
+  ]
+}

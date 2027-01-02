@@ -1,0 +1,195 @@
+{
+  "id": "alg2-8.3.4",
+  "number": "8.3.4",
+  "name": "Solve trigonometric equations using sum and difference identities",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Recognize a hidden angle",
+      "text": "A long equation can describe a single rotation. Look at the products before you start calculating. When each product uses one sine and one cosine, look for a sine identity. If the first product has two cosines and the other has two sines, look for a cosine identity.\n1. Identify the repeated angles in the products.\n2. For sine, keep the sign between the products. For cosine, reverse it.\n3. Solve the shorter equation for the entire inside angle.\n4. Undo any shift and scale. Keep every solution from 0° up to but excluding 360°."
+    },
+    {
+      "heading": "Example 1: A sine sum",
+      "text": "The expression sin x cos 20° + cos x sin 20° is sin(x + 20°). Both products mix the functions.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A cosine difference",
+      "text": "The expression cos x cos 10° + sin x sin 10° becomes cos(x − 10°). The plus sign becomes a minus.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Solve after combining",
+      "text": "Set the first expression equal to 1/2. The inside angle can be 30° or 150°. Subtract 20° to get 10° and 130°.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Undo subtraction",
+      "text": "Set the second expression equal to 1/2. The inside can be 60° or 300°. Add 10° for 70° and 310°.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Cross zero",
+      "text": "For sin(x + 50°) = 1/2, subtraction gives −20° and 100°. Add a turn to the negative angle. Use 100° and 340°.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Look for a doubled variable",
+      "text": "The products sin(2x) cos 10° − cos(2x) sin 10° combine to sin(2x − 10°). The inside covers two turns.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Recover all the roots",
+      "text": "Twice that last expression plus 3 equals 4. Subtract 3 and divide by 2. The sine is 1/2. Add 10° to 30° and 150°. Divide both results by two for 20° and 80°. Adding 180° gives 200° and 260° as well.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The plus sign between two like products signals the cosine of a difference.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Try each solution in the original products.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "Recognize the pattern, solve the inside and count the turns.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Find all solutions for 0° ≤ x < 360°.\nsin(x) cos(45°) + cos(x) sin(45°) = √2/2",
+          "answer": "0°, 90°",
+          "wrong": [
+            {
+              "option": "90°",
+              "text": "Keep the principal branch as well. The sine identity gives sin(x + 45°) = √2/2. Sine keeps the middle sign. In one turn, x + 45° can match 45°, 135°. Subtract 45° and wrap around a full turn."
+            },
+            {
+              "option": "0°, 270°",
+              "text": "That uses the symmetry of cosine. The sine identity gives sin(x + 45°) = √2/2. Sine keeps the middle sign. In one turn, x + 45° can match 45°, 135°. Subtract 45° and wrap around a full turn."
+            },
+            {
+              "option": "90°, 180°",
+              "text": "Undo the angle shift in the opposite direction. The sine identity gives sin(x + 45°) = √2/2. Sine keeps the middle sign. In one turn, x + 45° can match 45°, 135°. Subtract 45° and wrap around a full turn."
+            }
+          ],
+          "right": "0°, 90°. The sine identity gives sin(x + 45°) = √2/2. Sine keeps the middle sign. In one turn, x + 45° can match 45°, 135°. Subtract 45° and wrap around a full turn."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Find all solutions for 0° ≤ x < 360°.\ncos(x) cos(35°) − sin(x) sin(35°) = √2/2",
+          "answer": "10°, 280°",
+          "wrong": [
+            {
+              "option": "10°, 100°",
+              "text": "That uses the symmetry of sine. The cosine identity gives cos(x + 35°) = √2/2. Cosine reverses the middle sign. In one turn, x + 35° can match 45°, 315°. Subtract 35° and wrap around a full turn."
+            },
+            {
+              "option": "100°, 190°",
+              "text": "Reflecting across the vertical axis changes the cosine. The cosine identity gives cos(x + 35°) = √2/2. Cosine reverses the middle sign. In one turn, x + 35° can match 45°, 315°. Subtract 35° and wrap around a full turn."
+            },
+            {
+              "option": "10°, 190°",
+              "text": "Only tangent among the three primary functions repeats every half turn. The cosine identity gives cos(x + 35°) = √2/2. Cosine reverses the middle sign. In one turn, x + 35° can match 45°, 315°. Subtract 35° and wrap around a full turn."
+            }
+          ],
+          "right": "10°, 280°. The cosine identity gives cos(x + 35°) = √2/2. Cosine reverses the middle sign. In one turn, x + 35° can match 45°, 315°. Subtract 35° and wrap around a full turn."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Find all solutions for 0° ≤ x < 360°.\n2 (sin(x) cos(30°) + cos(x) sin(30°)) + 2 = −√3 + 2",
+          "answer": "210°, 270°",
+          "wrong": [
+            {
+              "option": "0°, 300°",
+              "text": "A quarter turn exchanges the two coordinates and changes one sign. Subtract 2 and divide by 2. The sine identity gives sin(x + 30°) = −√3/2. Sine keeps the middle sign. In one turn, x + 30° can match 240°, 300°. Subtract 30° and wrap around a full turn."
+            },
+            {
+              "option": "270°, 330°",
+              "text": "Undo the angle shift in the opposite direction. Subtract 2 and divide by 2. The sine identity gives sin(x + 30°) = −√3/2. Sine keeps the middle sign. In one turn, x + 30° can match 240°, 300°. Subtract 30° and wrap around a full turn."
+            },
+            {
+              "option": "120°, 180°",
+              "text": "This exchanges sine and cosine. Subtract 2 and divide by 2. The sine identity gives sin(x + 30°) = −√3/2. Sine keeps the middle sign. In one turn, x + 30° can match 240°, 300°. Subtract 30° and wrap around a full turn."
+            }
+          ],
+          "right": "210°, 270°. Subtract 2 and divide by 2. The sine identity gives sin(x + 30°) = −√3/2. Sine keeps the middle sign. In one turn, x + 30° can match 240°, 300°. Subtract 30° and wrap around a full turn."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Find all solutions for 0° ≤ x < 360°.\n4 (sin(x) cos(70°) + cos(x) sin(70°)) + 4 = 2√3 + 4",
+          "answer": "50°, 350°",
+          "wrong": [
+            {
+              "option": "50°",
+              "text": "Keep the principal branch as well. Subtract 4 and divide by 4. The sine identity gives sin(x + 70°) = √3/2. Sine keeps the middle sign. In one turn, x + 70° can match 60°, 120°. Subtract 70° and wrap around a full turn."
+            },
+            {
+              "option": "60°, 120°",
+              "text": "The inner angle still contains a shift. Subtract 4 and divide by 4. The sine identity gives sin(x + 70°) = √3/2. Sine keeps the middle sign. In one turn, x + 70° can match 60°, 120°. Subtract 70° and wrap around a full turn."
+            },
+            {
+              "option": "260°, 320°",
+              "text": "This exchanges sine and cosine. Subtract 4 and divide by 4. The sine identity gives sin(x + 70°) = √3/2. Sine keeps the middle sign. In one turn, x + 70° can match 60°, 120°. Subtract 70° and wrap around a full turn."
+            }
+          ],
+          "right": "50°, 350°. Subtract 4 and divide by 4. The sine identity gives sin(x + 70°) = √3/2. Sine keeps the middle sign. In one turn, x + 70° can match 60°, 120°. Subtract 70° and wrap around a full turn."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Find all solutions for 0° ≤ x < 360°.\nsin(2x) cos(75°) − cos(2x) sin(75°) = −√3/2",
+          "answer": "7.5°, 157.5°, 187.5°, 337.5°",
+          "wrong": [
+            {
+              "option": "22.5°, 52.5°, 202.5°, 232.5°",
+              "text": "A quarter turn exchanges the two coordinates and changes one sign. The sine identity gives sin(2x − 75°) = −√3/2. Sine keeps the middle sign. In one turn, 2x − 75° can match 240°, 300°. Add 75° and wrap around a full turn. Halve each angle, then add 180° to each for the next turn."
+            },
+            {
+              "option": "120°, 150°, 300°, 330°",
+              "text": "The inner angle still contains a shift. The sine identity gives sin(2x − 75°) = −√3/2. Sine keeps the middle sign. In one turn, 2x − 75° can match 240°, 300°. Add 75° and wrap around a full turn. Halve each angle, then add 180° to each for the next turn."
+            },
+            {
+              "option": "7.5°, 67.5°, 187.5°, 247.5°",
+              "text": "That uses the symmetry of cosine. The sine identity gives sin(2x − 75°) = −√3/2. Sine keeps the middle sign. In one turn, 2x − 75° can match 240°, 300°. Add 75° and wrap around a full turn. Halve each angle, then add 180° to each for the next turn."
+            }
+          ],
+          "right": "7.5°, 157.5°, 187.5°, 337.5°. The sine identity gives sin(2x − 75°) = −√3/2. Sine keeps the middle sign. In one turn, 2x − 75° can match 240°, 300°. Add 75° and wrap around a full turn. Halve each angle, then add 180° to each for the next turn."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Find all solutions for 0° ≤ x < 360°.\nsin(2x) cos(10°) − cos(2x) sin(10°) = −√3/2",
+          "answer": "125°, 155°, 305°, 335°",
+          "wrong": [
+            {
+              "option": "80°, 110°, 260°, 290°",
+              "text": "This exchanges sine and cosine. The sine identity gives sin(2x − 10°) = −√3/2. Sine keeps the middle sign. In one turn, 2x − 10° can match 240°, 300°. Add 10° and wrap around a full turn. Halve each angle, then add 180° to each for the next turn."
+            },
+            {
+              "option": "120°, 150°, 300°, 330°",
+              "text": "The inner angle still contains a shift. The sine identity gives sin(2x − 10°) = −√3/2. Sine keeps the middle sign. In one turn, 2x − 10° can match 240°, 300°. Add 10° and wrap around a full turn. Halve each angle, then add 180° to each for the next turn."
+            },
+            {
+              "option": "35°, 155°, 215°, 335°",
+              "text": "That uses the symmetry of cosine. The sine identity gives sin(2x − 10°) = −√3/2. Sine keeps the middle sign. In one turn, 2x − 10° can match 240°, 300°. Add 10° and wrap around a full turn. Halve each angle, then add 180° to each for the next turn."
+            }
+          ],
+          "right": "125°, 155°, 305°, 335°. The sine identity gives sin(2x − 10°) = −√3/2. Sine keeps the middle sign. In one turn, 2x − 10° can match 240°, 300°. Add 10° and wrap around a full turn. Halve each angle, then add 180° to each for the next turn."
+        }
+      ]
+    }
+  ]
+}

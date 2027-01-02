@@ -1,0 +1,385 @@
+{
+  "id": "alg2-8.2.2",
+  "number": "8.2.2",
+  "name": "Law of Cosines",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "The angle between two known sides",
+      "text": "Suppose two sides meet at an angle C. Bring them closer together and the side across the opening gets shorter. The Law of Cosines captures that change.\n- c² = a² + b² − 2ab cos C\nAt a right angle, the cosine term disappears and you recognize the Pythagorean Theorem. For an acute angle, the cosine is positive, so you subtract a positive amount. For an obtuse angle, the cosine is negative.\nYou can also work backward from three lengths. Move the square of the opposite side to the other side of the equation, divide by twice the product of the adjacent sides and take arccos."
+    },
+    {
+      "heading": "Example 1: A right angle",
+      "text": "With sides 3 m and 4 m and a 90° opening, add the squares. The missing length is 5 m.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: A narrower opening",
+      "text": "For sides 5 m and 5 m meeting at 60°, the cosine is 1/2. The product term cancels one square. The third side is 5 m.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: An obtuse opening",
+      "text": "Change that angle to 120°. Its cosine is −1/2, so the new square is three times one side squared. The length is about 8.7 m.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Start with three sides",
+      "text": "If all sides are 7 m, the cosine of any angle is 1/2. Taking arccos gives 60°.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Choose the right angle to find",
+      "text": "For lengths 3 m, 4 m and 5 m, the largest angle faces 5 m. Subtract its square from the sum of the other squares to get zero. Its angle is 90°.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: A perimeter",
+      "text": "The triangle in the previous example has perimeter 12 m. Include all three lengths.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Recover two sides first",
+      "text": "Two sides total 18 m and differ by 2 m. Add the equations and divide by two. The longer side is 10 m and the shorter is 8 m. At 60° the opposite square is 84, so the length is about 9.2 m.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Use the angle between the known sides in the formula for the third side.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "The result must lie between their difference and their sum.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "Three sides or two sides and the included angle suggest the Law of Cosines.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "In triangle ABC, each side is opposite the angle with the same letter. Given a = 23 m, b = 13 m and C = 60°, find c. Round to the nearest tenth.",
+          "answer": "20 m",
+          "wrong": [
+            {
+              "option": "36 m",
+              "text": "That is the upper bound for the third side. Use c² = a² + b² − 2ab cos C. Take the positive square root."
+            },
+            {
+              "option": "23.4 m",
+              "text": "The product needs a factor of two. Use c² = a² + b² − 2ab cos C. Take the positive square root."
+            },
+            {
+              "option": "26.4 m",
+              "text": "That omits the cosine term. Use c² = a² + b² − 2ab cos C. Take the positive square root."
+            }
+          ],
+          "right": "20 m. Use c² = a² + b² − 2ab cos C. Take the positive square root."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "In triangle ABC, each side is opposite the angle with the same letter. Given a = 22 m, b = 17 m and C = 114°, find c. Round to the nearest tenth.",
+          "answer": "32.8 m",
+          "wrong": [
+            {
+              "option": "21.7 m",
+              "text": "Check the sign before the cosine term. Use c² = a² + b² − 2ab cos C. Take the positive square root."
+            },
+            {
+              "option": "39 m",
+              "text": "That is the upper bound for the third side. Use c² = a² + b² − 2ab cos C. Take the positive square root."
+            },
+            {
+              "option": "33.8 m",
+              "text": "That is 1 m too high. Keep the full calculator value until the last step. Use c² = a² + b² − 2ab cos C. Take the positive square root."
+            }
+          ],
+          "right": "32.8 m. Use c² = a² + b² − 2ab cos C. Take the positive square root."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "In triangle ABC, each side is opposite the angle with the same letter. Given a = 9 m, b = 33 m and c = 35 m, find C. Round to the nearest tenth.",
+          "answer": "95.3°",
+          "wrong": [
+            {
+              "option": "96.3°",
+              "text": "That is 1° too high. Keep the full calculator value until the last step. Subtract the square of 35 from the sum of the squares of 9 and 33. Divide by twice their product and take arccos."
+            },
+            {
+              "option": "97.3°",
+              "text": "That is 2° too high. Keep the full calculator value until the last step. Subtract the square of 35 from the sum of the squares of 9 and 33. Divide by twice their product and take arccos."
+            },
+            {
+              "option": "98.3°",
+              "text": "That is 3° too high. Keep the full calculator value until the last step. Subtract the square of 35 from the sum of the squares of 9 and 33. Divide by twice their product and take arccos."
+            }
+          ],
+          "right": "95.3°. Subtract the square of 35 from the sum of the squares of 9 and 33. Divide by twice their product and take arccos."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "In triangle ABC, each side is opposite the angle with the same letter. Given a = 12 m, b = 27 m and c = 20 m, find A. Round to the nearest tenth.",
+          "answer": "24.2°",
+          "wrong": [
+            {
+              "option": "0.4°",
+              "text": "Use degrees for the inverse cosine. Subtract the square of 12 from the sum of the squares of 27 and 20. Divide by twice their product and take arccos."
+            },
+            {
+              "option": "155.8°",
+              "text": "Reversing the subtraction gives the supplementary angle. Subtract the square of 12 from the sum of the squares of 27 and 20. Divide by twice their product and take arccos."
+            },
+            {
+              "option": "90°",
+              "text": "A right angle requires the Pythagorean equality. Subtract the square of 12 from the sum of the squares of 27 and 20. Divide by twice their product and take arccos."
+            }
+          ],
+          "right": "24.2°. Subtract the square of 12 from the sum of the squares of 27 and 20. Divide by twice their product and take arccos."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "In triangle ABC, each side is opposite the angle with the same letter. Given a = 24 m, b = 25 m and C = 64°, find the perimeter. Round to the nearest tenth.",
+          "answer": "75 m",
+          "wrong": [
+            {
+              "option": "26 m",
+              "text": "That is just side c. Use c² = a² + b² − 2ab cos C. Take the positive square root. Add c to both known lengths."
+            },
+            {
+              "option": "49 m",
+              "text": "The third side is missing. Use c² = a² + b² − 2ab cos C. Take the positive square root. Add c to both known lengths."
+            },
+            {
+              "option": "83.7 m",
+              "text": "The included angle need not be a right angle. Use c² = a² + b² − 2ab cos C. Take the positive square root. Add c to both known lengths."
+            }
+          ],
+          "right": "75 m. Use c² = a² + b² − 2ab cos C. Take the positive square root. Add c to both known lengths."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "In triangle ABC, each side is opposite the angle with the same letter. Given a = 8 m, b = 14 m and c = 12 m, find the largest angle. Round to the nearest tenth.",
+          "answer": "86.4 m",
+          "wrong": [
+            {
+              "option": "90 m",
+              "text": "A right angle requires the Pythagorean equality. The longest side faces the largest angle. Subtract the square of 14 from the sum of the squares of 8 and 12. Divide by twice their product and take arccos."
+            },
+            {
+              "option": "93.6 m",
+              "text": "Reversing the subtraction gives the supplementary angle. The longest side faces the largest angle. Subtract the square of 14 from the sum of the squares of 8 and 12. Divide by twice their product and take arccos."
+            },
+            {
+              "option": "87.4 m",
+              "text": "That is 1 m too high. Keep the full calculator value until the last step. The longest side faces the largest angle. Subtract the square of 14 from the sum of the squares of 8 and 12. Divide by twice their product and take arccos."
+            }
+          ],
+          "right": "86.4 m. The longest side faces the largest angle. Subtract the square of 14 from the sum of the squares of 8 and 12. Divide by twice their product and take arccos."
+        }
+      ]
+    }
+  ],
+  "us": {
+    "intro": [
+      {
+        "heading": "The angle between two known sides",
+        "text": "Suppose two sides meet at an angle C. Bring them closer together and the side across the opening gets shorter. The Law of Cosines captures that change.\n- c² = a² + b² − 2ab cos C\nAt a right angle, the cosine term disappears and you recognize the Pythagorean Theorem. For an acute angle, the cosine is positive, so you subtract a positive amount. For an obtuse angle, the cosine is negative.\nYou can also work backward from three lengths. Move the square of the opposite side to the other side of the equation, divide by twice the product of the adjacent sides and take arccos."
+      },
+      {
+        "heading": "Example 1: A right angle",
+        "text": "With sides 6 ft and 8 ft and a 90° opening, add the squares. The missing length is 10 ft.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: A narrower opening",
+        "text": "For sides 8 ft and 8 ft meeting at 60°, the cosine is 1/2. The product term cancels one square. The third side is 8 ft.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: An obtuse opening",
+        "text": "Change that angle to 120°. Its cosine is −1/2, so the new square is three times one side squared. The length is about 13.9 ft.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: Start with three sides",
+        "text": "If all sides are 9 ft, the cosine of any angle is 1/2. Taking arccos gives 60°.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: Choose the right angle to find",
+        "text": "For lengths 6 ft, 8 ft and 10 ft, the largest angle faces 10 ft. Subtract its square from the sum of the other squares to get zero. Its angle is 90°.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 6: A perimeter",
+        "text": "The triangle in the previous example has perimeter 24 ft. Include all three lengths.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 7: Recover two sides first",
+        "text": "Two sides total 27 ft and differ by 3 ft. Add the equations and divide by two. The longer side is 15 ft and the shorter is 12 ft. At 60° the opposite square is 189, so the length is about 13.7 ft.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "Use the angle between the known sides in the formula for the third side.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "The result must lie between their difference and their sum.",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "Three sides or two sides and the included angle suggest the Law of Cosines.",
+        "kind": "sum"
+      }
+    ],
+    "sets": [
+      {
+        "questions": [
+          {
+            "level": "easy",
+            "points": 1,
+            "question": "In triangle ABC, each side is opposite the angle with the same letter. Given a = 17 ft, b = 14 ft and C = 60°, find c. Round to the nearest tenth.",
+            "answer": "15.7 ft",
+            "wrong": [
+              {
+                "option": "19.1 ft",
+                "text": "The product needs a factor of two. Use c² = a² + b² − 2ab cos C. Take the positive square root."
+              },
+              {
+                "option": "31 ft",
+                "text": "That is the upper bound for the third side. Use c² = a² + b² − 2ab cos C. Take the positive square root."
+              },
+              {
+                "option": "22 ft",
+                "text": "That omits the cosine term. Use c² = a² + b² − 2ab cos C. Take the positive square root."
+              }
+            ],
+            "right": "15.7 ft. Use c² = a² + b² − 2ab cos C. Take the positive square root."
+          },
+          {
+            "level": "easy",
+            "points": 1,
+            "question": "In triangle ABC, each side is opposite the angle with the same letter. Given a = 14 ft, b = 32 ft and C = 105°, find c. Round to the nearest tenth.",
+            "answer": "38.1 ft",
+            "wrong": [
+              {
+                "option": "36.6 ft",
+                "text": "The product needs a factor of two. Use c² = a² + b² − 2ab cos C. Take the positive square root."
+              },
+              {
+                "option": "34.9 ft",
+                "text": "That omits the cosine term. Use c² = a² + b² − 2ab cos C. Take the positive square root."
+              },
+              {
+                "option": "31.4 ft",
+                "text": "Check the sign before the cosine term. Use c² = a² + b² − 2ab cos C. Take the positive square root."
+              }
+            ],
+            "right": "38.1 ft. Use c² = a² + b² − 2ab cos C. Take the positive square root."
+          },
+          {
+            "level": "medium",
+            "points": 3,
+            "question": "In triangle ABC, each side is opposite the angle with the same letter. Given a = 28 ft, b = 16 ft and c = 39 ft, find C. Round to the nearest tenth.",
+            "answer": "122.5°",
+            "wrong": [
+              {
+                "option": "2.1°",
+                "text": "Use degrees for the inverse cosine. Subtract the square of 39 from the sum of the squares of 28 and 16. Divide by twice their product and take arccos."
+              },
+              {
+                "option": "57.5°",
+                "text": "Reversing the subtraction gives the supplementary angle. Subtract the square of 39 from the sum of the squares of 28 and 16. Divide by twice their product and take arccos."
+              },
+              {
+                "option": "123.5°",
+                "text": "That is 1° too high. Keep the full calculator value until the last step. Subtract the square of 39 from the sum of the squares of 28 and 16. Divide by twice their product and take arccos."
+              }
+            ],
+            "right": "122.5°. Subtract the square of 39 from the sum of the squares of 28 and 16. Divide by twice their product and take arccos."
+          },
+          {
+            "level": "medium",
+            "points": 3,
+            "question": "In triangle ABC, each side is opposite the angle with the same letter. Given a = 19 ft, b = 22 ft and c = 5 ft, find A. Round to the nearest tenth.",
+            "answer": "47.7°",
+            "wrong": [
+              {
+                "option": "132.3°",
+                "text": "Reversing the subtraction gives the supplementary angle. Subtract the square of 19 from the sum of the squares of 22 and 5. Divide by twice their product and take arccos."
+              },
+              {
+                "option": "90°",
+                "text": "A right angle requires the Pythagorean equality. Subtract the square of 19 from the sum of the squares of 22 and 5. Divide by twice their product and take arccos."
+              },
+              {
+                "option": "48.7°",
+                "text": "That is 1° too high. Keep the full calculator value until the last step. Subtract the square of 19 from the sum of the squares of 22 and 5. Divide by twice their product and take arccos."
+              }
+            ],
+            "right": "47.7°. Subtract the square of 19 from the sum of the squares of 22 and 5. Divide by twice their product and take arccos."
+          },
+          {
+            "level": "hard",
+            "points": 6,
+            "question": "In triangle ABC, each side is opposite the angle with the same letter. Given a = 20 ft, b = 26 ft and C = 86°, find the perimeter. Round to the nearest tenth.",
+            "answer": "77.7 ft",
+            "wrong": [
+              {
+                "option": "78.8 ft",
+                "text": "The included angle need not be a right angle. Use c² = a² + b² − 2ab cos C. Take the positive square root. Add c to both known lengths."
+              },
+              {
+                "option": "78.7 ft",
+                "text": "That is 1 ft too high. Keep the full calculator value until the last step. Use c² = a² + b² − 2ab cos C. Take the positive square root. Add c to both known lengths."
+              },
+              {
+                "option": "79.7 ft",
+                "text": "That is 2 ft too high. Keep the full calculator value until the last step. Use c² = a² + b² − 2ab cos C. Take the positive square root. Add c to both known lengths."
+              }
+            ],
+            "right": "77.7 ft. Use c² = a² + b² − 2ab cos C. Take the positive square root. Add c to both known lengths."
+          },
+          {
+            "level": "hard",
+            "points": 6,
+            "question": "In triangle ABC, each side is opposite the angle with the same letter. Given a = 12 ft, b = 26 ft and c = 19 ft, find the largest angle. Round to the nearest tenth.",
+            "answer": "112 ft",
+            "wrong": [
+              {
+                "option": "113 ft",
+                "text": "That is 1 ft too high. Keep the full calculator value until the last step. The longest side faces the largest angle. Subtract the square of 26 from the sum of the squares of 12 and 19. Divide by twice their product and take arccos."
+              },
+              {
+                "option": "114 ft",
+                "text": "That is 2 ft too high. Keep the full calculator value until the last step. The longest side faces the largest angle. Subtract the square of 26 from the sum of the squares of 12 and 19. Divide by twice their product and take arccos."
+              },
+              {
+                "option": "115 ft",
+                "text": "That is 3 ft too high. Keep the full calculator value until the last step. The longest side faces the largest angle. Subtract the square of 26 from the sum of the squares of 12 and 19. Divide by twice their product and take arccos."
+              }
+            ],
+            "right": "112 ft. The longest side faces the largest angle. Subtract the square of 26 from the sum of the squares of 12 and 19. Divide by twice their product and take arccos."
+          }
+        ]
+      }
+    ]
+  }
+}

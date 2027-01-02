@@ -1,0 +1,215 @@
+{
+  "id": "alg2-8.5.2",
+  "number": "8.5.2",
+  "name": "Convert complex numbers from rectangular to polar form",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Write a point as a rotation and a length",
+      "text": "Rectangular form gives the horizontal and vertical components. Polar form describes the same point by its distance from zero and the direction of its ray. The standard expression is r(cos θ + i sin θ).\n1. For z = a + bi, calculate r as the square root of a² + b².\n2. Divide a and b by r. Read the two ratios as cosine and sine, in that order.\n3. Find the angle with both values. Use the requested range and angle unit.\n4. Write the radius outside the parentheses. Use the same angle twice inside.\nA positive radius stretches the point on the unit circle to its correct distance."
+    },
+    {
+      "heading": "Example 1: Positive real axis",
+      "text": "For 7, the distance is 7 and the angle is zero. Its polar form is 7(cos 0° + i sin 0°).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Positive imaginary axis",
+      "text": "The point 5i is five units above zero. Use 5(cos 90° + i sin 90°).",
+      "kind": "example",
+      "pic": {
+        "kind": "argand",
+        "points": [
+          [
+            0,
+            5
+          ]
+        ],
+        "step": 1,
+        "path": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 3: A first quadrant point",
+      "text": "For √3 + i, the squares add to 4. Divide by 2 to get √3/2 and 1/2. Use 2(cos 30° + i sin 30°).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Go left",
+      "text": "For −√3 + i, cosine is negative and sine is positive. The new angle is 150°. The radius remains 2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Radians below the axis",
+      "text": "For 1 − i, the radius is √2. The direction is 7π/4. Use √2(cos 7π/4 + i sin 7π/4).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Opposite ray",
+      "text": "Negate √3 + i. Add π to π/6 and keep the radius. Use 2(cos 7π/6 + i sin 7π/6).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Reflect before converting",
+      "text": "Reflect −1 − √3i across the real axis. The new point is −1 + √3i. The radius is 2 and the normalized coordinates are −1/2 and √3/2. Write 2(cos 2π/3 + i sin 2π/3).",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The radius multiplies both parts.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Check whether the signs of sine and cosine match the final point.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "Normalize the coordinates to find the direction.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Let z = −10i. Find the polar form of z. Use 0 ≤ θ < 360°.",
+          "answer": "10(cos 270° + i sin 270°)",
+          "wrong": [
+            {
+              "option": "10(cos 90° + i sin 90°)",
+              "text": "That reverses the imaginary coordinate. The squared coordinates add to 100, so the radius is 10. The point −10i has cosine 0 and sine −1 after division by the radius. These locate the ray at 270°."
+            },
+            {
+              "option": "20(cos 270° + i sin 270°)",
+              "text": "That doubles the radius. The squared coordinates add to 100, so the radius is 10. The point −10i has cosine 0 and sine −1 after division by the radius. These locate the ray at 270°."
+            },
+            {
+              "option": "100(cos 270° + i sin 270°)",
+              "text": "The sum of the squares is the squared modulus. The squared coordinates add to 100, so the radius is 10. The point −10i has cosine 0 and sine −1 after division by the radius. These locate the ray at 270°."
+            }
+          ],
+          "right": "10(cos 270° + i sin 270°). The squared coordinates add to 100, so the radius is 10. The point −10i has cosine 0 and sine −1 after division by the radius. These locate the ray at 270°."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Let z = 3 + 3√3i. Find the polar form of z. Use 0 ≤ θ < 360°.",
+          "answer": "6(cos 60° + i sin 60°)",
+          "wrong": [
+            {
+              "option": "8(cos 60° + i sin 60°)",
+              "text": "Check the scale factor multiplying both coordinates. The squared coordinates add to 36, so the radius is 6. The point 3 + 3√3i has cosine 1/2 and sine √3/2 after division by the radius. These locate the ray at 60°."
+            },
+            {
+              "option": "6(cos 120° + i sin 120°)",
+              "text": "That reverses the real coordinate. The squared coordinates add to 36, so the radius is 6. The point 3 + 3√3i has cosine 1/2 and sine √3/2 after division by the radius. These locate the ray at 60°."
+            },
+            {
+              "option": "6(cos 240° + i sin 240°)",
+              "text": "That describes the opposite ray. The squared coordinates add to 36, so the radius is 6. The point 3 + 3√3i has cosine 1/2 and sine √3/2 after division by the radius. These locate the ray at 60°."
+            }
+          ],
+          "right": "6(cos 60° + i sin 60°). The squared coordinates add to 36, so the radius is 6. The point 3 + 3√3i has cosine 1/2 and sine √3/2 after division by the radius. These locate the ray at 60°."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Let z = 11√3 + 11i. Find the polar form of z. Use 0 ≤ θ < 360°.",
+          "answer": "22(cos 30° + i sin 30°)",
+          "wrong": [
+            {
+              "option": "44(cos 30° + i sin 30°)",
+              "text": "That doubles the radius. The squared coordinates add to 484, so the radius is 22. The point 11√3 + 11i has cosine √3/2 and sine 1/2 after division by the radius. These locate the ray at 30°."
+            },
+            {
+              "option": "22(cos 120° + i sin 120°)",
+              "text": "That turns the ray one quarter turn too far. The squared coordinates add to 484, so the radius is 22. The point 11√3 + 11i has cosine √3/2 and sine 1/2 after division by the radius. These locate the ray at 30°."
+            },
+            {
+              "option": "484(cos 30° + i sin 30°)",
+              "text": "The sum of the squares is the squared modulus. The squared coordinates add to 484, so the radius is 22. The point 11√3 + 11i has cosine √3/2 and sine 1/2 after division by the radius. These locate the ray at 30°."
+            }
+          ],
+          "right": "22(cos 30° + i sin 30°). The squared coordinates add to 484, so the radius is 22. The point 11√3 + 11i has cosine √3/2 and sine 1/2 after division by the radius. These locate the ray at 30°."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Let z = 8 − 8√3i. Find the polar form of z. Use 0 ≤ θ < 2π.",
+          "answer": "16(cos 5π/3 + i sin 5π/3)",
+          "wrong": [
+            {
+              "option": "8(cos 5π/3 + i sin 5π/3)",
+              "text": "That halves the radius. The squared coordinates add to 256, so the radius is 16. The point 8 − 8√3i has cosine 1/2 and sine −√3/2 after division by the radius. These locate the ray at 5π/3."
+            },
+            {
+              "option": "16(cos π/6 + i sin π/6)",
+              "text": "That turns the ray one quarter turn too far. The squared coordinates add to 256, so the radius is 16. The point 8 − 8√3i has cosine 1/2 and sine −√3/2 after division by the radius. These locate the ray at 5π/3."
+            },
+            {
+              "option": "16(cos 2π/3 + i sin 2π/3)",
+              "text": "That describes the opposite ray. The squared coordinates add to 256, so the radius is 16. The point 8 − 8√3i has cosine 1/2 and sine −√3/2 after division by the radius. These locate the ray at 5π/3."
+            }
+          ],
+          "right": "16(cos 5π/3 + i sin 5π/3). The squared coordinates add to 256, so the radius is 16. The point 8 − 8√3i has cosine 1/2 and sine −√3/2 after division by the radius. These locate the ray at 5π/3."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Let z = 16√2 + 16√2i. Find the polar form of z. Use 0 ≤ θ < 360°.",
+          "answer": "32(cos 45° + i sin 45°)",
+          "wrong": [
+            {
+              "option": "32(cos 135° + i sin 135°)",
+              "text": "That turns the ray one quarter turn too far. The squared coordinates add to 1,024, so the radius is 32. The point 16√2 + 16√2i has cosine √2/2 and sine √2/2 after division by the radius. These locate the ray at 45°."
+            },
+            {
+              "option": "64(cos 45° + i sin 45°)",
+              "text": "That doubles the radius. The squared coordinates add to 1,024, so the radius is 32. The point 16√2 + 16√2i has cosine √2/2 and sine √2/2 after division by the radius. These locate the ray at 45°."
+            },
+            {
+              "option": "32(cos 315° + i sin 315°)",
+              "text": "That reverses the imaginary coordinate. The squared coordinates add to 1,024, so the radius is 32. The point 16√2 + 16√2i has cosine √2/2 and sine √2/2 after division by the radius. These locate the ray at 45°."
+            }
+          ],
+          "right": "32(cos 45° + i sin 45°). The squared coordinates add to 1,024, so the radius is 32. The point 16√2 + 16√2i has cosine √2/2 and sine √2/2 after division by the radius. These locate the ray at 45°."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Let z = −4√2 + 4√2i. Find the polar form of z. Use 0 ≤ θ < 2π.",
+          "answer": "8(cos 3π/4 + i sin 3π/4)",
+          "wrong": [
+            {
+              "option": "8(cos π/4 + i sin π/4)",
+              "text": "That reverses the real coordinate. The squared coordinates add to 64, so the radius is 8. The point −4√2 + 4√2i has cosine −√2/2 and sine √2/2 after division by the radius. These locate the ray at 3π/4."
+            },
+            {
+              "option": "64(cos 3π/4 + i sin 3π/4)",
+              "text": "The sum of the squares is the squared modulus. The squared coordinates add to 64, so the radius is 8. The point −4√2 + 4√2i has cosine −√2/2 and sine √2/2 after division by the radius. These locate the ray at 3π/4."
+            },
+            {
+              "option": "16(cos 3π/4 + i sin 3π/4)",
+              "text": "That doubles the radius. The squared coordinates add to 64, so the radius is 8. The point −4√2 + 4√2i has cosine −√2/2 and sine √2/2 after division by the radius. These locate the ray at 3π/4."
+            }
+          ],
+          "right": "8(cos 3π/4 + i sin 3π/4). The squared coordinates add to 64, so the radius is 8. The point −4√2 + 4√2i has cosine −√2/2 and sine √2/2 after division by the radius. These locate the ray at 3π/4."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "id": "alg2-8.1.5",
+  "number": "8.1.5",
+  "name": "Trigonometric ratios: find an angle measure",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Which sides tell you the angle?",
+      "text": "To find an acute angle from two sides of a right triangle, stand at that angle in your drawing. The longest side is across from the right angle. The opposite leg is across from you. The adjacent leg touches you.\n- Use arcsin for the opposite leg divided by the hypotenuse.\n- Use arccos for the adjacent leg divided by the hypotenuse.\n- Use arctan for the opposite leg divided by the adjacent leg.\nSet the calculator to degrees. Keep all the digits until you have the angle the question asks for. Round the final answer to the nearest tenth."
+    },
+    {
+      "heading": "Example 1: Two legs",
+      "text": "The rise is 3 and the run is 4. The tangent is 3/4. The angle θ is arctan(3/4), about 36.9°.",
+      "kind": "example",
+      "pic": {
+        "kind": "rtri",
+        "w": 4,
+        "h": 3,
+        "A": "θ",
+        "b": "4",
+        "v": "3"
+      }
+    },
+    {
+      "heading": "Example 2: A known hypotenuse",
+      "text": "An opposite leg of 5 and hypotenuse of 13 give arcsin(5/13), about 22.6°.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: The side beside you",
+      "text": "An adjacent leg of 8 and hypotenuse of 17 give arccos(8/17), about 61.9°.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Change corners",
+      "text": "The two acute angles add to 90°. In the first triangle the angle at the top is about 53.1°.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A slope",
+      "text": "A trail rises 1 for every 10 horizontally. Its angle to the horizontal is arctan(1/10), about 5.7°.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Measure from eye level",
+      "text": "A target is at height 12 and your eyes are at height 2. From a horizontal distance of 10, the rise and run match. The elevation is 45°.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Two viewpoints",
+      "text": "A pole is 10 tall. The first viewpoint is 10 from its base, the next is 10 farther away. Subtract arctan(10/20) from arctan(10/10). The difference is about 18.4°.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The horizontal run and the sloping path are different sides.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "A larger rise with the same run should give a steeper angle.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "Name the sides, choose the ratio, then use its inverse.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Find the angle θ in degrees. Round to the nearest tenth.",
+          "answer": "36.2°",
+          "wrong": [
+            {
+              "option": "0.6°",
+              "text": "The calculator is in radian mode. Use arctan(19/26) in degree mode."
+            },
+            {
+              "option": "31.5°",
+              "text": "The tangent needs two legs. Use arctan(19/26) in degree mode."
+            },
+            {
+              "option": "53.8°",
+              "text": "That is the complementary angle. Use arctan(19/26) in degree mode."
+            }
+          ],
+          "right": "36.2°. Use arctan(19/26) in degree mode.",
+          "pic": {
+            "kind": "rtri",
+            "w": 26,
+            "h": 19,
+            "b": "26",
+            "v": "19",
+            "s": "",
+            "A": "θ",
+            "fl": false
+          }
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Find the angle θ in degrees. Round to the nearest tenth.",
+          "answer": "23.9°",
+          "wrong": [
+            {
+              "option": "22°",
+              "text": "The tangent needs two legs. Use arcsin(17/42) in degree mode."
+            },
+            {
+              "option": "0.4°",
+              "text": "The calculator is in radian mode. Use arcsin(17/42) in degree mode."
+            },
+            {
+              "option": "22.9°",
+              "text": "That is 1° too low. Keep the full calculator value until the last step. Use arcsin(17/42) in degree mode."
+            }
+          ],
+          "right": "23.9°. Use arcsin(17/42) in degree mode.",
+          "pic": {
+            "kind": "rtri",
+            "w": 38.40572873934304,
+            "h": 17,
+            "b": "",
+            "v": "17",
+            "s": "42",
+            "A": "θ",
+            "fl": false
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Find the acute angle at the top of the triangle in degrees. Round to the nearest tenth.",
+          "answer": "67.2°",
+          "wrong": [
+            {
+              "option": "1.2°",
+              "text": "The calculator is in radian mode. Use arctan(8/19) in degree mode. This gives θ ≈ 22.8°. Subtract the unrounded angle from 90°."
+            },
+            {
+              "option": "112.8°",
+              "text": "An acute angle is less than 90°. Use arctan(8/19) in degree mode. This gives θ ≈ 22.8°. Subtract the unrounded angle from 90°."
+            },
+            {
+              "option": "68.2°",
+              "text": "That is 1° too high. Keep the full calculator value until the last step. Use arctan(8/19) in degree mode. This gives θ ≈ 22.8°. Subtract the unrounded angle from 90°."
+            }
+          ],
+          "right": "67.2°. Use arctan(8/19) in degree mode. This gives θ ≈ 22.8°. Subtract the unrounded angle from 90°.",
+          "pic": {
+            "kind": "rtri",
+            "w": 19,
+            "h": 8,
+            "b": "19",
+            "v": "8",
+            "s": "",
+            "A": "θ",
+            "fl": false
+          }
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Find the acute angle at the top of the triangle in degrees. Round to the nearest tenth.",
+          "answer": "63.3°",
+          "wrong": [
+            {
+              "option": "1.1°",
+              "text": "The calculator is in radian mode. Use arcsin(18/40) in degree mode. This gives θ ≈ 26.7°. Subtract the unrounded angle from 90°."
+            },
+            {
+              "option": "24.2°",
+              "text": "The tangent needs two legs. Use arcsin(18/40) in degree mode. This gives θ ≈ 26.7°. Subtract the unrounded angle from 90°."
+            },
+            {
+              "option": "26.7°",
+              "text": "That uses only the angle for the first pair of sides. Use arcsin(18/40) in degree mode. This gives θ ≈ 26.7°. Subtract the unrounded angle from 90°."
+            }
+          ],
+          "right": "63.3°. Use arcsin(18/40) in degree mode. This gives θ ≈ 26.7°. Subtract the unrounded angle from 90°.",
+          "pic": {
+            "kind": "rtri",
+            "w": 35.7211421989835,
+            "h": 18,
+            "b": "",
+            "v": "18",
+            "s": "40",
+            "A": "θ",
+            "fl": false
+          }
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "A hillside rises 7 over a horizontal run of 7. What angle does it make with the horizontal? Round to the nearest tenth.",
+          "answer": "45°",
+          "wrong": [
+            {
+              "option": "135°",
+              "text": "An acute angle is less than 90°. Use arctan(7/7) in degree mode."
+            },
+            {
+              "option": "46°",
+              "text": "That is 1° too high. Keep the full calculator value until the last step. Use arctan(7/7) in degree mode."
+            },
+            {
+              "option": "47°",
+              "text": "That is 2° too high. Keep the full calculator value until the last step. Use arctan(7/7) in degree mode."
+            }
+          ],
+          "right": "45°. Use arctan(7/7) in degree mode."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "An observer at height 3 looks at a point at height 15. The horizontal distance is 19. Find the angle of elevation. Round to the nearest tenth.",
+          "answer": "32.3°",
+          "wrong": [
+            {
+              "option": "17.5°",
+              "text": "The tangent needs two legs. The rise is 15 − 3, or 12. Use arctan(12/19) in degree mode."
+            },
+            {
+              "option": "147.7°",
+              "text": "An acute angle is less than 90°. The rise is 15 − 3, or 12. Use arctan(12/19) in degree mode."
+            },
+            {
+              "option": "57.7°",
+              "text": "That is the complementary angle. The rise is 15 − 3, or 12. Use arctan(12/19) in degree mode."
+            }
+          ],
+          "right": "32.3°. The rise is 15 − 3, or 12. Use arctan(12/19) in degree mode."
+        }
+      ]
+    }
+  ]
+}

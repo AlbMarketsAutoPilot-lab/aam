@@ -1,0 +1,200 @@
+{
+  "id": "alg2-8.1.1",
+  "number": "8.1.1",
+  "name": "Inverses of sin, cos, and tan: degrees",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Which angle does the calculator return?",
+      "text": "Sine takes an angle and gives a number. Inverse sine goes back from that number to one angle. The name arcsin means inverse sine. You might see the same key labeled sin⁻¹.\nMany angles have the same sine. To give just one answer, each inverse has its own range.\n- Arcsin returns angles from −90° through 90°.\n- Arccos returns angles from 0° through 180°.\n- Arctan returns angles strictly between −90° and 90°.\nSet your calculator to degrees. For a familiar ratio, you can work backward from the unit circle instead."
+    },
+    {
+      "heading": "Example 1: Start at the circle",
+      "text": "The height at 30° is 1/2. Since 30° is in the arcsin range, arcsin(1/2) is 30°.",
+      "kind": "example",
+      "pic": {
+        "kind": "ucirc",
+        "d": 30,
+        "lab": "30°"
+      }
+    },
+    {
+      "heading": "Example 2: Use the horizontal coordinate",
+      "text": "Cosine is negative on the left. The angle in the upper half with cosine −1/2 is 120°. Thus arccos(−1/2) is 120°.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A negative slope",
+      "text": "The line at −45° has slope −1. Its angle lies in the allowed interval, so arctan(−1) is −45°.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: An endpoint",
+      "text": "At 180° the horizontal coordinate is −1. Arccos includes that endpoint, so arccos(−1) is 180°.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Work from the inside",
+      "text": "For arcsin(sin 150°), first find the height, 1/2. The answer is 30° because 150° lies outside the range.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Remove a turn",
+      "text": "For arctan(tan 405°), subtract 360° inside. The slope is 1, so the inverse gives 45°.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Combine the steps",
+      "text": "Evaluate 110° − 2 arccos(cos 300°). Cosine is 1/2, so arccos gives 60°. Twice that is 120°. Subtracting leaves −10°.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "The reciprocal of sine is cosecant. The inverse function returns an angle.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Apply the original function to your angle. Do you get the input back?",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "Check the range before accepting an angle.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Find the exact value in degrees of arcsin(√2/2).",
+          "answer": "45°",
+          "wrong": [
+            {
+              "option": "−135°",
+              "text": "Keep the angle in the principal range. The input to arcsin is √2/2. In [−90°, 90°], the angle with this sine is 45°."
+            },
+            {
+              "option": "135°",
+              "text": "The angle returned by arcsin must lie in [−90°, 90°]. The input to arcsin is √2/2. In [−90°, 90°], the angle with this sine is 45°."
+            },
+            {
+              "option": "225°",
+              "text": "A half turn takes the angle outside the inverse range. The input to arcsin is √2/2. In [−90°, 90°], the angle with this sine is 45°."
+            }
+          ],
+          "right": "45°. The input to arcsin is √2/2. In [−90°, 90°], the angle with this sine is 45°."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Find the exact value in degrees of arccos(√3/2).",
+          "answer": "30°",
+          "wrong": [
+            {
+              "option": "−30°",
+              "text": "Check the sign of the principal angle. The input to arccos is √3/2. In [0°, 180°], the angle with this cosine is 30°."
+            },
+            {
+              "option": "−150°",
+              "text": "Keep the angle in the principal range. The input to arccos is √3/2. In [0°, 180°], the angle with this cosine is 30°."
+            },
+            {
+              "option": "150°",
+              "text": "The angle returned by arccos must lie in [0°, 180°]. The input to arccos is √3/2. In [0°, 180°], the angle with this cosine is 30°."
+            }
+          ],
+          "right": "30°. The input to arccos is √3/2. In [0°, 180°], the angle with this cosine is 30°."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Find the exact value in degrees of arccos(√2/2).",
+          "answer": "45°",
+          "wrong": [
+            {
+              "option": "225°",
+              "text": "A half turn takes the angle outside the inverse range. The input to arccos is √2/2. In [0°, 180°], the angle with this cosine is 45°."
+            },
+            {
+              "option": "−135°",
+              "text": "Keep the angle in the principal range. The input to arccos is √2/2. In [0°, 180°], the angle with this cosine is 45°."
+            },
+            {
+              "option": "135°",
+              "text": "The angle returned by arccos must lie in [0°, 180°]. The input to arccos is √2/2. In [0°, 180°], the angle with this cosine is 45°."
+            }
+          ],
+          "right": "45°. The input to arccos is √2/2. In [0°, 180°], the angle with this cosine is 45°."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Find the exact value in degrees of arccos(cos(570°)).",
+          "answer": "150°",
+          "wrong": [
+            {
+              "option": "330°",
+              "text": "A half turn takes the angle outside the inverse range. The input to arccos is −√3/2. In [0°, 180°], the angle with this cosine is 150°."
+            },
+            {
+              "option": "−60°",
+              "text": "That uses the complementary reference angle. The input to arccos is −√3/2. In [0°, 180°], the angle with this cosine is 150°."
+            },
+            {
+              "option": "570°",
+              "text": "The functions cancel directly only inside the inverse range. The input to arccos is −√3/2. In [0°, 180°], the angle with this cosine is 150°."
+            }
+          ],
+          "right": "150°. The input to arccos is −√3/2. In [0°, 180°], the angle with this cosine is 150°."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Find the exact value in degrees of arctan(tan(480°)).",
+          "answer": "−60°",
+          "wrong": [
+            {
+              "option": "240°",
+              "text": "The angle returned by arctan must lie in (−90°, 90°). The input to arctan is −√3. In (−90°, 90°), the angle with this tangent is −60°."
+            },
+            {
+              "option": "−240°",
+              "text": "Keep the angle in the principal range. The input to arctan is −√3. In (−90°, 90°), the angle with this tangent is −60°."
+            },
+            {
+              "option": "30°",
+              "text": "That uses the complementary reference angle. The input to arctan is −√3. In (−90°, 90°), the angle with this tangent is −60°."
+            }
+          ],
+          "right": "−60°. The input to arctan is −√3. In (−90°, 90°), the angle with this tangent is −60°."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Find the exact value in degrees of arctan(tan(600°)).",
+          "answer": "60°",
+          "wrong": [
+            {
+              "option": "240°",
+              "text": "A half turn takes the angle outside the inverse range. The input to arctan is √3. In (−90°, 90°), the angle with this tangent is 60°."
+            },
+            {
+              "option": "30°",
+              "text": "That uses the complementary reference angle. The input to arctan is √3. In (−90°, 90°), the angle with this tangent is 60°."
+            },
+            {
+              "option": "600°",
+              "text": "The functions cancel directly only inside the inverse range. The input to arctan is √3. In (−90°, 90°), the angle with this tangent is 60°."
+            }
+          ],
+          "right": "60°. The input to arctan is √3. In (−90°, 90°), the angle with this tangent is 60°."
+        }
+      ]
+    }
+  ]
+}

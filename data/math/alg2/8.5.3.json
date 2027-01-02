@@ -1,0 +1,215 @@
+{
+  "id": "alg2-8.5.3",
+  "number": "8.5.3",
+  "name": "Convert complex numbers from polar to rectangular form",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Recover the horizontal and vertical parts",
+      "text": "Polar form r(cos θ + i sin θ) gives the radius and angle of a point. Drop a perpendicular from the point to the real axis. The horizontal position is r cos θ and the signed height is r sin θ. Put those numbers into a + bi.\nBegin by reducing a large or negative angle to a familiar position. Add or subtract a full turn, 360° or 2π, as often as needed. Identify the reference angle. Use the quadrant to choose the signs. Exact sine and cosine values let you keep square roots in the answer."
+    },
+    {
+      "heading": "Example 1: An axis",
+      "text": "For radius 9 and angle 180°, cosine is −1 and sine is zero. The number is −9.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Two components",
+      "text": "For radius 8 and angle 30°, multiply √3/2 and 1/2 by 8. The result is 4√3 + 4i.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Negative real part",
+      "text": "At 120° the cosine is −1/2 and the sine is √3/2. With radius 6, the point is −3 + 3√3i.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Equal magnitudes",
+      "text": "For radius 4 and angle 225°, both ratios are −√2/2. This gives −2√2 − 2√2i.",
+      "kind": "example",
+      "pic": {
+        "kind": "argand",
+        "points": [
+          [
+            -2.8284271247461903,
+            -2.8284271247461903
+          ]
+        ],
+        "step": 1,
+        "path": [
+          [
+            0,
+            0
+          ],
+          [
+            -2.8284271247461903,
+            -2.8284271247461903
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 5: A negative angle",
+      "text": "An angle of −π/3 ends at 5π/3. With radius 10 the horizontal part is 5 and the height is −5√3. Write 5 − 5√3i.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: An extra turn",
+      "text": "For 13π/6, subtract 2π to get π/6. Radius 6 gives 3√3 + 3i.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Reflect a ray",
+      "text": "Take radius 4 and angle 17π/6. Remove a turn to get 5π/6. Reflection across the real axis changes this to 7π/6. Multiply the two ratios by 4 to get −2√3 − 2i.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Attach i only to the vertical component.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "The squared components should add to the square of the radius.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "Multiply cosine and sine by the same radius.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Let z = 10(cos 0° + i sin 0°). Find the rectangular form of z.",
+          "answer": "10",
+          "wrong": [
+            {
+              "option": "10i",
+              "text": "That turns the ray one quarter turn too far. Reduce the angle to 0°. Multiply its cosine by 10 for the real part and its sine by 10 for the imaginary part."
+            },
+            {
+              "option": "5",
+              "text": "That halves the radius. Reduce the angle to 0°. Multiply its cosine by 10 for the real part and its sine by 10 for the imaginary part."
+            },
+            {
+              "option": "20",
+              "text": "That doubles the radius. Reduce the angle to 0°. Multiply its cosine by 10 for the real part and its sine by 10 for the imaginary part."
+            }
+          ],
+          "right": "10. Reduce the angle to 0°. Multiply its cosine by 10 for the real part and its sine by 10 for the imaginary part."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Let z = 4(cos 45° + i sin 45°). Find the rectangular form of z.",
+          "answer": "2√2 + 2√2i",
+          "wrong": [
+            {
+              "option": "8√2 + 8√2i",
+              "text": "The sum of the squares is the squared modulus. Reduce the angle to 45°. Multiply its cosine by 4 for the real part and its sine by 4 for the imaginary part."
+            },
+            {
+              "option": "−2√2 + 2√2i",
+              "text": "That turns the ray one quarter turn too far. Reduce the angle to 45°. Multiply its cosine by 4 for the real part and its sine by 4 for the imaginary part."
+            },
+            {
+              "option": "4√2 + 4√2i",
+              "text": "That doubles the radius. Reduce the angle to 45°. Multiply its cosine by 4 for the real part and its sine by 4 for the imaginary part."
+            }
+          ],
+          "right": "2√2 + 2√2i. Reduce the angle to 45°. Multiply its cosine by 4 for the real part and its sine by 4 for the imaginary part."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Let z = 14(cos 30° + i sin 30°). Find the rectangular form of z.",
+          "answer": "7√3 + 7i",
+          "wrong": [
+            {
+              "option": "98√3 + 98i",
+              "text": "The sum of the squares is the squared modulus. Reduce the angle to 30°. Multiply its cosine by 14 for the real part and its sine by 14 for the imaginary part."
+            },
+            {
+              "option": "7√3 − 7i",
+              "text": "That reverses the imaginary coordinate. Reduce the angle to 30°. Multiply its cosine by 14 for the real part and its sine by 14 for the imaginary part."
+            },
+            {
+              "option": "−7 + 7√3i",
+              "text": "That turns the ray one quarter turn too far. Reduce the angle to 30°. Multiply its cosine by 14 for the real part and its sine by 14 for the imaginary part."
+            }
+          ],
+          "right": "7√3 + 7i. Reduce the angle to 30°. Multiply its cosine by 14 for the real part and its sine by 14 for the imaginary part."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Let z = 26(cos 5π/6 + i sin 5π/6). Find the rectangular form of z.",
+          "answer": "−13√3 + 13i",
+          "wrong": [
+            {
+              "option": "13√3 − 13i",
+              "text": "That describes the opposite ray. Reduce the angle to 5π/6. Multiply its cosine by 26 for the real part and its sine by 26 for the imaginary part."
+            },
+            {
+              "option": "13 − 13√3i",
+              "text": "That interchanges sine and cosine. Reduce the angle to 5π/6. Multiply its cosine by 26 for the real part and its sine by 26 for the imaginary part."
+            },
+            {
+              "option": "−13√3/2 + 13/2i",
+              "text": "That halves the radius. Reduce the angle to 5π/6. Multiply its cosine by 26 for the real part and its sine by 26 for the imaginary part."
+            }
+          ],
+          "right": "−13√3 + 13i. Reduce the angle to 5π/6. Multiply its cosine by 26 for the real part and its sine by 26 for the imaginary part."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Let z = 6(cos 600° + i sin 600°). Find the rectangular form of z.",
+          "answer": "−3 − 3√3i",
+          "wrong": [
+            {
+              "option": "3 + 3√3i",
+              "text": "That describes the opposite ray. Reduce the angle to 240°. Multiply its cosine by 6 for the real part and its sine by 6 for the imaginary part."
+            },
+            {
+              "option": "−18 − 18√3i",
+              "text": "The sum of the squares is the squared modulus. Reduce the angle to 240°. Multiply its cosine by 6 for the real part and its sine by 6 for the imaginary part."
+            },
+            {
+              "option": "−6 − 6√3i",
+              "text": "That doubles the radius. Reduce the angle to 240°. Multiply its cosine by 6 for the real part and its sine by 6 for the imaginary part."
+            }
+          ],
+          "right": "−3 − 3√3i. Reduce the angle to 240°. Multiply its cosine by 6 for the real part and its sine by 6 for the imaginary part."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Let z = 30(cos −π/6 + i sin −π/6). Find the rectangular form of z.",
+          "answer": "15√3 − 15i",
+          "wrong": [
+            {
+              "option": "−15 + 15√3i",
+              "text": "That interchanges sine and cosine. Reduce the angle to 11π/6. Multiply its cosine by 30 for the real part and its sine by 30 for the imaginary part."
+            },
+            {
+              "option": "−15√3 − 15i",
+              "text": "That reverses the real coordinate. Reduce the angle to 11π/6. Multiply its cosine by 30 for the real part and its sine by 30 for the imaginary part."
+            },
+            {
+              "option": "15 + 15√3i",
+              "text": "That turns the ray one quarter turn too far. Reduce the angle to 11π/6. Multiply its cosine by 30 for the real part and its sine by 30 for the imaginary part."
+            }
+          ],
+          "right": "15√3 − 15i. Reduce the angle to 11π/6. Multiply its cosine by 30 for the real part and its sine by 30 for the imaginary part."
+        }
+      ]
+    }
+  ]
+}

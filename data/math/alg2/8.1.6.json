@@ -1,0 +1,385 @@
+{
+  "id": "alg2-8.1.6",
+  "number": "8.1.6",
+  "name": "Solve a right triangle",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Solve a right triangle",
+      "text": "To solve a triangle, find its missing sides and angles. Name the right angle C. Side c is the hypotenuse. The letters a and b name the sides opposite A and B. Draw a sketch and mark the known information.\nWhen you know both legs, the Pythagorean Theorem gives c. Inverse tangent gives an angle. When you know a side and an acute angle, choose a ratio that includes that side. Relative to angle A, the opposite side is a and the adjacent leg is b.\nUse degree mode and keep calculator precision until you round the final result to the nearest tenth."
+    },
+    {
+      "heading": "Example 1: Find c",
+      "text": "The legs are 6 m and 8 m. Their squares add to 100. The positive square root gives 10 m.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Find A",
+      "text": "Using those legs, tan A is 6/8. Take the inverse tangent to get about 36.9°.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Find B",
+      "text": "The two acute angles sum to 90°. Subtract the unrounded value of A. Angle B is about 53.1°.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Start with c",
+      "text": "If A is 30° and c is 14 m, multiply by sin 30°. Side a is 7 m.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Recover the hypotenuse",
+      "text": "If A is 60° and b is 6 m, divide b by cos 60°. Side c is 12 m.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Add the legs",
+      "text": "When A is 45°, both legs equal c times √2/2. If their sum is 20 m, divide by √2 to get c, about 14.1 m.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Start with the perimeter",
+      "text": "Suppose A is 30° and the perimeter is 30 m. Write a as c sin A and b as c cos A. Divide the perimeter by 1 + sin A + cos A. Multiply that result by cos A to get b, about 11.0 m.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A perimeter includes all three sides.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "The hypotenuse must be longer than either leg.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "Use ratios to express all three sides in terms of one length.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "In right triangle ABC, C = 90°. Each lowercase side is opposite its matching angle. Given a = 10 m and b = 21 m, find c. Round to the nearest tenth.",
+          "answer": "23.3 m",
+          "wrong": [
+            {
+              "option": "11 m",
+              "text": "Subtracting lengths does not give the hypotenuse. Take the square root of the sum of the squares of the legs."
+            },
+            {
+              "option": "22.3 m",
+              "text": "That is 1 m too low. Keep the full calculator value until the last step. Take the square root of the sum of the squares of the legs."
+            },
+            {
+              "option": "31 m",
+              "text": "The hypotenuse is shorter than the sum of the legs. Take the square root of the sum of the squares of the legs."
+            }
+          ],
+          "right": "23.3 m. Take the square root of the sum of the squares of the legs."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "In right triangle ABC, C = 90°. Each lowercase side is opposite its matching angle. Given a = 22 m and b = 14 m, find A. Round to the nearest tenth.",
+          "answer": "57.5°",
+          "wrong": [
+            {
+              "option": "1°",
+              "text": "Switch to degree mode. The tangent of A is 22/14. Use arctan in degree mode."
+            },
+            {
+              "option": "32.5°",
+              "text": "That is the other acute angle. The tangent of A is 22/14. Use arctan in degree mode."
+            },
+            {
+              "option": "56.5°",
+              "text": "That is 1° too low. Keep the full calculator value until the last step. The tangent of A is 22/14. Use arctan in degree mode."
+            }
+          ],
+          "right": "57.5°. The tangent of A is 22/14. Use arctan in degree mode."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "In right triangle ABC, C = 90°. Each lowercase side is opposite its matching angle. Given A = 23° and c = 26 m, find a. Round to the nearest tenth.",
+          "answer": "10.2 m",
+          "wrong": [
+            {
+              "option": "61.3 m",
+              "text": "Check which leg is opposite A. Use a = c sin A."
+            },
+            {
+              "option": "66.5 m",
+              "text": "Division by sine requires the opposite leg. Use a = c sin A."
+            },
+            {
+              "option": "23.9 m",
+              "text": "Multiplication by cosine takes a hypotenuse to the adjacent leg. Use a = c sin A."
+            }
+          ],
+          "right": "10.2 m. Use a = c sin A."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "In right triangle ABC, C = 90°. Each lowercase side is opposite its matching angle. Given A = 68° and b = 35 m, find a. Round to the nearest tenth.",
+          "answer": "86.6 m",
+          "wrong": [
+            {
+              "option": "37.7 m",
+              "text": "Division by sine requires the opposite leg. Use a = b tan A."
+            },
+            {
+              "option": "13.1 m",
+              "text": "Multiplication by cosine takes a hypotenuse to the adjacent leg. Use a = b tan A."
+            },
+            {
+              "option": "14.1 m",
+              "text": "Check which leg is opposite A. Use a = b tan A."
+            }
+          ],
+          "right": "86.6 m. Use a = b tan A."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "In right triangle ABC, C = 90°. Each lowercase side is opposite its matching angle. Given A = 59° and c = 10 m, find the perimeter. Round to the nearest tenth.",
+          "answer": "23.7 m",
+          "wrong": [
+            {
+              "option": "7.3 m",
+              "text": "That divides a total by the sum of the two leg ratios. The hypotenuse is given. The legs are c sin A and c cos A. Add both legs and c."
+            },
+            {
+              "option": "10 m",
+              "text": "This treats the given length as a single side and stops at a hypotenuse. The hypotenuse is given. The legs are c sin A and c cos A. Add both legs and c."
+            },
+            {
+              "option": "13.7 m",
+              "text": "Check whether the total includes the hypotenuse. The hypotenuse is given. The legs are c sin A and c cos A. Add both legs and c."
+            }
+          ],
+          "right": "23.7 m. The hypotenuse is given. The legs are c sin A and c cos A. Add both legs and c."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "In right triangle ABC, C = 90°. Each lowercase side is opposite its matching angle. Given A = 19° and a = 23 m, find the perimeter. Round to the nearest tenth.",
+          "answer": "160.4 m",
+          "wrong": [
+            {
+              "option": "70.6 m",
+              "text": "This treats the given length as a single side and stops at a hypotenuse. First divide a by sin A to get c. The legs are c sin A and c cos A. Add both legs and c."
+            },
+            {
+              "option": "161.4 m",
+              "text": "That is 1 m too high. Keep the full calculator value until the last step. First divide a by sin A to get c. The legs are c sin A and c cos A. Add both legs and c."
+            },
+            {
+              "option": "162.4 m",
+              "text": "That is 2 m too high. Keep the full calculator value until the last step. First divide a by sin A to get c. The legs are c sin A and c cos A. Add both legs and c."
+            }
+          ],
+          "right": "160.4 m. First divide a by sin A to get c. The legs are c sin A and c cos A. Add both legs and c."
+        }
+      ]
+    }
+  ],
+  "us": {
+    "intro": [
+      {
+        "heading": "Solve a right triangle",
+        "text": "To solve a triangle, find its missing sides and angles. Name the right angle C. Side c is the hypotenuse. The letters a and b name the sides opposite A and B. Draw a sketch and mark the known information.\nWhen you know both legs, the Pythagorean Theorem gives c. Inverse tangent gives an angle. When you know a side and an acute angle, choose a ratio that includes that side. Relative to angle A, the opposite side is a and the adjacent leg is b.\nUse degree mode and keep calculator precision until you round the final result to the nearest tenth."
+      },
+      {
+        "heading": "Example 1: Find c",
+        "text": "The legs are 9 ft and 12 ft. Their squares add to 225. The positive square root gives 15 ft.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: Find A",
+        "text": "Using those legs, tan A is 9/12. Take the inverse tangent to get about 36.9°.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: Find B",
+        "text": "The two acute angles sum to 90°. Subtract the unrounded value of A. Angle B is about 53.1°.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: Start with c",
+        "text": "If A is 30° and c is 18 ft, multiply by sin 30°. Side a is 9 ft.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: Recover the hypotenuse",
+        "text": "If A is 60° and b is 8 ft, divide b by cos 60°. Side c is 16 ft.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 6: Add the legs",
+        "text": "When A is 45°, both legs equal c times √2/2. If their sum is 26 ft, divide by √2 to get c, about 18.4 ft.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 7: Start with the perimeter",
+        "text": "Suppose A is 30° and the perimeter is 42 ft. Write a as c sin A and b as c cos A. Divide the perimeter by 1 + sin A + cos A. Multiply that result by cos A to get b, about 15.4 ft.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "A perimeter includes all three sides.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "The hypotenuse must be longer than either leg.",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "Use ratios to express all three sides in terms of one length.",
+        "kind": "sum"
+      }
+    ],
+    "sets": [
+      {
+        "questions": [
+          {
+            "level": "easy",
+            "points": 1,
+            "question": "In right triangle ABC, C = 90°. Each lowercase side is opposite its matching angle. Given a = 12 ft and b = 9 ft, find c. Round to the nearest tenth.",
+            "answer": "15 ft",
+            "wrong": [
+              {
+                "option": "3 ft",
+                "text": "Subtracting lengths does not give the hypotenuse. Take the square root of the sum of the squares of the legs."
+              },
+              {
+                "option": "14 ft",
+                "text": "That is 1 ft too low. Keep the full calculator value until the last step. Take the square root of the sum of the squares of the legs."
+              },
+              {
+                "option": "21 ft",
+                "text": "The hypotenuse is shorter than the sum of the legs. Take the square root of the sum of the squares of the legs."
+              }
+            ],
+            "right": "15 ft. Take the square root of the sum of the squares of the legs."
+          },
+          {
+            "level": "easy",
+            "points": 1,
+            "question": "In right triangle ABC, C = 90°. Each lowercase side is opposite its matching angle. Given a = 12 ft and b = 11 ft, find A. Round to the nearest tenth.",
+            "answer": "47.5°",
+            "wrong": [
+              {
+                "option": "42.5°",
+                "text": "That is the other acute angle. The tangent of A is 12/11. Use arctan in degree mode."
+              },
+              {
+                "option": "0.8°",
+                "text": "Switch to degree mode. The tangent of A is 12/11. Use arctan in degree mode."
+              },
+              {
+                "option": "46.5°",
+                "text": "That is 1° too low. Keep the full calculator value until the last step. The tangent of A is 12/11. Use arctan in degree mode."
+              }
+            ],
+            "right": "47.5°. The tangent of A is 12/11. Use arctan in degree mode."
+          },
+          {
+            "level": "medium",
+            "points": 3,
+            "question": "In right triangle ABC, C = 90°. Each lowercase side is opposite its matching angle. Given A = 62° and c = 35 ft, find a. Round to the nearest tenth.",
+            "answer": "30.9 ft",
+            "wrong": [
+              {
+                "option": "39.6 ft",
+                "text": "Division by sine requires the opposite leg. Use a = c sin A."
+              },
+              {
+                "option": "31.9 ft",
+                "text": "That is 1 ft too high. Keep the full calculator value until the last step. Use a = c sin A."
+              },
+              {
+                "option": "32.9 ft",
+                "text": "That is 2 ft too high. Keep the full calculator value until the last step. Use a = c sin A."
+              }
+            ],
+            "right": "30.9 ft. Use a = c sin A."
+          },
+          {
+            "level": "medium",
+            "points": 3,
+            "question": "In right triangle ABC, C = 90°. Each lowercase side is opposite its matching angle. Given A = 35° and b = 13 ft, find a. Round to the nearest tenth.",
+            "answer": "9.1 ft",
+            "wrong": [
+              {
+                "option": "8.1 ft",
+                "text": "That is 1 ft too low. Keep the full calculator value until the last step. Use a = b tan A."
+              },
+              {
+                "option": "7.1 ft",
+                "text": "That is 2 ft too low. Keep the full calculator value until the last step. Use a = b tan A."
+              },
+              {
+                "option": "6.1 ft",
+                "text": "That is 3 ft too low. Keep the full calculator value until the last step. Use a = b tan A."
+              }
+            ],
+            "right": "9.1 ft. Use a = b tan A."
+          },
+          {
+            "level": "hard",
+            "points": 6,
+            "question": "In right triangle ABC, C = 90°. Each lowercase side is opposite its matching angle. Given A = 50° and c = 14 ft, find the perimeter. Round to the nearest tenth.",
+            "answer": "33.7 ft",
+            "wrong": [
+              {
+                "option": "9.9 ft",
+                "text": "That divides a total by the sum of the two leg ratios. The hypotenuse is given. The legs are c sin A and c cos A. Add both legs and c."
+              },
+              {
+                "option": "40.2 ft",
+                "text": "Switching sine and cosine exchanges the legs. The hypotenuse is given. The legs are c sin A and c cos A. Add both legs and c."
+              },
+              {
+                "option": "34.7 ft",
+                "text": "That is 1 ft too high. Keep the full calculator value until the last step. The hypotenuse is given. The legs are c sin A and c cos A. Add both legs and c."
+              }
+            ],
+            "right": "33.7 ft. The hypotenuse is given. The legs are c sin A and c cos A. Add both legs and c."
+          },
+          {
+            "level": "hard",
+            "points": 6,
+            "question": "In right triangle ABC, C = 90°. Each lowercase side is opposite its matching angle. Given A = 57° and a = 8 ft, find the perimeter. Round to the nearest tenth.",
+            "answer": "22.7 ft",
+            "wrong": [
+              {
+                "option": "35 ft",
+                "text": "Switching sine and cosine exchanges the legs. First divide a by sin A to get c. The legs are c sin A and c cos A. Add both legs and c."
+              },
+              {
+                "option": "23.7 ft",
+                "text": "That is 1 ft too high. Keep the full calculator value until the last step. First divide a by sin A to get c. The legs are c sin A and c cos A. Add both legs and c."
+              },
+              {
+                "option": "24.7 ft",
+                "text": "That is 2 ft too high. Keep the full calculator value until the last step. First divide a by sin A to get c. The legs are c sin A and c cos A. Add both legs and c."
+              }
+            ],
+            "right": "22.7 ft. First divide a by sin A to get c. The legs are c sin A and c cos A. Add both legs and c."
+          }
+        ]
+      }
+    ]
+  }
+}

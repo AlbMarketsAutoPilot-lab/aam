@@ -1,0 +1,223 @@
+{
+  "id": "alg2-8.5.1",
+  "number": "8.5.1",
+  "name": "Find the modulus and argument of a complex number",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "A length and a direction",
+      "text": "Draw a segment from the origin to a nonzero complex number z = a + bi. The length is called the modulus, written |z|. The direction is called an argument, written θ. Measure counterclockwise from the positive real axis.\nThe real and imaginary coordinates are the legs of a right triangle. The modulus r is the positive square root of a² + b². Divide both coordinates by r to get cos θ and sin θ. The signs tell you the quadrant, and the absolute values help you recognize a reference angle.\nChoose the argument in one turn beginning at zero. The number zero itself has no argument because it has no direction."
+    },
+    {
+      "heading": "Example 1: A familiar triangle",
+      "text": "For 3 + 4i, the squares add to 25. The modulus is 5. Its argument is arctan(4/3), about 53.1°.",
+      "kind": "example",
+      "pic": {
+        "kind": "argand",
+        "points": [
+          [
+            3,
+            4
+          ]
+        ],
+        "step": 1,
+        "path": [
+          [
+            0,
+            0
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: A point on an axis",
+      "text": "The number −6i points straight down. Its modulus is 6 and its argument is 270°.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Equal components",
+      "text": "For 2 + 2i, the modulus is √8, or 2√2. Equal positive coordinates give an argument of 45°.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Use the quadrant",
+      "text": "For −3 + 3i, the reference angle is 45°. The point is in Quadrant II, so the argument is 135°.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: In radians",
+      "text": "The same angle is three quarters of π. Write the pair as (3√2, 3π/4).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Take the negative",
+      "text": "Negating 4i moves the point from the top to the bottom. The modulus stays 4 and the angle becomes 3π/2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Reflect in the real axis",
+      "text": "For −√3 + i, the radius is 2 and the angle is 5π/6. Reflection changes the height to −1. The new argument is 2π minus 5π/6, or 7π/6. The pair is (2, 7π/6).",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Tangent alone cannot distinguish opposite rays.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Rebuild both coordinates using the radius and the angle.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "Length comes from the squares. Direction comes from both signs.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Let z = 6. Find the modulus of z.",
+          "answer": "6",
+          "wrong": [
+            {
+              "option": "3",
+              "text": "That halves the radius. The squared coordinates add to 36, so the radius is 6. The point 6 has cosine 1 and sine 0 after division by the radius. These locate the ray at 0°."
+            },
+            {
+              "option": "12",
+              "text": "That doubles the radius. The squared coordinates add to 36, so the radius is 6. The point 6 has cosine 1 and sine 0 after division by the radius. These locate the ray at 0°."
+            },
+            {
+              "option": "36",
+              "text": "Take the square root of the sum of squares. The squared coordinates add to 36, so the radius is 6. The point 6 has cosine 1 and sine 0 after division by the radius. These locate the ray at 0°."
+            }
+          ],
+          "right": "6. The squared coordinates add to 36, so the radius is 6. The point 6 has cosine 1 and sine 0 after division by the radius. These locate the ray at 0°."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Let z = 6√3 + 6i. Find the argument of z. Use 0 ≤ θ < 360°.",
+          "answer": "30°",
+          "wrong": [
+            {
+              "option": "210°",
+              "text": "That describes the opposite ray. The squared coordinates add to 144, so the radius is 12. The point 6√3 + 6i has cosine √3/2 and sine 1/2 after division by the radius. These locate the ray at 30°."
+            },
+            {
+              "option": "330°",
+              "text": "That reverses the imaginary coordinate. The squared coordinates add to 144, so the radius is 12. The point 6√3 + 6i has cosine √3/2 and sine 1/2 after division by the radius. These locate the ray at 30°."
+            },
+            {
+              "option": "150°",
+              "text": "That reverses the real coordinate. The squared coordinates add to 144, so the radius is 12. The point 6√3 + 6i has cosine √3/2 and sine 1/2 after division by the radius. These locate the ray at 30°."
+            }
+          ],
+          "right": "30°. The squared coordinates add to 144, so the radius is 12. The point 6√3 + 6i has cosine √3/2 and sine 1/2 after division by the radius. These locate the ray at 30°."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Let z = 6√2 + 6√2i. Find the modulus of z.",
+          "answer": "12",
+          "wrong": [
+            {
+              "option": "6",
+              "text": "That halves the radius. The squared coordinates add to 144, so the radius is 12. The point 6√2 + 6√2i has cosine √2/2 and sine √2/2 after division by the radius. These locate the ray at 45°."
+            },
+            {
+              "option": "11",
+              "text": "Check the squared distance from the origin, then take its square root. The squared coordinates add to 144, so the radius is 12. The point 6√2 + 6√2i has cosine √2/2 and sine √2/2 after division by the radius. These locate the ray at 45°."
+            },
+            {
+              "option": "10",
+              "text": "Check the squared distance from the origin, then take its square root. The squared coordinates add to 144, so the radius is 12. The point 6√2 + 6√2i has cosine √2/2 and sine √2/2 after division by the radius. These locate the ray at 45°."
+            }
+          ],
+          "right": "12. The squared coordinates add to 144, so the radius is 12. The point 6√2 + 6√2i has cosine √2/2 and sine √2/2 after division by the radius. These locate the ray at 45°."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Let z = 11 + 11√3i. Find the argument of z. Use 0 ≤ θ < 2π.",
+          "answer": "π/3",
+          "wrong": [
+            {
+              "option": "4π/3",
+              "text": "That describes the opposite ray. The squared coordinates add to 484, so the radius is 22. The point 11 + 11√3i has cosine 1/2 and sine √3/2 after division by the radius. These locate the ray at π/3."
+            },
+            {
+              "option": "5π/3",
+              "text": "That reverses the imaginary coordinate. The squared coordinates add to 484, so the radius is 22. The point 11 + 11√3i has cosine 1/2 and sine √3/2 after division by the radius. These locate the ray at π/3."
+            },
+            {
+              "option": "π/6",
+              "text": "That interchanges sine and cosine. The squared coordinates add to 484, so the radius is 22. The point 11 + 11√3i has cosine 1/2 and sine √3/2 after division by the radius. These locate the ray at π/3."
+            }
+          ],
+          "right": "π/3. The squared coordinates add to 484, so the radius is 22. The point 11 + 11√3i has cosine 1/2 and sine √3/2 after division by the radius. These locate the ray at π/3."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Let z = √2 + √2i. Find the pair (modulus, argument) of z. Use 0 ≤ θ < 360°.",
+          "answer": "(2, 45°)",
+          "wrong": [
+            {
+              "option": "(2, 315°)",
+              "text": "That reverses the imaginary coordinate. The squared coordinates add to 4, so the radius is 2. The point √2 + √2i has cosine √2/2 and sine √2/2 after division by the radius. These locate the ray at 45°."
+            },
+            {
+              "option": "(2, 135°)",
+              "text": "That turns the ray one quarter turn too far. The squared coordinates add to 4, so the radius is 2. The point √2 + √2i has cosine √2/2 and sine √2/2 after division by the radius. These locate the ray at 45°."
+            },
+            {
+              "option": "(2, 225°)",
+              "text": "That describes the opposite ray. The squared coordinates add to 4, so the radius is 2. The point √2 + √2i has cosine √2/2 and sine √2/2 after division by the radius. These locate the ray at 45°."
+            }
+          ],
+          "right": "(2, 45°). The squared coordinates add to 4, so the radius is 2. The point √2 + √2i has cosine √2/2 and sine √2/2 after division by the radius. These locate the ray at 45°."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Let z = −10 + 10√3i. Find the pair (modulus, argument) of z. Use 0 ≤ θ < 2π.",
+          "answer": "(20, 2π/3)",
+          "wrong": [
+            {
+              "option": "(10, 2π/3)",
+              "text": "That halves the radius. The squared coordinates add to 400, so the radius is 20. The point −10 + 10√3i has cosine −1/2 and sine √3/2 after division by the radius. These locate the ray at 2π/3."
+            },
+            {
+              "option": "(20, 5π/3)",
+              "text": "That describes the opposite ray. The squared coordinates add to 400, so the radius is 20. The point −10 + 10√3i has cosine −1/2 and sine √3/2 after division by the radius. These locate the ray at 2π/3."
+            },
+            {
+              "option": "(20, π/3)",
+              "text": "That reverses the real coordinate. The squared coordinates add to 400, so the radius is 20. The point −10 + 10√3i has cosine −1/2 and sine √3/2 after division by the radius. These locate the ray at 2π/3."
+            }
+          ],
+          "right": "(20, 2π/3). The squared coordinates add to 400, so the radius is 20. The point −10 + 10√3i has cosine −1/2 and sine √3/2 after division by the radius. These locate the ray at 2π/3."
+        }
+      ]
+    }
+  ]
+}

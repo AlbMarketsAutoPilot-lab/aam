@@ -1,0 +1,195 @@
+{
+  "id": "alg2-8.3.3",
+  "number": "8.3.3",
+  "name": "Trigonometric sum and difference identities",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Combine angles without finding them",
+      "text": "If you know the sine and cosine of two angles, you can find the sine or cosine of their sum without measuring either angle. Think of rotating the point for A by a further angle B. Both coordinates contribute to the new height and horizontal position.\n- sin(A + B) = sin A cos B + cos A sin B\n- cos(A + B) = cos A cos B − sin A sin B\nFor a difference, reverse the middle sign in each formula. To find tangent, divide the new sine by the new cosine when the cosine is nonzero. Keep fractions exact until you can simplify."
+    },
+    {
+      "heading": "Example 1: Find missing entries",
+      "text": "Suppose A and B are acute, with sin A = 3/5 and sin B = 5/13. The Pythagorean identity gives cos A = 4/5 and cos B = 12/13.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Sine of a sum",
+      "text": "Use the two cross products. Their numerators over 65 are 36 and 20. Add them to get sin(A + B) = 56/65.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Cosine of a sum",
+      "text": "The cosine product is 48/65 and the sine product is 15/65. Subtract to get 33/65.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Sine of a difference",
+      "text": "Keep the same cross products. This time subtract 20/65 from 36/65. The answer is 16/65.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Cosine of a difference",
+      "text": "Add the like products, 48/65 and 15/65. The answer is 63/65.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Change quadrants",
+      "text": "Move A to Quadrant II with the same sine. Its cosine becomes −4/5. The sum now has sine 16/65 and cosine −63/65.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: A tangent across quadrants",
+      "text": "Use the new A and the original B. Divide 16/65 by −63/65. The common denominators cancel, so tan(A + B) is −16/63.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Sine keeps the sign between the angles. Cosine reverses it.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "The squares of your new sine and cosine must add to 1.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "Write both coordinate pairs before multiplying.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "A ends in Quadrant I and sin A = 3/5. B ends in Quadrant I and sin B = 8/17. Find sin(A + B).",
+          "answer": "77/85",
+          "wrong": [
+            {
+              "option": "−77/85",
+              "text": "Check the quadrant signs before multiplying. The cosine and sine pairs are (4/5, 3/5) and (15/17, 8/17). The cross products give sin(A + B) = 77/85."
+            },
+            {
+              "option": "13/85",
+              "text": "That uses the identity for the other sign. The cosine and sine pairs are (4/5, 3/5) and (15/17, 8/17). The cross products give sin(A + B) = 77/85."
+            },
+            {
+              "option": "9/17",
+              "text": "The first product alone is incomplete. The cosine and sine pairs are (4/5, 3/5) and (15/17, 8/17). The cross products give sin(A + B) = 77/85."
+            }
+          ],
+          "right": "77/85. The cosine and sine pairs are (4/5, 3/5) and (15/17, 8/17). The cross products give sin(A + B) = 77/85."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "A ends in Quadrant I and sin A = 3/5. B ends in Quadrant I and sin B = 12/13. Find cos(A + B).",
+          "answer": "−16/65",
+          "wrong": [
+            {
+              "option": "16/65",
+              "text": "Check the quadrant signs before multiplying. The cosine and sine pairs are (4/5, 3/5) and (5/13, 12/13). The like products use the opposite sign and give cos(A + B) = −16/65."
+            },
+            {
+              "option": "36/65",
+              "text": "The second product alone is incomplete. The cosine and sine pairs are (4/5, 3/5) and (5/13, 12/13). The like products use the opposite sign and give cos(A + B) = −16/65."
+            },
+            {
+              "option": "63/65",
+              "text": "The sine formula pairs unlike functions. The cosine formula pairs like functions. The cosine and sine pairs are (4/5, 3/5) and (5/13, 12/13). The like products use the opposite sign and give cos(A + B) = −16/65."
+            }
+          ],
+          "right": "−16/65. The cosine and sine pairs are (4/5, 3/5) and (5/13, 12/13). The like products use the opposite sign and give cos(A + B) = −16/65."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "A ends in Quadrant I and cos A = 21/29. B ends in Quadrant I and cos B = 11/61. Find sin(A − B).",
+          "answer": "−1,040/1,769",
+          "wrong": [
+            {
+              "option": "220/1,769",
+              "text": "The first product alone is incomplete. The cosine and sine pairs are (21/29, 20/29) and (11/61, 60/61). The cross products give sin(A − B) = −1,040/1,769."
+            },
+            {
+              "option": "1,431/1,769",
+              "text": "The sine formula pairs unlike functions. The cosine formula pairs like functions. The cosine and sine pairs are (21/29, 20/29) and (11/61, 60/61). The cross products give sin(A − B) = −1,040/1,769."
+            },
+            {
+              "option": "1,040/1,769",
+              "text": "Check the quadrant signs before multiplying. The cosine and sine pairs are (21/29, 20/29) and (11/61, 60/61). The cross products give sin(A − B) = −1,040/1,769."
+            }
+          ],
+          "right": "−1,040/1,769. The cosine and sine pairs are (21/29, 20/29) and (11/61, 60/61). The cross products give sin(A − B) = −1,040/1,769."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "A ends in Quadrant I and cos A = 21/29. B ends in Quadrant IV and cos B = 45/53. Find sin(A + B).",
+          "answer": "312/1,537",
+          "wrong": [
+            {
+              "option": "1,505/1,537",
+              "text": "The sine formula pairs unlike functions. The cosine formula pairs like functions. The cosine and sine pairs are (21/29, 20/29) and (45/53, −28/53). The cross products give sin(A + B) = 312/1,537."
+            },
+            {
+              "option": "−588/1,537",
+              "text": "The second product alone is incomplete. The cosine and sine pairs are (21/29, 20/29) and (45/53, −28/53). The cross products give sin(A + B) = 312/1,537."
+            },
+            {
+              "option": "1,488/1,537",
+              "text": "That uses the identity for the other sign. The cosine and sine pairs are (21/29, 20/29) and (45/53, −28/53). The cross products give sin(A + B) = 312/1,537."
+            }
+          ],
+          "right": "312/1,537. The cosine and sine pairs are (21/29, 20/29) and (45/53, −28/53). The cross products give sin(A + B) = 312/1,537."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "A ends in Quadrant II and cos A = −12/13. B ends in Quadrant IV and cos B = 3/5. Find cos(A + B).",
+          "answer": "−16/65",
+          "wrong": [
+            {
+              "option": "63/65",
+              "text": "The sine formula pairs unlike functions. The cosine formula pairs like functions. The cosine and sine pairs are (−12/13, 5/13) and (3/5, −4/5). The like products use the opposite sign and give cos(A + B) = −16/65."
+            },
+            {
+              "option": "−36/65",
+              "text": "The first product alone is incomplete. The cosine and sine pairs are (−12/13, 5/13) and (3/5, −4/5). The like products use the opposite sign and give cos(A + B) = −16/65."
+            },
+            {
+              "option": "16/65",
+              "text": "Check the quadrant signs before multiplying. The cosine and sine pairs are (−12/13, 5/13) and (3/5, −4/5). The like products use the opposite sign and give cos(A + B) = −16/65."
+            }
+          ],
+          "right": "−16/65. The cosine and sine pairs are (−12/13, 5/13) and (3/5, −4/5). The like products use the opposite sign and give cos(A + B) = −16/65."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "A ends in Quadrant IV and cos A = 40/41. B ends in Quadrant I and cos B = 63/65. Find cos(A + B).",
+          "answer": "2,664/2,665",
+          "wrong": [
+            {
+              "option": "−2,664/2,665",
+              "text": "Check the quadrant signs before multiplying. The cosine and sine pairs are (40/41, −9/41) and (63/65, 16/65). The like products use the opposite sign and give cos(A + B) = 2,664/2,665."
+            },
+            {
+              "option": "−144/2,665",
+              "text": "The second product alone is incomplete. The cosine and sine pairs are (40/41, −9/41) and (63/65, 16/65). The like products use the opposite sign and give cos(A + B) = 2,664/2,665."
+            },
+            {
+              "option": "73/2,665",
+              "text": "The sine formula pairs unlike functions. The cosine formula pairs like functions. The cosine and sine pairs are (40/41, −9/41) and (63/65, 16/65). The like products use the opposite sign and give cos(A + B) = 2,664/2,665."
+            }
+          ],
+          "right": "2,664/2,665. The cosine and sine pairs are (40/41, −9/41) and (63/65, 16/65). The like products use the opposite sign and give cos(A + B) = 2,664/2,665."
+        }
+      ]
+    }
+  ]
+}

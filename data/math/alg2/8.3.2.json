@@ -1,0 +1,195 @@
+{
+  "id": "alg2-8.3.2",
+  "number": "8.3.2",
+  "name": "Find trigonometric ratios using multiple identities",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Build a chain of identities",
+      "text": "Sometimes no single identity connects the given ratio and the one you need. A point on the terminal ray can store all six ratios. Let its coordinates be x and y, and let its distance from the origin be r.\n- Cosine is x/r and sine is y/r.\n- Tangent is y/x and cotangent is x/y.\n- Secant is r/x and cosecant is r/y.\nChoose a convenient scale so the given fraction uses whole coordinates. Find the missing length with x² + y² = r². The radius stays positive. Use the signs of the coordinates to put the point in the correct quadrant."
+    },
+    {
+      "heading": "Example 1: Start with secant",
+      "text": "If sec θ is 5/3, take its reciprocal. The cosine is 3/5, so set x to 3 and r to 5.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Recover the height",
+      "text": "The missing coordinate has square 25 − 9, or 16. In Quadrant IV take y = −4.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Read a new ratio",
+      "text": "At (3, −4), tangent is −4/3. Its reciprocal gives cotangent −3/4.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Start with a slope",
+      "text": "A tangent of 5/12 in Quadrant III suggests (−12, −5). The radius is 13, so the sine is −5/13.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Use a sign clue",
+      "text": "If sin θ is 5/13 and cosine is negative, the point is in Quadrant II. Use (−12, 5). Secant is −13/12.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Start with cosecant",
+      "text": "For csc θ = −17/8 and positive cosine, use y = −8 and r = 17. The positive x is 15, giving tangent −8/15.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Combine two ratios",
+      "text": "In Quadrant II let tan θ be −3/4. A point is (−4, 3), so r is 5. Sec θ is −5/4. Adding tangent gives −8/4, or −2.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "A negative tangent means the coordinates have opposite signs. You still need to know which one is negative.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Square the coordinates and verify the radius.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "One correctly signed point gives all six ratios.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Given sin θ = 12/37 and θ ends in Quadrant I, find cot θ.",
+          "answer": "35/12",
+          "wrong": [
+            {
+              "option": "12/37",
+              "text": "That uses sin θ in place of cot θ. Recover the other coordinate with the Pythagorean identity. The signs place θ in Quadrant I. A point on its ray is (35, 12) with radius 37. So cot θ = 35/12."
+            },
+            {
+              "option": "37/35",
+              "text": "That uses sec θ in place of cot θ. Recover the other coordinate with the Pythagorean identity. The signs place θ in Quadrant I. A point on its ray is (35, 12) with radius 37. So cot θ = 35/12."
+            },
+            {
+              "option": "−35/12",
+              "text": "Check the sign of cot in Quadrant I. Recover the other coordinate with the Pythagorean identity. The signs place θ in Quadrant I. A point on its ray is (35, 12) with radius 37. So cot θ = 35/12."
+            }
+          ],
+          "right": "35/12. Recover the other coordinate with the Pythagorean identity. The signs place θ in Quadrant I. A point on its ray is (35, 12) with radius 37. So cot θ = 35/12."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Given cos θ = −20/29 and θ ends in Quadrant II, find csc θ.",
+          "answer": "29/21",
+          "wrong": [
+            {
+              "option": "−29/20",
+              "text": "That uses sec θ in place of csc θ. Recover the other coordinate with the Pythagorean identity. The signs place θ in Quadrant II. A point on its ray is (−20, 21) with radius 29. So csc θ = 29/21."
+            },
+            {
+              "option": "−20/21",
+              "text": "That uses cot θ in place of csc θ. Recover the other coordinate with the Pythagorean identity. The signs place θ in Quadrant II. A point on its ray is (−20, 21) with radius 29. So csc θ = 29/21."
+            },
+            {
+              "option": "−20/29",
+              "text": "That uses cos θ in place of csc θ. Recover the other coordinate with the Pythagorean identity. The signs place θ in Quadrant II. A point on its ray is (−20, 21) with radius 29. So csc θ = 29/21."
+            }
+          ],
+          "right": "29/21. Recover the other coordinate with the Pythagorean identity. The signs place θ in Quadrant II. A point on its ray is (−20, 21) with radius 29. So csc θ = 29/21."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Given tan θ = 15/8 and θ ends in Quadrant I, find csc θ.",
+          "answer": "17/15",
+          "wrong": [
+            {
+              "option": "15/17",
+              "text": "That uses sin θ in place of csc θ. Recover the other coordinate with the Pythagorean identity. The signs place θ in Quadrant I. A point on its ray is (8, 15) with radius 17. So csc θ = 17/15."
+            },
+            {
+              "option": "17/8",
+              "text": "That uses sec θ in place of csc θ. Recover the other coordinate with the Pythagorean identity. The signs place θ in Quadrant I. A point on its ray is (8, 15) with radius 17. So csc θ = 17/15."
+            },
+            {
+              "option": "8/15",
+              "text": "That uses cot θ in place of csc θ. Recover the other coordinate with the Pythagorean identity. The signs place θ in Quadrant I. A point on its ray is (8, 15) with radius 17. So csc θ = 17/15."
+            }
+          ],
+          "right": "17/15. Recover the other coordinate with the Pythagorean identity. The signs place θ in Quadrant I. A point on its ray is (8, 15) with radius 17. So csc θ = 17/15."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Given sec θ = −13/5 and θ ends in Quadrant III, find cot θ.",
+          "answer": "5/12",
+          "wrong": [
+            {
+              "option": "12/5",
+              "text": "That uses tan θ in place of cot θ. Recover the other coordinate with the Pythagorean identity. The signs place θ in Quadrant III. A point on its ray is (−5, −12) with radius 13. So cot θ = 5/12."
+            },
+            {
+              "option": "−5/12",
+              "text": "Check the sign of cot in Quadrant III. Recover the other coordinate with the Pythagorean identity. The signs place θ in Quadrant III. A point on its ray is (−5, −12) with radius 13. So cot θ = 5/12."
+            },
+            {
+              "option": "−13/12",
+              "text": "That uses csc θ in place of cot θ. Recover the other coordinate with the Pythagorean identity. The signs place θ in Quadrant III. A point on its ray is (−5, −12) with radius 13. So cot θ = 5/12."
+            }
+          ],
+          "right": "5/12. Recover the other coordinate with the Pythagorean identity. The signs place θ in Quadrant III. A point on its ray is (−5, −12) with radius 13. So cot θ = 5/12."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Given sin θ = −5/13 and θ ends in Quadrant III, find sec θ.",
+          "answer": "−13/12",
+          "wrong": [
+            {
+              "option": "12/5",
+              "text": "That uses cot θ in place of sec θ. Recover the other coordinate with the Pythagorean identity. The signs place θ in Quadrant III. A point on its ray is (−12, −5) with radius 13. So sec θ = −13/12."
+            },
+            {
+              "option": "−5/13",
+              "text": "That uses sin θ in place of sec θ. Recover the other coordinate with the Pythagorean identity. The signs place θ in Quadrant III. A point on its ray is (−12, −5) with radius 13. So sec θ = −13/12."
+            },
+            {
+              "option": "5/12",
+              "text": "That uses tan θ in place of sec θ. Recover the other coordinate with the Pythagorean identity. The signs place θ in Quadrant III. A point on its ray is (−12, −5) with radius 13. So sec θ = −13/12."
+            }
+          ],
+          "right": "−13/12. Recover the other coordinate with the Pythagorean identity. The signs place θ in Quadrant III. A point on its ray is (−12, −5) with radius 13. So sec θ = −13/12."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Given cot θ = 24/7 and sin θ is negative, find sec θ.",
+          "answer": "−25/24",
+          "wrong": [
+            {
+              "option": "−24/25",
+              "text": "That uses cos θ in place of sec θ. Recover the other coordinate with the Pythagorean identity. The signs place θ in Quadrant III. A point on its ray is (−24, −7) with radius 25. So sec θ = −25/24."
+            },
+            {
+              "option": "−25/7",
+              "text": "That uses csc θ in place of sec θ. Recover the other coordinate with the Pythagorean identity. The signs place θ in Quadrant III. A point on its ray is (−24, −7) with radius 25. So sec θ = −25/24."
+            },
+            {
+              "option": "7/24",
+              "text": "That uses tan θ in place of sec θ. Recover the other coordinate with the Pythagorean identity. The signs place θ in Quadrant III. A point on its ray is (−24, −7) with radius 25. So sec θ = −25/24."
+            }
+          ],
+          "right": "−25/24. Recover the other coordinate with the Pythagorean identity. The signs place θ in Quadrant III. A point on its ray is (−24, −7) with radius 25. So sec θ = −25/24."
+        }
+      ]
+    }
+  ]
+}

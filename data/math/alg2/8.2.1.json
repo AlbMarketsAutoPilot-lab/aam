@@ -1,0 +1,385 @@
+{
+  "id": "alg2-8.2.1",
+  "number": "8.2.1",
+  "name": "Law of Sines",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Match each side with its opposite angle",
+      "text": "In any triangle, label the angles A, B and C. Label the sides across from them a, b and c. The Law of Sines says that a/sin A, b/sin B and c/sin C all have the same value. Imagine dropping an altitude. Two right triangles give two expressions for the same height, which is why the ratios agree.\n1. Look for a complete pair, a side and its opposite angle.\n2. Write the ratio for that pair. Set it equal to the ratio that includes the unknown.\n3. Solve, using degree mode. Keep the full answer until the last step."
+    },
+    {
+      "heading": "Example 1: A complete pair",
+      "text": "If A is 30° and a is 5 m, divide by 1/2. The common ratio is 10 m.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Find a second side",
+      "text": "If B is 90° in that triangle, sin B is 1. Multiplying the common ratio by 1 gives b = 10 m.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Find the third angle",
+      "text": "With A at 30° and B at 90°, subtract both from 180°. Angle C is 60°.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: Finish the lengths",
+      "text": "Multiply the common ratio by sin 60°. The length of c is about 8.7 m.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Use a total",
+      "text": "For angles 30°, 60° and 90°, the side lengths are in the ratio 1 to √3 to 2. Divide a perimeter of 24 m by 3 + √3 to get the shortest side, about 5.1 m.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Two possible triangles",
+      "text": "Take A = 30°, a = 8 m and b = 10 m. Then sin B is 0.625. The inverse gives about 38.7°. Its supplement, about 141.3°, also leaves a positive angle for C.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Choose the shorter side",
+      "text": "In that last example, the larger B leaves C at about 8.7°. The other choice leaves about 111.3°. Multiply the common ratio 16 by each sine using unrounded angles. The shorter c is about 2.4 m.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "An angle and its supplement have equal sines. Reject any choice that leaves no room for the third angle.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "The longest side faces the largest angle.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "Use opposite pairs and check every possible triangle.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "In triangle ABC, each side is opposite the angle with the same letter. Given a = 20 m, A = 37° and B = 41°, find b. Round to the nearest tenth.",
+          "answer": "21.8 m",
+          "wrong": [
+            {
+              "option": "18.3 m",
+              "text": "That inverts the sine ratio. Use b = 20 sin 41° / sin 37°."
+            },
+            {
+              "option": "13.1 m",
+              "text": "Divide by the sine of the known side’s angle. Use b = 20 sin 41° / sin 37°."
+            },
+            {
+              "option": "32.5 m",
+              "text": "Pair the unknown side with its opposite angle. Use b = 20 sin 41° / sin 37°."
+            }
+          ],
+          "right": "21.8 m. Use b = 20 sin 41° / sin 37°."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "In triangle ABC, each side is opposite the angle with the same letter. Given a = 22 m, A = 57° and B = 51°, find c. Round to the nearest tenth.",
+          "answer": "24.9 m",
+          "wrong": [
+            {
+              "option": "25.9 m",
+              "text": "That is 1 m too high. Keep the full calculator value until the last step. Subtract the two angles from 180° to get C = 72°. Use c = 22 sin 72° / sin 57°."
+            },
+            {
+              "option": "26.9 m",
+              "text": "That is 2 m too high. Keep the full calculator value until the last step. Subtract the two angles from 180° to get C = 72°. Use c = 22 sin 72° / sin 57°."
+            },
+            {
+              "option": "27.9 m",
+              "text": "That is 3 m too high. Keep the full calculator value until the last step. Subtract the two angles from 180° to get C = 72°. Use c = 22 sin 72° / sin 57°."
+            }
+          ],
+          "right": "24.9 m. Subtract the two angles from 180° to get C = 72°. Use c = 22 sin 72° / sin 57°."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "In triangle ABC, each side is opposite the angle with the same letter. Given a = 12 m, A = 35° and C = 93°, find b. Round to the nearest tenth.",
+          "answer": "16.5 m",
+          "wrong": [
+            {
+              "option": "8.7 m",
+              "text": "That inverts the sine ratio. Subtract the two angles from 180° to get B = 52°. Use b = 12 sin 52° / sin 35°."
+            },
+            {
+              "option": "20.9 m",
+              "text": "Pair the unknown side with its opposite angle. Subtract the two angles from 180° to get B = 52°. Use b = 12 sin 52° / sin 35°."
+            },
+            {
+              "option": "17.5 m",
+              "text": "That is 1 m too high. Keep the full calculator value until the last step. Subtract the two angles from 180° to get B = 52°. Use b = 12 sin 52° / sin 35°."
+            }
+          ],
+          "right": "16.5 m. Subtract the two angles from 180° to get B = 52°. Use b = 12 sin 52° / sin 35°."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "In triangle ABC, each side is opposite the angle with the same letter. Given a = 20 m, b = 25 m and A = 47°, find the acute value of B. Round to the nearest tenth.",
+          "answer": "66.1°",
+          "wrong": [
+            {
+              "option": "47°",
+              "text": "Side b is longer than side a, so B must exceed A. Use sin B = b sin A / a. The inverse gives 66.1°. Its supplement is 113.9°. Both leave room for angle A."
+            },
+            {
+              "option": "113.9°",
+              "text": "That is the other possible angle. Use sin B = b sin A / a. The inverse gives 66.1°. Its supplement is 113.9°. Both leave room for angle A."
+            },
+            {
+              "option": "66.9°",
+              "text": "That is C in the triangle with acute B. Use sin B = b sin A / a. The inverse gives 66.1°. Its supplement is 113.9°. Both leave room for angle A."
+            }
+          ],
+          "right": "66.1°. Use sin B = b sin A / a. The inverse gives 66.1°. Its supplement is 113.9°. Both leave room for angle A."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "In triangle ABC, each side is opposite the angle with the same letter. Given a = 10 m, A = 55° and C = 73°, find the perimeter. Round to the nearest tenth.",
+          "answer": "31.3 m",
+          "wrong": [
+            {
+              "option": "30 m",
+              "text": "The sides need not be equal. Subtract the two angles from 180° to get B = 52°. Use b = a sin B / sin A and c = a sin C / sin A. Add all three lengths before rounding."
+            },
+            {
+              "option": "19.6 m",
+              "text": "Include side c in the sum. Subtract the two angles from 180° to get B = 52°. Use b = a sin B / sin A and c = a sin C / sin A. Add all three lengths before rounding."
+            },
+            {
+              "option": "21.3 m",
+              "text": "Include side a in the sum. Subtract the two angles from 180° to get B = 52°. Use b = a sin B / sin A and c = a sin C / sin A. Add all three lengths before rounding."
+            }
+          ],
+          "right": "31.3 m. Subtract the two angles from 180° to get B = 52°. Use b = a sin B / sin A and c = a sin C / sin A. Add all three lengths before rounding."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "In triangle ABC, each side is opposite the angle with the same letter. Given a = 15 m, b = 19 m and A = 27°, find the obtuse value of B. Round to the nearest tenth.",
+          "answer": "144.9°",
+          "wrong": [
+            {
+              "option": "35.1°",
+              "text": "That is the other possible angle. Use sin B = b sin A / a. The inverse gives 35.1°. Its supplement is 144.9°. Both leave room for angle A."
+            },
+            {
+              "option": "27°",
+              "text": "Side b is longer than side a, so B must exceed A. Use sin B = b sin A / a. The inverse gives 35.1°. Its supplement is 144.9°. Both leave room for angle A."
+            },
+            {
+              "option": "117.9°",
+              "text": "That is C in the triangle with acute B. Use sin B = b sin A / a. The inverse gives 35.1°. Its supplement is 144.9°. Both leave room for angle A."
+            }
+          ],
+          "right": "144.9°. Use sin B = b sin A / a. The inverse gives 35.1°. Its supplement is 144.9°. Both leave room for angle A."
+        }
+      ]
+    }
+  ],
+  "us": {
+    "intro": [
+      {
+        "heading": "Match each side with its opposite angle",
+        "text": "In any triangle, label the angles A, B and C. Label the sides across from them a, b and c. The Law of Sines says that a/sin A, b/sin B and c/sin C all have the same value. Imagine dropping an altitude. Two right triangles give two expressions for the same height, which is why the ratios agree.\n1. Look for a complete pair, a side and its opposite angle.\n2. Write the ratio for that pair. Set it equal to the ratio that includes the unknown.\n3. Solve, using degree mode. Keep the full answer until the last step."
+      },
+      {
+        "heading": "Example 1: A complete pair",
+        "text": "If A is 30° and a is 7 ft, divide by 1/2. The common ratio is 14 ft.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 2: Find a second side",
+        "text": "If B is 90° in that triangle, sin B is 1. Multiplying the common ratio by 1 gives b = 14 ft.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 3: Find the third angle",
+        "text": "With A at 30° and B at 90°, subtract both from 180°. Angle C is 60°.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 4: Finish the lengths",
+        "text": "Multiply the common ratio by sin 60°. The length of c is about 12.1 ft.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 5: Use a total",
+        "text": "For angles 30°, 60° and 90°, the side lengths are in the ratio 1 to √3 to 2. Divide a perimeter of 36 ft by 3 + √3 to get the shortest side, about 7.6 ft.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 6: Two possible triangles",
+        "text": "Take A = 30°, a = 12 ft and b = 15 ft. Then sin B is 0.625. The inverse gives about 38.7°. Its supplement, about 141.3°, also leaves a positive angle for C.",
+        "kind": "example"
+      },
+      {
+        "heading": "Example 7: Choose the shorter side",
+        "text": "In that last example, the larger B leaves C at about 8.7°. The other choice leaves about 111.3°. Multiply the common ratio 24 by each sine using unrounded angles. The shorter c is about 3.6 ft.",
+        "kind": "example"
+      },
+      {
+        "heading": "Watch out",
+        "text": "An angle and its supplement have equal sines. Reject any choice that leaves no room for the third angle.",
+        "kind": "watch"
+      },
+      {
+        "heading": "Check yourself",
+        "text": "The longest side faces the largest angle.",
+        "kind": "check"
+      },
+      {
+        "heading": "Remember",
+        "text": "Use opposite pairs and check every possible triangle.",
+        "kind": "sum"
+      }
+    ],
+    "sets": [
+      {
+        "questions": [
+          {
+            "level": "easy",
+            "points": 1,
+            "question": "In triangle ABC, each side is opposite the angle with the same letter. Given a = 28 ft, A = 49° and B = 47°, find b. Round to the nearest tenth.",
+            "answer": "27.1 ft",
+            "wrong": [
+              {
+                "option": "20.5 ft",
+                "text": "Divide by the sine of the known side’s angle. Use b = 28 sin 47° / sin 49°."
+              },
+              {
+                "option": "26.1 ft",
+                "text": "That is 1 ft too low. Keep the full calculator value until the last step. Use b = 28 sin 47° / sin 49°."
+              },
+              {
+                "option": "28.9 ft",
+                "text": "That inverts the sine ratio. Use b = 28 sin 47° / sin 49°."
+              }
+            ],
+            "right": "27.1 ft. Use b = 28 sin 47° / sin 49°."
+          },
+          {
+            "level": "easy",
+            "points": 1,
+            "question": "In triangle ABC, each side is opposite the angle with the same letter. Given a = 14 ft, A = 55° and B = 77°, find c. Round to the nearest tenth.",
+            "answer": "12.7 ft",
+            "wrong": [
+              {
+                "option": "10.4 ft",
+                "text": "Divide by the sine of the known side’s angle. Subtract the two angles from 180° to get C = 48°. Use c = 14 sin 48° / sin 55°."
+              },
+              {
+                "option": "11.7 ft",
+                "text": "That is 1 ft too low. Keep the full calculator value until the last step. Subtract the two angles from 180° to get C = 48°. Use c = 14 sin 48° / sin 55°."
+              },
+              {
+                "option": "10.7 ft",
+                "text": "That is 2 ft too low. Keep the full calculator value until the last step. Subtract the two angles from 180° to get C = 48°. Use c = 14 sin 48° / sin 55°."
+              }
+            ],
+            "right": "12.7 ft. Subtract the two angles from 180° to get C = 48°. Use c = 14 sin 48° / sin 55°."
+          },
+          {
+            "level": "medium",
+            "points": 3,
+            "question": "In triangle ABC, each side is opposite the angle with the same letter. Given a = 25 ft, A = 40° and C = 66°, find b. Round to the nearest tenth.",
+            "answer": "37.4 ft",
+            "wrong": [
+              {
+                "option": "35.5 ft",
+                "text": "Pair the unknown side with its opposite angle. Subtract the two angles from 180° to get B = 74°. Use b = 25 sin 74° / sin 40°."
+              },
+              {
+                "option": "24 ft",
+                "text": "Divide by the sine of the known side’s angle. Subtract the two angles from 180° to get B = 74°. Use b = 25 sin 74° / sin 40°."
+              },
+              {
+                "option": "16.7 ft",
+                "text": "That inverts the sine ratio. Subtract the two angles from 180° to get B = 74°. Use b = 25 sin 74° / sin 40°."
+              }
+            ],
+            "right": "37.4 ft. Subtract the two angles from 180° to get B = 74°. Use b = 25 sin 74° / sin 40°."
+          },
+          {
+            "level": "medium",
+            "points": 3,
+            "question": "In triangle ABC, each side is opposite the angle with the same letter. Given a = 8 ft, b = 9 ft and A = 56°, find the acute value of B. Round to the nearest tenth.",
+            "answer": "68.9°",
+            "wrong": [
+              {
+                "option": "55.1°",
+                "text": "That is C in the triangle with acute B. Use sin B = b sin A / a. The inverse gives 68.9°. Its supplement is 111.1°. Both leave room for angle A."
+              },
+              {
+                "option": "56°",
+                "text": "Side b is longer than side a, so B must exceed A. Use sin B = b sin A / a. The inverse gives 68.9°. Its supplement is 111.1°. Both leave room for angle A."
+              },
+              {
+                "option": "111.1°",
+                "text": "That is the other possible angle. Use sin B = b sin A / a. The inverse gives 68.9°. Its supplement is 111.1°. Both leave room for angle A."
+              }
+            ],
+            "right": "68.9°. Use sin B = b sin A / a. The inverse gives 68.9°. Its supplement is 111.1°. Both leave room for angle A."
+          },
+          {
+            "level": "hard",
+            "points": 6,
+            "question": "In triangle ABC, each side is opposite the angle with the same letter. Given a = 11 ft, A = 44° and C = 89°, find the perimeter. Round to the nearest tenth.",
+            "answer": "38.4 ft",
+            "wrong": [
+              {
+                "option": "33 ft",
+                "text": "The sides need not be equal. Subtract the two angles from 180° to get B = 47°. Use b = a sin B / sin A and c = a sin C / sin A. Add all three lengths before rounding."
+              },
+              {
+                "option": "27.4 ft",
+                "text": "Include side a in the sum. Subtract the two angles from 180° to get B = 47°. Use b = a sin B / sin A and c = a sin C / sin A. Add all three lengths before rounding."
+              },
+              {
+                "option": "39.4 ft",
+                "text": "That is 1 ft too high. Keep the full calculator value until the last step. Subtract the two angles from 180° to get B = 47°. Use b = a sin B / sin A and c = a sin C / sin A. Add all three lengths before rounding."
+              }
+            ],
+            "right": "38.4 ft. Subtract the two angles from 180° to get B = 47°. Use b = a sin B / sin A and c = a sin C / sin A. Add all three lengths before rounding."
+          },
+          {
+            "level": "hard",
+            "points": 6,
+            "question": "In triangle ABC, each side is opposite the angle with the same letter. Given a = 11 ft, b = 14 ft and A = 37°, find the obtuse value of B. Round to the nearest tenth.",
+            "answer": "130°",
+            "wrong": [
+              {
+                "option": "93°",
+                "text": "That is C in the triangle with acute B. Use sin B = b sin A / a. The inverse gives 50°. Its supplement is 130°. Both leave room for angle A."
+              },
+              {
+                "option": "37°",
+                "text": "Side b is longer than side a, so B must exceed A. Use sin B = b sin A / a. The inverse gives 50°. Its supplement is 130°. Both leave room for angle A."
+              },
+              {
+                "option": "131°",
+                "text": "That is 1° too high. Keep the full calculator value until the last step. Use sin B = b sin A / a. The inverse gives 50°. Its supplement is 130°. Both leave room for angle A."
+              }
+            ],
+            "right": "130°. Use sin B = b sin A / a. The inverse gives 50°. Its supplement is 130°. Both leave room for angle A."
+          }
+        ]
+      }
+    ]
+  }
+}

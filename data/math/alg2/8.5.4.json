@@ -1,0 +1,195 @@
+{
+  "id": "alg2-8.5.4",
+  "number": "8.5.4",
+  "name": "Convert complex numbers between rectangular and polar form",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Move between the two forms",
+      "text": "Think of a complex number as one point with two descriptions. If the description gives a real part and an imaginary part, you already know the coordinates. If it gives a radius and an angle, you know where to point and how far to go.\n- For polar form, calculate the distance from zero. Divide the coordinates by that distance and identify the angle on the unit circle.\n- For rectangular form, multiply the radius by cosine for the real part and by sine for the imaginary coefficient.\nA drawing can save work. Taking the negative rotates a point half a turn. Reflecting across the real axis keeps the horizontal part and reverses the vertical part."
+    },
+    {
+      "heading": "Example 1: Read the coordinates",
+      "text": "For 2 + 2√3i, the sum of squares is 16. The radius is 4 and the normalized coordinates are 1/2 and √3/2. Use 4(cos 60° + i sin 60°).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 2: Go back",
+      "text": "Multiply 4 by cos 60° and sin 60°. The components are 2 and 2√3, giving the original number.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: A vertical ray",
+      "text": "For −8i the radius is 8. The angle is 270°, giving 8(cos 270° + i sin 270°).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A diagonal",
+      "text": "Radius 6 and angle 3π/4 give a negative horizontal part and positive height. The result is −3√2 + 3√2i.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: A half turn",
+      "text": "The negative of 2 + 2√3i has the same radius. Add π to π/3, giving 4(cos 4π/3 + i sin 4π/3).",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Remove an extra turn",
+      "text": "Radius 2 at 7π/3 gives the same point as radius 2 at π/3. Its rectangular form is 1 + √3i.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Reflect after reducing",
+      "text": "For radius 6 at −π/6, the point is 3√3 − 3i. Reflect across the real axis. The radius stays 6, the angle becomes π/6 and the number becomes 3√3 + 3i.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Check the requested form and angle unit before selecting an answer.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "Convert back and compare both coordinates.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "Use the description that makes the next step easiest.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Let z = 12. Find the polar form of z. Use 0 ≤ θ < 360°.",
+          "answer": "12(cos 0° + i sin 0°)",
+          "wrong": [
+            {
+              "option": "12(cos 90° + i sin 90°)",
+              "text": "That turns the ray one quarter turn too far. The squared coordinates add to 144, so the radius is 12. The point 12 has cosine 1 and sine 0 after division by the radius. These locate the ray at 0°."
+            },
+            {
+              "option": "12(cos 180° + i sin 180°)",
+              "text": "That describes the opposite ray. The squared coordinates add to 144, so the radius is 12. The point 12 has cosine 1 and sine 0 after division by the radius. These locate the ray at 0°."
+            },
+            {
+              "option": "14(cos 0° + i sin 0°)",
+              "text": "Check the scale factor multiplying both coordinates. The squared coordinates add to 144, so the radius is 12. The point 12 has cosine 1 and sine 0 after division by the radius. These locate the ray at 0°."
+            }
+          ],
+          "right": "12(cos 0° + i sin 0°). The squared coordinates add to 144, so the radius is 12. The point 12 has cosine 1 and sine 0 after division by the radius. These locate the ray at 0°."
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Let z = 14(cos 45° + i sin 45°). Find the rectangular form of z.",
+          "answer": "7√2 + 7√2i",
+          "wrong": [
+            {
+              "option": "8√2 + 8√2i",
+              "text": "Check the scale factor multiplying both coordinates. Reduce the angle to 45°. Multiply its cosine by 14 for the real part and its sine by 14 for the imaginary part."
+            },
+            {
+              "option": "7√2 − 7√2i",
+              "text": "That reverses the imaginary coordinate. Reduce the angle to 45°. Multiply its cosine by 14 for the real part and its sine by 14 for the imaginary part."
+            },
+            {
+              "option": "14√2 + 14√2i",
+              "text": "That doubles the radius. Reduce the angle to 45°. Multiply its cosine by 14 for the real part and its sine by 14 for the imaginary part."
+            }
+          ],
+          "right": "7√2 + 7√2i. Reduce the angle to 45°. Multiply its cosine by 14 for the real part and its sine by 14 for the imaginary part."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Let z = 20(cos 135° + i sin 135°). Find the rectangular form of z.",
+          "answer": "−10√2 + 10√2i",
+          "wrong": [
+            {
+              "option": "−5√2 + 5√2i",
+              "text": "That halves the radius. Reduce the angle to 135°. Multiply its cosine by 20 for the real part and its sine by 20 for the imaginary part."
+            },
+            {
+              "option": "−11√2 + 11√2i",
+              "text": "Check the scale factor multiplying both coordinates. Reduce the angle to 135°. Multiply its cosine by 20 for the real part and its sine by 20 for the imaginary part."
+            },
+            {
+              "option": "10√2 − 10√2i",
+              "text": "That interchanges sine and cosine. Reduce the angle to 135°. Multiply its cosine by 20 for the real part and its sine by 20 for the imaginary part."
+            }
+          ],
+          "right": "−10√2 + 10√2i. Reduce the angle to 135°. Multiply its cosine by 20 for the real part and its sine by 20 for the imaginary part."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Let z = 11 + 11√3i. Find the polar form of z. Use 0 ≤ θ < 2π.",
+          "answer": "22(cos π/3 + i sin π/3)",
+          "wrong": [
+            {
+              "option": "11(cos π/3 + i sin π/3)",
+              "text": "That halves the radius. The squared coordinates add to 484, so the radius is 22. The point 11 + 11√3i has cosine 1/2 and sine √3/2 after division by the radius. These locate the ray at π/3."
+            },
+            {
+              "option": "22(cos π/6 + i sin π/6)",
+              "text": "That interchanges sine and cosine. The squared coordinates add to 484, so the radius is 22. The point 11 + 11√3i has cosine 1/2 and sine √3/2 after division by the radius. These locate the ray at π/3."
+            },
+            {
+              "option": "22(cos 4π/3 + i sin 4π/3)",
+              "text": "That describes the opposite ray. The squared coordinates add to 484, so the radius is 22. The point 11 + 11√3i has cosine 1/2 and sine √3/2 after division by the radius. These locate the ray at π/3."
+            }
+          ],
+          "right": "22(cos π/3 + i sin π/3). The squared coordinates add to 484, so the radius is 22. The point 11 + 11√3i has cosine 1/2 and sine √3/2 after division by the radius. These locate the ray at π/3."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Let z = −16√3 − 16i. Find the polar form of z. Use 0 ≤ θ < 360°.",
+          "answer": "32(cos 210° + i sin 210°)",
+          "wrong": [
+            {
+              "option": "16(cos 210° + i sin 210°)",
+              "text": "That halves the radius. The squared coordinates add to 1,024, so the radius is 32. The point −16√3 − 16i has cosine −√3/2 and sine −1/2 after division by the radius. These locate the ray at 210°."
+            },
+            {
+              "option": "34(cos 210° + i sin 210°)",
+              "text": "Check the scale factor multiplying both coordinates. The squared coordinates add to 1,024, so the radius is 32. The point −16√3 − 16i has cosine −√3/2 and sine −1/2 after division by the radius. These locate the ray at 210°."
+            },
+            {
+              "option": "64(cos 210° + i sin 210°)",
+              "text": "That doubles the radius. The squared coordinates add to 1,024, so the radius is 32. The point −16√3 − 16i has cosine −√3/2 and sine −1/2 after division by the radius. These locate the ray at 210°."
+            }
+          ],
+          "right": "32(cos 210° + i sin 210°). The squared coordinates add to 1,024, so the radius is 32. The point −16√3 − 16i has cosine −√3/2 and sine −1/2 after division by the radius. These locate the ray at 210°."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "Let z = 24(cos 9π/4 + i sin 9π/4). Find the rectangular form of z.",
+          "answer": "12√2 + 12√2i",
+          "wrong": [
+            {
+              "option": "13√2 + 13√2i",
+              "text": "Check the scale factor multiplying both coordinates. Reduce the angle to π/4. Multiply its cosine by 24 for the real part and its sine by 24 for the imaginary part."
+            },
+            {
+              "option": "288√2 + 288√2i",
+              "text": "The sum of the squares is the squared modulus. Reduce the angle to π/4. Multiply its cosine by 24 for the real part and its sine by 24 for the imaginary part."
+            },
+            {
+              "option": "6√2 + 6√2i",
+              "text": "That halves the radius. Reduce the angle to π/4. Multiply its cosine by 24 for the real part and its sine by 24 for the imaginary part."
+            }
+          ],
+          "right": "12√2 + 12√2i. Reduce the angle to π/4. Multiply its cosine by 24 for the real part and its sine by 24 for the imaginary part."
+        }
+      ]
+    }
+  ]
+}

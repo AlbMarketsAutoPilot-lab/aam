@@ -1,0 +1,243 @@
+{
+  "id": "alg2-8.4.2",
+  "number": "8.4.2",
+  "name": "Midpoints in the complex plane",
+  "description": "Algebra 2 (docs/STEP7.md): a number chapter, its pictures drawn from its numbers; no voice; a chapter with measurement units has a Metric and a US version. Set 1 is its generator (src/math/alg2/, one file per Topic) with seed 1, and every quiz is new. Written by tools/math/make-gk.mjs: change src/math/alg2/, then run it again.",
+  "kind": "number",
+  "intro": [
+    {
+      "heading": "Halfway in both directions",
+      "text": "The midpoint of a segment in the complex plane is a complex number. To reach it, travel halfway from one endpoint to the other. That means covering half the horizontal change and half the vertical change. You can get the same result by averaging the endpoints.\n1. Add the real parts and divide by two.\n2. Add the imaginary coefficients and divide by two.\n3. Put the two averages together.\nIf you know the midpoint M and just one endpoint A, work backward. Twice M is the sum of the endpoints. Subtract A to get the missing endpoint."
+    },
+    {
+      "heading": "Example 1: Read the segment",
+      "text": "The endpoints are −4 + 2i and 2 + 4i. The horizontal average is −1 and the vertical average is 3. The midpoint is −1 + 3i.",
+      "kind": "example",
+      "pic": {
+        "kind": "argand",
+        "points": [
+          [
+            -4,
+            2
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "step": 1,
+        "path": [
+          [
+            -4,
+            2
+          ],
+          [
+            2,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Example 2: A horizontal segment",
+      "text": "For 1 − 2i and 7 − 2i, the height remains −2. The real parts average to 4. Use 4 − 2i.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 3: Cross the origin",
+      "text": "The numbers 5 + 3i and −5 − 3i cancel. Their midpoint is zero.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 4: A fractional result",
+      "text": "For 2 + 3i and 5 + 4i, both coordinate sums are 7. The midpoint is 3.5 + 3.5i.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 5: Recover an endpoint",
+      "text": "With midpoint 3 + i and endpoint 1 + 4i, double the midpoint to get 6 + 2i. Subtract the endpoint to get 5 − 2i.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 6: Check by averaging",
+      "text": "Add 1 + 4i and 5 − 2i. Half their sum is 3 + i again.",
+      "kind": "example"
+    },
+    {
+      "heading": "Example 7: Move just one end",
+      "text": "For endpoints 2 and 6 + 4i, the midpoint is 4 + 2i. To move it to 5 − i while fixing the first end, double the change 1 − 3i. The other end must move by 2 − 6i.",
+      "kind": "example"
+    },
+    {
+      "heading": "Watch out",
+      "text": "Half the difference describes a movement. Start at an endpoint if you use that method.",
+      "kind": "watch"
+    },
+    {
+      "heading": "Check yourself",
+      "text": "The midpoint must be equally far from the two ends.",
+      "kind": "check"
+    },
+    {
+      "heading": "Remember",
+      "text": "Average both parts, or double the midpoint to work backward.",
+      "kind": "sum"
+    }
+  ],
+  "sets": [
+    {
+      "questions": [
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Find the midpoint of the plotted points as a complex number.",
+          "answer": "2 + i",
+          "wrong": [
+            {
+              "option": "−1 − i",
+              "text": "Half the difference gives a displacement. The coordinates are (1, 0) and (3, 2). Average the two horizontal coordinates and the two vertical coordinates separately to get (2, 1)."
+            },
+            {
+              "option": "−2 − i",
+              "text": "That reflects the point through the origin. The coordinates are (1, 0) and (3, 2). Average the two horizontal coordinates and the two vertical coordinates separately to get (2, 1)."
+            },
+            {
+              "option": "4 + 2i",
+              "text": "Divide the sum by two. The coordinates are (1, 0) and (3, 2). Average the two horizontal coordinates and the two vertical coordinates separately to get (2, 1)."
+            }
+          ],
+          "right": "2 + i. The coordinates are (1, 0) and (3, 2). Average the two horizontal coordinates and the two vertical coordinates separately to get (2, 1).",
+          "pic": {
+            "kind": "argand",
+            "points": [
+              [
+                1,
+                0
+              ],
+              [
+                3,
+                2
+              ]
+            ],
+            "step": 1,
+            "path": [
+              [
+                1,
+                0
+              ],
+              [
+                3,
+                2
+              ]
+            ]
+          }
+        },
+        {
+          "level": "easy",
+          "points": 1,
+          "question": "Find the midpoint of 4 + 4i and 0 as a complex number.",
+          "answer": "2 + 2i",
+          "wrong": [
+            {
+              "option": "−2 + 2i",
+              "text": "That reverses the horizontal direction. The coordinates are (4, 4) and (0, 0). Average the two horizontal coordinates and the two vertical coordinates separately to get (2, 2)."
+            },
+            {
+              "option": "4 + 4i",
+              "text": "Divide the sum by two. The coordinates are (4, 4) and (0, 0). Average the two horizontal coordinates and the two vertical coordinates separately to get (2, 2)."
+            },
+            {
+              "option": "2 − 2i",
+              "text": "That reverses the vertical direction. The coordinates are (4, 4) and (0, 0). Average the two horizontal coordinates and the two vertical coordinates separately to get (2, 2)."
+            }
+          ],
+          "right": "2 + 2i. The coordinates are (4, 4) and (0, 0). Average the two horizontal coordinates and the two vertical coordinates separately to get (2, 2)."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Find the midpoint of 4 − 6i and −10i as a complex number.",
+          "answer": "2 − 8i",
+          "wrong": [
+            {
+              "option": "2 + 2i",
+              "text": "Half the difference gives a displacement. The coordinates are (4, −6) and (0, −10). Average the two horizontal coordinates and the two vertical coordinates separately to get (2, −8)."
+            },
+            {
+              "option": "4 − 16i",
+              "text": "Divide the sum by two. The coordinates are (4, −6) and (0, −10). Average the two horizontal coordinates and the two vertical coordinates separately to get (2, −8)."
+            },
+            {
+              "option": "−2 − 8i",
+              "text": "That reverses the horizontal direction. The coordinates are (4, −6) and (0, −10). Average the two horizontal coordinates and the two vertical coordinates separately to get (2, −8)."
+            }
+          ],
+          "right": "2 − 8i. The coordinates are (4, −6) and (0, −10). Average the two horizontal coordinates and the two vertical coordinates separately to get (2, −8)."
+        },
+        {
+          "level": "medium",
+          "points": 3,
+          "question": "Find the midpoint of −3 + 6i and 11i as an ordered pair.",
+          "answer": "(−3/2, 17/2)",
+          "wrong": [
+            {
+              "option": "(−17/2, −3/2)",
+              "text": "A quarter turn moves the point to a different ray. The coordinates are (−3, 6) and (0, 11). Average the two horizontal coordinates and the two vertical coordinates separately to get (−3/2, 17/2)."
+            },
+            {
+              "option": "(3/2, 17/2)",
+              "text": "That reverses the horizontal direction. The coordinates are (−3, 6) and (0, 11). Average the two horizontal coordinates and the two vertical coordinates separately to get (−3/2, 17/2)."
+            },
+            {
+              "option": "(−3, 17/2)",
+              "text": "Average both coordinates. The coordinates are (−3, 6) and (0, 11). Average the two horizontal coordinates and the two vertical coordinates separately to get (−3/2, 17/2)."
+            }
+          ],
+          "right": "(−3/2, 17/2). The coordinates are (−3, 6) and (0, 11). Average the two horizontal coordinates and the two vertical coordinates separately to get (−3/2, 17/2)."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "One endpoint is −2 + i and the midpoint is −3 + 4i. Find the other endpoint as a complex number.",
+          "answer": "−4 + 7i",
+          "wrong": [
+            {
+              "option": "4 − 7i",
+              "text": "That reflects the point through the origin. Double the midpoint to recover the sum −6 + 8i. Subtract −2 + i from that sum."
+            },
+            {
+              "option": "4 + 7i",
+              "text": "That reverses the horizontal direction. Double the midpoint to recover the sum −6 + 8i. Subtract −2 + i from that sum."
+            },
+            {
+              "option": "7 − 4i",
+              "text": "The real part comes first, along the horizontal axis. Double the midpoint to recover the sum −6 + 8i. Subtract −2 + i from that sum."
+            }
+          ],
+          "right": "−4 + 7i. Double the midpoint to recover the sum −6 + 8i. Subtract −2 + i from that sum."
+        },
+        {
+          "level": "hard",
+          "points": 6,
+          "question": "One endpoint is 1 − 8i and the midpoint is 4 − 7i. Find the other endpoint as a complex number.",
+          "answer": "7 − 6i",
+          "wrong": [
+            {
+              "option": "6 + 7i",
+              "text": "A quarter turn moves the point to a different ray. Double the midpoint to recover the sum 8 − 14i. Subtract 1 − 8i from that sum."
+            },
+            {
+              "option": "5 − 15i",
+              "text": "Use twice the midpoint minus the known endpoint. Double the midpoint to recover the sum 8 − 14i. Subtract 1 − 8i from that sum."
+            },
+            {
+              "option": "7 + 6i",
+              "text": "That reverses the vertical direction. Double the midpoint to recover the sum 8 − 14i. Subtract 1 − 8i from that sum."
+            }
+          ],
+          "right": "7 − 6i. Double the midpoint to recover the sum 8 − 14i. Subtract 1 − 8i from that sum."
+        }
+      ]
+    }
+  ]
+}
